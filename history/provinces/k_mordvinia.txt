@@ -58,15 +58,36 @@
 }
 ####b_urmary
 5363 = { #URMARY (small settlement, mostly placeholder)
-	holding = none
+	# culture/faith/rite copied from the capital of c_cheboksary (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	965.1.2 = {
+		culture = bolghar
+		rite = hanafi
+	}
 }
 ####b_tzyvil
 5364 = { #TZYVIL
-	holding = none
+	# culture/faith/rite copied from the capital of c_cheboksary (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	965.1.2 = {
+		culture = bolghar
+		rite = hanafi
+	}
 }
 ####b_alatyr
 5365 = { #ALATYR
-	holding = none
+	# culture/faith/rite copied from the capital of c_cheboksary (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	965.1.2 = {
+		culture = bolghar
+		rite = hanafi
+	}
 }
 ##d_saran
 ###c_kozlov
@@ -107,7 +128,10 @@
 }
 ####b_oranienburg
 5358 = { #ORANIENBURG
-	holding = none
+	# culture/faith/rite copied from the capital of c_kozlov (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_mordvinia
 ###c_lachyk-uba
@@ -199,7 +223,10 @@
 }
 ####b_chatzk
 5361 = { #CHATZK
-	holding = none
+	# culture/faith/rite copied from the capital of c_rakcha (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_saran
 ###c_saran
@@ -257,11 +284,17 @@
 }
 ####b_vorona
 5386 = { #VORONA
-	holding = none
+	# culture/faith/rite copied from the capital of c_saran (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_kachma
 5385 = { #KACHMA
-	holding = none
+	# culture/faith/rite copied from the capital of c_saran (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_serdosk
 ####b_serdosk
@@ -301,7 +334,10 @@
 }
 ####b_kirsanov
 5387 = { #KIRSANOV
-	holding = none
+	# culture/faith/rite copied from the capital of c_serdosk (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_voronezh
 ###c_voronezh
@@ -353,12 +389,18 @@
 }
 ####b_usman
 5352 = { #USMAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_voronezh (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 	#holding = city_holding
 }
 ####b_lipetsk
 5351 = { #LIPETSK
-	holding = none
+	# culture/faith/rite copied from the capital of c_voronezh (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_karatayak
 ####b_karatayak
@@ -398,11 +440,17 @@
 }
 ####b_pavlovsk
 5373 = { #PAVLOVSK
-	holding = none
+	# culture/faith/rite copied from the capital of c_karatayak (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_babrov
 5372 = { #BABROV
-	holding = none
+	# culture/faith/rite copied from the capital of c_karatayak (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_oskol
 ####b_oskol
@@ -499,7 +547,10 @@
 }
 ####b_khorysdan
 5285 = { #KHORYSDAN (Can be found in atlas of Russian Empire from the XIXth century, in the province of Saratov)
-	holding = none
+	# culture/faith/rite copied from the capital of c_khursa (barony became its own county)
+	culture = khazar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_chuvashia
 ###c_saratov
@@ -545,12 +596,18 @@
 }
 ####b_hanbalik
 5369 = { #HANBALIK (Present on some old maps from the XIVth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_saratov (barony became its own county)
+	culture = chuvash
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	#holding = city_holding
 }
 ####b_uza
 5370 = { #UZA
-	holding = none
+	# culture/faith/rite copied from the capital of c_saratov (barony became its own county)
+	culture = chuvash
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_penza
 ####b_penza
@@ -599,15 +656,36 @@
 }
 ####b_saransk
 579 = { #SARANSK (Can be found in atlas of Russian Empire from the XIXth century, in the province of Saratov)
-	holding = none
+	# culture/faith/rite copied from the capital of c_penza (barony became its own county)
+	culture = chuvash
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	965.1.2 = {
+		culture = bolghar
+		rite = hanafi
+	}
 }
 ####b_insara
 5367 = { #INSARA (Can be found in atlas of Russian Empire from the XIXth century, in the province of Saratov)
-	holding = none
+	# culture/faith/rite copied from the capital of c_penza (barony became its own county)
+	culture = chuvash
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	965.1.2 = {
+		culture = bolghar
+		rite = hanafi
+	}
 }
 ####b_chechkeiev
 5368 = { #CHECHKEIEV (Can be found in atlas of Russian Empire from the XIXth century, in the province of Saratov)
-	holding = none
+	# culture/faith/rite copied from the capital of c_penza (barony became its own county)
+	culture = chuvash
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	965.1.2 = {
+		culture = bolghar
+		rite = hanafi
+	}
 }
 ###c_atkarsk
 ####b_atkarsk
@@ -645,11 +723,33 @@
 }
 ####b_peschanka
 5508 = { #PESCHANKA
-	holding = none
+	# culture/faith/rite copied from the capital of c_atkarsk (barony became its own county)
+	culture = chuvash
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mordvin
+		rite = finnish_pagan
+	}
+	1178.1.1 = {
+		culture = chuvash
+		rite = tengri_pagan
+	}
 }
 ####b_tersa
 5410 = { #TERSA
-	holding = none
+	# culture/faith/rite copied from the capital of c_atkarsk (barony became its own county)
+	culture = chuvash
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mordvin
+		rite = finnish_pagan
+	}
+	1178.1.1 = {
+		culture = chuvash
+		rite = tengri_pagan
+	}
 }
 ###c_petrovsk
 ####b_petrovsk
@@ -682,11 +782,17 @@
 }
 ####b_treliaka
 5391 = { #TRELIAKA (Can be found in atlas of Russian Empire from the XIXth century, in the province of Saratov)
-	holding = none
+	# culture/faith/rite copied from the capital of c_petrovsk (barony became its own county)
+	culture = chuvash
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_alchanka
 5392 = { #ALCHANKA (Can be found in atlas of Russian Empire from the XIXth century, in the province of Saratov)
-	holding = none
+	# culture/faith/rite copied from the capital of c_petrovsk (barony became its own county)
+	culture = chuvash
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_khopyor
 ###c_khopyor
@@ -727,15 +833,24 @@
 }
 ####b_bychok
 5380 = { #BYCHOK (Can be found in atlas of Russian Empire from the XIXth century, in the province of Saratov)
-	holding = none
+	# culture/faith/rite copied from the capital of c_khopyor (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_kriucha
 5381 = { #KRIUCHA
-	holding = none
+	# culture/faith/rite copied from the capital of c_khopyor (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_manina
 5382 = { #MANINA
-	holding = none
+	# culture/faith/rite copied from the capital of c_khopyor (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_tuluchezeva
 ####b_tuluchezeva
@@ -775,11 +890,17 @@
 }
 ####b_lejlotka
 5375 = { #LEJLOTKA (entirely fictional, name included)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tuluchezeva (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_trotskhoper
 5376 = { #TROTSKHOPER (entirely fictional, name included)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tuluchezeva (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_balachev
 ####b_balachev
@@ -819,11 +940,17 @@
 }
 ####b_khoper
 5378 = { #KHOPER
-	holding = none
+	# culture/faith/rite copied from the capital of c_balachev (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_viazovka
 5379 = { #VIAZOVKA
-	holding = none
+	# culture/faith/rite copied from the capital of c_balachev (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_tambov
 ###c_tambov
@@ -870,7 +997,10 @@
 }
 ####b_szava
 5354 = { #SZAVA
-	holding = none
+	# culture/faith/rite copied from the capital of c_tambov (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_matya
 ####b_matya
@@ -910,7 +1040,10 @@
 }
 ####b_plavitza
 5355 = { #PLAVITZA
-	holding = none
+	# culture/faith/rite copied from the capital of c_matya (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_durovka
 ####b_durovka
@@ -971,9 +1104,23 @@
 }
 ####b_kolychev
 5389 = { #KOLYCHEV
-	holding = none
+	# culture/faith/rite copied from the capital of c_durovka (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	1066.1.2 = {
+		culture = chuvash
+		rite = tengri_pagan
+	}
 }
 ####b_repnoye
 5498 = { #REPNOYE (small town, mostly placeholder)
-	holding = none
+	# culture/faith/rite copied from the capital of c_durovka (barony became its own county)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	1066.1.2 = {
+		culture = chuvash
+		rite = tengri_pagan
+	}
 }

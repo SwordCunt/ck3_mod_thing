@@ -289,8 +289,634 @@ c_itil = {
 
 }
 
+# c_saray FORMERLY IN c_itil (barony b_saray became its own county; history copied from c_itil)
+c_saray = {
+	867.1.1 = { change_prosperity_level = 13 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 7 }
+	
+	691.1.1 = {
+		liege = e_caspian-pontic_steppe
+		holder = 74007
+		government = nomad_government
+	}
+	715.1.1 = {
+		holder = 74008
+	}
+	731.1.1 = {
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	763.1.1 = {
+		holder = 146203
+	}
+	796.1.1 = {
+		holder = 74018
+	}
+	802.1.1 = {
+		holder = 74019
+	}
+	818.1.1 = {
+		holder = 74020
+	}
+	829.1.1 = {
+		holder = 74021
+	}
+	831.1.1 = {
+		holder = 74022
+	}
+	847.1.1 = {
+		holder = 74023
+	}
+	852.1.1 = {
+		holder = 74024
+	}
+	864.1.1 = {
+		holder = 74025
+	}
+	888.1.1 = {
+		holder = 74026
+	}
+	899.1.1 = {
+		holder = 146187
+	}
+	916.1.1 = {
+		holder = 146188
+	}
+	920.1.1 = {
+		holder = 146189
+	}
+	928.1.1 = {
+		holder = 146190
+	}
+	945.1.1 = {
+		holder = 146191
+	}
+	969.1.1 = {
+		holder = 146193
+	}
+	993.1.1 = {
+		holder = 146194
+	}
+	#1016.1.1 = {
+	#	holder = 0
+	#}
+	
+	1066.1.1 = {
+		liege = k_caspian_steppe
+		holder = 806
+	}
+	
+	#1178
+	1146.1.1 = {
+		holder = 228030 # Könchek
+	}
+	1183.1.1 = {
+		holder = 228030
+	}
+	1203.1.1 = {
+		holder = 125403
+	}
+	1223.1.1 = {
+		holder = 125404
+	}
+	1227.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 125503
+	}
+	1255.1.2 = {
+		holder = 125505
+	}
+	1256.1.2 = {
+		holder = 125506
+	}
+	1257.1.2 = {
+		holder = 125504
+	}
+	1266.1.2 = {
+		holder = 125508
+	}
+	1280.1.2 = {
+		holder = 125509
+	}
+	1287.1.2 = {
+		holder = 125511
+	}
+	1291.1.2 = {
+		holder = 125512
+	}
+	1312.1.2 = {
+		holder = 480000
+	}
+
+}
+
+# c_nikolaievsk FORMERLY IN c_itil (barony b_nikolaievsk became its own county; history copied from c_itil)
+c_nikolaievsk = {
+	867.1.1 = { change_prosperity_level = 13 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 7 }
+	
+	691.1.1 = {
+		liege = e_caspian-pontic_steppe
+		holder = 74007
+		government = nomad_government
+	}
+	715.1.1 = {
+		holder = 74008
+	}
+	731.1.1 = {
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	763.1.1 = {
+		holder = 146203
+	}
+	796.1.1 = {
+		holder = 74018
+	}
+	802.1.1 = {
+		holder = 74019
+	}
+	818.1.1 = {
+		holder = 74020
+	}
+	829.1.1 = {
+		holder = 74021
+	}
+	831.1.1 = {
+		holder = 74022
+	}
+	847.1.1 = {
+		holder = 74023
+	}
+	852.1.1 = {
+		holder = 74024
+	}
+	864.1.1 = {
+		holder = 74025
+	}
+	888.1.1 = {
+		holder = 74026
+	}
+	899.1.1 = {
+		holder = 146187
+	}
+	916.1.1 = {
+		holder = 146188
+	}
+	920.1.1 = {
+		holder = 146189
+	}
+	928.1.1 = {
+		holder = 146190
+	}
+	945.1.1 = {
+		holder = 146191
+	}
+	969.1.1 = {
+		holder = 146193
+	}
+	993.1.1 = {
+		holder = 146194
+	}
+	#1016.1.1 = {
+	#	holder = 0
+	#}
+	
+	1066.1.1 = {
+		liege = k_caspian_steppe
+		holder = 806
+	}
+	
+	#1178
+	1146.1.1 = {
+		holder = 228030 # Könchek
+	}
+	1183.1.1 = {
+		holder = 228030
+	}
+	1203.1.1 = {
+		holder = 125403
+	}
+	1223.1.1 = {
+		holder = 125404
+	}
+	1227.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 125503
+	}
+	1255.1.2 = {
+		holder = 125505
+	}
+	1256.1.2 = {
+		holder = 125506
+	}
+	1257.1.2 = {
+		holder = 125504
+	}
+	1266.1.2 = {
+		holder = 125508
+	}
+	1280.1.2 = {
+		holder = 125509
+	}
+	1287.1.2 = {
+		holder = 125511
+	}
+	1291.1.2 = {
+		holder = 125512
+	}
+	1312.1.2 = {
+		holder = 480000
+	}
+
+}
+
+# c_chyorny_yar FORMERLY IN c_itil (barony b_chyorny_yar became its own county; history copied from c_itil)
+c_chyorny_yar = {
+	867.1.1 = { change_prosperity_level = 13 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 7 }
+	
+	691.1.1 = {
+		liege = e_caspian-pontic_steppe
+		holder = 74007
+		government = nomad_government
+	}
+	715.1.1 = {
+		holder = 74008
+	}
+	731.1.1 = {
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	763.1.1 = {
+		holder = 146203
+	}
+	796.1.1 = {
+		holder = 74018
+	}
+	802.1.1 = {
+		holder = 74019
+	}
+	818.1.1 = {
+		holder = 74020
+	}
+	829.1.1 = {
+		holder = 74021
+	}
+	831.1.1 = {
+		holder = 74022
+	}
+	847.1.1 = {
+		holder = 74023
+	}
+	852.1.1 = {
+		holder = 74024
+	}
+	864.1.1 = {
+		holder = 74025
+	}
+	888.1.1 = {
+		holder = 74026
+	}
+	899.1.1 = {
+		holder = 146187
+	}
+	916.1.1 = {
+		holder = 146188
+	}
+	920.1.1 = {
+		holder = 146189
+	}
+	928.1.1 = {
+		holder = 146190
+	}
+	945.1.1 = {
+		holder = 146191
+	}
+	969.1.1 = {
+		holder = 146193
+	}
+	993.1.1 = {
+		holder = 146194
+	}
+	#1016.1.1 = {
+	#	holder = 0
+	#}
+	
+	1066.1.1 = {
+		liege = k_caspian_steppe
+		holder = 806
+	}
+	
+	#1178
+	1146.1.1 = {
+		holder = 228030 # Könchek
+	}
+	1183.1.1 = {
+		holder = 228030
+	}
+	1203.1.1 = {
+		holder = 125403
+	}
+	1223.1.1 = {
+		holder = 125404
+	}
+	1227.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 125503
+	}
+	1255.1.2 = {
+		holder = 125505
+	}
+	1256.1.2 = {
+		holder = 125506
+	}
+	1257.1.2 = {
+		holder = 125504
+	}
+	1266.1.2 = {
+		holder = 125508
+	}
+	1280.1.2 = {
+		holder = 125509
+	}
+	1287.1.2 = {
+		holder = 125511
+	}
+	1291.1.2 = {
+		holder = 125512
+	}
+	1312.1.2 = {
+		holder = 480000
+	}
+
+}
+
 
 c_saqsin = {
+	691.1.1 = {
+		liege = e_caspian-pontic_steppe
+		holder = 74007
+		government = nomad_government
+	}
+	715.1.1 = {
+		holder = 74008
+	}
+	731.1.1 = {
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	763.1.1 = {
+		holder = 146203
+	}
+	796.1.1 = {
+		holder = 74018
+	}
+	802.1.1 = {
+		holder = 74019
+	}
+	818.1.1 = {
+		holder = 74020
+	}
+	829.1.1 = {
+		holder = 74021
+	}
+	831.1.1 = {
+		holder = 74022
+	}
+	847.1.1 = {
+		holder = 74023
+	}
+	852.1.1 = {
+		holder = 74024
+	}
+	860.1.1 = {
+		holder = 74025
+	}
+	888.1.1 = {
+		holder = 74026
+		government = nomad_government
+	}
+	899.1.1 = {
+		holder = 146187
+	}
+	916.1.1 = {
+		holder = 146188
+	}
+	920.1.1 = {
+		holder = 146189
+	}
+	928.1.1 = {
+		holder = 146190
+	}
+	945.1.1 = {
+		holder = 146191
+	}
+	969.1.1 = {
+		holder = 146193
+	}
+	993.1.1 = {
+		holder = 146194
+	}
+	#1016.1.1 = {
+	#	holder = 0
+	#}
+	
+	1066.1.1 = {
+		liege = k_caspian_steppe
+		holder = 806
+		government = nomad_government
+	}
+	
+	#1178
+	1146.1.1 = {
+		holder = 228030 # Könchek
+	}
+	1183.1.1 = {
+		holder = 228030
+	}
+	1203.1.1 = {
+		holder = 125403
+	}
+	1223.1.1 = {
+		holder = 125404
+	}
+	1227.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 125503
+	}
+	1255.1.2 = {
+		holder = 125505
+	}
+	1256.1.2 = {
+		holder = 125506
+	}
+	1257.1.2 = {
+		holder = 125504
+	}
+	1266.1.2 = {
+		holder = 125508
+	}
+	1280.1.2 = {
+		holder = 125509
+	}
+	1287.1.2 = {
+		holder = 125511
+	}
+	1291.1.2 = {
+		holder = 125512
+	}
+	1312.1.2 = {
+		holder = 480000
+	}
+
+}
+
+# c_saraychiq FORMERLY IN c_saqsin (barony b_saraychiq became its own county; history copied from c_saqsin)
+c_saraychiq = {
+	691.1.1 = {
+		liege = e_caspian-pontic_steppe
+		holder = 74007
+		government = nomad_government
+	}
+	715.1.1 = {
+		holder = 74008
+	}
+	731.1.1 = {
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	763.1.1 = {
+		holder = 146203
+	}
+	796.1.1 = {
+		holder = 74018
+	}
+	802.1.1 = {
+		holder = 74019
+	}
+	818.1.1 = {
+		holder = 74020
+	}
+	829.1.1 = {
+		holder = 74021
+	}
+	831.1.1 = {
+		holder = 74022
+	}
+	847.1.1 = {
+		holder = 74023
+	}
+	852.1.1 = {
+		holder = 74024
+	}
+	860.1.1 = {
+		holder = 74025
+	}
+	888.1.1 = {
+		holder = 74026
+		government = nomad_government
+	}
+	899.1.1 = {
+		holder = 146187
+	}
+	916.1.1 = {
+		holder = 146188
+	}
+	920.1.1 = {
+		holder = 146189
+	}
+	928.1.1 = {
+		holder = 146190
+	}
+	945.1.1 = {
+		holder = 146191
+	}
+	969.1.1 = {
+		holder = 146193
+	}
+	993.1.1 = {
+		holder = 146194
+	}
+	#1016.1.1 = {
+	#	holder = 0
+	#}
+	
+	1066.1.1 = {
+		liege = k_caspian_steppe
+		holder = 806
+		government = nomad_government
+	}
+	
+	#1178
+	1146.1.1 = {
+		holder = 228030 # Könchek
+	}
+	1183.1.1 = {
+		holder = 228030
+	}
+	1203.1.1 = {
+		holder = 125403
+	}
+	1223.1.1 = {
+		holder = 125404
+	}
+	1227.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 125503
+	}
+	1255.1.2 = {
+		holder = 125505
+	}
+	1256.1.2 = {
+		holder = 125506
+	}
+	1257.1.2 = {
+		holder = 125504
+	}
+	1266.1.2 = {
+		holder = 125508
+	}
+	1280.1.2 = {
+		holder = 125509
+	}
+	1287.1.2 = {
+		holder = 125511
+	}
+	1291.1.2 = {
+		holder = 125512
+	}
+	1312.1.2 = {
+		holder = 480000
+	}
+
+}
+
+# c_ryn FORMERLY IN c_saqsin (barony b_ryn became its own county; history copied from c_saqsin)
+c_ryn = {
 	691.1.1 = {
 		liege = e_caspian-pontic_steppe
 		holder = 74007
@@ -498,7 +1124,262 @@ c_uzen = {
 
 }
 
+# c_verchina_uzen FORMERLY IN c_uzen (barony b_verchina_uzen became its own county; history copied from c_uzen)
+c_verchina_uzen = {
+	20.1.1 = {
+		government = nomad_government
+	}
+	716.1.1 = {
+		liege = d_itil
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	#767.1.1 = {
+	#	holder = 146186
+	#}
+	802.1.1 = {
+		holder = 74022
+	}
+	822.1.1 = {
+		liege = d_pecheneg
+	#	holder = 0
+	}
+	860.1.1 = {
+		holder = fictional_pechenegs_1	#fic ruler to add more chars and avoid domain overlimit
+	}
+	#
+	1060.1.1 = {
+		holder = 806
+	}
+	
+	1066.1.1 = {
+		liege = k_volga_bulgaria
+		government = clan_government
+		holder = 41420	#Adam Dulo
+	}
+	1178.1.1 = {
+		holder = 125403 # Girgen
+		government = nomad_government
+		liege = k_caspian_steppe
+	}
+	1183.1.1 = {
+		holder = 228030
+	}
+	1203.1.1 = {
+		holder = 125403
+	}
+	1220.1.1 = {
+		holder = 34958
+	}
+	1223.1.1 = {
+		holder = 125404
+	}
+	1227.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 125503
+	}
+	1255.1.2 = {
+		holder = 125505
+	}
+	1256.1.2 = {
+		holder = 125506
+	}
+	1257.1.2 = {
+		holder = 125504
+	}
+	1266.1.2 = {
+		holder = 125508
+	}
+	1280.1.2 = {
+		holder = 125509
+	}
+	1287.1.2 = {
+		holder = 125511
+	}
+	1291.1.2 = {
+		holder = 125512
+	}
+	1312.1.2 = {
+		holder = 480000
+	}
+
+}
+
+# c_chelykla FORMERLY IN c_uzen (barony b_chelykla became its own county; history copied from c_uzen)
+c_chelykla = {
+	20.1.1 = {
+		government = nomad_government
+	}
+	716.1.1 = {
+		liege = d_itil
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	#767.1.1 = {
+	#	holder = 146186
+	#}
+	802.1.1 = {
+		holder = 74022
+	}
+	822.1.1 = {
+		liege = d_pecheneg
+	#	holder = 0
+	}
+	860.1.1 = {
+		holder = fictional_pechenegs_1	#fic ruler to add more chars and avoid domain overlimit
+	}
+	#
+	1060.1.1 = {
+		holder = 806
+	}
+	
+	1066.1.1 = {
+		liege = k_volga_bulgaria
+		government = clan_government
+		holder = 41420	#Adam Dulo
+	}
+	1178.1.1 = {
+		holder = 125403 # Girgen
+		government = nomad_government
+		liege = k_caspian_steppe
+	}
+	1183.1.1 = {
+		holder = 228030
+	}
+	1203.1.1 = {
+		holder = 125403
+	}
+	1220.1.1 = {
+		holder = 34958
+	}
+	1223.1.1 = {
+		holder = 125404
+	}
+	1227.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 125503
+	}
+	1255.1.2 = {
+		holder = 125505
+	}
+	1256.1.2 = {
+		holder = 125506
+	}
+	1257.1.2 = {
+		holder = 125504
+	}
+	1266.1.2 = {
+		holder = 125508
+	}
+	1280.1.2 = {
+		holder = 125509
+	}
+	1287.1.2 = {
+		holder = 125511
+	}
+	1291.1.2 = {
+		holder = 125512
+	}
+	1312.1.2 = {
+		holder = 480000
+	}
+
+}
+
 c_ukek = {
+	20.1.1 = {
+		government = nomad_government
+	}
+	716.1.1 = {
+		liege = d_itil
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	#767.1.1 = {
+	#	holder = 146186
+	#}
+	802.1.1 = {
+		holder = 74022
+	}
+	822.1.1 = {
+		liege = d_pecheneg
+	#	holder = 0
+	}
+	860.1.1 = {
+		holder = fictional_pechenegs_1	#fic ruler to add more chars and avoid domain overlimit
+	}
+	#
+	1060.1.1 = {
+		holder = 806
+	}
+	
+	1066.1.1 = {
+		liege = k_volga_bulgaria
+		government = clan_government
+		holder = 41420	#Adam Dulo
+	}
+	1178.1.1 = {
+		holder = fictional_bolghars_7 # fictional herder Anzi
+		liege = k_caspian_steppe
+		government = herder_government
+	}
+	1183.1.1 = {
+		holder = 228030
+	}
+	1203.1.1 = {
+		holder = 125403
+	}
+	1220.1.1 = {
+		holder = 34958
+	}
+	1223.1.1 = {
+		holder = 125404
+	}
+	1227.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 125503
+	}
+	1255.1.2 = {
+		holder = 125505
+	}
+	1256.1.2 = {
+		holder = 125506
+	}
+	1257.1.2 = {
+		holder = 125504
+	}
+	1266.1.2 = {
+		holder = 125508
+	}
+	1280.1.2 = {
+		holder = 125509
+	}
+	1287.1.2 = {
+		holder = 125511
+	}
+	1291.1.2 = {
+		holder = 125512
+	}
+	1312.1.2 = {
+		holder = 480000
+	}
+
+}
+
+# c_engels FORMERLY IN c_ukek (barony b_engels became its own county; history copied from c_ukek)
+c_engels = {
 	20.1.1 = {
 		government = nomad_government
 	}
@@ -656,8 +1537,454 @@ c_pecheneg = {
 	}
 }
 
+# c_ilekskoi_gorodok FORMERLY IN c_pecheneg (barony b_ilekskoi_gorodok became its own county; history copied from c_pecheneg)
+c_ilekskoi_gorodok = {
+	20.1.1 = {
+		government = nomad_government
+	}
+	716.1.1 = {
+		liege = d_itil
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	#767.1.1 = {
+	#	holder = 146186
+	#}
+	802.1.1 = {
+		holder = 74022
+	}
+	822.1.1 = {
+		liege = d_pecheneg
+	#	holder = 0
+	}
+	860.1.1 = {
+	#	holder = 180240
+		holder = 180236
+	}
+	1060.1.1 = {
+		holder = 806
+	}
+	
+	1066.1.1 = {
+		liege = k_volga_bulgaria
+		holder = fictional_bolghars_12
+		government = clan_government
+	}
+	1178.1.1 = {
+		holder = 125403 # Girgen
+		liege = k_caspian_steppe
+		government = nomad_government
+	}
+	1183.1.1 = {
+		holder = 228030
+	}
+	1190.1.1 = {
+		holder = 34958
+	}
+	1227.1.1 = {
+		holder = 34959
+	liege = e_golden_horde
+	}
+	1255.1.1 = {
+		holder = 34960
+	}
+	1290.1.1 = {
+		holder = 34961
+	}
+	1320.1.1 = {
+		holder = 34962
+	}
+}
+
+# c_kamelik FORMERLY IN c_pecheneg (barony b_kamelik became its own county; history copied from c_pecheneg)
+c_kamelik = {
+	20.1.1 = {
+		government = nomad_government
+	}
+	716.1.1 = {
+		liege = d_itil
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	#767.1.1 = {
+	#	holder = 146186
+	#}
+	802.1.1 = {
+		holder = 74022
+	}
+	822.1.1 = {
+		liege = d_pecheneg
+	#	holder = 0
+	}
+	860.1.1 = {
+	#	holder = 180240
+		holder = 180236
+	}
+	1060.1.1 = {
+		holder = 806
+	}
+	
+	1066.1.1 = {
+		liege = k_volga_bulgaria
+		holder = fictional_bolghars_12
+		government = clan_government
+	}
+	1178.1.1 = {
+		holder = 125403 # Girgen
+		liege = k_caspian_steppe
+		government = nomad_government
+	}
+	1183.1.1 = {
+		holder = 228030
+	}
+	1190.1.1 = {
+		holder = 34958
+	}
+	1227.1.1 = {
+		holder = 34959
+	liege = e_golden_horde
+	}
+	1255.1.1 = {
+		holder = 34960
+	}
+	1290.1.1 = {
+		holder = 34961
+	}
+	1320.1.1 = {
+		holder = 34962
+	}
+}
+
 
 c_jambalar = {
+	20.1.1 = {
+		government = nomad_government
+	}
+	716.1.1 = {
+		liege = d_itil
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	#767.1.1 = {
+	#	holder = 146186
+	#}
+	802.1.1 = {
+		holder = 74022
+	}
+	822.1.1 = {
+		liege = d_pecheneg
+	#	holder = 0
+	}
+	860.1.1 = {
+	#	holder = 180240
+		holder = 180236
+	}
+	
+	#965 Incorporated in Volga Bulgaria
+	976.1.2 = {
+		holder = 125603
+	}
+	980.1.2 = {
+		holder = 41418
+	}
+	1004.1.2 = {
+		holder = 3500
+	}
+	1006.1.2 = {
+		holder = 125604
+	}
+	1025.1.2 = {
+		holder = 41419
+	}
+	1025.7.2 = {
+		holder = 3502
+	}
+	1028.1.2 = {
+		holder = 41419
+	}
+	1061.1.2 = {
+		holder = 3504
+	}
+	1066.1.2 = {
+		holder = 41420	#Adam Dulo
+	}
+	1118.1.2 = {
+		holder = 125605
+	}
+	1135.1.2 = {
+		holder = 125606
+	}
+	1164.1.2 = {
+		holder = 125607
+	}
+	1178.1.1 = {
+		holder = 125608 # Abdullah Chebir
+		liege = k_volga_bulgaria
+	}
+	1185.1.2 = {
+		holder = 125608
+	}
+	
+	#Mongol Empire
+	1236.1.1 = {
+		holder = 34935
+	}
+	1237.1.1 = {
+		holder = 34936
+	}
+	1239.1.1 = {
+		holder = 34937
+	}
+	1241.1.1 = {
+		holder = 34938
+	}
+	1261.1.1 = {
+		holder = 34939
+	}
+	1267.1.1 = {
+		holder = 34940
+	}
+	1270.1.1 = {
+		holder = 34941
+	}
+	1271.1.1 = {
+		holder = 34940
+	}
+	1276.1.1 = {
+		holder = 34942
+	}
+	1294.1.1 = {
+		holder = 34943
+	}
+	1310.1.1 = {
+		holder = 34944
+	}
+}
+
+# c_yalachi FORMERLY IN c_jambalar (barony b_yalachi became its own county; history copied from c_jambalar)
+c_yalachi = {
+	20.1.1 = {
+		government = nomad_government
+	}
+	716.1.1 = {
+		liege = d_itil
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	#767.1.1 = {
+	#	holder = 146186
+	#}
+	802.1.1 = {
+		holder = 74022
+	}
+	822.1.1 = {
+		liege = d_pecheneg
+	#	holder = 0
+	}
+	860.1.1 = {
+	#	holder = 180240
+		holder = 180236
+	}
+	
+	#965 Incorporated in Volga Bulgaria
+	976.1.2 = {
+		holder = 125603
+	}
+	980.1.2 = {
+		holder = 41418
+	}
+	1004.1.2 = {
+		holder = 3500
+	}
+	1006.1.2 = {
+		holder = 125604
+	}
+	1025.1.2 = {
+		holder = 41419
+	}
+	1025.7.2 = {
+		holder = 3502
+	}
+	1028.1.2 = {
+		holder = 41419
+	}
+	1061.1.2 = {
+		holder = 3504
+	}
+	1066.1.2 = {
+		holder = 41420	#Adam Dulo
+	}
+	1118.1.2 = {
+		holder = 125605
+	}
+	1135.1.2 = {
+		holder = 125606
+	}
+	1164.1.2 = {
+		holder = 125607
+	}
+	1178.1.1 = {
+		holder = 125608 # Abdullah Chebir
+		liege = k_volga_bulgaria
+	}
+	1185.1.2 = {
+		holder = 125608
+	}
+	
+	#Mongol Empire
+	1236.1.1 = {
+		holder = 34935
+	}
+	1237.1.1 = {
+		holder = 34936
+	}
+	1239.1.1 = {
+		holder = 34937
+	}
+	1241.1.1 = {
+		holder = 34938
+	}
+	1261.1.1 = {
+		holder = 34939
+	}
+	1267.1.1 = {
+		holder = 34940
+	}
+	1270.1.1 = {
+		holder = 34941
+	}
+	1271.1.1 = {
+		holder = 34940
+	}
+	1276.1.1 = {
+		holder = 34942
+	}
+	1294.1.1 = {
+		holder = 34943
+	}
+	1310.1.1 = {
+		holder = 34944
+	}
+}
+
+# c_maza FORMERLY IN c_jambalar (barony b_maza became its own county; history copied from c_jambalar)
+c_maza = {
+	20.1.1 = {
+		government = nomad_government
+	}
+	716.1.1 = {
+		liege = d_itil
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	#767.1.1 = {
+	#	holder = 146186
+	#}
+	802.1.1 = {
+		holder = 74022
+	}
+	822.1.1 = {
+		liege = d_pecheneg
+	#	holder = 0
+	}
+	860.1.1 = {
+	#	holder = 180240
+		holder = 180236
+	}
+	
+	#965 Incorporated in Volga Bulgaria
+	976.1.2 = {
+		holder = 125603
+	}
+	980.1.2 = {
+		holder = 41418
+	}
+	1004.1.2 = {
+		holder = 3500
+	}
+	1006.1.2 = {
+		holder = 125604
+	}
+	1025.1.2 = {
+		holder = 41419
+	}
+	1025.7.2 = {
+		holder = 3502
+	}
+	1028.1.2 = {
+		holder = 41419
+	}
+	1061.1.2 = {
+		holder = 3504
+	}
+	1066.1.2 = {
+		holder = 41420	#Adam Dulo
+	}
+	1118.1.2 = {
+		holder = 125605
+	}
+	1135.1.2 = {
+		holder = 125606
+	}
+	1164.1.2 = {
+		holder = 125607
+	}
+	1178.1.1 = {
+		holder = 125608 # Abdullah Chebir
+		liege = k_volga_bulgaria
+	}
+	1185.1.2 = {
+		holder = 125608
+	}
+	
+	#Mongol Empire
+	1236.1.1 = {
+		holder = 34935
+	}
+	1237.1.1 = {
+		holder = 34936
+	}
+	1239.1.1 = {
+		holder = 34937
+	}
+	1241.1.1 = {
+		holder = 34938
+	}
+	1261.1.1 = {
+		holder = 34939
+	}
+	1267.1.1 = {
+		holder = 34940
+	}
+	1270.1.1 = {
+		holder = 34941
+	}
+	1271.1.1 = {
+		holder = 34940
+	}
+	1276.1.1 = {
+		holder = 34942
+	}
+	1294.1.1 = {
+		holder = 34943
+	}
+	1310.1.1 = {
+		holder = 34944
+	}
+}
+
+# c_maloi_irghiz FORMERLY IN c_jambalar (barony b_maloi_irghiz became its own county; history copied from c_jambalar)
+c_maloi_irghiz = {
 	20.1.1 = {
 		government = nomad_government
 	}
@@ -846,7 +2173,171 @@ c_yaitsk = {
 
 }
 
+# c_tasqala FORMERLY IN c_yaitsk (barony b_tasqala became its own county; history copied from c_yaitsk)
+c_tasqala = {
+	20.1.1 = {
+		government = nomad_government
+	}
+	716.1.1 = {
+		liege = d_itil
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	#767.1.1 = {
+	#	holder = 146186
+	#}
+	802.1.1 = {
+		holder = 74022
+	}
+	822.1.1 = {
+		liege = d_pecheneg
+	#	holder = 0
+	}
+	860.1.1 = {
+		holder = fictional_pechenegs_2	#fic ruler to add more chars and avoid domain overlimit
+		government = herder_government
+	}
+	#
+	1060.1.1 = {
+		liege = k_caspian_steppe
+		#holder = 806
+		holder = 194447	#fic ruler to add more chars and avoid domain overlimit
+		government = herder_government
+	}
+	1146.1.1 = {
+		holder = 228030 # Könchek
+		government = nomad_government
+	}
+	1183.1.1 = {
+		holder = 228030
+	}
+	1203.1.1 = {
+		holder = 125403
+	}
+	1220.1.1 = {
+		holder = 34958
+	}
+	1223.1.1 = {
+		holder = 125404
+	}
+	1227.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 125503
+	}
+	1255.1.2 = {
+		holder = 125505
+	}
+	1256.1.2 = {
+		holder = 125506
+	}
+	1257.1.2 = {
+		holder = 125504
+	}
+	1266.1.2 = {
+		holder = 125508
+	}
+	1280.1.2 = {
+		holder = 125509
+	}
+	1287.1.2 = {
+		holder = 125511
+	}
+	1291.1.2 = {
+		holder = 125512
+	}
+	1312.1.2 = {
+		holder = 480000
+	}
+
+}
+
 c_qyzylyaitsk = {
+	20.1.1 = {
+		government = nomad_government
+	}
+	716.1.1 = {
+		liege = d_itil
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	#767.1.1 = {
+	#	holder = 146186
+	#}
+	802.1.1 = {
+		holder = 74022
+	}
+	822.1.1 = {
+		liege = d_pecheneg
+	#	holder = 0
+	}
+	860.1.1 = {
+		holder = fictional_pechenegs_10	#fictional herder
+		government = herder_government
+	}
+	#
+	1060.1.1 = {
+		liege = k_caspian_steppe
+		#holder = 806
+		holder = fictional_cumans_16	#fictional herder
+		government = herder_government
+	}
+	1146.1.1 = {
+		holder = 228030 # Könchek
+		government = nomad_government
+	}
+	1183.1.1 = {
+		holder = 228030
+	}
+	1203.1.1 = {
+		holder = 125403
+	}
+	1220.1.1 = {
+		holder = 34958
+	}
+	1223.1.1 = {
+		holder = 125404
+	}
+	1227.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 125503
+	}
+	1255.1.2 = {
+		holder = 125505
+	}
+	1256.1.2 = {
+		holder = 125506
+	}
+	1257.1.2 = {
+		holder = 125504
+	}
+	1266.1.2 = {
+		holder = 125508
+	}
+	1280.1.2 = {
+		holder = 125509
+	}
+	1287.1.2 = {
+		holder = 125511
+	}
+	1291.1.2 = {
+		holder = 125512
+	}
+	1312.1.2 = {
+		holder = 480000
+	}
+
+}
+
+# c_kalmikovsky FORMERLY IN c_qyzylyaitsk (barony b_kalmikovsky became its own county; history copied from c_qyzylyaitsk)
+c_kalmikovsky = {
 	20.1.1 = {
 		government = nomad_government
 	}
@@ -956,6 +2447,72 @@ c_mugodzhar_hills = {
 	}
 }
 
+# c_kum_sai FORMERLY IN c_mugodzhar_hills (barony b_kum_sai became its own county; history copied from c_mugodzhar_hills)
+c_kum_sai = {
+	#867
+	852.1.1 = {
+		holder = fictional_cumans_1	#fic to add more chars and avoid domain overlimit
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kipchaks_3	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+	
+	#1066
+	1149.1.1 = {
+		holder = fictional_kipchaks_15	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+		government = herder_government
+	}
+}
+
+# c_chir_kala FORMERLY IN c_mugodzhar_hills (barony b_chir_kala became its own county; history copied from c_mugodzhar_hills)
+c_chir_kala = {
+	#867
+	852.1.1 = {
+		holder = fictional_cumans_1	#fic to add more chars and avoid domain overlimit
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kipchaks_3	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+	
+	#1066
+	1149.1.1 = {
+		holder = fictional_kipchaks_15	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+		government = herder_government
+	}
+}
+
+# c_jity_kul FORMERLY IN c_mugodzhar_hills (barony b_jity_kul became its own county; history copied from c_mugodzhar_hills)
+c_jity_kul = {
+	#867
+	852.1.1 = {
+		holder = fictional_cumans_1	#fic to add more chars and avoid domain overlimit
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kipchaks_3	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+	
+	#1066
+	1149.1.1 = {
+		holder = fictional_kipchaks_15	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+		government = herder_government
+	}
+}
+
 
 c_jitikul = {
 	#867
@@ -978,7 +2535,52 @@ c_jitikul = {
 	}
 }
 
+# c_dantenkul FORMERLY IN c_jitikul (barony b_dantenkul became its own county; history copied from c_jitikul)
+c_dantenkul = {
+	#867
+	864.1.1 = {
+		holder = fictional_pechenegs_4
+		liege = 0
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kipchaks_5	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+	
+	#1178
+	1173.1.1 = {
+		holder = fictional_kipchaks_12	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+}
+
 c_kosh_kurbay = {
+	#867
+	864.1.1 = {
+		holder = fictional_pechenegs_4
+		liege = 0
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kipchaks_6	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+	
+	#1178
+	1162.1.1 = {
+		holder = fictional_kipchaks_14	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+		government = herder_government
+	}
+}
+
+# c_jarli_butak FORMERLY IN c_kosh_kurbay (barony b_jarli_butak became its own county; history copied from c_kosh_kurbay)
+c_jarli_butak = {
 	#867
 	864.1.1 = {
 		holder = fictional_pechenegs_4
@@ -1022,6 +2624,50 @@ c_kos_uba = {
 	}
 }
 
+# c_airyk FORMERLY IN c_kos_uba (barony b_airyk became its own county; history copied from c_kos_uba)
+c_airyk = {
+	#867
+	860.1.1 = {
+		holder = fictional_cumans_2	#fic to add more chars and avoid domain overlimit
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kipchaks_3	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+	
+	#1066
+	1149.1.1 = {
+		holder = fictional_kipchaks_21	##fictional herder Sevenc
+		liege = k_caspian_steppe
+		government = herder_government
+	}
+}
+
+# c_kos_biryuk FORMERLY IN c_kos_uba (barony b_kos_biryuk became its own county; history copied from c_kos_uba)
+c_kos_biryuk = {
+	#867
+	860.1.1 = {
+		holder = fictional_cumans_2	#fic to add more chars and avoid domain overlimit
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kipchaks_3	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+	
+	#1066
+	1149.1.1 = {
+		holder = fictional_kipchaks_21	##fictional herder Sevenc
+		liege = k_caspian_steppe
+		government = herder_government
+	}
+}
+
 
 c_aqtobe = {
 	#867
@@ -1044,8 +2690,101 @@ c_aqtobe = {
 	}
 }
 
+# c_orskaya FORMERLY IN c_aqtobe (barony b_orskaya became its own county; history copied from c_aqtobe)
+c_orskaya = {
+	#867
+	856.5.6 = {
+		holder = 302717	#fictional Yavdi Aqton
+		liege = 0
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kipchaks_4	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+	
+	#1178
+	1173.1.1 = {
+		holder = fictional_kipchaks_12	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+}
+
+# c_chalap_kerman FORMERLY IN c_aqtobe (barony b_chalap_kerman became its own county; history copied from c_aqtobe)
+c_chalap_kerman = {
+	#867
+	856.5.6 = {
+		holder = 302717	#fictional Yavdi Aqton
+		liege = 0
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kipchaks_4	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+	
+	#1178
+	1173.1.1 = {
+		holder = fictional_kipchaks_12	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+}
+
+# c_chubar_KAZ FORMERLY IN c_aqtobe (barony b_chubar_KAZ became its own county; history copied from c_aqtobe)
+c_chubar_KAZ = {
+	#867
+	856.5.6 = {
+		holder = 302717	#fictional Yavdi Aqton
+		liege = 0
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kipchaks_4	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+	
+	#1178
+	1173.1.1 = {
+		holder = fictional_kipchaks_12	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+}
+
 
 c_orenburg = {
+	#867
+	856.5.6 = {
+		holder = 302717	#fictional Yavdi Aqton
+		liege = 0
+		government = nomad_government
+	}
+	
+	1000.1.2 = {
+		liege = 0
+	}
+	
+	#1066
+	1064.1.1 = {
+		holder = fictional_pechenegs_5	#fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+	
+	#1178
+	1178.3.11 = {
+		holder = fictional_cumans_10	#fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+		government = herder_government
+	}
+}
+
+# c_iletsk FORMERLY IN c_orenburg (barony b_iletsk became its own county; history copied from c_orenburg)
+c_iletsk = {
 	#867
 	856.5.6 = {
 		holder = 302717	#fictional Yavdi Aqton
@@ -1097,6 +2836,33 @@ c_ilek = {
 	}
 }
 
+# c_barbastau FORMERLY IN c_ilek (barony b_barbastau became its own county; history copied from c_ilek)
+c_barbastau = {
+	#867
+	856.5.6 = {
+		holder = 302717	#fictional Yavdi Aqton
+		liege = 0
+		government = nomad_government
+	}
+	
+	1000.1.2 = {
+		liege = 0
+	}
+	
+	#1066
+	1064.1.1 = {
+		holder = fictional_pechenegs_5	#fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+	
+	#1178
+	1178.3.11 = {
+		holder = fictional_cumans_13	#fictional herder Mutlu
+		liege = k_caspian_steppe
+		government = herder_government
+	}
+}
+
 
 c_atamansku = {
 	#867
@@ -1121,7 +2887,55 @@ c_atamansku = {
 	}
 }
 
+# c_suvunduk FORMERLY IN c_atamansku (barony b_suvunduk became its own county; history copied from c_atamansku)
+c_suvunduk = {
+	#867
+	850.1.1 = {
+		holder = fictional_pechenegs_3
+		liege = 0
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kipchaks_7	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+		government = herder_government
+	}
+	
+	#1178
+	1148.1.1 = {
+		holder = fictional_kipchaks_13	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+		government = herder_government
+	}
+}
+
 c_kbumak = {
+	#867
+	850.1.1 = {
+		holder = fictional_pechenegs_3
+		liege = 0
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kipchaks_27	##fictional herder
+		liege = k_caspian_steppe
+		government = herder_government
+	}
+	
+	#1178
+	1173.1.1 = {
+		holder = fictional_kipchaks_12	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+		government = nomad_government
+	}
+}
+
+# c_zhitikara FORMERLY IN c_kbumak (barony b_zhitikara became its own county; history copied from c_kbumak)
+c_zhitikara = {
 	#867
 	850.1.1 = {
 		holder = fictional_pechenegs_3
@@ -1252,8 +3066,235 @@ c_atyrau = {
 	}
 }
 
+# c_taisugan FORMERLY IN c_atyrau (barony b_taisugan became its own county; history copied from c_atyrau)
+c_taisugan = {
+	691.1.1 = {
+		liege = e_caspian-pontic_steppe
+		holder = 74007
+		government = nomad_government
+	}
+	715.1.1 = {
+		holder = 74008
+	}
+	731.1.1 = {
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	763.1.1 = {
+		holder = 146203
+	}
+	796.1.1 = {
+		holder = 74018
+	}
+	802.1.1 = {
+		holder = 74019
+	}
+	818.1.1 = {
+		holder = 74020
+	}
+	829.1.1 = {
+		holder = 74021
+	}
+	831.1.1 = {
+		holder = 74022
+	}
+	847.1.1 = {
+		holder = 74023
+	}
+	852.1.1 = {
+		holder = 74024
+	}
+	860.1.1 = {
+		holder = fictional_khazars_11
+		#fictional herder
+		government = herder_government
+	}
+	#864.1.1 = {
+	#	holder = 74025
+	#}
+	888.1.1 = {
+		holder = 74026
+		government = nomad_government
+	}
+	899.1.1 = {
+		holder = 146187
+	}
+	916.1.1 = {
+		holder = 146188
+	}
+	920.1.1 = {
+		holder = 146189
+	}
+	928.1.1 = {
+		holder = 146190
+	}
+	945.1.1 = {
+		holder = 146191
+	}
+	969.1.1 = {
+		holder = 146193
+	}
+	993.1.1 = {
+		holder = 146194
+	}
+	
+	#1066
+	1046.4.19 = {
+		holder = 302781	#fictional C_ilbu Batpaktan
+		government = nomad_government
+		liege = k_caspian_steppe
+	}
+	1073.7.1 = {
+		holder = 302783	#fictional Saru Batpaktan
+	}
+	1108.8.23 = {
+		holder = 302786	#fictional Kubasar Batpaktan
+	}
+	1129.12.26 = {
+		holder = 302787	#fictional Kubasar Batpaktan
+	}
+	1144.10.6 = {
+		holder = 302788	#fictional Bachman Batpaktan
+		government = nomad_government
+	}
+	1200.11.15 = {
+		holder = 302789	#fictional C_ilbu Batpaktan
+	}
+}
+
+# c_hyan FORMERLY IN c_atyrau (barony b_hyan became its own county; history copied from c_atyrau)
+c_hyan = {
+	691.1.1 = {
+		liege = e_caspian-pontic_steppe
+		holder = 74007
+		government = nomad_government
+	}
+	715.1.1 = {
+		holder = 74008
+	}
+	731.1.1 = {
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	763.1.1 = {
+		holder = 146203
+	}
+	796.1.1 = {
+		holder = 74018
+	}
+	802.1.1 = {
+		holder = 74019
+	}
+	818.1.1 = {
+		holder = 74020
+	}
+	829.1.1 = {
+		holder = 74021
+	}
+	831.1.1 = {
+		holder = 74022
+	}
+	847.1.1 = {
+		holder = 74023
+	}
+	852.1.1 = {
+		holder = 74024
+	}
+	860.1.1 = {
+		holder = fictional_khazars_11
+		#fictional herder
+		government = herder_government
+	}
+	#864.1.1 = {
+	#	holder = 74025
+	#}
+	888.1.1 = {
+		holder = 74026
+		government = nomad_government
+	}
+	899.1.1 = {
+		holder = 146187
+	}
+	916.1.1 = {
+		holder = 146188
+	}
+	920.1.1 = {
+		holder = 146189
+	}
+	928.1.1 = {
+		holder = 146190
+	}
+	945.1.1 = {
+		holder = 146191
+	}
+	969.1.1 = {
+		holder = 146193
+	}
+	993.1.1 = {
+		holder = 146194
+	}
+	
+	#1066
+	1046.4.19 = {
+		holder = 302781	#fictional C_ilbu Batpaktan
+		government = nomad_government
+		liege = k_caspian_steppe
+	}
+	1073.7.1 = {
+		holder = 302783	#fictional Saru Batpaktan
+	}
+	1108.8.23 = {
+		holder = 302786	#fictional Kubasar Batpaktan
+	}
+	1129.12.26 = {
+		holder = 302787	#fictional Kubasar Batpaktan
+	}
+	1144.10.6 = {
+		holder = 302788	#fictional Bachman Batpaktan
+		government = nomad_government
+	}
+	1200.11.15 = {
+		holder = 302789	#fictional C_ilbu Batpaktan
+	}
+}
+
 
 c_sagiz = {
+	#867
+	864.1.1 = {
+		holder = fictional_turkish_35
+		government = herder_government
+	}
+	
+	#1066
+	1057.6.14 = {
+		holder = 302745	#fictional Uzur Karasorkaliq
+		liege = k_caspian_steppe
+		government = nomad_government
+	}
+	1084.4.24 = {
+		holder = 302747	#fictional Uzluk Karasorkaliq
+	}
+	1102.8.13 = {
+		holder = 302750	#fictional Kotyan Karasorkaliq
+	}
+	1138.5.23 = {
+		holder = 302752	#fictional Sugr Karasorkaliq
+	}
+	1166.8.30 = {
+		holder = 302753 #fictional TO_rtogul Karasorkaliq
+	}
+	1195.8.7 = {
+		holder = 302754	#fictional Kotyan Karasorkaliq
+	}
+}
+
+# c_jarkul FORMERLY IN c_sagiz (barony b_jarkul became its own county; history copied from c_sagiz)
+c_jarkul = {
 	#867
 	864.1.1 = {
 		holder = fictional_turkish_35
@@ -1318,6 +3359,42 @@ c_kainar = {
 	}
 }
 
+# c_zarapan FORMERLY IN c_kainar (barony b_zarapan became its own county; history copied from c_kainar)
+c_zarapan = {
+	#867
+	864.1.1 = {
+		holder = fictional_turkish_1
+		government = nomad_government
+	}
+	
+	#1066
+	1046.4.19 = {
+		holder = 302781	#fictional C_ilbu Batpaktan
+		liege = k_caspian_steppe
+	}
+	1073.7.1 = {
+		holder = 302783	#fictional Saru Batpaktan
+	}
+	1108.8.23 = {
+		holder = 302786	#fictional Kubasar Batpaktan
+	}
+	1129.12.26 = {
+		holder = 302787	#fictional Kubasar Batpaktan
+	}
+	1144.10.6 = {
+		holder = 302788	#fictional Bachman Batpaktan
+	}
+	1177.1.1 = {
+		holder = fictional_kipchaks_19 #fictional herder
+		government = herder_government
+		liege = k_caspian_steppe
+	}
+	1200.11.15 = {
+		holder = 302789	#fictional C_ilbu Batpaktan
+		# government = nomad_government
+	}
+}
+
 
 c_manatau = {
 	#867
@@ -1348,7 +3425,69 @@ c_manatau = {
 	}
 }
 
+# c_kyz_imchik FORMERLY IN c_manatau (barony b_kyz_imchik became its own county; history copied from c_manatau)
+c_kyz_imchik = {
+	#867
+	864.1.1 = {
+		holder = fictional_turkish_3
+		government = nomad_government
+	}
+	
+	#1066
+	1060.2.19 = {
+		holder = 302755	#fictional Kuntuvdi Kunsoqi
+		liege = k_caspian_steppe
+	}
+	1086.8.22 = {
+		holder = 302757	#fictional SirC_an Kunsoqi
+	}
+	1098.10.4 = {
+		holder = 302758	#fictional EldeC_yuk Kunsoqi
+	}
+	1131.4.11 = {
+		holder = 302759	#fictional Girgen Kunsoqi
+	}
+	1151.4.1 = {
+		holder = 302760	#fictional Sotan Kunsoqi
+	}
+	1162.6.22 = {
+		holder = 302761	#fictional Etrek Kunsoqi
+	}
+}
+
 c_jaksybai = {
+	#867
+	864.1.1 = {
+		holder = fictional_turkish_3
+		government = nomad_government
+	}
+	
+	#1066
+	1060.2.19 = {
+		holder = fictional_kipchaks_28	#fictional herder
+		liege = k_caspian_steppe
+		government = herder_government
+	}
+	1086.8.22 = {
+		holder = 302757	#fictional SirC_an Kunsoqi
+		government = nomad_government
+	}
+	1098.10.4 = {
+		holder = 302758	#fictional EldeC_yuk Kunsoqi
+	}
+	1131.4.11 = {
+		holder = 302759	#fictional Girgen Kunsoqi
+	}
+	1151.4.1 = {
+		holder = 302760	#fictional Sotan Kunsoqi
+	}
+	1162.6.22 = {
+		holder = 302761	#fictional Etrek Kunsoqi
+	}
+}
+
+# c_isanbai FORMERLY IN c_jaksybai (barony b_isanbai became its own county; history copied from c_jaksybai)
+c_isanbai = {
 	#867
 	864.1.1 = {
 		holder = fictional_turkish_3
@@ -1409,8 +3548,132 @@ c_baisary = {
 	}
 }
 
+# c_sorkul FORMERLY IN c_baisary (barony b_sorkul became its own county; history copied from c_baisary)
+c_sorkul = {
+	#867
+	864.1.1 = {
+		holder = fictional_turkish_2
+		government = nomad_government
+	}
+	
+	#1066
+	1057.6.14 = {
+		holder = 302745	#fictional Uzur Karasorkaliq
+		liege = k_caspian_steppe
+	}
+	1084.4.24 = {
+		holder = 302747	#fictional Uzluk Karasorkaliq
+	}
+	1102.8.13 = {
+		holder = 302750	#fictional Kotyan Karasorkaliq
+	}
+	1138.5.23 = {
+		holder = 302752	#fictional Sugr Karasorkaliq
+	}
+	1166.8.30 = {
+		holder = 302753 #fictional TO_rtogul Karasorkaliq
+	}
+	1195.8.7 = {
+		holder = 302754	#fictional Kotyan Karasorkaliq
+	}
+}
+
+# c_tulugai_sor FORMERLY IN c_baisary (barony b_tulugai_sor became its own county; history copied from c_baisary)
+c_tulugai_sor = {
+	#867
+	864.1.1 = {
+		holder = fictional_turkish_2
+		government = nomad_government
+	}
+	
+	#1066
+	1057.6.14 = {
+		holder = 302745	#fictional Uzur Karasorkaliq
+		liege = k_caspian_steppe
+	}
+	1084.4.24 = {
+		holder = 302747	#fictional Uzluk Karasorkaliq
+	}
+	1102.8.13 = {
+		holder = 302750	#fictional Kotyan Karasorkaliq
+	}
+	1138.5.23 = {
+		holder = 302752	#fictional Sugr Karasorkaliq
+	}
+	1166.8.30 = {
+		holder = 302753 #fictional TO_rtogul Karasorkaliq
+	}
+	1195.8.7 = {
+		holder = 302754	#fictional Kotyan Karasorkaliq
+	}
+}
+
 
 c_basagha = {
+	#867
+	864.1.1 = {
+		holder = fictional_turkish_2
+		government = nomad_government
+	}
+	
+	#1066
+	1057.6.14 = {
+		holder = 302745	#fictional Uzur Karasorkaliq
+		liege = k_caspian_steppe
+	}
+	1084.4.24 = {
+		holder = 302747	#fictional Uzluk Karasorkaliq
+	}
+	1102.8.13 = {
+		holder = 302750	#fictional Kotyan Karasorkaliq
+	}
+	1138.5.23 = {
+		holder = 302752	#fictional Sugr Karasorkaliq
+	}
+	1166.8.30 = {
+		holder = fictional_kipchaks_20 #fictional herder
+		government = herder_government
+	}
+	1195.8.7 = {
+		holder = 302754	#fictional Kotyan Karasorkaliq
+		# government = nomad_government
+	}
+}
+
+# c_temir FORMERLY IN c_basagha (barony b_temir became its own county; history copied from c_basagha)
+c_temir = {
+	#867
+	864.1.1 = {
+		holder = fictional_turkish_2
+		government = nomad_government
+	}
+	
+	#1066
+	1057.6.14 = {
+		holder = 302745	#fictional Uzur Karasorkaliq
+		liege = k_caspian_steppe
+	}
+	1084.4.24 = {
+		holder = 302747	#fictional Uzluk Karasorkaliq
+	}
+	1102.8.13 = {
+		holder = 302750	#fictional Kotyan Karasorkaliq
+	}
+	1138.5.23 = {
+		holder = 302752	#fictional Sugr Karasorkaliq
+	}
+	1166.8.30 = {
+		holder = fictional_kipchaks_20 #fictional herder
+		government = herder_government
+	}
+	1195.8.7 = {
+		holder = 302754	#fictional Kotyan Karasorkaliq
+		# government = nomad_government
+	}
+}
+
+# c_ak_su FORMERLY IN c_basagha (barony b_ak_su became its own county; history copied from c_basagha)
+c_ak_su = {
 	#867
 	864.1.1 = {
 		holder = fictional_turkish_2

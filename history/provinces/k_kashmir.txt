@@ -227,6 +227,8 @@
 ###c_kasmira
 ####b_amaresvara
 3445 = { #AMARESVARA
+	# culture/faith/rite copied from the capital of c_kasmira (barony became its own county)
+	culture = kashmiri
 	rite = vajrayana
 
 	# Misc
@@ -294,6 +296,9 @@
 }
 ####b_parihasapura
 3446 = { #PARIHASAPURA
+	# culture/faith/rite copied from the capital of c_kasmira (barony became its own county)
+	culture = kashmiri
+	rite = vajrayana
 
 	# Misc
 
@@ -355,11 +360,13 @@
 ###c_allai
 ####b_waihind
 7947 = { #WAIHIND
+	# culture/faith/rite copied from the capital of c_allai (barony became its own county)
+	culture = kashmiri
 	rite = bon
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -447,19 +454,25 @@
 }
 ####b_kaghan
 7949 = { #KAGHAN
+	# culture/faith/rite copied from the capital of c_allai (barony became its own county)
+	culture = kashmiri
+	rite = bon
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_chilas
 7950 = { #CHILAS
+	# culture/faith/rite copied from the capital of c_allai (barony became its own county)
+	culture = kashmiri
+	rite = bon
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -467,20 +480,25 @@
 ###c_golaghmuli
 ####b_kalam_TARIM
 7951 = { #KALAM_TARIM
+	# culture/faith/rite copied from the capital of c_golaghmuli (barony became its own county)
+	culture = kashmiri
 	rite = bon
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_shandur
 7952 = { #SHANDUR
+	# culture/faith/rite copied from the capital of c_golaghmuli (barony became its own county)
+	culture = kashmiri
+	rite = bon
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -629,30 +647,38 @@
 }
 ####b_naltar
 7955 = { #NALTAR
+	# culture/faith/rite copied from the capital of c_yasin (barony became its own county)
+	culture = kashmiri
+	rite = bon
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_gilgit
 ####b_baltit
 7956 = { #BALTIT
+	# culture/faith/rite copied from the capital of c_gilgit (barony became its own county)
+	culture = kashmiri
 	rite = bon
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_tashkurgan
 7957 = { #TASHKURGAN
+	# culture/faith/rite copied from the capital of c_gilgit (barony became its own county)
+	culture = kashmiri
+	rite = bon
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -745,6 +771,9 @@
 }
 ####b_minimarg
 9025 = { #MINIMARG
+	# culture/faith/rite copied from the capital of c_astore (barony became its own county)
+	culture = kashmiri
+	rite = vajrayana
 
 	# Misc
 
@@ -752,6 +781,12 @@
 
 	# History
 
+	750.1.1 = {
+		rite = old_bon
+	}
+	800.1.1 = {
+		rite = lamaism
+	}
 	867.1.1 = {
 		districts = {
 			district = {

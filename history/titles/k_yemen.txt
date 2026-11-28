@@ -208,6 +208,106 @@ c_sanaa = {
 	}
 }
 
+# c_huth FORMERLY IN c_sanaa (barony b_huth became its own county; history copied from c_sanaa)
+c_huth = {
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	# c_sanaa
+	
+	630.1.1 = {
+		liege = "d_sanaa"
+	}
+	
+	768.1.1 = {
+		holder = 188748 # Yazid, brother-in-law of al-Mansur Abbasid (actually ruled in the 770s)
+	}
+	
+	847.1.1 = {
+		holder = 188735 # Yu'fir Yufirid
+	}
+	872.1.1 = {
+		holder = yemeni0002 # Muhammad Yufirid
+	}
+	876.1.1 = {
+		holder = yemeni0004 # Ibrahim Yufirid
+	}
+	
+	882.1.1 = {
+		holder = 159399 # Rassids
+	}
+	911.1.1 = {
+		holder = 159400
+	}
+	922.1.1 = {
+		holder = 159401
+	}
+	968.1.1 = {
+		holder = 159405
+	}
+	998.1.1 = {
+		holder = 159409
+	}
+	1010.1.1 = {
+		holder = 159410
+	}
+	1063.1.1 = {
+		holder = 45035 # Ali Sulayhid
+	}
+	1067.1.1 = {
+		holder = 45036 # Ahmad Sulayhid
+	}
+	1099.1.1 = {
+		holder = 45051
+	}
+	1109.1.1 = {
+		holder = 45052
+	}
+	1111.1.1 = {
+		holder = 45053
+	}
+	1116.1.1 = {
+		holder = 45054
+	}
+	1117.1.1 = {
+		holder = 45055
+	}
+	1137.1.1 = {
+		holder = 45058
+	}
+	1138.1.1 = {
+		holder = 45059
+	}
+	1161.1.1 = {
+		holder = hamdanid_1 # Ali ibn Hatim
+	}
+	1197.1.1 = {
+		holder = 144092
+	}
+	1202.1.1 = {
+		holder = 144093
+	}
+	1203.1.1 = {
+		holder = 32929
+	}
+	1229.1.1 = {
+		holder = 144094
+	}
+	1250.1.1 = {
+		holder = 144095
+	}
+	1295.1.1 = {
+		holder = 144096
+	}
+	1296.1.1 = {
+		holder = 144097
+	}
+	1322.1.1 = {
+		holder = 144098
+	}
+}
+
 
 c_tihamat-al-yamani = {
 		
@@ -392,8 +492,417 @@ c_najran = {
 	}
 }
 
+# c_sada FORMERLY IN c_najran (barony b_sada became its own county; history copied from c_najran)
+c_sada = {
+	# c_sanaa
+	
+	630.1.1 = {
+		liege = "d_sanaa"
+		government = tribal_government
+	}
+	
+	768.1.1 = {
+		holder = 188748 # Yazid, brother-in-law of al-Mansur Abbasid (actually ruled in the 770s)
+	}
+	
+	#Harb
+	847.1.1 = {
+		holder = bedouin0085
+	}
+	866.1.1 = {
+		holder = bedouin0086
+	}
+	899.1.1 = {
+		holder = bedouin0088
+	}
+	932.1.1 = {
+		holder = bedouin0089
+	}
+
+	#960's the Harb migrate northwards
+
+	1066.1.1 = {
+		holder = 45049
+	}
+	1068.1.1 = {
+		holder = 45050
+	}
+	1099.1.1 = {
+		holder = 45051
+	}
+	1109.1.1 = {
+		holder = 45052
+	}
+	1111.1.1 = {
+		holder = 45053
+	}
+	1116.1.1 = {
+		holder = 45054
+	}
+	1117.1.1 = {
+		holder = 45055
+	}
+	1137.1.1 = {
+		holder = 45058
+	}
+	1138.1.1 = {
+		holder = 45059
+	}
+	1161.1.1 = {
+		holder = hamdanid_1 # Ali ibn Hatim
+	}
+	1197.1.1 = {
+		holder = 144092
+	}
+	1202.1.1 = {
+		holder = 144093
+	}
+	1203.1.1 = {
+		holder = 32929
+	}
+	1229.1.1 = {
+		holder = 144094
+	}
+	1250.1.1 = {
+		holder = 144095
+	}
+	1295.1.1 = {
+		holder = 144096
+	}
+	1296.1.1 = {
+		holder = 144097
+	}
+	1322.1.1 = {
+		holder = 144098
+	}
+}
+
 
 c_zabid = {
+	630.1.1 = {
+		liege = "d_sanaa"
+	}
+	
+	768.1.1 = {
+		holder = 188742
+	}
+	
+	818.1.1 = {
+		liege = 0
+		holder = 188736 # Muhammad Ziyadid
+	}
+	859.1.1 = {
+		holder = 188737 # Ibrahim
+	}
+
+	876.1.1 = {
+		holder = yemeni0004 # Ibrahim Yufirid
+	}
+	905.1.1 = {
+		holder = yemeni0006 # Asad Yufirid
+	}
+	955.1.1 = {
+		holder = yemeni0007 # Muhammad Yufirid
+	}
+	956.1.1 = {
+		holder = yemeni0010 # Qahtan Yufirid
+	}
+
+	#Ziyadid
+	997.1.1 = {
+		holder = 188740 # Abdallah
+	}
+	1012.1.1 = {
+		holder = 188741 # Ibrahim
+	}
+	1018.1.1 = {
+		liege = d_sanaa
+	}
+	1022.1.1 = {
+		liege = 0
+		holder = najahid_1 # Najah
+	}
+	1062.1.1 = {
+		holder = najahid_2 # Sa_id
+	}
+	1070.1.1 = {
+		liege = d_taizz
+		holder = 45036 # Ahmad Sulayhid
+	}
+	1084.1.1 = {
+		holder = 45050
+	}
+	1099.1.1 = {
+		holder = 45051
+	}
+	1109.1.1 = {
+		holder = 45052
+	}
+	1111.1.1 = {
+		holder = 45053
+	}
+	1116.1.1 = {
+		holder = 45054
+	}
+	1117.1.1 = {
+		holder = 45055
+	}
+	1137.1.1 = {
+		holder = 45058
+	}
+	1138.1.1 = {
+		holder = 45059
+	}
+	1171.1.1 = {
+		holder = 32915
+	}
+	1174.1.1 = {
+		holder = 32916
+	}
+	1197.1.1 = {
+		holder = 144092
+	}
+	1202.1.1 = {
+		holder = 144093
+	}
+	1203.1.1 = {
+		holder = 32929
+	}
+	1229.1.1 = {
+		holder = 144094
+	}
+	1250.1.1 = {
+		holder = 144095
+	}
+	1295.1.1 = {
+		holder = 144096
+	}
+	1296.1.1 = {
+		holder = 144097
+	}
+	1322.1.1 = {
+		holder = 144098
+	}	
+}
+
+# c_fashal FORMERLY IN c_zabid (barony b_fashal became its own county; history copied from c_zabid)
+c_fashal = {
+	630.1.1 = {
+		liege = "d_sanaa"
+	}
+	
+	768.1.1 = {
+		holder = 188742
+	}
+	
+	818.1.1 = {
+		liege = 0
+		holder = 188736 # Muhammad Ziyadid
+	}
+	859.1.1 = {
+		holder = 188737 # Ibrahim
+	}
+
+	876.1.1 = {
+		holder = yemeni0004 # Ibrahim Yufirid
+	}
+	905.1.1 = {
+		holder = yemeni0006 # Asad Yufirid
+	}
+	955.1.1 = {
+		holder = yemeni0007 # Muhammad Yufirid
+	}
+	956.1.1 = {
+		holder = yemeni0010 # Qahtan Yufirid
+	}
+
+	#Ziyadid
+	997.1.1 = {
+		holder = 188740 # Abdallah
+	}
+	1012.1.1 = {
+		holder = 188741 # Ibrahim
+	}
+	1018.1.1 = {
+		liege = d_sanaa
+	}
+	1022.1.1 = {
+		liege = 0
+		holder = najahid_1 # Najah
+	}
+	1062.1.1 = {
+		holder = najahid_2 # Sa_id
+	}
+	1070.1.1 = {
+		liege = d_taizz
+		holder = 45036 # Ahmad Sulayhid
+	}
+	1084.1.1 = {
+		holder = 45050
+	}
+	1099.1.1 = {
+		holder = 45051
+	}
+	1109.1.1 = {
+		holder = 45052
+	}
+	1111.1.1 = {
+		holder = 45053
+	}
+	1116.1.1 = {
+		holder = 45054
+	}
+	1117.1.1 = {
+		holder = 45055
+	}
+	1137.1.1 = {
+		holder = 45058
+	}
+	1138.1.1 = {
+		holder = 45059
+	}
+	1171.1.1 = {
+		holder = 32915
+	}
+	1174.1.1 = {
+		holder = 32916
+	}
+	1197.1.1 = {
+		holder = 144092
+	}
+	1202.1.1 = {
+		holder = 144093
+	}
+	1203.1.1 = {
+		holder = 32929
+	}
+	1229.1.1 = {
+		holder = 144094
+	}
+	1250.1.1 = {
+		holder = 144095
+	}
+	1295.1.1 = {
+		holder = 144096
+	}
+	1296.1.1 = {
+		holder = 144097
+	}
+	1322.1.1 = {
+		holder = 144098
+	}	
+}
+
+# c_ghalafiqa FORMERLY IN c_zabid (barony b_ghalafiqa became its own county; history copied from c_zabid)
+c_ghalafiqa = {
+	630.1.1 = {
+		liege = "d_sanaa"
+	}
+	
+	768.1.1 = {
+		holder = 188742
+	}
+	
+	818.1.1 = {
+		liege = 0
+		holder = 188736 # Muhammad Ziyadid
+	}
+	859.1.1 = {
+		holder = 188737 # Ibrahim
+	}
+
+	876.1.1 = {
+		holder = yemeni0004 # Ibrahim Yufirid
+	}
+	905.1.1 = {
+		holder = yemeni0006 # Asad Yufirid
+	}
+	955.1.1 = {
+		holder = yemeni0007 # Muhammad Yufirid
+	}
+	956.1.1 = {
+		holder = yemeni0010 # Qahtan Yufirid
+	}
+
+	#Ziyadid
+	997.1.1 = {
+		holder = 188740 # Abdallah
+	}
+	1012.1.1 = {
+		holder = 188741 # Ibrahim
+	}
+	1018.1.1 = {
+		liege = d_sanaa
+	}
+	1022.1.1 = {
+		liege = 0
+		holder = najahid_1 # Najah
+	}
+	1062.1.1 = {
+		holder = najahid_2 # Sa_id
+	}
+	1070.1.1 = {
+		liege = d_taizz
+		holder = 45036 # Ahmad Sulayhid
+	}
+	1084.1.1 = {
+		holder = 45050
+	}
+	1099.1.1 = {
+		holder = 45051
+	}
+	1109.1.1 = {
+		holder = 45052
+	}
+	1111.1.1 = {
+		holder = 45053
+	}
+	1116.1.1 = {
+		holder = 45054
+	}
+	1117.1.1 = {
+		holder = 45055
+	}
+	1137.1.1 = {
+		holder = 45058
+	}
+	1138.1.1 = {
+		holder = 45059
+	}
+	1171.1.1 = {
+		holder = 32915
+	}
+	1174.1.1 = {
+		holder = 32916
+	}
+	1197.1.1 = {
+		holder = 144092
+	}
+	1202.1.1 = {
+		holder = 144093
+	}
+	1203.1.1 = {
+		holder = 32929
+	}
+	1229.1.1 = {
+		holder = 144094
+	}
+	1250.1.1 = {
+		holder = 144095
+	}
+	1295.1.1 = {
+		holder = 144096
+	}
+	1296.1.1 = {
+		holder = 144097
+	}
+	1322.1.1 = {
+		holder = 144098
+	}	
+}
+
+# c_mawza FORMERLY IN c_zabid (barony b_mawza became its own county; history copied from c_zabid)
+c_mawza = {
 	630.1.1 = {
 		liege = "d_sanaa"
 	}
@@ -836,8 +1345,418 @@ c_taizz = {
 	}	
 }
 
+# c_zafar FORMERLY IN c_taizz (barony b_zafar became its own county; history copied from c_taizz)
+c_zafar = {
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	768.1.1 = {
+		liege = "d_sanaa"
+		holder = 188742
+	}
+
+	847.1.1 = {
+		holder = 188735 # Yu'fir Yufirid
+	}
+	872.1.1 = {
+		holder = yemeni0002 # Muhammad Yufirid
+	}
+	876.1.1 = {
+		holder = yemeni0004 # Ibrahim Yufirid
+	}
+	905.1.1 = {
+		holder = yemeni0006 # Asad Yufirid
+	}
+	955.1.1 = {
+		holder = yemeni0007 # Muhammad Yufirid
+	}
+	956.1.1 = {
+		holder = yemeni0010 # Qahtan Yufirid
+	}
+
+	#Ziyadid
+	997.1.1 = {
+		holder = 188740 # Abdallah
+	}
+	1012.1.1 = {
+		holder = 188741 # Ibrahim
+	}
+	1018.1.1 = {
+		liege = d_sanaa
+	}
+	1047.1.1 = {
+		holder = 45035 # Ali Sulayhid
+	}
+	1067.1.1 = {
+		holder = 45036 # Ahmad Sulayhid
+	}
+	1084.1.1 = {
+		holder = 45050
+	}
+	1099.1.1 = {
+		holder = 45051
+	}
+	1109.1.1 = {
+		holder = 45052
+	}
+	1111.1.1 = {
+		holder = 45053
+	}
+	1116.1.1 = {
+		holder = 45054
+	}
+	1117.1.1 = {
+		holder = 45055
+	}
+	1137.1.1 = {
+		holder = 45058
+	}
+	1138.1.1 = {
+		holder = 45059
+	}
+	1171.1.1 = {
+		holder = 32915
+	}
+	1174.1.1 = {
+		holder = 32916
+	}
+	1197.1.1 = {
+		holder = 144092
+	}
+	1202.1.1 = {
+		holder = 144093
+	}
+	1203.1.1 = {
+		holder = 32929
+	}
+	1229.1.1 = {
+		holder = 144094
+	}
+	1250.1.1 = {
+		holder = 144095
+	}
+	1295.1.1 = {
+		holder = 144096
+	}
+	1296.1.1 = {
+		holder = 144097
+	}
+	1322.1.1 = {
+		holder = 144098
+	}	
+}
+
+# c_rada FORMERLY IN c_taizz (barony b_rada became its own county; history copied from c_taizz)
+c_rada = {
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	768.1.1 = {
+		liege = "d_sanaa"
+		holder = 188742
+	}
+
+	847.1.1 = {
+		holder = 188735 # Yu'fir Yufirid
+	}
+	872.1.1 = {
+		holder = yemeni0002 # Muhammad Yufirid
+	}
+	876.1.1 = {
+		holder = yemeni0004 # Ibrahim Yufirid
+	}
+	905.1.1 = {
+		holder = yemeni0006 # Asad Yufirid
+	}
+	955.1.1 = {
+		holder = yemeni0007 # Muhammad Yufirid
+	}
+	956.1.1 = {
+		holder = yemeni0010 # Qahtan Yufirid
+	}
+
+	#Ziyadid
+	997.1.1 = {
+		holder = 188740 # Abdallah
+	}
+	1012.1.1 = {
+		holder = 188741 # Ibrahim
+	}
+	1018.1.1 = {
+		liege = d_sanaa
+	}
+	1047.1.1 = {
+		holder = 45035 # Ali Sulayhid
+	}
+	1067.1.1 = {
+		holder = 45036 # Ahmad Sulayhid
+	}
+	1084.1.1 = {
+		holder = 45050
+	}
+	1099.1.1 = {
+		holder = 45051
+	}
+	1109.1.1 = {
+		holder = 45052
+	}
+	1111.1.1 = {
+		holder = 45053
+	}
+	1116.1.1 = {
+		holder = 45054
+	}
+	1117.1.1 = {
+		holder = 45055
+	}
+	1137.1.1 = {
+		holder = 45058
+	}
+	1138.1.1 = {
+		holder = 45059
+	}
+	1171.1.1 = {
+		holder = 32915
+	}
+	1174.1.1 = {
+		holder = 32916
+	}
+	1197.1.1 = {
+		holder = 144092
+	}
+	1202.1.1 = {
+		holder = 144093
+	}
+	1203.1.1 = {
+		holder = 32929
+	}
+	1229.1.1 = {
+		holder = 144094
+	}
+	1250.1.1 = {
+		holder = 144095
+	}
+	1295.1.1 = {
+		holder = 144096
+	}
+	1296.1.1 = {
+		holder = 144097
+	}
+	1322.1.1 = {
+		holder = 144098
+	}	
+}
+
+# c_lawdar FORMERLY IN c_taizz (barony b_lawdar became its own county; history copied from c_taizz)
+c_lawdar = {
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	768.1.1 = {
+		liege = "d_sanaa"
+		holder = 188742
+	}
+
+	847.1.1 = {
+		holder = 188735 # Yu'fir Yufirid
+	}
+	872.1.1 = {
+		holder = yemeni0002 # Muhammad Yufirid
+	}
+	876.1.1 = {
+		holder = yemeni0004 # Ibrahim Yufirid
+	}
+	905.1.1 = {
+		holder = yemeni0006 # Asad Yufirid
+	}
+	955.1.1 = {
+		holder = yemeni0007 # Muhammad Yufirid
+	}
+	956.1.1 = {
+		holder = yemeni0010 # Qahtan Yufirid
+	}
+
+	#Ziyadid
+	997.1.1 = {
+		holder = 188740 # Abdallah
+	}
+	1012.1.1 = {
+		holder = 188741 # Ibrahim
+	}
+	1018.1.1 = {
+		liege = d_sanaa
+	}
+	1047.1.1 = {
+		holder = 45035 # Ali Sulayhid
+	}
+	1067.1.1 = {
+		holder = 45036 # Ahmad Sulayhid
+	}
+	1084.1.1 = {
+		holder = 45050
+	}
+	1099.1.1 = {
+		holder = 45051
+	}
+	1109.1.1 = {
+		holder = 45052
+	}
+	1111.1.1 = {
+		holder = 45053
+	}
+	1116.1.1 = {
+		holder = 45054
+	}
+	1117.1.1 = {
+		holder = 45055
+	}
+	1137.1.1 = {
+		holder = 45058
+	}
+	1138.1.1 = {
+		holder = 45059
+	}
+	1171.1.1 = {
+		holder = 32915
+	}
+	1174.1.1 = {
+		holder = 32916
+	}
+	1197.1.1 = {
+		holder = 144092
+	}
+	1202.1.1 = {
+		holder = 144093
+	}
+	1203.1.1 = {
+		holder = 32929
+	}
+	1229.1.1 = {
+		holder = 144094
+	}
+	1250.1.1 = {
+		holder = 144095
+	}
+	1295.1.1 = {
+		holder = 144096
+	}
+	1296.1.1 = {
+		holder = 144097
+	}
+	1322.1.1 = {
+		holder = 144098
+	}	
+}
+
 
 c_mandab = {
+	630.1.1 = {
+		liege = "d_sanaa"
+	}
+	
+	760.1.1 = {
+		holder = 188744
+	}
+	
+	
+	818.1.1 = {
+		liege = d_taizz
+		holder = 188736 # Muhammad Ziyadid
+	}
+	859.1.1 = {
+		holder = 188737 # Ibrahim
+	}
+	896.1.1 = {
+		holder = 188738 # Ziyad
+	}
+	911.1.1 = {
+		holder = 188739 # Ishaq
+	}
+	981.1.1 = {
+		holder = 188740 # Abdallah
+	}
+	1012.1.1 = {
+		holder = 188741 # Ibrahim
+	}
+	1018.1.1 = {
+		liege = d_sanaa
+	}
+	1047.1.1 = {
+		holder = 45035 # Ali Sulayhid
+	}
+	1067.1.1 = {
+		holder = 45036 # Ahmad Sulayhid
+	}
+	1080.1.1 = {
+		holder = 45037
+	}
+	1084.1.1 = {
+		holder = 45039
+	}
+	1086.1.1 = {
+		holder = 45038
+	}
+	1110.1.1 = {
+		holder = 45041
+	}
+	#1120.1.1 = {
+	#	holder = 0
+	#}
+	1137.1.1 = {
+		holder = 45058
+	}
+	1138.1.1 = {
+		holder = 45043
+	}
+	1139.1.1 = {
+		holder = 45060 # 45046??
+	}
+	1140.1.1 = {
+		holder = 45047
+	}
+	1153.1.1 = {
+		holder = 45045
+	}
+	1166.1.1 = {
+		holder = 45059
+	}
+	1171.1.1 = {
+		holder = 32915
+	}
+	1174.1.1 = {
+		holder = 32916
+	}
+	1197.1.1 = {
+		holder = 144092
+	}
+	1202.1.1 = {
+		holder = 144093
+	}
+	1203.1.1 = {
+		holder = 32929
+	}
+	1229.1.1 = {
+		holder = 144094
+	}
+	1250.1.1 = {
+		holder = 144095
+	}
+	1295.1.1 = {
+		holder = 144096
+	}
+	1296.1.1 = {
+		holder = 144097
+	}
+	1322.1.1 = {
+		holder = 144098
+	}
+}
+
+# c_aden FORMERLY IN c_mandab (barony b_aden became its own county; history copied from c_mandab)
+c_aden = {
 	630.1.1 = {
 		liege = "d_sanaa"
 	}
@@ -1029,8 +1948,619 @@ c_dathina = {
 	}	
 }
 
+# c_ahwan FORMERLY IN c_dathina (barony b_ahwan became its own county; history copied from c_dathina)
+c_ahwan = {
+	630.1.1 = {
+		liege = "d_sanaa"
+	}
+	
+	768.1.1 = {
+		holder = 188743
+	}
+	
+	818.1.1 = {
+		liege = d_taizz
+		holder = 188736 # Muhammad Ziyadid
+	}
+	859.1.1 = {
+		holder = 188737 # Ibrahim
+	}
+	896.1.1 = {
+		holder = 188738 # Ziyad
+	}
+	911.1.1 = {
+		holder = 188739 # Ishaq
+	}
+	981.1.1 = {
+		holder = 188740 # Abdallah
+	}
+	1012.1.1 = {
+		holder = 188741 # Ibrahim
+	}
+	
+	1066.1.1 = {
+		holder = yemeni0011
+	}
+	1089.1.1 = {
+		holder = 45050
+	}
+	1099.1.1 = {
+		holder = 45051
+	}
+	1109.1.1 = {
+		holder = 45052
+	}
+	1111.1.1 = {
+		holder = 45053
+	}
+	1116.1.1 = {
+		holder = 45054
+	}
+	1117.1.1 = {
+		holder = 45055
+	}
+	1137.1.1 = {
+		holder = 45058
+	}
+	1138.1.1 = {
+		holder = 45059
+	}
+	1171.1.1 = {
+		holder = 32915
+	}
+	1174.1.1 = {
+		holder = 32916
+	}
+	1197.1.1 = {
+		holder = 144092
+	}
+	1202.1.1 = {
+		holder = 144093
+	}
+	1203.1.1 = {
+		holder = 32929
+	}
+	1229.1.1 = {
+		holder = 144094
+	}
+	1250.1.1 = {
+		holder = 144095
+	}
+	1295.1.1 = {
+		holder = 144096
+	}
+	1296.1.1 = {
+		holder = 144097
+	}
+	1322.1.1 = {
+		holder = 144098
+	}	
+}
+
+# c_azzan FORMERLY IN c_dathina (barony b_azzan became its own county; history copied from c_dathina)
+c_azzan = {
+	630.1.1 = {
+		liege = "d_sanaa"
+	}
+	
+	768.1.1 = {
+		holder = 188743
+	}
+	
+	818.1.1 = {
+		liege = d_taizz
+		holder = 188736 # Muhammad Ziyadid
+	}
+	859.1.1 = {
+		holder = 188737 # Ibrahim
+	}
+	896.1.1 = {
+		holder = 188738 # Ziyad
+	}
+	911.1.1 = {
+		holder = 188739 # Ishaq
+	}
+	981.1.1 = {
+		holder = 188740 # Abdallah
+	}
+	1012.1.1 = {
+		holder = 188741 # Ibrahim
+	}
+	
+	1066.1.1 = {
+		holder = yemeni0011
+	}
+	1089.1.1 = {
+		holder = 45050
+	}
+	1099.1.1 = {
+		holder = 45051
+	}
+	1109.1.1 = {
+		holder = 45052
+	}
+	1111.1.1 = {
+		holder = 45053
+	}
+	1116.1.1 = {
+		holder = 45054
+	}
+	1117.1.1 = {
+		holder = 45055
+	}
+	1137.1.1 = {
+		holder = 45058
+	}
+	1138.1.1 = {
+		holder = 45059
+	}
+	1171.1.1 = {
+		holder = 32915
+	}
+	1174.1.1 = {
+		holder = 32916
+	}
+	1197.1.1 = {
+		holder = 144092
+	}
+	1202.1.1 = {
+		holder = 144093
+	}
+	1203.1.1 = {
+		holder = 32929
+	}
+	1229.1.1 = {
+		holder = 144094
+	}
+	1250.1.1 = {
+		holder = 144095
+	}
+	1295.1.1 = {
+		holder = 144096
+	}
+	1296.1.1 = {
+		holder = 144097
+	}
+	1322.1.1 = {
+		holder = 144098
+	}	
+}
+
+# c_nisab FORMERLY IN c_dathina (barony b_nisab became its own county; history copied from c_dathina)
+c_nisab = {
+	630.1.1 = {
+		liege = "d_sanaa"
+	}
+	
+	768.1.1 = {
+		holder = 188743
+	}
+	
+	818.1.1 = {
+		liege = d_taizz
+		holder = 188736 # Muhammad Ziyadid
+	}
+	859.1.1 = {
+		holder = 188737 # Ibrahim
+	}
+	896.1.1 = {
+		holder = 188738 # Ziyad
+	}
+	911.1.1 = {
+		holder = 188739 # Ishaq
+	}
+	981.1.1 = {
+		holder = 188740 # Abdallah
+	}
+	1012.1.1 = {
+		holder = 188741 # Ibrahim
+	}
+	
+	1066.1.1 = {
+		holder = yemeni0011
+	}
+	1089.1.1 = {
+		holder = 45050
+	}
+	1099.1.1 = {
+		holder = 45051
+	}
+	1109.1.1 = {
+		holder = 45052
+	}
+	1111.1.1 = {
+		holder = 45053
+	}
+	1116.1.1 = {
+		holder = 45054
+	}
+	1117.1.1 = {
+		holder = 45055
+	}
+	1137.1.1 = {
+		holder = 45058
+	}
+	1138.1.1 = {
+		holder = 45059
+	}
+	1171.1.1 = {
+		holder = 32915
+	}
+	1174.1.1 = {
+		holder = 32916
+	}
+	1197.1.1 = {
+		holder = 144092
+	}
+	1202.1.1 = {
+		holder = 144093
+	}
+	1203.1.1 = {
+		holder = 32929
+	}
+	1229.1.1 = {
+		holder = 144094
+	}
+	1250.1.1 = {
+		holder = 144095
+	}
+	1295.1.1 = {
+		holder = 144096
+	}
+	1296.1.1 = {
+		holder = 144097
+	}
+	1322.1.1 = {
+		holder = 144098
+	}	
+}
+
 
 c_hadramawt = {
+	
+	630.1.1 = {
+		liege = "d_sanaa"
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188732 # Yufirids
+	}
+	800.1.1 = {
+		holder = 188733 # Yufirids
+	}
+	825.1.1 = {
+		holder = 188734 # Abd ar-Rahman Yufirid
+	}
+	847.1.1 = {
+		holder = 188735 # Yu'fir Yufirid
+	}
+	867.1.1 = {	#Fictional
+		holder = 218005
+		liege = 0
+	}
+	1066.1.1 = {	#Fictional
+		holder = 218007
+		liege = 0
+	}
+
+	1092.1.1 = {
+		government = clan_government
+		holder = 45050
+	}
+	1099.1.1 = {
+		holder = 45051
+	}
+	1109.1.1 = {
+		holder = 45052
+	}
+	1111.1.1 = {
+		holder = 45053
+	}
+	1116.1.1 = {
+		holder = 45054
+	}
+	1117.1.1 = {
+		holder = 45055
+	}
+	1137.1.1 = {
+		holder = 45058
+	}
+	1138.1.1 = {
+		holder = 45059
+	}
+	1171.1.1 = {
+		holder = 32915
+	}
+	1174.1.1 = {
+		holder = 32916
+	}
+	1197.1.1 = {
+		holder = 144092
+	}
+	1202.1.1 = {
+		holder = 144093
+	}
+	1203.1.1 = {
+		holder = 32929
+	}
+	1229.1.1 = {
+		holder = 144094
+	}
+	1250.1.1 = {
+		holder = 144095
+	}
+	1295.1.1 = {
+		holder = 144096
+	}
+	1296.1.1 = {
+		holder = 144097
+	}
+	1322.1.1 = {
+		holder = 144098
+	}	
+}
+
+# c_barhut FORMERLY IN c_hadramawt (barony b_barhut became its own county; history copied from c_hadramawt)
+c_barhut = {
+	
+	630.1.1 = {
+		liege = "d_sanaa"
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188732 # Yufirids
+	}
+	800.1.1 = {
+		holder = 188733 # Yufirids
+	}
+	825.1.1 = {
+		holder = 188734 # Abd ar-Rahman Yufirid
+	}
+	847.1.1 = {
+		holder = 188735 # Yu'fir Yufirid
+	}
+	867.1.1 = {	#Fictional
+		holder = 218005
+		liege = 0
+	}
+	1066.1.1 = {	#Fictional
+		holder = 218007
+		liege = 0
+	}
+
+	1092.1.1 = {
+		government = clan_government
+		holder = 45050
+	}
+	1099.1.1 = {
+		holder = 45051
+	}
+	1109.1.1 = {
+		holder = 45052
+	}
+	1111.1.1 = {
+		holder = 45053
+	}
+	1116.1.1 = {
+		holder = 45054
+	}
+	1117.1.1 = {
+		holder = 45055
+	}
+	1137.1.1 = {
+		holder = 45058
+	}
+	1138.1.1 = {
+		holder = 45059
+	}
+	1171.1.1 = {
+		holder = 32915
+	}
+	1174.1.1 = {
+		holder = 32916
+	}
+	1197.1.1 = {
+		holder = 144092
+	}
+	1202.1.1 = {
+		holder = 144093
+	}
+	1203.1.1 = {
+		holder = 32929
+	}
+	1229.1.1 = {
+		holder = 144094
+	}
+	1250.1.1 = {
+		holder = 144095
+	}
+	1295.1.1 = {
+		holder = 144096
+	}
+	1296.1.1 = {
+		holder = 144097
+	}
+	1322.1.1 = {
+		holder = 144098
+	}	
+}
+
+# c_inat FORMERLY IN c_hadramawt (barony b_inat became its own county; history copied from c_hadramawt)
+c_inat = {
+	
+	630.1.1 = {
+		liege = "d_sanaa"
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188732 # Yufirids
+	}
+	800.1.1 = {
+		holder = 188733 # Yufirids
+	}
+	825.1.1 = {
+		holder = 188734 # Abd ar-Rahman Yufirid
+	}
+	847.1.1 = {
+		holder = 188735 # Yu'fir Yufirid
+	}
+	867.1.1 = {	#Fictional
+		holder = 218005
+		liege = 0
+	}
+	1066.1.1 = {	#Fictional
+		holder = 218007
+		liege = 0
+	}
+
+	1092.1.1 = {
+		government = clan_government
+		holder = 45050
+	}
+	1099.1.1 = {
+		holder = 45051
+	}
+	1109.1.1 = {
+		holder = 45052
+	}
+	1111.1.1 = {
+		holder = 45053
+	}
+	1116.1.1 = {
+		holder = 45054
+	}
+	1117.1.1 = {
+		holder = 45055
+	}
+	1137.1.1 = {
+		holder = 45058
+	}
+	1138.1.1 = {
+		holder = 45059
+	}
+	1171.1.1 = {
+		holder = 32915
+	}
+	1174.1.1 = {
+		holder = 32916
+	}
+	1197.1.1 = {
+		holder = 144092
+	}
+	1202.1.1 = {
+		holder = 144093
+	}
+	1203.1.1 = {
+		holder = 32929
+	}
+	1229.1.1 = {
+		holder = 144094
+	}
+	1250.1.1 = {
+		holder = 144095
+	}
+	1295.1.1 = {
+		holder = 144096
+	}
+	1296.1.1 = {
+		holder = 144097
+	}
+	1322.1.1 = {
+		holder = 144098
+	}	
+}
+
+# c_qabr_salih FORMERLY IN c_hadramawt (barony b_qabr_salih became its own county; history copied from c_hadramawt)
+c_qabr_salih = {
+	
+	630.1.1 = {
+		liege = "d_sanaa"
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188732 # Yufirids
+	}
+	800.1.1 = {
+		holder = 188733 # Yufirids
+	}
+	825.1.1 = {
+		holder = 188734 # Abd ar-Rahman Yufirid
+	}
+	847.1.1 = {
+		holder = 188735 # Yu'fir Yufirid
+	}
+	867.1.1 = {	#Fictional
+		holder = 218005
+		liege = 0
+	}
+	1066.1.1 = {	#Fictional
+		holder = 218007
+		liege = 0
+	}
+
+	1092.1.1 = {
+		government = clan_government
+		holder = 45050
+	}
+	1099.1.1 = {
+		holder = 45051
+	}
+	1109.1.1 = {
+		holder = 45052
+	}
+	1111.1.1 = {
+		holder = 45053
+	}
+	1116.1.1 = {
+		holder = 45054
+	}
+	1117.1.1 = {
+		holder = 45055
+	}
+	1137.1.1 = {
+		holder = 45058
+	}
+	1138.1.1 = {
+		holder = 45059
+	}
+	1171.1.1 = {
+		holder = 32915
+	}
+	1174.1.1 = {
+		holder = 32916
+	}
+	1197.1.1 = {
+		holder = 144092
+	}
+	1202.1.1 = {
+		holder = 144093
+	}
+	1203.1.1 = {
+		holder = 32929
+	}
+	1229.1.1 = {
+		holder = 144094
+	}
+	1250.1.1 = {
+		holder = 144095
+	}
+	1295.1.1 = {
+		holder = 144096
+	}
+	1296.1.1 = {
+		holder = 144097
+	}
+	1322.1.1 = {
+		holder = 144098
+	}	
+}
+
+# c_qutn FORMERLY IN c_hadramawt (barony b_qutn became its own county; history copied from c_hadramawt)
+c_qutn = {
 	
 	630.1.1 = {
 		liege = "d_sanaa"
@@ -1306,8 +2836,165 @@ c_kinda_sakun = {
 	}	
 }
 
+# c_khurayba FORMERLY IN c_kinda_sakun (barony b_khurayba became its own county; history copied from c_kinda_sakun)
+c_khurayba = {
+	# c_kathiri
+	
+	630.1.1 = {
+		liege = "d_sanaa"
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188732 # Yufirids
+	}
+	800.1.1 = {
+		holder = 188733 # Yufirids
+	}
+	825.1.1 = {
+		holder = 188734 # Abd ar-Rahman Yufirid
+	}
+	847.1.1 = {
+		holder = 188735 # Yu'fir Yufirid
+	}
+	867.1.1 = {	#Fictional
+		holder = 218006
+		liege = 0
+	}
+	881.1.1 = {
+		holder = 159399
+		government = clan_government
+	}
+	911.1.1 = {
+		holder = 159400
+	}
+	922.1.1 = {
+		holder = 159401
+	}
+	968.1.1 = {
+		holder = 159405
+	}
+	998.1.1 = {
+		holder = 159409
+	}
+	1010.1.1 = {
+		holder = 159410
+	}
+	1066.1.1 = {
+		liege = d_taizz
+		holder = yemeni0011
+	}
+	1089.1.1 = {
+		holder = 45050
+	}
+	1099.1.1 = {
+		holder = 45051
+	}
+	1109.1.1 = {
+		holder = 45052
+	}
+	1111.1.1 = {
+		holder = 45053
+	}
+	1116.1.1 = {
+		holder = 45054
+	}
+	1117.1.1 = {
+		holder = 45055
+	}
+	1137.1.1 = {
+		holder = 45058
+	}
+	1138.1.1 = {
+		holder = 45059
+	}
+	1171.1.1 = {
+		holder = 32915
+	}
+	1174.1.1 = {
+		holder = 32916
+	}
+	1197.1.1 = {
+		holder = 144092
+	}
+	1202.1.1 = {
+		holder = 144093
+	}
+	1203.1.1 = {
+		holder = 32929
+	}
+	1229.1.1 = {
+		holder = 144094
+	}
+	1250.1.1 = {
+		holder = 144095
+	}
+	1295.1.1 = {
+		holder = 144096
+	}
+	1296.1.1 = {
+		holder = 144097
+	}
+	1322.1.1 = {
+		holder = 144098
+	}	
+}
+
 
 c_mahra = {
+	630.1.1 = {
+		liege = d_sanaa
+	}
+	
+	768.1.1 = {
+		government = tribal_government
+		holder = 188745
+	}
+	
+	866.1.1 = {
+		liege = 0
+		holder = 74035
+	}
+	
+	1066.1.1 = {	#Fictional
+		holder = 218009
+		liege = 0
+	}
+	1081.1.1 = {
+		liege = "d_kirman"
+		holder = 144027
+	}
+	1097.1.1 = {
+		holder = 144028
+	}
+	1101.1.1 = {
+		holder = 144034
+	}
+	1142.1.1 = {
+		holder = 144035
+	}
+	1145.1.1 = {
+		holder = manjawa_1 # Ahmad al-Manjawa
+	}
+	1154.1.1 = {
+		liege = "d_oman"
+	}
+	1200.1.1 = {
+		holder = 144561
+	}
+	1250.1.1 = {
+		holder = 144562
+	}
+	1278.1.1 = {
+		holder = 144563
+	}
+	1285.1.1 = {
+		holder = 144564
+	}
+}
+
+# c_mukalla FORMERLY IN c_mahra (barony b_mukalla became its own county; history copied from c_mahra)
+c_mukalla = {
 	630.1.1 = {
 		liege = d_sanaa
 	}
@@ -1493,6 +3180,189 @@ c_socotra = {
 
 
 c_dhofar = {
+	# c_dhofar
+	665.1.1 = {
+		liege = d_oman
+		government = tribal_government
+	}
+	
+	767.1.1 = {
+		holder = 188765
+	}
+	
+	867.1.1 = {
+		liege = 0
+		holder = 74036
+	}
+	
+	1066.1.1 = {
+		liege = "d_kirman"
+	}
+	1066.1.1 = {
+		holder = 3041
+	}
+	1073.1.1 = {
+		holder = 144025
+	}
+	1074.1.1 = {
+		holder = 144026
+	}
+	1075.1.1 = {
+		holder = 144027
+	}
+	1097.1.1 = {
+		holder = 144028
+	}
+	1101.1.1 = {
+		holder = 144034
+	}
+	1142.1.1 = {
+		holder = 144035
+	}
+	1145.1.1 = {
+		holder = manjawa_1 # Ahmad al-Manjawa
+	}
+	1154.1.1 = {
+		liege = "d_oman"
+	}
+	1200.1.1 = {
+		holder = 144561
+	}
+	1250.1.1 = {
+		holder = 144562
+	}
+	1278.1.1 = {
+		holder = 144563
+	}
+	1285.1.1 = {
+		holder = 144564
+	}
+}
+
+# c_dhufar FORMERLY IN c_dhofar (barony b_dhufar became its own county; history copied from c_dhofar)
+c_dhufar = {
+	# c_dhofar
+	665.1.1 = {
+		liege = d_oman
+		government = tribal_government
+	}
+	
+	767.1.1 = {
+		holder = 188765
+	}
+	
+	867.1.1 = {
+		liege = 0
+		holder = 74036
+	}
+	
+	1066.1.1 = {
+		liege = "d_kirman"
+	}
+	1066.1.1 = {
+		holder = 3041
+	}
+	1073.1.1 = {
+		holder = 144025
+	}
+	1074.1.1 = {
+		holder = 144026
+	}
+	1075.1.1 = {
+		holder = 144027
+	}
+	1097.1.1 = {
+		holder = 144028
+	}
+	1101.1.1 = {
+		holder = 144034
+	}
+	1142.1.1 = {
+		holder = 144035
+	}
+	1145.1.1 = {
+		holder = manjawa_1 # Ahmad al-Manjawa
+	}
+	1154.1.1 = {
+		liege = "d_oman"
+	}
+	1200.1.1 = {
+		holder = 144561
+	}
+	1250.1.1 = {
+		holder = 144562
+	}
+	1278.1.1 = {
+		holder = 144563
+	}
+	1285.1.1 = {
+		holder = 144564
+	}
+}
+
+# c_mirba FORMERLY IN c_dhofar (barony b_mirba became its own county; history copied from c_dhofar)
+c_mirba = {
+	# c_dhofar
+	665.1.1 = {
+		liege = d_oman
+		government = tribal_government
+	}
+	
+	767.1.1 = {
+		holder = 188765
+	}
+	
+	867.1.1 = {
+		liege = 0
+		holder = 74036
+	}
+	
+	1066.1.1 = {
+		liege = "d_kirman"
+	}
+	1066.1.1 = {
+		holder = 3041
+	}
+	1073.1.1 = {
+		holder = 144025
+	}
+	1074.1.1 = {
+		holder = 144026
+	}
+	1075.1.1 = {
+		holder = 144027
+	}
+	1097.1.1 = {
+		holder = 144028
+	}
+	1101.1.1 = {
+		holder = 144034
+	}
+	1142.1.1 = {
+		holder = 144035
+	}
+	1145.1.1 = {
+		holder = manjawa_1 # Ahmad al-Manjawa
+	}
+	1154.1.1 = {
+		liege = "d_oman"
+	}
+	1200.1.1 = {
+		holder = 144561
+	}
+	1250.1.1 = {
+		holder = 144562
+	}
+	1278.1.1 = {
+		holder = 144563
+	}
+	1285.1.1 = {
+		holder = 144564
+	}
+}
+
+# c_hasik FORMERLY IN c_dhofar (barony b_hasik became its own county; history copied from c_dhofar)
+c_hasik = {
 	# c_dhofar
 	665.1.1 = {
 		liege = d_oman

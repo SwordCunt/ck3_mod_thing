@@ -912,6 +912,8 @@
 ###c_bhakkar
 ####b_mohenjo_daro
 1370 = { #MOHENJO_DARO
+	# culture/faith/rite copied from the capital of c_bhakkar (barony became its own county)
+	culture = sindhi
 	rite = smartism
 
 	# Misc
@@ -971,12 +973,18 @@
 }
 ####b_larkana
 1371 = { #LARKANA
+	# culture/faith/rite copied from the capital of c_bhakkar (barony became its own county)
+	culture = sindhi
+	rite = smartism
 
 	# Misc
 
 	holding = church_holding
 
 	# History
+	800.1.1 = {
+		rite = ismaili
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -1033,6 +1041,8 @@
 ###c_rajanpur
 ####b_badah
 1372 = { #BADAH
+	# culture/faith/rite copied from the capital of c_rajanpur (barony became its own county)
+	culture = sindhi
 	rite = smartism
 
 	# Misc
@@ -1069,6 +1079,7 @@
 	}
 
 	1178.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = city_holding_district
@@ -1087,12 +1098,18 @@
 }
 ####b_rojhan
 1374 = { #ROJHAN
+	# culture/faith/rite copied from the capital of c_rajanpur (barony became its own county)
+	culture = sindhi
+	rite = smartism
 
 	# Misc
 
 	holding = church_holding
 
 	# History
+	800.1.1 = {
+		rite = hanafi
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -1118,6 +1135,7 @@
 	}
 
 	1178.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -1137,6 +1155,8 @@
 ###c_vijnot
 ####b_bhatiya
 3391 = { #BHATIYA
+	# culture/faith/rite copied from the capital of c_vijnot (barony became its own county)
+	culture = sindhi
 	rite = smartism
 
 	# Misc
@@ -1191,6 +1211,8 @@
 ###c_aror
 ####b_siraj_ji_takri
 3392 = { #SIRAJ_JI_TAKRI
+	# culture/faith/rite copied from the capital of c_aror (barony became its own county)
+	culture = sindhi
 	rite = smartism
 
 	# Misc
@@ -1245,6 +1267,8 @@
 ###c_vijnot
 ####b_ghotki
 3393 = { #GHOTKI
+	# culture/faith/rite copied from the capital of c_vijnot (barony became its own county)
+	culture = sindhi
 	rite = smartism
 
 	# Misc
@@ -1309,6 +1333,8 @@
 ###c_siwistan
 ####b_mir_rukan
 3394 = { #MIR_RUKAN
+	# culture/faith/rite copied from the capital of c_siwistan (barony became its own county)
+	culture = sindhi
 	rite = smartism
 
 	# Misc
@@ -1363,6 +1389,8 @@
 ###c_mansura
 ####b_mirpur_khas
 3395 = { #MIRPUR_KHAS
+	# culture/faith/rite copied from the capital of c_mansura (barony became its own county)
+	culture = sindhi
 	rite = hanafi
 
 	# Misc
@@ -1410,6 +1438,9 @@
 }
 ####b_nasarpur
 3396 = { #NASARPUR
+	# culture/faith/rite copied from the capital of c_mansura (barony became its own county)
+	culture = sindhi
+	rite = ismaili
 
 	# Misc
 
@@ -1459,6 +1490,9 @@
 }
 ####b_matiari
 3397 = { #MATIARI
+	# culture/faith/rite copied from the capital of c_mansura (barony became its own county)
+	culture = sindhi
+	rite = ismaili
 
 	# Misc
 
@@ -1467,16 +1501,21 @@
 ###c_sonda
 ####b_amarkot
 3398 = { #AMARKOT
+	# culture/faith/rite copied from the capital of c_sonda (barony became its own county)
+	culture = sindhi
 	rite = smartism
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_badin
 3399 = { #BADIN
+	# culture/faith/rite copied from the capital of c_sonda (barony became its own county)
+	culture = sindhi
+	rite = smartism
 
 	# Misc
 
@@ -1530,6 +1569,8 @@
 ###c_debul
 ####b_shahbandar
 3400 = { #SHAHBANDAR
+	# culture/faith/rite copied from the capital of c_debul (barony became its own county)
+	culture = sindhi
 	rite = smartism
 
 	# Misc
@@ -1538,6 +1579,9 @@
 
 	# History
 
+	830.1.1 = {
+		rite = hanafi
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -1546,6 +1590,9 @@
 		}
 	}
 
+	990.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1587,6 +1634,9 @@
 }
 ####b_nirun
 3401 = { #NIRUN
+	# culture/faith/rite copied from the capital of c_debul (barony became its own county)
+	culture = sindhi
+	rite = smartism
 
 	# Misc
 
@@ -1594,6 +1644,9 @@
 
 	# History
 
+	830.1.1 = {
+		rite = hanafi
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -1604,6 +1657,9 @@
 		}
 	}
 
+	990.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1639,6 +1695,9 @@
 }
 ####b_thatta
 3402 = { #THATTA
+	# culture/faith/rite copied from the capital of c_debul (barony became its own county)
+	culture = sindhi
+	rite = smartism
 
 	# Misc
 
@@ -1646,6 +1705,9 @@
 
 	# History
 
+	830.1.1 = {
+		rite = hanafi
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -1657,6 +1719,9 @@
 		}
 	}
 
+	990.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1695,14 +1760,25 @@
 }
 ####b_kolachi
 3403 = { #KOLACHI
+	# culture/faith/rite copied from the capital of c_debul (barony became its own county)
+	culture = sindhi
+	rite = smartism
 
 	# Misc
 
 	# History
+	830.1.1 = {
+		rite = hanafi
+	}
+	990.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_ranikot
 ####b_sharusan
 3404 = { #SHARUSAN
+	# culture/faith/rite copied from the capital of c_ranikot (barony became its own county)
+	culture = sindhi
 	rite = smartism
 
 	# Misc
@@ -1711,6 +1787,9 @@
 
 	# History
 	800.1.1 = {
+		rite = hanafi
+	}
+	830.1.1 = {
 		rite = hanafi
 	}
 	867.1.1 = {
@@ -1723,6 +1802,9 @@
 		}
 	}
 
+	960.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1740,6 +1822,7 @@
 	}
 
 	1178.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = city_holding_district
@@ -1758,12 +1841,21 @@
 }
 ####b_khudabad
 3405 = { #KHUDABAD
+	# culture/faith/rite copied from the capital of c_ranikot (barony became its own county)
+	culture = sindhi
+	rite = smartism
 
 	# Misc
 
 	holding = church_holding
 
 	# History
+	800.1.1 = {
+		rite = hanafi
+	}
+	830.1.1 = {
+		rite = hanafi
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -1772,6 +1864,9 @@
 		}
 	}
 
+	960.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1789,6 +1884,7 @@
 	}
 
 	1178.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -1809,6 +1905,8 @@
 ###c_bhakkar
 ####b_shikarpur
 3406 = { #SHIKARPUR
+	# culture/faith/rite copied from the capital of c_bhakkar (barony became its own county)
+	culture = sindhi
 	rite = smartism
 
 	# Misc
@@ -1821,6 +1919,8 @@
 ###c_rajanpur
 ####b_dajal
 3407 = { #DAJAL
+	# culture/faith/rite copied from the capital of c_rajanpur (barony became its own county)
+	culture = sindhi
 	rite = smartism
 
 	# Misc
@@ -1829,16 +1929,21 @@
 	800.1.1 = {
 		rite = hanafi
 	}
+	1178.1.1 = {
+		rite = hanafi
+	}
 }
 ##d_sauvira
 ###c_sonda
 ####b_karoonjar
 3971 = { #KAROONJAR
+	# culture/faith/rite copied from the capital of c_sonda (barony became its own county)
+	culture = sindhi
 	rite = smartism
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }

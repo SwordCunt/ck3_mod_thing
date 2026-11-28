@@ -74,8 +74,224 @@ c_perm = {
 	}
 }
 
+# c_kungur FORMERLY IN c_perm (barony b_kungur became its own county; history copied from c_perm)
+c_kungur = {
+	# c_perm
+	768.1.1 = {
+		holder = 188803
+		liege = d_perm
+		government = tribal_government
+	}
+	795.1.1 = {
+		holder = 188804
+	}
+	815.1.1 = {
+		holder = 188805
+	}
+	830.1.1 = {
+		holder = 188806
+	}
+	860.1.1 = {
+		holder = 159734
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = 161720
+	}
+	1110.1.1 = {
+		holder = 161721
+	}
+	1140.1.1 = {
+		holder = 161722
+	}
+	1170.1.1 = {
+		holder = 161723
+	}
+}
+
+# c_ovinskoi FORMERLY IN c_perm (barony b_ovinskoi became its own county; history copied from c_perm)
+c_ovinskoi = {
+	# c_perm
+	768.1.1 = {
+		holder = 188803
+		liege = d_perm
+		government = tribal_government
+	}
+	795.1.1 = {
+		holder = 188804
+	}
+	815.1.1 = {
+		holder = 188805
+	}
+	830.1.1 = {
+		holder = 188806
+	}
+	860.1.1 = {
+		holder = 159734
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = 161720
+	}
+	1110.1.1 = {
+		holder = 161721
+	}
+	1140.1.1 = {
+		holder = 161722
+	}
+	1170.1.1 = {
+		holder = 161723
+	}
+}
+
+# c_krasnooufimsk FORMERLY IN c_perm (barony b_krasnooufimsk became its own county; history copied from c_perm)
+c_krasnooufimsk = {
+	# c_perm
+	768.1.1 = {
+		holder = 188803
+		liege = d_perm
+		government = tribal_government
+	}
+	795.1.1 = {
+		holder = 188804
+	}
+	815.1.1 = {
+		holder = 188805
+	}
+	830.1.1 = {
+		holder = 188806
+	}
+	860.1.1 = {
+		holder = 159734
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = 161720
+	}
+	1110.1.1 = {
+		holder = 161721
+	}
+	1140.1.1 = {
+		holder = 161722
+	}
+	1170.1.1 = {
+		holder = 161723
+	}
+}
+
 
 c_sebur = {
+	# c_perm
+	768.1.1 = {
+		holder = 188803
+		liege = d_perm
+		government = tribal_government
+	}
+	795.1.1 = {
+		holder = 188804
+	}
+	815.1.1 = {
+		holder = 188805
+	}
+	830.1.1 = {
+		holder = 188806
+	}
+	860.1.1 = {
+		holder = 159734
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = 161720
+	}
+	1110.1.1 = {
+		holder = 161721
+	}
+	1140.1.1 = {
+		holder = 161722
+	}
+	1170.1.1 = {
+		holder = 161723
+	}
+}
+
+# c_okhansk FORMERLY IN c_sebur (barony b_okhansk became its own county; history copied from c_sebur)
+c_okhansk = {
+	# c_perm
+	768.1.1 = {
+		holder = 188803
+		liege = d_perm
+		government = tribal_government
+	}
+	795.1.1 = {
+		holder = 188804
+	}
+	815.1.1 = {
+		holder = 188805
+	}
+	830.1.1 = {
+		holder = 188806
+	}
+	860.1.1 = {
+		holder = 159734
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = 161720
+	}
+	1110.1.1 = {
+		holder = 161721
+	}
+	1140.1.1 = {
+		holder = 161722
+	}
+	1170.1.1 = {
+		holder = 161723
+	}
+}
+
+# c_aluchi FORMERLY IN c_sebur (barony b_aluchi became its own county; history copied from c_sebur)
+c_aluchi = {
+	# c_perm
+	768.1.1 = {
+		holder = 188803
+		liege = d_perm
+		government = tribal_government
+	}
+	795.1.1 = {
+		holder = 188804
+	}
+	815.1.1 = {
+		holder = 188805
+	}
+	830.1.1 = {
+		holder = 188806
+	}
+	860.1.1 = {
+		holder = 159734
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = 161720
+	}
+	1110.1.1 = {
+		holder = 161721
+	}
+	1140.1.1 = {
+		holder = 161722
+	}
+	1170.1.1 = {
+		holder = 161723
+	}
+}
+
+# c_saraninskor FORMERLY IN c_sebur (barony b_saraninskor became its own county; history copied from c_sebur)
+c_saraninskor = {
 	# c_perm
 	768.1.1 = {
 		holder = 188803
@@ -135,8 +351,158 @@ c_lysva = {
 	}
 }
 
+# c_kutamych FORMERLY IN c_lysva (barony b_kutamych became its own county; history copied from c_lysva)
+c_kutamych = {
+	#860
+	867.1.1 = {
+		holder = 302336		#fictional Anava Lysvvel
+		liege = d_ural
+		government = tribal_government
+	}
+	
+	#1066
+	1066.1.2 = {
+		holder = 302337		#fictional Spira Lysvvel
+		liege = d_perm
+	}
+	1117.1.2 = {
+		holder = 302338		#fictional Liyava Lysvvel
+	}
+	1151.1.2 = {
+		holder = 302339		#fictional Ylvan Lysvvel
+	}
+	1165.1.2 = {
+		holder = 302340		#fictional Ylvan Lysvvel
+	}
+}
+
+# c_serga FORMERLY IN c_lysva (barony b_serga became its own county; history copied from c_lysva)
+c_serga = {
+	#860
+	867.1.1 = {
+		holder = 302336		#fictional Anava Lysvvel
+		liege = d_ural
+		government = tribal_government
+	}
+	
+	#1066
+	1066.1.2 = {
+		holder = 302337		#fictional Spira Lysvvel
+		liege = d_perm
+	}
+	1117.1.2 = {
+		holder = 302338		#fictional Liyava Lysvvel
+	}
+	1151.1.2 = {
+		holder = 302339		#fictional Ylvan Lysvvel
+	}
+	1165.1.2 = {
+		holder = 302340		#fictional Ylvan Lysvvel
+	}
+}
+
+# c_sylva FORMERLY IN c_lysva (barony b_sylva became its own county; history copied from c_lysva)
+c_sylva = {
+	#860
+	867.1.1 = {
+		holder = 302336		#fictional Anava Lysvvel
+		liege = d_ural
+		government = tribal_government
+	}
+	
+	#1066
+	1066.1.2 = {
+		holder = 302337		#fictional Spira Lysvvel
+		liege = d_perm
+	}
+	1117.1.2 = {
+		holder = 302338		#fictional Liyava Lysvvel
+	}
+	1151.1.2 = {
+		holder = 302339		#fictional Ylvan Lysvvel
+	}
+	1165.1.2 = {
+		holder = 302340		#fictional Ylvan Lysvvel
+	}
+}
+
 
 c_kumych = {
+	#860
+	867.1.1 = {
+		holder = 302336		#fictional Anava Lysvvel
+		liege = d_ural
+		government = tribal_government
+	}
+	
+	#1066
+	1066.1.2 = {
+		holder = 302337		#fictional Spira Lysvvel
+		liege = d_perm
+	}
+	1117.1.2 = {
+		holder = 302338		#fictional Liyava Lysvvel
+	}
+	1151.1.2 = {
+		holder = 302339		#fictional Ylvan Lysvvel
+	}
+	1165.1.2 = {
+		holder = 302340		#fictional Ylvan Lysvvel
+	}
+}
+
+# c_bisserskaya FORMERLY IN c_kumych (barony b_bisserskaya became its own county; history copied from c_kumych)
+c_bisserskaya = {
+	#860
+	867.1.1 = {
+		holder = 302336		#fictional Anava Lysvvel
+		liege = d_ural
+		government = tribal_government
+	}
+	
+	#1066
+	1066.1.2 = {
+		holder = 302337		#fictional Spira Lysvvel
+		liege = d_perm
+	}
+	1117.1.2 = {
+		holder = 302338		#fictional Liyava Lysvvel
+	}
+	1151.1.2 = {
+		holder = 302339		#fictional Ylvan Lysvvel
+	}
+	1165.1.2 = {
+		holder = 302340		#fictional Ylvan Lysvvel
+	}
+}
+
+# c_klenovskaya FORMERLY IN c_kumych (barony b_klenovskaya became its own county; history copied from c_kumych)
+c_klenovskaya = {
+	#860
+	867.1.1 = {
+		holder = 302336		#fictional Anava Lysvvel
+		liege = d_ural
+		government = tribal_government
+	}
+	
+	#1066
+	1066.1.2 = {
+		holder = 302337		#fictional Spira Lysvvel
+		liege = d_perm
+	}
+	1117.1.2 = {
+		holder = 302338		#fictional Liyava Lysvvel
+	}
+	1151.1.2 = {
+		holder = 302339		#fictional Ylvan Lysvvel
+	}
+	1165.1.2 = {
+		holder = 302340		#fictional Ylvan Lysvvel
+	}
+}
+
+# c_kirgichanskaya FORMERLY IN c_kumych (barony b_kirgichanskaya became its own county; history copied from c_kumych)
+c_kirgichanskaya = {
 	#860
 	867.1.1 = {
 		holder = 302336		#fictional Anava Lysvvel
@@ -203,6 +569,62 @@ c_ural = {
 	}
 }
 
+# c_vilva FORMERLY IN c_ural (barony b_vilva became its own county; history copied from c_ural)
+c_vilva = {
+	#860
+	860.1.2 = {
+		holder = 302330		#Onika of Kerken
+		liege = d_ural
+		government = tribal_government
+	}
+	
+	#1066
+	1064.1.2 = {
+		holder = 302331		#Rateg of Kerken
+		liege = d_perm
+	}
+	1100.1.2 = {
+		holder = 302332		#Ozhmeg of Kerken
+	}
+	1137.1.2 = {
+		holder = 302333		#Gazheg of Kerken
+	}
+	1171.1.2 = {
+		holder = 302334		#Rateg of Kerken
+	}
+	1198.1.2 = {
+		holder = 302335		#Zhuneg of Kerken
+	}
+}
+
+# c_solikamsk FORMERLY IN c_ural (barony b_solikamsk became its own county; history copied from c_ural)
+c_solikamsk = {
+	#860
+	860.1.2 = {
+		holder = 302330		#Onika of Kerken
+		liege = d_ural
+		government = tribal_government
+	}
+	
+	#1066
+	1064.1.2 = {
+		holder = 302331		#Rateg of Kerken
+		liege = d_perm
+	}
+	1100.1.2 = {
+		holder = 302332		#Ozhmeg of Kerken
+	}
+	1137.1.2 = {
+		holder = 302333		#Gazheg of Kerken
+	}
+	1171.1.2 = {
+		holder = 302334		#Rateg of Kerken
+	}
+	1198.1.2 = {
+		holder = 302335		#Zhuneg of Kerken
+	}
+}
+
 
 c_votkinsk = {
 	# c_perm
@@ -242,8 +664,187 @@ c_votkinsk = {
 	}
 }
 
+# c_nytva FORMERLY IN c_votkinsk (barony b_nytva became its own county; history copied from c_votkinsk)
+c_nytva = {
+	# c_perm
+	768.1.1 = {
+		holder = 188803
+		liege = d_perm
+		government = tribal_government
+	}
+	795.1.1 = {
+		holder = 188804
+	}
+	815.1.1 = {
+		holder = 188805
+	}
+	830.1.1 = {
+		holder = 188806
+	}
+	860.1.1 = {
+		holder = 159734
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = 161720
+	}
+	1110.1.1 = {
+		holder = 161721
+	}
+	1140.1.1 = {
+		holder = 161722
+	}
+	1170.1.1 = {
+		holder = 161723
+	}
+	1177.1.1 = {
+		holder = 161724 # Parush
+	}
+}
+
+# c_obva FORMERLY IN c_votkinsk (barony b_obva became its own county; history copied from c_votkinsk)
+c_obva = {
+	# c_perm
+	768.1.1 = {
+		holder = 188803
+		liege = d_perm
+		government = tribal_government
+	}
+	795.1.1 = {
+		holder = 188804
+	}
+	815.1.1 = {
+		holder = 188805
+	}
+	830.1.1 = {
+		holder = 188806
+	}
+	860.1.1 = {
+		holder = 159734
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = 161720
+	}
+	1110.1.1 = {
+		holder = 161721
+	}
+	1140.1.1 = {
+		holder = 161722
+	}
+	1170.1.1 = {
+		holder = 161723
+	}
+	1177.1.1 = {
+		holder = 161724 # Parush
+	}
+}
+
+# c_krasnokamsk FORMERLY IN c_votkinsk (barony b_krasnokamsk became its own county; history copied from c_votkinsk)
+c_krasnokamsk = {
+	# c_perm
+	768.1.1 = {
+		holder = 188803
+		liege = d_perm
+		government = tribal_government
+	}
+	795.1.1 = {
+		holder = 188804
+	}
+	815.1.1 = {
+		holder = 188805
+	}
+	830.1.1 = {
+		holder = 188806
+	}
+	860.1.1 = {
+		holder = 159734
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = 161720
+	}
+	1110.1.1 = {
+		holder = 161721
+	}
+	1140.1.1 = {
+		holder = 161722
+	}
+	1170.1.1 = {
+		holder = 161723
+	}
+	1177.1.1 = {
+		holder = 161724 # Parush
+	}
+}
+
 
 c_kerken = {
+	#860
+	860.1.2 = {
+		holder = 302330		#Onika of Kerken
+		liege = d_ural
+		government = tribal_government
+	}
+	
+	#1066
+	1064.1.2 = {
+		holder = 302331		#Rateg of Kerken
+		liege = d_perm
+	}
+	1100.1.2 = {
+		holder = 302332		#Ozhmeg of Kerken
+	}
+	1137.1.2 = {
+		holder = 302333		#Gazheg of Kerken
+	}
+	1171.1.2 = {
+		holder = 302334		#Rateg of Kerken
+	}
+	1177.1.1 = {
+		holder = 161724 # Parush
+	}
+	1198.1.2 = {
+		holder = 302335		#Zhuneg of Kerken
+	}
+}
+
+# c_shimal FORMERLY IN c_kerken (barony b_shimal became its own county; history copied from c_kerken)
+c_shimal = {
+	#860
+	860.1.2 = {
+		holder = 302330		#Onika of Kerken
+		liege = d_ural
+		government = tribal_government
+	}
+	
+	#1066
+	1064.1.2 = {
+		holder = 302331		#Rateg of Kerken
+		liege = d_perm
+	}
+	1100.1.2 = {
+		holder = 302332		#Ozhmeg of Kerken
+	}
+	1137.1.2 = {
+		holder = 302333		#Gazheg of Kerken
+	}
+	1171.1.2 = {
+		holder = 302334		#Rateg of Kerken
+	}
+	1177.1.1 = {
+		holder = 161724 # Parush
+	}
+	1198.1.2 = {
+		holder = 302335		#Zhuneg of Kerken
+	}
+}
+
+# c_akchim FORMERLY IN c_kerken (barony b_akchim became its own county; history copied from c_kerken)
+c_akchim = {
 	#860
 	860.1.2 = {
 		holder = 302330		#Onika of Kerken
@@ -319,8 +920,123 @@ c_kargadan = {
 	}
 }
 
+# c_kasib FORMERLY IN c_kargadan (barony b_kasib became its own county; history copied from c_kargadan)
+c_kasib = {
+	#860
+	859.1.2 = {
+		holder = 302319		#fictional Kuaz Palniks
+		government = tribal_government
+	}
+	
+	#1066
+	1066.1.2 = {
+		holder = 302320		#fictional Kya Palniks
+	}
+	1115.1.2 = {
+		holder = 302321		#fictional Chichayka Palniks
+	}
+	1130.1.2 = {
+		holder = 302322		#fictional Kya Palniks
+	}
+	1164.1.2 = {
+		holder = 302323		#fictional Nalka Palniks
+	}
+}
+
+# c_koca FORMERLY IN c_kargadan (barony b_koca became its own county; history copied from c_kargadan)
+c_koca = {
+	#860
+	859.1.2 = {
+		holder = 302319		#fictional Kuaz Palniks
+		government = tribal_government
+	}
+	
+	#1066
+	1066.1.2 = {
+		holder = 302320		#fictional Kya Palniks
+	}
+	1115.1.2 = {
+		holder = 302321		#fictional Chichayka Palniks
+	}
+	1130.1.2 = {
+		holder = 302322		#fictional Kya Palniks
+	}
+	1164.1.2 = {
+		holder = 302323		#fictional Nalka Palniks
+	}
+}
+
+# c_karsovay FORMERLY IN c_kargadan (barony b_karsovay became its own county; history copied from c_kargadan)
+c_karsovay = {
+	#860
+	859.1.2 = {
+		holder = 302319		#fictional Kuaz Palniks
+		government = tribal_government
+	}
+	
+	#1066
+	1066.1.2 = {
+		holder = 302320		#fictional Kya Palniks
+	}
+	1115.1.2 = {
+		holder = 302321		#fictional Chichayka Palniks
+	}
+	1130.1.2 = {
+		holder = 302322		#fictional Kya Palniks
+	}
+	1164.1.2 = {
+		holder = 302323		#fictional Nalka Palniks
+	}
+}
+
 
 c_palniki = {
+	#860
+	859.1.2 = {
+		holder = 302319		#fictional Kuaz Palniks
+		government = tribal_government
+	}
+	
+	#1066
+	1066.1.2 = {
+		holder = 302320		#fictional Kya Palniks
+	}
+	1115.1.2 = {
+		holder = 302321		#fictional Chichayka Palniks
+	}
+	1130.1.2 = {
+		holder = 302322		#fictional Kya Palniks
+	}
+	1164.1.2 = {
+		holder = 302323		#fictional Nalka Palniks
+	}
+}
+
+# c_lolog FORMERLY IN c_palniki (barony b_lolog became its own county; history copied from c_palniki)
+c_lolog = {
+	#860
+	859.1.2 = {
+		holder = 302319		#fictional Kuaz Palniks
+		government = tribal_government
+	}
+	
+	#1066
+	1066.1.2 = {
+		holder = 302320		#fictional Kya Palniks
+	}
+	1115.1.2 = {
+		holder = 302321		#fictional Chichayka Palniks
+	}
+	1130.1.2 = {
+		holder = 302322		#fictional Kya Palniks
+	}
+	1164.1.2 = {
+		holder = 302323		#fictional Nalka Palniks
+	}
+}
+
+# c_kai_barony FORMERLY IN c_palniki (barony b_kai became its own county; history copied from c_palniki)
+c_kai_barony = {
 	#860
 	859.1.2 = {
 		holder = 302319		#fictional Kuaz Palniks
@@ -365,8 +1081,123 @@ c_glazov = {
 	}
 }
 
+# c_igra FORMERLY IN c_glazov (barony b_igra became its own county; history copied from c_glazov)
+c_igra = {
+	#860
+	863.1.2 = {
+		holder = 302324		#fictional Nylog Udmurt
+		government = tribal_government
+	}
+	
+	#1066
+	1058.1.2 = {
+		holder = 302325		#fictional Tuhan Udmurt
+	}
+	1096.1.2 = {
+		holder = 302326		#fictional Sektev Udmurt
+	}
+	1137.1.2 = {
+		holder = 302328		#fictional Vokan Udmurt
+	}
+	1175.1.2 = {
+		holder = 302329		#fictional Malyy Udmurt
+	}
+}
+
+# c_uva FORMERLY IN c_glazov (barony b_uva became its own county; history copied from c_glazov)
+c_uva = {
+	#860
+	863.1.2 = {
+		holder = 302324		#fictional Nylog Udmurt
+		government = tribal_government
+	}
+	
+	#1066
+	1058.1.2 = {
+		holder = 302325		#fictional Tuhan Udmurt
+	}
+	1096.1.2 = {
+		holder = 302326		#fictional Sektev Udmurt
+	}
+	1137.1.2 = {
+		holder = 302328		#fictional Vokan Udmurt
+	}
+	1175.1.2 = {
+		holder = 302329		#fictional Malyy Udmurt
+	}
+}
+
 
 c_kolyn = {
+	#860
+	863.1.2 = {
+		holder = 302324		#fictional Nylog Udmurt
+		government = tribal_government
+	}
+	
+	#1066
+	1058.1.2 = {
+		holder = 302325		#fictional Tuhan Udmurt
+	}
+	1096.1.2 = {
+		holder = 302326		#fictional Sektev Udmurt
+	}
+	1137.1.2 = {
+		holder = 302328		#fictional Vokan Udmurt
+	}
+	1175.1.2 = {
+		holder = 302329		#fictional Malyy Udmurt
+	}
+}
+
+# c_nukrat FORMERLY IN c_kolyn (barony b_nukrat became its own county; history copied from c_kolyn)
+c_nukrat = {
+	#860
+	863.1.2 = {
+		holder = 302324		#fictional Nylog Udmurt
+		government = tribal_government
+	}
+	
+	#1066
+	1058.1.2 = {
+		holder = 302325		#fictional Tuhan Udmurt
+	}
+	1096.1.2 = {
+		holder = 302326		#fictional Sektev Udmurt
+	}
+	1137.1.2 = {
+		holder = 302328		#fictional Vokan Udmurt
+	}
+	1175.1.2 = {
+		holder = 302329		#fictional Malyy Udmurt
+	}
+}
+
+# c_suna FORMERLY IN c_kolyn (barony b_suna became its own county; history copied from c_kolyn)
+c_suna = {
+	#860
+	863.1.2 = {
+		holder = 302324		#fictional Nylog Udmurt
+		government = tribal_government
+	}
+	
+	#1066
+	1058.1.2 = {
+		holder = 302325		#fictional Tuhan Udmurt
+	}
+	1096.1.2 = {
+		holder = 302326		#fictional Sektev Udmurt
+	}
+	1137.1.2 = {
+		holder = 302328		#fictional Vokan Udmurt
+	}
+	1175.1.2 = {
+		holder = 302329		#fictional Malyy Udmurt
+	}
+}
+
+# c_arkul FORMERLY IN c_kolyn (barony b_arkul became its own county; history copied from c_kolyn)
+c_arkul = {
 	#860
 	863.1.2 = {
 		holder = 302324		#fictional Nylog Udmurt

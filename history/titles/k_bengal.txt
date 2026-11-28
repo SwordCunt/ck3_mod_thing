@@ -441,6 +441,384 @@ c_laksmanavati = {
 	}
 }
 
+# c_laksmanavati_barony FORMERLY IN c_laksmanavati (barony b_laksmanavati became its own county; history copied from c_laksmanavati)
+c_laksmanavati_barony = {
+	1178.1.1 = { change_prosperity_level = 30 }
+
+	755.1.1 = {
+		holder = 190027 #Gopala Pala
+	}
+	769.1.1 = {
+		holder = 190028 #Dharamapala Pala
+	}
+	810.1.1 = {
+		holder = 190004 #Devapala Pala
+	}
+	850.1.1 = {
+		holder = 190005 #Mahendrapala Pala
+	}
+	854.1.1 = {
+		holder = 190008 #Vigrahapala Pala
+	}
+	855.1.1 = {
+		holder = 190009 #Narayanapala Pala
+	}
+	908.1.1 = {
+		holder = 190010 #Rajyapala Pala
+	}
+	940.1.1 = {
+		holder = 190011 #Gopala II Pala
+	}
+	960.1.1 = {
+		holder = 190012 #Vigrahapala II Pala
+	}
+	988.1.1 = {
+		holder = 190013 #Mahipala Pala
+	}
+	1038.1.1 = {
+		holder = 190016 #Nayapala Pala
+	}
+	1055.1.1 = {
+		holder = 190017 #Vigrahapala III Pala
+	}
+	1144.1.1 = {
+		liege = k_bihar
+	}
+	1155.1.1 = {
+		liege = k_bengal
+	}
+	1178.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170275 #Shamsuddin Firoz Shah
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+	}
+}
+
+# c_hazrat_pandua FORMERLY IN c_laksmanavati (barony b_hazrat_pandua became its own county; history copied from c_laksmanavati)
+c_hazrat_pandua = {
+	1178.1.1 = { change_prosperity_level = 30 }
+
+	755.1.1 = {
+		holder = 190027 #Gopala Pala
+	}
+	769.1.1 = {
+		holder = 190028 #Dharamapala Pala
+	}
+	810.1.1 = {
+		holder = 190004 #Devapala Pala
+	}
+	850.1.1 = {
+		holder = 190005 #Mahendrapala Pala
+	}
+	854.1.1 = {
+		holder = 190008 #Vigrahapala Pala
+	}
+	855.1.1 = {
+		holder = 190009 #Narayanapala Pala
+	}
+	908.1.1 = {
+		holder = 190010 #Rajyapala Pala
+	}
+	940.1.1 = {
+		holder = 190011 #Gopala II Pala
+	}
+	960.1.1 = {
+		holder = 190012 #Vigrahapala II Pala
+	}
+	988.1.1 = {
+		holder = 190013 #Mahipala Pala
+	}
+	1038.1.1 = {
+		holder = 190016 #Nayapala Pala
+	}
+	1055.1.1 = {
+		holder = 190017 #Vigrahapala III Pala
+	}
+	1144.1.1 = {
+		liege = k_bihar
+	}
+	1155.1.1 = {
+		liege = k_bengal
+	}
+	1178.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170275 #Shamsuddin Firoz Shah
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+	}
+}
+
+# c_rampur_boalia FORMERLY IN c_laksmanavati (barony b_rampur_boalia became its own county; history copied from c_laksmanavati)
+c_rampur_boalia = {
+	1178.1.1 = { change_prosperity_level = 30 }
+
+	755.1.1 = {
+		holder = 190027 #Gopala Pala
+	}
+	769.1.1 = {
+		holder = 190028 #Dharamapala Pala
+	}
+	810.1.1 = {
+		holder = 190004 #Devapala Pala
+	}
+	850.1.1 = {
+		holder = 190005 #Mahendrapala Pala
+	}
+	854.1.1 = {
+		holder = 190008 #Vigrahapala Pala
+	}
+	855.1.1 = {
+		holder = 190009 #Narayanapala Pala
+	}
+	908.1.1 = {
+		holder = 190010 #Rajyapala Pala
+	}
+	940.1.1 = {
+		holder = 190011 #Gopala II Pala
+	}
+	960.1.1 = {
+		holder = 190012 #Vigrahapala II Pala
+	}
+	988.1.1 = {
+		holder = 190013 #Mahipala Pala
+	}
+	1038.1.1 = {
+		holder = 190016 #Nayapala Pala
+	}
+	1055.1.1 = {
+		holder = 190017 #Vigrahapala III Pala
+	}
+	1144.1.1 = {
+		liege = k_bihar
+	}
+	1155.1.1 = {
+		liege = k_bengal
+	}
+	1178.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170275 #Shamsuddin Firoz Shah
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+	}
+}
+
 b_laksmanavati = {	# within c_laksmanavati
 	855.1.1 = {
 		holder = 190009 #Narayanapala Pala
@@ -455,6 +833,318 @@ b_laksmanavati = {	# within c_laksmanavati
 
 
 c_kotivarsa = {
+	1178.1.1 = { change_prosperity_level = 30 }
+
+	755.1.1 = {
+		holder = 190027 #Gopala Pala
+		liege = d_varendra
+	}
+	769.1.1 = {
+		holder = 190028 #Dharamapala Pala
+	}
+	810.1.1 = {
+		holder = 190004 #Devapala Pala
+	}
+	846.1.1 = {
+		holder = 190103 #Ajatashatru
+		liege = k_bengal
+	}
+	866.1.1 = {
+		holder = 190104 #Udayin
+		liege = d_tirabhukti
+	}
+	870.1.1 = {
+		liege = k_bengal
+	}
+	882.1.1 = {
+		holder = 190105 #Bimbisara
+	}
+	908.1.1 = {
+		holder = 190010 #Rajyapala Pala
+	}
+	940.1.1 = {
+		holder = 190011 #Gopala II Pala
+	}
+	960.1.1 = {
+		holder = 190012 #Vigrahapala II Pala
+	}
+	988.1.1 = {
+		holder = 190013 #Mahipala Pala
+	}
+	1038.1.1 = {
+		holder = 190016 #Nayapala Pala
+	}
+	1055.1.1 = {
+		holder = 190017 #Vigrahapala III Pala
+	}
+	1060.1.1 = {
+		holder = 190051 #Divya Kaivarta
+		liege = d_varendra
+	}
+	1076.1.1 = {
+		holder = 190052 #Rudoka Kaivarta
+	}
+	1078.1.1 = {
+		holder = 190053 #Bhima Kaivarta
+	}
+	1080.1.1 = {
+		holder = 190020 #Ramapala Pala
+	}
+	1120.1.1 = {
+		holder = 190021 #Kumarapala Pala
+	}
+	1125.1.1 = {
+		holder = 190022 #Gopala III Pala
+	}
+	1144.1.1 = {
+		holder = 190023 #Madanapala Pala
+		liege = k_bihar
+	}
+	1155.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1159.1.1 = {
+		holder = 154004 #Valla Sena
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170275 #Shamsuddin Firoz Shah
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+	}
+}
+
+# c_devkot FORMERLY IN c_kotivarsa (barony b_devkot became its own county; history copied from c_kotivarsa)
+c_devkot = {
+	1178.1.1 = { change_prosperity_level = 30 }
+
+	755.1.1 = {
+		holder = 190027 #Gopala Pala
+		liege = d_varendra
+	}
+	769.1.1 = {
+		holder = 190028 #Dharamapala Pala
+	}
+	810.1.1 = {
+		holder = 190004 #Devapala Pala
+	}
+	846.1.1 = {
+		holder = 190103 #Ajatashatru
+		liege = k_bengal
+	}
+	866.1.1 = {
+		holder = 190104 #Udayin
+		liege = d_tirabhukti
+	}
+	870.1.1 = {
+		liege = k_bengal
+	}
+	882.1.1 = {
+		holder = 190105 #Bimbisara
+	}
+	908.1.1 = {
+		holder = 190010 #Rajyapala Pala
+	}
+	940.1.1 = {
+		holder = 190011 #Gopala II Pala
+	}
+	960.1.1 = {
+		holder = 190012 #Vigrahapala II Pala
+	}
+	988.1.1 = {
+		holder = 190013 #Mahipala Pala
+	}
+	1038.1.1 = {
+		holder = 190016 #Nayapala Pala
+	}
+	1055.1.1 = {
+		holder = 190017 #Vigrahapala III Pala
+	}
+	1060.1.1 = {
+		holder = 190051 #Divya Kaivarta
+		liege = d_varendra
+	}
+	1076.1.1 = {
+		holder = 190052 #Rudoka Kaivarta
+	}
+	1078.1.1 = {
+		holder = 190053 #Bhima Kaivarta
+	}
+	1080.1.1 = {
+		holder = 190020 #Ramapala Pala
+	}
+	1120.1.1 = {
+		holder = 190021 #Kumarapala Pala
+	}
+	1125.1.1 = {
+		holder = 190022 #Gopala III Pala
+	}
+	1144.1.1 = {
+		holder = 190023 #Madanapala Pala
+		liege = k_bihar
+	}
+	1155.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1159.1.1 = {
+		holder = 154004 #Valla Sena
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170275 #Shamsuddin Firoz Shah
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+	}
+}
+
+# c_kotivarsa_barony FORMERLY IN c_kotivarsa (barony b_kotivarsa became its own county; history copied from c_kotivarsa)
+c_kotivarsa_barony = {
 	1178.1.1 = { change_prosperity_level = 30 }
 
 	755.1.1 = {
@@ -735,8 +1425,623 @@ c_gauda = {
 
 }
 
+# c_raktamrittika FORMERLY IN c_gauda (barony b_raktamrittika became its own county; history copied from c_gauda)
+c_raktamrittika = {
+	755.1.1 = {
+		holder = 190027 #Gopala Pala
+	}
+	769.1.1 = {
+		holder = 190028 #Dharamapala Pala
+	}
+	810.1.1 = {
+		holder = 190004 #Devapala Pala
+	}
+	850.1.1 = {
+		holder = 190005 #Mahendrapala Pala
+	}
+	854.1.1 = {
+		holder = 190008 #Vigrahapala Pala
+	}
+	855.1.1 = {
+		holder = 190009 #Narayanapala Pala
+	}
+	908.1.1 = {
+		holder = 190010 #Rajyapala Pala
+	}
+	940.1.1 = {
+		holder = 190011 #Gopala II Pala
+	}
+	956.1.1 = {
+		holder = 190089 #Rajyapala Kamboja Pala
+	}
+	990.1.1 = {
+		holder = 190090 #Narayanapala Kamboja Pala
+	}
+	1002.1.1 = {
+		holder = 190091 #Nayapala Kamboja Pala
+	}
+	1026.1.1 = {
+		liege = k_bengal
+	}
+	1040.1.1 = {
+		holder = 191078 #Narasimharjjuna
+	}
+	1178.1.1 = {
+		holder = 154006 # Visvarupa
+		liege = d_nadia
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1203.10.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+		liege = k_bengal
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1212.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1230.1.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170277 #Jallaludin Mahmud
+		liege = d_gauda
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+		liege = k_bengal
+	}
+
+}
+
+# c_agmahl FORMERLY IN c_gauda (barony b_agmahl became its own county; history copied from c_gauda)
+c_agmahl = {
+	755.1.1 = {
+		holder = 190027 #Gopala Pala
+	}
+	769.1.1 = {
+		holder = 190028 #Dharamapala Pala
+	}
+	810.1.1 = {
+		holder = 190004 #Devapala Pala
+	}
+	850.1.1 = {
+		holder = 190005 #Mahendrapala Pala
+	}
+	854.1.1 = {
+		holder = 190008 #Vigrahapala Pala
+	}
+	855.1.1 = {
+		holder = 190009 #Narayanapala Pala
+	}
+	908.1.1 = {
+		holder = 190010 #Rajyapala Pala
+	}
+	940.1.1 = {
+		holder = 190011 #Gopala II Pala
+	}
+	956.1.1 = {
+		holder = 190089 #Rajyapala Kamboja Pala
+	}
+	990.1.1 = {
+		holder = 190090 #Narayanapala Kamboja Pala
+	}
+	1002.1.1 = {
+		holder = 190091 #Nayapala Kamboja Pala
+	}
+	1026.1.1 = {
+		liege = k_bengal
+	}
+	1040.1.1 = {
+		holder = 191078 #Narasimharjjuna
+	}
+	1178.1.1 = {
+		holder = 154006 # Visvarupa
+		liege = d_nadia
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1203.10.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+		liege = k_bengal
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1212.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1230.1.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170277 #Jallaludin Mahmud
+		liege = d_gauda
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+		liege = k_bengal
+	}
+
+}
+
 
 c_radha = {
+	755.1.1 = {
+		holder = 190027 #Gopala Pala
+		liege = k_bengal
+	}
+	769.1.1 = {
+		holder = 190028 #Dharamapala Pala
+	}
+	810.1.1 = {
+		holder = 190004 #Devapala Pala
+	}
+	850.1.1 = {
+		holder = 190005 #Mahendrapala Pala
+	}
+	854.1.1 = {
+		holder = 190008 #Vigrahapala Pala
+	}
+	855.1.1 = {
+		holder = 190009 #Narayanapala Pala
+	}
+	908.1.1 = {
+		holder = 190010 #Rajyapala Pala
+	}
+	940.1.1 = {
+		holder = 190011 #Gopala II Pala
+	}
+	960.1.1 = {
+		holder = 190012 #Vigrahapala II Pala
+	}
+	988.1.1 = {
+		holder = 190013 #Mahipala Pala
+	}
+	1038.1.1 = {
+		holder = 190016 #Nayapala Pala
+	}
+	1055.1.1 = {
+		holder = 190017 #Vigrahapala III Pala
+	}
+	1167.1.1 = {
+		holder = 191137 #Jiban
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170277 #Jallaludin Mahmud
+		liege = d_gauda
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+		liege = k_bengal
+	}
+}
+
+# c_kalyaneshwari FORMERLY IN c_radha (barony b_kalyaneshwari became its own county; history copied from c_radha)
+c_kalyaneshwari = {
+	755.1.1 = {
+		holder = 190027 #Gopala Pala
+		liege = k_bengal
+	}
+	769.1.1 = {
+		holder = 190028 #Dharamapala Pala
+	}
+	810.1.1 = {
+		holder = 190004 #Devapala Pala
+	}
+	850.1.1 = {
+		holder = 190005 #Mahendrapala Pala
+	}
+	854.1.1 = {
+		holder = 190008 #Vigrahapala Pala
+	}
+	855.1.1 = {
+		holder = 190009 #Narayanapala Pala
+	}
+	908.1.1 = {
+		holder = 190010 #Rajyapala Pala
+	}
+	940.1.1 = {
+		holder = 190011 #Gopala II Pala
+	}
+	960.1.1 = {
+		holder = 190012 #Vigrahapala II Pala
+	}
+	988.1.1 = {
+		holder = 190013 #Mahipala Pala
+	}
+	1038.1.1 = {
+		holder = 190016 #Nayapala Pala
+	}
+	1055.1.1 = {
+		holder = 190017 #Vigrahapala III Pala
+	}
+	1167.1.1 = {
+		holder = 191137 #Jiban
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170277 #Jallaludin Mahmud
+		liege = d_gauda
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+		liege = k_bengal
+	}
+}
+
+# c_gopbhum FORMERLY IN c_radha (barony b_gopbhum became its own county; history copied from c_radha)
+c_gopbhum = {
+	755.1.1 = {
+		holder = 190027 #Gopala Pala
+		liege = k_bengal
+	}
+	769.1.1 = {
+		holder = 190028 #Dharamapala Pala
+	}
+	810.1.1 = {
+		holder = 190004 #Devapala Pala
+	}
+	850.1.1 = {
+		holder = 190005 #Mahendrapala Pala
+	}
+	854.1.1 = {
+		holder = 190008 #Vigrahapala Pala
+	}
+	855.1.1 = {
+		holder = 190009 #Narayanapala Pala
+	}
+	908.1.1 = {
+		holder = 190010 #Rajyapala Pala
+	}
+	940.1.1 = {
+		holder = 190011 #Gopala II Pala
+	}
+	960.1.1 = {
+		holder = 190012 #Vigrahapala II Pala
+	}
+	988.1.1 = {
+		holder = 190013 #Mahipala Pala
+	}
+	1038.1.1 = {
+		holder = 190016 #Nayapala Pala
+	}
+	1055.1.1 = {
+		holder = 190017 #Vigrahapala III Pala
+	}
+	1167.1.1 = {
+		holder = 191137 #Jiban
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170277 #Jallaludin Mahmud
+		liege = d_gauda
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+		liege = k_bengal
+	}
+}
+
+# c_kashipur FORMERLY IN c_radha (barony b_kashipur became its own county; history copied from c_radha)
+c_kashipur = {
 	755.1.1 = {
 		holder = 190027 #Gopala Pala
 		liege = k_bengal
@@ -1109,6 +2414,328 @@ c_pundravardhana = {
 	}
 }
 
+# c_mahasthangarh FORMERLY IN c_pundravardhana (barony b_mahasthangarh became its own county; history copied from c_pundravardhana)
+c_mahasthangarh = {
+	755.1.1 = {
+		holder = 190027 #Gopala Pala
+		liege = d_varendra
+	}
+	769.1.1 = {
+		holder = 190028 #Dharamapala Pala
+	}
+	810.1.1 = {
+		holder = 190004 #Devapala Pala
+	}
+	850.1.1 = {
+		holder = 190005 #Mahendrapala Pala
+	}
+	854.1.1 = {
+		holder = 190008 #Vigrahapala Pala
+	}
+	855.1.1 = {
+		holder = 190009 #Narayanapala Pala
+	}
+	908.1.1 = {
+		holder = 190010 #Rajyapala Pala
+	}
+	940.1.1 = {
+		holder = 190011 #Gopala II Pala
+	}
+	960.1.1 = {
+		holder = 190012 #Vigrahapala II Pala
+	}
+	988.1.1 = {
+		holder = 190013 #Mahipala Pala
+	}
+	1038.1.1 = {
+		holder = 190016 #Nayapala Pala
+	}
+	1055.1.1 = {
+		holder = 190017 #Vigrahapala III Pala
+	}
+	#856.1.1 = {
+	#	holder = 190095 #Jarasandha
+	#}
+	#856.1.1 = {
+	#	liege = k_bengal
+	#}
+	#891.1.1 = {
+	#	holder = 190096 #Sahadeva
+	#}#907 return to Pala
+	1060.1.1 = {
+		holder = 190051 #Divya Kaivarta
+		liege = d_varendra
+	}
+	1076.1.1 = {
+		holder = 190052 #Rudoka Kaivarta
+	}
+	1078.1.1 = {
+		holder = 190053 #Bhima Kaivarta
+	}
+	1080.1.1 = {
+		holder = 190020 #Ramapala Pala
+	}
+	1120.1.1 = {
+		holder = 190021 #Kumarapala Pala
+	}
+	1125.1.1 = {
+		holder = 190022 #Gopala III Pala
+	}
+	1144.1.1 = {
+		holder = 190023 #Madanapala Pala
+		liege = k_bihar
+	}
+	1155.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1159.1.1 = {
+		holder = 154004 #Valla Sena
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1220.1.1 = {
+		holder = 170242
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170275 #Shamsuddin Firoz Shah
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+	}
+}
+
+# c_ghoraghat FORMERLY IN c_pundravardhana (barony b_ghoraghat became its own county; history copied from c_pundravardhana)
+c_ghoraghat = {
+	755.1.1 = {
+		holder = 190027 #Gopala Pala
+		liege = d_varendra
+	}
+	769.1.1 = {
+		holder = 190028 #Dharamapala Pala
+	}
+	810.1.1 = {
+		holder = 190004 #Devapala Pala
+	}
+	850.1.1 = {
+		holder = 190005 #Mahendrapala Pala
+	}
+	854.1.1 = {
+		holder = 190008 #Vigrahapala Pala
+	}
+	855.1.1 = {
+		holder = 190009 #Narayanapala Pala
+	}
+	908.1.1 = {
+		holder = 190010 #Rajyapala Pala
+	}
+	940.1.1 = {
+		holder = 190011 #Gopala II Pala
+	}
+	960.1.1 = {
+		holder = 190012 #Vigrahapala II Pala
+	}
+	988.1.1 = {
+		holder = 190013 #Mahipala Pala
+	}
+	1038.1.1 = {
+		holder = 190016 #Nayapala Pala
+	}
+	1055.1.1 = {
+		holder = 190017 #Vigrahapala III Pala
+	}
+	#856.1.1 = {
+	#	holder = 190095 #Jarasandha
+	#}
+	#856.1.1 = {
+	#	liege = k_bengal
+	#}
+	#891.1.1 = {
+	#	holder = 190096 #Sahadeva
+	#}#907 return to Pala
+	1060.1.1 = {
+		holder = 190051 #Divya Kaivarta
+		liege = d_varendra
+	}
+	1076.1.1 = {
+		holder = 190052 #Rudoka Kaivarta
+	}
+	1078.1.1 = {
+		holder = 190053 #Bhima Kaivarta
+	}
+	1080.1.1 = {
+		holder = 190020 #Ramapala Pala
+	}
+	1120.1.1 = {
+		holder = 190021 #Kumarapala Pala
+	}
+	1125.1.1 = {
+		holder = 190022 #Gopala III Pala
+	}
+	1144.1.1 = {
+		holder = 190023 #Madanapala Pala
+		liege = k_bihar
+	}
+	1155.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1159.1.1 = {
+		holder = 154004 #Valla Sena
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1220.1.1 = {
+		holder = 170242
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170275 #Shamsuddin Firoz Shah
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+	}
+}
+
 
 c_suvarnagram = {
 	645.1.1 = {
@@ -1224,8 +2851,675 @@ c_suvarnagram = {
 	#Lasting independence from 1338
 }
 
+# c_bokainagar FORMERLY IN c_suvarnagram (barony b_bokainagar became its own county; history copied from c_suvarnagram)
+c_bokainagar = {
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	725.1.1 = {
+		holder = 190084 #Shantideva Shantideva
+	}
+	750.1.1 = {
+		holder = 190085 #Viradeva Shantideva
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	850.1.1 = {
+		holder = 190005 #Mahendrapala Pala
+	}
+	854.1.1 = {
+		holder = 190008 #Vigrahapala Pala
+	}
+	855.1.1 = {
+		holder = 190009 #Narayanapala Pala
+	}
+	856.1.1 = {
+		holder = 190095 #Jarasandha
+		liege = k_bengal
+	}
+	891.1.1 = {
+		holder = 190096 #Sahadeva
+	}
+	908.1.1 = {
+		holder = 190010 #Rajyapala Pala
+	}
+	940.1.1 = {
+		holder = 190011 #Gopala II Pala
+	}
+	960.1.1 = {
+		holder = 190012 #Vigrahapala II Pala
+	}
+	988.1.1 = {
+		holder = 190013 #Mahipala Pala
+	}
+	1038.1.1 = {
+		holder = 190016 #Nayapala Pala
+	}
+	1055.1.1 = {
+		holder = 190017 #Vigrahapala III Pala
+	}
+	1060.1.1 = {
+		holder = 190051 #Divya Kaivarta
+		liege = d_varendra
+	}
+	1076.1.1 = {
+		holder = 190052 #Rudoka Kaivarta
+	}
+	1078.1.1 = {
+		holder = 190053 #Bhima Kaivarta
+	}
+	1115.1.1 = {
+		holder = 190020 #Ramapala Pala
+	}
+	1120.1.1 = {
+		holder = 190021 #Kumarapala Pala
+	}
+	1125.1.1 = {
+		holder = 190022 #Gopala III Pala
+	}
+	1140.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1159.1.1 = {
+		holder = 154004 #Valla Sena
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1210.1.1 = {
+		holder = 191547 #Kharavana
+		liege = d_vanga
+	}
+	1250.1.1 = {
+		holder = 191548 #Gokuladeva
+	}
+	1270.1.1 = {
+		holder = 191549 #Narayanadeva
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+		liege = k_bengal
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+		liege = d_vanga
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+		liege = k_bengal
+	}
+	#Lasting independence from 1338
+}
+
+# c_dhakeshwari_jatiya_mandir FORMERLY IN c_suvarnagram (barony b_dhakeshwari_jatiya_mandir became its own county; history copied from c_suvarnagram)
+c_dhakeshwari_jatiya_mandir = {
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	725.1.1 = {
+		holder = 190084 #Shantideva Shantideva
+	}
+	750.1.1 = {
+		holder = 190085 #Viradeva Shantideva
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	850.1.1 = {
+		holder = 190005 #Mahendrapala Pala
+	}
+	854.1.1 = {
+		holder = 190008 #Vigrahapala Pala
+	}
+	855.1.1 = {
+		holder = 190009 #Narayanapala Pala
+	}
+	856.1.1 = {
+		holder = 190095 #Jarasandha
+		liege = k_bengal
+	}
+	891.1.1 = {
+		holder = 190096 #Sahadeva
+	}
+	908.1.1 = {
+		holder = 190010 #Rajyapala Pala
+	}
+	940.1.1 = {
+		holder = 190011 #Gopala II Pala
+	}
+	960.1.1 = {
+		holder = 190012 #Vigrahapala II Pala
+	}
+	988.1.1 = {
+		holder = 190013 #Mahipala Pala
+	}
+	1038.1.1 = {
+		holder = 190016 #Nayapala Pala
+	}
+	1055.1.1 = {
+		holder = 190017 #Vigrahapala III Pala
+	}
+	1060.1.1 = {
+		holder = 190051 #Divya Kaivarta
+		liege = d_varendra
+	}
+	1076.1.1 = {
+		holder = 190052 #Rudoka Kaivarta
+	}
+	1078.1.1 = {
+		holder = 190053 #Bhima Kaivarta
+	}
+	1115.1.1 = {
+		holder = 190020 #Ramapala Pala
+	}
+	1120.1.1 = {
+		holder = 190021 #Kumarapala Pala
+	}
+	1125.1.1 = {
+		holder = 190022 #Gopala III Pala
+	}
+	1140.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1159.1.1 = {
+		holder = 154004 #Valla Sena
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1210.1.1 = {
+		holder = 191547 #Kharavana
+		liege = d_vanga
+	}
+	1250.1.1 = {
+		holder = 191548 #Gokuladeva
+	}
+	1270.1.1 = {
+		holder = 191549 #Narayanadeva
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+		liege = k_bengal
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+		liege = d_vanga
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+		liege = k_bengal
+	}
+	#Lasting independence from 1338
+}
+
+# c_nasirabad FORMERLY IN c_suvarnagram (barony b_nasirabad became its own county; history copied from c_suvarnagram)
+c_nasirabad = {
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	725.1.1 = {
+		holder = 190084 #Shantideva Shantideva
+	}
+	750.1.1 = {
+		holder = 190085 #Viradeva Shantideva
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	850.1.1 = {
+		holder = 190005 #Mahendrapala Pala
+	}
+	854.1.1 = {
+		holder = 190008 #Vigrahapala Pala
+	}
+	855.1.1 = {
+		holder = 190009 #Narayanapala Pala
+	}
+	856.1.1 = {
+		holder = 190095 #Jarasandha
+		liege = k_bengal
+	}
+	891.1.1 = {
+		holder = 190096 #Sahadeva
+	}
+	908.1.1 = {
+		holder = 190010 #Rajyapala Pala
+	}
+	940.1.1 = {
+		holder = 190011 #Gopala II Pala
+	}
+	960.1.1 = {
+		holder = 190012 #Vigrahapala II Pala
+	}
+	988.1.1 = {
+		holder = 190013 #Mahipala Pala
+	}
+	1038.1.1 = {
+		holder = 190016 #Nayapala Pala
+	}
+	1055.1.1 = {
+		holder = 190017 #Vigrahapala III Pala
+	}
+	1060.1.1 = {
+		holder = 190051 #Divya Kaivarta
+		liege = d_varendra
+	}
+	1076.1.1 = {
+		holder = 190052 #Rudoka Kaivarta
+	}
+	1078.1.1 = {
+		holder = 190053 #Bhima Kaivarta
+	}
+	1115.1.1 = {
+		holder = 190020 #Ramapala Pala
+	}
+	1120.1.1 = {
+		holder = 190021 #Kumarapala Pala
+	}
+	1125.1.1 = {
+		holder = 190022 #Gopala III Pala
+	}
+	1140.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1159.1.1 = {
+		holder = 154004 #Valla Sena
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1210.1.1 = {
+		holder = 191547 #Kharavana
+		liege = d_vanga
+	}
+	1250.1.1 = {
+		holder = 191548 #Gokuladeva
+	}
+	1270.1.1 = {
+		holder = 191549 #Narayanadeva
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+		liege = k_bengal
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+		liege = d_vanga
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+		liege = k_bengal
+	}
+	#Lasting independence from 1338
+}
+
 
 c_madhupur = {
+	755.1.1 = {
+		holder = 190027 #Gopala Pala
+		liege = d_varendra
+	}
+	769.1.1 = {
+		holder = 190028 #Dharamapala Pala
+	}
+	810.1.1 = {
+		holder = 190004 #Devapala Pala
+	}
+	850.1.1 = {
+		holder = 190005 #Mahendrapala Pala
+	}
+	854.1.1 = {
+		holder = 190008 #Vigrahapala Pala
+	}
+	855.1.1 = {
+		holder = 190009 #Narayanapala Pala
+	}
+	908.1.1 = {
+		holder = 190010 #Rajyapala Pala
+	}
+	940.1.1 = {
+		holder = 190011 #Gopala II Pala
+	}
+	960.1.1 = {
+		holder = 190012 #Vigrahapala II Pala
+	}
+	988.1.1 = {
+		holder = 190013 #Mahipala Pala
+	}
+	1038.1.1 = {
+		holder = 190016 #Nayapala Pala
+	}
+	1055.1.1 = {
+		holder = 190017 #Vigrahapala III Pala
+	}
+	#856.1.1 = {
+	#	holder = 190095 #Jarasandha
+	#}
+	#856.1.1 = {
+	#	liege = k_bengal
+	#}
+	#891.1.1 = {
+	#	holder = 190096 #Sahadeva
+	#}#907 return to Pala
+	1060.1.1 = {
+		holder = 190051 #Divya Kaivarta
+		liege = d_varendra
+	}
+	1076.1.1 = {
+		holder = 190052 #Rudoka Kaivarta
+	}
+	1078.1.1 = {
+		holder = 190053 #Bhima Kaivarta
+	}
+	1115.1.1 = {
+		holder = 190020 #Ramapala Pala
+	}
+	1120.1.1 = {
+		holder = 190021 #Kumarapala Pala
+	}
+	1125.1.1 = {
+		holder = 190022 #Gopala III Pala
+	}
+	1144.1.1 = {
+		holder = 190023 #Madanapala Pala
+		liege = k_bihar
+	}
+	1155.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1159.1.1 = {
+		holder = 154004 #Valla Sena
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1220.1.1 = {
+		holder = 170242
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170275 #Shamsuddin Firoz Shah
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+	}
+}
+
+# c_pabna FORMERLY IN c_madhupur (barony b_pabna became its own county; history copied from c_madhupur)
+c_pabna = {
+	755.1.1 = {
+		holder = 190027 #Gopala Pala
+		liege = d_varendra
+	}
+	769.1.1 = {
+		holder = 190028 #Dharamapala Pala
+	}
+	810.1.1 = {
+		holder = 190004 #Devapala Pala
+	}
+	850.1.1 = {
+		holder = 190005 #Mahendrapala Pala
+	}
+	854.1.1 = {
+		holder = 190008 #Vigrahapala Pala
+	}
+	855.1.1 = {
+		holder = 190009 #Narayanapala Pala
+	}
+	908.1.1 = {
+		holder = 190010 #Rajyapala Pala
+	}
+	940.1.1 = {
+		holder = 190011 #Gopala II Pala
+	}
+	960.1.1 = {
+		holder = 190012 #Vigrahapala II Pala
+	}
+	988.1.1 = {
+		holder = 190013 #Mahipala Pala
+	}
+	1038.1.1 = {
+		holder = 190016 #Nayapala Pala
+	}
+	1055.1.1 = {
+		holder = 190017 #Vigrahapala III Pala
+	}
+	#856.1.1 = {
+	#	holder = 190095 #Jarasandha
+	#}
+	#856.1.1 = {
+	#	liege = k_bengal
+	#}
+	#891.1.1 = {
+	#	holder = 190096 #Sahadeva
+	#}#907 return to Pala
+	1060.1.1 = {
+		holder = 190051 #Divya Kaivarta
+		liege = d_varendra
+	}
+	1076.1.1 = {
+		holder = 190052 #Rudoka Kaivarta
+	}
+	1078.1.1 = {
+		holder = 190053 #Bhima Kaivarta
+	}
+	1115.1.1 = {
+		holder = 190020 #Ramapala Pala
+	}
+	1120.1.1 = {
+		holder = 190021 #Kumarapala Pala
+	}
+	1125.1.1 = {
+		holder = 190022 #Gopala III Pala
+	}
+	1144.1.1 = {
+		holder = 190023 #Madanapala Pala
+		liege = k_bihar
+	}
+	1155.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1159.1.1 = {
+		holder = 154004 #Valla Sena
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1220.1.1 = {
+		holder = 170242
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170275 #Shamsuddin Firoz Shah
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+	}
+}
+
+# c_somapur FORMERLY IN c_madhupur (barony b_somapur became its own county; history copied from c_madhupur)
+c_somapur = {
 	755.1.1 = {
 		holder = 190027 #Gopala Pala
 		liege = d_varendra
@@ -1562,8 +3856,580 @@ c_bikrampur = {
 
 }
 
+# c_ekdala FORMERLY IN c_bikrampur (barony b_ekdala became its own county; history copied from c_bikrampur)
+c_ekdala = {
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	725.1.1 = {
+		holder = 190084 #Shantideva Shantideva
+	}
+	750.1.1 = {
+		holder = 190085 #Viradeva Shantideva
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	866.1.1 = {
+		holder = 190088 #Kantideva Harikela
+	}
+	900.1.1 = {
+		holder = 190068 #Traillokyachandra Chandra
+	}
+	931.1.1 = {
+		holder = 190069 #Srichandra Chandra
+	}
+	975.1.1 = {
+		holder = 190070 #Kalyanachandra Chandra
+	}
+	998.1.1 = {
+		holder = 190071 #Ladachandra Chandra
+	}
+	1020.1.1 = {
+		holder = 190072 #Govindachandra Chandra
+	}
+	1052.1.1 = {
+		holder = 190073 #Jatavarman Bangala Varman
+		liege = d_vanga
+	}
+	1067.1.1 = {
+		holder = 190074 #Harivarman Bangala Varman
+	}
+	1097.1.1 = {
+		holder = 190049 #Samalavarman Bangala Varman
+	}
+	1124.1.1 = {
+		holder = 190083 #Bhojavarman Bangala Varman
+	}
+	1140.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1150.1.1 = {
+		holder = 191539 #Purushottama
+	}
+	1200.1.1 = {
+		holder = 191540 #Madhumathanadeva
+	}
+	1204.1.1 = {
+		liege = d_vanga
+	}
+	1231.1.1 = {
+		holder = 191541 #Vasudeva
+	}
+	1250.1.1 = {
+		holder = 191542 #Damodaradeva
+	}
+	1270.1.1 = {
+		holder = 191543 #Unkown Deva
+	}
+	1285.1.1 = {
+		holder = 191544 #Dasarathadeva
+	}
+	1300.1.1 = {
+		liege = 0
+	}
+
+}
+
+# c_fathabad FORMERLY IN c_bikrampur (barony b_fathabad became its own county; history copied from c_bikrampur)
+c_fathabad = {
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	725.1.1 = {
+		holder = 190084 #Shantideva Shantideva
+	}
+	750.1.1 = {
+		holder = 190085 #Viradeva Shantideva
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	866.1.1 = {
+		holder = 190088 #Kantideva Harikela
+	}
+	900.1.1 = {
+		holder = 190068 #Traillokyachandra Chandra
+	}
+	931.1.1 = {
+		holder = 190069 #Srichandra Chandra
+	}
+	975.1.1 = {
+		holder = 190070 #Kalyanachandra Chandra
+	}
+	998.1.1 = {
+		holder = 190071 #Ladachandra Chandra
+	}
+	1020.1.1 = {
+		holder = 190072 #Govindachandra Chandra
+	}
+	1052.1.1 = {
+		holder = 190073 #Jatavarman Bangala Varman
+		liege = d_vanga
+	}
+	1067.1.1 = {
+		holder = 190074 #Harivarman Bangala Varman
+	}
+	1097.1.1 = {
+		holder = 190049 #Samalavarman Bangala Varman
+	}
+	1124.1.1 = {
+		holder = 190083 #Bhojavarman Bangala Varman
+	}
+	1140.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1150.1.1 = {
+		holder = 191539 #Purushottama
+	}
+	1200.1.1 = {
+		holder = 191540 #Madhumathanadeva
+	}
+	1204.1.1 = {
+		liege = d_vanga
+	}
+	1231.1.1 = {
+		holder = 191541 #Vasudeva
+	}
+	1250.1.1 = {
+		holder = 191542 #Damodaradeva
+	}
+	1270.1.1 = {
+		holder = 191543 #Unkown Deva
+	}
+	1285.1.1 = {
+		holder = 191544 #Dasarathadeva
+	}
+	1300.1.1 = {
+		liege = 0
+	}
+
+}
+
+# c_chandpur FORMERLY IN c_bikrampur (barony b_chandpur became its own county; history copied from c_bikrampur)
+c_chandpur = {
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	725.1.1 = {
+		holder = 190084 #Shantideva Shantideva
+	}
+	750.1.1 = {
+		holder = 190085 #Viradeva Shantideva
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	866.1.1 = {
+		holder = 190088 #Kantideva Harikela
+	}
+	900.1.1 = {
+		holder = 190068 #Traillokyachandra Chandra
+	}
+	931.1.1 = {
+		holder = 190069 #Srichandra Chandra
+	}
+	975.1.1 = {
+		holder = 190070 #Kalyanachandra Chandra
+	}
+	998.1.1 = {
+		holder = 190071 #Ladachandra Chandra
+	}
+	1020.1.1 = {
+		holder = 190072 #Govindachandra Chandra
+	}
+	1052.1.1 = {
+		holder = 190073 #Jatavarman Bangala Varman
+		liege = d_vanga
+	}
+	1067.1.1 = {
+		holder = 190074 #Harivarman Bangala Varman
+	}
+	1097.1.1 = {
+		holder = 190049 #Samalavarman Bangala Varman
+	}
+	1124.1.1 = {
+		holder = 190083 #Bhojavarman Bangala Varman
+	}
+	1140.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1150.1.1 = {
+		holder = 191539 #Purushottama
+	}
+	1200.1.1 = {
+		holder = 191540 #Madhumathanadeva
+	}
+	1204.1.1 = {
+		liege = d_vanga
+	}
+	1231.1.1 = {
+		holder = 191541 #Vasudeva
+	}
+	1250.1.1 = {
+		holder = 191542 #Damodaradeva
+	}
+	1270.1.1 = {
+		holder = 191543 #Unkown Deva
+	}
+	1285.1.1 = {
+		holder = 191544 #Dasarathadeva
+	}
+	1300.1.1 = {
+		liege = 0
+	}
+
+}
+
 
 c_candradvipa = {
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	725.1.1 = {
+		holder = 190084 #Shantideva Shantideva
+		liege = 0
+	}
+	750.1.1 = {
+		holder = 190085 #Viradeva Shantideva
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	866.1.1 = {
+		holder = 190067 #Subarnachandra Chandra
+	}
+	866.1.1 = {
+		liege = d_vanga
+	}
+	900.1.1 = {
+		holder = 190068 #Traillokyachandra Chandra
+	}
+	900.1.1 = {
+		liege = 0
+	}
+	931.1.1 = {
+		holder = 190069 #Srichandra Chandra
+	}
+	975.1.1 = {
+		holder = 190070 #Kalyanachandra Chandra
+	}
+	998.1.1 = {
+		holder = 190071 #Ladachandra Chandra
+	}
+	1020.1.1 = {
+		holder = 190072 #Govindachandra Chandra
+	}
+	1052.1.1 = {
+		holder = 190073 #Jatavarman Bangala Varman
+		liege = d_vanga
+	}
+	1067.1.1 = {
+		holder = 190074 #Harivarman Bangala Varman
+	}
+	1097.1.1 = {
+		holder = 190049 #Samalavarman Bangala Varman
+	}
+	1124.1.1 = {
+		holder = 190083 #Bhojavarman Bangala Varman
+	}
+	1140.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1150.1.1 = {
+		holder = 191539 #Purushottama
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1197.1.1 = {
+		holder = 191551 #Dommanapala
+		liege = 0
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+		liege = k_bengal
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1220.1.1 = {
+		holder = 170262
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170275 #Shamsuddin Firoz Shah
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+	}
+}
+
+# c_bagerhat FORMERLY IN c_candradvipa (barony b_bagerhat became its own county; history copied from c_candradvipa)
+c_bagerhat = {
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	725.1.1 = {
+		holder = 190084 #Shantideva Shantideva
+		liege = 0
+	}
+	750.1.1 = {
+		holder = 190085 #Viradeva Shantideva
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	866.1.1 = {
+		holder = 190067 #Subarnachandra Chandra
+	}
+	866.1.1 = {
+		liege = d_vanga
+	}
+	900.1.1 = {
+		holder = 190068 #Traillokyachandra Chandra
+	}
+	900.1.1 = {
+		liege = 0
+	}
+	931.1.1 = {
+		holder = 190069 #Srichandra Chandra
+	}
+	975.1.1 = {
+		holder = 190070 #Kalyanachandra Chandra
+	}
+	998.1.1 = {
+		holder = 190071 #Ladachandra Chandra
+	}
+	1020.1.1 = {
+		holder = 190072 #Govindachandra Chandra
+	}
+	1052.1.1 = {
+		holder = 190073 #Jatavarman Bangala Varman
+		liege = d_vanga
+	}
+	1067.1.1 = {
+		holder = 190074 #Harivarman Bangala Varman
+	}
+	1097.1.1 = {
+		holder = 190049 #Samalavarman Bangala Varman
+	}
+	1124.1.1 = {
+		holder = 190083 #Bhojavarman Bangala Varman
+	}
+	1140.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1150.1.1 = {
+		holder = 191539 #Purushottama
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1197.1.1 = {
+		holder = 191551 #Dommanapala
+		liege = 0
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+		liege = k_bengal
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1220.1.1 = {
+		holder = 170262
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170275 #Shamsuddin Firoz Shah
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+	}
+}
+
+# c_ishwaripur FORMERLY IN c_candradvipa (barony b_ishwaripur became its own county; history copied from c_candradvipa)
+c_ishwaripur = {
 	645.1.1 = {
 		holder = 191100 #Khadgodyama
 		liege = d_vanga
@@ -1807,6 +4673,270 @@ c_karmanta = {
 	}
 }
 
+# c_tripura FORMERLY IN c_karmanta (barony b_tripura became its own county; history copied from c_karmanta)
+c_tripura = {
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	730.1.1 = {
+		holder = 191103 #Rajarabhata
+	}
+	755.1.1 = {
+		holder = 191105 #Lokhanata
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	866.1.1 = {
+		holder = 190088 #Kantideva Harikela
+		liege = 0
+	}
+	900.1.1 = {
+		holder = 190068 #Traillokyachandra Chandra
+	}
+	931.1.1 = {
+		holder = 190069 #Srichandra Chandra
+	}
+	975.1.1 = {
+		holder = 190070 #Kalyanachandra Chandra
+	}
+	998.1.1 = {
+		holder = 190071 #Ladachandra Chandra
+	}
+	1020.1.1 = {
+		holder = 190072 #Govindachandra Chandra
+	}
+	1052.1.1 = {
+		holder = 190073 #Jatavarman Bangala Varman
+		liege = d_vanga
+	}
+	1067.1.1 = {
+		holder = 190074 #Harivarman Bangala Varman
+	}
+	1097.1.1 = {
+		holder = 190049 #Samalavarman Bangala Varman
+	}
+	1124.1.1 = {
+		holder = 190083 #Bhojavarman Bangala Varman
+	}
+	1140.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1150.1.1 = {
+		holder = 191539 #Purushottama
+	}
+	1204.1.1 = {
+		holder = 191546 #Harikaladeva Ranavankamalla
+		liege = d_vanga
+	}
+	1221.1.1 = {
+		liege = 0
+	}
+	1231.1.1 = {
+		holder = 191541 #Vasudeva
+		liege = d_vanga
+	}
+	1250.1.1 = {
+		holder = 191542 #Damodaradeva
+	}
+	1270.1.1 = {
+		holder = 191543 #Unkown Deva
+	}
+	1285.1.1 = {
+		holder = 191544 #Dasarathadeva
+	}
+	1300.1.1 = {
+		liege = 0
+	}
+}
+
+# c_mainamati FORMERLY IN c_karmanta (barony b_mainamati became its own county; history copied from c_karmanta)
+c_mainamati = {
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	730.1.1 = {
+		holder = 191103 #Rajarabhata
+	}
+	755.1.1 = {
+		holder = 191105 #Lokhanata
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	866.1.1 = {
+		holder = 190088 #Kantideva Harikela
+		liege = 0
+	}
+	900.1.1 = {
+		holder = 190068 #Traillokyachandra Chandra
+	}
+	931.1.1 = {
+		holder = 190069 #Srichandra Chandra
+	}
+	975.1.1 = {
+		holder = 190070 #Kalyanachandra Chandra
+	}
+	998.1.1 = {
+		holder = 190071 #Ladachandra Chandra
+	}
+	1020.1.1 = {
+		holder = 190072 #Govindachandra Chandra
+	}
+	1052.1.1 = {
+		holder = 190073 #Jatavarman Bangala Varman
+		liege = d_vanga
+	}
+	1067.1.1 = {
+		holder = 190074 #Harivarman Bangala Varman
+	}
+	1097.1.1 = {
+		holder = 190049 #Samalavarman Bangala Varman
+	}
+	1124.1.1 = {
+		holder = 190083 #Bhojavarman Bangala Varman
+	}
+	1140.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1150.1.1 = {
+		holder = 191539 #Purushottama
+	}
+	1204.1.1 = {
+		holder = 191546 #Harikaladeva Ranavankamalla
+		liege = d_vanga
+	}
+	1221.1.1 = {
+		liege = 0
+	}
+	1231.1.1 = {
+		holder = 191541 #Vasudeva
+		liege = d_vanga
+	}
+	1250.1.1 = {
+		holder = 191542 #Damodaradeva
+	}
+	1270.1.1 = {
+		holder = 191543 #Unkown Deva
+	}
+	1285.1.1 = {
+		holder = 191544 #Dasarathadeva
+	}
+	1300.1.1 = {
+		liege = 0
+	}
+}
+
+# c_udaipur FORMERLY IN c_karmanta (barony b_udaipur became its own county; history copied from c_karmanta)
+c_udaipur = {
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	730.1.1 = {
+		holder = 191103 #Rajarabhata
+	}
+	755.1.1 = {
+		holder = 191105 #Lokhanata
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	866.1.1 = {
+		holder = 190088 #Kantideva Harikela
+		liege = 0
+	}
+	900.1.1 = {
+		holder = 190068 #Traillokyachandra Chandra
+	}
+	931.1.1 = {
+		holder = 190069 #Srichandra Chandra
+	}
+	975.1.1 = {
+		holder = 190070 #Kalyanachandra Chandra
+	}
+	998.1.1 = {
+		holder = 190071 #Ladachandra Chandra
+	}
+	1020.1.1 = {
+		holder = 190072 #Govindachandra Chandra
+	}
+	1052.1.1 = {
+		holder = 190073 #Jatavarman Bangala Varman
+		liege = d_vanga
+	}
+	1067.1.1 = {
+		holder = 190074 #Harivarman Bangala Varman
+	}
+	1097.1.1 = {
+		holder = 190049 #Samalavarman Bangala Varman
+	}
+	1124.1.1 = {
+		holder = 190083 #Bhojavarman Bangala Varman
+	}
+	1140.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1150.1.1 = {
+		holder = 191539 #Purushottama
+	}
+	1204.1.1 = {
+		holder = 191546 #Harikaladeva Ranavankamalla
+		liege = d_vanga
+	}
+	1221.1.1 = {
+		liege = 0
+	}
+	1231.1.1 = {
+		holder = 191541 #Vasudeva
+		liege = d_vanga
+	}
+	1250.1.1 = {
+		holder = 191542 #Damodaradeva
+	}
+	1270.1.1 = {
+		holder = 191543 #Unkown Deva
+	}
+	1285.1.1 = {
+		holder = 191544 #Dasarathadeva
+	}
+	1300.1.1 = {
+		liege = 0
+	}
+}
+
 
 c_samatata = {
 	645.1.1 = {
@@ -1896,8 +5026,455 @@ c_samatata = {
 	}
 }
 
+# c_chatigama FORMERLY IN c_samatata (barony b_chatigama became its own county; history copied from c_samatata)
+c_chatigama = {
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	725.1.1 = {
+		holder = 190084 #Shantideva Shantideva
+	}
+	750.1.1 = {
+		holder = 190085 #Viradeva Shantideva
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	870.1.1 = {
+		holder = 190088 #Kantideva Harikela
+		liege = 0
+	}
+	900.1.1 = {
+		holder = 190068 #Traillokyachandra Chandra
+	}
+	931.1.1 = {
+		holder = 190069 #Srichandra Chandra
+	}
+	975.1.1 = {
+		holder = 190070 #Kalyanachandra Chandra
+	}
+	998.1.1 = {
+		holder = 190071 #Ladachandra Chandra
+	}
+	1020.1.1 = {
+		holder = 190072 #Govindachandra Chandra
+	}
+	1052.1.1 = {
+		holder = 190073 #Jatavarman Bangala Varman
+		liege = d_vanga
+	}
+	1067.1.1 = {
+		holder = 190074 #Harivarman Bangala Varman
+	}
+	1097.1.1 = {
+		holder = 190049 #Samalavarman Bangala Varman
+	}
+	1124.1.1 = {
+		holder = 190083 #Bhojavarman Bangala Varman
+	}
+	1140.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1150.1.1 = {
+		holder = 191539 #Purushottama
+	}
+	1200.1.1 = {
+		holder = 191540 #Madhumathanadeva
+	}
+	1204.1.1 = {
+		liege = d_vanga
+	}
+	1206.1.1 = {
+		holder = 154006 #Visvarupa Sena
+	}
+	1231.1.1 = {
+		holder = 191541 #Vasudeva
+	}
+	1250.1.1 = {
+		holder = 191542 #Damodaradeva
+	}
+	1270.1.1 = {
+		holder = 191543 #Unkown Deva
+	}
+	1285.1.1 = {
+		holder = 191544 #Dasarathadeva
+	}
+	1300.1.1 = {
+		liege = 0
+	}
+}
+
+# c_candranatha FORMERLY IN c_samatata (barony b_candranatha became its own county; history copied from c_samatata)
+c_candranatha = {
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	725.1.1 = {
+		holder = 190084 #Shantideva Shantideva
+	}
+	750.1.1 = {
+		holder = 190085 #Viradeva Shantideva
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	870.1.1 = {
+		holder = 190088 #Kantideva Harikela
+		liege = 0
+	}
+	900.1.1 = {
+		holder = 190068 #Traillokyachandra Chandra
+	}
+	931.1.1 = {
+		holder = 190069 #Srichandra Chandra
+	}
+	975.1.1 = {
+		holder = 190070 #Kalyanachandra Chandra
+	}
+	998.1.1 = {
+		holder = 190071 #Ladachandra Chandra
+	}
+	1020.1.1 = {
+		holder = 190072 #Govindachandra Chandra
+	}
+	1052.1.1 = {
+		holder = 190073 #Jatavarman Bangala Varman
+		liege = d_vanga
+	}
+	1067.1.1 = {
+		holder = 190074 #Harivarman Bangala Varman
+	}
+	1097.1.1 = {
+		holder = 190049 #Samalavarman Bangala Varman
+	}
+	1124.1.1 = {
+		holder = 190083 #Bhojavarman Bangala Varman
+	}
+	1140.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1150.1.1 = {
+		holder = 191539 #Purushottama
+	}
+	1200.1.1 = {
+		holder = 191540 #Madhumathanadeva
+	}
+	1204.1.1 = {
+		liege = d_vanga
+	}
+	1206.1.1 = {
+		holder = 154006 #Visvarupa Sena
+	}
+	1231.1.1 = {
+		holder = 191541 #Vasudeva
+	}
+	1250.1.1 = {
+		holder = 191542 #Damodaradeva
+	}
+	1270.1.1 = {
+		holder = 191543 #Unkown Deva
+	}
+	1285.1.1 = {
+		holder = 191544 #Dasarathadeva
+	}
+	1300.1.1 = {
+		liege = 0
+	}
+}
+
+# c_pattikera FORMERLY IN c_samatata (barony b_pattikera became its own county; history copied from c_samatata)
+c_pattikera = {
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	725.1.1 = {
+		holder = 190084 #Shantideva Shantideva
+	}
+	750.1.1 = {
+		holder = 190085 #Viradeva Shantideva
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	870.1.1 = {
+		holder = 190088 #Kantideva Harikela
+		liege = 0
+	}
+	900.1.1 = {
+		holder = 190068 #Traillokyachandra Chandra
+	}
+	931.1.1 = {
+		holder = 190069 #Srichandra Chandra
+	}
+	975.1.1 = {
+		holder = 190070 #Kalyanachandra Chandra
+	}
+	998.1.1 = {
+		holder = 190071 #Ladachandra Chandra
+	}
+	1020.1.1 = {
+		holder = 190072 #Govindachandra Chandra
+	}
+	1052.1.1 = {
+		holder = 190073 #Jatavarman Bangala Varman
+		liege = d_vanga
+	}
+	1067.1.1 = {
+		holder = 190074 #Harivarman Bangala Varman
+	}
+	1097.1.1 = {
+		holder = 190049 #Samalavarman Bangala Varman
+	}
+	1124.1.1 = {
+		holder = 190083 #Bhojavarman Bangala Varman
+	}
+	1140.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1150.1.1 = {
+		holder = 191539 #Purushottama
+	}
+	1200.1.1 = {
+		holder = 191540 #Madhumathanadeva
+	}
+	1204.1.1 = {
+		liege = d_vanga
+	}
+	1206.1.1 = {
+		holder = 154006 #Visvarupa Sena
+	}
+	1231.1.1 = {
+		holder = 191541 #Vasudeva
+	}
+	1250.1.1 = {
+		holder = 191542 #Damodaradeva
+	}
+	1270.1.1 = {
+		holder = 191543 #Unkown Deva
+	}
+	1285.1.1 = {
+		holder = 191544 #Dasarathadeva
+	}
+	1300.1.1 = {
+		liege = 0
+	}
+}
+
+# c_karnaphuli FORMERLY IN c_samatata (barony b_karnaphuli became its own county; history copied from c_samatata)
+c_karnaphuli = {
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	725.1.1 = {
+		holder = 190084 #Shantideva Shantideva
+	}
+	750.1.1 = {
+		holder = 190085 #Viradeva Shantideva
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	870.1.1 = {
+		holder = 190088 #Kantideva Harikela
+		liege = 0
+	}
+	900.1.1 = {
+		holder = 190068 #Traillokyachandra Chandra
+	}
+	931.1.1 = {
+		holder = 190069 #Srichandra Chandra
+	}
+	975.1.1 = {
+		holder = 190070 #Kalyanachandra Chandra
+	}
+	998.1.1 = {
+		holder = 190071 #Ladachandra Chandra
+	}
+	1020.1.1 = {
+		holder = 190072 #Govindachandra Chandra
+	}
+	1052.1.1 = {
+		holder = 190073 #Jatavarman Bangala Varman
+		liege = d_vanga
+	}
+	1067.1.1 = {
+		holder = 190074 #Harivarman Bangala Varman
+	}
+	1097.1.1 = {
+		holder = 190049 #Samalavarman Bangala Varman
+	}
+	1124.1.1 = {
+		holder = 190083 #Bhojavarman Bangala Varman
+	}
+	1140.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1150.1.1 = {
+		holder = 191539 #Purushottama
+	}
+	1200.1.1 = {
+		holder = 191540 #Madhumathanadeva
+	}
+	1204.1.1 = {
+		liege = d_vanga
+	}
+	1206.1.1 = {
+		holder = 154006 #Visvarupa Sena
+	}
+	1231.1.1 = {
+		holder = 191541 #Vasudeva
+	}
+	1250.1.1 = {
+		holder = 191542 #Damodaradeva
+	}
+	1270.1.1 = {
+		holder = 191543 #Unkown Deva
+	}
+	1285.1.1 = {
+		holder = 191544 #Dasarathadeva
+	}
+	1300.1.1 = {
+		liege = 0
+	}
+}
+
 
 c_harikela = {
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	730.1.1 = {
+		holder = 191103 #Rajarabhata
+	}
+	755.1.1 = {
+		holder = 191105 #Lokhanata
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	866.1.1 = {
+		holder = 190088 #Kantideva Harikela
+		liege = 0
+	}
+	900.1.1 = {
+		holder = 190068 #Traillokyachandra Chandra
+	}
+	931.1.1 = {
+		holder = 190069 #Srichandra Chandra
+	}
+	975.1.1 = {
+		holder = 190070 #Kalyanachandra Chandra
+	}
+	998.1.1 = {
+		holder = 190071 #Ladachandra Chandra
+	}
+	1020.1.1 = {
+		holder = 190072 #Govindachandra Chandra
+	}
+	1052.1.1 = {
+		holder = 190073 #Jatavarman Bangala Varman
+		liege = d_vanga
+	}
+	1067.1.1 = {
+		holder = 190074 #Harivarman Bangala Varman
+	}
+	1097.1.1 = {
+		holder = 190049 #Samalavarman Bangala Varman
+	}
+	1124.1.1 = {
+		holder = 190083 #Bhojavarman Bangala Varman
+	}
+	1140.1.1 = {
+		holder = 154002 #Vijay Sena
+		liege = k_bengal
+	}
+	1150.1.1 = {
+		holder = 191539 #Purushottama
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 191546 #Harikaladeva Ranavankamalla
+		liege = d_vanga
+	}
+	1221.1.1 = {
+		liege = 0
+	}
+	1231.1.1 = {
+		holder = 191541 #Vasudeva
+		liege = d_vanga
+	}
+	1250.1.1 = {
+		holder = 191542 #Damodaradeva
+	}
+	1270.1.1 = {
+		holder = 191543 #Unkown Deva
+	}
+	1285.1.1 = {
+		holder = 191544 #Dasarathadeva
+	}
+	1300.1.1 = {
+		liege = 0
+	}
+}
+
+# c_tlawng FORMERLY IN c_harikela (barony b_tlawng became its own county; history copied from c_harikela)
+c_tlawng = {
 	645.1.1 = {
 		holder = 191100 #Khadgodyama
 		liege = d_vanga
@@ -2150,6 +5727,254 @@ c_nabadwipa = {
 	}
 }
 
+# c_attahasa FORMERLY IN c_nabadwipa (barony b_attahasa became its own county; history copied from c_nabadwipa)
+c_attahasa = {
+	1178.1.1 = { change_prosperity_level = 30 }
+
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	725.1.1 = {
+		holder = 190084 #Shantideva Shantideva
+	}
+	750.1.1 = {
+		holder = 190085 #Viradeva Shantideva
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	879.1.1 = {
+		holder = 190099 #Dharma
+	}
+	1020.1.1 = {
+		holder = 154000 #Samanta Sena
+	}
+	1020.1.1 = {
+		liege = k_bengal
+	}
+	1132.1.1 = {
+		liege = 0
+	}
+	1140.1.1 = {
+		liege = k_bengal
+	}
+	1178.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1220.1.1 = {
+		holder = 170263
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170275 #Shamsuddin Firoz Shah
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+	}
+}
+
+# c_santipura FORMERLY IN c_nabadwipa (barony b_santipura became its own county; history copied from c_nabadwipa)
+c_santipura = {
+	1178.1.1 = { change_prosperity_level = 30 }
+
+	645.1.1 = {
+		holder = 191100 #Khadgodyama
+		liege = d_vanga
+	}
+	675.1.1 = {
+		holder = 191101 #Jatakhadga
+	}
+	700.1.1 = {
+		holder = 191102 #Devakhadga
+	}
+	725.1.1 = {
+		holder = 190084 #Shantideva Shantideva
+	}
+	750.1.1 = {
+		holder = 190085 #Viradeva Shantideva
+	}
+	802.1.1 = {
+		holder = 190086 #Ananadeva Shantideva
+	}
+	841.1.1 = {
+		holder = 190087 #Bhavadeva Shantideva
+	}
+	879.1.1 = {
+		holder = 190099 #Dharma
+	}
+	1020.1.1 = {
+		holder = 154000 #Samanta Sena
+	}
+	1020.1.1 = {
+		liege = k_bengal
+	}
+	1132.1.1 = {
+		liege = 0
+	}
+	1140.1.1 = {
+		liege = k_bengal
+	}
+	1178.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1220.1.1 = {
+		holder = 170263
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170275 #Shamsuddin Firoz Shah
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+	}
+}
+
 
 c_saptagrama = {
 	755.1.1 = {
@@ -2268,8 +6093,488 @@ c_saptagrama = {
 	}
 }
 
+# c_pandua FORMERLY IN c_saptagrama (barony b_pandua became its own county; history copied from c_saptagrama)
+c_pandua = {
+	755.1.1 = {
+		holder = 191152 #Adnata
+		liege = d_suhma
+	}
+	800.1.1 = {
+		holder = 191153 #Bhusura
+	}
+	850.1.1 = {
+		holder = 191154 #Madhavasura
+	}
+	880.1.1 = {
+		holder = 191155 #Adityasura
+	}
+	900.1.1 = {
+		holder = 191156 #Yaminisura
+	}
+	940.1.1 = {
+		holder = 191157 #Varendrasura
+	}
+	980.1.1 = {
+		holder = 191158 #Anusura
+	}
+	1020.1.1 = {
+		holder = 191159 #Bhanusura
+	}
+	1040.1.1 = {
+		holder = 191160 #Ranasura
+	}
+	1060.1.1 = {
+		holder = 191073	#Jayasimha
+	}
+	1065.1.1 = {
+		holder = 191076	#Rudrasikhara
+		liege = k_bengal
+	}
+	1178.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1220.1.1 = {
+		holder = 170263
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1244.1.1 = {
+		holder = 191212 #Narasimha 	#Gangas Conquer Southern Radha
+		liege = k_orissa
+	}
+	1255.1.1 = {	#Retaken
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+		liege = k_bengal
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170276 #Shihabudin Bughda
+		liege = d_suhma
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+		liege = k_bengal
+	}
+}
+
+# c_kumarhati FORMERLY IN c_saptagrama (barony b_kumarhati became its own county; history copied from c_saptagrama)
+c_kumarhati = {
+	755.1.1 = {
+		holder = 191152 #Adnata
+		liege = d_suhma
+	}
+	800.1.1 = {
+		holder = 191153 #Bhusura
+	}
+	850.1.1 = {
+		holder = 191154 #Madhavasura
+	}
+	880.1.1 = {
+		holder = 191155 #Adityasura
+	}
+	900.1.1 = {
+		holder = 191156 #Yaminisura
+	}
+	940.1.1 = {
+		holder = 191157 #Varendrasura
+	}
+	980.1.1 = {
+		holder = 191158 #Anusura
+	}
+	1020.1.1 = {
+		holder = 191159 #Bhanusura
+	}
+	1040.1.1 = {
+		holder = 191160 #Ranasura
+	}
+	1060.1.1 = {
+		holder = 191073	#Jayasimha
+	}
+	1065.1.1 = {
+		holder = 191076	#Rudrasikhara
+		liege = k_bengal
+	}
+	1178.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1220.1.1 = {
+		holder = 170263
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1244.1.1 = {
+		holder = 191212 #Narasimha 	#Gangas Conquer Southern Radha
+		liege = k_orissa
+	}
+	1255.1.1 = {	#Retaken
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+		liege = k_bengal
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170276 #Shihabudin Bughda
+		liege = d_suhma
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+		liege = k_bengal
+	}
+}
+
 
 c_vijayapura = {
+	755.1.1 = {
+		holder = 190027 #Gopala Pala
+	}
+	769.1.1 = {
+		holder = 190028 #Dharamapala Pala
+	}
+	810.1.1 = {
+		holder = 190004 #Devapala Pala
+	}
+	823.1.1 = {
+		holder = 190097 #Biswajit
+	}
+	852.1.1 = {
+		holder = 190098 #Satyajit
+	}
+	956.1.1 = {
+		holder = 190089 #Rajyapala Kamboja Pala
+		liege = d_suhma
+	}
+	990.1.1 = {
+		holder = 190090 #Narayanapala Kamboja Pala
+	}
+	1002.1.1 = {
+		holder = 190091 #Gaudapati Kamboja Pala
+	}
+	1020.1.1 = {
+		holder = 154000 #Samanta Sena
+		liege = k_bengal
+	}
+	1132.1.1 = {
+		liege = 0
+	}
+	1167.1.1 = {
+		holder = 191137 #Jiban
+		liege = k_bengal
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+		liege = k_bengal
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1220.1.1 = {
+		holder = 170263
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170275 #Shamsuddin Firoz Shah
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+	}
+}
+
+# c_visnupura FORMERLY IN c_vijayapura (barony b_visnupura became its own county; history copied from c_vijayapura)
+c_visnupura = {
+	755.1.1 = {
+		holder = 190027 #Gopala Pala
+	}
+	769.1.1 = {
+		holder = 190028 #Dharamapala Pala
+	}
+	810.1.1 = {
+		holder = 190004 #Devapala Pala
+	}
+	823.1.1 = {
+		holder = 190097 #Biswajit
+	}
+	852.1.1 = {
+		holder = 190098 #Satyajit
+	}
+	956.1.1 = {
+		holder = 190089 #Rajyapala Kamboja Pala
+		liege = d_suhma
+	}
+	990.1.1 = {
+		holder = 190090 #Narayanapala Kamboja Pala
+	}
+	1002.1.1 = {
+		holder = 190091 #Gaudapati Kamboja Pala
+	}
+	1020.1.1 = {
+		holder = 154000 #Samanta Sena
+		liege = k_bengal
+	}
+	1132.1.1 = {
+		liege = 0
+	}
+	1167.1.1 = {
+		holder = 191137 #Jiban
+		liege = k_bengal
+	}
+	1179.1.1 = {
+		holder = 154005 #Laksmana Sena
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+		liege = k_bengal
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1220.1.1 = {
+		holder = 170263
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1246.1.1 = {
+		holder = 170268 #Tughlaq Tamar Khan
+	}
+	1247.1.1 = {
+		holder = 170269 #Jalaluddin Masud Jani
+	}
+	1251.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170275 #Shamsuddin Firoz Shah
+	}
+	1322.1.1 = {
+		holder = 170278 #Ghiyasuddin Bahadur
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+	}
+}
+
+# c_umardan FORMERLY IN c_vijayapura (barony b_umardan became its own county; history copied from c_vijayapura)
+c_umardan = {
 	755.1.1 = {
 		holder = 190027 #Gopala Pala
 	}
@@ -2599,6 +6904,159 @@ c_mallabhum = {
 
 }
 
+# c_baghmundi FORMERLY IN c_mallabhum (barony b_baghmundi became its own county; history copied from c_mallabhum)
+c_baghmundi = {
+	695.1.1 = {
+		holder = 191106	#Adi Malla
+	}
+	710.1.1 = {
+		holder = 191107	#Jai
+	}
+	720.1.1 = {
+		holder = 191108 #Benu
+	}
+	733.1.1 = {
+		holder = 191109 #Kinu
+	}
+	742.1.1 = {
+		holder = 191110 #Indra
+	}
+	755.1.1 = {
+		liege = k_bengal
+	}
+	757.1.1 = {
+		holder = 191111 #Kau
+	}
+	764.1.1 = {
+		holder = 191112 #Jhau
+	}
+	775.1.1 = {
+		holder = 191113 #Shur
+	}
+	795.1.1 = {
+		holder = 191114 #Kanak
+	}
+	807.1.1 = {
+		holder = 191115 #Kandarpa
+	}
+	828.1.1 = {
+		holder = 191116 #Sanatan
+	}
+	841.1.1 = {
+		holder = 191117 #Kharga
+	}
+	862.1.1 = {
+		holder = 191118 #Durjay
+	}
+	906.1.1 = {
+		holder = 191119 #Yadav
+	}
+	919.1.1 = {
+		holder = 191120 #Jagat
+	}
+	931.1.1 = {
+		holder = 191121 #Birat
+	}
+	946.1.1 = {
+		holder = 191122 #Mahadev
+	}
+	956.1.1 = {
+		liege = d_suhma
+	}
+	977.1.1 = {
+		holder = 191123 #Durgadas
+	}
+	994.1.1 = {
+		holder = 191124 #Jagat
+	}
+	1007.1.1 = {
+		holder = 191125 #Ananta
+	}
+	1015.1.1 = {
+		holder = 191126 #Rup
+	}
+	1029.1.1 = {
+		holder = 191127 #Sundar
+	}
+	1053.1.1 = {
+		holder = 191128 #Kumud
+	}
+	1074.1.1 = {
+		holder = 191129 #Krishna
+	}
+	1084.1.1 = {
+		holder = 191130 #Rup
+	}
+	1097.1.1 = {
+		holder = 191131 #Prakash
+	}
+	1102.1.1 = {
+		holder = 191132 #Pratap
+	}
+	1110.1.1 = { liege = k_bengal }
+	1113.1.1 = {
+		holder = 191133 #Sindur
+	}
+	1129.1.1 = {
+		holder = 191134 #Sukhomoy
+	}
+	1142.1.1 = {
+		holder = 191135 #Banamali
+	}
+	1156.1.1 = {
+		holder = 191136 #Jadu
+	}
+	1167.1.1 = {
+		holder = 191137 #Jiban
+	}
+	1185.1.1 = {
+		holder = 191138 #Ram
+	}
+	1209.1.1 = {
+		holder = 191139 #Gobinda
+	}
+	1240.1.1 = {
+		holder = 191140 #Bhim
+	}
+	1244.1.1 = {
+		liege = k_orissa #Gangas Conquer Southern Radha
+	}
+	1255.1.1 = {	
+		liege = k_bengal #Retaken
+	}
+	1263.1.1 = {
+		holder = 191141 #Katar
+	}
+	1295.1.1 = {
+		holder = 191142 #Prithvi
+	}
+	1319.1.1 = {
+		holder = 191143 #Tapa
+	}
+	1334.1.1 = {
+		holder = 191144 #Dinabandhu
+	}
+	1345.1.1 = {
+		holder = 191145 #Kinu
+	}
+	1358.1.1 = {
+		holder = 191146 #Shur
+	}
+	1370.1.1 = {
+		holder = 191147 #Shiv Singh
+	}
+	1407.1.1 = {
+		holder = 191148 #Madan
+	}
+	1420.1.1 = {
+		holder = 191149 #Durjay
+	}
+	1437.1.1 = {
+		holder = 191150 #Uday
+	}
+
+}
+
 
 c_tamralipti = {
 	755.1.1 = {
@@ -2723,8 +7181,497 @@ c_tamralipti = {
 	}
 }
 
+# c_sagardwip FORMERLY IN c_tamralipti (barony b_sagardwip became its own county; history copied from c_tamralipti)
+c_sagardwip = {
+	755.1.1 = {
+		holder = 191152 #Adnata
+		liege = d_suhma
+	}
+	800.1.1 = {
+		holder = 191153 #Bhusura
+	}
+	850.1.1 = {
+		holder = 191154 #Madhavasura
+	}
+	880.1.1 = {
+		holder = 191155 #Adityasura
+	}
+	900.1.1 = {
+		holder = 191156 #Yaminisura
+	}
+	940.1.1 = {
+		holder = 191157 #Varendrasura
+	}
+	980.1.1 = {
+		holder = 191158 #Anusura
+	}
+	1020.1.1 = {
+		holder = 191159 #Bhanusura
+	}
+	1040.1.1 = {
+		holder = 191160 #Ranasura
+	}
+	1060.1.1 = {
+		holder = 191073	#Jayasimha
+	}
+	1065.1.1 = {
+		holder = 191076	#Rudrasikhara
+		liege = k_bengal
+	}
+	1120.1.1 = {
+		holder = 190021 #Kumarapala Pala
+	}
+	1125.1.1 = {
+		holder = 190022 #Gopala III Pala
+	}
+	1178.1.1 = {
+		holder = 191551 # Dommanapala (attested as having declared independence here in 1196)
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1220.1.1 = {
+		holder = 191139 #Gobinda
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1244.1.1 = {
+		holder = 191212 #Narasimha 	#Gangas Conquer Southern Radha
+		liege = k_orissa
+	}
+	1255.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+		liege = k_bengal
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170276 #Shihabudin Bughda
+		liege = d_suhma
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+		liege = k_bengal
+	}
+}
+
+# c_chatrabhog FORMERLY IN c_tamralipti (barony b_chatrabhog became its own county; history copied from c_tamralipti)
+c_chatrabhog = {
+	755.1.1 = {
+		holder = 191152 #Adnata
+		liege = d_suhma
+	}
+	800.1.1 = {
+		holder = 191153 #Bhusura
+	}
+	850.1.1 = {
+		holder = 191154 #Madhavasura
+	}
+	880.1.1 = {
+		holder = 191155 #Adityasura
+	}
+	900.1.1 = {
+		holder = 191156 #Yaminisura
+	}
+	940.1.1 = {
+		holder = 191157 #Varendrasura
+	}
+	980.1.1 = {
+		holder = 191158 #Anusura
+	}
+	1020.1.1 = {
+		holder = 191159 #Bhanusura
+	}
+	1040.1.1 = {
+		holder = 191160 #Ranasura
+	}
+	1060.1.1 = {
+		holder = 191073	#Jayasimha
+	}
+	1065.1.1 = {
+		holder = 191076	#Rudrasikhara
+		liege = k_bengal
+	}
+	1120.1.1 = {
+		holder = 190021 #Kumarapala Pala
+	}
+	1125.1.1 = {
+		holder = 190022 #Gopala III Pala
+	}
+	1178.1.1 = {
+		holder = 191551 # Dommanapala (attested as having declared independence here in 1196)
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1220.1.1 = {
+		holder = 191139 #Gobinda
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1244.1.1 = {
+		holder = 191212 #Narasimha 	#Gangas Conquer Southern Radha
+		liege = k_orissa
+	}
+	1255.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+		liege = k_bengal
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170276 #Shihabudin Bughda
+		liege = d_suhma
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+		liege = k_bengal
+	}
+}
+
+# c_chandraketugarh FORMERLY IN c_tamralipti (barony b_chandraketugarh became its own county; history copied from c_tamralipti)
+c_chandraketugarh = {
+	755.1.1 = {
+		holder = 191152 #Adnata
+		liege = d_suhma
+	}
+	800.1.1 = {
+		holder = 191153 #Bhusura
+	}
+	850.1.1 = {
+		holder = 191154 #Madhavasura
+	}
+	880.1.1 = {
+		holder = 191155 #Adityasura
+	}
+	900.1.1 = {
+		holder = 191156 #Yaminisura
+	}
+	940.1.1 = {
+		holder = 191157 #Varendrasura
+	}
+	980.1.1 = {
+		holder = 191158 #Anusura
+	}
+	1020.1.1 = {
+		holder = 191159 #Bhanusura
+	}
+	1040.1.1 = {
+		holder = 191160 #Ranasura
+	}
+	1060.1.1 = {
+		holder = 191073	#Jayasimha
+	}
+	1065.1.1 = {
+		holder = 191076	#Rudrasikhara
+		liege = k_bengal
+	}
+	1120.1.1 = {
+		holder = 190021 #Kumarapala Pala
+	}
+	1125.1.1 = {
+		holder = 190022 #Gopala III Pala
+	}
+	1178.1.1 = {
+		holder = 191551 # Dommanapala (attested as having declared independence here in 1196)
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1220.1.1 = {
+		holder = 191139 #Gobinda
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1244.1.1 = {
+		holder = 191212 #Narasimha 	#Gangas Conquer Southern Radha
+		liege = k_orissa
+	}
+	1255.1.1 = {
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+		liege = k_bengal
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170276 #Shihabudin Bughda
+		liege = d_suhma
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+		liege = k_bengal
+	}
+}
+
 
 c_midnapore = {
+	755.1.1 = {
+		holder = 191152 #Adnata
+		liege = d_suhma
+	}
+	800.1.1 = {
+		holder = 191153 #Bhusura
+	}
+	850.1.1 = {
+		holder = 191154 #Madhavasura
+	}
+	880.1.1 = {
+		holder = 191155 #Adityasura
+	}
+	900.1.1 = {
+		holder = 191156 #Yaminisura
+	}
+	940.1.1 = {
+		holder = 191157 #Varendrasura
+	}
+	980.1.1 = {
+		holder = 191158 #Anusura
+	}
+	1020.1.1 = {
+		holder = 191159 #Bhanusura
+	}
+	1040.1.1 = {
+		holder = 191160 #Ranasura
+	}
+	1060.1.1 = {
+		holder = 191073	#Jayasimha
+	}
+	1110.1.1 = {
+		liege = k_bengal
+	}
+	1178.1.1 = {
+		holder = 191551 # Dommanapala
+	}
+	1204.1.1 = {
+		holder = 170252 #Muhammad Bakhtiyar
+	}
+	1206.1.1 = {
+		holder = 170253 #Muhammad Shiran
+	}
+	1208.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1210.1.1 = {
+		holder = 170254 #Ali Mardan
+	}
+	1211.1.1 = {
+		holder = 170255 #Ghiyasuddin Iwaj
+	}
+	1220.1.1 = {
+		holder = 191139 #Gobinda
+	}
+	1227.1.1 = {
+		holder = 170200 #Nasiruddin Mahmud
+	}
+	1229.1.1 = {
+		holder = 170263 #Alauddin Daulat
+	}
+	1229.6.1 = {
+		holder = 170262 #Malik Balkha
+	}
+	1232.1.1 = {
+		holder = 170264 #Alauddin Jani
+	}
+	1233.1.1 = {
+		holder = 170265 #Saifuddin Aibak
+	}
+	1236.1.1 = {
+		holder = 170266 #Awar Khan Aibak
+	}
+	1236.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1244.1.1 = {
+		holder = 191212 #Narasimha 	#Gangas Conquer Southern Radha
+		liege = k_orissa
+	}
+	1255.1.1 = {	#Retaken
+		holder = 170270 #Malik Ikhtiyaruddin Iuzbak
+		liege = k_bengal
+	}
+	1257.1.1 = {
+		holder = 170271 #Ijjauddin Balban Iuzbaki
+	}
+	1259.1.1 = {
+		holder = 170272 #Tatar Khan
+	}
+	1268.1.1 = {
+		holder = 170273 #Sher Khan
+	}
+	1272.1.1 = {
+		holder = 170274 #Amin Khan
+	}
+	1272.12.1 = {
+		holder = 170267 #Tughral Tughan Khan
+	}
+	1281.1.1 = {
+		holder = 170211 #Bughra Khan
+	}
+	1291.1.1 = {
+		holder = 170215 #Rukunuddin Kaikaus
+	}
+	1300.1.1 = {
+		holder = 170276 #Shihabudin Bughda
+		liege = d_suhma
+	}
+	1328.6.1 = {
+		holder = 170282 #Bahram Khan
+		liege = k_bengal
+	}
+}
+
+# c_dantan FORMERLY IN c_midnapore (barony b_dantan became its own county; history copied from c_midnapore)
+c_dantan = {
 	755.1.1 = {
 		holder = 191152 #Adnata
 		liege = d_suhma

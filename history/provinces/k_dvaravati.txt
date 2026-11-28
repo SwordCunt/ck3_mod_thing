@@ -116,6 +116,9 @@
 }
 ####b_chan_sen
 10968 = { #CHAN_SEN
+	# culture/faith/rite copied from the capital of c_lop_buri (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = city_holding
 	1066.1.1 = {
 		districts = {
@@ -142,6 +145,9 @@
 }
 ####b_sri_thep
 10910 = {
+	# culture/faith/rite copied from the capital of c_lop_buri (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = city_holding
 	867.1.1 = {
 		districts = {
@@ -267,6 +273,9 @@
 }
 ####b_uthai_thani
 10969 = { #UTHAI_THANI
+	# culture/faith/rite copied from the capital of c_khu_bua (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -321,6 +330,9 @@
 }
 ####b_mueang_sing
 12505 = { #MUEANG_SING
+	# culture/faith/rite copied from the capital of c_khu_bua (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -464,6 +476,9 @@
 }
 ####b_bangkok
 10950 = { #BANGKOK
+	# culture/faith/rite copied from the capital of c_nakhon_pathom (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -526,6 +541,9 @@
 }
 ####b_ayuthia
 10994 = { #AYUTHIA
+	# culture/faith/rite copied from the capital of c_nakhon_pathom (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -580,6 +598,9 @@
 }
 ####b_u_thong
 12852 = { #U_THONG
+	# culture/faith/rite copied from the capital of c_nakhon_pathom (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = castle_holding
 
 	867.1.1 = {
@@ -696,14 +717,29 @@
 }
 ####b_sainyabuli
 12503 = { #SAINYABULI
-	holding = none
+	# culture/faith/rite copied from the capital of c_luang_prabang (barony became its own county)
+	culture = tai
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = mahayana
+	}
 }
 ####b_muang_ngoi
 11467 = { #MUANG_NGOI
-	holding = none
+	# culture/faith/rite copied from the capital of c_luang_prabang (barony became its own county)
+	culture = tai
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = mahayana
+	}
 }
 ####b_muang_souy
 10967 = { #MUANG_SOUY
+	# culture/faith/rite copied from the capital of c_luang_prabang (barony became its own county)
+	culture = tai
+	rite = satsana_phi
 	holding = church_holding
 
 	867.1.1 = {
@@ -736,6 +772,7 @@
 	}
 
 	1178.1.1 = {
+		rite = mahayana
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -815,10 +852,16 @@
 }
 ####b_moeng_phong
 12879 = { #MOENG_PHONG
-	holding = none
+	# culture/faith/rite copied from the capital of c_chiang_khaeng (barony became its own county)
+	culture = tai
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ####b_pak_beng
 11451 = { #PAK_BENG
+	# culture/faith/rite copied from the capital of c_chiang_khaeng (barony became its own county)
+	culture = tai
+	rite = satsana_phi
 	holding = church_holding
 
 	867.1.1 = {
@@ -916,10 +959,16 @@
 }
 ####b_muang_thong
 10945 = { #MUANG_THONG
-	holding = none
+	# culture/faith/rite copied from the capital of c_nan_asia (barony became its own county)
+	culture = tai
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ####b_chiang_klang
 10962 = { #CHIANG_KLANG
+	# culture/faith/rite copied from the capital of c_nan_asia (barony became its own county)
+	culture = tai
+	rite = satsana_phi
 	holding = church_holding
 
 	867.1.1 = {
@@ -1037,6 +1086,9 @@
 }
 ####b_mong_hang
 10896 = { #MONG_HANG
+	# culture/faith/rite copied from the capital of c_ngoenyang (barony became its own county)
+	culture = tai
+	rite = theravada
 	holding = city_holding
 
 	867.1.1 = {
@@ -1085,7 +1137,10 @@
 }
 ####b_chiang_rai
 12501 = { #CHIANG_RAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_ngoenyang (barony became its own county)
+	culture = tai
+	rite = theravada
+	holding = castle_holding # formerly empty
 }
 ##d_sukhothai
 ###c_chakangrao
@@ -1148,6 +1203,9 @@
 }
 ####b_kamphaeng_phet
 10955 = { #KAMPHAENG_PHET
+	# culture/faith/rite copied from the capital of c_chakangrao (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1187,7 +1245,10 @@
 }
 ####b_thap_chumphon
 12851 = { #THAP_CHUMPHON
-	holding = none
+	# culture/faith/rite copied from the capital of c_chakangrao (barony became its own county)
+	culture = mon
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_phetchabun
 ####b_phetchabun
@@ -1249,6 +1310,9 @@
 }
 ####b_phitsanulok
 10953 = { #PHITSANULOK
+	# culture/faith/rite copied from the capital of c_phetchabun (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1294,11 +1358,17 @@
 }
 ####b_phichit
 10954 = { #PHICHIT
-	holding = none
+	# culture/faith/rite copied from the capital of c_phetchabun (barony became its own county)
+	culture = mon
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_srideb
 10818 = { #SRIDEB
-	holding = none
+	# culture/faith/rite copied from the capital of c_phetchabun (barony became its own county)
+	culture = mon
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_sukhothai
 ####b_sukhothai
@@ -1378,10 +1448,16 @@
 }
 ####b_si_satchanalai
 12854 = { #SI_SATCHANALAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_sukhothai (barony became its own county)
+	culture = mon
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_sawangkaburi
 10963 = { #SAWANGKABURI
+	# culture/faith/rite copied from the capital of c_sukhothai (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1424,7 +1500,10 @@
 }
 ####b_ban_lan
 12857 = { #BAN_LAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_sukhothai (barony became its own county)
+	culture = mon
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_lampang
 ####b_lampang
@@ -1488,12 +1567,17 @@
 }
 ####b_phayao
 12855 = { #PHAYAO
-	holding = none
+	# culture/faith/rite copied from the capital of c_lampang (barony became its own county)
+	culture = mon
+	rite = mahayana
+	holding = castle_holding # formerly empty
 
 	1058.1.1 = {
 		holding = temple_citadel_holding
 	}
 	1066.1.1 = {
+		culture = tai
+		rite = theravada
 		districts = {
 			district = {
 				type = temple_citadel_holding_district
@@ -1522,6 +1606,9 @@
 }
 ####b_phrae
 11448 = { #PHRAE
+	# culture/faith/rite copied from the capital of c_lampang (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1530,6 +1617,8 @@
 	}
 
 	1066.1.1 = {
+		culture = tai
+		rite = theravada
 		districts = {
 			district = {
 				type = city_holding_district
@@ -1626,6 +1715,9 @@
 }
 ####b_THAI_Chumpon
 11434 = { #THAI_CHUMPON
+	# culture/faith/rite copied from the capital of c_THAI_phetchaburi (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1659,11 +1751,17 @@
 }
 ####b_THAI_Singkhon
 11435 = { #THAI_SINGKHON
-	holding = none
+	# culture/faith/rite copied from the capital of c_THAI_phetchaburi (barony became its own county)
+	culture = mon
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_THAI_Na_Rang
 11436 = { #THAI_NA_RANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_THAI_phetchaburi (barony became its own county)
+	culture = mon
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_THAI_tenasserim
 ####b_THAI_Tenasserim
@@ -1725,6 +1823,9 @@
 }
 ####b_THAI_Mergui
 11433 = { #THAI_MERGUI
+	# culture/faith/rite copied from the capital of c_THAI_tenasserim (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1759,6 +1860,9 @@
 }
 ####b_THAI_Kra_Buri
 11431 = { #THAI_KRA_BURI
+	# culture/faith/rite copied from the capital of c_THAI_tenasserim (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1841,6 +1945,9 @@
 }
 ####b_dawei
 10996 = { #DAWEI
+	# culture/faith/rite copied from the capital of c_thanbyuzayat (barony became its own county)
+	culture = karen
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1869,8 +1976,11 @@
 }
 ####b_ye
 10997 = { #YE
+	# culture/faith/rite copied from the capital of c_thanbyuzayat (barony became its own county)
+	culture = karen
+	rite = mahayana
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	1178.1.1 = {
 		holding = city_holding
@@ -1948,10 +2058,16 @@
 }
 ####b_mae_sot
 10964 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_hlaingbwe (barony became its own county)
+	culture = karen
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_mueang_tak
 11447 = {
+	# culture/faith/rite copied from the capital of c_hlaingbwe (barony became its own county)
+	culture = karen
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -2105,6 +2221,9 @@
 }
 ####b_chiang_mai
 11450 = {
+	# culture/faith/rite copied from the capital of c_haripunjaya (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -2162,11 +2281,17 @@
 }
 ####b_chom_thong
 11495 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_haripunjaya (barony became its own county)
+	culture = mon
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_phrao
 12856 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_haripunjaya (barony became its own county)
+	culture = mon
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_mae_hong_son
 ####b_mae_hong_son
@@ -2235,7 +2360,10 @@
 }
 ####b_pai
 11494 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_mae_hong_son (barony became its own county)
+	culture = karen
+	rite = mahayana
+	holding = castle_holding # formerly empty
 
 	1070.1.1 = {
 		holding = city_holding
@@ -2259,6 +2387,9 @@
 }
 ####b_karen
 11496 = {
+	# culture/faith/rite copied from the capital of c_mae_hong_son (barony became its own county)
+	culture = karen
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -2291,7 +2422,10 @@
 ###c_hlaingbwe
 ####b_hot
 11497 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_hlaingbwe (barony became its own county)
+	culture = karen
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ##d_sipsongpanna
 ###c_chiang_rung
@@ -2337,6 +2471,9 @@
 }
 ####b_mong_la
 10895 = { #MONG_LA
+	# culture/faith/rite copied from the capital of c_chiang_rung (barony became its own county)
+	culture = tai
+	rite = satsana_phi
 	holding = church_holding
 
 	867.1.1 = {
@@ -2376,14 +2513,23 @@
 }
 ####b_chiang_coeng
 12540 = { #CHIANG_COENG
-	holding = none
+	# culture/faith/rite copied from the capital of c_chiang_rung (barony became its own county)
+	culture = tai
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ####b_moeng_hing
 10892 = { #MOENG_HING
-	holding = none
+	# culture/faith/rite copied from the capital of c_chiang_rung (barony became its own county)
+	culture = tai
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ####b_moeng_cae
 11471 = { #MOENG_CAE
+	# culture/faith/rite copied from the capital of c_chiang_rung (barony became its own county)
+	culture = tai
+	rite = satsana_phi
 	holding = church_holding
 
 	867.1.1 = {
@@ -2472,6 +2618,9 @@
 }
 ####b_muang_u
 11484 = { #MUANG_U
+	# culture/faith/rite copied from the capital of c_moeng_long (barony became its own county)
+	culture = tai
+	rite = satsana_phi
 	holding = church_holding
 
 	867.1.1 = {
@@ -2511,9 +2660,15 @@
 }
 ####b_muang_sing
 12541 = { #MUANG_SING
-	holding = none
+	# culture/faith/rite copied from the capital of c_moeng_long (barony became its own county)
+	culture = tai
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ####b_chiang_tong
 11483 = { #CHIANG_TONG
-	holding = none
+	# culture/faith/rite copied from the capital of c_moeng_long (barony became its own county)
+	culture = tai
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }

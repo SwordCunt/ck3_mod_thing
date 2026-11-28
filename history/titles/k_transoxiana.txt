@@ -216,6 +216,314 @@ c_bukhara = {
 	}
 }
 
+# c_varakhsha FORMERLY IN c_bukhara (barony b_varakhsha became its own county; history copied from c_bukhara)
+c_varakhsha = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 41 }
+
+	660.1.1 = {
+		holder = sogdian0100 #The Bukhara Khuda, ancient rulers of Bukhara
+	}
+	681.1.1 = {
+		holder = sogdian0102 #Regency led by a woman known only to us as her title, Khatun 
+	}
+	700.1.1 = {
+		holder = sogdian0101 #Tughshada 
+	}
+	739.1.1 = {
+		holder = sogdian0103 #Qutayba
+	}
+	750.1.1 = {
+		holder = sogdian0104 #Sakan
+	}
+	757.1.1 = {
+		holder = sogdian0105 #Bunyat
+	}
+	783.1.1 = {
+		holder = sogdian0106 #Ot-tegin, fictional placeholder
+	}
+	810.1.1 = {
+		holder = sogdian0107 #Tarxun, fictional placeholder
+	}
+	823.1.1 = {
+		holder = sogdian0108 #Parsak, fictional placeholder
+	}
+	853.1.1 = {
+		holder = sogdian0109 #Abu Ishaq Ibrahim, last Bukhara Khuda 
+	}
+	864.1.1 = {
+		holder = 163157 #Ismail Samani 
+		liege = k_transoxiana
+	}
+	992.1.1 = {
+		liege = k_transoxiana
+		holder = extra_karakhanids_10
+	}
+	999.1.1 = {
+		liege = k_zhetysu
+		holder = extra_karakhanids_2
+	}
+	1020.1.1 = {
+		holder = 3010
+		liege = k_transoxiana
+	}
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+}
+
+# c_ramitan FORMERLY IN c_bukhara (barony b_ramitan became its own county; history copied from c_bukhara)
+c_ramitan = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 41 }
+
+	660.1.1 = {
+		holder = sogdian0100 #The Bukhara Khuda, ancient rulers of Bukhara
+	}
+	681.1.1 = {
+		holder = sogdian0102 #Regency led by a woman known only to us as her title, Khatun 
+	}
+	700.1.1 = {
+		holder = sogdian0101 #Tughshada 
+	}
+	739.1.1 = {
+		holder = sogdian0103 #Qutayba
+	}
+	750.1.1 = {
+		holder = sogdian0104 #Sakan
+	}
+	757.1.1 = {
+		holder = sogdian0105 #Bunyat
+	}
+	783.1.1 = {
+		holder = sogdian0106 #Ot-tegin, fictional placeholder
+	}
+	810.1.1 = {
+		holder = sogdian0107 #Tarxun, fictional placeholder
+	}
+	823.1.1 = {
+		holder = sogdian0108 #Parsak, fictional placeholder
+	}
+	853.1.1 = {
+		holder = sogdian0109 #Abu Ishaq Ibrahim, last Bukhara Khuda 
+	}
+	864.1.1 = {
+		holder = 163157 #Ismail Samani 
+		liege = k_transoxiana
+	}
+	992.1.1 = {
+		liege = k_transoxiana
+		holder = extra_karakhanids_10
+	}
+	999.1.1 = {
+		liege = k_zhetysu
+		holder = extra_karakhanids_2
+	}
+	1020.1.1 = {
+		holder = 3010
+		liege = k_transoxiana
+	}
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+}
+
+# c_ghujduvan FORMERLY IN c_bukhara (barony b_ghujduvan became its own county; history copied from c_bukhara)
+c_ghujduvan = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 41 }
+
+	660.1.1 = {
+		holder = sogdian0100 #The Bukhara Khuda, ancient rulers of Bukhara
+	}
+	681.1.1 = {
+		holder = sogdian0102 #Regency led by a woman known only to us as her title, Khatun 
+	}
+	700.1.1 = {
+		holder = sogdian0101 #Tughshada 
+	}
+	739.1.1 = {
+		holder = sogdian0103 #Qutayba
+	}
+	750.1.1 = {
+		holder = sogdian0104 #Sakan
+	}
+	757.1.1 = {
+		holder = sogdian0105 #Bunyat
+	}
+	783.1.1 = {
+		holder = sogdian0106 #Ot-tegin, fictional placeholder
+	}
+	810.1.1 = {
+		holder = sogdian0107 #Tarxun, fictional placeholder
+	}
+	823.1.1 = {
+		holder = sogdian0108 #Parsak, fictional placeholder
+	}
+	853.1.1 = {
+		holder = sogdian0109 #Abu Ishaq Ibrahim, last Bukhara Khuda 
+	}
+	864.1.1 = {
+		holder = 163157 #Ismail Samani 
+		liege = k_transoxiana
+	}
+	992.1.1 = {
+		liege = k_transoxiana
+		holder = extra_karakhanids_10
+	}
+	999.1.1 = {
+		liege = k_zhetysu
+		holder = extra_karakhanids_2
+	}
+	1020.1.1 = {
+		holder = 3010
+		liege = k_transoxiana
+	}
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+}
+
+# c_tavavis FORMERLY IN c_bukhara (barony b_tavavis became its own county; history copied from c_bukhara)
+c_tavavis = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 41 }
+
+	660.1.1 = {
+		holder = sogdian0100 #The Bukhara Khuda, ancient rulers of Bukhara
+	}
+	681.1.1 = {
+		holder = sogdian0102 #Regency led by a woman known only to us as her title, Khatun 
+	}
+	700.1.1 = {
+		holder = sogdian0101 #Tughshada 
+	}
+	739.1.1 = {
+		holder = sogdian0103 #Qutayba
+	}
+	750.1.1 = {
+		holder = sogdian0104 #Sakan
+	}
+	757.1.1 = {
+		holder = sogdian0105 #Bunyat
+	}
+	783.1.1 = {
+		holder = sogdian0106 #Ot-tegin, fictional placeholder
+	}
+	810.1.1 = {
+		holder = sogdian0107 #Tarxun, fictional placeholder
+	}
+	823.1.1 = {
+		holder = sogdian0108 #Parsak, fictional placeholder
+	}
+	853.1.1 = {
+		holder = sogdian0109 #Abu Ishaq Ibrahim, last Bukhara Khuda 
+	}
+	864.1.1 = {
+		holder = 163157 #Ismail Samani 
+		liege = k_transoxiana
+	}
+	992.1.1 = {
+		liege = k_transoxiana
+		holder = extra_karakhanids_10
+	}
+	999.1.1 = {
+		liege = k_zhetysu
+		holder = extra_karakhanids_2
+	}
+	1020.1.1 = {
+		holder = 3010
+		liege = k_transoxiana
+	}
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+}
+
 
 c_kishsh = {
 	867.1.1 = {	change_prosperity_level = 8 }
@@ -255,7 +563,163 @@ c_kishsh = {
 	}
 }
 
+# c_kandak FORMERLY IN c_kishsh (barony b_kandak became its own county; history copied from c_kishsh)
+c_kandak = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	864.1.1 = {
+		holder = 163099  
+		government = clan_government
+		liege = k_transoxiana
+	}
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 3016
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+}
+
+# c_al_musala FORMERLY IN c_kishsh (barony b_al_musala became its own county; history copied from c_kishsh)
+c_al_musala = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	864.1.1 = {
+		holder = 163099  
+		government = clan_government
+		liege = k_transoxiana
+	}
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 3016
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+}
+
 c_kalif = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	864.1.1 = {
+		holder = 163099  
+		government = clan_government
+		liege = k_transoxiana
+	}
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 3016
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+}
+
+# c_akhsisak FORMERLY IN c_kalif (barony b_akhsisak became its own county; history copied from c_kalif)
+c_akhsisak = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	864.1.1 = {
+		holder = 163099  
+		government = clan_government
+		liege = k_transoxiana
+	}
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 3016
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+}
+
+# c_subakh FORMERLY IN c_kalif (barony b_subakh became its own county; history copied from c_kalif)
+c_subakh = {
 	867.1.1 = {	change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 12 }
 	1178.1.1 = { change_prosperity_level = 14 }
@@ -334,8 +798,263 @@ c_nakhshab = {
 
 }
 
+# c_nawqad_qureish FORMERLY IN c_nakhshab (barony b_nawqad_qureish became its own county; history copied from c_nakhshab)
+c_nawqad_qureish = {
+	864.1.1 = {
+		holder = sogdian0109 #Abu Ishaq Ibrahim, last Bukhara Khuda (it is unclear whether he still held any lands historically at this point, I gave him this for gameplay reasons, to give Ismail Samani a landed rival.)
+		liege = k_transoxiana
+	}
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1068.1.1 = {
+		holder = 3016
+	}
+	1073.1.1 = {
+		liege = "d_uzboy"
+	}
+	1172.3.1 = {
+		holder = 230000
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+
+}
+
+# c_ribat_malik FORMERLY IN c_nakhshab (barony b_ribat_malik became its own county; history copied from c_nakhshab)
+c_ribat_malik = {
+	864.1.1 = {
+		holder = sogdian0109 #Abu Ishaq Ibrahim, last Bukhara Khuda (it is unclear whether he still held any lands historically at this point, I gave him this for gameplay reasons, to give Ismail Samani a landed rival.)
+		liege = k_transoxiana
+	}
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1068.1.1 = {
+		holder = 3016
+	}
+	1073.1.1 = {
+		liege = "d_uzboy"
+	}
+	1172.3.1 = {
+		holder = 230000
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+
+}
+
+# c_bezda FORMERLY IN c_nakhshab (barony b_bezda became its own county; history copied from c_nakhshab)
+c_bezda = {
+	864.1.1 = {
+		holder = sogdian0109 #Abu Ishaq Ibrahim, last Bukhara Khuda (it is unclear whether he still held any lands historically at this point, I gave him this for gameplay reasons, to give Ismail Samani a landed rival.)
+		liege = k_transoxiana
+	}
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1068.1.1 = {
+		holder = 3016
+	}
+	1073.1.1 = {
+		liege = "d_uzboy"
+	}
+	1172.3.1 = {
+		holder = 230000
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+
+}
+
 
 c_firabr = {
+	864.1.1 = {
+		holder = 163157 #Ismail Samani 
+		liege = "k_transoxiana"
+	}
+	
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1068.1.1 = {
+		holder = 3016
+	}
+	1073.1.1 = {
+		liege = "d_uzboy"
+	}
+	1073.1.1 = {
+		holder = 20713
+	}
+	1172.3.1 = {
+		holder = 230000
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+}
+
+# c_firabr_barony FORMERLY IN c_firabr (barony b_firabr became its own county; history copied from c_firabr)
+c_firabr_barony = {
+	864.1.1 = {
+		holder = 163157 #Ismail Samani 
+		liege = "k_transoxiana"
+	}
+	
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1068.1.1 = {
+		holder = 3016
+	}
+	1073.1.1 = {
+		liege = "d_uzboy"
+	}
+	1073.1.1 = {
+		holder = 20713
+	}
+	1172.3.1 = {
+		holder = 230000
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+}
+
+# c_barzam FORMERLY IN c_firabr (barony b_barzam became its own county; history copied from c_firabr)
+c_barzam = {
+	864.1.1 = {
+		holder = 163157 #Ismail Samani 
+		liege = "k_transoxiana"
+	}
+	
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1068.1.1 = {
+		holder = 3016
+	}
+	1073.1.1 = {
+		liege = "d_uzboy"
+	}
+	1073.1.1 = {
+		holder = 20713
+	}
+	1172.3.1 = {
+		holder = 230000
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+}
+
+# c_nevida FORMERLY IN c_firabr (barony b_nevida became its own county; history copied from c_firabr)
+c_nevida = {
 	864.1.1 = {
 		holder = 163157 #Ismail Samani 
 		liege = "k_transoxiana"
@@ -420,8 +1139,794 @@ c_dabusiya = {
 	}
 }
 
+# c_kushaniya FORMERLY IN c_dabusiya (barony b_kushaniya became its own county; history copied from c_dabusiya)
+c_kushaniya = {
+	864.1.1 = {
+		holder = 163099  
+	}
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1068.1.1 = {
+		holder = 3016
+	}
+	1073.1.1 = {
+		liege = "d_uzboy"
+	}
+	1073.1.1 = {
+		holder = 20713
+	}
+	1172.3.1 = {
+		holder = 230000
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+}
+
+# c_noor_bukhara FORMERLY IN c_dabusiya (barony b_noor_bukhara became its own county; history copied from c_dabusiya)
+c_noor_bukhara = {
+	864.1.1 = {
+		holder = 163099  
+	}
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1068.1.1 = {
+		holder = 3016
+	}
+	1073.1.1 = {
+		liege = "d_uzboy"
+	}
+	1073.1.1 = {
+		holder = 20713
+	}
+	1172.3.1 = {
+		holder = 230000
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+}
+
+# c_kerminiya FORMERLY IN c_dabusiya (barony b_kerminiya became its own county; history copied from c_dabusiya)
+c_kerminiya = {
+	864.1.1 = {
+		holder = 163099  
+	}
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1068.1.1 = {
+		holder = 3016
+	}
+	1073.1.1 = {
+		liege = "d_uzboy"
+	}
+	1073.1.1 = {
+		holder = 20713
+	}
+	1172.3.1 = {
+		holder = 230000
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+}
+
 
 c_samarkand = {
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 30 }
+
+	710.1.1 = {
+		liege = k_transoxiana
+		government = clan_government
+	}
+	
+	769.1.1 = {
+		holder = 188603
+	}
+	
+	819.1.1 = {
+		holder = 188638 # Nuh Samanid
+	}
+	841.1.1 = {
+		holder = 163154 # Ahmad Samanid
+	}
+	864.1.1 = {
+		holder = 163099 # Nasr
+	}
+	907.1.1 = {
+		holder = extra_samanids_15 #Ishaq - appointed governor before amir Ismail's death
+	}
+	
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 3016
+	}
+	1068.1.1 = {
+		holder = 3016
+	}
+	1080.1.1 = {
+		holder = 3018
+	}
+	1081.1.1 = {
+		holder = 3020
+	}
+	1089.1.1 = {
+		holder = 3022 # Yaqub
+	}
+	1095.1.1 = {
+		holder = 3024
+	}
+	1097.1.1 = {
+		holder = 144110
+	}
+	1097.6.1 = {
+		holder = 144108
+	}
+	1099.1.1 = {
+		holder = 144109
+	}
+	1102.1.1 = {
+		holder = 144111
+	}
+	1129.1.1 = {
+		holder = 144112
+	}
+	1129.6.1 = {
+		holder = 144113
+	}
+	1130.1.1 = {
+		holder = 144116
+	}
+	1132.1.1 = {
+		holder = 144117
+	}
+	1132.6.1 = {
+		holder = 144118
+	}
+	1141.1.1 = {
+		holder = 144119
+	}
+	1156.1.1 = {
+		holder = 144120
+	}
+	1161.1.1 = {
+		holder = 144121
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1204.1.1 = {
+		holder = 93051
+	}
+	1212.1.1 = {
+		holder = 93053
+	}
+	1220.2.1 = {
+		liege = e_mongol_empire
+		holder = 125501
+	}
+	
+	1227.12.2 = {
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
+# c_arbinjan FORMERLY IN c_samarkand (barony b_arbinjan became its own county; history copied from c_samarkand)
+c_arbinjan = {
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 30 }
+
+	710.1.1 = {
+		liege = k_transoxiana
+		government = clan_government
+	}
+	
+	769.1.1 = {
+		holder = 188603
+	}
+	
+	819.1.1 = {
+		holder = 188638 # Nuh Samanid
+	}
+	841.1.1 = {
+		holder = 163154 # Ahmad Samanid
+	}
+	864.1.1 = {
+		holder = 163099 # Nasr
+	}
+	907.1.1 = {
+		holder = extra_samanids_15 #Ishaq - appointed governor before amir Ismail's death
+	}
+	
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 3016
+	}
+	1068.1.1 = {
+		holder = 3016
+	}
+	1080.1.1 = {
+		holder = 3018
+	}
+	1081.1.1 = {
+		holder = 3020
+	}
+	1089.1.1 = {
+		holder = 3022 # Yaqub
+	}
+	1095.1.1 = {
+		holder = 3024
+	}
+	1097.1.1 = {
+		holder = 144110
+	}
+	1097.6.1 = {
+		holder = 144108
+	}
+	1099.1.1 = {
+		holder = 144109
+	}
+	1102.1.1 = {
+		holder = 144111
+	}
+	1129.1.1 = {
+		holder = 144112
+	}
+	1129.6.1 = {
+		holder = 144113
+	}
+	1130.1.1 = {
+		holder = 144116
+	}
+	1132.1.1 = {
+		holder = 144117
+	}
+	1132.6.1 = {
+		holder = 144118
+	}
+	1141.1.1 = {
+		holder = 144119
+	}
+	1156.1.1 = {
+		holder = 144120
+	}
+	1161.1.1 = {
+		holder = 144121
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1204.1.1 = {
+		holder = 93051
+	}
+	1212.1.1 = {
+		holder = 93053
+	}
+	1220.2.1 = {
+		liege = e_mongol_empire
+		holder = 125501
+	}
+	
+	1227.12.2 = {
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
+# c_ishtikhan FORMERLY IN c_samarkand (barony b_ishtikhan became its own county; history copied from c_samarkand)
+c_ishtikhan = {
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 30 }
+
+	710.1.1 = {
+		liege = k_transoxiana
+		government = clan_government
+	}
+	
+	769.1.1 = {
+		holder = 188603
+	}
+	
+	819.1.1 = {
+		holder = 188638 # Nuh Samanid
+	}
+	841.1.1 = {
+		holder = 163154 # Ahmad Samanid
+	}
+	864.1.1 = {
+		holder = 163099 # Nasr
+	}
+	907.1.1 = {
+		holder = extra_samanids_15 #Ishaq - appointed governor before amir Ismail's death
+	}
+	
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 3016
+	}
+	1068.1.1 = {
+		holder = 3016
+	}
+	1080.1.1 = {
+		holder = 3018
+	}
+	1081.1.1 = {
+		holder = 3020
+	}
+	1089.1.1 = {
+		holder = 3022 # Yaqub
+	}
+	1095.1.1 = {
+		holder = 3024
+	}
+	1097.1.1 = {
+		holder = 144110
+	}
+	1097.6.1 = {
+		holder = 144108
+	}
+	1099.1.1 = {
+		holder = 144109
+	}
+	1102.1.1 = {
+		holder = 144111
+	}
+	1129.1.1 = {
+		holder = 144112
+	}
+	1129.6.1 = {
+		holder = 144113
+	}
+	1130.1.1 = {
+		holder = 144116
+	}
+	1132.1.1 = {
+		holder = 144117
+	}
+	1132.6.1 = {
+		holder = 144118
+	}
+	1141.1.1 = {
+		holder = 144119
+	}
+	1156.1.1 = {
+		holder = 144120
+	}
+	1161.1.1 = {
+		holder = 144121
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1204.1.1 = {
+		holder = 93051
+	}
+	1212.1.1 = {
+		holder = 93053
+	}
+	1220.2.1 = {
+		liege = e_mongol_empire
+		holder = 125501
+	}
+	
+	1227.12.2 = {
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
+# c_qatwan FORMERLY IN c_samarkand (barony b_qatwan became its own county; history copied from c_samarkand)
+c_qatwan = {
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 30 }
+
+	710.1.1 = {
+		liege = k_transoxiana
+		government = clan_government
+	}
+	
+	769.1.1 = {
+		holder = 188603
+	}
+	
+	819.1.1 = {
+		holder = 188638 # Nuh Samanid
+	}
+	841.1.1 = {
+		holder = 163154 # Ahmad Samanid
+	}
+	864.1.1 = {
+		holder = 163099 # Nasr
+	}
+	907.1.1 = {
+		holder = extra_samanids_15 #Ishaq - appointed governor before amir Ismail's death
+	}
+	
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 3016
+	}
+	1068.1.1 = {
+		holder = 3016
+	}
+	1080.1.1 = {
+		holder = 3018
+	}
+	1081.1.1 = {
+		holder = 3020
+	}
+	1089.1.1 = {
+		holder = 3022 # Yaqub
+	}
+	1095.1.1 = {
+		holder = 3024
+	}
+	1097.1.1 = {
+		holder = 144110
+	}
+	1097.6.1 = {
+		holder = 144108
+	}
+	1099.1.1 = {
+		holder = 144109
+	}
+	1102.1.1 = {
+		holder = 144111
+	}
+	1129.1.1 = {
+		holder = 144112
+	}
+	1129.6.1 = {
+		holder = 144113
+	}
+	1130.1.1 = {
+		holder = 144116
+	}
+	1132.1.1 = {
+		holder = 144117
+	}
+	1132.6.1 = {
+		holder = 144118
+	}
+	1141.1.1 = {
+		holder = 144119
+	}
+	1156.1.1 = {
+		holder = 144120
+	}
+	1161.1.1 = {
+		holder = 144121
+	}
+	1178.1.1 = {
+		holder = 144122 # Ibrahim IV b. Husayn
+		liege = "e_kara_khitai"
+	}
+	1204.1.1 = {
+		holder = 93051
+	}
+	1212.1.1 = {
+		holder = 93053
+	}
+	1220.2.1 = {
+		liege = e_mongol_empire
+		holder = 125501
+	}
+	
+	1227.12.2 = {
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
+# c_wadhar FORMERLY IN c_samarkand (barony b_wadhar became its own county; history copied from c_samarkand)
+c_wadhar = {
 	867.1.1 = {	change_prosperity_level = 12 }
 	1066.1.1 = { change_prosperity_level = 18 }
 	1178.1.1 = { change_prosperity_level = 30 }
@@ -677,6 +2182,258 @@ c_badakhshan = {
 	#}
 }
 
+# c_rustaq FORMERLY IN c_badakhshan (barony b_rustaq became its own county; history copied from c_badakhshan)
+c_rustaq = {
+	864.1.1 = {
+		liege = "k_transoxiana"
+		holder = extra_badakshanshah_1
+	}
+	977.1.1 = {
+		holder = 144123 # Sabuktigin
+	}
+	997.1.1 = {
+		holder = 144124 # Ismail
+	}
+	998.1.1 = {
+		holder = 144125 # Mahmud
+	}
+	1030.1.1 = {
+		holder = 144126 # Muhammad
+	}
+	1031.1.1 = {
+		holder = 144127 # Musud
+	}
+	1041.1.1 = {
+		holder = 144128 # Mawdud
+	}
+	1050.1.1 = {
+		holder = 144129 # Masud
+	}
+	1050.6.1 = {
+		holder = 144130 # Ali
+	}
+	1050.9.1 = {
+		holder = 144131 # Abd al-Rashid
+	}
+	1053.1.1 = {
+		holder = 144132 # Farrukhzad
+	}
+	1059.1.1 = {
+		holder = 144133 # Ibrahim
+	}
+	1066.1.1 = {
+		liege = d_badakhshan
+		holder = badakhshanids_2
+	}
+	1099.1.1 = {
+		holder = 144134 # Masud II
+	}
+	1115.1.1 = {
+		holder = 144135 # Shirzad
+	}
+	1115.6.1 = {
+		holder = 144136 # Arlsan Shah
+	}
+	#1118.1.1 = {
+	#	holder = 0 # Ghaznavid vassalage under Seljuks
+	#}
+	
+	1157.1.1 = {
+		holder = 144138 # Khusraw Shah
+	}
+	1160.1.1 = {
+		holder = 144139 # Khusraw Malik
+	}
+	1173.1.1 = {
+		holder = 144141 # Ghiyath Ghurid
+	}
+	1178.1.1 = {
+		holder = ghurid_2 # Abbas
+		liege = d_balkh
+	}
+	1186.1.1 = {
+		liege = e_rajastan
+	}
+	1203.1.1 = {
+		holder = 144142 # Mu'izz
+	}
+	1206.3.15 = {
+		holder = 170302
+		liege = 0
+	}
+	#1216.2.15 = {
+	#	holder = 0
+	#}
+}
+
+# c_kishm FORMERLY IN c_badakhshan (barony b_kishm became its own county; history copied from c_badakhshan)
+c_kishm = {
+	864.1.1 = {
+		liege = "k_transoxiana"
+		holder = extra_badakshanshah_1
+	}
+	977.1.1 = {
+		holder = 144123 # Sabuktigin
+	}
+	997.1.1 = {
+		holder = 144124 # Ismail
+	}
+	998.1.1 = {
+		holder = 144125 # Mahmud
+	}
+	1030.1.1 = {
+		holder = 144126 # Muhammad
+	}
+	1031.1.1 = {
+		holder = 144127 # Musud
+	}
+	1041.1.1 = {
+		holder = 144128 # Mawdud
+	}
+	1050.1.1 = {
+		holder = 144129 # Masud
+	}
+	1050.6.1 = {
+		holder = 144130 # Ali
+	}
+	1050.9.1 = {
+		holder = 144131 # Abd al-Rashid
+	}
+	1053.1.1 = {
+		holder = 144132 # Farrukhzad
+	}
+	1059.1.1 = {
+		holder = 144133 # Ibrahim
+	}
+	1066.1.1 = {
+		liege = d_badakhshan
+		holder = badakhshanids_2
+	}
+	1099.1.1 = {
+		holder = 144134 # Masud II
+	}
+	1115.1.1 = {
+		holder = 144135 # Shirzad
+	}
+	1115.6.1 = {
+		holder = 144136 # Arlsan Shah
+	}
+	#1118.1.1 = {
+	#	holder = 0 # Ghaznavid vassalage under Seljuks
+	#}
+	
+	1157.1.1 = {
+		holder = 144138 # Khusraw Shah
+	}
+	1160.1.1 = {
+		holder = 144139 # Khusraw Malik
+	}
+	1173.1.1 = {
+		holder = 144141 # Ghiyath Ghurid
+	}
+	1178.1.1 = {
+		holder = ghurid_2 # Abbas
+		liege = d_balkh
+	}
+	1186.1.1 = {
+		liege = e_rajastan
+	}
+	1203.1.1 = {
+		holder = 144142 # Mu'izz
+	}
+	1206.3.15 = {
+		holder = 170302
+		liege = 0
+	}
+	#1216.2.15 = {
+	#	holder = 0
+	#}
+}
+
+# c_jerm FORMERLY IN c_badakhshan (barony b_jerm became its own county; history copied from c_badakhshan)
+c_jerm = {
+	864.1.1 = {
+		liege = "k_transoxiana"
+		holder = extra_badakshanshah_1
+	}
+	977.1.1 = {
+		holder = 144123 # Sabuktigin
+	}
+	997.1.1 = {
+		holder = 144124 # Ismail
+	}
+	998.1.1 = {
+		holder = 144125 # Mahmud
+	}
+	1030.1.1 = {
+		holder = 144126 # Muhammad
+	}
+	1031.1.1 = {
+		holder = 144127 # Musud
+	}
+	1041.1.1 = {
+		holder = 144128 # Mawdud
+	}
+	1050.1.1 = {
+		holder = 144129 # Masud
+	}
+	1050.6.1 = {
+		holder = 144130 # Ali
+	}
+	1050.9.1 = {
+		holder = 144131 # Abd al-Rashid
+	}
+	1053.1.1 = {
+		holder = 144132 # Farrukhzad
+	}
+	1059.1.1 = {
+		holder = 144133 # Ibrahim
+	}
+	1066.1.1 = {
+		liege = d_badakhshan
+		holder = badakhshanids_2
+	}
+	1099.1.1 = {
+		holder = 144134 # Masud II
+	}
+	1115.1.1 = {
+		holder = 144135 # Shirzad
+	}
+	1115.6.1 = {
+		holder = 144136 # Arlsan Shah
+	}
+	#1118.1.1 = {
+	#	holder = 0 # Ghaznavid vassalage under Seljuks
+	#}
+	
+	1157.1.1 = {
+		holder = 144138 # Khusraw Shah
+	}
+	1160.1.1 = {
+		holder = 144139 # Khusraw Malik
+	}
+	1173.1.1 = {
+		holder = 144141 # Ghiyath Ghurid
+	}
+	1178.1.1 = {
+		holder = ghurid_2 # Abbas
+		liege = d_balkh
+	}
+	1186.1.1 = {
+		liege = e_rajastan
+	}
+	1203.1.1 = {
+		holder = 144142 # Mu'izz
+	}
+	1206.3.15 = {
+		holder = 170302
+		liege = 0
+	}
+	#1216.2.15 = {
+	#	holder = 0
+	#}
+}
+
 
 c_munjan = {
 	864.1.1 = {
@@ -761,8 +2518,231 @@ c_munjan = {
 	#}
 }
 
+# c_sanglich FORMERLY IN c_munjan (barony b_sanglich became its own county; history copied from c_munjan)
+c_sanglich = {
+	864.1.1 = {
+		liege = "k_transoxiana"
+		holder = extra_badakshanshah_1
+	}
+	
+	977.1.1 = {
+		holder = 144123 # Sabuktigin
+	}
+	997.1.1 = {
+		holder = 144124 # Ismail
+	}
+	998.1.1 = {
+		holder = 144125 # Mahmud
+	}
+	1030.1.1 = {
+		holder = 144126 # Muhammad
+	}
+	1031.1.1 = {
+		holder = 144127 # Musud
+	}
+	1041.1.1 = {
+		holder = 144128 # Mawdud
+	}
+	1050.1.1 = {
+		holder = 144129 # Masud
+	}
+	1050.6.1 = {
+		holder = 144130 # Ali
+	}
+	1050.9.1 = {
+		holder = 144131 # Abd al-Rashid
+	}
+	1053.1.1 = {
+		holder = 144132 # Farrukhzad
+	}
+	1059.1.1 = {
+		holder = 144133 # Ibrahim
+	}
+	1066.1.1 = {
+		liege = d_badakhshan
+		holder = badakhshanids_2
+	}
+	1099.1.1 = {
+		holder = 144134 # Masud II
+	}
+	1115.1.1 = {
+		holder = 144135 # Shirzad
+	}
+	1115.6.1 = {
+		holder = 144136 # Arlsan Shah
+	}
+	#1118.1.1 = {
+	#	holder = 0 # Ghaznavid vassalage under Seljuks
+	#}
+	
+	1157.1.1 = {
+		holder = 144138 # Khusraw Shah
+	}
+	1160.1.1 = {
+		holder = 144139 # Khusraw Malik
+	}
+	1173.1.1 = {
+		holder = 144141 # Ghiyath Ghurid
+	}
+	1178.1.1 = {
+		holder = ghurid_2 # Abbas
+	}
+	1186.1.1 = {
+		liege = e_rajastan
+	}
+	1203.1.1 = {
+		holder = 144142 # Mu'izz
+	}
+	1206.3.15 = {
+		holder = 170302
+		liege = 0
+	}
+	#1216.2.15 = {
+	#	holder = 0
+	#}
+}
+
+# c_zaybak FORMERLY IN c_munjan (barony b_zaybak became its own county; history copied from c_munjan)
+c_zaybak = {
+	864.1.1 = {
+		liege = "k_transoxiana"
+		holder = extra_badakshanshah_1
+	}
+	
+	977.1.1 = {
+		holder = 144123 # Sabuktigin
+	}
+	997.1.1 = {
+		holder = 144124 # Ismail
+	}
+	998.1.1 = {
+		holder = 144125 # Mahmud
+	}
+	1030.1.1 = {
+		holder = 144126 # Muhammad
+	}
+	1031.1.1 = {
+		holder = 144127 # Musud
+	}
+	1041.1.1 = {
+		holder = 144128 # Mawdud
+	}
+	1050.1.1 = {
+		holder = 144129 # Masud
+	}
+	1050.6.1 = {
+		holder = 144130 # Ali
+	}
+	1050.9.1 = {
+		holder = 144131 # Abd al-Rashid
+	}
+	1053.1.1 = {
+		holder = 144132 # Farrukhzad
+	}
+	1059.1.1 = {
+		holder = 144133 # Ibrahim
+	}
+	1066.1.1 = {
+		liege = d_badakhshan
+		holder = badakhshanids_2
+	}
+	1099.1.1 = {
+		holder = 144134 # Masud II
+	}
+	1115.1.1 = {
+		holder = 144135 # Shirzad
+	}
+	1115.6.1 = {
+		holder = 144136 # Arlsan Shah
+	}
+	#1118.1.1 = {
+	#	holder = 0 # Ghaznavid vassalage under Seljuks
+	#}
+	
+	1157.1.1 = {
+		holder = 144138 # Khusraw Shah
+	}
+	1160.1.1 = {
+		holder = 144139 # Khusraw Malik
+	}
+	1173.1.1 = {
+		holder = 144141 # Ghiyath Ghurid
+	}
+	1178.1.1 = {
+		holder = ghurid_2 # Abbas
+	}
+	1186.1.1 = {
+		liege = e_rajastan
+	}
+	1203.1.1 = {
+		holder = 144142 # Mu'izz
+	}
+	1206.3.15 = {
+		holder = 170302
+		liege = 0
+	}
+	#1216.2.15 = {
+	#	holder = 0
+	#}
+}
+
 
 c_wakhan = { #the fictional rulers here represent unnamed local lords that were referenced by Arabic chroniclers 
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	
+	864.1.1 = {
+		liege = "k_transoxiana"
+		holder = extra_badakshanshah_1
+	}
+	1056.5.2 = {
+		liege = d_badakhshan
+		holder = fictional_sakas_13
+	}
+	1099.1.1 = {
+		holder = 144134 # Masud II
+	}
+	1115.1.1 = {
+		holder = 144135 # Shirzad
+	}
+	1115.6.1 = {
+		holder = 144136 # Arlsan Shah
+	}
+	#1118.1.1 = {
+	#	holder = 0 # Ghaznavid vassalage under Seljuks
+	#}
+	
+	1157.1.1 = {
+		holder = 144138 # Khusraw Shah
+	}
+	1160.1.1 = {
+		holder = 144139 # Khusraw Malik
+	}
+	1173.1.1 = {
+		holder = 144141 # Ghiyath Ghurid
+	}
+	1178.1.1 = {
+		holder = ghurid_2 # Abbas
+		liege = d_balkh
+	}
+	1186.1.1 = {
+		liege = e_rajastan
+	}
+	1203.1.1 = {
+		holder = 144142 # Mu'izz
+	}
+	1206.3.15 = {
+		holder = 170302
+		liege = 0
+	}
+	#1216.2.15 = {
+	#	holder = 0
+	#}
+}
+
+# c_ishkamish FORMERLY IN c_wakhan (barony b_ishkamish became its own county; history copied from c_wakhan)
+c_ishkamish = { #the fictional rulers here represent unnamed local lords that were referenced by Arabic chroniclers 
 	867.1.1 = {	change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 6 }
 	1178.1.1 = { change_prosperity_level = 8 }
@@ -905,8 +2885,449 @@ c_shughnan = {
 	#}
 }
 
+# c_alichur FORMERLY IN c_shughnan (barony b_alichur became its own county; history copied from c_shughnan)
+c_alichur = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	
+	864.1.1 = {
+		liege = "k_transoxiana"
+		holder = extra_badakshanshah_1
+	}
+	
+	977.1.1 = {
+		holder = 144123 # Sabuktigin
+	}
+	997.1.1 = {
+		holder = 144124 # Ismail
+	}
+	998.1.1 = {
+		holder = 144125 # Mahmud
+	}
+	1030.1.1 = {
+		holder = 144126 # Muhammad
+	}
+	1031.1.1 = {
+		holder = 144127 # Musud
+	}
+	1041.1.1 = {
+		holder = 144128 # Mawdud
+	}
+	1050.1.1 = {
+		holder = 144129 # Masud
+	}
+	1050.6.1 = {
+		holder = 144130 # Ali
+	}
+	1050.9.1 = {
+		holder = 144131 # Abd al-Rashid
+	}
+	1053.1.1 = {
+		holder = 144132 # Farrukhzad
+	}
+	1059.1.1 = {
+		holder = 144133 # Ibrahim
+	}
+	1066.1.1 = {
+		liege = d_badakhshan
+		holder = badakhshanids_3
+	}
+	1099.1.1 = {
+		holder = 144134 # Masud II
+	}
+	1115.1.1 = {
+		holder = 144135 # Shirzad
+	}
+	1115.6.1 = {
+		holder = 144136 # Arlsan Shah
+	}
+	#1118.1.1 = {
+	#	holder = 0 # Ghaznavid vassalage under Seljuks
+	#}
+	
+	1157.1.1 = {
+		holder = 144138 # Khusraw Shah
+	}
+	1160.1.1 = {
+		holder = 144139 # Khusraw Malik
+	}
+	1163.1.1 = {
+		holder = 93147 # Shams ad-Din Muhammad of Bamiyan
+	}
+	1178.1.1 = {
+		holder = ghurid_2 # Abbas
+		liege = d_balkh
+	}
+	1186.1.1 = {
+		liege = e_rajastan
+	}
+	1203.1.1 = {
+		holder = 144142 # Mu'izz
+	}
+	1206.3.15 = {
+		holder = 170302
+		liege = 0
+	}
+	#1216.2.15 = {
+	#	holder = 0
+	#}
+}
+
+# c_murghab FORMERLY IN c_shughnan (barony b_murghab became its own county; history copied from c_shughnan)
+c_murghab = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	
+	864.1.1 = {
+		liege = "k_transoxiana"
+		holder = extra_badakshanshah_1
+	}
+	
+	977.1.1 = {
+		holder = 144123 # Sabuktigin
+	}
+	997.1.1 = {
+		holder = 144124 # Ismail
+	}
+	998.1.1 = {
+		holder = 144125 # Mahmud
+	}
+	1030.1.1 = {
+		holder = 144126 # Muhammad
+	}
+	1031.1.1 = {
+		holder = 144127 # Musud
+	}
+	1041.1.1 = {
+		holder = 144128 # Mawdud
+	}
+	1050.1.1 = {
+		holder = 144129 # Masud
+	}
+	1050.6.1 = {
+		holder = 144130 # Ali
+	}
+	1050.9.1 = {
+		holder = 144131 # Abd al-Rashid
+	}
+	1053.1.1 = {
+		holder = 144132 # Farrukhzad
+	}
+	1059.1.1 = {
+		holder = 144133 # Ibrahim
+	}
+	1066.1.1 = {
+		liege = d_badakhshan
+		holder = badakhshanids_3
+	}
+	1099.1.1 = {
+		holder = 144134 # Masud II
+	}
+	1115.1.1 = {
+		holder = 144135 # Shirzad
+	}
+	1115.6.1 = {
+		holder = 144136 # Arlsan Shah
+	}
+	#1118.1.1 = {
+	#	holder = 0 # Ghaznavid vassalage under Seljuks
+	#}
+	
+	1157.1.1 = {
+		holder = 144138 # Khusraw Shah
+	}
+	1160.1.1 = {
+		holder = 144139 # Khusraw Malik
+	}
+	1163.1.1 = {
+		holder = 93147 # Shams ad-Din Muhammad of Bamiyan
+	}
+	1178.1.1 = {
+		holder = ghurid_2 # Abbas
+		liege = d_balkh
+	}
+	1186.1.1 = {
+		liege = e_rajastan
+	}
+	1203.1.1 = {
+		holder = 144142 # Mu'izz
+	}
+	1206.3.15 = {
+		holder = 170302
+		liege = 0
+	}
+	#1216.2.15 = {
+	#	holder = 0
+	#}
+}
+
+# c_muji FORMERLY IN c_shughnan (barony b_muji became its own county; history copied from c_shughnan)
+c_muji = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	
+	864.1.1 = {
+		liege = "k_transoxiana"
+		holder = extra_badakshanshah_1
+	}
+	
+	977.1.1 = {
+		holder = 144123 # Sabuktigin
+	}
+	997.1.1 = {
+		holder = 144124 # Ismail
+	}
+	998.1.1 = {
+		holder = 144125 # Mahmud
+	}
+	1030.1.1 = {
+		holder = 144126 # Muhammad
+	}
+	1031.1.1 = {
+		holder = 144127 # Musud
+	}
+	1041.1.1 = {
+		holder = 144128 # Mawdud
+	}
+	1050.1.1 = {
+		holder = 144129 # Masud
+	}
+	1050.6.1 = {
+		holder = 144130 # Ali
+	}
+	1050.9.1 = {
+		holder = 144131 # Abd al-Rashid
+	}
+	1053.1.1 = {
+		holder = 144132 # Farrukhzad
+	}
+	1059.1.1 = {
+		holder = 144133 # Ibrahim
+	}
+	1066.1.1 = {
+		liege = d_badakhshan
+		holder = badakhshanids_3
+	}
+	1099.1.1 = {
+		holder = 144134 # Masud II
+	}
+	1115.1.1 = {
+		holder = 144135 # Shirzad
+	}
+	1115.6.1 = {
+		holder = 144136 # Arlsan Shah
+	}
+	#1118.1.1 = {
+	#	holder = 0 # Ghaznavid vassalage under Seljuks
+	#}
+	
+	1157.1.1 = {
+		holder = 144138 # Khusraw Shah
+	}
+	1160.1.1 = {
+		holder = 144139 # Khusraw Malik
+	}
+	1163.1.1 = {
+		holder = 93147 # Shams ad-Din Muhammad of Bamiyan
+	}
+	1178.1.1 = {
+		holder = ghurid_2 # Abbas
+		liege = d_balkh
+	}
+	1186.1.1 = {
+		liege = e_rajastan
+	}
+	1203.1.1 = {
+		holder = 144142 # Mu'izz
+	}
+	1206.3.15 = {
+		holder = 170302
+		liege = 0
+	}
+	#1216.2.15 = {
+	#	holder = 0
+	#}
+}
+
+# c_badakhshan_TARIM FORMERLY IN c_shughnan (barony b_badakhshan_TARIM became its own county; history copied from c_shughnan)
+c_badakhshan_TARIM = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	
+	864.1.1 = {
+		liege = "k_transoxiana"
+		holder = extra_badakshanshah_1
+	}
+	
+	977.1.1 = {
+		holder = 144123 # Sabuktigin
+	}
+	997.1.1 = {
+		holder = 144124 # Ismail
+	}
+	998.1.1 = {
+		holder = 144125 # Mahmud
+	}
+	1030.1.1 = {
+		holder = 144126 # Muhammad
+	}
+	1031.1.1 = {
+		holder = 144127 # Musud
+	}
+	1041.1.1 = {
+		holder = 144128 # Mawdud
+	}
+	1050.1.1 = {
+		holder = 144129 # Masud
+	}
+	1050.6.1 = {
+		holder = 144130 # Ali
+	}
+	1050.9.1 = {
+		holder = 144131 # Abd al-Rashid
+	}
+	1053.1.1 = {
+		holder = 144132 # Farrukhzad
+	}
+	1059.1.1 = {
+		holder = 144133 # Ibrahim
+	}
+	1066.1.1 = {
+		liege = d_badakhshan
+		holder = badakhshanids_3
+	}
+	1099.1.1 = {
+		holder = 144134 # Masud II
+	}
+	1115.1.1 = {
+		holder = 144135 # Shirzad
+	}
+	1115.6.1 = {
+		holder = 144136 # Arlsan Shah
+	}
+	#1118.1.1 = {
+	#	holder = 0 # Ghaznavid vassalage under Seljuks
+	#}
+	
+	1157.1.1 = {
+		holder = 144138 # Khusraw Shah
+	}
+	1160.1.1 = {
+		holder = 144139 # Khusraw Malik
+	}
+	1163.1.1 = {
+		holder = 93147 # Shams ad-Din Muhammad of Bamiyan
+	}
+	1178.1.1 = {
+		holder = ghurid_2 # Abbas
+		liege = d_balkh
+	}
+	1186.1.1 = {
+		liege = e_rajastan
+	}
+	1203.1.1 = {
+		holder = 144142 # Mu'izz
+	}
+	1206.3.15 = {
+		holder = 170302
+		liege = 0
+	}
+	#1216.2.15 = {
+	#	holder = 0
+	#}
+}
+
 
 c_karran = {
+	864.1.1 = {
+		liege = "k_transoxiana"
+		holder = extra_badakshanshah_1
+	}
+	
+	977.1.1 = {
+		holder = 144123 # Sabuktigin
+	}
+	997.1.1 = {
+		holder = 144124 # Ismail
+	}
+	998.1.1 = {
+		holder = 144125 # Mahmud
+	}
+	1030.1.1 = {
+		holder = 144126 # Muhammad
+	}
+	1031.1.1 = {
+		holder = 144127 # Musud
+	}
+	1041.1.1 = {
+		holder = 144128 # Mawdud
+	}
+	1050.1.1 = {
+		holder = 144129 # Masud
+	}
+	1050.6.1 = {
+		holder = 144130 # Ali
+	}
+	1050.9.1 = {
+		holder = 144131 # Abd al-Rashid
+	}
+	1053.1.1 = {
+		holder = 144132 # Farrukhzad
+	}
+	1059.1.1 = {
+		holder = 144133 # Ibrahim
+	}
+	1066.1.1 = {
+		liege = d_badakhshan
+		holder = badakhshanids_2
+	}
+	1099.1.1 = {
+		holder = 144134 # Masud II
+	}
+	1115.1.1 = {
+		holder = 144135 # Shirzad
+	}
+	1115.6.1 = {
+		holder = 144136 # Arlsan Shah
+	}
+	#1118.1.1 = {
+	#	holder = 0 # Ghaznavid vassalage under Seljuks
+	#}
+	
+	1157.1.1 = {
+		holder = 144138 # Khusraw Shah
+	}
+	1160.1.1 = {
+		holder = 144139 # Khusraw Malik
+	}
+	1173.1.1 = {
+		holder = 144141 # Ghiyath Ghurid
+	}
+	1178.1.1 = {
+		holder = ghurid_2 # Abbas
+		liege = d_balkh
+	}
+	1186.1.1 = {
+		liege = e_rajastan
+	}
+	1203.1.1 = {
+		holder = 144142 # Mu'izz
+	}
+	1206.3.15 = {
+		holder = 170302
+		liege = 0
+	}
+	#1216.2.15 = {
+	#	holder = 0
+	#}
+}
+
+# c_lower_karran FORMERLY IN c_karran (barony b_lower_karran became its own county; history copied from c_karran)
+c_lower_karran = {
 	864.1.1 = {
 		liege = "k_transoxiana"
 		holder = extra_badakshanshah_1
@@ -1101,8 +3522,238 @@ c_khuttal = {
 
 }
 
+# c_hulbuk FORMERLY IN c_khuttal (barony b_hulbuk became its own county; history copied from c_khuttal)
+c_hulbuk = {
+	650.1.1 = {
+		liege = d_merv
+	}
+	
+	769.1.1 = {
+		holder = 188694 # fictitious assignment
+	}
+	
+	830.1.1 = {
+		liege = "d_khuttal"
+		holder = sogdian0022 #Asad Banijurid
+		government = clan_government
+	}
+	1064.1.1 = {
+		holder = 93123
+	}
+	1178.1.1 = {
+		holder = ghurid_1 # Zangi
+		liege = d_balkh
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1220.1.1 = {
+		holder = 194303
+	}
+	1221.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 93057
+	}
+	1250.1.1 = {
+		holder = 93058
+	}
+	1280.1.1 = {
+		holder = 93059
+	}
+	1310.1.1 = {
+		holder = 93060
+	}
+
+}
+
+# c_munk FORMERLY IN c_khuttal (barony b_munk became its own county; history copied from c_khuttal)
+c_munk = {
+	650.1.1 = {
+		liege = d_merv
+	}
+	
+	769.1.1 = {
+		holder = 188694 # fictitious assignment
+	}
+	
+	830.1.1 = {
+		liege = "d_khuttal"
+		holder = sogdian0022 #Asad Banijurid
+		government = clan_government
+	}
+	1064.1.1 = {
+		holder = 93123
+	}
+	1178.1.1 = {
+		holder = ghurid_1 # Zangi
+		liege = d_balkh
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1220.1.1 = {
+		holder = 194303
+	}
+	1221.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 93057
+	}
+	1250.1.1 = {
+		holder = 93058
+	}
+	1280.1.1 = {
+		holder = 93059
+	}
+	1310.1.1 = {
+		holder = 93060
+	}
+
+}
+
 
 c_wakhsh = {
+	650.1.1 = {
+		liege = d_merv
+	}
+	
+	769.1.1 = {
+		holder = 188694 # fictitious assignment
+	}
+	820.1.1 = {
+		liege = "d_khuttal"
+		holder = sogdian0021 #Hashim Banijurid 
+	}
+	857.2.9 = {
+		holder = sogdian0024
+	}
+	1066.1.1 = {
+		holder = 93123
+	}
+	1178.1.1 = {
+		holder = ghurid_1 # Zangi
+		liege = d_balkh
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1220.1.1 = {
+		holder = 194303
+	}
+	1221.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 93057
+	}
+	1250.1.1 = {
+		holder = 93058
+	}
+	1280.1.1 = {
+		holder = 93059
+	}
+	1310.1.1 = {
+		holder = 93060
+	}
+}
+
+# c_awzaj FORMERLY IN c_wakhsh (barony b_awzaj became its own county; history copied from c_wakhsh)
+c_awzaj = {
+	650.1.1 = {
+		liege = d_merv
+	}
+	
+	769.1.1 = {
+		holder = 188694 # fictitious assignment
+	}
+	820.1.1 = {
+		liege = "d_khuttal"
+		holder = sogdian0021 #Hashim Banijurid 
+	}
+	857.2.9 = {
+		holder = sogdian0024
+	}
+	1066.1.1 = {
+		holder = 93123
+	}
+	1178.1.1 = {
+		holder = ghurid_1 # Zangi
+		liege = d_balkh
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1220.1.1 = {
+		holder = 194303
+	}
+	1221.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 93057
+	}
+	1250.1.1 = {
+		holder = 93058
+	}
+	1280.1.1 = {
+		holder = 93059
+	}
+	1310.1.1 = {
+		holder = 93060
+	}
+}
+
+# c_qobadiyan FORMERLY IN c_wakhsh (barony b_qobadiyan became its own county; history copied from c_wakhsh)
+c_qobadiyan = {
+	650.1.1 = {
+		liege = d_merv
+	}
+	
+	769.1.1 = {
+		holder = 188694 # fictitious assignment
+	}
+	820.1.1 = {
+		liege = "d_khuttal"
+		holder = sogdian0021 #Hashim Banijurid 
+	}
+	857.2.9 = {
+		holder = sogdian0024
+	}
+	1066.1.1 = {
+		holder = 93123
+	}
+	1178.1.1 = {
+		holder = ghurid_1 # Zangi
+		liege = d_balkh
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1220.1.1 = {
+		holder = 194303
+	}
+	1221.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 93057
+	}
+	1250.1.1 = {
+		holder = 93058
+	}
+	1280.1.1 = {
+		holder = 93059
+	}
+	1310.1.1 = {
+		holder = 93060
+	}
+}
+
+# c_livkand FORMERLY IN c_wakhsh (barony b_livkand became its own county; history copied from c_wakhsh)
+c_livkand = {
 	650.1.1 = {
 		liege = d_merv
 	}
@@ -1192,8 +3843,328 @@ c_chaghaniyan = {
 
 }
 
+# c_termez FORMERLY IN c_chaghaniyan (barony b_termez became its own county; history copied from c_chaghaniyan)
+c_termez = {
+	650.1.1 = {
+		liege = d_merv
+	}
+	
+	769.1.1 = {
+		holder = 188694 # fictitious assignment
+	}
+	834.1.1 = {
+		holder = sogdian0013 #the semi-fictional ancestor of the Muhtajids 
+	}	
+	866.1.1 = {
+		liege = k_transoxiana
+	}
+	1066.1.1 = {
+		holder = 93123
+	}
+	1178.1.1 = {
+		holder = ghurid_1 # Zangi
+		liege = d_balkh
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1220.1.1 = {
+		holder = 194303
+	}
+	1221.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 93057
+	}
+	1250.1.1 = {
+		holder = 93058
+	}
+	1280.1.1 = {
+		holder = 93059
+	}
+	1310.1.1 = {
+		holder = 93060
+	}
+
+}
+
+# c_rigar FORMERLY IN c_chaghaniyan (barony b_rigar became its own county; history copied from c_chaghaniyan)
+c_rigar = {
+	650.1.1 = {
+		liege = d_merv
+	}
+	
+	769.1.1 = {
+		holder = 188694 # fictitious assignment
+	}
+	834.1.1 = {
+		holder = sogdian0013 #the semi-fictional ancestor of the Muhtajids 
+	}	
+	866.1.1 = {
+		liege = k_transoxiana
+	}
+	1066.1.1 = {
+		holder = 93123
+	}
+	1178.1.1 = {
+		holder = ghurid_1 # Zangi
+		liege = d_balkh
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1220.1.1 = {
+		holder = 194303
+	}
+	1221.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 93057
+	}
+	1250.1.1 = {
+		holder = 93058
+	}
+	1280.1.1 = {
+		holder = 93059
+	}
+	1310.1.1 = {
+		holder = 93060
+	}
+
+}
+
+# c_darzanji FORMERLY IN c_chaghaniyan (barony b_darzanji became its own county; history copied from c_chaghaniyan)
+c_darzanji = {
+	650.1.1 = {
+		liege = d_merv
+	}
+	
+	769.1.1 = {
+		holder = 188694 # fictitious assignment
+	}
+	834.1.1 = {
+		holder = sogdian0013 #the semi-fictional ancestor of the Muhtajids 
+	}	
+	866.1.1 = {
+		liege = k_transoxiana
+	}
+	1066.1.1 = {
+		holder = 93123
+	}
+	1178.1.1 = {
+		holder = ghurid_1 # Zangi
+		liege = d_balkh
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1220.1.1 = {
+		holder = 194303
+	}
+	1221.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 93057
+	}
+	1250.1.1 = {
+		holder = 93058
+	}
+	1280.1.1 = {
+		holder = 93059
+	}
+	1310.1.1 = {
+		holder = 93060
+	}
+
+}
+
+# c_basand FORMERLY IN c_chaghaniyan (barony b_basand became its own county; history copied from c_chaghaniyan)
+c_basand = {
+	650.1.1 = {
+		liege = d_merv
+	}
+	
+	769.1.1 = {
+		holder = 188694 # fictitious assignment
+	}
+	834.1.1 = {
+		holder = sogdian0013 #the semi-fictional ancestor of the Muhtajids 
+	}	
+	866.1.1 = {
+		liege = k_transoxiana
+	}
+	1066.1.1 = {
+		holder = 93123
+	}
+	1178.1.1 = {
+		holder = ghurid_1 # Zangi
+		liege = d_balkh
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1220.1.1 = {
+		holder = 194303
+	}
+	1221.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 93057
+	}
+	1250.1.1 = {
+		holder = 93058
+	}
+	1280.1.1 = {
+		holder = 93059
+	}
+	1310.1.1 = {
+		holder = 93060
+	}
+
+}
+
+# c_charmanjan FORMERLY IN c_chaghaniyan (barony b_charmanjan became its own county; history copied from c_chaghaniyan)
+c_charmanjan = {
+	650.1.1 = {
+		liege = d_merv
+	}
+	
+	769.1.1 = {
+		holder = 188694 # fictitious assignment
+	}
+	834.1.1 = {
+		holder = sogdian0013 #the semi-fictional ancestor of the Muhtajids 
+	}	
+	866.1.1 = {
+		liege = k_transoxiana
+	}
+	1066.1.1 = {
+		holder = 93123
+	}
+	1178.1.1 = {
+		holder = ghurid_1 # Zangi
+		liege = d_balkh
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1220.1.1 = {
+		holder = 194303
+	}
+	1221.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 93057
+	}
+	1250.1.1 = {
+		holder = 93058
+	}
+	1280.1.1 = {
+		holder = 93059
+	}
+	1310.1.1 = {
+		holder = 93060
+	}
+
+}
+
 
 c_rasht = {
+	650.1.1 = {
+		liege = d_merv
+	}
+	
+	769.1.1 = {
+		holder = 188694 # fictitious assignment
+	}
+	
+	864.1.1 = {
+		liege = "d_khuttal"
+		holder = kumiji0004 #fictional character, but his clan/tribe were indeed prominent in the area
+	}
+	1066.1.1 = {
+		holder = 93123
+	}
+	1178.1.1 = {
+		holder = ghurid_1 # Zangi
+		liege = d_balkh
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1220.1.1 = {
+		holder = 194303
+	}
+	1221.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 93057
+	}
+	1250.1.1 = {
+		holder = 93058
+	}
+	1280.1.1 = {
+		holder = 93059
+	}
+	1310.1.1 = {
+		holder = 93060
+	}
+
+}
+
+# c_shuman FORMERLY IN c_rasht (barony b_shuman became its own county; history copied from c_rasht)
+c_shuman = {
+	650.1.1 = {
+		liege = d_merv
+	}
+	
+	769.1.1 = {
+		holder = 188694 # fictitious assignment
+	}
+	
+	864.1.1 = {
+		liege = "d_khuttal"
+		holder = kumiji0004 #fictional character, but his clan/tribe were indeed prominent in the area
+	}
+	1066.1.1 = {
+		holder = 93123
+	}
+	1178.1.1 = {
+		holder = ghurid_1 # Zangi
+		liege = d_balkh
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1220.1.1 = {
+		holder = 194303
+	}
+	1221.1.1 = {
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 93057
+	}
+	1250.1.1 = {
+		holder = 93058
+	}
+	1280.1.1 = {
+		holder = 93059
+	}
+	1310.1.1 = {
+		holder = 93060
+	}
+
+}
+
+# c_vashjird FORMERLY IN c_rasht (barony b_vashjird became its own county; history copied from c_rasht)
+c_vashjird = {
 	650.1.1 = {
 		liege = d_merv
 	}
@@ -1356,8 +4327,696 @@ c_oshrusana = {
 	}
 }
 
+# c_bottaman FORMERLY IN c_oshrusana (barony b_bottaman became its own county; history copied from c_oshrusana)
+c_bottaman = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	710.1.1 = {
+		liege = k_transoxiana
+		government = clan_government
+	}
+	
+	#768.1.1 = {
+	#	holder = 188684
+	#}
+	767.1.1 = {
+		holder = 217325 # Kharakhurugh Afshin
+	}
+	793.10.5 = {
+		holder = 217324 # Kawus Afshin
+	}
+	827.10.5 = {
+		holder = 217323 # Khaydhar Afshin
+	}
+	841.5.15 = {
+		holder = 217326 # Fazl Afshin # brother of Khaydhar # Assumed inheritance
+	}
+	854.1.24 = {
+		holder = 217327 # Al-Kawus Afshin # fictional son of Fazl
+	}
+	864.1.1 = {
+		#holder = 163099
+		liege = k_transoxiana
+	}
+	
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1 = {
+		holder = 3018
+	}
+	1141.1.1 = {
+		liege = d_ferghana # Kara Khitan expansion
+	}
+	1177.1.1 = {
+		holder = karakhanid_2 # Usman
+		liege = k_syr_darya
+	}
+	1212.1.1 = {
+		#liege = d_khiva
+		holder = 93053
+	}
+	1220.2.1 = {
+		liege = e_mongol_empire
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
+# c_dizak FORMERLY IN c_oshrusana (barony b_dizak became its own county; history copied from c_oshrusana)
+c_dizak = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	710.1.1 = {
+		liege = k_transoxiana
+		government = clan_government
+	}
+	
+	#768.1.1 = {
+	#	holder = 188684
+	#}
+	767.1.1 = {
+		holder = 217325 # Kharakhurugh Afshin
+	}
+	793.10.5 = {
+		holder = 217324 # Kawus Afshin
+	}
+	827.10.5 = {
+		holder = 217323 # Khaydhar Afshin
+	}
+	841.5.15 = {
+		holder = 217326 # Fazl Afshin # brother of Khaydhar # Assumed inheritance
+	}
+	854.1.24 = {
+		holder = 217327 # Al-Kawus Afshin # fictional son of Fazl
+	}
+	864.1.1 = {
+		#holder = 163099
+		liege = k_transoxiana
+	}
+	
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1 = {
+		holder = 3018
+	}
+	1141.1.1 = {
+		liege = d_ferghana # Kara Khitan expansion
+	}
+	1177.1.1 = {
+		holder = karakhanid_2 # Usman
+		liege = k_syr_darya
+	}
+	1212.1.1 = {
+		#liege = d_khiva
+		holder = 93053
+	}
+	1220.2.1 = {
+		liege = e_mongol_empire
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
+# c_zamin FORMERLY IN c_oshrusana (barony b_zamin became its own county; history copied from c_oshrusana)
+c_zamin = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	710.1.1 = {
+		liege = k_transoxiana
+		government = clan_government
+	}
+	
+	#768.1.1 = {
+	#	holder = 188684
+	#}
+	767.1.1 = {
+		holder = 217325 # Kharakhurugh Afshin
+	}
+	793.10.5 = {
+		holder = 217324 # Kawus Afshin
+	}
+	827.10.5 = {
+		holder = 217323 # Khaydhar Afshin
+	}
+	841.5.15 = {
+		holder = 217326 # Fazl Afshin # brother of Khaydhar # Assumed inheritance
+	}
+	854.1.24 = {
+		holder = 217327 # Al-Kawus Afshin # fictional son of Fazl
+	}
+	864.1.1 = {
+		#holder = 163099
+		liege = k_transoxiana
+	}
+	
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1 = {
+		holder = 3018
+	}
+	1141.1.1 = {
+		liege = d_ferghana # Kara Khitan expansion
+	}
+	1177.1.1 = {
+		holder = karakhanid_2 # Usman
+		liege = k_syr_darya
+	}
+	1212.1.1 = {
+		#liege = d_khiva
+		holder = 93053
+	}
+	1220.2.1 = {
+		liege = e_mongol_empire
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
+# c_khawas FORMERLY IN c_oshrusana (barony b_khawas became its own county; history copied from c_oshrusana)
+c_khawas = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	710.1.1 = {
+		liege = k_transoxiana
+		government = clan_government
+	}
+	
+	#768.1.1 = {
+	#	holder = 188684
+	#}
+	767.1.1 = {
+		holder = 217325 # Kharakhurugh Afshin
+	}
+	793.10.5 = {
+		holder = 217324 # Kawus Afshin
+	}
+	827.10.5 = {
+		holder = 217323 # Khaydhar Afshin
+	}
+	841.5.15 = {
+		holder = 217326 # Fazl Afshin # brother of Khaydhar # Assumed inheritance
+	}
+	854.1.24 = {
+		holder = 217327 # Al-Kawus Afshin # fictional son of Fazl
+	}
+	864.1.1 = {
+		#holder = 163099
+		liege = k_transoxiana
+	}
+	
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1 = {
+		holder = 3018
+	}
+	1141.1.1 = {
+		liege = d_ferghana # Kara Khitan expansion
+	}
+	1177.1.1 = {
+		holder = karakhanid_2 # Usman
+		liege = k_syr_darya
+	}
+	1212.1.1 = {
+		#liege = d_khiva
+		holder = 93053
+	}
+	1220.2.1 = {
+		liege = e_mongol_empire
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
+# c_kurkath FORMERLY IN c_oshrusana (barony b_kurkath became its own county; history copied from c_oshrusana)
+c_kurkath = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	710.1.1 = {
+		liege = k_transoxiana
+		government = clan_government
+	}
+	
+	#768.1.1 = {
+	#	holder = 188684
+	#}
+	767.1.1 = {
+		holder = 217325 # Kharakhurugh Afshin
+	}
+	793.10.5 = {
+		holder = 217324 # Kawus Afshin
+	}
+	827.10.5 = {
+		holder = 217323 # Khaydhar Afshin
+	}
+	841.5.15 = {
+		holder = 217326 # Fazl Afshin # brother of Khaydhar # Assumed inheritance
+	}
+	854.1.24 = {
+		holder = 217327 # Al-Kawus Afshin # fictional son of Fazl
+	}
+	864.1.1 = {
+		#holder = 163099
+		liege = k_transoxiana
+	}
+	
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1 = {
+		holder = 3018
+	}
+	1141.1.1 = {
+		liege = d_ferghana # Kara Khitan expansion
+	}
+	1177.1.1 = {
+		holder = karakhanid_2 # Usman
+		liege = k_syr_darya
+	}
+	1212.1.1 = {
+		#liege = d_khiva
+		holder = 93053
+	}
+	1220.2.1 = {
+		liege = e_mongol_empire
+		holder = 125501
+	}
+	1227.12.2 = {
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
 
 c_zarafshan = {
+	864.1.1 = {
+		holder = 217327
+		government = clan_government
+	}
+	
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 3016
+	}
+	1073.1.1 = {
+		liege = d_uzboy
+	}
+	1073.1.1 = {
+		holder = 20713
+	}
+	1172.3.1 = {
+		holder = 230000
+	}
+	1177.1.1 = {
+		holder = karakhanid_2 # Usman
+		liege = k_syr_darya
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+}
+
+# c_barkat FORMERLY IN c_zarafshan (barony b_barkat became its own county; history copied from c_zarafshan)
+c_barkat = {
+	864.1.1 = {
+		holder = 217327
+		government = clan_government
+	}
+	
+	1041.1.1 = {
+		liege = "k_transoxiana"
+	}
+	1041.1.1 = {
+		holder = 3012
+	}
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 3016
+	}
+	1073.1.1 = {
+		liege = d_uzboy
+	}
+	1073.1.1 = {
+		holder = 20713
+	}
+	1172.3.1 = {
+		holder = 230000
+	}
+	1177.1.1 = {
+		holder = karakhanid_2 # Usman
+		liege = k_syr_darya
+	}
+	1200.1.1 = {
+		holder = 93052
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1221.1.1 = {
+		holder = 125520
+	}
+}
+
+# c_varaghshar FORMERLY IN c_zarafshan (barony b_varaghshar became its own county; history copied from c_zarafshan)
+c_varaghshar = {
 	864.1.1 = {
 		holder = 217327
 		government = clan_government
@@ -1429,6 +5088,354 @@ d_ferghana = {
 
 
 c_ferghana = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	718.1.1={
+		liege=d_ferghana
+		holder=248312
+		government = clan_government
+	}
+	751.1.1={
+		holder=248313
+	}
+	769.1.1={
+		holder=188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1={
+		holder=248314
+	}
+	
+	819.1.1={
+		holder=163154 # Ahmad Samanid
+	}
+	864.1.1 ={
+		holder = extra_samanids_6 # Asad Samanid
+		liege=k_transoxiana
+	}
+	900.1.1 = {
+		holder = extra_samanids_15
+		liege=d_ferghana
+	}
+	905.1.1 = {
+		holder = extra_samanids_16 
+	}
+	
+	1052.1.1={
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 144108
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1068.1.1={
+		holder = 3016
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1137.1.1={
+		liege=d_ferghana # Kara Khitan conquest
+	}
+	1178.1.1 = {
+		holder = karakhanid_4 # Nasr b. Husayn
+		liege = d_ferghana
+	}
+	1211.1.1={
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1={
+		liege=k_transoxiana # back to Khwarezm?
+		holder=93053
+	}
+	1220.2.1={
+		liege="e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1={
+		holder = 248165
+	}
+	1228.1.1={
+		liege=e_chagatai
+	}
+	1240.1.1={
+		holder = 248166
+	}
+	1290.1.1={
+		holder = 248167
+	}
+	1298.1.1={
+		holder = 248168
+	}
+	1303.1.1={
+		holder = 248169
+	}
+}
+
+# c_khaylam FORMERLY IN c_ferghana (barony b_khaylam became its own county; history copied from c_ferghana)
+c_khaylam = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	718.1.1={
+		liege=d_ferghana
+		holder=248312
+		government = clan_government
+	}
+	751.1.1={
+		holder=248313
+	}
+	769.1.1={
+		holder=188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1={
+		holder=248314
+	}
+	
+	819.1.1={
+		holder=163154 # Ahmad Samanid
+	}
+	864.1.1 ={
+		holder = extra_samanids_6 # Asad Samanid
+		liege=k_transoxiana
+	}
+	900.1.1 = {
+		holder = extra_samanids_15
+		liege=d_ferghana
+	}
+	905.1.1 = {
+		holder = extra_samanids_16 
+	}
+	
+	1052.1.1={
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 144108
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1068.1.1={
+		holder = 3016
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1137.1.1={
+		liege=d_ferghana # Kara Khitan conquest
+	}
+	1178.1.1 = {
+		holder = karakhanid_4 # Nasr b. Husayn
+		liege = d_ferghana
+	}
+	1211.1.1={
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1={
+		liege=k_transoxiana # back to Khwarezm?
+		holder=93053
+	}
+	1220.2.1={
+		liege="e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1={
+		holder = 248165
+	}
+	1228.1.1={
+		liege=e_chagatai
+	}
+	1240.1.1={
+		holder = 248166
+	}
+	1290.1.1={
+		holder = 248167
+	}
+	1298.1.1={
+		holder = 248168
+	}
+	1303.1.1={
+		holder = 248169
+	}
+}
+
+# c_najm FORMERLY IN c_ferghana (barony b_najm became its own county; history copied from c_ferghana)
+c_najm = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	718.1.1={
+		liege=d_ferghana
+		holder=248312
+		government = clan_government
+	}
+	751.1.1={
+		holder=248313
+	}
+	769.1.1={
+		holder=188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1={
+		holder=248314
+	}
+	
+	819.1.1={
+		holder=163154 # Ahmad Samanid
+	}
+	864.1.1 ={
+		holder = extra_samanids_6 # Asad Samanid
+		liege=k_transoxiana
+	}
+	900.1.1 = {
+		holder = extra_samanids_15
+		liege=d_ferghana
+	}
+	905.1.1 = {
+		holder = extra_samanids_16 
+	}
+	
+	1052.1.1={
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 144108
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1068.1.1={
+		holder = 3016
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1137.1.1={
+		liege=d_ferghana # Kara Khitan conquest
+	}
+	1178.1.1 = {
+		holder = karakhanid_4 # Nasr b. Husayn
+		liege = d_ferghana
+	}
+	1211.1.1={
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1={
+		liege=k_transoxiana # back to Khwarezm?
+		holder=93053
+	}
+	1220.2.1={
+		liege="e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1={
+		holder = 248165
+	}
+	1228.1.1={
+		liege=e_chagatai
+	}
+	1240.1.1={
+		holder = 248166
+	}
+	1290.1.1={
+		holder = 248167
+	}
+	1298.1.1={
+		holder = 248168
+	}
+	1303.1.1={
+		holder = 248169
+	}
+}
+
+# c_ardalankath FORMERLY IN c_ferghana (barony b_ardalankath became its own county; history copied from c_ferghana)
+c_ardalankath = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	718.1.1={
+		liege=d_ferghana
+		holder=248312
+		government = clan_government
+	}
+	751.1.1={
+		holder=248313
+	}
+	769.1.1={
+		holder=188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1={
+		holder=248314
+	}
+	
+	819.1.1={
+		holder=163154 # Ahmad Samanid
+	}
+	864.1.1 ={
+		holder = extra_samanids_6 # Asad Samanid
+		liege=k_transoxiana
+	}
+	900.1.1 = {
+		holder = extra_samanids_15
+		liege=d_ferghana
+	}
+	905.1.1 = {
+		holder = extra_samanids_16 
+	}
+	
+	1052.1.1={
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 144108
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1068.1.1={
+		holder = 3016
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1137.1.1={
+		liege=d_ferghana # Kara Khitan conquest
+	}
+	1178.1.1 = {
+		holder = karakhanid_4 # Nasr b. Husayn
+		liege = d_ferghana
+	}
+	1211.1.1={
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1={
+		liege=k_transoxiana # back to Khwarezm?
+		holder=93053
+	}
+	1220.2.1={
+		liege="e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1={
+		holder = 248165
+	}
+	1228.1.1={
+		liege=e_chagatai
+	}
+	1240.1.1={
+		holder = 248166
+	}
+	1290.1.1={
+		holder = 248167
+	}
+	1298.1.1={
+		holder = 248168
+	}
+	1303.1.1={
+		holder = 248169
+	}
+}
+
+# c_kasan FORMERLY IN c_ferghana (barony b_kasan became its own county; history copied from c_ferghana)
+c_kasan = {
 	867.1.1 = {	change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 12 }
 	1178.1.1 = { change_prosperity_level = 14 }
@@ -1593,7 +5600,388 @@ c_khojand = {
 	}
 }
 
+# c_asht FORMERLY IN c_khojand (barony b_asht became its own county; history copied from c_khojand)
+c_asht = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	718.1.1={
+		liege=d_ferghana
+		holder=248312
+		government = clan_government
+	}
+	751.1.1={
+		holder=248313
+	}
+	769.1.1={
+		holder=188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1={
+		holder=248314
+	}
+	819.1.1={
+		holder=163154 # Ahmad Samanid
+	}
+	864.1.1 ={
+		holder = extra_samanids_6 
+		liege=k_transoxiana
+	}
+	900.1.1 = {
+		holder = extra_samanids_15
+		liege=d_ferghana
+	}
+	905.1.1 = {
+		holder = extra_samanids_16 
+	}
+	
+	1052.1.1={
+		holder=3014
+	}
+	1060.1.1={
+		holder = 3018
+	}
+	1137.1.1={
+		liege=d_ferghana # Kara Khitan conquest
+	}
+	1177.1.1 = {
+		holder = karakhanid_2 # Usman
+		liege = k_syr_darya
+	}
+	1211.1.1={
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1={
+		liege=k_transoxiana # back to Khwarezm?
+		holder=93053
+	}
+	1220.2.1={
+		liege="e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1={
+		holder = 248165
+	}
+	1228.1.1={
+		liege=e_chagatai
+	}
+	1240.1.1={
+		holder = 248166
+	}
+	1290.1.1={
+		holder = 248167
+	}
+	1298.1.1={
+		holder = 248168
+	}
+	1303.1.1={
+		holder = 248169
+	}
+}
+
+# c_wankath FORMERLY IN c_khojand (barony b_wankath became its own county; history copied from c_khojand)
+c_wankath = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	718.1.1={
+		liege=d_ferghana
+		holder=248312
+		government = clan_government
+	}
+	751.1.1={
+		holder=248313
+	}
+	769.1.1={
+		holder=188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1={
+		holder=248314
+	}
+	819.1.1={
+		holder=163154 # Ahmad Samanid
+	}
+	864.1.1 ={
+		holder = extra_samanids_6 
+		liege=k_transoxiana
+	}
+	900.1.1 = {
+		holder = extra_samanids_15
+		liege=d_ferghana
+	}
+	905.1.1 = {
+		holder = extra_samanids_16 
+	}
+	
+	1052.1.1={
+		holder=3014
+	}
+	1060.1.1={
+		holder = 3018
+	}
+	1137.1.1={
+		liege=d_ferghana # Kara Khitan conquest
+	}
+	1177.1.1 = {
+		holder = karakhanid_2 # Usman
+		liege = k_syr_darya
+	}
+	1211.1.1={
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1={
+		liege=k_transoxiana # back to Khwarezm?
+		holder=93053
+	}
+	1220.2.1={
+		liege="e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1={
+		holder = 248165
+	}
+	1228.1.1={
+		liege=e_chagatai
+	}
+	1240.1.1={
+		holder = 248166
+	}
+	1290.1.1={
+		holder = 248167
+	}
+	1298.1.1={
+		holder = 248168
+	}
+	1303.1.1={
+		holder = 248169
+	}
+}
+
+# c_afrasiyab FORMERLY IN c_khojand (barony b_afrasiyab became its own county; history copied from c_khojand)
+c_afrasiyab = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	718.1.1={
+		liege=d_ferghana
+		holder=248312
+		government = clan_government
+	}
+	751.1.1={
+		holder=248313
+	}
+	769.1.1={
+		holder=188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1={
+		holder=248314
+	}
+	819.1.1={
+		holder=163154 # Ahmad Samanid
+	}
+	864.1.1 ={
+		holder = extra_samanids_6 
+		liege=k_transoxiana
+	}
+	900.1.1 = {
+		holder = extra_samanids_15
+		liege=d_ferghana
+	}
+	905.1.1 = {
+		holder = extra_samanids_16 
+	}
+	
+	1052.1.1={
+		holder=3014
+	}
+	1060.1.1={
+		holder = 3018
+	}
+	1137.1.1={
+		liege=d_ferghana # Kara Khitan conquest
+	}
+	1177.1.1 = {
+		holder = karakhanid_2 # Usman
+		liege = k_syr_darya
+	}
+	1211.1.1={
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1={
+		liege=k_transoxiana # back to Khwarezm?
+		holder=93053
+	}
+	1220.2.1={
+		liege="e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1={
+		holder = 248165
+	}
+	1228.1.1={
+		liege=e_chagatai
+	}
+	1240.1.1={
+		holder = 248166
+	}
+	1290.1.1={
+		holder = 248167
+	}
+	1298.1.1={
+		holder = 248168
+	}
+	1303.1.1={
+		holder = 248169
+	}
+}
+
 c_isfara = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	718.1.1={
+		liege=d_ferghana
+		holder=248312
+		government = clan_government
+	}
+	751.1.1={
+		holder=248313
+	}
+	769.1.1={
+		holder=188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1={
+		holder=248314
+	}
+	
+	819.1.1={
+		holder=163154 # Ahmad Samanid
+	}
+	864.1.1={
+		holder = extra_samanids_6 # Asad Samanid
+		liege=k_transoxiana
+	}
+	
+	1052.1.1={
+		holder=3014
+	}
+	1060.1.1={
+		holder = 3018
+	}
+	1137.1.1={
+		liege=d_ferghana # Kara Khitan conquest
+	}
+	1178.1.1 = {
+		holder = karakhanid_4 # Muhammad
+	}
+	1211.1.1={
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1={
+		liege=k_transoxiana # back to Khwarezm?
+		holder=93053
+	}
+	1220.2.1={
+		liege="e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1={
+		holder = 248165
+	}
+	1228.1.1={
+		liege=e_chagatai
+	}
+	1240.1.1={
+		holder = 248166
+	}
+	1290.1.1={
+		holder = 248167
+	}
+	1298.1.1={
+		holder = 248168
+	}
+	1303.1.1={
+		holder = 248169
+	}
+}
+
+# c_isfara_barony FORMERLY IN c_isfara (barony b_isfara became its own county; history copied from c_isfara)
+c_isfara_barony = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	718.1.1={
+		liege=d_ferghana
+		holder=248312
+		government = clan_government
+	}
+	751.1.1={
+		holder=248313
+	}
+	769.1.1={
+		holder=188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1={
+		holder=248314
+	}
+	
+	819.1.1={
+		holder=163154 # Ahmad Samanid
+	}
+	864.1.1={
+		holder = extra_samanids_6 # Asad Samanid
+		liege=k_transoxiana
+	}
+	
+	1052.1.1={
+		holder=3014
+	}
+	1060.1.1={
+		holder = 3018
+	}
+	1137.1.1={
+		liege=d_ferghana # Kara Khitan conquest
+	}
+	1178.1.1 = {
+		holder = karakhanid_4 # Muhammad
+	}
+	1211.1.1={
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1={
+		liege=k_transoxiana # back to Khwarezm?
+		holder=93053
+	}
+	1220.2.1={
+		liege="e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1={
+		holder = 248165
+	}
+	1228.1.1={
+		liege=e_chagatai
+	}
+	1240.1.1={
+		holder = 248166
+	}
+	1290.1.1={
+		holder = 248167
+	}
+	1298.1.1={
+		holder = 248168
+	}
+	1303.1.1={
+		holder = 248169
+	}
+}
+
+# c_hoshyar FORMERLY IN c_isfara (barony b_hoshyar became its own county; history copied from c_isfara)
+c_hoshyar = {
 	867.1.1 = {	change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 12 }
 	1178.1.1 = { change_prosperity_level = 14 }
@@ -1666,6 +6054,386 @@ c_isfara = {
 
 
 c_nasaiya = {
+	718.1.1 =  {
+		liege = d_ferghana
+		holder = 248312
+		government = clan_government
+	}
+	751.1.1 = {
+		holder = 248313
+	}
+	769.1.1 = {
+		holder = 188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1 = {
+		holder = 248314
+	}
+	
+	819.1.1 = {
+		holder = 163154 # Ahmad Samanid
+	}
+	864.1.1 = {
+		holder = extra_samanids_6 # Asad Samanid
+		liege = k_transoxiana
+	}
+	
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 144108
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1068.1.1={
+		holder = 3016
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1137.1.1 = {
+		liege = d_ferghana # Kara Khitan conquest
+	}
+	1178.1.1 = {
+		holder = karakhanid_4 # Muhammad
+		liege = d_ferghana
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1 = {
+		liege = k_transoxiana # back to Khwarezm?
+		holder = 93053
+	}
+	1220.2.1 = {
+		liege = "e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1 = {
+		holder = 248165
+	}
+	1228.1.1 = {
+		liege = e_chagatai
+	}
+	1240.1.1 = {
+		holder = 248166
+	}
+	1290.1.1 = {
+		holder = 248167
+	}
+	1298.1.1 = {
+		holder = 248168
+	}
+	1303.1.1 = {
+		holder = 248169
+	}
+}
+
+# c_quba FORMERLY IN c_nasaiya (barony b_quba became its own county; history copied from c_nasaiya)
+c_quba = {
+	718.1.1 =  {
+		liege = d_ferghana
+		holder = 248312
+		government = clan_government
+	}
+	751.1.1 = {
+		holder = 248313
+	}
+	769.1.1 = {
+		holder = 188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1 = {
+		holder = 248314
+	}
+	
+	819.1.1 = {
+		holder = 163154 # Ahmad Samanid
+	}
+	864.1.1 = {
+		holder = extra_samanids_6 # Asad Samanid
+		liege = k_transoxiana
+	}
+	
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 144108
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1068.1.1={
+		holder = 3016
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1137.1.1 = {
+		liege = d_ferghana # Kara Khitan conquest
+	}
+	1178.1.1 = {
+		holder = karakhanid_4 # Muhammad
+		liege = d_ferghana
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1 = {
+		liege = k_transoxiana # back to Khwarezm?
+		holder = 93053
+	}
+	1220.2.1 = {
+		liege = "e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1 = {
+		holder = 248165
+	}
+	1228.1.1 = {
+		liege = e_chagatai
+	}
+	1240.1.1 = {
+		holder = 248166
+	}
+	1290.1.1 = {
+		holder = 248167
+	}
+	1298.1.1 = {
+		holder = 248168
+	}
+	1303.1.1 = {
+		holder = 248169
+	}
+}
+
+# c_khokand FORMERLY IN c_nasaiya (barony b_khokand became its own county; history copied from c_nasaiya)
+c_khokand = {
+	718.1.1 =  {
+		liege = d_ferghana
+		holder = 248312
+		government = clan_government
+	}
+	751.1.1 = {
+		holder = 248313
+	}
+	769.1.1 = {
+		holder = 188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1 = {
+		holder = 248314
+	}
+	
+	819.1.1 = {
+		holder = 163154 # Ahmad Samanid
+	}
+	864.1.1 = {
+		holder = extra_samanids_6 # Asad Samanid
+		liege = k_transoxiana
+	}
+	
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 144108
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1068.1.1={
+		holder = 3016
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1137.1.1 = {
+		liege = d_ferghana # Kara Khitan conquest
+	}
+	1178.1.1 = {
+		holder = karakhanid_4 # Muhammad
+		liege = d_ferghana
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1 = {
+		liege = k_transoxiana # back to Khwarezm?
+		holder = 93053
+	}
+	1220.2.1 = {
+		liege = "e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1 = {
+		holder = 248165
+	}
+	1228.1.1 = {
+		liege = e_chagatai
+	}
+	1240.1.1 = {
+		holder = 248166
+	}
+	1290.1.1 = {
+		holder = 248167
+	}
+	1298.1.1 = {
+		holder = 248168
+	}
+	1303.1.1 = {
+		holder = 248169
+	}
+}
+
+# c_marghinan FORMERLY IN c_nasaiya (barony b_marghinan became its own county; history copied from c_nasaiya)
+c_marghinan = {
+	718.1.1 =  {
+		liege = d_ferghana
+		holder = 248312
+		government = clan_government
+	}
+	751.1.1 = {
+		holder = 248313
+	}
+	769.1.1 = {
+		holder = 188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1 = {
+		holder = 248314
+	}
+	
+	819.1.1 = {
+		holder = 163154 # Ahmad Samanid
+	}
+	864.1.1 = {
+		holder = extra_samanids_6 # Asad Samanid
+		liege = k_transoxiana
+	}
+	
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 144108
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1068.1.1={
+		holder = 3016
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1137.1.1 = {
+		liege = d_ferghana # Kara Khitan conquest
+	}
+	1178.1.1 = {
+		holder = karakhanid_4 # Muhammad
+		liege = d_ferghana
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1 = {
+		liege = k_transoxiana # back to Khwarezm?
+		holder = 93053
+	}
+	1220.2.1 = {
+		liege = "e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1 = {
+		holder = 248165
+	}
+	1228.1.1 = {
+		liege = e_chagatai
+	}
+	1240.1.1 = {
+		holder = 248166
+	}
+	1290.1.1 = {
+		holder = 248167
+	}
+	1298.1.1 = {
+		holder = 248168
+	}
+	1303.1.1 = {
+		holder = 248169
+	}
+}
+
+# c_sukh FORMERLY IN c_nasaiya (barony b_sukh became its own county; history copied from c_nasaiya)
+c_sukh = {
+	718.1.1 =  {
+		liege = d_ferghana
+		holder = 248312
+		government = clan_government
+	}
+	751.1.1 = {
+		holder = 248313
+	}
+	769.1.1 = {
+		holder = 188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1 = {
+		holder = 248314
+	}
+	
+	819.1.1 = {
+		holder = 163154 # Ahmad Samanid
+	}
+	864.1.1 = {
+		holder = extra_samanids_6 # Asad Samanid
+		liege = k_transoxiana
+	}
+	
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 144108
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1068.1.1={
+		holder = 3016
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1137.1.1 = {
+		liege = d_ferghana # Kara Khitan conquest
+	}
+	1178.1.1 = {
+		holder = karakhanid_4 # Muhammad
+		liege = d_ferghana
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1 = {
+		liege = k_transoxiana # back to Khwarezm?
+		holder = 93053
+	}
+	1220.2.1 = {
+		liege = "e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1 = {
+		holder = 248165
+	}
+	1228.1.1 = {
+		liege = e_chagatai
+	}
+	1240.1.1 = {
+		holder = 248166
+	}
+	1290.1.1 = {
+		holder = 248167
+	}
+	1298.1.1 = {
+		holder = 248168
+	}
+	1303.1.1 = {
+		holder = 248169
+	}
+}
+
+# c_aval FORMERLY IN c_nasaiya (barony b_aval became its own county; history copied from c_nasaiya)
+c_aval = {
 	718.1.1 =  {
 		liege = d_ferghana
 		holder = 248312
@@ -1815,8 +6583,310 @@ c_uzgend = {
 	}
 }
 
+# c_osh FORMERLY IN c_uzgend (barony b_osh became its own county; history copied from c_uzgend)
+c_osh = {
+	718.1.1 =  {
+		liege = d_ferghana
+		holder = 248312
+		government = clan_government
+	}
+	751.1.1 = {
+		holder = 248313
+	}
+	769.1.1 = {
+		holder = 188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1 = {
+		holder = 248314
+	}
+	
+	819.1.1 = {
+		holder = 163154 # Ahmad Samanid
+	}
+	864.1.1 = {
+		holder = extra_samanids_6 # Asad Samanid
+		liege = k_transoxiana
+	}
+	
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 144108
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1068.1.1={
+		holder = 3016
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1137.1.1 = {
+		liege = d_ferghana # Kara Khitan conquest
+	}
+	1178.1.1 = {
+		holder =  217242 # Rustam (fictional)
+		liege = d_ferghana
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1 = {
+		liege = k_transoxiana # back to Khwarezm?
+		holder = 93053
+	}
+	1220.2.1 = {
+		liege = "e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1 = {
+		holder = 248165
+	}
+	1228.1.1 = {
+		liege = e_chagatai
+	}
+	1240.1.1 = {
+		holder = 248166
+	}
+	1290.1.1 = {
+		holder = 248167
+	}
+	1298.1.1 = {
+		holder = 248168
+	}
+	1303.1.1 = {
+		holder = 248169
+	}
+}
+
+# c_naqad FORMERLY IN c_uzgend (barony b_naqad became its own county; history copied from c_uzgend)
+c_naqad = {
+	718.1.1 =  {
+		liege = d_ferghana
+		holder = 248312
+		government = clan_government
+	}
+	751.1.1 = {
+		holder = 248313
+	}
+	769.1.1 = {
+		holder = 188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1 = {
+		holder = 248314
+	}
+	
+	819.1.1 = {
+		holder = 163154 # Ahmad Samanid
+	}
+	864.1.1 = {
+		holder = extra_samanids_6 # Asad Samanid
+		liege = k_transoxiana
+	}
+	
+	1052.1.1 = {
+		holder = 3014
+	}
+	1060.1.1={
+		holder = 144108
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1068.1.1={
+		holder = 3016
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1137.1.1 = {
+		liege = d_ferghana # Kara Khitan conquest
+	}
+	1178.1.1 = {
+		holder =  217242 # Rustam (fictional)
+		liege = d_ferghana
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1 = {
+		liege = k_transoxiana # back to Khwarezm?
+		holder = 93053
+	}
+	1220.2.1 = {
+		liege = "e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1 = {
+		holder = 248165
+	}
+	1228.1.1 = {
+		liege = e_chagatai
+	}
+	1240.1.1 = {
+		holder = 248166
+	}
+	1290.1.1 = {
+		holder = 248167
+	}
+	1298.1.1 = {
+		holder = 248168
+	}
+	1303.1.1 = {
+		holder = 248169
+	}
+}
+
 
 c_nasrabad = {
+	718.1.1={
+		liege=d_ferghana
+		holder=248312
+		government = clan_government
+	}
+	751.1.1={
+		holder=248313
+	}
+	769.1.1={
+		holder=188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1={
+		holder=248314
+	}
+	
+	819.1.1={
+		holder=163154 # Ahmad Samanid
+	}
+	864.1.1={
+		holder = fictional_karluks_1 #his dynasty was present in the area however, as it would seem 
+		liege=k_transoxiana
+	}
+	
+	1052.1.1={
+		holder=3014
+	}
+	1060.1.1={
+		holder = 144108
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1068.1.1={
+		holder = 3016
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1137.1.1={
+		liege=d_ferghana # Kara Khitan conquest
+	}
+	1178.1.1 = {
+		holder = 188912	#Yelü Zhilugu
+	}
+	1211.1.1={
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1={
+		liege=k_transoxiana # back to Khwarezm?
+		holder=93053
+	}
+	1220.2.1={
+		liege="e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1={
+		holder = 248165
+	}
+	1228.1.1={
+		liege=e_chagatai
+	}
+	1240.1.1={
+		holder = 248166
+	}
+	1290.1.1={
+		holder = 248167
+	}
+	1298.1.1={
+		holder = 248168
+	}
+	1303.1.1={
+		holder = 248169
+	}
+}
+
+# c_arslanbob FORMERLY IN c_nasrabad (barony b_arslanbob became its own county; history copied from c_nasrabad)
+c_arslanbob = {
+	718.1.1={
+		liege=d_ferghana
+		holder=248312
+		government = clan_government
+	}
+	751.1.1={
+		holder=248313
+	}
+	769.1.1={
+		holder=188640 # Salim of Ferghana (fictitious holding assignment)
+	}
+	782.1.1={
+		holder=248314
+	}
+	
+	819.1.1={
+		holder=163154 # Ahmad Samanid
+	}
+	864.1.1={
+		holder = fictional_karluks_1 #his dynasty was present in the area however, as it would seem 
+		liege=k_transoxiana
+	}
+	
+	1052.1.1={
+		holder=3014
+	}
+	1060.1.1={
+		holder = 144108
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1068.1.1={
+		holder = 3016
+		liege = k_transoxiana
+		#Ferghana goes back and forth between Western & Eastern Karakhanids
+	}
+	1137.1.1={
+		liege=d_ferghana # Kara Khitan conquest
+	}
+	1178.1.1 = {
+		holder = 188912	#Yelü Zhilugu
+	}
+	1211.1.1={
+		holder = 188914 # Kuchlug (de facto)
+	}
+	1218.1.1={
+		liege=k_transoxiana # back to Khwarezm?
+		holder=93053
+	}
+	1220.2.1={
+		liege="e_mongol_empire"
+		holder = 125501
+	}
+	1221.1.1={
+		holder = 248165
+	}
+	1228.1.1={
+		liege=e_chagatai
+	}
+	1240.1.1={
+		holder = 248166
+	}
+	1290.1.1={
+		holder = 248167
+	}
+	1298.1.1={
+		holder = 248168
+	}
+	1303.1.1={
+		holder = 248169
+	}
+}
+
+# c_sarybulak FORMERLY IN c_nasrabad (barony b_sarybulak became its own county; history copied from c_nasrabad)
+c_sarybulak = {
 	718.1.1={
 		liege=d_ferghana
 		holder=248312
@@ -2093,7 +7163,585 @@ c_gurganj = {
 	}
 }
 
+# c_jith FORMERLY IN c_gurganj (barony b_jith became its own county; history copied from c_gurganj)
+c_jith = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	#Samanids
+	300.1.1 = {
+		liege = d_khorezm
+	}
+	300.1.1 = {
+		holder = 188580	#historical Afrighid ruler
+	}
+	350.1.1 = {
+		holder = 188581	#historical Afrighid ruler
+	}
+	380.1.1 = {
+		holder = 188582	#historical Afrighid ruler
+	}
+	410.1.1 = {
+		holder = 188583	#historical Afrighid ruler
+	}
+	440.1.1 = {
+		holder = 188584	#historical Afrighid ruler
+	}
+	470.1.1 = {
+		holder = 188585	#historical Afrighid ruler
+	}
+	500.1.1 = {
+		holder = 188586	#historical Afrighid ruler
+	}
+	530.1.1 = {
+		holder = 188587	#historical Afrighid ruler
+	}
+	560.1.1 = {
+		holder = 188588	#historical Afrighid ruler
+	}
+	600.1.1 = {
+		holder = 188589	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	665.1.1 = {
+		holder = 188591	#historical Afrighid ruler
+	}
+	690.1.1 = {
+		holder = 188592	#historical Afrighid ruler
+	}
+	712.1.1 = {
+		holder = 188593	#historical Afrighid ruler
+	}
+	740.1.1 = {
+		holder = 188594	#historical Afrighid ruler
+	}
+	765.1.1 = {
+		holder = 188595	#historical Afrighid ruler
+	}
+	790.1.1 = {
+		holder = 188596	#historical Afrighid ruler
+	}
+	815.1.1 = {
+		holder = 188597	#historical Afrighid ruler
+	}
+	850.1.1 = {
+		holder = 188598	#historical Afrighid ruler
+	}
+	995.1.1 = {
+		holder = 1231221 #first Ma'munid
+	}
+	997.1.1 = {
+		holder = 1231224 #second Ma'munid
+	}
+	1009.1.1 = {
+		holder = 1231228 #third Ma'munid 
+	}
+	1017.3.3 = {
+		holder = 1231225 #fourth and last Ma'munid 
+	}
+	1066.1.1 = {
+		holder = 93121	#Arslan Argun Seljuk prince
+	}
+	1077.1.1 = {
+		holder = 20713 # Anushtegin
+		liege = e_persia # Seljuk
+	}
+	1172.1.1 = {
+		holder = 230000	#placeholder Baybars Khori
+	}
+}
+
+# c_madminiya FORMERLY IN c_gurganj (barony b_madminiya became its own county; history copied from c_gurganj)
+c_madminiya = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	#Samanids
+	300.1.1 = {
+		liege = d_khorezm
+	}
+	300.1.1 = {
+		holder = 188580	#historical Afrighid ruler
+	}
+	350.1.1 = {
+		holder = 188581	#historical Afrighid ruler
+	}
+	380.1.1 = {
+		holder = 188582	#historical Afrighid ruler
+	}
+	410.1.1 = {
+		holder = 188583	#historical Afrighid ruler
+	}
+	440.1.1 = {
+		holder = 188584	#historical Afrighid ruler
+	}
+	470.1.1 = {
+		holder = 188585	#historical Afrighid ruler
+	}
+	500.1.1 = {
+		holder = 188586	#historical Afrighid ruler
+	}
+	530.1.1 = {
+		holder = 188587	#historical Afrighid ruler
+	}
+	560.1.1 = {
+		holder = 188588	#historical Afrighid ruler
+	}
+	600.1.1 = {
+		holder = 188589	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	665.1.1 = {
+		holder = 188591	#historical Afrighid ruler
+	}
+	690.1.1 = {
+		holder = 188592	#historical Afrighid ruler
+	}
+	712.1.1 = {
+		holder = 188593	#historical Afrighid ruler
+	}
+	740.1.1 = {
+		holder = 188594	#historical Afrighid ruler
+	}
+	765.1.1 = {
+		holder = 188595	#historical Afrighid ruler
+	}
+	790.1.1 = {
+		holder = 188596	#historical Afrighid ruler
+	}
+	815.1.1 = {
+		holder = 188597	#historical Afrighid ruler
+	}
+	850.1.1 = {
+		holder = 188598	#historical Afrighid ruler
+	}
+	995.1.1 = {
+		holder = 1231221 #first Ma'munid
+	}
+	997.1.1 = {
+		holder = 1231224 #second Ma'munid
+	}
+	1009.1.1 = {
+		holder = 1231228 #third Ma'munid 
+	}
+	1017.3.3 = {
+		holder = 1231225 #fourth and last Ma'munid 
+	}
+	1066.1.1 = {
+		holder = 93121	#Arslan Argun Seljuk prince
+	}
+	1077.1.1 = {
+		holder = 20713 # Anushtegin
+		liege = e_persia # Seljuk
+	}
+	1172.1.1 = {
+		holder = 230000	#placeholder Baybars Khori
+	}
+}
+
+# c_urgench FORMERLY IN c_gurganj (barony b_urgench became its own county; history copied from c_gurganj)
+c_urgench = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	#Samanids
+	300.1.1 = {
+		liege = d_khorezm
+	}
+	300.1.1 = {
+		holder = 188580	#historical Afrighid ruler
+	}
+	350.1.1 = {
+		holder = 188581	#historical Afrighid ruler
+	}
+	380.1.1 = {
+		holder = 188582	#historical Afrighid ruler
+	}
+	410.1.1 = {
+		holder = 188583	#historical Afrighid ruler
+	}
+	440.1.1 = {
+		holder = 188584	#historical Afrighid ruler
+	}
+	470.1.1 = {
+		holder = 188585	#historical Afrighid ruler
+	}
+	500.1.1 = {
+		holder = 188586	#historical Afrighid ruler
+	}
+	530.1.1 = {
+		holder = 188587	#historical Afrighid ruler
+	}
+	560.1.1 = {
+		holder = 188588	#historical Afrighid ruler
+	}
+	600.1.1 = {
+		holder = 188589	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	665.1.1 = {
+		holder = 188591	#historical Afrighid ruler
+	}
+	690.1.1 = {
+		holder = 188592	#historical Afrighid ruler
+	}
+	712.1.1 = {
+		holder = 188593	#historical Afrighid ruler
+	}
+	740.1.1 = {
+		holder = 188594	#historical Afrighid ruler
+	}
+	765.1.1 = {
+		holder = 188595	#historical Afrighid ruler
+	}
+	790.1.1 = {
+		holder = 188596	#historical Afrighid ruler
+	}
+	815.1.1 = {
+		holder = 188597	#historical Afrighid ruler
+	}
+	850.1.1 = {
+		holder = 188598	#historical Afrighid ruler
+	}
+	995.1.1 = {
+		holder = 1231221 #first Ma'munid
+	}
+	997.1.1 = {
+		holder = 1231224 #second Ma'munid
+	}
+	1009.1.1 = {
+		holder = 1231228 #third Ma'munid 
+	}
+	1017.3.3 = {
+		holder = 1231225 #fourth and last Ma'munid 
+	}
+	1066.1.1 = {
+		holder = 93121	#Arslan Argun Seljuk prince
+	}
+	1077.1.1 = {
+		holder = 20713 # Anushtegin
+		liege = e_persia # Seljuk
+	}
+	1172.1.1 = {
+		holder = 230000	#placeholder Baybars Khori
+	}
+}
+
+# c_vezir FORMERLY IN c_gurganj (barony b_vezir became its own county; history copied from c_gurganj)
+c_vezir = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	#Samanids
+	300.1.1 = {
+		liege = d_khorezm
+	}
+	300.1.1 = {
+		holder = 188580	#historical Afrighid ruler
+	}
+	350.1.1 = {
+		holder = 188581	#historical Afrighid ruler
+	}
+	380.1.1 = {
+		holder = 188582	#historical Afrighid ruler
+	}
+	410.1.1 = {
+		holder = 188583	#historical Afrighid ruler
+	}
+	440.1.1 = {
+		holder = 188584	#historical Afrighid ruler
+	}
+	470.1.1 = {
+		holder = 188585	#historical Afrighid ruler
+	}
+	500.1.1 = {
+		holder = 188586	#historical Afrighid ruler
+	}
+	530.1.1 = {
+		holder = 188587	#historical Afrighid ruler
+	}
+	560.1.1 = {
+		holder = 188588	#historical Afrighid ruler
+	}
+	600.1.1 = {
+		holder = 188589	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	665.1.1 = {
+		holder = 188591	#historical Afrighid ruler
+	}
+	690.1.1 = {
+		holder = 188592	#historical Afrighid ruler
+	}
+	712.1.1 = {
+		holder = 188593	#historical Afrighid ruler
+	}
+	740.1.1 = {
+		holder = 188594	#historical Afrighid ruler
+	}
+	765.1.1 = {
+		holder = 188595	#historical Afrighid ruler
+	}
+	790.1.1 = {
+		holder = 188596	#historical Afrighid ruler
+	}
+	815.1.1 = {
+		holder = 188597	#historical Afrighid ruler
+	}
+	850.1.1 = {
+		holder = 188598	#historical Afrighid ruler
+	}
+	995.1.1 = {
+		holder = 1231221 #first Ma'munid
+	}
+	997.1.1 = {
+		holder = 1231224 #second Ma'munid
+	}
+	1009.1.1 = {
+		holder = 1231228 #third Ma'munid 
+	}
+	1017.3.3 = {
+		holder = 1231225 #fourth and last Ma'munid 
+	}
+	1066.1.1 = {
+		holder = 93121	#Arslan Argun Seljuk prince
+	}
+	1077.1.1 = {
+		holder = 20713 # Anushtegin
+		liege = e_persia # Seljuk
+	}
+	1172.1.1 = {
+		holder = 230000	#placeholder Baybars Khori
+	}
+}
+
+# c_nazvar FORMERLY IN c_gurganj (barony b_nazvar became its own county; history copied from c_gurganj)
+c_nazvar = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	#Samanids
+	300.1.1 = {
+		liege = d_khorezm
+	}
+	300.1.1 = {
+		holder = 188580	#historical Afrighid ruler
+	}
+	350.1.1 = {
+		holder = 188581	#historical Afrighid ruler
+	}
+	380.1.1 = {
+		holder = 188582	#historical Afrighid ruler
+	}
+	410.1.1 = {
+		holder = 188583	#historical Afrighid ruler
+	}
+	440.1.1 = {
+		holder = 188584	#historical Afrighid ruler
+	}
+	470.1.1 = {
+		holder = 188585	#historical Afrighid ruler
+	}
+	500.1.1 = {
+		holder = 188586	#historical Afrighid ruler
+	}
+	530.1.1 = {
+		holder = 188587	#historical Afrighid ruler
+	}
+	560.1.1 = {
+		holder = 188588	#historical Afrighid ruler
+	}
+	600.1.1 = {
+		holder = 188589	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	665.1.1 = {
+		holder = 188591	#historical Afrighid ruler
+	}
+	690.1.1 = {
+		holder = 188592	#historical Afrighid ruler
+	}
+	712.1.1 = {
+		holder = 188593	#historical Afrighid ruler
+	}
+	740.1.1 = {
+		holder = 188594	#historical Afrighid ruler
+	}
+	765.1.1 = {
+		holder = 188595	#historical Afrighid ruler
+	}
+	790.1.1 = {
+		holder = 188596	#historical Afrighid ruler
+	}
+	815.1.1 = {
+		holder = 188597	#historical Afrighid ruler
+	}
+	850.1.1 = {
+		holder = 188598	#historical Afrighid ruler
+	}
+	995.1.1 = {
+		holder = 1231221 #first Ma'munid
+	}
+	997.1.1 = {
+		holder = 1231224 #second Ma'munid
+	}
+	1009.1.1 = {
+		holder = 1231228 #third Ma'munid 
+	}
+	1017.3.3 = {
+		holder = 1231225 #fourth and last Ma'munid 
+	}
+	1066.1.1 = {
+		holder = 93121	#Arslan Argun Seljuk prince
+	}
+	1077.1.1 = {
+		holder = 20713 # Anushtegin
+		liege = e_persia # Seljuk
+	}
+	1172.1.1 = {
+		holder = 230000	#placeholder Baybars Khori
+	}
+}
+
 c_zamakhshar = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	#Samanids
+	300.1.1 = {
+		liege = d_khorezm
+	}
+	300.1.1 = {
+		holder = 188580	#historical Afrighid ruler
+	}
+	350.1.1 = {
+		holder = 188581	#historical Afrighid ruler
+	}
+	380.1.1 = {
+		holder = 188582	#historical Afrighid ruler
+	}
+	410.1.1 = {
+		holder = 188583	#historical Afrighid ruler
+	}
+	440.1.1 = {
+		holder = 188584	#historical Afrighid ruler
+	}
+	470.1.1 = {
+		holder = 188585	#historical Afrighid ruler
+	}
+	500.1.1 = {
+		holder = 188586	#historical Afrighid ruler
+	}
+	530.1.1 = {
+		holder = 188587	#historical Afrighid ruler
+	}
+	560.1.1 = {
+		holder = 188588	#historical Afrighid ruler
+	}
+	600.1.1 = {
+		holder = 188589	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	665.1.1 = {
+		holder = 188591	#historical Afrighid ruler
+	}
+	690.1.1 = {
+		holder = 188592	#historical Afrighid ruler
+	}
+	712.1.1 = {
+		holder = 188593	#historical Afrighid ruler
+	}
+	740.1.1 = {
+		holder = 188594	#historical Afrighid ruler
+	}
+	765.1.1 = {
+		holder = 188595	#historical Afrighid ruler
+	}
+	790.1.1 = {
+		holder = 188596	#historical Afrighid ruler
+	}
+	815.1.1 = {
+		holder = 188597	#historical Afrighid ruler
+	}
+	850.1.1 = {
+		holder = 188598	#historical Afrighid ruler
+	}
+	995.1.1 = {
+		holder = 1231221 #first Ma'munid
+	}
+	997.1.1 = {
+		holder = 1231224 #second Ma'munid
+	}
+	1009.1.1 = {
+		holder = 1231228 #third Ma'munid 
+	}
+	1017.3.3 = {
+		holder = 1231225 #fourth and last Ma'munid 
+	}
+	1066.1.1 = {
+		holder = 93121	#Arslan Argun Seljuk prince
+	}
+	1172.1.1 = {
+		holder = 230000	#placeholder Baybars Khori
+	}
+}
+
+# c_ruzvand FORMERLY IN c_zamakhshar (barony b_ruzvand became its own county; history copied from c_zamakhshar)
+c_ruzvand = {
 	867.1.1 = {	change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 8 }
 	1178.1.1 = { change_prosperity_level = 20 }
@@ -2274,8 +7922,453 @@ c_darghan = {
 	}
 }
 
+# c_tahiriya FORMERLY IN c_darghan (barony b_tahiriya became its own county; history copied from c_darghan)
+c_tahiriya = {
+	#Samanids
+	300.1.1 = {
+		liege = d_khorezm
+	}
+	300.1.1 = {
+		holder = 188580	#historical Afrighid ruler
+	}
+	350.1.1 = {
+		holder = 188581	#historical Afrighid ruler
+	}
+	380.1.1 = {
+		holder = 188582	#historical Afrighid ruler
+	}
+	410.1.1 = {
+		holder = 188583	#historical Afrighid ruler
+	}
+	440.1.1 = {
+		holder = 188584	#historical Afrighid ruler
+	}
+	470.1.1 = {
+		holder = 188585	#historical Afrighid ruler
+	}
+	500.1.1 = {
+		holder = 188586	#historical Afrighid ruler
+	}
+	530.1.1 = {
+		holder = 188587	#historical Afrighid ruler
+	}
+	560.1.1 = {
+		holder = 188588	#historical Afrighid ruler
+	}
+	600.1.1 = {
+		holder = 188589	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	665.1.1 = {
+		holder = 188591	#historical Afrighid ruler
+	}
+	690.1.1 = {
+		holder = 188592	#historical Afrighid ruler
+	}
+	712.1.1 = {
+		holder = 188593	#historical Afrighid ruler
+	}
+	740.1.1 = {
+		holder = 188594	#historical Afrighid ruler
+	}
+	765.1.1 = {
+		holder = 188595	#historical Afrighid ruler
+	}
+	790.1.1 = {
+		holder = 188596	#historical Afrighid ruler
+	}
+	815.1.1 = {
+		holder = 188597	#historical Afrighid ruler
+	}
+	850.1.1 = {
+		holder = 188598	#historical Afrighid ruler
+	}
+	995.1.1 = {
+		holder = 1231221 #first Ma'munid
+	}
+	997.1.1 = {
+		holder = 1231224 #second Ma'munid
+	}
+	1009.1.1 = {
+		holder = 1231228 #third Ma'munid 
+	}
+	1017.3.3 = {
+		holder = 1231225 #fourth and last Ma'munid 
+	}
+	1066.1.1 = {
+		holder = 93121	#Arslan Argun Seljuk prince
+	}
+	1172.1.1 = {
+		holder = 230000	#placeholder Baybars Khori
+	}
+}
+
+# c_jigirbend FORMERLY IN c_darghan (barony b_jigirbend became its own county; history copied from c_darghan)
+c_jigirbend = {
+	#Samanids
+	300.1.1 = {
+		liege = d_khorezm
+	}
+	300.1.1 = {
+		holder = 188580	#historical Afrighid ruler
+	}
+	350.1.1 = {
+		holder = 188581	#historical Afrighid ruler
+	}
+	380.1.1 = {
+		holder = 188582	#historical Afrighid ruler
+	}
+	410.1.1 = {
+		holder = 188583	#historical Afrighid ruler
+	}
+	440.1.1 = {
+		holder = 188584	#historical Afrighid ruler
+	}
+	470.1.1 = {
+		holder = 188585	#historical Afrighid ruler
+	}
+	500.1.1 = {
+		holder = 188586	#historical Afrighid ruler
+	}
+	530.1.1 = {
+		holder = 188587	#historical Afrighid ruler
+	}
+	560.1.1 = {
+		holder = 188588	#historical Afrighid ruler
+	}
+	600.1.1 = {
+		holder = 188589	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	665.1.1 = {
+		holder = 188591	#historical Afrighid ruler
+	}
+	690.1.1 = {
+		holder = 188592	#historical Afrighid ruler
+	}
+	712.1.1 = {
+		holder = 188593	#historical Afrighid ruler
+	}
+	740.1.1 = {
+		holder = 188594	#historical Afrighid ruler
+	}
+	765.1.1 = {
+		holder = 188595	#historical Afrighid ruler
+	}
+	790.1.1 = {
+		holder = 188596	#historical Afrighid ruler
+	}
+	815.1.1 = {
+		holder = 188597	#historical Afrighid ruler
+	}
+	850.1.1 = {
+		holder = 188598	#historical Afrighid ruler
+	}
+	995.1.1 = {
+		holder = 1231221 #first Ma'munid
+	}
+	997.1.1 = {
+		holder = 1231224 #second Ma'munid
+	}
+	1009.1.1 = {
+		holder = 1231228 #third Ma'munid 
+	}
+	1017.3.3 = {
+		holder = 1231225 #fourth and last Ma'munid 
+	}
+	1066.1.1 = {
+		holder = 93121	#Arslan Argun Seljuk prince
+	}
+	1172.1.1 = {
+		holder = 230000	#placeholder Baybars Khori
+	}
+}
+
+# c_sadvar FORMERLY IN c_darghan (barony b_sadvar became its own county; history copied from c_darghan)
+c_sadvar = {
+	#Samanids
+	300.1.1 = {
+		liege = d_khorezm
+	}
+	300.1.1 = {
+		holder = 188580	#historical Afrighid ruler
+	}
+	350.1.1 = {
+		holder = 188581	#historical Afrighid ruler
+	}
+	380.1.1 = {
+		holder = 188582	#historical Afrighid ruler
+	}
+	410.1.1 = {
+		holder = 188583	#historical Afrighid ruler
+	}
+	440.1.1 = {
+		holder = 188584	#historical Afrighid ruler
+	}
+	470.1.1 = {
+		holder = 188585	#historical Afrighid ruler
+	}
+	500.1.1 = {
+		holder = 188586	#historical Afrighid ruler
+	}
+	530.1.1 = {
+		holder = 188587	#historical Afrighid ruler
+	}
+	560.1.1 = {
+		holder = 188588	#historical Afrighid ruler
+	}
+	600.1.1 = {
+		holder = 188589	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	665.1.1 = {
+		holder = 188591	#historical Afrighid ruler
+	}
+	690.1.1 = {
+		holder = 188592	#historical Afrighid ruler
+	}
+	712.1.1 = {
+		holder = 188593	#historical Afrighid ruler
+	}
+	740.1.1 = {
+		holder = 188594	#historical Afrighid ruler
+	}
+	765.1.1 = {
+		holder = 188595	#historical Afrighid ruler
+	}
+	790.1.1 = {
+		holder = 188596	#historical Afrighid ruler
+	}
+	815.1.1 = {
+		holder = 188597	#historical Afrighid ruler
+	}
+	850.1.1 = {
+		holder = 188598	#historical Afrighid ruler
+	}
+	995.1.1 = {
+		holder = 1231221 #first Ma'munid
+	}
+	997.1.1 = {
+		holder = 1231224 #second Ma'munid
+	}
+	1009.1.1 = {
+		holder = 1231228 #third Ma'munid 
+	}
+	1017.3.3 = {
+		holder = 1231225 #fourth and last Ma'munid 
+	}
+	1066.1.1 = {
+		holder = 93121	#Arslan Argun Seljuk prince
+	}
+	1172.1.1 = {
+		holder = 230000	#placeholder Baybars Khori
+	}
+}
+
 
 c_kath = {
+	#Samanids
+	300.1.1 = {
+		liege = d_khorezm
+	}
+	300.1.1 = {
+		holder = 188580	#historical Afrighid ruler
+	}
+	350.1.1 = {
+		holder = 188581	#historical Afrighid ruler
+	}
+	380.1.1 = {
+		holder = 188582	#historical Afrighid ruler
+	}
+	410.1.1 = {
+		holder = 188583	#historical Afrighid ruler
+	}
+	440.1.1 = {
+		holder = 188584	#historical Afrighid ruler
+	}
+	470.1.1 = {
+		holder = 188585	#historical Afrighid ruler
+	}
+	500.1.1 = {
+		holder = 188586	#historical Afrighid ruler
+	}
+	530.1.1 = {
+		holder = 188587	#historical Afrighid ruler
+	}
+	560.1.1 = {
+		holder = 188588	#historical Afrighid ruler
+	}
+	600.1.1 = {
+		holder = 188589	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	665.1.1 = {
+		holder = 188591	#historical Afrighid ruler
+	}
+	690.1.1 = {
+		holder = 188592	#historical Afrighid ruler
+	}
+	712.1.1 = {
+		holder = 188593	#historical Afrighid ruler
+	}
+	740.1.1 = {
+		holder = 188594	#historical Afrighid ruler
+	}
+	765.1.1 = {
+		holder = 188595	#historical Afrighid ruler
+	}
+	790.1.1 = {
+		holder = 188596	#historical Afrighid ruler
+	}
+	815.1.1 = {
+		holder = 188597	#historical Afrighid ruler
+	}
+	850.1.1 = {
+		holder = 188598	#historical Afrighid ruler
+	}
+	995.1.1 = {
+		holder = 1231221 #first Ma'munid
+	}
+	997.1.1 = {
+		holder = 1231224 #second Ma'munid
+	}
+	1009.1.1 = {
+		holder = 1231228 #third Ma'munid 
+	}
+	1017.3.3 = {
+		holder = 1231225 #fourth and last Ma'munid 
+	}
+	1066.1.1 = {
+		holder = 93121	#Arslan Argun Seljuk prince
+	}
+	1172.1.1 = {
+		holder = 230000	#placeholder Baybars Khori
+	}
+}
+
+# c_nukfagh FORMERLY IN c_kath (barony b_nukfagh became its own county; history copied from c_kath)
+c_nukfagh = {
+	#Samanids
+	300.1.1 = {
+		liege = d_khorezm
+	}
+	300.1.1 = {
+		holder = 188580	#historical Afrighid ruler
+	}
+	350.1.1 = {
+		holder = 188581	#historical Afrighid ruler
+	}
+	380.1.1 = {
+		holder = 188582	#historical Afrighid ruler
+	}
+	410.1.1 = {
+		holder = 188583	#historical Afrighid ruler
+	}
+	440.1.1 = {
+		holder = 188584	#historical Afrighid ruler
+	}
+	470.1.1 = {
+		holder = 188585	#historical Afrighid ruler
+	}
+	500.1.1 = {
+		holder = 188586	#historical Afrighid ruler
+	}
+	530.1.1 = {
+		holder = 188587	#historical Afrighid ruler
+	}
+	560.1.1 = {
+		holder = 188588	#historical Afrighid ruler
+	}
+	600.1.1 = {
+		holder = 188589	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	665.1.1 = {
+		holder = 188591	#historical Afrighid ruler
+	}
+	690.1.1 = {
+		holder = 188592	#historical Afrighid ruler
+	}
+	712.1.1 = {
+		holder = 188593	#historical Afrighid ruler
+	}
+	740.1.1 = {
+		holder = 188594	#historical Afrighid ruler
+	}
+	765.1.1 = {
+		holder = 188595	#historical Afrighid ruler
+	}
+	790.1.1 = {
+		holder = 188596	#historical Afrighid ruler
+	}
+	815.1.1 = {
+		holder = 188597	#historical Afrighid ruler
+	}
+	850.1.1 = {
+		holder = 188598	#historical Afrighid ruler
+	}
+	995.1.1 = {
+		holder = 1231221 #first Ma'munid
+	}
+	997.1.1 = {
+		holder = 1231224 #second Ma'munid
+	}
+	1009.1.1 = {
+		holder = 1231228 #third Ma'munid 
+	}
+	1017.3.3 = {
+		holder = 1231225 #fourth and last Ma'munid 
+	}
+	1066.1.1 = {
+		holder = 93121	#Arslan Argun Seljuk prince
+	}
+	1172.1.1 = {
+		holder = 230000	#placeholder Baybars Khori
+	}
+}
+
+# c_ardakhivah FORMERLY IN c_kath (barony b_ardakhivah became its own county; history copied from c_kath)
+c_ardakhivah = {
 	#Samanids
 	300.1.1 = {
 		liege = d_khorezm
@@ -2451,7 +8544,282 @@ c_ghardaman = {
 	}
 }
 
+# c_wayikhan FORMERLY IN c_ghardaman (barony b_wayikhan became its own county; history copied from c_ghardaman)
+c_wayikhan = {
+	#Samanids
+	300.1.1 = {
+		liege = d_khorezm
+	}
+	300.1.1 = {
+		holder = 188580	#historical Afrighid ruler
+	}
+	350.1.1 = {
+		holder = 188581	#historical Afrighid ruler
+	}
+	380.1.1 = {
+		holder = 188582	#historical Afrighid ruler
+	}
+	410.1.1 = {
+		holder = 188583	#historical Afrighid ruler
+	}
+	440.1.1 = {
+		holder = 188584	#historical Afrighid ruler
+	}
+	470.1.1 = {
+		holder = 188585	#historical Afrighid ruler
+	}
+	500.1.1 = {
+		holder = 188586	#historical Afrighid ruler
+	}
+	530.1.1 = {
+		holder = 188587	#historical Afrighid ruler
+	}
+	560.1.1 = {
+		holder = 188588	#historical Afrighid ruler
+	}
+	600.1.1 = {
+		holder = 188589	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	665.1.1 = {
+		holder = 188591	#historical Afrighid ruler
+	}
+	690.1.1 = {
+		holder = 188592	#historical Afrighid ruler
+	}
+	712.1.1 = {
+		holder = 188593	#historical Afrighid ruler
+	}
+	740.1.1 = {
+		holder = 188594	#historical Afrighid ruler
+	}
+	765.1.1 = {
+		holder = 188595	#historical Afrighid ruler
+	}
+	790.1.1 = {
+		holder = 188596	#historical Afrighid ruler
+	}
+	815.1.1 = {
+		holder = 188597	#historical Afrighid ruler
+	}
+	850.1.1 = {
+		holder = 188598	#historical Afrighid ruler
+	}
+	995.1.1 = {
+		holder = 1231221 #first Ma'munid
+	}
+	997.1.1 = {
+		holder = 1231224 #second Ma'munid
+	}
+	1009.1.1 = {
+		holder = 1231228 #third Ma'munid 
+	}
+	1017.3.3 = {
+		holder = 1231225 #fourth and last Ma'munid 
+	}
+	1066.1.1 = {
+		holder = 93121	#Arslan Argun Seljuk prince
+	}
+	1172.1.1 = {
+		holder = 230000	#placeholder Baybars Khori
+	}
+}
+
 c_khiva = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	#Samanids
+	300.1.1 = {
+		liege = d_khorezm
+	}
+	300.1.1 = {
+		holder = 188580	#historical Afrighid ruler
+	}
+	350.1.1 = {
+		holder = 188581	#historical Afrighid ruler
+	}
+	380.1.1 = {
+		holder = 188582	#historical Afrighid ruler
+	}
+	410.1.1 = {
+		holder = 188583	#historical Afrighid ruler
+	}
+	440.1.1 = {
+		holder = 188584	#historical Afrighid ruler
+	}
+	470.1.1 = {
+		holder = 188585	#historical Afrighid ruler
+	}
+	500.1.1 = {
+		holder = 188586	#historical Afrighid ruler
+	}
+	530.1.1 = {
+		holder = 188587	#historical Afrighid ruler
+	}
+	560.1.1 = {
+		holder = 188588	#historical Afrighid ruler
+	}
+	600.1.1 = {
+		holder = 188589	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	665.1.1 = {
+		holder = 188591	#historical Afrighid ruler
+	}
+	690.1.1 = {
+		holder = 188592	#historical Afrighid ruler
+	}
+	712.1.1 = {
+		holder = 188593	#historical Afrighid ruler
+	}
+	740.1.1 = {
+		holder = 188594	#historical Afrighid ruler
+	}
+	765.1.1 = {
+		holder = 188595	#historical Afrighid ruler
+	}
+	790.1.1 = {
+		holder = 188596	#historical Afrighid ruler
+	}
+	815.1.1 = {
+		holder = 188597	#historical Afrighid ruler
+	}
+	850.1.1 = {
+		holder = 188598	#historical Afrighid ruler
+	}
+	995.1.1 = {
+		holder = 1231221 #first Ma'munid
+	}
+	997.1.1 = {
+		holder = 1231224 #second Ma'munid
+	}
+	1009.1.1 = {
+		holder = 1231228 #third Ma'munid 
+	}
+	1017.3.3 = {
+		holder = 1231225 #fourth and last Ma'munid 
+	}
+	1066.1.1 = {
+		holder = 93121	#Arslan Argun Seljuk prince
+	}
+	1172.1.1 = {
+		holder = 230000	#placeholder Baybars Khori
+	}
+}
+
+# c_rakhushmitan FORMERLY IN c_khiva (barony b_rakhushmitan became its own county; history copied from c_khiva)
+c_rakhushmitan = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	#Samanids
+	300.1.1 = {
+		liege = d_khorezm
+	}
+	300.1.1 = {
+		holder = 188580	#historical Afrighid ruler
+	}
+	350.1.1 = {
+		holder = 188581	#historical Afrighid ruler
+	}
+	380.1.1 = {
+		holder = 188582	#historical Afrighid ruler
+	}
+	410.1.1 = {
+		holder = 188583	#historical Afrighid ruler
+	}
+	440.1.1 = {
+		holder = 188584	#historical Afrighid ruler
+	}
+	470.1.1 = {
+		holder = 188585	#historical Afrighid ruler
+	}
+	500.1.1 = {
+		holder = 188586	#historical Afrighid ruler
+	}
+	530.1.1 = {
+		holder = 188587	#historical Afrighid ruler
+	}
+	560.1.1 = {
+		holder = 188588	#historical Afrighid ruler
+	}
+	600.1.1 = {
+		holder = 188589	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	665.1.1 = {
+		holder = 188591	#historical Afrighid ruler
+	}
+	690.1.1 = {
+		holder = 188592	#historical Afrighid ruler
+	}
+	712.1.1 = {
+		holder = 188593	#historical Afrighid ruler
+	}
+	740.1.1 = {
+		holder = 188594	#historical Afrighid ruler
+	}
+	765.1.1 = {
+		holder = 188595	#historical Afrighid ruler
+	}
+	790.1.1 = {
+		holder = 188596	#historical Afrighid ruler
+	}
+	815.1.1 = {
+		holder = 188597	#historical Afrighid ruler
+	}
+	850.1.1 = {
+		holder = 188598	#historical Afrighid ruler
+	}
+	995.1.1 = {
+		holder = 1231221 #first Ma'munid
+	}
+	997.1.1 = {
+		holder = 1231224 #second Ma'munid
+	}
+	1009.1.1 = {
+		holder = 1231228 #third Ma'munid 
+	}
+	1017.3.3 = {
+		holder = 1231225 #fourth and last Ma'munid 
+	}
+	1066.1.1 = {
+		holder = 93121	#Arslan Argun Seljuk prince
+	}
+	1172.1.1 = {
+		holder = 230000	#placeholder Baybars Khori
+	}
+}
+
+# c_hazarasp FORMERLY IN c_khiva (barony b_hazarasp became its own county; history copied from c_khiva)
+c_hazarasp = {
 	867.1.1 = {	change_prosperity_level = 7 }
 	1066.1.1 = { change_prosperity_level = 10 }
 	1178.1.1 = { change_prosperity_level = 24 }
@@ -2632,6 +9000,273 @@ c_kurdar = {
 	}
 }
 
+# c_baratigin FORMERLY IN c_kurdar (barony b_baratigin became its own county; history copied from c_kurdar)
+c_baratigin = {
+	#Samanids
+	300.1.1 = {
+		liege = d_khorezm
+	}
+	300.1.1 = {
+		holder = 188580	#historical Afrighid ruler
+	}
+	350.1.1 = {
+		holder = 188581	#historical Afrighid ruler
+	}
+	380.1.1 = {
+		holder = 188582	#historical Afrighid ruler
+	}
+	410.1.1 = {
+		holder = 188583	#historical Afrighid ruler
+	}
+	440.1.1 = {
+		holder = 188584	#historical Afrighid ruler
+	}
+	470.1.1 = {
+		holder = 188585	#historical Afrighid ruler
+	}
+	500.1.1 = {
+		holder = 188586	#historical Afrighid ruler
+	}
+	530.1.1 = {
+		holder = 188587	#historical Afrighid ruler
+	}
+	560.1.1 = {
+		holder = 188588	#historical Afrighid ruler
+	}
+	600.1.1 = {
+		holder = 188589	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	665.1.1 = {
+		holder = 188591	#historical Afrighid ruler
+	}
+	690.1.1 = {
+		holder = 188592	#historical Afrighid ruler
+	}
+	712.1.1 = {
+		holder = 188593	#historical Afrighid ruler
+	}
+	740.1.1 = {
+		holder = 188594	#historical Afrighid ruler
+	}
+	765.1.1 = {
+		holder = 188595	#historical Afrighid ruler
+	}
+	790.1.1 = {
+		holder = 188596	#historical Afrighid ruler
+	}
+	815.1.1 = {
+		holder = 188597	#historical Afrighid ruler
+	}
+	850.1.1 = {
+		holder = 188598	#historical Afrighid ruler
+	}
+	995.1.1 = {
+		holder = 1231221 #first Ma'munid
+	}
+	997.1.1 = {
+		holder = 1231224 #second Ma'munid
+	}
+	1009.1.1 = {
+		holder = 1231228 #third Ma'munid 
+	}
+	1017.3.3 = {
+		holder = 1231225 #fourth and last Ma'munid 
+	}
+	1066.1.1 = {
+		holder = 93121	#Arslan Argun Seljuk prince
+	}
+	1172.1.1 = {
+		holder = 230000	#placeholder Baybars Khori
+	}
+}
+
+# c_mizdahqan FORMERLY IN c_kurdar (barony b_mizdahqan became its own county; history copied from c_kurdar)
+c_mizdahqan = {
+	#Samanids
+	300.1.1 = {
+		liege = d_khorezm
+	}
+	300.1.1 = {
+		holder = 188580	#historical Afrighid ruler
+	}
+	350.1.1 = {
+		holder = 188581	#historical Afrighid ruler
+	}
+	380.1.1 = {
+		holder = 188582	#historical Afrighid ruler
+	}
+	410.1.1 = {
+		holder = 188583	#historical Afrighid ruler
+	}
+	440.1.1 = {
+		holder = 188584	#historical Afrighid ruler
+	}
+	470.1.1 = {
+		holder = 188585	#historical Afrighid ruler
+	}
+	500.1.1 = {
+		holder = 188586	#historical Afrighid ruler
+	}
+	530.1.1 = {
+		holder = 188587	#historical Afrighid ruler
+	}
+	560.1.1 = {
+		holder = 188588	#historical Afrighid ruler
+	}
+	600.1.1 = {
+		holder = 188589	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	665.1.1 = {
+		holder = 188591	#historical Afrighid ruler
+	}
+	690.1.1 = {
+		holder = 188592	#historical Afrighid ruler
+	}
+	712.1.1 = {
+		holder = 188593	#historical Afrighid ruler
+	}
+	740.1.1 = {
+		holder = 188594	#historical Afrighid ruler
+	}
+	765.1.1 = {
+		holder = 188595	#historical Afrighid ruler
+	}
+	790.1.1 = {
+		holder = 188596	#historical Afrighid ruler
+	}
+	815.1.1 = {
+		holder = 188597	#historical Afrighid ruler
+	}
+	850.1.1 = {
+		holder = 188598	#historical Afrighid ruler
+	}
+	995.1.1 = {
+		holder = 1231221 #first Ma'munid
+	}
+	997.1.1 = {
+		holder = 1231224 #second Ma'munid
+	}
+	1009.1.1 = {
+		holder = 1231228 #third Ma'munid 
+	}
+	1017.3.3 = {
+		holder = 1231225 #fourth and last Ma'munid 
+	}
+	1066.1.1 = {
+		holder = 93121	#Arslan Argun Seljuk prince
+	}
+	1172.1.1 = {
+		holder = 230000	#placeholder Baybars Khori
+	}
+}
+
+# c_north_kurdar FORMERLY IN c_kurdar (barony b_north_kurdar became its own county; history copied from c_kurdar)
+c_north_kurdar = {
+	#Samanids
+	300.1.1 = {
+		liege = d_khorezm
+	}
+	300.1.1 = {
+		holder = 188580	#historical Afrighid ruler
+	}
+	350.1.1 = {
+		holder = 188581	#historical Afrighid ruler
+	}
+	380.1.1 = {
+		holder = 188582	#historical Afrighid ruler
+	}
+	410.1.1 = {
+		holder = 188583	#historical Afrighid ruler
+	}
+	440.1.1 = {
+		holder = 188584	#historical Afrighid ruler
+	}
+	470.1.1 = {
+		holder = 188585	#historical Afrighid ruler
+	}
+	500.1.1 = {
+		holder = 188586	#historical Afrighid ruler
+	}
+	530.1.1 = {
+		holder = 188587	#historical Afrighid ruler
+	}
+	560.1.1 = {
+		holder = 188588	#historical Afrighid ruler
+	}
+	600.1.1 = {
+		holder = 188589	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	625.1.1 = {
+		holder = 188590	#historical Afrighid ruler
+	}
+	665.1.1 = {
+		holder = 188591	#historical Afrighid ruler
+	}
+	690.1.1 = {
+		holder = 188592	#historical Afrighid ruler
+	}
+	712.1.1 = {
+		holder = 188593	#historical Afrighid ruler
+	}
+	740.1.1 = {
+		holder = 188594	#historical Afrighid ruler
+	}
+	765.1.1 = {
+		holder = 188595	#historical Afrighid ruler
+	}
+	790.1.1 = {
+		holder = 188596	#historical Afrighid ruler
+	}
+	815.1.1 = {
+		holder = 188597	#historical Afrighid ruler
+	}
+	850.1.1 = {
+		holder = 188598	#historical Afrighid ruler
+	}
+	995.1.1 = {
+		holder = 1231221 #first Ma'munid
+	}
+	997.1.1 = {
+		holder = 1231224 #second Ma'munid
+	}
+	1009.1.1 = {
+		holder = 1231228 #third Ma'munid 
+	}
+	1017.3.3 = {
+		holder = 1231225 #fourth and last Ma'munid 
+	}
+	1066.1.1 = {
+		holder = 93121	#Arslan Argun Seljuk prince
+	}
+	1172.1.1 = {
+		holder = 230000	#placeholder Baybars Khori
+	}
+}
+
 
 d_uzboy = {
 	867.1.1 = {	change_prosperity_level = 3 }
@@ -2662,6 +9297,120 @@ d_uzboy = {
 
 
 c_sarykamysh = {
+	769.1.1 = {
+		holder = 188680 # fictitious assignment
+		government = tribal_government
+	}
+	
+	867.1.1 = {
+		liege = "d_khorezm"
+		holder = 302678 # placeholder Kaytun Khori
+	}
+	935.1.1 = {
+		government = clan_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	1066.1.1 = {
+		holder = 302679	#placeholder Kemal Khori
+	}
+	1106.1.1 = {
+		holder = 302680	#placeholder Togay Khori
+	}
+	1136.1.1 = {
+		holder = 302681	#placeholder Kemal Khori
+	}
+	1166.1.1 = {
+		holder = 302682	#placeholder Porsuk Khori
+	}
+	1178.1.1 = {
+		holder = khwarezmid_1 # Alishah
+	}
+	1196.1.1 = {
+		holder = 302683	#placeholder Baybars Khori
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1220.1.1 = {
+		holder = 194304
+	}
+	1221.1.1 = {
+		liege = e_mongol_empire
+	}
+	1221.1.1 = {
+		holder = 93103
+	}
+	1227.12.2 = {
+		liege = e_golden_horde
+	}
+	1260.1.1 = {
+		holder = 93104
+	}
+	1300.1.1 = {
+		holder = 93105
+	}
+}
+
+# c_ortakuyu FORMERLY IN c_sarykamysh (barony b_ortakuyu became its own county; history copied from c_sarykamysh)
+c_ortakuyu = {
+	769.1.1 = {
+		holder = 188680 # fictitious assignment
+		government = tribal_government
+	}
+	
+	867.1.1 = {
+		liege = "d_khorezm"
+		holder = 302678 # placeholder Kaytun Khori
+	}
+	935.1.1 = {
+		government = clan_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	1066.1.1 = {
+		holder = 302679	#placeholder Kemal Khori
+	}
+	1106.1.1 = {
+		holder = 302680	#placeholder Togay Khori
+	}
+	1136.1.1 = {
+		holder = 302681	#placeholder Kemal Khori
+	}
+	1166.1.1 = {
+		holder = 302682	#placeholder Porsuk Khori
+	}
+	1178.1.1 = {
+		holder = khwarezmid_1 # Alishah
+	}
+	1196.1.1 = {
+		holder = 302683	#placeholder Baybars Khori
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1220.1.1 = {
+		holder = 194304
+	}
+	1221.1.1 = {
+		liege = e_mongol_empire
+	}
+	1221.1.1 = {
+		holder = 93103
+	}
+	1227.12.2 = {
+		liege = e_golden_horde
+	}
+	1260.1.1 = {
+		holder = 93104
+	}
+	1300.1.1 = {
+		holder = 93105
+	}
+}
+
+# c_kugunek FORMERLY IN c_sarykamysh (barony b_kugunek became its own county; history copied from c_sarykamysh)
+c_kugunek = {
 	769.1.1 = {
 		holder = 188680 # fictitious assignment
 		government = tribal_government
@@ -2773,6 +9522,120 @@ c_kurtysh = {
 	}
 }
 
+# c_bala_iskem FORMERLY IN c_kurtysh (barony b_bala_iskem became its own county; history copied from c_kurtysh)
+c_bala_iskem = {
+	769.1.1 = {
+		holder = 188680 # fictitious assignment
+		government = tribal_government
+	}
+	
+	867.1.1 = {
+		liege = "d_khorezm"
+		holder = 302678 # placeholder Kaytun Khori
+	}
+	935.1.1 = {
+		government = clan_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	1066.1.1 = {
+		holder = 302679	#placeholder Kemal Khori
+	}
+	1106.1.1 = {
+		holder = 302680	#placeholder Togay Khori
+	}
+	1136.1.1 = {
+		holder = 302681	#placeholder Kemal Khori
+	}
+	1166.1.1 = {
+		holder = 302682	#placeholder Porsuk Khori
+	}
+	1178.1.1 = {
+		holder = khwarezmid_1 # Alishah
+	}
+	1196.1.1 = {
+		holder = 302683	#placeholder Baybars Khori
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1220.1.1 = {
+		holder = 194304
+	}
+	1221.1.1 = {
+		liege = e_mongol_empire
+	}
+	1221.1.1 = {
+		holder = 93103
+	}
+	1227.12.2 = {
+		liege = e_golden_horde
+	}
+	1260.1.1 = {
+		holder = 93104
+	}
+	1300.1.1 = {
+		holder = 93105
+	}
+}
+
+# c_igdy FORMERLY IN c_kurtysh (barony b_igdy became its own county; history copied from c_kurtysh)
+c_igdy = {
+	769.1.1 = {
+		holder = 188680 # fictitious assignment
+		government = tribal_government
+	}
+	
+	867.1.1 = {
+		liege = "d_khorezm"
+		holder = 302678 # placeholder Kaytun Khori
+	}
+	935.1.1 = {
+		government = clan_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	1066.1.1 = {
+		holder = 302679	#placeholder Kemal Khori
+	}
+	1106.1.1 = {
+		holder = 302680	#placeholder Togay Khori
+	}
+	1136.1.1 = {
+		holder = 302681	#placeholder Kemal Khori
+	}
+	1166.1.1 = {
+		holder = 302682	#placeholder Porsuk Khori
+	}
+	1178.1.1 = {
+		holder = khwarezmid_1 # Alishah
+	}
+	1196.1.1 = {
+		holder = 302683	#placeholder Baybars Khori
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1220.1.1 = {
+		holder = 194304
+	}
+	1221.1.1 = {
+		liege = e_mongol_empire
+	}
+	1221.1.1 = {
+		holder = 93103
+	}
+	1227.12.2 = {
+		liege = e_golden_horde
+	}
+	1260.1.1 = {
+		holder = 93104
+	}
+	1300.1.1 = {
+		holder = 93105
+	}
+}
+
 
 c_uzboy = {
 	769.1.1 = {
@@ -2826,7 +9689,166 @@ c_uzboy = {
 	}
 }
 
+# c_dekcha FORMERLY IN c_uzboy (barony b_dekcha became its own county; history copied from c_uzboy)
+c_dekcha = {
+	769.1.1 = {
+		holder = 188680 # fictitious assignment
+		government = tribal_government
+	}
+	
+	867.1.1 = {
+		liege = "d_khorezm"
+		holder = 302678 # placeholder Kaytun Khori
+	}
+	1066.1.1 = {
+		holder = 302679	#placeholder Kemal Khori
+	}
+	1106.1.1 = {
+		holder = 302680	#placeholder Togay Khori
+	}
+	1136.1.1 = {
+		holder = 302681	#placeholder Kemal Khori
+	}
+	1166.1.1 = {
+		holder = 302682	#placeholder Porsuk Khori
+	}
+	1178.1.1 = {
+		holder = khwarezmid_1 # Alishah
+	}
+	1196.1.1 = {
+		holder = 302683	#placeholder Baybars Khori
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1220.1.1 = {
+		holder = 194304
+	}
+	1221.1.1 = {
+		liege = e_mongol_empire
+	}
+	1221.1.1 = {
+		holder = 93103
+	}
+	1227.12.2 = {
+		liege = e_golden_horde
+	}
+	1260.1.1 = {
+		holder = 93104
+	}
+	1300.1.1 = {
+		holder = 93105
+	}
+}
+
+# c_yashkan FORMERLY IN c_uzboy (barony b_yashkan became its own county; history copied from c_uzboy)
+c_yashkan = {
+	769.1.1 = {
+		holder = 188680 # fictitious assignment
+		government = tribal_government
+	}
+	
+	867.1.1 = {
+		liege = "d_khorezm"
+		holder = 302678 # placeholder Kaytun Khori
+	}
+	1066.1.1 = {
+		holder = 302679	#placeholder Kemal Khori
+	}
+	1106.1.1 = {
+		holder = 302680	#placeholder Togay Khori
+	}
+	1136.1.1 = {
+		holder = 302681	#placeholder Kemal Khori
+	}
+	1166.1.1 = {
+		holder = 302682	#placeholder Porsuk Khori
+	}
+	1178.1.1 = {
+		holder = khwarezmid_1 # Alishah
+	}
+	1196.1.1 = {
+		holder = 302683	#placeholder Baybars Khori
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1220.1.1 = {
+		holder = 194304
+	}
+	1221.1.1 = {
+		liege = e_mongol_empire
+	}
+	1221.1.1 = {
+		holder = 93103
+	}
+	1227.12.2 = {
+		liege = e_golden_horde
+	}
+	1260.1.1 = {
+		holder = 93104
+	}
+	1300.1.1 = {
+		holder = 93105
+	}
+}
+
 c_nebit_dag = {
+	769.1.1 = {
+		holder = 188680 # fictitious assignment
+		government = tribal_government
+	}
+	
+	867.1.1 = {
+		liege = "d_khorezm"
+		holder = 302678 # placeholder Kaytun Khori
+	}
+	1066.1.1 = {
+		holder = 302679	#placeholder Kemal Khori
+	}
+	1106.1.1 = {
+		holder = 302680	#placeholder Togay Khori
+	}
+	1136.1.1 = {
+		holder = 302681	#placeholder Kemal Khori
+	}
+	1166.1.1 = {
+		holder = 302682	#placeholder Porsuk Khori
+	}
+	1178.1.1 = {
+		holder = khwarezmid_1 # Alishah
+	}
+	1196.1.1 = {
+		holder = 302683	#placeholder Baybars Khori
+	}
+	1207.1.1 = {
+		liege = "d_merv"
+		holder = 93053
+	}
+	1220.1.1 = {
+		holder = 194304
+	}
+	1221.1.1 = {
+		liege = e_mongol_empire
+	}
+	1221.1.1 = {
+		holder = 93103
+	}
+	1227.12.2 = {
+		liege = e_golden_horde
+	}
+	1260.1.1 = {
+		holder = 93104
+	}
+	1300.1.1 = {
+		holder = 93105
+	}
+}
+
+# c_cheleken FORMERLY IN c_nebit_dag (barony b_cheleken became its own county; history copied from c_nebit_dag)
+c_cheleken = {
 	769.1.1 = {
 		holder = 188680 # fictitious assignment
 		government = tribal_government

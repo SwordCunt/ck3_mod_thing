@@ -236,7 +236,367 @@ c_rashka = {
 	}
 }
 
+# c_budlimlje FORMERLY IN c_rashka (barony b_budlimlje became its own county; history copied from c_rashka)
+c_budlimlje = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	768.1.1 = {
+		holder = 167858
+	}
+	850.1.1 = {
+		holder = 163116
+	}
+	
+	1060.1.1 = {
+		liege = d_duklja
+	}
+	1060.1.1 = {
+		holder = 20529
+	}
+	1071.8.26 = {
+		liege = "d_rashka"
+	}
+	1083.1.1 = {
+		holder = 20538
+	}
+	1112.1.1 = {
+		holder = 218510
+	}
+	1145.1.1 = {
+		holder = 34070
+	}
+	1162.1.1 = {
+		holder = 34072
+	}
+	1163.1.1 = {
+		holder = 34071
+	}
+	1166.1.1 = {
+		holder = 34073
+	}
+	1167.1.1 = {
+		liege = d_rashka
+		holder = 218500  #Stefan
+	}
+	1196.1.1 = {
+		holder = 218507
+	}
+	1227.9.24 = {
+		holder = 34100
+	}
+	1234.1.1 = {
+		holder = 34103
+	}
+	1243.1.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1321.10.29 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+}
+
+# c_zica FORMERLY IN c_rashka (barony b_zica became its own county; history copied from c_rashka)
+c_zica = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	768.1.1 = {
+		holder = 167858
+	}
+	850.1.1 = {
+		holder = 163116
+	}
+	
+	1060.1.1 = {
+		liege = d_duklja
+	}
+	1060.1.1 = {
+		holder = 20529
+	}
+	1071.8.26 = {
+		liege = "d_rashka"
+	}
+	1083.1.1 = {
+		holder = 20538
+	}
+	1112.1.1 = {
+		holder = 218510
+	}
+	1145.1.1 = {
+		holder = 34070
+	}
+	1162.1.1 = {
+		holder = 34072
+	}
+	1163.1.1 = {
+		holder = 34071
+	}
+	1166.1.1 = {
+		holder = 34073
+	}
+	1167.1.1 = {
+		liege = d_rashka
+		holder = 218500  #Stefan
+	}
+	1196.1.1 = {
+		holder = 218507
+	}
+	1227.9.24 = {
+		holder = 34100
+	}
+	1234.1.1 = {
+		holder = 34103
+	}
+	1243.1.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1321.10.29 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+}
+
+# c_gradac FORMERLY IN c_rashka (barony b_gradac became its own county; history copied from c_rashka)
+c_gradac = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	768.1.1 = {
+		holder = 167858
+	}
+	850.1.1 = {
+		holder = 163116
+	}
+	
+	1060.1.1 = {
+		liege = d_duklja
+	}
+	1060.1.1 = {
+		holder = 20529
+	}
+	1071.8.26 = {
+		liege = "d_rashka"
+	}
+	1083.1.1 = {
+		holder = 20538
+	}
+	1112.1.1 = {
+		holder = 218510
+	}
+	1145.1.1 = {
+		holder = 34070
+	}
+	1162.1.1 = {
+		holder = 34072
+	}
+	1163.1.1 = {
+		holder = 34071
+	}
+	1166.1.1 = {
+		holder = 34073
+	}
+	1167.1.1 = {
+		liege = d_rashka
+		holder = 218500  #Stefan
+	}
+	1196.1.1 = {
+		holder = 218507
+	}
+	1227.9.24 = {
+		holder = 34100
+	}
+	1234.1.1 = {
+		holder = 34103
+	}
+	1243.1.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1321.10.29 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+}
+
 c_zlatibor = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	768.1.1 = {
+		holder = 167858
+	}
+	850.1.1 = {
+		holder = 163116
+	}
+	
+	1060.1.1 = {
+		liege = d_duklja
+	}
+	1060.1.1 = {
+		holder = 20529
+	}
+	1071.8.26 = {
+		liege = "d_rashka"
+	}
+	1083.1.1 = {
+		holder = 20538
+	}
+	1112.1.1 = {
+		holder = 218510
+	}
+	1145.1.1 = {
+		holder = 34070
+	}
+	1162.1.1 = {
+		holder = 34072
+	}
+	1163.1.1 = {
+		holder = 34071
+	}
+	1166.1.1 = {
+		holder = 34073
+	}
+	1167.1.1 = {
+		liege = d_rashka
+		holder = 218500  #Stefan
+	}
+	1196.1.1 = {
+		holder = 218507
+	}
+	1227.9.24 = {
+		holder = 34100
+	}
+	1234.1.1 = {
+		holder = 34103
+	}
+	1243.1.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1321.10.29 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+}
+
+# c_arilje FORMERLY IN c_zlatibor (barony b_arilje became its own county; history copied from c_zlatibor)
+c_arilje = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	768.1.1 = {
+		holder = 167858
+	}
+	850.1.1 = {
+		holder = 163116
+	}
+	
+	1060.1.1 = {
+		liege = d_duklja
+	}
+	1060.1.1 = {
+		holder = 20529
+	}
+	1071.8.26 = {
+		liege = "d_rashka"
+	}
+	1083.1.1 = {
+		holder = 20538
+	}
+	1112.1.1 = {
+		holder = 218510
+	}
+	1145.1.1 = {
+		holder = 34070
+	}
+	1162.1.1 = {
+		holder = 34072
+	}
+	1163.1.1 = {
+		holder = 34071
+	}
+	1166.1.1 = {
+		holder = 34073
+	}
+	1167.1.1 = {
+		liege = d_rashka
+		holder = 218500  #Stefan
+	}
+	1196.1.1 = {
+		holder = 218507
+	}
+	1227.9.24 = {
+		holder = 34100
+	}
+	1234.1.1 = {
+		holder = 34103
+	}
+	1243.1.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1321.10.29 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+}
+
+# c_rujno FORMERLY IN c_zlatibor (barony b_rujno became its own county; history copied from c_zlatibor)
+c_rujno = {
 	539.1.1 = {
 		liege = "d_rashka"
 	}
@@ -395,6 +755,184 @@ c_sumadija = {
 
 }
 
+# c_koznik FORMERLY IN c_sumadija (barony b_koznik became its own county; history copied from c_sumadija)
+c_koznik = {
+	330.1.1 = {
+		liege = "d_dyrrachion"
+	}
+	640.1.1 = {
+		liege = "d_rashka"
+	}
+	748.1.1 = {
+		holder = 146011
+	}
+	787.1.1 = {
+		holder = 146012
+	}
+	806.1.1 = {
+		holder = 146013
+	}
+	# since 843.1.1 d_dyrrachion is under k_bulgaria
+	843.1.1 = {
+		liege = "d_dyrrachion"
+	}
+	852.1.1 = {
+		holder = 70382 #Boris
+	}
+	860.1.1 = {
+		holder = 168067
+	}
+	1066.1.1 = {
+		holder = 20482
+		liege = d_rashka	#as theme of Sirmium
+	}
+	1078.1.1 = {
+		holder = 20481
+	}
+	1107.1.1 = {
+		holder = 42014
+	}
+	1108.1.1 = {
+		holder = 34441
+	}
+	1143.1.1 = {
+		holder = 34442
+	}
+	1178.1.1 = {
+		holder = 34281 # Alexios Palaiologos
+	}
+	1203.1.1 = {
+		holder = 34282
+	}
+	1204.5.16 = {
+		liege = "d_epirus"
+	holder = 215517
+	}
+	1215.1.1 = {
+		holder = 215514
+	}
+	1230.1.1 = {
+		liege = "k_bulgaria"
+	}
+	1230.1.1 = {
+		holder = 31160 #Ivan II
+	}
+	1241.6.24 = {
+		holder = 31165 #Koloman I
+	}
+	1246.8.1 = {
+		liege = "k_serbia"
+	}
+	1246.8.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1321.10.29 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+
+}
+
+# c_prokuplje FORMERLY IN c_sumadija (barony b_prokuplje became its own county; history copied from c_sumadija)
+c_prokuplje = {
+	330.1.1 = {
+		liege = "d_dyrrachion"
+	}
+	640.1.1 = {
+		liege = "d_rashka"
+	}
+	748.1.1 = {
+		holder = 146011
+	}
+	787.1.1 = {
+		holder = 146012
+	}
+	806.1.1 = {
+		holder = 146013
+	}
+	# since 843.1.1 d_dyrrachion is under k_bulgaria
+	843.1.1 = {
+		liege = "d_dyrrachion"
+	}
+	852.1.1 = {
+		holder = 70382 #Boris
+	}
+	860.1.1 = {
+		holder = 168067
+	}
+	1066.1.1 = {
+		holder = 20482
+		liege = d_rashka	#as theme of Sirmium
+	}
+	1078.1.1 = {
+		holder = 20481
+	}
+	1107.1.1 = {
+		holder = 42014
+	}
+	1108.1.1 = {
+		holder = 34441
+	}
+	1143.1.1 = {
+		holder = 34442
+	}
+	1178.1.1 = {
+		holder = 34281 # Alexios Palaiologos
+	}
+	1203.1.1 = {
+		holder = 34282
+	}
+	1204.5.16 = {
+		liege = "d_epirus"
+	holder = 215517
+	}
+	1215.1.1 = {
+		holder = 215514
+	}
+	1230.1.1 = {
+		liege = "k_bulgaria"
+	}
+	1230.1.1 = {
+		holder = 31160 #Ivan II
+	}
+	1241.6.24 = {
+		holder = 31165 #Koloman I
+	}
+	1246.8.1 = {
+		liege = "k_serbia"
+	}
+	1246.8.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1321.10.29 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+
+}
+
 
 c_podrinje = {
 	539.1.1 = {
@@ -460,8 +998,689 @@ c_podrinje = {
 	}
 }
 
+# c_prijepolje FORMERLY IN c_podrinje (barony b_prijepolje became its own county; history copied from c_podrinje)
+c_prijepolje = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	768.1.1 = {
+		holder = 167858
+	}
+	850.1.1 = {
+		holder = 163116
+	}
+	
+	1042.1.1 = {
+		holder = 20490	#Stefan Voislav
+		liege = d_duklja
+		#Captured by Stefan Voislav
+	}
+	1046.1.1 = {
+		holder = 20491	#Mihailo, son of Stefan Voislav
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	1083.1.1 = {
+		holder = 20538
+	}
+	1112.1.1 = {
+		holder = 218510
+	}
+	1145.1.1 = {
+		holder = 34070
+	}
+	1162.1.1 = {
+		holder = 34072
+	}
+	1163.1.1 = {
+		holder = 34071
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1167.1.1 = {
+		holder = 218500 #Stefan
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
+# c_breznica FORMERLY IN c_podrinje (barony b_breznica became its own county; history copied from c_podrinje)
+c_breznica = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	768.1.1 = {
+		holder = 167858
+	}
+	850.1.1 = {
+		holder = 163116
+	}
+	
+	1042.1.1 = {
+		holder = 20490	#Stefan Voislav
+		liege = d_duklja
+		#Captured by Stefan Voislav
+	}
+	1046.1.1 = {
+		holder = 20491	#Mihailo, son of Stefan Voislav
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	1083.1.1 = {
+		holder = 20538
+	}
+	1112.1.1 = {
+		holder = 218510
+	}
+	1145.1.1 = {
+		holder = 34070
+	}
+	1162.1.1 = {
+		holder = 34072
+	}
+	1163.1.1 = {
+		holder = 34071
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1167.1.1 = {
+		holder = 218500 #Stefan
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
+# c_brskovo FORMERLY IN c_podrinje (barony b_brskovo became its own county; history copied from c_podrinje)
+c_brskovo = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	768.1.1 = {
+		holder = 167858
+	}
+	850.1.1 = {
+		holder = 163116
+	}
+	
+	1042.1.1 = {
+		holder = 20490	#Stefan Voislav
+		liege = d_duklja
+		#Captured by Stefan Voislav
+	}
+	1046.1.1 = {
+		holder = 20491	#Mihailo, son of Stefan Voislav
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	1083.1.1 = {
+		holder = 20538
+	}
+	1112.1.1 = {
+		holder = 218510
+	}
+	1145.1.1 = {
+		holder = 34070
+	}
+	1162.1.1 = {
+		holder = 34072
+	}
+	1163.1.1 = {
+		holder = 34071
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1167.1.1 = {
+		holder = 218500 #Stefan
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
+# c_visegrad_barony FORMERLY IN c_podrinje (barony b_visegrad became its own county; history copied from c_podrinje)
+c_visegrad_barony = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	768.1.1 = {
+		holder = 167858
+	}
+	850.1.1 = {
+		holder = 163116
+	}
+	
+	1042.1.1 = {
+		holder = 20490	#Stefan Voislav
+		liege = d_duklja
+		#Captured by Stefan Voislav
+	}
+	1046.1.1 = {
+		holder = 20491	#Mihailo, son of Stefan Voislav
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	1083.1.1 = {
+		holder = 20538
+	}
+	1112.1.1 = {
+		holder = 218510
+	}
+	1145.1.1 = {
+		holder = 34070
+	}
+	1162.1.1 = {
+		holder = 34072
+	}
+	1163.1.1 = {
+		holder = 34071
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1167.1.1 = {
+		holder = 218500 #Stefan
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
+# c_gorazde FORMERLY IN c_podrinje (barony b_gorazde became its own county; history copied from c_podrinje)
+c_gorazde = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	768.1.1 = {
+		holder = 167858
+	}
+	850.1.1 = {
+		holder = 163116
+	}
+	
+	1042.1.1 = {
+		holder = 20490	#Stefan Voislav
+		liege = d_duklja
+		#Captured by Stefan Voislav
+	}
+	1046.1.1 = {
+		holder = 20491	#Mihailo, son of Stefan Voislav
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	1083.1.1 = {
+		holder = 20538
+	}
+	1112.1.1 = {
+		holder = 218510
+	}
+	1145.1.1 = {
+		holder = 34070
+	}
+	1162.1.1 = {
+		holder = 34072
+	}
+	1163.1.1 = {
+		holder = 34071
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1167.1.1 = {
+		holder = 218500 #Stefan
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
 
 c_hvosno = {
+	330.1.1 = {
+		liege = "d_dyrrachion"
+	}
+	640.1.1 = {
+		liege = "d_rashka"
+	}
+	748.1.1 = {
+		holder = 146011
+	}
+	787.1.1 = {
+		holder = 146012
+	}
+	806.1.1 = {
+		holder = 146013
+	}
+	# since 843.1.1 d_dyrrachion is under k_bulgaria
+	843.1.1 = {
+		liege = "d_dyrrachion"
+	}
+	852.1.1 = {
+		holder = 70382 #Boris
+	}
+	860.1.1 = {
+		holder = 168067
+	}
+	1066.1.1 = {
+		holder = 20482
+		liege = d_rashka	#as theme of Sirmium
+	}
+	1078.1.1 = {
+		holder = 20481
+	}
+	1107.1.1 = {
+		holder = 42014
+	}
+	1108.1.1 = {
+		holder = 34441
+	}
+	1143.1.1 = {
+		holder = 34442
+	}
+	1167.1.1 = {
+		holder = 218500 #Stefan
+	}
+	1203.1.1 = {
+		holder = 34282
+	}
+	1204.5.16 = {
+		liege = "d_epirus"
+	holder = 215517
+	}
+	1215.1.1 = {
+		holder = 215514
+	}
+	1230.1.1 = {
+		liege = "k_bulgaria"
+	}
+	1230.1.1 = {
+		holder = 31160 #Ivan II
+	}
+	1241.6.24 = {
+		holder = 31165 #Koloman I
+	}
+	1246.8.1 = {
+		liege = "k_serbia"
+	}
+	1246.8.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1321.10.29 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+
+}
+
+# c_prizren FORMERLY IN c_hvosno (barony b_prizren became its own county; history copied from c_hvosno)
+c_prizren = {
+	330.1.1 = {
+		liege = "d_dyrrachion"
+	}
+	640.1.1 = {
+		liege = "d_rashka"
+	}
+	748.1.1 = {
+		holder = 146011
+	}
+	787.1.1 = {
+		holder = 146012
+	}
+	806.1.1 = {
+		holder = 146013
+	}
+	# since 843.1.1 d_dyrrachion is under k_bulgaria
+	843.1.1 = {
+		liege = "d_dyrrachion"
+	}
+	852.1.1 = {
+		holder = 70382 #Boris
+	}
+	860.1.1 = {
+		holder = 168067
+	}
+	1066.1.1 = {
+		holder = 20482
+		liege = d_rashka	#as theme of Sirmium
+	}
+	1078.1.1 = {
+		holder = 20481
+	}
+	1107.1.1 = {
+		holder = 42014
+	}
+	1108.1.1 = {
+		holder = 34441
+	}
+	1143.1.1 = {
+		holder = 34442
+	}
+	1167.1.1 = {
+		holder = 218500 #Stefan
+	}
+	1203.1.1 = {
+		holder = 34282
+	}
+	1204.5.16 = {
+		liege = "d_epirus"
+	holder = 215517
+	}
+	1215.1.1 = {
+		holder = 215514
+	}
+	1230.1.1 = {
+		liege = "k_bulgaria"
+	}
+	1230.1.1 = {
+		holder = 31160 #Ivan II
+	}
+	1241.6.24 = {
+		holder = 31165 #Koloman I
+	}
+	1246.8.1 = {
+		liege = "k_serbia"
+	}
+	1246.8.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1321.10.29 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+
+}
+
+# c_pec FORMERLY IN c_hvosno (barony b_pec became its own county; history copied from c_hvosno)
+c_pec = {
+	330.1.1 = {
+		liege = "d_dyrrachion"
+	}
+	640.1.1 = {
+		liege = "d_rashka"
+	}
+	748.1.1 = {
+		holder = 146011
+	}
+	787.1.1 = {
+		holder = 146012
+	}
+	806.1.1 = {
+		holder = 146013
+	}
+	# since 843.1.1 d_dyrrachion is under k_bulgaria
+	843.1.1 = {
+		liege = "d_dyrrachion"
+	}
+	852.1.1 = {
+		holder = 70382 #Boris
+	}
+	860.1.1 = {
+		holder = 168067
+	}
+	1066.1.1 = {
+		holder = 20482
+		liege = d_rashka	#as theme of Sirmium
+	}
+	1078.1.1 = {
+		holder = 20481
+	}
+	1107.1.1 = {
+		holder = 42014
+	}
+	1108.1.1 = {
+		holder = 34441
+	}
+	1143.1.1 = {
+		holder = 34442
+	}
+	1167.1.1 = {
+		holder = 218500 #Stefan
+	}
+	1203.1.1 = {
+		holder = 34282
+	}
+	1204.5.16 = {
+		liege = "d_epirus"
+	holder = 215517
+	}
+	1215.1.1 = {
+		holder = 215514
+	}
+	1230.1.1 = {
+		liege = "k_bulgaria"
+	}
+	1230.1.1 = {
+		holder = 31160 #Ivan II
+	}
+	1241.6.24 = {
+		holder = 31165 #Koloman I
+	}
+	1246.8.1 = {
+		liege = "k_serbia"
+	}
+	1246.8.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1321.10.29 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+
+}
+
+# c_zvecan FORMERLY IN c_hvosno (barony b_zvecan became its own county; history copied from c_hvosno)
+c_zvecan = {
+	330.1.1 = {
+		liege = "d_dyrrachion"
+	}
+	640.1.1 = {
+		liege = "d_rashka"
+	}
+	748.1.1 = {
+		holder = 146011
+	}
+	787.1.1 = {
+		holder = 146012
+	}
+	806.1.1 = {
+		holder = 146013
+	}
+	# since 843.1.1 d_dyrrachion is under k_bulgaria
+	843.1.1 = {
+		liege = "d_dyrrachion"
+	}
+	852.1.1 = {
+		holder = 70382 #Boris
+	}
+	860.1.1 = {
+		holder = 168067
+	}
+	1066.1.1 = {
+		holder = 20482
+		liege = d_rashka	#as theme of Sirmium
+	}
+	1078.1.1 = {
+		holder = 20481
+	}
+	1107.1.1 = {
+		holder = 42014
+	}
+	1108.1.1 = {
+		holder = 34441
+	}
+	1143.1.1 = {
+		holder = 34442
+	}
+	1167.1.1 = {
+		holder = 218500 #Stefan
+	}
+	1203.1.1 = {
+		holder = 34282
+	}
+	1204.5.16 = {
+		liege = "d_epirus"
+	holder = 215517
+	}
+	1215.1.1 = {
+		holder = 215514
+	}
+	1230.1.1 = {
+		liege = "k_bulgaria"
+	}
+	1230.1.1 = {
+		holder = 31160 #Ivan II
+	}
+	1241.6.24 = {
+		holder = 31165 #Koloman I
+	}
+	1246.8.1 = {
+		liege = "k_serbia"
+	}
+	1246.8.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1321.10.29 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+
+}
+
+# c_podujevo FORMERLY IN c_hvosno (barony b_podujevo became its own county; history copied from c_hvosno)
+c_podujevo = {
 	330.1.1 = {
 		liege = "d_dyrrachion"
 	}
@@ -742,7 +1961,529 @@ c_macva = {
 	}
 }
 
+# c_debrc FORMERLY IN c_macva (barony b_debrc became its own county; history copied from c_macva)
+c_debrc = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	768.1.1 = {
+		holder = 167858
+	}
+	850.1.1 = {
+		holder = 163116
+	}
+	1060.1.1 = {
+		liege = "d_vidin"
+	}
+	1060.1.1 = {
+		holder = 20499
+	}
+	1066.1.1 = {
+		holder = 20499
+		liege = d_rashka	#as theme of Sirmium
+	}
+	1071.8.26 = {
+		liege = "k_hungary"
+	holder = 4375
+	}
+	1093.1.1 = {
+		liege = "d_vidin"
+	holder = 41537
+	}
+	1094.3.12 = {
+		holder = 34466
+	}
+	1107.1.1 = {
+		holder = 34467
+	}
+	1140.1.1 = {
+		holder = 34470
+	}
+	1167.1.1 = {
+		holder = lampardas_1 # Andronikos lampardas
+	}
+	1185.1.1 = {
+		liege = "k_hungary"
+	holder = 93765
+	}
+	1196.1.1 = {
+		holder = 93767
+	}
+	1237.1.1 = {
+		holder = 93768
+	}
+	1248.1.1 = {
+		liege = "d_belgrade"
+	holder = 98015
+	}
+	1262.1.2 = {
+		holder = 125058
+	}
+	1270.1.2 = {
+		holder = 125057
+	}
+	1272.9.9 = {
+		liege = "k_serbia"
+	}
+	1272.9.9 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1321.10.29 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+}
+
+# c_krupanj FORMERLY IN c_macva (barony b_krupanj became its own county; history copied from c_macva)
+c_krupanj = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	768.1.1 = {
+		holder = 167858
+	}
+	850.1.1 = {
+		holder = 163116
+	}
+	1060.1.1 = {
+		liege = "d_vidin"
+	}
+	1060.1.1 = {
+		holder = 20499
+	}
+	1066.1.1 = {
+		holder = 20499
+		liege = d_rashka	#as theme of Sirmium
+	}
+	1071.8.26 = {
+		liege = "k_hungary"
+	holder = 4375
+	}
+	1093.1.1 = {
+		liege = "d_vidin"
+	holder = 41537
+	}
+	1094.3.12 = {
+		holder = 34466
+	}
+	1107.1.1 = {
+		holder = 34467
+	}
+	1140.1.1 = {
+		holder = 34470
+	}
+	1167.1.1 = {
+		holder = lampardas_1 # Andronikos lampardas
+	}
+	1185.1.1 = {
+		liege = "k_hungary"
+	holder = 93765
+	}
+	1196.1.1 = {
+		holder = 93767
+	}
+	1237.1.1 = {
+		holder = 93768
+	}
+	1248.1.1 = {
+		liege = "d_belgrade"
+	holder = 98015
+	}
+	1262.1.2 = {
+		holder = 125058
+	}
+	1270.1.2 = {
+		holder = 125057
+	}
+	1272.9.9 = {
+		liege = "k_serbia"
+	}
+	1272.9.9 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1321.10.29 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+}
+
+# c_uzice FORMERLY IN c_macva (barony b_uzice became its own county; history copied from c_macva)
+c_uzice = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	768.1.1 = {
+		holder = 167858
+	}
+	850.1.1 = {
+		holder = 163116
+	}
+	1060.1.1 = {
+		liege = "d_vidin"
+	}
+	1060.1.1 = {
+		holder = 20499
+	}
+	1066.1.1 = {
+		holder = 20499
+		liege = d_rashka	#as theme of Sirmium
+	}
+	1071.8.26 = {
+		liege = "k_hungary"
+	holder = 4375
+	}
+	1093.1.1 = {
+		liege = "d_vidin"
+	holder = 41537
+	}
+	1094.3.12 = {
+		holder = 34466
+	}
+	1107.1.1 = {
+		holder = 34467
+	}
+	1140.1.1 = {
+		holder = 34470
+	}
+	1167.1.1 = {
+		holder = lampardas_1 # Andronikos lampardas
+	}
+	1185.1.1 = {
+		liege = "k_hungary"
+	holder = 93765
+	}
+	1196.1.1 = {
+		holder = 93767
+	}
+	1237.1.1 = {
+		holder = 93768
+	}
+	1248.1.1 = {
+		liege = "d_belgrade"
+	holder = 98015
+	}
+	1262.1.2 = {
+		holder = 125058
+	}
+	1270.1.2 = {
+		holder = 125057
+	}
+	1272.9.9 = {
+		liege = "k_serbia"
+	}
+	1272.9.9 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1321.10.29 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+}
+
 c_beograd = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	768.1.1 = {
+		holder = 167859
+	}
+	805.1.1 = {
+		liege = "k_bulgaria"
+	}
+	852.1.1 = {
+		holder = 70382 #Boris
+	}
+	860.1.1 = {
+		holder = 168067
+	}
+	1060.1.1 = {
+		liege = "d_vidin"
+	}
+	1060.1.1 = {
+		holder = 20499
+	}
+	1066.1.1 = {
+		holder = 20499
+		liege = d_rashka	#as theme of Sirmium
+	}
+	1071.8.26 = {
+		liege = "k_hungary"
+	holder = 4375
+	}
+	1093.1.1 = {
+		liege = "d_vidin"
+	holder = 41537
+	}
+	1094.3.12 = {
+		holder = 34466
+	}
+	1107.1.1 = {
+		holder = 34467
+	}
+	1140.1.1 = {
+		holder = 34470
+	}
+	1167.1.1 = {
+		holder = lampardas_1 # Andronikos lampardas
+	}
+	1185.1.1 = {
+		liege = "k_hungary"
+		holder = 93765
+	}
+	1196.1.1 = {
+		holder = 93767
+	}
+	1237.1.1 = {
+		holder = 93768
+	}
+	1248.1.1 = {
+		liege = "d_belgrade"
+	holder = 98015
+	}
+	1262.1.2 = {
+		holder = 125058
+	}
+	1270.1.2 = {
+		holder = 125057
+	}
+	1272.9.9 = {
+		liege = "k_serbia"
+	}
+	1272.9.9 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1321.10.29 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+	
+
+}
+
+# c_smederevo FORMERLY IN c_beograd (barony b_smederevo became its own county; history copied from c_beograd)
+c_smederevo = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	768.1.1 = {
+		holder = 167859
+	}
+	805.1.1 = {
+		liege = "k_bulgaria"
+	}
+	852.1.1 = {
+		holder = 70382 #Boris
+	}
+	860.1.1 = {
+		holder = 168067
+	}
+	1060.1.1 = {
+		liege = "d_vidin"
+	}
+	1060.1.1 = {
+		holder = 20499
+	}
+	1066.1.1 = {
+		holder = 20499
+		liege = d_rashka	#as theme of Sirmium
+	}
+	1071.8.26 = {
+		liege = "k_hungary"
+	holder = 4375
+	}
+	1093.1.1 = {
+		liege = "d_vidin"
+	holder = 41537
+	}
+	1094.3.12 = {
+		holder = 34466
+	}
+	1107.1.1 = {
+		holder = 34467
+	}
+	1140.1.1 = {
+		holder = 34470
+	}
+	1167.1.1 = {
+		holder = lampardas_1 # Andronikos lampardas
+	}
+	1185.1.1 = {
+		liege = "k_hungary"
+		holder = 93765
+	}
+	1196.1.1 = {
+		holder = 93767
+	}
+	1237.1.1 = {
+		holder = 93768
+	}
+	1248.1.1 = {
+		liege = "d_belgrade"
+	holder = 98015
+	}
+	1262.1.2 = {
+		holder = 125058
+	}
+	1270.1.2 = {
+		holder = 125057
+	}
+	1272.9.9 = {
+		liege = "k_serbia"
+	}
+	1272.9.9 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1321.10.29 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+	
+
+}
+
+# c_rudnik FORMERLY IN c_beograd (barony b_rudnik became its own county; history copied from c_beograd)
+c_rudnik = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	768.1.1 = {
+		holder = 167859
+	}
+	805.1.1 = {
+		liege = "k_bulgaria"
+	}
+	852.1.1 = {
+		holder = 70382 #Boris
+	}
+	860.1.1 = {
+		holder = 168067
+	}
+	1060.1.1 = {
+		liege = "d_vidin"
+	}
+	1060.1.1 = {
+		holder = 20499
+	}
+	1066.1.1 = {
+		holder = 20499
+		liege = d_rashka	#as theme of Sirmium
+	}
+	1071.8.26 = {
+		liege = "k_hungary"
+	holder = 4375
+	}
+	1093.1.1 = {
+		liege = "d_vidin"
+	holder = 41537
+	}
+	1094.3.12 = {
+		holder = 34466
+	}
+	1107.1.1 = {
+		holder = 34467
+	}
+	1140.1.1 = {
+		holder = 34470
+	}
+	1167.1.1 = {
+		holder = lampardas_1 # Andronikos lampardas
+	}
+	1185.1.1 = {
+		liege = "k_hungary"
+		holder = 93765
+	}
+	1196.1.1 = {
+		holder = 93767
+	}
+	1237.1.1 = {
+		holder = 93768
+	}
+	1248.1.1 = {
+		liege = "d_belgrade"
+	holder = 98015
+	}
+	1262.1.2 = {
+		holder = 125058
+	}
+	1270.1.2 = {
+		holder = 125057
+	}
+	1272.9.9 = {
+		liege = "k_serbia"
+	}
+	1272.9.9 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1321.10.29 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+	
+
+}
+
+# c_kragujevac FORMERLY IN c_beograd (barony b_kragujevac became its own county; history copied from c_beograd)
+c_kragujevac = {
 	867.1.1 = { change_prosperity_level = 7 }
 	1066.1.1 = { change_prosperity_level = 10 }
 	1178.1.1 = { change_prosperity_level = 24 }
@@ -1024,6 +2765,416 @@ c_duklja = {
 	}
 }
 
+# c_plav FORMERLY IN c_duklja (barony b_plav became its own county; history copied from c_duklja)
+c_plav = {
+	#330.1.1 = {
+	#	liege = "d_duklja"
+	#}
+	#768.1.1 = {
+	#	holder = 167858
+	#}
+	865.1.1 = {
+		liege = 0
+		holder = 303450	#fictional serbian Miroslav
+	}
+	1060.1.1 = {
+		liege = d_duklja
+		holder = 20474
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	1101.1.1 = {
+		holder = 70356
+	}
+	1102.1.1 = {
+		holder = 70360
+	}
+	1103.1.1 = {
+		holder = 70350
+	}
+	1113.1.1 = {
+		holder = 34124
+	}
+	1118.1.1 = {
+		holder = 34131
+	}
+	1125.1.1 = {
+		holder = 34124
+	}
+	1131.1.1 = {
+		holder = 34132
+	}
+	1146.1.1 = {
+		holder = 34140
+	}
+	1148.1.1 = {
+		holder = 34071
+	}
+	1162.1.1 = {
+		holder = 34141
+	}
+	1186.1.1 = {
+		liege = d_rashka
+		holder = 218500 #Stefan
+	}
+	1190.1.1 = {
+		holder = 218506
+	}
+	1209.1.1 = {
+		holder = 34089
+	}
+	1242.8.21 = {
+		holder = 34103
+	}
+	1243.1.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1316.1.1 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+}
+
+# c_drivast FORMERLY IN c_duklja (barony b_drivast became its own county; history copied from c_duklja)
+c_drivast = {
+	#330.1.1 = {
+	#	liege = "d_duklja"
+	#}
+	#768.1.1 = {
+	#	holder = 167858
+	#}
+	865.1.1 = {
+		liege = 0
+		holder = 303450	#fictional serbian Miroslav
+	}
+	1060.1.1 = {
+		liege = d_duklja
+		holder = 20474
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	1101.1.1 = {
+		holder = 70356
+	}
+	1102.1.1 = {
+		holder = 70360
+	}
+	1103.1.1 = {
+		holder = 70350
+	}
+	1113.1.1 = {
+		holder = 34124
+	}
+	1118.1.1 = {
+		holder = 34131
+	}
+	1125.1.1 = {
+		holder = 34124
+	}
+	1131.1.1 = {
+		holder = 34132
+	}
+	1146.1.1 = {
+		holder = 34140
+	}
+	1148.1.1 = {
+		holder = 34071
+	}
+	1162.1.1 = {
+		holder = 34141
+	}
+	1186.1.1 = {
+		liege = d_rashka
+		holder = 218500 #Stefan
+	}
+	1190.1.1 = {
+		holder = 218506
+	}
+	1209.1.1 = {
+		holder = 34089
+	}
+	1242.8.21 = {
+		holder = 34103
+	}
+	1243.1.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1316.1.1 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+}
+
+# c_danj FORMERLY IN c_duklja (barony b_danj became its own county; history copied from c_duklja)
+c_danj = {
+	#330.1.1 = {
+	#	liege = "d_duklja"
+	#}
+	#768.1.1 = {
+	#	holder = 167858
+	#}
+	865.1.1 = {
+		liege = 0
+		holder = 303450	#fictional serbian Miroslav
+	}
+	1060.1.1 = {
+		liege = d_duklja
+		holder = 20474
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	1101.1.1 = {
+		holder = 70356
+	}
+	1102.1.1 = {
+		holder = 70360
+	}
+	1103.1.1 = {
+		holder = 70350
+	}
+	1113.1.1 = {
+		holder = 34124
+	}
+	1118.1.1 = {
+		holder = 34131
+	}
+	1125.1.1 = {
+		holder = 34124
+	}
+	1131.1.1 = {
+		holder = 34132
+	}
+	1146.1.1 = {
+		holder = 34140
+	}
+	1148.1.1 = {
+		holder = 34071
+	}
+	1162.1.1 = {
+		holder = 34141
+	}
+	1186.1.1 = {
+		liege = d_rashka
+		holder = 218500 #Stefan
+	}
+	1190.1.1 = {
+		holder = 218506
+	}
+	1209.1.1 = {
+		holder = 34089
+	}
+	1242.8.21 = {
+		holder = 34103
+	}
+	1243.1.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1316.1.1 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+}
+
+# c_skadar FORMERLY IN c_duklja (barony b_skadar became its own county; history copied from c_duklja)
+c_skadar = {
+	#330.1.1 = {
+	#	liege = "d_duklja"
+	#}
+	#768.1.1 = {
+	#	holder = 167858
+	#}
+	865.1.1 = {
+		liege = 0
+		holder = 303450	#fictional serbian Miroslav
+	}
+	1060.1.1 = {
+		liege = d_duklja
+		holder = 20474
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	1101.1.1 = {
+		holder = 70356
+	}
+	1102.1.1 = {
+		holder = 70360
+	}
+	1103.1.1 = {
+		holder = 70350
+	}
+	1113.1.1 = {
+		holder = 34124
+	}
+	1118.1.1 = {
+		holder = 34131
+	}
+	1125.1.1 = {
+		holder = 34124
+	}
+	1131.1.1 = {
+		holder = 34132
+	}
+	1146.1.1 = {
+		holder = 34140
+	}
+	1148.1.1 = {
+		holder = 34071
+	}
+	1162.1.1 = {
+		holder = 34141
+	}
+	1186.1.1 = {
+		liege = d_rashka
+		holder = 218500 #Stefan
+	}
+	1190.1.1 = {
+		holder = 218506
+	}
+	1209.1.1 = {
+		holder = 34089
+	}
+	1242.8.21 = {
+		holder = 34103
+	}
+	1243.1.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1316.1.1 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+}
+
+# c_moraca FORMERLY IN c_duklja (barony b_moraca became its own county; history copied from c_duklja)
+c_moraca = {
+	#330.1.1 = {
+	#	liege = "d_duklja"
+	#}
+	#768.1.1 = {
+	#	holder = 167858
+	#}
+	865.1.1 = {
+		liege = 0
+		holder = 303450	#fictional serbian Miroslav
+	}
+	1060.1.1 = {
+		liege = d_duklja
+		holder = 20474
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	1101.1.1 = {
+		holder = 70356
+	}
+	1102.1.1 = {
+		holder = 70360
+	}
+	1103.1.1 = {
+		holder = 70350
+	}
+	1113.1.1 = {
+		holder = 34124
+	}
+	1118.1.1 = {
+		holder = 34131
+	}
+	1125.1.1 = {
+		holder = 34124
+	}
+	1131.1.1 = {
+		holder = 34132
+	}
+	1146.1.1 = {
+		holder = 34140
+	}
+	1148.1.1 = {
+		holder = 34071
+	}
+	1162.1.1 = {
+		holder = 34141
+	}
+	1186.1.1 = {
+		liege = d_rashka
+		holder = 218500 #Stefan
+	}
+	1190.1.1 = {
+		holder = 218506
+	}
+	1209.1.1 = {
+		holder = 34089
+	}
+	1242.8.21 = {
+		holder = 34103
+	}
+	1243.1.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1316.1.1 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+}
+
 
 c_pomorje = {
 	#330.1.1 = {
@@ -1106,8 +3257,376 @@ c_pomorje = {
 	}
 }
 
+# c_ulcinj FORMERLY IN c_pomorje (barony b_ulcinj became its own county; history copied from c_pomorje)
+c_ulcinj = {
+	#330.1.1 = {
+	#	liege = "d_duklja"
+	#}
+	#768.1.1 = {
+	#	holder = 167858
+	#}
+	865.1.1 = {
+		liege = 0
+		holder = 303450	#fictional serbian Miroslav
+	}
+	1060.1.1 = {
+		liege = d_duklja
+		holder = 20474
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	1101.1.1 = {
+		holder = 70356
+	}
+	1102.1.1 = {
+		holder = 70360
+	}
+	1103.1.1 = {
+		holder = 70350
+	}
+	1113.1.1 = {
+		holder = 34124
+	}
+	1118.1.1 = {
+		holder = 34131
+	}
+	1125.1.1 = {
+		holder = 34124
+	}
+	1131.1.1 = {
+		holder = 34132
+	}
+	1146.1.1 = {
+		holder = 34140
+	}
+	1148.1.1 = {
+		holder = 34071
+	}
+	1162.1.1 = {
+		holder = 34141
+	}
+	1186.1.1 = {
+		liege = d_rashka
+		holder = 218500 #Stefan
+	}
+	1190.1.1 = {
+		holder = 218506
+	}
+	1209.1.1 = {
+		holder = 34089
+	}
+	1242.8.21 = {
+		holder = 34103
+	}
+	1243.1.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1316.1.1 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+}
+
+# c_cattaro FORMERLY IN c_pomorje (barony b_cattaro became its own county; history copied from c_pomorje)
+c_cattaro = {
+	#330.1.1 = {
+	#	liege = "d_duklja"
+	#}
+	#768.1.1 = {
+	#	holder = 167858
+	#}
+	865.1.1 = {
+		liege = 0
+		holder = 303450	#fictional serbian Miroslav
+	}
+	1060.1.1 = {
+		liege = d_duklja
+		holder = 20474
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	1101.1.1 = {
+		holder = 70356
+	}
+	1102.1.1 = {
+		holder = 70360
+	}
+	1103.1.1 = {
+		holder = 70350
+	}
+	1113.1.1 = {
+		holder = 34124
+	}
+	1118.1.1 = {
+		holder = 34131
+	}
+	1125.1.1 = {
+		holder = 34124
+	}
+	1131.1.1 = {
+		holder = 34132
+	}
+	1146.1.1 = {
+		holder = 34140
+	}
+	1148.1.1 = {
+		holder = 34071
+	}
+	1162.1.1 = {
+		holder = 34141
+	}
+	1186.1.1 = {
+		liege = d_rashka
+		holder = 218500 #Stefan
+	}
+	1190.1.1 = {
+		holder = 218506
+	}
+	1209.1.1 = {
+		holder = 34089
+	}
+	1242.8.21 = {
+		holder = 34103
+	}
+	1243.1.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1316.1.1 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+}
+
 
 c_travunia = {
+	#330.1.1 = {
+	#	liege = "d_duklja"
+	#}
+	#768.1.1 = {
+	#	holder = 167858
+	#}
+	757.1.1 = {
+		holder = 146010
+	}
+	786.1.1 = {
+		holder = 146009
+	}
+	813.1.1 = {
+		holder = 167865
+	}
+	841.1.1 = {
+		holder = 167866
+	}
+	848.1.1 = {
+		holder = 167867
+	}
+	865.1.1 = {
+		liege = 0
+	}
+	892.1.1 = {
+		holder = 167868
+	}
+	1060.1.1 = {
+		liege = d_duklja
+		holder = 20474
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	1101.1.1 = {
+		holder = 70356
+	}
+	1102.1.1 = {
+		holder = 70360
+	}
+	1103.1.1 = {
+		holder = 70350
+	}
+	1113.1.1 = {
+		holder = 34124
+	}
+	1118.1.1 = {
+		holder = 34131
+	}
+	1125.1.1 = {
+		holder = 34124
+	}
+	1131.1.1 = {
+		holder = 34132
+	}
+	1146.1.1 = {
+		holder = 34140
+	}
+	1148.1.1 = {
+		holder = 34071
+	}
+	1162.1.1 = {
+		holder = 34141
+	}
+	1166.1.1 = {
+		holder = 34075 # Miroslav
+		liege = d_rashka
+	}
+	1186.1.1 = {
+		holder = 218500 #Stefan
+	}
+	1190.1.1 = {
+		holder = 218506
+	}
+	1209.1.1 = {
+		holder = 34089
+	}
+	1242.8.21 = {
+		holder = 34103
+	}
+	1243.1.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1316.1.1 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+}
+
+# c_onogost FORMERLY IN c_travunia (barony b_onogost became its own county; history copied from c_travunia)
+c_onogost = {
+	#330.1.1 = {
+	#	liege = "d_duklja"
+	#}
+	#768.1.1 = {
+	#	holder = 167858
+	#}
+	757.1.1 = {
+		holder = 146010
+	}
+	786.1.1 = {
+		holder = 146009
+	}
+	813.1.1 = {
+		holder = 167865
+	}
+	841.1.1 = {
+		holder = 167866
+	}
+	848.1.1 = {
+		holder = 167867
+	}
+	865.1.1 = {
+		liege = 0
+	}
+	892.1.1 = {
+		holder = 167868
+	}
+	1060.1.1 = {
+		liege = d_duklja
+		holder = 20474
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	1101.1.1 = {
+		holder = 70356
+	}
+	1102.1.1 = {
+		holder = 70360
+	}
+	1103.1.1 = {
+		holder = 70350
+	}
+	1113.1.1 = {
+		holder = 34124
+	}
+	1118.1.1 = {
+		holder = 34131
+	}
+	1125.1.1 = {
+		holder = 34124
+	}
+	1131.1.1 = {
+		holder = 34132
+	}
+	1146.1.1 = {
+		holder = 34140
+	}
+	1148.1.1 = {
+		holder = 34071
+	}
+	1162.1.1 = {
+		holder = 34141
+	}
+	1166.1.1 = {
+		holder = 34075 # Miroslav
+		liege = d_rashka
+	}
+	1186.1.1 = {
+		holder = 218500 #Stefan
+	}
+	1190.1.1 = {
+		holder = 218506
+	}
+	1209.1.1 = {
+		holder = 34089
+	}
+	1242.8.21 = {
+		holder = 34103
+	}
+	1243.1.1 = {
+		holder = 34088
+	}
+	1276.1.1 = {
+		holder = 34117
+	}
+	1282.1.1 = {
+		holder = 468505
+	}
+	1316.1.1 = {
+		holder = 34122
+	}
+	1322.6.1 = {
+		holder = 468510
+	}
+	1331.11.3 = {
+		holder = 468500
+	}
+}
+
+# c_risan FORMERLY IN c_travunia (barony b_risan became its own county; history copied from c_travunia)
+c_risan = {
 	#330.1.1 = {
 	#	liege = "d_duklja"
 	#}

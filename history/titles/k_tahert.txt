@@ -182,8 +182,408 @@ c_tlemcen = {
 	}
 }
 
+# c_muaskar FORMERLY IN c_tlemcen (barony b_muaskar became its own county; history copied from c_tlemcen)
+c_muaskar = {
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 31 }
+
+	741.1.1 = {
+		holder = 210032
+		liege = d_tlemcen
+		government = clan_government
+	}
+	823.1.1 = {
+		liege = "d_alger"
+		holder = 163097
+	}
+	866.1.1 = {
+		holder = 163150
+	}
+	877.1.1 = {
+		liege = 0
+	}
+	1060.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1060.1.1 = {
+		holder = 155018
+	}
+	1082.1.1 = {
+		holder = 155035
+	}
+	1092.1.1 = {
+		holder = 155080
+	}
+	1115.1.1 = {
+		holder = 155064
+	}
+	1120.1.1 = {
+		holder = 155065
+	}
+	1143.1.1 = {
+		holder = 155082
+	}
+	1145.1.1 = {
+		holder = 32978
+	}
+	1147.1.1 = {
+		holder = 33012
+	}
+	1156.1.1 = {
+		holder = 155086
+	}
+	1175.1.1 = {
+		holder = almohad_8 # Ali
+	}
+	1196.1.1 = {
+		holder = 32988
+	}
+	1229.1.1 = {
+		holder = 155110
+	}
+	1232.1.1 = {
+		holder = 155111
+	}
+	1234.1.1 = {
+		holder = 155112
+	}
+	1236.1.1 = {
+		holder = 33045
+	}
+	1283.1.1 = {
+		holder = 33046
+	}
+	1304.1.1 = {
+		holder = 33047
+	}
+	1308.1.1 = {
+		holder = 33048
+	}
+	1318.1.1 = {
+		holder = 33049
+	}
+	1337.1.1 = {
+		liege = "k_maghreb"
+	}
+	1337.1.1 = {
+		holder = 33004
+	}
+}
+
+# c_aintekbalet FORMERLY IN c_tlemcen (barony b_aintekbalet became its own county; history copied from c_tlemcen)
+c_aintekbalet = {
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 31 }
+
+	741.1.1 = {
+		holder = 210032
+		liege = d_tlemcen
+		government = clan_government
+	}
+	823.1.1 = {
+		liege = "d_alger"
+		holder = 163097
+	}
+	866.1.1 = {
+		holder = 163150
+	}
+	877.1.1 = {
+		liege = 0
+	}
+	1060.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1060.1.1 = {
+		holder = 155018
+	}
+	1082.1.1 = {
+		holder = 155035
+	}
+	1092.1.1 = {
+		holder = 155080
+	}
+	1115.1.1 = {
+		holder = 155064
+	}
+	1120.1.1 = {
+		holder = 155065
+	}
+	1143.1.1 = {
+		holder = 155082
+	}
+	1145.1.1 = {
+		holder = 32978
+	}
+	1147.1.1 = {
+		holder = 33012
+	}
+	1156.1.1 = {
+		holder = 155086
+	}
+	1175.1.1 = {
+		holder = almohad_8 # Ali
+	}
+	1196.1.1 = {
+		holder = 32988
+	}
+	1229.1.1 = {
+		holder = 155110
+	}
+	1232.1.1 = {
+		holder = 155111
+	}
+	1234.1.1 = {
+		holder = 155112
+	}
+	1236.1.1 = {
+		holder = 33045
+	}
+	1283.1.1 = {
+		holder = 33046
+	}
+	1304.1.1 = {
+		holder = 33047
+	}
+	1308.1.1 = {
+		holder = 33048
+	}
+	1318.1.1 = {
+		holder = 33049
+	}
+	1337.1.1 = {
+		liege = "k_maghreb"
+	}
+	1337.1.1 = {
+		holder = 33004
+	}
+}
+
 
 c_wajda = {
+	767.1.1 = {
+		holder = 210037
+	}
+	788.1.1 = {
+		liege = "k_maghreb"
+	}
+	788.1.1 = {
+		holder = 159501
+	}
+	791.12.16 = {
+		holder = 159502
+	}
+	828.1.1 = {
+		holder = 159503
+	}
+	836.1.1 = {
+		holder = 159504
+	}
+	848.1.1 = {
+		holder = 159505
+	}
+	864.1.1 = {
+		holder = 159506
+	}
+	866.1.1 = {
+		government = clan_government
+		#liege = "d_fes"
+		holder = 159508
+	}
+
+	1015.1.1 = {
+		holder = 155001
+	}
+	1039.1.1 = {
+		holder = 155002
+	}
+	1066.1.1 = {
+		holder = 155003
+	}
+	1070.3.18 = {
+		liege = 0
+	}
+	1075.1.1 = {
+		liege = "d_fes" #under Almoravid
+		holder = 155033
+	}
+	1092.1.1 = {
+		holder = 155083
+	}
+	1106.12.6 = {
+		holder = 155075
+	}
+	1115.1.1 = {
+		holder = 155083
+	}
+	1152.1.1 = {
+		holder = 155088
+	}
+	1163.1.1 = {
+		holder = 155085
+	}
+	1175.1.1 = {
+		holder = almohad_8 # Ali
+	}
+	1191.1.1 = {
+		holder = 32983
+	}
+	1212.7.16 = {
+		liege = "k_maghreb"
+	}
+	1212.7.16 = {
+		holder = 32993
+	}
+	1217.1.1 = {
+		holder = 32994
+	}
+	1240.1.1 = {
+		holder = 32995
+	}
+	1244.1.1 = {
+		liege = 0
+	}
+	1244.1.1 = {
+		holder = 32996
+	}
+	1248.1.1 = {
+		liege = "d_fes"
+	}
+	1258.1.1 = {
+		holder = 32997
+	}
+	1286.3.20 = {
+		holder = 32998
+	}
+	1307.5.13 = {
+		holder = 33000
+	}
+	1308.7.28 = {
+		holder = 33001
+	}
+	1310.11.23 = {
+		holder = 33003
+	}
+	1316.1.1 = {
+		holder = 33004
+	}
+
+}
+
+# c_saa FORMERLY IN c_wajda (barony b_saa became its own county; history copied from c_wajda)
+c_saa = {
+	767.1.1 = {
+		holder = 210037
+	}
+	788.1.1 = {
+		liege = "k_maghreb"
+	}
+	788.1.1 = {
+		holder = 159501
+	}
+	791.12.16 = {
+		holder = 159502
+	}
+	828.1.1 = {
+		holder = 159503
+	}
+	836.1.1 = {
+		holder = 159504
+	}
+	848.1.1 = {
+		holder = 159505
+	}
+	864.1.1 = {
+		holder = 159506
+	}
+	866.1.1 = {
+		government = clan_government
+		#liege = "d_fes"
+		holder = 159508
+	}
+
+	1015.1.1 = {
+		holder = 155001
+	}
+	1039.1.1 = {
+		holder = 155002
+	}
+	1066.1.1 = {
+		holder = 155003
+	}
+	1070.3.18 = {
+		liege = 0
+	}
+	1075.1.1 = {
+		liege = "d_fes" #under Almoravid
+		holder = 155033
+	}
+	1092.1.1 = {
+		holder = 155083
+	}
+	1106.12.6 = {
+		holder = 155075
+	}
+	1115.1.1 = {
+		holder = 155083
+	}
+	1152.1.1 = {
+		holder = 155088
+	}
+	1163.1.1 = {
+		holder = 155085
+	}
+	1175.1.1 = {
+		holder = almohad_8 # Ali
+	}
+	1191.1.1 = {
+		holder = 32983
+	}
+	1212.7.16 = {
+		liege = "k_maghreb"
+	}
+	1212.7.16 = {
+		holder = 32993
+	}
+	1217.1.1 = {
+		holder = 32994
+	}
+	1240.1.1 = {
+		holder = 32995
+	}
+	1244.1.1 = {
+		liege = 0
+	}
+	1244.1.1 = {
+		holder = 32996
+	}
+	1248.1.1 = {
+		liege = "d_fes"
+	}
+	1258.1.1 = {
+		holder = 32997
+	}
+	1286.3.20 = {
+		holder = 32998
+	}
+	1307.5.13 = {
+		holder = 33000
+	}
+	1308.7.28 = {
+		holder = 33001
+	}
+	1310.11.23 = {
+		holder = 33003
+	}
+	1316.1.1 = {
+		holder = 33004
+	}
+
+}
+
+# c_debdou FORMERLY IN c_wajda (barony b_debdou became its own county; history copied from c_wajda)
+c_debdou = {
 	767.1.1 = {
 		holder = 210037
 	}
@@ -377,8 +777,348 @@ c_orania = {
 
 }
 
+# c_marsafarukh FORMERLY IN c_orania (barony b_marsafarukh became its own county; history copied from c_orania)
+c_marsafarukh = {
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 18 }
+	
+	741.1.1 = {
+		government = clan_government
+		liege = "d_tlemcen"
+		holder = 210032
+	}
+	823.1.1 = {
+		liege = "d_alger"
+		holder = 163097
+	}
+	866.1.1 = {
+		holder = 163148
+	}
+	877.1.1 = {
+		liege = 0
+	}
+	1060.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1060.1.1 = {
+		holder = 155018
+	}
+	1082.1.1 = {
+		holder = 155035
+	}
+	1092.1.1 = {
+		holder = 155080
+	}
+	1115.1.1 = {
+		holder = 155064
+	}
+	1120.1.1 = {
+		holder = 155065
+	}
+	1143.1.1 = {
+		holder = 155082
+	}
+	1145.1.1 = {
+		holder = 32978
+	}
+	1147.1.1 = {
+		holder = 33012
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155091
+	}
+	1180.1.1 = {
+		holder = 155092
+	}
+	1190.1.1 = {
+		holder = 155093
+	}
+	1226.1.1 = {
+		holder = 155094
+	}
+	1236.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1236.1.1 = {
+		holder = 33045
+	}
+	1283.1.1 = {
+		holder = 33046
+	}
+	1304.1.1 = {
+		holder = 33047
+	}
+	1308.1.1 = {
+		holder = 33048
+	}
+	1318.1.1 = {
+		holder = 33049
+	}
+
+}
+
+# c_arzew FORMERLY IN c_orania (barony b_arzew became its own county; history copied from c_orania)
+c_arzew = {
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 18 }
+	
+	741.1.1 = {
+		government = clan_government
+		liege = "d_tlemcen"
+		holder = 210032
+	}
+	823.1.1 = {
+		liege = "d_alger"
+		holder = 163097
+	}
+	866.1.1 = {
+		holder = 163148
+	}
+	877.1.1 = {
+		liege = 0
+	}
+	1060.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1060.1.1 = {
+		holder = 155018
+	}
+	1082.1.1 = {
+		holder = 155035
+	}
+	1092.1.1 = {
+		holder = 155080
+	}
+	1115.1.1 = {
+		holder = 155064
+	}
+	1120.1.1 = {
+		holder = 155065
+	}
+	1143.1.1 = {
+		holder = 155082
+	}
+	1145.1.1 = {
+		holder = 32978
+	}
+	1147.1.1 = {
+		holder = 33012
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155091
+	}
+	1180.1.1 = {
+		holder = 155092
+	}
+	1190.1.1 = {
+		holder = 155093
+	}
+	1226.1.1 = {
+		holder = 155094
+	}
+	1236.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1236.1.1 = {
+		holder = 33045
+	}
+	1283.1.1 = {
+		holder = 33046
+	}
+	1304.1.1 = {
+		holder = 33047
+	}
+	1308.1.1 = {
+		holder = 33048
+	}
+	1318.1.1 = {
+		holder = 33049
+	}
+
+}
+
 
 c_hunyan = {
+	741.1.1 = {
+		liege = "d_tlemcen"
+		holder = 210032
+		government = clan_government
+	}
+	823.1.1 = {
+		liege = "d_alger"
+		holder = 163097
+	}
+	866.1.1 = {
+		holder = 163148
+	}
+	877.1.1 = {
+		liege = 0
+	}
+	1066.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1066.1.1 = {
+		holder = 155007
+	}
+	1082.1.1 = {
+		holder = 155035
+	}
+	1092.1.1 = {
+		holder = 155080
+	}
+	1115.1.1 = {
+		holder = 155064
+	}
+	1120.1.1 = {
+		holder = 155065
+	}
+	1143.1.1 = {
+		holder = 155082
+	}
+	1145.1.1 = {
+		holder = 32978
+	}
+	1147.1.1 = {
+		holder = 33012
+	}
+	1156.1.1 = {
+		holder = 155086
+	}
+	1175.1.1 = {
+		holder = almohad_8 # Ali
+	}
+	1196.1.1 = {
+		holder = 32988
+	}
+	1229.1.1 = {
+		holder = 155110
+	}
+	1232.1.1 = {
+		holder = 155111
+	}
+	1234.1.1 = {
+		holder = 155112
+	}
+	1236.1.1 = {
+		holder = 33045
+	}
+	1283.1.1 = {
+		holder = 33046
+	}
+	1304.1.1 = {
+		holder = 33047
+	}
+	1308.1.1 = {
+		holder = 33048
+	}
+	1318.1.1 = {
+		holder = 33049
+	}
+	1337.1.1 = {
+		liege = "k_maghreb"
+	}
+	1337.1.1 = {
+		holder = 33004
+	}
+
+}
+
+# c_arsgul FORMERLY IN c_hunyan (barony b_arsgul became its own county; history copied from c_hunyan)
+c_arsgul = {
+	741.1.1 = {
+		liege = "d_tlemcen"
+		holder = 210032
+		government = clan_government
+	}
+	823.1.1 = {
+		liege = "d_alger"
+		holder = 163097
+	}
+	866.1.1 = {
+		holder = 163148
+	}
+	877.1.1 = {
+		liege = 0
+	}
+	1066.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1066.1.1 = {
+		holder = 155007
+	}
+	1082.1.1 = {
+		holder = 155035
+	}
+	1092.1.1 = {
+		holder = 155080
+	}
+	1115.1.1 = {
+		holder = 155064
+	}
+	1120.1.1 = {
+		holder = 155065
+	}
+	1143.1.1 = {
+		holder = 155082
+	}
+	1145.1.1 = {
+		holder = 32978
+	}
+	1147.1.1 = {
+		holder = 33012
+	}
+	1156.1.1 = {
+		holder = 155086
+	}
+	1175.1.1 = {
+		holder = almohad_8 # Ali
+	}
+	1196.1.1 = {
+		holder = 32988
+	}
+	1229.1.1 = {
+		holder = 155110
+	}
+	1232.1.1 = {
+		holder = 155111
+	}
+	1234.1.1 = {
+		holder = 155112
+	}
+	1236.1.1 = {
+		holder = 33045
+	}
+	1283.1.1 = {
+		holder = 33046
+	}
+	1304.1.1 = {
+		holder = 33047
+	}
+	1308.1.1 = {
+		holder = 33048
+	}
+	1318.1.1 = {
+		holder = 33049
+	}
+	1337.1.1 = {
+		liege = "k_maghreb"
+	}
+	1337.1.1 = {
+		holder = 33004
+	}
+
+}
+
+# c_nadruma FORMERLY IN c_hunyan (barony b_nadruma became its own county; history copied from c_hunyan)
+c_nadruma = {
 	741.1.1 = {
 		liege = "d_tlemcen"
 		holder = 210032
@@ -535,8 +1275,410 @@ c_tahert = {
 	}
 }
 
+# c_al_ubbad FORMERLY IN c_tahert (barony b_al_ubbad became its own county; history copied from c_tahert)
+c_al_ubbad = {
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 18 }
+
+	768.1.1 = {
+		holder = 210029
+	}
+	784.1.1 = {
+		holder = 210030
+	}
+	823.1.1 = {
+		government = clan_government
+		liege = "d_alger"
+		holder = 163097
+	}
+	877.1.1 = {
+		liege = "d_alger"
+	}
+	1066.1.1 = {
+		holder = 155021
+	}
+	1109.1.1 = {
+		holder = 155022
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155104
+	}
+	1182.1.1 = {
+		holder = 155105
+	}
+	1210.1.1 = {
+		holder = 155170
+	}
+	1242.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1253.1.1 = {
+		liege = 0
+	}
+	1253.1.1 = {
+		holder = 155171
+	}
+	1281.1.1 = {
+		holder = 155106
+	}
+	1290.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155107
+	}
+}
+
+# c_qalaa_bsalama FORMERLY IN c_tahert (barony b_qalaa_bsalama became its own county; history copied from c_tahert)
+c_qalaa_bsalama = {
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 18 }
+
+	768.1.1 = {
+		holder = 210029
+	}
+	784.1.1 = {
+		holder = 210030
+	}
+	823.1.1 = {
+		government = clan_government
+		liege = "d_alger"
+		holder = 163097
+	}
+	877.1.1 = {
+		liege = "d_alger"
+	}
+	1066.1.1 = {
+		holder = 155021
+	}
+	1109.1.1 = {
+		holder = 155022
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155104
+	}
+	1182.1.1 = {
+		holder = 155105
+	}
+	1210.1.1 = {
+		holder = 155170
+	}
+	1242.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1253.1.1 = {
+		liege = 0
+	}
+	1253.1.1 = {
+		holder = 155171
+	}
+	1281.1.1 = {
+		holder = 155106
+	}
+	1290.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155107
+	}
+}
+
+# c_askedal FORMERLY IN c_tahert (barony b_askedal became its own county; history copied from c_tahert)
+c_askedal = {
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 18 }
+
+	768.1.1 = {
+		holder = 210029
+	}
+	784.1.1 = {
+		holder = 210030
+	}
+	823.1.1 = {
+		government = clan_government
+		liege = "d_alger"
+		holder = 163097
+	}
+	877.1.1 = {
+		liege = "d_alger"
+	}
+	1066.1.1 = {
+		holder = 155021
+	}
+	1109.1.1 = {
+		holder = 155022
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155104
+	}
+	1182.1.1 = {
+		holder = 155105
+	}
+	1210.1.1 = {
+		holder = 155170
+	}
+	1242.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1253.1.1 = {
+		liege = 0
+	}
+	1253.1.1 = {
+		holder = 155171
+	}
+	1281.1.1 = {
+		holder = 155106
+	}
+	1290.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155107
+	}
+}
+
+# c_hisn_lawata FORMERLY IN c_tahert (barony b_hisn_lawata became its own county; history copied from c_tahert)
+c_hisn_lawata = {
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 18 }
+
+	768.1.1 = {
+		holder = 210029
+	}
+	784.1.1 = {
+		holder = 210030
+	}
+	823.1.1 = {
+		government = clan_government
+		liege = "d_alger"
+		holder = 163097
+	}
+	877.1.1 = {
+		liege = "d_alger"
+	}
+	1066.1.1 = {
+		holder = 155021
+	}
+	1109.1.1 = {
+		holder = 155022
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155104
+	}
+	1182.1.1 = {
+		holder = 155105
+	}
+	1210.1.1 = {
+		holder = 155170
+	}
+	1242.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1253.1.1 = {
+		liege = 0
+	}
+	1253.1.1 = {
+		holder = 155171
+	}
+	1281.1.1 = {
+		holder = 155106
+	}
+	1290.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155107
+	}
+}
+
 
 c_yalala = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	767.1.1 = {
+		holder = 210036
+	}
+	823.1.1 = {
+		government = clan_government
+		liege = "d_alger"
+		holder = 163097
+	}
+	877.1.1 = {
+		liege = "d_alger"
+	}
+	1066.1.1 = {
+		holder = 155023
+	}
+	1083.1.1 = {
+		liege = "d_fes"
+	}
+	1083.1.1 = {
+		holder = 155033
+	}
+	1092.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1092.1.1 = {
+		holder = 155080
+	}
+	1115.1.1 = {
+		holder = 155064
+	}
+	1120.1.1 = {
+		holder = 155065
+	}
+	1143.1.1 = {
+		holder = 155082
+	}
+	1145.1.1 = {
+		holder = 32978
+	}
+	1147.1.1 = {
+		holder = 33012
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155091
+	}
+	1180.1.1 = {
+		holder = 155092
+	}
+	1190.1.1 = {
+		holder = 155093
+	}
+	1226.1.1 = {
+		holder = 155094
+	}
+	1236.1.1 = {
+		liege = "k_africa"
+	}
+	1249.1.1 = {
+		holder = 155095
+	}
+	1253.1.1 = {
+		liege = 0
+	}
+	1253.1.1 = {
+		holder = 155171
+	}
+	1281.1.1 = {
+		holder = 155106
+	}
+	1290.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155107
+	}
+}
+
+# c_qalaa_bhuwara FORMERLY IN c_yalala (barony b_qalaa_bhuwara became its own county; history copied from c_yalala)
+c_qalaa_bhuwara = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	767.1.1 = {
+		holder = 210036
+	}
+	823.1.1 = {
+		government = clan_government
+		liege = "d_alger"
+		holder = 163097
+	}
+	877.1.1 = {
+		liege = "d_alger"
+	}
+	1066.1.1 = {
+		holder = 155023
+	}
+	1083.1.1 = {
+		liege = "d_fes"
+	}
+	1083.1.1 = {
+		holder = 155033
+	}
+	1092.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1092.1.1 = {
+		holder = 155080
+	}
+	1115.1.1 = {
+		holder = 155064
+	}
+	1120.1.1 = {
+		holder = 155065
+	}
+	1143.1.1 = {
+		holder = 155082
+	}
+	1145.1.1 = {
+		holder = 32978
+	}
+	1147.1.1 = {
+		holder = 33012
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155091
+	}
+	1180.1.1 = {
+		holder = 155092
+	}
+	1190.1.1 = {
+		holder = 155093
+	}
+	1226.1.1 = {
+		holder = 155094
+	}
+	1236.1.1 = {
+		liege = "k_africa"
+	}
+	1249.1.1 = {
+		holder = 155095
+	}
+	1253.1.1 = {
+		liege = 0
+	}
+	1253.1.1 = {
+		holder = 155171
+	}
+	1281.1.1 = {
+		holder = 155106
+	}
+	1290.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155107
+	}
+}
+
+# c_al_gabal FORMERLY IN c_yalala (barony b_al_gabal became its own county; history copied from c_yalala)
+c_al_gabal = {
 	867.1.1 = {	change_prosperity_level = 7 }
 	1066.1.1 = { change_prosperity_level = 10 }
 	1178.1.1 = { change_prosperity_level = 24 }
@@ -676,8 +1818,290 @@ c_ashir = {
 	}
 }
 
+# c_bousaada FORMERLY IN c_ashir (barony b_bousaada became its own county; history copied from c_ashir)
+c_bousaada = {
+	768.1.1 = {
+		government = clan_government
+		holder = 210029
+	}
+	784.1.1 = {
+		holder = 210030
+	}
+	823.1.1 = {
+		liege = "d_alger"
+	}
+	823.1.1 = {
+		holder = 163097
+	}
+	877.1.1 = {
+		liege = "d_alger"
+	}
+	1066.1.1 = {
+		holder = 155021
+	}
+	1109.1.1 = {
+		holder = 155022
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155104
+	}
+	1182.1.1 = {
+		holder = 155105
+	}
+	1210.1.1 = {
+		holder = 155170
+	}
+	1242.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1253.1.1 = {
+		liege = 0
+	}
+	1253.1.1 = {
+		holder = 155171
+	}
+	1281.1.1 = {
+		holder = 155106
+	}
+	1290.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155107
+	}
+}
+
+# c_ashir_banya FORMERLY IN c_ashir (barony b_ashir_banya became its own county; history copied from c_ashir)
+c_ashir_banya = {
+	768.1.1 = {
+		government = clan_government
+		holder = 210029
+	}
+	784.1.1 = {
+		holder = 210030
+	}
+	823.1.1 = {
+		liege = "d_alger"
+	}
+	823.1.1 = {
+		holder = 163097
+	}
+	877.1.1 = {
+		liege = "d_alger"
+	}
+	1066.1.1 = {
+		holder = 155021
+	}
+	1109.1.1 = {
+		holder = 155022
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155104
+	}
+	1182.1.1 = {
+		holder = 155105
+	}
+	1210.1.1 = {
+		holder = 155170
+	}
+	1242.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1253.1.1 = {
+		liege = 0
+	}
+	1253.1.1 = {
+		holder = 155171
+	}
+	1281.1.1 = {
+		holder = 155106
+	}
+	1290.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155107
+	}
+}
+
+# c_sersou FORMERLY IN c_ashir (barony b_sersou became its own county; history copied from c_ashir)
+c_sersou = {
+	768.1.1 = {
+		government = clan_government
+		holder = 210029
+	}
+	784.1.1 = {
+		holder = 210030
+	}
+	823.1.1 = {
+		liege = "d_alger"
+	}
+	823.1.1 = {
+		holder = 163097
+	}
+	877.1.1 = {
+		liege = "d_alger"
+	}
+	1066.1.1 = {
+		holder = 155021
+	}
+	1109.1.1 = {
+		holder = 155022
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155104
+	}
+	1182.1.1 = {
+		holder = 155105
+	}
+	1210.1.1 = {
+		holder = 155170
+	}
+	1242.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1253.1.1 = {
+		liege = 0
+	}
+	1253.1.1 = {
+		holder = 155171
+	}
+	1281.1.1 = {
+		holder = 155106
+	}
+	1290.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155107
+	}
+}
+
 
 c_figuig = {
+	768.1.1 = {
+		government = tribal_government
+		holder = 210029
+	}
+	784.1.1 = {
+		holder = 210030
+	}
+	823.1.1 = {
+		liege = "d_alger"
+		holder = 163097
+	}
+	877.1.1 = {
+		liege = "d_alger"
+	}
+	1066.1.1 = {
+		holder = 155021
+	}
+	1109.1.1 = {
+		holder = 155022
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155104
+	}
+	1178.1.1 = {
+		holder = marinid_1 # Mihyu
+	}
+	1182.1.1 = {
+		holder = 155105
+	}
+	1210.1.1 = {
+		holder = 155170
+	}
+	1242.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1253.1.1 = {
+		liege = 0
+	}
+	1253.1.1 = {
+		holder = 155171
+	}
+	1281.1.1 = {
+		holder = 155106
+	}
+	1290.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155107
+	}
+}
+
+# c_ainsefra FORMERLY IN c_figuig (barony b_ainsefra became its own county; history copied from c_figuig)
+c_ainsefra = {
+	768.1.1 = {
+		government = tribal_government
+		holder = 210029
+	}
+	784.1.1 = {
+		holder = 210030
+	}
+	823.1.1 = {
+		liege = "d_alger"
+		holder = 163097
+	}
+	877.1.1 = {
+		liege = "d_alger"
+	}
+	1066.1.1 = {
+		holder = 155021
+	}
+	1109.1.1 = {
+		holder = 155022
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155104
+	}
+	1178.1.1 = {
+		holder = marinid_1 # Mihyu
+	}
+	1182.1.1 = {
+		holder = 155105
+	}
+	1210.1.1 = {
+		holder = 155170
+	}
+	1242.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1253.1.1 = {
+		liege = 0
+	}
+	1253.1.1 = {
+		holder = 155171
+	}
+	1281.1.1 = {
+		holder = 155106
+	}
+	1290.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155107
+	}
+}
+
+# c_mecheria FORMERLY IN c_figuig (barony b_mecheria became its own county; history copied from c_figuig)
+c_mecheria = {
 	768.1.1 = {
 		government = tribal_government
 		holder = 210029
@@ -854,8 +2278,560 @@ c_algier = {
 	}
 }
 
+# c_medea FORMERLY IN c_algier (barony b_medea became its own county; history copied from c_algier)
+c_medea = {
+	767.1.1 = {
+		liege = "d_alger"
+		holder = 210035
+	}
+	823.1.1 = {
+		government = clan_government
+		liege = "d_alger"
+		holder = 163097
+	}
+	866.1.1 = {
+		holder = 163149
+	}
+	877.1.1 = {
+		liege = "d_alger"
+	}
+	1062.1.1 = {
+		holder = 20834
+	}
+	1088.1.1 = {
+		holder = 155026
+	}
+	1109.1.1 = {
+		holder = 155027
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155091
+	}
+	1180.1.1 = {
+		holder = 155092
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32976
+	}
+	1185.7.1 = {
+		liege = "k_maghreb"
+	}
+	1185.7.1 = {
+		holder = 155092
+	}
+	1190.1.1 = {
+		holder = 155093
+	}
+	1223.1.1 = {
+		liege = "d_alger"
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		liege = "k_maghreb"
+	}
+	1227.1.1 = {
+		holder = 155094
+	}
+	1236.1.1 = {
+		liege = "k_africa"
+	}
+	1249.1.1 = {
+		holder = 155095
+	}
+	1263.1.1 = {
+		holder = 155096
+	}
+	1269.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1269.1.1 = {
+		holder = 155097
+	}
+	1278.1.1 = {
+		holder = 155098
+	}
+	1294.1.1 = {
+		holder = 155099
+	}
+	1295.1.1 = {
+		holder = 155100
+	}
+	1299.1.1 = {
+		liege = 0
+	}
+	1299.1.1 = {
+		holder = 155102
+	}
+	1302.1.1 = {
+		liege = "k_africa"
+	}
+	1302.1.1 = {
+		holder = 155100
+	}
+	1310.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155103
+	}
+}
+
+# c_tadallis FORMERLY IN c_algier (barony b_tadallis became its own county; history copied from c_algier)
+c_tadallis = {
+	767.1.1 = {
+		liege = "d_alger"
+		holder = 210035
+	}
+	823.1.1 = {
+		government = clan_government
+		liege = "d_alger"
+		holder = 163097
+	}
+	866.1.1 = {
+		holder = 163149
+	}
+	877.1.1 = {
+		liege = "d_alger"
+	}
+	1062.1.1 = {
+		holder = 20834
+	}
+	1088.1.1 = {
+		holder = 155026
+	}
+	1109.1.1 = {
+		holder = 155027
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155091
+	}
+	1180.1.1 = {
+		holder = 155092
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32976
+	}
+	1185.7.1 = {
+		liege = "k_maghreb"
+	}
+	1185.7.1 = {
+		holder = 155092
+	}
+	1190.1.1 = {
+		holder = 155093
+	}
+	1223.1.1 = {
+		liege = "d_alger"
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		liege = "k_maghreb"
+	}
+	1227.1.1 = {
+		holder = 155094
+	}
+	1236.1.1 = {
+		liege = "k_africa"
+	}
+	1249.1.1 = {
+		holder = 155095
+	}
+	1263.1.1 = {
+		holder = 155096
+	}
+	1269.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1269.1.1 = {
+		holder = 155097
+	}
+	1278.1.1 = {
+		holder = 155098
+	}
+	1294.1.1 = {
+		holder = 155099
+	}
+	1295.1.1 = {
+		holder = 155100
+	}
+	1299.1.1 = {
+		liege = 0
+	}
+	1299.1.1 = {
+		holder = 155102
+	}
+	1302.1.1 = {
+		liege = "k_africa"
+	}
+	1302.1.1 = {
+		holder = 155100
+	}
+	1310.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155103
+	}
+}
+
+# c_mattija FORMERLY IN c_algier (barony b_mattija became its own county; history copied from c_algier)
+c_mattija = {
+	767.1.1 = {
+		liege = "d_alger"
+		holder = 210035
+	}
+	823.1.1 = {
+		government = clan_government
+		liege = "d_alger"
+		holder = 163097
+	}
+	866.1.1 = {
+		holder = 163149
+	}
+	877.1.1 = {
+		liege = "d_alger"
+	}
+	1062.1.1 = {
+		holder = 20834
+	}
+	1088.1.1 = {
+		holder = 155026
+	}
+	1109.1.1 = {
+		holder = 155027
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155091
+	}
+	1180.1.1 = {
+		holder = 155092
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32976
+	}
+	1185.7.1 = {
+		liege = "k_maghreb"
+	}
+	1185.7.1 = {
+		holder = 155092
+	}
+	1190.1.1 = {
+		holder = 155093
+	}
+	1223.1.1 = {
+		liege = "d_alger"
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		liege = "k_maghreb"
+	}
+	1227.1.1 = {
+		holder = 155094
+	}
+	1236.1.1 = {
+		liege = "k_africa"
+	}
+	1249.1.1 = {
+		holder = 155095
+	}
+	1263.1.1 = {
+		holder = 155096
+	}
+	1269.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1269.1.1 = {
+		holder = 155097
+	}
+	1278.1.1 = {
+		holder = 155098
+	}
+	1294.1.1 = {
+		holder = 155099
+	}
+	1295.1.1 = {
+		holder = 155100
+	}
+	1299.1.1 = {
+		liege = 0
+	}
+	1299.1.1 = {
+		holder = 155102
+	}
+	1302.1.1 = {
+		liege = "k_africa"
+	}
+	1302.1.1 = {
+		holder = 155100
+	}
+	1310.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155103
+	}
+}
+
 
 c_tanas = {
+	767.1.1 = {
+		holder = "210036"
+	}
+	823.1.1 = {
+		government = clan_government
+		liege = "d_alger"
+		holder = 163097
+	}
+	877.1.1 = {
+		liege = "d_alger"
+	}
+	1066.1.1 = {
+		holder = 155020
+	}
+	1083.1.1 = {
+		liege = "d_fes"
+	}
+	1083.1.1 = {
+		holder = 155033
+	}
+	1092.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1092.1.1 = {
+		holder = 155080
+	}
+	1115.1.1 = {
+		holder = 155064
+	}
+	1120.1.1 = {
+		holder = 155065
+	}
+	1143.1.1 = {
+		holder = 155082
+	}
+	1145.1.1 = {
+		holder = 32978
+	}
+	1147.1.1 = {
+		holder = 33012
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155091
+	}
+	1180.1.1 = {
+		holder = 155092
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32976
+	}
+	1185.7.1 = {
+		liege = "k_maghreb"
+	}
+	1185.7.1 = {
+		holder = 155092
+	}
+	1190.1.1 = {
+		holder = 155093
+	}
+	1226.1.1 = {
+		holder = 155094
+	}
+	1236.1.1 = {
+		liege = "k_africa"
+	}
+	1249.1.1 = {
+		holder = 155095
+	}
+	1263.1.1 = {
+		holder = 155096
+	}
+	1269.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1269.1.1 = {
+		holder = 155097
+	}
+	1278.1.1 = {
+		holder = 155098
+	}
+	1294.1.1 = {
+		holder = 155099
+	}
+	1295.1.1 = {
+		holder = 155100
+	}
+	1299.1.1 = {
+		liege = 0
+	}
+	1299.1.1 = {
+		holder = 155102
+	}
+	1302.1.1 = {
+		liege = "k_africa"
+	}
+	1302.1.1 = {
+		holder = 155100
+	}
+	1310.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155103
+	}
+	1337.1.1 = {
+		holder = 33049
+	}
+}
+
+# c_sharshal FORMERLY IN c_tanas (barony b_sharshal became its own county; history copied from c_tanas)
+c_sharshal = {
+	767.1.1 = {
+		holder = "210036"
+	}
+	823.1.1 = {
+		government = clan_government
+		liege = "d_alger"
+		holder = 163097
+	}
+	877.1.1 = {
+		liege = "d_alger"
+	}
+	1066.1.1 = {
+		holder = 155020
+	}
+	1083.1.1 = {
+		liege = "d_fes"
+	}
+	1083.1.1 = {
+		holder = 155033
+	}
+	1092.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1092.1.1 = {
+		holder = 155080
+	}
+	1115.1.1 = {
+		holder = 155064
+	}
+	1120.1.1 = {
+		holder = 155065
+	}
+	1143.1.1 = {
+		holder = 155082
+	}
+	1145.1.1 = {
+		holder = 32978
+	}
+	1147.1.1 = {
+		holder = 33012
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155091
+	}
+	1180.1.1 = {
+		holder = 155092
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32976
+	}
+	1185.7.1 = {
+		liege = "k_maghreb"
+	}
+	1185.7.1 = {
+		holder = 155092
+	}
+	1190.1.1 = {
+		holder = 155093
+	}
+	1226.1.1 = {
+		holder = 155094
+	}
+	1236.1.1 = {
+		liege = "k_africa"
+	}
+	1249.1.1 = {
+		holder = 155095
+	}
+	1263.1.1 = {
+		holder = 155096
+	}
+	1269.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1269.1.1 = {
+		holder = 155097
+	}
+	1278.1.1 = {
+		holder = 155098
+	}
+	1294.1.1 = {
+		holder = 155099
+	}
+	1295.1.1 = {
+		holder = 155100
+	}
+	1299.1.1 = {
+		liege = 0
+	}
+	1299.1.1 = {
+		holder = 155102
+	}
+	1302.1.1 = {
+		liege = "k_africa"
+	}
+	1302.1.1 = {
+		holder = 155100
+	}
+	1310.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155103
+	}
+	1337.1.1 = {
+		holder = 33049
+	}
+}
+
+# c_miliyana FORMERLY IN c_tanas (barony b_miliyana became its own county; history copied from c_tanas)
+c_miliyana = {
 	767.1.1 = {
 		holder = "210036"
 	}
@@ -1100,8 +3076,439 @@ c_bejaia = {
 	}
 }
 
+# c_jijel FORMERLY IN c_bejaia (barony b_jijel became its own county; history copied from c_bejaia)
+c_jijel = {
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 36 }
+	
+	767.1.1 = {
+		government = clan_government
+		liege = "d_alger"
+		holder = 210035
+	}
+	823.1.1 = {
+		liege = "d_alger"
+	}
+	823.1.1 = {
+		holder = 163097
+	}
+	866.1.1 = {
+		holder = 163149
+	}
+	1062.1.1 = {
+		liege = "d_bejaia"
+		holder = 20834
+	}
+	1088.1.1 = {
+		holder = 155026
+	}
+	1109.1.1 = {
+		holder = 155027
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155091
+	}
+	1175.1.1 = {
+		holder = almohad_19 # Sulayman
+	}
+	1180.1.1 = {
+		holder = 155092
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32976
+	}
+	1185.7.1 = {
+		liege = "k_maghreb"
+	}
+	1185.7.1 = {
+		holder = 155092
+	}
+	1190.1.1 = {
+		holder = 155093
+	}
+	1223.1.1 = {
+		liege = "d_alger"
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		liege = "k_maghreb"
+	}
+	1227.1.1 = {
+		holder = 155094
+	}
+	1236.1.1 = {
+		liege = "k_africa"
+	}
+	1249.1.1 = {
+		holder = 155095
+	}
+	1263.1.1 = {
+		holder = 155096
+	}
+	1269.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1269.1.1 = {
+		holder = 155097
+	}
+	1278.1.1 = {
+		holder = 155098
+	}
+	1294.1.1 = {
+		holder = 155099
+	}
+	1295.1.1 = {
+		holder = 155100
+	}
+	1299.1.1 = {
+		liege = 0
+	}
+	1299.1.1 = {
+		holder = 155102
+	}
+	1302.1.1 = {
+		liege = "k_africa"
+	}
+	1302.1.1 = {
+		holder = 155100
+	}
+	1310.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155103
+	}
+}
+
 
 c_satif = {
+	767.1.1 = {
+		government = clan_government
+		liege = "d_alger"
+		holder = 210035
+	}
+	823.1.1 = {
+		liege = "d_alger"
+	}
+	823.1.1 = {
+		holder = 163097
+	}
+	866.1.1 = {
+		holder = 163149
+	}
+	1062.1.1 = {
+		liege = "d_bejaia"
+		holder = 20834
+	}
+	1088.1.1 = {
+		holder = 155026
+	}
+	1109.1.1 = {
+		holder = 155027
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155091
+	}
+	1180.1.1 = {
+		holder = 155092
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32976
+	}
+	1185.7.1 = {
+		liege = "k_maghreb"
+	}
+	1185.7.1 = {
+		holder = 155092
+	}
+	1190.1.1 = {
+		holder = 155093
+	}
+	1223.1.1 = {
+		liege = "d_alger"
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		liege = "k_maghreb"
+	}
+	1227.1.1 = {
+		holder = 155094
+	}
+	1236.1.1 = {
+		liege = "k_africa"
+	}
+	1249.1.1 = {
+		holder = 155095
+	}
+	1263.1.1 = {
+		holder = 155096
+	}
+	1269.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1269.1.1 = {
+		holder = 155097
+	}
+	1278.1.1 = {
+		holder = 155098
+	}
+	1294.1.1 = {
+		holder = 155099
+	}
+	1295.1.1 = {
+		holder = 155100
+	}
+	1299.1.1 = {
+		liege = 0
+	}
+	1299.1.1 = {
+		holder = 155102
+	}
+	1302.1.1 = {
+		liege = "k_africa"
+	}
+	1302.1.1 = {
+		holder = 155100
+	}
+	1310.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155103
+	}
+}
+
+# c_mila_satif FORMERLY IN c_satif (barony b_mila_satif became its own county; history copied from c_satif)
+c_mila_satif = {
+	767.1.1 = {
+		government = clan_government
+		liege = "d_alger"
+		holder = 210035
+	}
+	823.1.1 = {
+		liege = "d_alger"
+	}
+	823.1.1 = {
+		holder = 163097
+	}
+	866.1.1 = {
+		holder = 163149
+	}
+	1062.1.1 = {
+		liege = "d_bejaia"
+		holder = 20834
+	}
+	1088.1.1 = {
+		holder = 155026
+	}
+	1109.1.1 = {
+		holder = 155027
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155091
+	}
+	1180.1.1 = {
+		holder = 155092
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32976
+	}
+	1185.7.1 = {
+		liege = "k_maghreb"
+	}
+	1185.7.1 = {
+		holder = 155092
+	}
+	1190.1.1 = {
+		holder = 155093
+	}
+	1223.1.1 = {
+		liege = "d_alger"
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		liege = "k_maghreb"
+	}
+	1227.1.1 = {
+		holder = 155094
+	}
+	1236.1.1 = {
+		liege = "k_africa"
+	}
+	1249.1.1 = {
+		holder = 155095
+	}
+	1263.1.1 = {
+		holder = 155096
+	}
+	1269.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1269.1.1 = {
+		holder = 155097
+	}
+	1278.1.1 = {
+		holder = 155098
+	}
+	1294.1.1 = {
+		holder = 155099
+	}
+	1295.1.1 = {
+		holder = 155100
+	}
+	1299.1.1 = {
+		liege = 0
+	}
+	1299.1.1 = {
+		holder = 155102
+	}
+	1302.1.1 = {
+		liege = "k_africa"
+	}
+	1302.1.1 = {
+		holder = 155100
+	}
+	1310.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155103
+	}
+}
+
+# c_ikjan FORMERLY IN c_satif (barony b_ikjan became its own county; history copied from c_satif)
+c_ikjan = {
+	767.1.1 = {
+		government = clan_government
+		liege = "d_alger"
+		holder = 210035
+	}
+	823.1.1 = {
+		liege = "d_alger"
+	}
+	823.1.1 = {
+		holder = 163097
+	}
+	866.1.1 = {
+		holder = 163149
+	}
+	1062.1.1 = {
+		liege = "d_bejaia"
+		holder = 20834
+	}
+	1088.1.1 = {
+		holder = 155026
+	}
+	1109.1.1 = {
+		holder = 155027
+	}
+	1152.1.1 = {
+		liege = "k_maghreb"
+	}
+	1152.1.1 = {
+		holder = 155091
+	}
+	1180.1.1 = {
+		holder = 155092
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32976
+	}
+	1185.7.1 = {
+		liege = "k_maghreb"
+	}
+	1185.7.1 = {
+		holder = 155092
+	}
+	1190.1.1 = {
+		holder = 155093
+	}
+	1223.1.1 = {
+		liege = "d_alger"
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		liege = "k_maghreb"
+	}
+	1227.1.1 = {
+		holder = 155094
+	}
+	1236.1.1 = {
+		liege = "k_africa"
+	}
+	1249.1.1 = {
+		holder = 155095
+	}
+	1263.1.1 = {
+		holder = 155096
+	}
+	1269.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1269.1.1 = {
+		holder = 155097
+	}
+	1278.1.1 = {
+		holder = 155098
+	}
+	1294.1.1 = {
+		holder = 155099
+	}
+	1295.1.1 = {
+		holder = 155100
+	}
+	1299.1.1 = {
+		liege = 0
+	}
+	1299.1.1 = {
+		holder = 155102
+	}
+	1302.1.1 = {
+		liege = "k_africa"
+	}
+	1302.1.1 = {
+		holder = 155100
+	}
+	1310.1.1 = {
+		liege = "d_tlemcen"
+	}
+	1310.1.1 = {
+		holder = 155103
+	}
+}
+
+# c_qalaa_bhammad FORMERLY IN c_satif (barony b_qalaa_bhammad became its own county; history copied from c_satif)
+c_qalaa_bhammad = {
 	767.1.1 = {
 		government = clan_government
 		liege = "d_alger"
@@ -1336,8 +3743,644 @@ c_hodna = {
 
 }
 
+# c_masila FORMERLY IN c_hodna (barony b_masila became its own county; history copied from c_hodna)
+c_masila = {
+	767.1.1 = {	
+		government = clan_government
+		liege = "d_alger"
+		holder = 210035
+	}
+	864.1.1 = {	
+		liege = "k_africa"
+		holder = 6882
+	}
+	1057.1.1 = {
+		government = tribal_government
+		liege = "d_alger" #should be tributary of Hammadids
+		holder = 1229650 #Banu Adi of Hilalian tribe
+	}
+	1059.1.1 = {
+		holder = 1229651
+	}
+	1089.1.1 = {
+		#government = clan_government
+		liege = 0
+		holder = 155174
+	}
+	
+	#Old history
+	1095.1.1 = {
+		holder = 155175
+	}
+	1110.1.1 = {
+		holder = 155176
+	}
+	1125.1.1 = {
+		holder = 155177
+	}
+	1152.1.1 = {
+		liege = "d_alger"
+	}
+	1152.1.1 = {
+		holder = 155087
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32977
+	}
+	1185.7.1 = {
+		liege = "d_alger"
+	}
+	1185.7.1 = {
+		holder = 155087
+	}
+	1190.1.1 = {
+		holder = 32985
+	}
+	1200.1.1 = {
+		liege = "d_tunis"
+	}
+	1200.1.1 = {
+		holder = 32977
+	}
+	1207.1.1 = {
+		liege = "d_alger"
+	}
+	1207.1.1 = {
+		holder = 32985
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		holder = 32985
+	}
+	1229.1.1 = {
+		holder = 33021
+	}
+	1251.1.1 = {
+		holder = 33024
+	}
+	1276.1.1 = {
+		holder = 33026
+	}
+	1279.1.1 = {
+		holder = 33025
+	}
+	1284.1.1 = {
+		holder = 33017
+	}
+	1295.1.1 = {
+		holder = 33027
+	}
+	1309.1.1 = {
+		holder = 33028
+	}
+	1310.1.1 = {
+		holder = 33031
+	}
+	1311.1.1 = {
+		holder = 33042
+	}
+	1317.1.1 = {
+		holder = 33043
+	}
+	1318.1.1 = {
+		holder = 33032
+	}
+	
+	
+
+}
+
+# c_magra FORMERLY IN c_hodna (barony b_magra became its own county; history copied from c_hodna)
+c_magra = {
+	767.1.1 = {	
+		government = clan_government
+		liege = "d_alger"
+		holder = 210035
+	}
+	864.1.1 = {	
+		liege = "k_africa"
+		holder = 6882
+	}
+	1057.1.1 = {
+		government = tribal_government
+		liege = "d_alger" #should be tributary of Hammadids
+		holder = 1229650 #Banu Adi of Hilalian tribe
+	}
+	1059.1.1 = {
+		holder = 1229651
+	}
+	1089.1.1 = {
+		#government = clan_government
+		liege = 0
+		holder = 155174
+	}
+	
+	#Old history
+	1095.1.1 = {
+		holder = 155175
+	}
+	1110.1.1 = {
+		holder = 155176
+	}
+	1125.1.1 = {
+		holder = 155177
+	}
+	1152.1.1 = {
+		liege = "d_alger"
+	}
+	1152.1.1 = {
+		holder = 155087
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32977
+	}
+	1185.7.1 = {
+		liege = "d_alger"
+	}
+	1185.7.1 = {
+		holder = 155087
+	}
+	1190.1.1 = {
+		holder = 32985
+	}
+	1200.1.1 = {
+		liege = "d_tunis"
+	}
+	1200.1.1 = {
+		holder = 32977
+	}
+	1207.1.1 = {
+		liege = "d_alger"
+	}
+	1207.1.1 = {
+		holder = 32985
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		holder = 32985
+	}
+	1229.1.1 = {
+		holder = 33021
+	}
+	1251.1.1 = {
+		holder = 33024
+	}
+	1276.1.1 = {
+		holder = 33026
+	}
+	1279.1.1 = {
+		holder = 33025
+	}
+	1284.1.1 = {
+		holder = 33017
+	}
+	1295.1.1 = {
+		holder = 33027
+	}
+	1309.1.1 = {
+		holder = 33028
+	}
+	1310.1.1 = {
+		holder = 33031
+	}
+	1311.1.1 = {
+		holder = 33042
+	}
+	1317.1.1 = {
+		holder = 33043
+	}
+	1318.1.1 = {
+		holder = 33032
+	}
+	
+	
+
+}
+
+# c_ngaous FORMERLY IN c_hodna (barony b_ngaous became its own county; history copied from c_hodna)
+c_ngaous = {
+	767.1.1 = {	
+		government = clan_government
+		liege = "d_alger"
+		holder = 210035
+	}
+	864.1.1 = {	
+		liege = "k_africa"
+		holder = 6882
+	}
+	1057.1.1 = {
+		government = tribal_government
+		liege = "d_alger" #should be tributary of Hammadids
+		holder = 1229650 #Banu Adi of Hilalian tribe
+	}
+	1059.1.1 = {
+		holder = 1229651
+	}
+	1089.1.1 = {
+		#government = clan_government
+		liege = 0
+		holder = 155174
+	}
+	
+	#Old history
+	1095.1.1 = {
+		holder = 155175
+	}
+	1110.1.1 = {
+		holder = 155176
+	}
+	1125.1.1 = {
+		holder = 155177
+	}
+	1152.1.1 = {
+		liege = "d_alger"
+	}
+	1152.1.1 = {
+		holder = 155087
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32977
+	}
+	1185.7.1 = {
+		liege = "d_alger"
+	}
+	1185.7.1 = {
+		holder = 155087
+	}
+	1190.1.1 = {
+		holder = 32985
+	}
+	1200.1.1 = {
+		liege = "d_tunis"
+	}
+	1200.1.1 = {
+		holder = 32977
+	}
+	1207.1.1 = {
+		liege = "d_alger"
+	}
+	1207.1.1 = {
+		holder = 32985
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		holder = 32985
+	}
+	1229.1.1 = {
+		holder = 33021
+	}
+	1251.1.1 = {
+		holder = 33024
+	}
+	1276.1.1 = {
+		holder = 33026
+	}
+	1279.1.1 = {
+		holder = 33025
+	}
+	1284.1.1 = {
+		holder = 33017
+	}
+	1295.1.1 = {
+		holder = 33027
+	}
+	1309.1.1 = {
+		holder = 33028
+	}
+	1310.1.1 = {
+		holder = 33031
+	}
+	1311.1.1 = {
+		holder = 33042
+	}
+	1317.1.1 = {
+		holder = 33043
+	}
+	1318.1.1 = {
+		holder = 33032
+	}
+	
+	
+
+}
+
 
 c_biskra = {
+	767.1.1 = {	
+		government = clan_government
+		liege = "d_alger"
+		holder = 210035
+	}
+	864.1.1 = {	
+		liege = "k_africa"
+		holder = 6882
+	}
+	1066.1.1 = {
+		government = tribal_government
+		liege = d_zab
+		holder = 155173	#Hassan b. Serhan Athbejid
+	}
+	1080.1.1 = {
+		holder = 155175	#Masud Athbejid
+	}
+	1110.1.1 = {
+		holder = 155176
+	}
+	1125.1.1 = {
+		holder = 155177
+	}
+
+#Old history
+	1152.1.1 = {
+		liege = "d_alger"
+		holder = 155087
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32977
+	}
+	1185.7.1 = {
+		liege = "d_alger"
+	}
+	1185.7.1 = {
+		holder = 155087
+	}
+	1190.1.1 = {
+		holder = 32985
+	}
+	1200.1.1 = {
+		liege = "d_tunis"
+	}
+	1200.1.1 = {
+		holder = 32977
+	}
+	1207.1.1 = {
+		liege = "d_alger"
+	}
+	1207.1.1 = {
+		holder = 32985
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		holder = 32985
+	}
+	1229.1.1 = {
+		holder = 33021
+	}
+	1251.1.1 = {
+		holder = 33024
+	}
+	1276.1.1 = {
+		holder = 33026
+	}
+	1279.1.1 = {
+		holder = 33025
+	}
+	1284.1.1 = {
+		holder = 33017
+	}
+	1295.1.1 = {
+		holder = 33027
+	}
+	1309.1.1 = {
+		holder = 33028
+	}
+	1310.1.1 = {
+		holder = 33031
+	}
+	1311.1.1 = {
+		holder = 33042
+	}
+	1317.1.1 = {
+		holder = 33043
+	}
+	1318.1.1 = {
+		holder = 33032
+	}
+	
+}
+
+# c_badis FORMERLY IN c_biskra (barony b_badis became its own county; history copied from c_biskra)
+c_badis = {
+	767.1.1 = {	
+		government = clan_government
+		liege = "d_alger"
+		holder = 210035
+	}
+	864.1.1 = {	
+		liege = "k_africa"
+		holder = 6882
+	}
+	1066.1.1 = {
+		government = tribal_government
+		liege = d_zab
+		holder = 155173	#Hassan b. Serhan Athbejid
+	}
+	1080.1.1 = {
+		holder = 155175	#Masud Athbejid
+	}
+	1110.1.1 = {
+		holder = 155176
+	}
+	1125.1.1 = {
+		holder = 155177
+	}
+
+#Old history
+	1152.1.1 = {
+		liege = "d_alger"
+		holder = 155087
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32977
+	}
+	1185.7.1 = {
+		liege = "d_alger"
+	}
+	1185.7.1 = {
+		holder = 155087
+	}
+	1190.1.1 = {
+		holder = 32985
+	}
+	1200.1.1 = {
+		liege = "d_tunis"
+	}
+	1200.1.1 = {
+		holder = 32977
+	}
+	1207.1.1 = {
+		liege = "d_alger"
+	}
+	1207.1.1 = {
+		holder = 32985
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		holder = 32985
+	}
+	1229.1.1 = {
+		holder = 33021
+	}
+	1251.1.1 = {
+		holder = 33024
+	}
+	1276.1.1 = {
+		holder = 33026
+	}
+	1279.1.1 = {
+		holder = 33025
+	}
+	1284.1.1 = {
+		holder = 33017
+	}
+	1295.1.1 = {
+		holder = 33027
+	}
+	1309.1.1 = {
+		holder = 33028
+	}
+	1310.1.1 = {
+		holder = 33031
+	}
+	1311.1.1 = {
+		holder = 33042
+	}
+	1317.1.1 = {
+		holder = 33043
+	}
+	1318.1.1 = {
+		holder = 33032
+	}
+	
+}
+
+# c_sidi_uqba FORMERLY IN c_biskra (barony b_sidi_uqba became its own county; history copied from c_biskra)
+c_sidi_uqba = {
+	767.1.1 = {	
+		government = clan_government
+		liege = "d_alger"
+		holder = 210035
+	}
+	864.1.1 = {	
+		liege = "k_africa"
+		holder = 6882
+	}
+	1066.1.1 = {
+		government = tribal_government
+		liege = d_zab
+		holder = 155173	#Hassan b. Serhan Athbejid
+	}
+	1080.1.1 = {
+		holder = 155175	#Masud Athbejid
+	}
+	1110.1.1 = {
+		holder = 155176
+	}
+	1125.1.1 = {
+		holder = 155177
+	}
+
+#Old history
+	1152.1.1 = {
+		liege = "d_alger"
+		holder = 155087
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32977
+	}
+	1185.7.1 = {
+		liege = "d_alger"
+	}
+	1185.7.1 = {
+		holder = 155087
+	}
+	1190.1.1 = {
+		holder = 32985
+	}
+	1200.1.1 = {
+		liege = "d_tunis"
+	}
+	1200.1.1 = {
+		holder = 32977
+	}
+	1207.1.1 = {
+		liege = "d_alger"
+	}
+	1207.1.1 = {
+		holder = 32985
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		holder = 32985
+	}
+	1229.1.1 = {
+		holder = 33021
+	}
+	1251.1.1 = {
+		holder = 33024
+	}
+	1276.1.1 = {
+		holder = 33026
+	}
+	1279.1.1 = {
+		holder = 33025
+	}
+	1284.1.1 = {
+		holder = 33017
+	}
+	1295.1.1 = {
+		holder = 33027
+	}
+	1309.1.1 = {
+		holder = 33028
+	}
+	1310.1.1 = {
+		holder = 33031
+	}
+	1311.1.1 = {
+		holder = 33042
+	}
+	1317.1.1 = {
+		holder = 33043
+	}
+	1318.1.1 = {
+		holder = 33032
+	}
+	
+}
+
+# c_waghlanat FORMERLY IN c_biskra (barony b_waghlanat became its own county; history copied from c_biskra)
+c_waghlanat = {
 	767.1.1 = {	
 		government = clan_government
 		liege = "d_alger"
@@ -1535,6 +4578,106 @@ c_bilizma = {
 	
 }
 
+# c_baghaya FORMERLY IN c_bilizma (barony b_baghaya became its own county; history copied from c_bilizma)
+c_baghaya = {
+	767.1.1 = {	
+		government = clan_government
+		liege = "d_alger"
+		holder = 210035
+	}
+	864.1.1 = {	
+		liege = "k_africa"
+		holder = 6882
+	}
+	1066.1.1 = {
+		government = tribal_government
+		liege = d_zab
+		holder = 155173	#Hassan b. Serhan Athbejid
+	}
+	1080.1.1 = {
+		holder = 155175	#Masud Athbejid
+	}
+	1110.1.1 = {
+		holder = 155176
+	}
+	1125.1.1 = {
+		holder = 155177
+	}
+
+#Old history
+	1152.1.1 = {
+		liege = "d_alger"
+		holder = 155087
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32977
+	}
+	1185.7.1 = {
+		liege = "d_alger"
+	}
+	1185.7.1 = {
+		holder = 155087
+	}
+	1190.1.1 = {
+		holder = 32985
+	}
+	1200.1.1 = {
+		liege = "d_tunis"
+	}
+	1200.1.1 = {
+		holder = 32977
+	}
+	1207.1.1 = {
+		liege = "d_alger"
+	}
+	1207.1.1 = {
+		holder = 32985
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		holder = 32985
+	}
+	1229.1.1 = {
+		holder = 33021
+	}
+	1251.1.1 = {
+		holder = 33024
+	}
+	1276.1.1 = {
+		holder = 33026
+	}
+	1279.1.1 = {
+		holder = 33025
+	}
+	1284.1.1 = {
+		holder = 33017
+	}
+	1295.1.1 = {
+		holder = 33027
+	}
+	1309.1.1 = {
+		holder = 33028
+	}
+	1310.1.1 = {
+		holder = 33031
+	}
+	1311.1.1 = {
+		holder = 33042
+	}
+	1317.1.1 = {
+		holder = 33043
+	}
+	1318.1.1 = {
+		holder = 33032
+	}
+	
+}
+
 d_mzab = {
 	840.1.1 = {	
 		government = tribal_government
@@ -1555,6 +4698,303 @@ d_mzab = {
 }
 
 c_wargla = {
+
+	866.1.1 = {	
+		government = tribal_government
+		liege = "d_mzab"
+		holder = 1228831
+	}
+	895.1.1 = {
+		liege = 0
+		holder = 1228832
+	}
+	
+	1066.1.1 = {
+		holder = 1144672
+	}
+
+#Old history
+	1110.10.10 = {
+		holder = 155176
+	}
+	1125.1.1 = {
+		holder = 155177
+	}
+	1152.1.1 = {
+		liege = "d_alger"
+	}
+	1152.1.1 = {
+		holder = 155087
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32977
+	}
+	1185.7.1 = {
+		liege = "d_alger"
+	}
+	1185.7.1 = {
+		holder = 155087
+	}
+	1190.1.1 = {
+		holder = 32985
+	}
+	1200.1.1 = {
+		liege = "d_tunis"
+	}
+	1200.1.1 = {
+		holder = 32977
+	}
+	1207.1.1 = {
+		liege = "d_alger"
+	}
+	1207.1.1 = {
+		holder = 32985
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		holder = 32985
+	}
+	1229.1.1 = {
+		holder = 33021
+	}
+	1251.1.1 = {
+		holder = 33024
+	}
+	1276.1.1 = {
+		holder = 33026
+	}
+	1279.1.1 = {
+		holder = 33025
+	}
+	1284.1.1 = {
+		holder = 33017
+	}
+	1295.1.1 = {
+		holder = 33027
+	}
+	1309.1.1 = {
+		holder = 33028
+	}
+	1310.1.1 = {
+		holder = 33031
+	}
+	1311.1.1 = {
+		holder = 33042
+	}
+	1317.1.1 = {
+		holder = 33043
+	}
+	1318.1.1 = {
+		holder = 33032
+	}
+
+}
+
+# c_taghyart FORMERLY IN c_wargla (barony b_taghyart became its own county; history copied from c_wargla)
+c_taghyart = {
+
+	866.1.1 = {	
+		government = tribal_government
+		liege = "d_mzab"
+		holder = 1228831
+	}
+	895.1.1 = {
+		liege = 0
+		holder = 1228832
+	}
+	
+	1066.1.1 = {
+		holder = 1144672
+	}
+
+#Old history
+	1110.10.10 = {
+		holder = 155176
+	}
+	1125.1.1 = {
+		holder = 155177
+	}
+	1152.1.1 = {
+		liege = "d_alger"
+	}
+	1152.1.1 = {
+		holder = 155087
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32977
+	}
+	1185.7.1 = {
+		liege = "d_alger"
+	}
+	1185.7.1 = {
+		holder = 155087
+	}
+	1190.1.1 = {
+		holder = 32985
+	}
+	1200.1.1 = {
+		liege = "d_tunis"
+	}
+	1200.1.1 = {
+		holder = 32977
+	}
+	1207.1.1 = {
+		liege = "d_alger"
+	}
+	1207.1.1 = {
+		holder = 32985
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		holder = 32985
+	}
+	1229.1.1 = {
+		holder = 33021
+	}
+	1251.1.1 = {
+		holder = 33024
+	}
+	1276.1.1 = {
+		holder = 33026
+	}
+	1279.1.1 = {
+		holder = 33025
+	}
+	1284.1.1 = {
+		holder = 33017
+	}
+	1295.1.1 = {
+		holder = 33027
+	}
+	1309.1.1 = {
+		holder = 33028
+	}
+	1310.1.1 = {
+		holder = 33031
+	}
+	1311.1.1 = {
+		holder = 33042
+	}
+	1317.1.1 = {
+		holder = 33043
+	}
+	1318.1.1 = {
+		holder = 33032
+	}
+
+}
+
+# c_sadrata FORMERLY IN c_wargla (barony b_sadrata became its own county; history copied from c_wargla)
+c_sadrata = {
+
+	866.1.1 = {	
+		government = tribal_government
+		liege = "d_mzab"
+		holder = 1228831
+	}
+	895.1.1 = {
+		liege = 0
+		holder = 1228832
+	}
+	
+	1066.1.1 = {
+		holder = 1144672
+	}
+
+#Old history
+	1110.10.10 = {
+		holder = 155176
+	}
+	1125.1.1 = {
+		holder = 155177
+	}
+	1152.1.1 = {
+		liege = "d_alger"
+	}
+	1152.1.1 = {
+		holder = 155087
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32977
+	}
+	1185.7.1 = {
+		liege = "d_alger"
+	}
+	1185.7.1 = {
+		holder = 155087
+	}
+	1190.1.1 = {
+		holder = 32985
+	}
+	1200.1.1 = {
+		liege = "d_tunis"
+	}
+	1200.1.1 = {
+		holder = 32977
+	}
+	1207.1.1 = {
+		liege = "d_alger"
+	}
+	1207.1.1 = {
+		holder = 32985
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		holder = 32985
+	}
+	1229.1.1 = {
+		holder = 33021
+	}
+	1251.1.1 = {
+		holder = 33024
+	}
+	1276.1.1 = {
+		holder = 33026
+	}
+	1279.1.1 = {
+		holder = 33025
+	}
+	1284.1.1 = {
+		holder = 33017
+	}
+	1295.1.1 = {
+		holder = 33027
+	}
+	1309.1.1 = {
+		holder = 33028
+	}
+	1310.1.1 = {
+		holder = 33031
+	}
+	1311.1.1 = {
+		holder = 33042
+	}
+	1317.1.1 = {
+		holder = 33043
+	}
+	1318.1.1 = {
+		holder = 33032
+	}
+
+}
+
+# c_karima FORMERLY IN c_wargla (barony b_karima became its own county; history copied from c_wargla)
+c_karima = {
 
 	866.1.1 = {	
 		government = tribal_government
@@ -1853,8 +5293,331 @@ c_ghardaia = {
 	
 }
 
+# c_tedmait FORMERLY IN c_ghardaia (barony b_tedmait became its own county; history copied from c_ghardaia)
+c_tedmait = {
+	767.1.1 = {	
+		liege = "d_alger"
+		holder = 210035
+		government = tribal_government
+	}
+	864.1.1 = {	
+		liege = 0
+		holder = 1228830
+	}
+
+	1066.1.1 = {
+		liege = 0
+		holder = 1144673
+	}
+
+#Old history
+	1111.11.1 = {
+		holder = 155176
+	}
+	1125.1.1 = {
+		holder = 155177
+	}
+	1152.1.1 = {
+		liege = "d_alger"
+	}
+	1152.1.1 = {
+		holder = 155087
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32977
+	}
+	1185.7.1 = {
+		liege = "d_alger"
+	}
+	1185.7.1 = {
+		holder = 155087
+	}
+	1190.1.1 = {
+		holder = 32985
+	}
+	1200.1.1 = {
+		liege = "d_tunis"
+	}
+	1200.1.1 = {
+		holder = 32977
+	}
+	1207.1.1 = {
+		liege = "d_alger"
+	}
+	1207.1.1 = {
+		holder = 32985
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		holder = 32985
+	}
+	1229.1.1 = {
+		holder = 33021
+	}
+	1251.1.1 = {
+		holder = 33024
+	}
+	1276.1.1 = {
+		holder = 33026
+	}
+	1279.1.1 = {
+		holder = 33025
+	}
+	1284.1.1 = {
+		holder = 33017
+	}
+	1295.1.1 = {
+		holder = 33027
+	}
+	1309.1.1 = {
+		holder = 33028
+	}
+	1310.1.1 = {
+		holder = 33031
+	}
+	1311.1.1 = {
+		holder = 33042
+	}
+	1317.1.1 = {
+		holder = 33043
+	}
+	1318.1.1 = {
+		holder = 33032
+	}
+	
+}
+
 
 c_arigh = {
+	767.1.1 = {	
+		liege = "d_alger"
+		holder = 210035
+		government = tribal_government
+	}
+	840.1.1 = {	
+		liege = "d_mzab"
+		holder = butr0014
+	}
+	845.1.1 = {	
+		holder = 1228238
+	}
+	
+	1066.1.1 = {
+		holder = 1144671
+	}
+	
+#Old history	
+	1080.1.1 = {
+		holder = 155174
+	}
+	1088.1.1 = {
+		liege = 0
+	}
+	1095.1.1 = {
+		holder = 155175
+	}
+	1110.1.1 = {
+		holder = 155176
+	}
+	1125.1.1 = {
+		holder = 155177
+	}
+	1152.1.1 = {
+		liege = "d_alger"
+	}
+	1152.1.1 = {
+		holder = 155087
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32977
+	}
+	1185.7.1 = {
+		liege = "d_alger"
+	}
+	1185.7.1 = {
+		holder = 155087
+	}
+	1190.1.1 = {
+		holder = 32985
+	}
+	1200.1.1 = {
+		liege = "d_tunis"
+	}
+	1200.1.1 = {
+		holder = 32977
+	}
+	1207.1.1 = {
+		liege = "d_alger"
+	}
+	1207.1.1 = {
+		holder = 32985
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		holder = 32985
+	}
+	1229.1.1 = {
+		holder = 33021
+	}
+	1251.1.1 = {
+		holder = 33024
+	}
+	1276.1.1 = {
+		holder = 33026
+	}
+	1279.1.1 = {
+		holder = 33025
+	}
+	1284.1.1 = {
+		holder = 33017
+	}
+	1295.1.1 = {
+		holder = 33027
+	}
+	1309.1.1 = {
+		holder = 33028
+	}
+	1310.1.1 = {
+		holder = 33031
+	}
+	1311.1.1 = {
+		holder = 33042
+	}
+	1317.1.1 = {
+		holder = 33043
+	}
+	1318.1.1 = {
+		holder = 33032
+	}
+	
+	
+
+}
+
+# c_ajlu FORMERLY IN c_arigh (barony b_ajlu became its own county; history copied from c_arigh)
+c_ajlu = {
+	767.1.1 = {	
+		liege = "d_alger"
+		holder = 210035
+		government = tribal_government
+	}
+	840.1.1 = {	
+		liege = "d_mzab"
+		holder = butr0014
+	}
+	845.1.1 = {	
+		holder = 1228238
+	}
+	
+	1066.1.1 = {
+		holder = 1144671
+	}
+	
+#Old history	
+	1080.1.1 = {
+		holder = 155174
+	}
+	1088.1.1 = {
+		liege = 0
+	}
+	1095.1.1 = {
+		holder = 155175
+	}
+	1110.1.1 = {
+		holder = 155176
+	}
+	1125.1.1 = {
+		holder = 155177
+	}
+	1152.1.1 = {
+		liege = "d_alger"
+	}
+	1152.1.1 = {
+		holder = 155087
+	}
+	1185.1.1 = {
+		liege = "d_mallorca"
+	}
+	1185.1.1 = {
+		holder = 32977
+	}
+	1185.7.1 = {
+		liege = "d_alger"
+	}
+	1185.7.1 = {
+		holder = 155087
+	}
+	1190.1.1 = {
+		holder = 32985
+	}
+	1200.1.1 = {
+		liege = "d_tunis"
+	}
+	1200.1.1 = {
+		holder = 32977
+	}
+	1207.1.1 = {
+		liege = "d_alger"
+	}
+	1207.1.1 = {
+		holder = 32985
+	}
+	1223.1.1 = {
+		holder = 32977
+	}
+	1227.1.1 = {
+		holder = 32985
+	}
+	1229.1.1 = {
+		holder = 33021
+	}
+	1251.1.1 = {
+		holder = 33024
+	}
+	1276.1.1 = {
+		holder = 33026
+	}
+	1279.1.1 = {
+		holder = 33025
+	}
+	1284.1.1 = {
+		holder = 33017
+	}
+	1295.1.1 = {
+		holder = 33027
+	}
+	1309.1.1 = {
+		holder = 33028
+	}
+	1310.1.1 = {
+		holder = 33031
+	}
+	1311.1.1 = {
+		holder = 33042
+	}
+	1317.1.1 = {
+		holder = 33043
+	}
+	1318.1.1 = {
+		holder = 33032
+	}
+	
+	
+
+}
+
+# c_tuggurt FORMERLY IN c_arigh (barony b_tuggurt became its own county; history copied from c_arigh)
+c_tuggurt = {
 	767.1.1 = {	
 		liege = "d_alger"
 		holder = 210035

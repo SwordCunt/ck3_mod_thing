@@ -46,15 +46,23 @@
 }
 ####b_guilongu
 6699 = { #GUILONGU
-	holding = none
+	# culture/faith/rite copied from the capital of c_wagadugu (barony became its own county)
+	culture = gur
+	rite = west_african_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_kayao
 6997 = { #KAYAO
-	holding = none
+	# culture/faith/rite copied from the capital of c_wagadugu (barony became its own county)
+	culture = gur
+	rite = west_african_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_po
 ####b_gurunsi
 6949 = { #GURUNSI
+	# culture/faith/rite copied from the capital of c_po (barony became its own county)
+	culture = gur
 	rite = west_african_pagan
 
 	# Misc
@@ -65,6 +73,9 @@
 ###c_kuisugu
 ####b_dikutateni
 6936 = { #DIKUTATENI
+	# culture/faith/rite copied from the capital of c_kuisugu (barony became its own county)
+	culture = gur
+	rite = west_african_orisha_pagan
 
 
 }
@@ -113,11 +124,17 @@
 ###c_nikki
 ####b_kandi
 6917 = { #KANDI
+	# culture/faith/rite copied from the capital of c_nikki (barony became its own county)
+	culture = gur
+	rite = west_african_orisha_pagan
 
 
 }
 ####b_segbana
 6918 = { #SEGBANA
+	# culture/faith/rite copied from the capital of c_nikki (barony became its own county)
+	culture = gur
+	rite = west_african_orisha_pagan
 
 
 }
@@ -183,9 +200,12 @@
 ###c_djugu
 ####b_parakou
 6924 = { #PARAKOU
+	# culture/faith/rite copied from the capital of c_djugu (barony became its own county)
+	culture = gur
+	rite = west_african_orisha_pagan
 
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	1178.1.1 = {
 		holding = city_holding
@@ -203,11 +223,17 @@
 ###c_nikki
 ####b_borgu
 6926 = { #BORGU
+	# culture/faith/rite copied from the capital of c_nikki (barony became its own county)
+	culture = gur
+	rite = west_african_orisha_pagan
 
 
 }
 ####b_nikki_west
 6928 = { #NIKKI_WEST
+	# culture/faith/rite copied from the capital of c_nikki (barony became its own county)
+	culture = gur
+	rite = west_african_orisha_pagan
 
 
 }
@@ -216,6 +242,9 @@
 ###c_pendjari
 ####b_alibori
 6929 = { #ALIBORI
+	# culture/faith/rite copied from the capital of c_pendjari (barony became its own county)
+	culture = gur
+	rite = west_african_orisha_pagan
 
 
 }
@@ -258,22 +287,34 @@
 }
 ####b_kouande
 6931 = { #KOUANDE
+	# culture/faith/rite copied from the capital of c_pendjari (barony became its own county)
+	culture = gur
+	rite = west_african_orisha_pagan
 
 
 }
 ####b_yohongou
 6932 = { #YOHONGOU
+	# culture/faith/rite copied from the capital of c_pendjari (barony became its own county)
+	culture = gur
+	rite = west_african_orisha_pagan
 
 
 }
 ###c_mamprusi
 ####b_sansane_mango
 6933 = { #SANSANE_MANGO
+	# culture/faith/rite copied from the capital of c_mamprusi (barony became its own county)
+	culture = gur
+	rite = west_african_pagan
 
 
 }
 ####b_pusuga
 6934 = { #PUSUGA
+	# culture/faith/rite copied from the capital of c_mamprusi (barony became its own county)
+	culture = gur
+	rite = west_african_pagan
 
 
 
@@ -337,6 +378,9 @@
 ###c_kuisugu
 ####b_perma
 6938 = { #PERMA
+	# culture/faith/rite copied from the capital of c_kuisugu (barony became its own county)
+	culture = gur
+	rite = west_african_orisha_pagan
 
 
 }
@@ -395,6 +439,9 @@
 ###c_mamprusi
 ####b_jimbale
 6940 = { #JIMBALE
+	# culture/faith/rite copied from the capital of c_mamprusi (barony became its own county)
+	culture = gur
+	rite = west_african_pagan
 
 
 }
@@ -402,6 +449,9 @@
 ###c_po
 ####b_nakanbe
 6947 = { #NAKANBE
+	# culture/faith/rite copied from the capital of c_po (barony became its own county)
+	culture = gur
+	rite = west_african_pagan
 
 
 }
@@ -464,6 +514,9 @@
 ###c_daboya
 ####b_leo
 6950 = { #LEO
+	# culture/faith/rite copied from the capital of c_daboya (barony became its own county)
+	culture = guan
+	rite = akom_pagan
 
 
 }

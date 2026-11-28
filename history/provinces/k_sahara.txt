@@ -51,7 +51,13 @@
 }
 ####b_kidal
 6567 = { #KIDAL
-	holding = none
+	# culture/faith/rite copied from the capital of c_tadmekka (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	1083.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_tessalit
 ####b_tessalit
@@ -113,11 +119,23 @@
 }
 ####b_adrar_iforas
 6565 = { #ADRAR_IFORAS
-	holding = none
+	# culture/faith/rite copied from the capital of c_tessalit (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	1083.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_tadmekka_route
 6664 = { #TADMEKKA_ROUTE
-	holding = none
+	# culture/faith/rite copied from the capital of c_tessalit (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	1083.1.1 = {
+		rite = hanafi
+	}
 }
 ##d_ghat
 ###c_ghat
@@ -190,15 +208,24 @@
 }
 ####b_ghat_route
 6661 = { #GHAT_ROUTE
-	holding = none
+	# culture/faith/rite copied from the capital of c_ghat (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
 }
 ####b_wadi_irawan
 6601 = { #WADI_IRAWAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_ghat (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
 }
 ####b_erg_ghati
 6602 = { #ERG_GHATI
-	holding = none
+	# culture/faith/rite copied from the capital of c_ghat (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
 }
 ###c_djanet
 ####b_djanet
@@ -247,15 +274,36 @@
 }
 ####b_eferi
 6464 = { #EFERI
-	holding = none
+	# culture/faith/rite copied from the capital of c_djanet (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
+	1050.1.1 = {
+		culture = butr
+		rite = ibadi
+	}
 }
 ####b_ahaggar
 6663 = { #AHAGGAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_djanet (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
+	1050.1.1 = {
+		culture = butr
+		rite = ibadi
+	}
 }
 ####b_east_ahaggar
 6662 = { #EAST_AHAGGAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_djanet (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
+	1050.1.1 = {
+		culture = butr
+		rite = ibadi
+	}
 }
 ##d_air
 ###c_takkeda
@@ -316,11 +364,25 @@
 }
 ####b_marandet
 6560 = { #MARANDET
-	holding = none
+	# culture/faith/rite copied from the capital of c_takkeda (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
+	1050.1.1 = {
+		culture = butr
+		rite = ibadi
+	}
 }
 ####b_air_route
 6658 = { #AIR_ROUTE
-	holding = none
+	# culture/faith/rite copied from the capital of c_takkeda (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
+	1050.1.1 = {
+		culture = butr
+		rite = ibadi
+	}
 }
 ###c_air
 ####b_agadez
@@ -375,11 +437,25 @@
 }
 ####b_air
 6563 = { #AIR
-	holding = none
+	# culture/faith/rite copied from the capital of c_air (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
+	1050.1.1 = {
+		culture = butr
+		rite = ibadi
+	}
 }
 ####b_fachi_route
 6660 = { #FACHI_ROUTE
-	holding = none
+	# culture/faith/rite copied from the capital of c_air (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
+	1050.1.1 = {
+		culture = butr
+		rite = ibadi
+	}
 }
 ##d_kawar
 ###c_bilma
@@ -449,15 +525,36 @@
 }
 ####b_dibela
 6458 = { #DIBELA
-	holding = none
+	# culture/faith/rite copied from the capital of c_bilma (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
+	1070.1.1 = {
+		culture = kanuri
+		rite = hanafi
+	}
 }
 ####b_kawar_road
 6657 = { #KAWAR_ROAD
-	holding = none
+	# culture/faith/rite copied from the capital of c_bilma (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
+	1070.1.1 = {
+		culture = kanuri
+		rite = hanafi
+	}
 }
 ####b_fachi
 6659 = { #FACHI
-	holding = none
+	# culture/faith/rite copied from the capital of c_bilma (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
+	1070.1.1 = {
+		culture = kanuri
+		rite = hanafi
+	}
 }
 ###c_dirku
 ####b_dirku
@@ -505,7 +602,13 @@
 }
 ####b_gissebi
 6455 = { #GISSEBI
-	holding = none
+	# culture/faith/rite copied from the capital of c_dirku (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
+	1070.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_djado
 ####b_djado
@@ -559,15 +662,33 @@
 }
 ####b_tummo
 6453 = { #TUMMO
-	holding = none
+	# culture/faith/rite copied from the capital of c_djado (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
+	1120.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_sakadame
 6454 = { #SAKADAME
-	holding = none
+	# culture/faith/rite copied from the capital of c_djado (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
+	1120.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_djado_route
 6668 = { #DJADO_ROUTE
-	holding = none
+	# culture/faith/rite copied from the capital of c_djado (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
+	1120.1.1 = {
+		rite = hanafi
+	}
 }
 ##d_tibesti
 ###c_ain_galakka
@@ -629,7 +750,10 @@
 }
 ####b_faya
 6495 = { #FAYA
-	holding = none
+	# culture/faith/rite copied from the capital of c_ain_galakka (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_bodele
 ####b_borkou
@@ -673,7 +797,10 @@
 }
 ####b_koro_toro
 6493 = { #KORO_TORO
-	holding = none
+	# culture/faith/rite copied from the capital of c_bodele (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_bahr_el-ghazzal_route
 6665 = { #BAHR_EL-GHAZZAL_ROUTE
@@ -729,7 +856,7 @@
 }
 ####b_tibesti_route
 6666 = { #TIBESTI_ROUTE
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ##d_fezzan
 ###c_murzuk
@@ -781,15 +908,33 @@
 }
 ####b_tassawa
 6450 = { #TASSAWA
-	holding = none
+	# culture/faith/rite copied from the capital of c_murzuk (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	1176.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_traghan
 6669 = { #TRAGHAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_murzuk (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	1176.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_fezzan_route
 6667 = { #FEZZAN_ROUTE
-	holding = none
+	# culture/faith/rite copied from the capital of c_murzuk (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	1176.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_zawila
 ####b_zawila
@@ -856,7 +1001,13 @@
 }
 ####b_zalha
 6446 = { #ZALHA
-	holding = none
+	# culture/faith/rite copied from the capital of c_zawila (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	1176.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_germa
 ####b_germa
@@ -906,9 +1057,21 @@
 }
 ####b_sabha
 6448 = { #SABHA
-	holding = none
+	# culture/faith/rite copied from the capital of c_germa (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	1176.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_tamzawa
 6459 = { #TAMZAWA
-	holding = none
+	# culture/faith/rite copied from the capital of c_germa (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	1176.1.1 = {
+		rite = hanafi
+	}
 }

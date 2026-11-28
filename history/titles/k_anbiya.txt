@@ -167,6 +167,92 @@ c_tindouf = {
 	
 }
 
+# c_tindouf_road FORMERLY IN c_tindouf (barony b_tindouf_road became its own county; history copied from c_tindouf)
+c_tindouf_road = {
+	842.1.1 = {
+		government = tribal_government
+		holder = butr0007
+	}
+	888.1.1 = {
+		holder = butr0012
+	}
+	913.1.1 = {
+		holder = butr0011
+	}
+	953.1.1 = {
+		holder = butr0010
+	}
+	985.1.1 = {
+		holder = butr0009
+	}
+	1008.1.1 = {
+		holder = butr0008
+	}
+	1046.1.1 =  {
+		liege = k_maghreb
+		holder = butr0001
+	}
+	1064.1.1 = {
+		holder = butr0002
+	}
+	1097.1.1 = {
+		holder = butr0003
+	}
+	1119.1.1 = {
+		holder = butr0004
+	}
+	1143.1.1 = {
+		holder = butr0005
+	}
+	1173.1.1 = {
+		holder = butr0013
+	}
+	
+}
+
+# c_iguidi_west FORMERLY IN c_tindouf (barony b_iguidi_west became its own county; history copied from c_tindouf)
+c_iguidi_west = {
+	842.1.1 = {
+		government = tribal_government
+		holder = butr0007
+	}
+	888.1.1 = {
+		holder = butr0012
+	}
+	913.1.1 = {
+		holder = butr0011
+	}
+	953.1.1 = {
+		holder = butr0010
+	}
+	985.1.1 = {
+		holder = butr0009
+	}
+	1008.1.1 = {
+		holder = butr0008
+	}
+	1046.1.1 =  {
+		liege = k_maghreb
+		holder = butr0001
+	}
+	1064.1.1 = {
+		holder = butr0002
+	}
+	1097.1.1 = {
+		holder = butr0003
+	}
+	1119.1.1 = {
+		holder = butr0004
+	}
+	1143.1.1 = {
+		holder = butr0005
+	}
+	1173.1.1 = {
+		holder = butr0013
+	}
+	
+}
+
 
 c_tiris = {
 	835.1.1 = {
@@ -248,6 +334,255 @@ c_tiris = {
 
 
 c_wadan = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	835.1.1 = {
+		liege = d_adrar
+		holder = 273072
+		government = tribal_government
+	}
+	893.1.1 = {
+		holder = 273073
+	}
+	918.1.1 = {
+		holder = 273123
+	}
+	953.1.1 = {
+		holder = 273124
+	}
+	999.1.1 = {
+		holder = 273077
+	}
+	1003.1.1 = {
+		holder = 273079
+	}
+	1019.1.1 = {
+		holder = 273078
+	}
+	1038.1.1 = {
+		holder = 32963 #Ibrahim Almoravid
+	}
+	1041.1.1 = {
+		holder = 32957 #Umar Almoravid
+	}
+	1046.1.1 = {
+		holder = 32958 #Yahya Almoravid
+	}
+	1057.1.1 = {
+		holder = 3853 #Abu-Bakr Almoravid
+	}
+	1169.1.1 = {
+		holder = tagelmust0010
+	}
+	1180.1.1 = {
+		holder = 161023
+	}
+	1240.1.1 = {
+		holder = 161022
+	}
+	1255.1.1 = {
+		holder = 161026
+	}
+	1270.1.1 = {
+		holder = 161027
+	}
+	1274.1.1 = {
+		holder = 161028
+	}
+	1275.1.1 = {
+		holder = 161025
+	}
+	1285.1.1 = {
+		holder = 161029
+	}
+	1300.1.1 = {
+		holder = 161031
+	}
+	1305.1.1 = {
+		holder = 161032
+	}
+	1310.1.1 = {
+		holder = 161034
+	}
+	1312.1.1 = {
+		holder = 161035
+	}
+	1337.1.1 = {
+		holder = 161036
+	}
+
+}
+
+# c_tingi FORMERLY IN c_wadan (barony b_tingi became its own county; history copied from c_wadan)
+c_tingi = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	835.1.1 = {
+		liege = d_adrar
+		holder = 273072
+		government = tribal_government
+	}
+	893.1.1 = {
+		holder = 273073
+	}
+	918.1.1 = {
+		holder = 273123
+	}
+	953.1.1 = {
+		holder = 273124
+	}
+	999.1.1 = {
+		holder = 273077
+	}
+	1003.1.1 = {
+		holder = 273079
+	}
+	1019.1.1 = {
+		holder = 273078
+	}
+	1038.1.1 = {
+		holder = 32963 #Ibrahim Almoravid
+	}
+	1041.1.1 = {
+		holder = 32957 #Umar Almoravid
+	}
+	1046.1.1 = {
+		holder = 32958 #Yahya Almoravid
+	}
+	1057.1.1 = {
+		holder = 3853 #Abu-Bakr Almoravid
+	}
+	1169.1.1 = {
+		holder = tagelmust0010
+	}
+	1180.1.1 = {
+		holder = 161023
+	}
+	1240.1.1 = {
+		holder = 161022
+	}
+	1255.1.1 = {
+		holder = 161026
+	}
+	1270.1.1 = {
+		holder = 161027
+	}
+	1274.1.1 = {
+		holder = 161028
+	}
+	1275.1.1 = {
+		holder = 161025
+	}
+	1285.1.1 = {
+		holder = 161029
+	}
+	1300.1.1 = {
+		holder = 161031
+	}
+	1305.1.1 = {
+		holder = 161032
+	}
+	1310.1.1 = {
+		holder = 161034
+	}
+	1312.1.1 = {
+		holder = 161035
+	}
+	1337.1.1 = {
+		holder = 161036
+	}
+
+}
+
+# c_shinqiti FORMERLY IN c_wadan (barony b_shinqiti became its own county; history copied from c_wadan)
+c_shinqiti = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	835.1.1 = {
+		liege = d_adrar
+		holder = 273072
+		government = tribal_government
+	}
+	893.1.1 = {
+		holder = 273073
+	}
+	918.1.1 = {
+		holder = 273123
+	}
+	953.1.1 = {
+		holder = 273124
+	}
+	999.1.1 = {
+		holder = 273077
+	}
+	1003.1.1 = {
+		holder = 273079
+	}
+	1019.1.1 = {
+		holder = 273078
+	}
+	1038.1.1 = {
+		holder = 32963 #Ibrahim Almoravid
+	}
+	1041.1.1 = {
+		holder = 32957 #Umar Almoravid
+	}
+	1046.1.1 = {
+		holder = 32958 #Yahya Almoravid
+	}
+	1057.1.1 = {
+		holder = 3853 #Abu-Bakr Almoravid
+	}
+	1169.1.1 = {
+		holder = tagelmust0010
+	}
+	1180.1.1 = {
+		holder = 161023
+	}
+	1240.1.1 = {
+		holder = 161022
+	}
+	1255.1.1 = {
+		holder = 161026
+	}
+	1270.1.1 = {
+		holder = 161027
+	}
+	1274.1.1 = {
+		holder = 161028
+	}
+	1275.1.1 = {
+		holder = 161025
+	}
+	1285.1.1 = {
+		holder = 161029
+	}
+	1300.1.1 = {
+		holder = 161031
+	}
+	1305.1.1 = {
+		holder = 161032
+	}
+	1310.1.1 = {
+		holder = 161034
+	}
+	1312.1.1 = {
+		holder = 161035
+	}
+	1337.1.1 = {
+		holder = 161036
+	}
+
+}
+
+# c_agharaf_road FORMERLY IN c_wadan (barony b_agharaf_road became its own county; history copied from c_wadan)
+c_agharaf_road = {
 	867.1.1 = {	change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 8 }
 	1178.1.1 = { change_prosperity_level = 20 }
@@ -411,8 +746,163 @@ c_azukki = {
 
 }
 
+# c_azukki_barony FORMERLY IN c_azukki (barony b_azukki became its own county; history copied from c_azukki)
+c_azukki_barony = {
+	835.1.1 = {
+		liege = d_adrar
+		holder = 273072
+		government = tribal_government
+	}
+	893.1.1 = {
+		holder = 273073
+	}
+	918.1.1 = {
+		holder = 273123
+	}
+	953.1.1 = {
+		holder = 273124
+	}
+	999.1.1 = {
+		holder = 273077
+	}
+	1003.1.1 = {
+		holder = 273079
+	}
+	1019.1.1 = {
+		holder = 273078
+	}
+	1038.1.1 = {
+		holder = 32963 #Ibrahim Almoravid
+	}
+	1041.1.1 = {
+		holder = 273122 #Yahya Guddali
+	}
+	1043.1.1 = {
+		holder = 32957 #Umar Almoravid
+	}
+	1046.1.1 = {
+		holder = 32958 #Yahya Almoravid
+	}
+	1057.1.1 = {
+		holder = 3853 #Abu-Bakr Almoravid
+	}
+	1169.1.1 = {
+		holder = tagelmust0010
+	}
+	1180.1.1 = {
+		holder = 161023
+	}
+	1240.1.1 = {
+		holder = 161022
+	}
+	1255.1.1 = {
+		holder = 161026
+	}
+	1270.1.1 = {
+		holder = 161027
+	}
+	1274.1.1 = {
+		holder = 161028
+	}
+	1275.1.1 = {
+		holder = 161025
+	}
+	1285.1.1 = {
+		holder = 161029
+	}
+	1300.1.1 = {
+		holder = 161031
+	}
+	1305.1.1 = {
+		holder = 161032
+	}
+	1310.1.1 = {
+		holder = 161034
+	}
+	1312.1.1 = {
+		holder = 161035
+	}
+	1337.1.1 = {
+		holder = 161036
+	}
+
+}
+
 
 c_amatlus = {
+	835.1.1 = {
+		liege = d_adrar
+		holder = 273101 #Guddala
+		government = tribal_government
+	}
+	899.1.1 = {
+		holder = 273102
+	}
+	918.1.1 = {
+		holder = 273103
+	}
+	932.1.1 = {
+		holder = 273104
+	}
+	973.1.1 = {
+		holder = 273105
+	}
+	1009.1.1 = {
+		holder = 273121
+	}
+	1029.1.1 = {
+		holder = 273122
+	}
+	1043.1.1 = {
+		holder = 273086
+	}
+	1077.1.1 = {
+		holder = tagelmust0003
+	}
+	1169.1.1 = {
+		holder = tagelmust0010
+	}
+	1180.1.1 = {
+		holder = 161023
+	}
+	1240.1.1 = {
+		holder = 161022
+	}
+	1255.1.1 = {
+		holder = 161026
+	}
+	1270.1.1 = {
+		holder = 161027
+	}
+	1274.1.1 = {
+		holder = 161028
+	}
+	1275.1.1 = {
+		holder = 161025
+	}
+	1285.1.1 = {
+		holder = 161029
+	}
+	1300.1.1 = {
+		holder = 161031
+	}
+	1305.1.1 = {
+		holder = 161032
+	}
+	1310.1.1 = {
+		holder = 161034
+	}
+	1312.1.1 = {
+		holder = 161035
+	}
+	1337.1.1 = {
+		holder = 161036
+	}
+
+}
+
+# c_akjoujt FORMERLY IN c_amatlus (barony b_akjoujt became its own county; history copied from c_amatlus)
+c_akjoujt = {
 	835.1.1 = {
 		liege = d_adrar
 		holder = 273101 #Guddala
@@ -512,8 +1002,190 @@ c_touat = {
 
 }
 
+# c_bouda FORMERLY IN c_touat (barony b_bouda became its own county; history copied from c_touat)
+c_bouda = {
+	866.1.1 = {
+		government = tribal_government
+		holder = tagelmust0012
+	}
+
+	1065.1.1 = {
+		holder = 1144553
+	}
+	1066.1.1 = {
+		liege = "d_taghaza"
+	}
+	1111.11.11 = {
+		holder = tagelmust0002
+	}
+	1142.6.6 = {
+		holder = tagelmust0004
+	}
+	1164.6.6 = {
+		holder = tagelmust0005
+	}
+	1194.6.6 = {
+		holder = tagelmust0006
+	}
+
+}
+
+# c_tabalbala FORMERLY IN c_touat (barony b_tabalbala became its own county; history copied from c_touat)
+c_tabalbala = {
+	866.1.1 = {
+		government = tribal_government
+		holder = tagelmust0012
+	}
+
+	1065.1.1 = {
+		holder = 1144553
+	}
+	1066.1.1 = {
+		liege = "d_taghaza"
+	}
+	1111.11.11 = {
+		holder = tagelmust0002
+	}
+	1142.6.6 = {
+		holder = tagelmust0004
+	}
+	1164.6.6 = {
+		holder = tagelmust0005
+	}
+	1194.6.6 = {
+		holder = tagelmust0006
+	}
+
+}
+
 
 c_tamentit = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	866.1.1 = {
+		government = tribal_government
+		holder = tagelmust0012
+	}
+
+	980.1.1 = {
+		holder = 273117
+	}
+	1012.6.6 = {
+		holder = 273118
+	}
+	1050.1.1 = {
+		holder = 1144670
+	}
+	1068.10.10 = {
+		holder = 1144669
+	}
+	1098.10.10 = {
+		liege = d_taghaza
+		holder = tagelmust0001
+	}
+	1104.6.6 = {
+		holder = tagelmust0002
+	}
+	1142.6.6 = {
+		holder = tagelmust0004
+	}
+	1164.6.6 = {
+		holder = tagelmust0005
+	}
+	1194.6.6 = {
+		holder = tagelmust0006
+	}
+
+}
+
+# c_reggane FORMERLY IN c_tamentit (barony b_reggane became its own county; history copied from c_tamentit)
+c_reggane = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	866.1.1 = {
+		government = tribal_government
+		holder = tagelmust0012
+	}
+
+	980.1.1 = {
+		holder = 273117
+	}
+	1012.6.6 = {
+		holder = 273118
+	}
+	1050.1.1 = {
+		holder = 1144670
+	}
+	1068.10.10 = {
+		holder = 1144669
+	}
+	1098.10.10 = {
+		liege = d_taghaza
+		holder = tagelmust0001
+	}
+	1104.6.6 = {
+		holder = tagelmust0002
+	}
+	1142.6.6 = {
+		holder = tagelmust0004
+	}
+	1164.6.6 = {
+		holder = tagelmust0005
+	}
+	1194.6.6 = {
+		holder = tagelmust0006
+	}
+
+}
+
+# c_hamadat_tinghert FORMERLY IN c_tamentit (barony b_hamadat_tinghert became its own county; history copied from c_tamentit)
+c_hamadat_tinghert = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	866.1.1 = {
+		government = tribal_government
+		holder = tagelmust0012
+	}
+
+	980.1.1 = {
+		holder = 273117
+	}
+	1012.6.6 = {
+		holder = 273118
+	}
+	1050.1.1 = {
+		holder = 1144670
+	}
+	1068.10.10 = {
+		holder = 1144669
+	}
+	1098.10.10 = {
+		liege = d_taghaza
+		holder = tagelmust0001
+	}
+	1104.6.6 = {
+		holder = tagelmust0002
+	}
+	1142.6.6 = {
+		holder = tagelmust0004
+	}
+	1164.6.6 = {
+		holder = tagelmust0005
+	}
+	1194.6.6 = {
+		holder = tagelmust0006
+	}
+
+}
+
+# c_tidikelt FORMERLY IN c_tamentit (barony b_tidikelt became its own county; history copied from c_tamentit)
+c_tidikelt = {
 	867.1.1 = {	change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 8 }
 	1178.1.1 = { change_prosperity_level = 20 }
@@ -624,8 +1296,192 @@ c_taghaza = {
 
 }
 
+# c_taoudeni FORMERLY IN c_taghaza (barony b_taoudeni became its own county; history copied from c_taghaza)
+c_taoudeni = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	864.1.1 = {
+		government = tribal_government
+		holder = 273110
+	}
+	900.6.6 = {
+		holder = 273111
+	}
+	922.6.6 = {
+		holder = 273115
+	}
+	950.6.6 = {
+		holder = 273116
+	}
+	975.6.6 = {
+		holder = 273117
+	}
+	1012.6.6 = {
+		holder = 273118
+	}
+	1051.6.6 = {
+		holder = 273119
+		liege = "k_maghreb"
+	}
+	1066.1.1 = {
+		liege = d_taghaza
+		holder = 273108
+		government = tribal_government
+	}
+	1112.1.1 = {
+		holder = tagelmust0002
+	}
+	1142.6.6 = {
+		holder = tagelmust0004
+	}
+	1164.6.6 = {
+		holder = tagelmust0005
+	}
+	1194.6.6 = {
+		holder = tagelmust0006
+	}
+
+}
+
 
 c_saoura = {
+	864.1.1 = {
+		government = tribal_government
+		holder = 273110
+	}
+	900.6.6 = {
+		holder = 273111
+	}
+	922.6.6 = {
+		holder = 273115
+	}
+	950.6.6 = {
+		holder = 273116
+	}
+	975.6.6 = {
+		holder = 273117
+	}
+	1012.6.6 = {
+		holder = 273118
+	}
+	1051.6.6 = {
+		holder = 273119
+		liege = "k_maghreb"
+	}
+	1066.1.1 = {
+		liege = "d_taghaza"
+	}
+	1087.6.6 = {
+		holder = tagelmust0001
+	}
+	1104.6.6 = {
+		holder = tagelmust0002
+	}
+	1142.6.6 = {
+		holder = tagelmust0004
+	}
+	1164.6.6 = {
+		holder = tagelmust0005
+	}
+	1194.6.6 = {
+		holder = tagelmust0006
+	}
+}
+
+# c_iguidi_east FORMERLY IN c_saoura (barony b_iguidi_east became its own county; history copied from c_saoura)
+c_iguidi_east = {
+	864.1.1 = {
+		government = tribal_government
+		holder = 273110
+	}
+	900.6.6 = {
+		holder = 273111
+	}
+	922.6.6 = {
+		holder = 273115
+	}
+	950.6.6 = {
+		holder = 273116
+	}
+	975.6.6 = {
+		holder = 273117
+	}
+	1012.6.6 = {
+		holder = 273118
+	}
+	1051.6.6 = {
+		holder = 273119
+		liege = "k_maghreb"
+	}
+	1066.1.1 = {
+		liege = "d_taghaza"
+	}
+	1087.6.6 = {
+		holder = tagelmust0001
+	}
+	1104.6.6 = {
+		holder = tagelmust0002
+	}
+	1142.6.6 = {
+		holder = tagelmust0004
+	}
+	1164.6.6 = {
+		holder = tagelmust0005
+	}
+	1194.6.6 = {
+		holder = tagelmust0006
+	}
+}
+
+# c_saoura_barony FORMERLY IN c_saoura (barony b_saoura became its own county; history copied from c_saoura)
+c_saoura_barony = {
+	864.1.1 = {
+		government = tribal_government
+		holder = 273110
+	}
+	900.6.6 = {
+		holder = 273111
+	}
+	922.6.6 = {
+		holder = 273115
+	}
+	950.6.6 = {
+		holder = 273116
+	}
+	975.6.6 = {
+		holder = 273117
+	}
+	1012.6.6 = {
+		holder = 273118
+	}
+	1051.6.6 = {
+		holder = 273119
+		liege = "k_maghreb"
+	}
+	1066.1.1 = {
+		liege = "d_taghaza"
+	}
+	1087.6.6 = {
+		holder = tagelmust0001
+	}
+	1104.6.6 = {
+		holder = tagelmust0002
+	}
+	1142.6.6 = {
+		holder = tagelmust0004
+	}
+	1164.6.6 = {
+		holder = tagelmust0005
+	}
+	1194.6.6 = {
+		holder = tagelmust0006
+	}
+}
+
+# c_taghaza_road FORMERLY IN c_saoura (barony b_taghaza_road became its own county; history copied from c_saoura)
+c_taghaza_road = {
 	864.1.1 = {
 		government = tribal_government
 		holder = 273110

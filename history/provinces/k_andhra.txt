@@ -316,6 +316,8 @@
 ###c_vengipura
 ####b_vijayawada
 1221 = { #VIJAYAWADA
+	# culture/faith/rite copied from the capital of c_vengipura (barony became its own county)
+	culture = telugu
 	rite = digambara
 	# Misc
 
@@ -379,6 +381,8 @@
 ###c_mosala
 ####b_rajamahendravaram
 1222 = { #RAJAMAHENDRAVARAM
+	# culture/faith/rite copied from the capital of c_mosala (barony became its own county)
+	culture = telugu
 	rite = shaivism
 
 	# County Title
@@ -464,6 +468,8 @@
 ###c_palakka
 ####b_nilagiri
 1253 = { #NILAGIRI
+	# culture/faith/rite copied from the capital of c_palakka (barony became its own county)
+	culture = telugu
 	rite = mahayana
 
 	# County Title
@@ -642,6 +648,8 @@
 ###c_nallamala
 ####b_pondugala
 7839 = { #PONDUGALA
+	# culture/faith/rite copied from the capital of c_nallamala (barony became its own county)
+	culture = telugu
 	rite = shaivism
 
 	# County Title
@@ -798,6 +806,9 @@
 }
 ####b_sriparvata
 7841 = { #SRIPARVATA
+	# culture/faith/rite copied from the capital of c_cumbum (barony became its own county)
+	culture = telugu
+	rite = vaishnavism
 
 	# County Title
 	#title = c_udayagiri
@@ -830,6 +841,7 @@
 	}
 
 	1066.1.1 = {
+		rite = vaishnavism
 		districts = {
 			district = {
 				type = city_holding_district
@@ -868,6 +880,8 @@
 ###c_nallamala
 ####b_addanki
 7842 = { #ADDANKI
+	# culture/faith/rite copied from the capital of c_nallamala (barony became its own county)
+	culture = telugu
 	rite = shaivism
 
 	# County Title
@@ -946,6 +960,8 @@
 ###c_cumbum
 ####b_mudivemu
 7843 = { #MUDIVEMU
+	# culture/faith/rite copied from the capital of c_cumbum (barony became its own county)
+	culture = telugu
 	rite = vaishnavism
 
 	# County Title
@@ -1018,6 +1034,9 @@
 }
 ####b_ahobalam
 7844 = { #AHOBALAM
+	# culture/faith/rite copied from the capital of c_cumbum (barony became its own county)
+	culture = telugu
+	rite = vaishnavism
 
 	# County Title
 	#title = c_udayagiri
@@ -1037,10 +1056,15 @@
 
 	# History
 
+	1066.1.1 = {
+		rite = vaishnavism
+	}
 }
 ###c_palakka
 ####b_bhairavunikonda
 7845 = { #BHAIRAVUNIKONDA
+	# culture/faith/rite copied from the capital of c_palakka (barony became its own county)
+	culture = telugu
 	rite = mahayana
 
 	# County Title
@@ -1119,6 +1143,9 @@
 }
 ####b_mutfili
 7846 = { #MUTFILI
+	# culture/faith/rite copied from the capital of c_palakka (barony became its own county)
+	culture = telugu
+	rite = mahayana
 
 	# County Title
 	#title = c_udayagiri
@@ -1138,11 +1165,16 @@
 
 	# History
 
+	1066.1.1 = {
+		rite = vaishnavism
+	}
 }
 ##d_vengi
 ###c_vengipura
 ####b_polavaram
 7911 = { #POLAVARAM
+	# culture/faith/rite copied from the capital of c_vengipura (barony became its own county)
+	culture = telugu
 	rite = shaivism
 
 	# County Title
@@ -1305,6 +1337,8 @@
 ###c_mosala
 ####b_draksharama
 7916 = { #DRAKSHARAMA
+	# culture/faith/rite copied from the capital of c_mosala (barony became its own county)
+	culture = telugu
 	rite = shaivism
 
 	# County Title

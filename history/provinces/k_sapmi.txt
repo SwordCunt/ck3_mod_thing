@@ -49,14 +49,20 @@
 }
 ####b_gaaltoe
 431 = { #GAALTOE
+	# culture/faith/rite copied from the capital of c_sjeltie (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ####b_vualtjere
 432 = { #VUALTJERE
+	# culture/faith/rite copied from the capital of c_sjeltie (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ###c_ubmejeiednuo
@@ -98,17 +104,26 @@
 }
 ####b_lusspie
 429 = { #LUSSPIE
+	# culture/faith/rite copied from the capital of c_ubmejeiednuo (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ####b_ume
 8781 = { #UME
-	holding = none
+	# culture/faith/rite copied from the capital of c_ubmejeiednuo (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_lais
 381 = { #LAIS
-	holding = none
+	# culture/faith/rite copied from the capital of c_ubmejeiednuo (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_pite
 ####b_luokta
@@ -149,14 +164,20 @@
 }
 ####b_arjepluovve
 427 = { #ARJEPLUOVVE
+	# culture/faith/rite copied from the capital of c_pite (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ####b_semisjaur
 377 = { #SEMISJAUR
+	# culture/faith/rite copied from the capital of c_pite (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ###c_jahkamakke
@@ -197,8 +218,11 @@
 }
 ####b_tuorpon
 376 = { #TUORPON
+	# culture/faith/rite copied from the capital of c_jahkamakke (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ##d_vuovdisamieana
@@ -246,13 +270,19 @@
 }
 ####b_arviesjavrrie
 375 = { #ARVIESJAVRRIE
+	# culture/faith/rite copied from the capital of c_biton (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ####b_ubmeje
 382 = { #UBMEJE
-	holding = none
+	# culture/faith/rite copied from the capital of c_biton (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_julevadno
 ####b_julevu
@@ -292,13 +322,19 @@
 }
 ####b_galaseatnu
 423 = { #GALASEATNU
+	# culture/faith/rite copied from the capital of c_julevadno (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ####b_duortnus
 424 = { #DUORTNUS
-	holding = none
+	# culture/faith/rite copied from the capital of c_julevadno (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_kittila
 ####b_kittal
@@ -349,11 +385,17 @@
 }
 ####b_suadigil
 387 = { #SUADIGIL
-	holding = none
+	# culture/faith/rite copied from the capital of c_kittila (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_roavvenjarga
 8785 = { #ROAVVENJARGA
-	holding = none
+	# culture/faith/rite copied from the capital of c_kittila (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_torne
 ####b_vettanen
@@ -410,11 +452,17 @@
 }
 ####b_ylikainuu
 8783 = { #YLIKAINUU
-	holding = none
+	# culture/faith/rite copied from the capital of c_torne (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_kangos
 8784 = { #KANGOS
-	holding = none
+	# culture/faith/rite copied from the capital of c_torne (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_duortnoseatnu
 ###c_siggevara
@@ -455,14 +503,20 @@
 }
 ####b_sirkas
 379 = { #SIRKAS
+	# culture/faith/rite copied from the capital of c_siggevara (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ####b_sjokksjokk
 378 = { #SJOKKSJOKK
+	# culture/faith/rite copied from the capital of c_siggevara (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ###c_suondavara
@@ -503,7 +557,10 @@
 }
 ####b_peldojavri
 392 = { #PELDOJAVRI
-	holding = none
+	# culture/faith/rite copied from the capital of c_suondavara (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_rounala
 ####b_rounala
@@ -563,8 +620,11 @@
 }
 ####b_tingevara
 383 = { #TINGEVARA
+	# culture/faith/rite copied from the capital of c_rounala (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ###c_aviovara
@@ -615,14 +675,20 @@
 }
 ####b_guovdageaidnu
 394 = { #GUOVDAGEAIDNU
+	# culture/faith/rite copied from the capital of c_aviovara (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ####b_iesjavri
 395 = { #IESJAVRI
+	# culture/faith/rite copied from the capital of c_aviovara (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ###c_karasjohka
@@ -663,14 +729,20 @@
 }
 ####b_laggujakka
 398 = { #LAGGUJAKKA
+	# culture/faith/rite copied from the capital of c_karasjohka (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ####b_ohcejohka
 399 = { #OHCEJOHKA
+	# culture/faith/rite copied from the capital of c_karasjohka (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ##d_giemajohka
@@ -712,15 +784,24 @@
 }
 ####b_kemijavri
 388 = { #KEMIJAVRI
-	holding = none
+	# culture/faith/rite copied from the capital of c_peaccam (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_iijoki
 426 = { #IIJOKI
-	holding = none
+	# culture/faith/rite copied from the capital of c_peaccam (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_kuusama
 8786 = { #KUUSAMA
-	holding = none
+	# culture/faith/rite copied from the capital of c_peaccam (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_kitka
 ####b_kitka
@@ -777,11 +858,17 @@
 }
 ####b_koulajavri
 418 = { #KOULAJAVRI
-	holding = none
+	# culture/faith/rite copied from the capital of c_kitka (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_maanselka
 420 = { #MAANSELKA
-	holding = none
+	# culture/faith/rite copied from the capital of c_kitka (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_koutajoki
 ####b_koutajoki
@@ -838,7 +925,10 @@
 }
 ####b_tiiksjarvi
 455 = { #TIIKSJARVI
-	holding = none
+	# culture/faith/rite copied from the capital of c_koutajoki (barony became its own county)
+	culture = karelian
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_akkel
 ####b_akkel
@@ -879,13 +969,19 @@
 }
 ####b_cukksual
 407 = { #CUKKSUAL
+	# culture/faith/rite copied from the capital of c_akkel (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ####b_kaddlhutt
 8787 = { #KADDLHUTT
-	holding = none
+	# culture/faith/rite copied from the capital of c_akkel (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_sombio
 ####b_sombio
@@ -925,20 +1021,29 @@
 }
 ####b_suonnjel
 401 = { #SUONNJEL
+	# culture/faith/rite copied from the capital of c_sombio (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ####b_nuottjaurr
 403 = { #NUOTTJAURR
+	# culture/faith/rite copied from the capital of c_sombio (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ####b_saarvesjaurr
 408 = { #SAARVESJAURR
+	# culture/faith/rite copied from the capital of c_sombio (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ###c_inari
@@ -996,11 +1101,17 @@
 }
 ####b_peaccam
 400 = { #PEACCAM
-	holding = none
+	# culture/faith/rite copied from the capital of c_inari (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_suenekele
 8788 = { #SUENEKELE
-	holding = none
+	# culture/faith/rite copied from the capital of c_inari (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_skolt
 ####b_skolt
@@ -1040,14 +1151,20 @@
 }
 ####b_kiilt
 404 = { #KIILT
+	# culture/faith/rite copied from the capital of c_skolt (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ####b_muetkk
 402 = { #MUETKK
+	# culture/faith/rite copied from the capital of c_skolt (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ##d_guoldat
@@ -1090,19 +1207,28 @@
 }
 ####b_jovvkuj
 415 = { #JOVVKUJ
+	# culture/faith/rite copied from the capital of c_ter (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ####b_penne
 416 = { #PENNE
+	# culture/faith/rite copied from the capital of c_ter (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ####b_peliza
 8790 = { #PELIZA
-	holding = none
+	# culture/faith/rite copied from the capital of c_ter (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_jovvkuj
 ####b_guoddemjavvr
@@ -1152,14 +1278,20 @@
 }
 ####b_lejjavvr
 411 = { #LEJJAVVR
+	# culture/faith/rite copied from the capital of c_jovvkuj (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ####b_arsjogk
 412 = { #ARSJOGK
+	# culture/faith/rite copied from the capital of c_jovvkuj (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ###c_east_kiilt
@@ -1218,14 +1350,20 @@
 }
 ####b_koardegk
 405 = { #KOARDEGK
+	# culture/faith/rite copied from the capital of c_east_kiilt (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ####b_maselk
 406 = { #MASELK
+	# culture/faith/rite copied from the capital of c_east_kiilt (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 }
 ###c_kintus
@@ -1273,9 +1411,15 @@
 }
 ####b_varsiga
 8791 = { #VARSIGA
-	holding = none
+	# culture/faith/rite copied from the capital of c_kintus (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_cascarena
 8792 = { #CASCARENA
-	holding = none
+	# culture/faith/rite copied from the capital of c_kintus (barony became its own county)
+	culture = sami
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }

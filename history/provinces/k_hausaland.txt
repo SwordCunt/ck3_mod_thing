@@ -3,6 +3,8 @@
 ###c_kano
 ####b_hadejia
 6517 = { #HADEJIA
+	# culture/faith/rite copied from the capital of c_kano (barony became its own county)
+	culture = hausa
 	rite = west_african_bori_pagan
 
 	# Misc
@@ -11,6 +13,9 @@
 }
 ####b_kufan_kanawa
 6518 = { #KUFAN_KANAWA
+	# culture/faith/rite copied from the capital of c_kano (barony became its own county)
+	culture = hausa
+	rite = west_african_bori_pagan
 
 	# Misc
 
@@ -64,6 +69,8 @@
 ###c_rano
 ####b_kura
 6520 = { #KURA
+	# culture/faith/rite copied from the capital of c_rano (barony became its own county)
+	culture = hausa
 	rite = west_african_bori_pagan
 
 	# Misc
@@ -239,6 +246,9 @@
 }
 ####b_marandi
 6538 = { #MARANDI
+	# culture/faith/rite copied from the capital of c_katsina (barony became its own county)
+	culture = hausa
+	rite = west_african_bori_pagan
 
 	# Misc
 
@@ -306,6 +316,8 @@
 ###c_sokoto
 ####b_dutsi
 6540 = { #DUTSI
+	# culture/faith/rite copied from the capital of c_sokoto (barony became its own county)
+	culture = hausa
 	rite = west_african_bori_pagan
 
 	# Misc
@@ -357,6 +369,9 @@
 }
 ####b_anka
 6542 = { #ANKA
+	# culture/faith/rite copied from the capital of c_sokoto (barony became its own county)
+	culture = hausa
+	rite = west_african_bori_pagan
 
 	# Misc
 
@@ -366,6 +381,8 @@
 ###c_zaria
 ####b_gusau
 6543 = { #GUSAU
+	# culture/faith/rite copied from the capital of c_zaria (barony became its own county)
+	culture = hausa
 	rite = west_african_bori_pagan
 
 	# Misc
@@ -419,6 +436,8 @@
 ###c_kaduna
 ####b_turunku
 6545 = { #TURUNKU
+	# culture/faith/rite copied from the capital of c_kaduna (barony became its own county)
+	culture = hausa
 	rite = west_african_bori_pagan
 
 	# Misc
@@ -489,6 +508,8 @@
 ###c_sokoto
 ####b_zuru
 6551 = { #ZURU
+	# culture/faith/rite copied from the capital of c_sokoto (barony became its own county)
+	culture = hausa
 	rite = west_african_bori_pagan
 
 	# Misc
@@ -498,6 +519,8 @@
 ###c_yauri
 ####b_kontokoro
 6552 = { #KONTOKORO
+	# culture/faith/rite copied from the capital of c_yauri (barony became its own county)
+	culture = hausa
 	rite = west_african_bori_pagan
 
 	# Misc
@@ -564,6 +587,8 @@
 ###c_kebbi
 ####b_gummi
 6554 = { #GUMMI
+	# culture/faith/rite copied from the capital of c_kebbi (barony became its own county)
+	culture = hausa
 	rite = west_african_bori_pagan
 
 	# Misc
@@ -679,12 +704,17 @@
 }
 ####b_konni
 8996 = { #KONNI
-	holding = none
+	# culture/faith/rite copied from the capital of c_gobir (barony became its own county)
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_kano
 ###c_daura
 ####b_zinder
 6559 = { #ZINDER
+	# culture/faith/rite copied from the capital of c_daura (barony became its own county)
+	culture = hausa
 	rite = west_african_bori_pagan
 
 	# Misc
@@ -695,6 +725,8 @@
 ###c_tahoua
 ####b_ader
 8997 = { #ADER
+	# culture/faith/rite copied from the capital of c_tahoua (barony became its own county)
+	culture = mossi
 
 	# Misc
 
@@ -704,11 +736,15 @@
 	rite = west_african_bidu_pagan
 
 	1250.1.1 = {
+		culture = butr
 		rite = maliki
 	}
 }
 ####b_matankari
 8998 = { #MATANKARI
+	# culture/faith/rite copied from the capital of c_tahoua (barony became its own county)
+	culture = mossi
+	rite = west_african_bidu_pagan
 
 	# Misc
 
@@ -716,4 +752,8 @@
 
 	#1250.1.1 = { culture = touareg }
 
+	1250.1.1 = {
+		culture = butr
+		rite = maliki
+	}
 }

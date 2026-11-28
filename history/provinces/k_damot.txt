@@ -49,7 +49,10 @@
 }
 ####b_bosha
 8388 = { #BOSHA
-	holding = none
+	# culture/faith/rite copied from the capital of c_damot (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
 		holding = city_holding
@@ -77,15 +80,24 @@
 }
 ####b_gurage
 8363 = { #GURAGE
-	holding = none
+	# culture/faith/rite copied from the capital of c_damot (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_bizamo
 8365 = { #BIZAMO
-	holding = none
+	# culture/faith/rite copied from the capital of c_damot (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_jibat
 8369 = { #JIBAT
-	holding = none
+	# culture/faith/rite copied from the capital of c_damot (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_damot-west
 8370 = { #DAMOT-WEST
@@ -246,11 +258,17 @@
 }
 ####b_gibe_innarya
 8389 = { #GIBE_INNARYA
-	holding = none
+	# culture/faith/rite copied from the capital of c_innarya (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_gomma
 8433 = { #GOMMA
-	holding = none
+	# culture/faith/rite copied from the capital of c_innarya (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
 		holding = city_holding
@@ -321,7 +339,10 @@
 }
 ####b_kaffa
 8436 = { #KAFFA
-	holding = none
+	# culture/faith/rite copied from the capital of c_kaffa (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_welamo
 ####b_welamo
@@ -379,11 +400,17 @@
 }
 ####b_gojeb
 8361 = { #GOJEB
-	holding = none
+	# culture/faith/rite copied from the capital of c_welamo (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_janjero
 8373 = { #JANJERO
-	holding = none
+	# culture/faith/rite copied from the capital of c_welamo (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_welamo-west
 8434 = { #WELAMO-WEST
@@ -427,11 +454,17 @@
 }
 ####b_omo
 8390 = { #OMO
-	holding = none
+	# culture/faith/rite copied from the capital of c_gamo (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_lower_omo
 8518 = { #LOWER_OMO
-	holding = none
+	# culture/faith/rite copied from the capital of c_gamo (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_sharka
 ###c_sharka
@@ -498,7 +531,10 @@
 }
 ####b_munesa
 8357 = { #MUNESA
-	holding = none
+	# culture/faith/rite copied from the capital of c_sharka (barony became its own county)
+	culture = ethiopian
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
 		holding = church_holding
@@ -513,6 +549,9 @@
 			}
 		}
 
+	}
+	1140.1.1 = {
+		rite = shafii
 	}
 	1178.1.1 = {
 		districts = {
@@ -530,7 +569,13 @@
 }
 ####b_kambata
 8368 = { #KAMBATA
-	holding = none
+	# culture/faith/rite copied from the capital of c_sharka (barony became its own county)
+	culture = ethiopian
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
+	1140.1.1 = {
+		rite = shafii
+	}
 }
 ###c_burji
 ####b_burji
@@ -570,7 +615,10 @@
 }
 ####b_yabelo
 8450 = { #YABELO
-	holding = none
+	# culture/faith/rite copied from the capital of c_burji (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_dara
 ####b_dara-sharka
@@ -620,7 +668,7 @@
 }
 ####b_borama
 8380 = { #BORAMA
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_jam-jam
 8381 = { #JAM-JAM
@@ -678,5 +726,11 @@
 }
 ####b_ganz
 8374 = { #GANZ
-	holding = none
+	# culture/faith/rite copied from the capital of c_hadya (barony became its own county)
+	culture = ethiopian
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
+	1140.1.1 = {
+		rite = shafii
+	}
 }

@@ -240,6 +240,8 @@
 ###c_chania
 ####b_rethymno
 3743 = { #RETHYMNO
+	# culture/faith/rite copied from the capital of c_chania (barony became its own county)
+	culture = greek
 	rite = byzantine_rite
 	holding = city_holding
 
@@ -312,6 +314,9 @@
 }
 ####b_paleohora
 3744 = { #PALEOHORA
+	# culture/faith/rite copied from the capital of c_chania (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -322,6 +327,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -365,6 +373,8 @@
 ###c_chandax
 ####b_ierapetra
 3745 = { #IERAPETRA
+	# culture/faith/rite copied from the capital of c_chandax (barony became its own county)
+	culture = greek
 	rite = byzantine_rite
 	holding = city_holding
 
@@ -418,6 +428,9 @@
 }
 ####b_agiosnikolaos
 3746 = { #AGIOSNIKOLAOS
+	# culture/faith/rite copied from the capital of c_chandax (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -428,6 +441,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {

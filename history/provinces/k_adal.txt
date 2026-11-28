@@ -43,7 +43,13 @@
 }
 ####b_dawaro
 8414 = { #DAWARO
-	holding = none
+	# culture/faith/rite copied from the capital of c_dawaro (barony became its own county)
+	culture = somali
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
+	1030.1.1 = {
+		rite = shafii
+	}
 }
 ####b_dawaro-west
 8415 = { #DAWARO-WEST
@@ -89,15 +95,24 @@
 }
 ####b_gendebelo
 8396 = { #GENDEBELO
-	holding = none
+	# culture/faith/rite copied from the capital of c_gabal (barony became its own county)
+	culture = somali
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_gabal
 8397 = { #GABAL
-	holding = none
+	# culture/faith/rite copied from the capital of c_gabal (barony became its own county)
+	culture = somali
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_gabal_south
 8409 = { #GABAL_SOUTH
-	holding = none
+	# culture/faith/rite copied from the capital of c_gabal (barony became its own county)
+	culture = somali
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_arusi
 ####b_arusi
@@ -139,7 +154,10 @@
 }
 ####b_boke
 8384 = { #BOKE
-	holding = none
+	# culture/faith/rite copied from the capital of c_arusi (barony became its own county)
+	culture = somali
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_arusi-north
 8412 = { #ARUSI-NORTH
@@ -199,10 +217,16 @@
 }
 ####b_adal
 8393 = { #ADAL
-	holding = none
+	# culture/faith/rite copied from the capital of c_dakkar (barony became its own county)
+	culture = somali
+	rite = shafii
+	holding = castle_holding # formerly empty
 }
 ####b_aw_barre
 8402 = { #AW_BARRE
+	# culture/faith/rite copied from the capital of c_dakkar (barony became its own county)
+	culture = somali
+	rite = shafii
 	holding = church_holding
 
 	867.1.1 = {
@@ -322,10 +346,16 @@
 }
 ####b_west_adal
 8394 = { #WEST_ADAL
-	holding = none
+	# culture/faith/rite copied from the capital of c_harar (barony became its own county)
+	culture = somali
+	rite = shafii
+	holding = castle_holding # formerly empty
 }
 ####b_jebel_ahmar
 8410 = { #JEBEL_AHMAR
+	# culture/faith/rite copied from the capital of c_harar (barony became its own county)
+	culture = somali
+	rite = shafii
 	holding = church_holding
 
 	867.1.1 = {
@@ -482,7 +512,10 @@
 }
 ####b_hargeisa
 8405 = { #HARGEISA
-	holding = none
+	# culture/faith/rite copied from the capital of c_fafan (barony became its own county)
+	culture = somali
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 	#holding = church_holding
 }
 ####b_fafan-south
@@ -536,11 +569,17 @@
 }
 ####b_awash
 8345 = { #AWASH
-	holding = none
+	# culture/faith/rite copied from the capital of c_awssa (barony became its own county)
+	culture = afar
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_abbe
 8391 = { #ABBE
-	holding = none
+	# culture/faith/rite copied from the capital of c_awssa (barony became its own county)
+	culture = afar
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_sitti
 ####b_sitti
@@ -585,7 +624,13 @@
 }
 ####b_middle_awash
 8346 = { #MIDDLE_AWASH
-	holding = none
+	# culture/faith/rite copied from the capital of c_sitti (barony became its own county)
+	culture = somali
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
+	1030.1.1 = {
+		rite = shafii
+	}
 }
 ##d_danakil
 ###c_danakil
@@ -627,11 +672,17 @@
 }
 ####b_ragali
 8333 = { #RAGALI
-	holding = none
+	# culture/faith/rite copied from the capital of c_danakil (barony became its own county)
+	culture = afar
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_afera
 8335 = { #AFERA
-	holding = none
+	# culture/faith/rite copied from the capital of c_danakil (barony became its own county)
+	culture = afar
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_edd
 ####b_edd
@@ -714,11 +765,17 @@
 }
 ####b_south_danakil
 8337 = { #SOUTH_DANAKIL
-	holding = none
+	# culture/faith/rite copied from the capital of c_afar (barony became its own county)
+	culture = afar
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_north_afar
 8338 = { #NORTH_AFAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_afar (barony became its own county)
+	culture = afar
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_zaila
 ###c_zaila
@@ -799,6 +856,9 @@
 }
 ####b_abasa
 8398 = { #ABASA
+	# culture/faith/rite copied from the capital of c_zaila (barony became its own county)
+	culture = somali
+	rite = shafii
 	holding = city_holding
 
 	867.1.1 = {
@@ -836,7 +896,10 @@
 }
 ####b_ghoubet
 8399 = { #GHOUBET
-	holding = none
+	# culture/faith/rite copied from the capital of c_zaila (barony became its own county)
+	culture = somali
+	rite = shafii
+	holding = castle_holding # formerly empty
 }
 ###c_tadjoura
 ####b_tadjoura
@@ -886,11 +949,17 @@
 }
 ####b_assab
 8340 = { #ASSAB
-	holding = none
+	# culture/faith/rite copied from the capital of c_tadjoura (barony became its own county)
+	culture = afar
+	rite = shafii
+	holding = castle_holding # formerly empty
 }
 ####b_awbuk
 8341 = { #AWBUK
-	holding = none
+	# culture/faith/rite copied from the capital of c_tadjoura (barony became its own county)
+	culture = afar
+	rite = shafii
+	holding = castle_holding # formerly empty
 }
 ###c_berbera
 ####b_berbera
@@ -934,11 +1003,17 @@
 }
 ####b_amud
 8401 = { #AMUD
-	holding = none
+	# culture/faith/rite copied from the capital of c_berbera (barony became its own county)
+	culture = somali
+	rite = shafii
+	holding = castle_holding # formerly empty
 }
 ####b_gogesa
 8403 = { #GOGESA
-	holding = none
+	# culture/faith/rite copied from the capital of c_berbera (barony became its own county)
+	culture = somali
+	rite = shafii
+	holding = castle_holding # formerly empty
 }
 ##d_sanaag
 ###c_mait
@@ -986,11 +1061,17 @@
 }
 ####b_laas_qoray
 8426 = { #LAAS_QORAY
-	holding = none
+	# culture/faith/rite copied from the capital of c_mait (barony became its own county)
+	culture = somali
+	rite = shafii
+	holding = castle_holding # formerly empty
 }
 ####b_haylan
 8427 = { #HAYLAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_mait (barony became its own county)
+	culture = somali
+	rite = shafii
+	holding = castle_holding # formerly empty
 }
 ###c_makhir
 ####b_makhir
@@ -1031,11 +1112,17 @@
 }
 ####b_sheikh
 8502 = { #SHEIKH
-	holding = none
+	# culture/faith/rite copied from the capital of c_makhir (barony became its own county)
+	culture = somali
+	rite = shafii
+	holding = castle_holding # formerly empty
 }
 ####b_togdheer
 8503 = { #TOGDHEER
-	holding = none
+	# culture/faith/rite copied from the capital of c_makhir (barony became its own county)
+	culture = somali
+	rite = shafii
+	holding = castle_holding # formerly empty
 }
 ###c_busaso
 ####b_busaso
@@ -1091,7 +1178,10 @@
 }
 ####b_qumbucul
 8428 = { #QUMBUCUL
-	holding = none
+	# culture/faith/rite copied from the capital of c_busaso (barony became its own county)
+	culture = somali
+	rite = shafii
+	holding = castle_holding # formerly empty
 }
 ####b_el-ayo
 8429 = { #EL-AYO

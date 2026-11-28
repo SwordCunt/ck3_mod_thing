@@ -184,8 +184,389 @@ c_qasr_ibrim = {
 	}
 }
 
+# c_korosko FORMERLY IN c_qasr_ibrim (barony b_korosko became its own county; history copied from c_qasr_ibrim)
+c_korosko = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	536.1.1 = {
+		liege = "d_nobatia"
+	holder = 166183
+	}
+	555.1.1 = {
+		holder = 166184
+	}
+	559.1.1 = {
+		holder = 166185
+	}
+	574.1.1 = {
+		holder = 166184
+	}
+	575.1.1 = {
+		holder = 166185
+	}
+	577.1.1 = {
+		holder = 166184
+	}
+	578.1.1 = {
+		holder = 166185
+	}
+	650.1.1 = {
+		liege = "d_makuria"
+	holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	900.1.1 = {
+		holder = 166133
+	}
+	940.1.1 = {
+		holder = 166134
+	}
+	975.1.1 = {
+		holder = 166135
+	}
+	1010.1.1 = {
+		holder = 166136
+	}
+	1032.1.1 = {
+		holder = 166137
+	}
+	1063.1.1 = {
+		holder = 166138
+	}
+	1097.1.1 = {
+		holder = 166139
+	}
+	1115.1.1 = {
+		holder = 166140
+	}
+	1144.1.1 = {
+		holder = 166141
+	}
+	1171.1.1 = {
+		holder = 166142
+	}
+	1199.1.1 = {
+		holder = 166143
+	}
+	1250.1.1 = {
+		holder = 166144
+	}
+	1287.1.1 = {
+		holder = 166145
+	}
+	1312.6.1 = {
+		liege = "d_nobatia"
+	}
+	1327.1.1 = {
+		holder = 166146
+	}
+	1334.1.1 = {
+		holder = 166147
+	}
+	1397.1.1 = {
+		holder = 166148
+	}
+	1410.1.1 = {
+		holder = 166149
+	}
+	1430.1.1 = {
+		holder = 166150
+	}
+	1460.1.1 = {
+		holder = 166151
+	}
+	1484.1.1 = {
+		holder = 166152
+	}
+}
+
+# c_sheikh_dawud FORMERLY IN c_qasr_ibrim (barony b_sheikh_dawud became its own county; history copied from c_qasr_ibrim)
+c_sheikh_dawud = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	536.1.1 = {
+		liege = "d_nobatia"
+	holder = 166183
+	}
+	555.1.1 = {
+		holder = 166184
+	}
+	559.1.1 = {
+		holder = 166185
+	}
+	574.1.1 = {
+		holder = 166184
+	}
+	575.1.1 = {
+		holder = 166185
+	}
+	577.1.1 = {
+		holder = 166184
+	}
+	578.1.1 = {
+		holder = 166185
+	}
+	650.1.1 = {
+		liege = "d_makuria"
+	holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	900.1.1 = {
+		holder = 166133
+	}
+	940.1.1 = {
+		holder = 166134
+	}
+	975.1.1 = {
+		holder = 166135
+	}
+	1010.1.1 = {
+		holder = 166136
+	}
+	1032.1.1 = {
+		holder = 166137
+	}
+	1063.1.1 = {
+		holder = 166138
+	}
+	1097.1.1 = {
+		holder = 166139
+	}
+	1115.1.1 = {
+		holder = 166140
+	}
+	1144.1.1 = {
+		holder = 166141
+	}
+	1171.1.1 = {
+		holder = 166142
+	}
+	1199.1.1 = {
+		holder = 166143
+	}
+	1250.1.1 = {
+		holder = 166144
+	}
+	1287.1.1 = {
+		holder = 166145
+	}
+	1312.6.1 = {
+		liege = "d_nobatia"
+	}
+	1327.1.1 = {
+		holder = 166146
+	}
+	1334.1.1 = {
+		holder = 166147
+	}
+	1397.1.1 = {
+		holder = 166148
+	}
+	1410.1.1 = {
+		holder = 166149
+	}
+	1430.1.1 = {
+		holder = 166150
+	}
+	1460.1.1 = {
+		holder = 166151
+	}
+	1484.1.1 = {
+		holder = 166152
+	}
+}
+
 
 c_faras = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	536.1.1 = {
+		liege = "d_nobatia"
+	holder = 166183
+	}
+	555.1.1 = {
+		holder = 166184
+	}
+	559.1.1 = {
+		holder = 166185
+	}
+	574.1.1 = {
+		holder = 166184
+	}
+	575.1.1 = {
+		holder = 166185
+	}
+	577.1.1 = {
+		holder = 166184
+	}
+	578.1.1 = {
+		holder = 166185
+	}
+	650.1.1 = {
+		liege = "d_makuria"
+	holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	900.1.1 = {
+		holder = 166133
+	}
+	940.1.1 = {
+		holder = 166134
+	}
+	975.1.1 = {
+		holder = 166135
+	}
+	1010.1.1 = {
+		holder = 166136
+	}
+	1032.1.1 = {
+		holder = 166137
+	}
+	1063.1.1 = {
+		holder = 166138
+	}
+	1097.1.1 = {
+		holder = 166139
+	}
+	1115.1.1 = {
+		holder = 166140
+	}
+	1144.1.1 = {
+		holder = 166141
+	}
+	1171.1.1 = {
+		holder = 166142
+	}
+	1199.1.1 = {
+		holder = 166143
+	}
+	1250.1.1 = {
+		holder = 166144
+	}
+	1287.1.1 = {
+		holder = 166145
+	}
+	1312.6.1 = {
+		liege = "d_nobatia"
+	}
+	1327.1.1 = {
+		holder = 166146
+	}
+	1334.1.1 = {
+		holder = 166147
+	}
+	1397.1.1 = {
+		holder = 166148
+	}
+	1410.1.1 = {
+		holder = 166149
+	}
+	1430.1.1 = {
+		holder = 166150
+	}
+	1460.1.1 = {
+		holder = 166151
+	}
+	1484.1.1 = {
+		holder = 166152
+	}
+}
+
+# c_serra FORMERLY IN c_faras (barony b_serra became its own county; history copied from c_faras)
+c_serra = {
 	867.1.1 = {	change_prosperity_level = 7 }
 	1066.1.1 = { change_prosperity_level = 10 }
 	1178.1.1 = { change_prosperity_level = 24 }
@@ -557,8 +938,381 @@ c_qurta = {
 	}
 }
 
+# c_ikhmindi FORMERLY IN c_qurta (barony b_ikhmindi became its own county; history copied from c_qurta)
+c_ikhmindi = {
+	536.1.1 = {
+		liege = "d_nobatia"
+	holder = 166183
+	}
+	555.1.1 = {
+		holder = 166184
+	}
+	559.1.1 = {
+		holder = 166185
+	}
+	574.1.1 = {
+		holder = 166184
+	}
+	575.1.1 = {
+		holder = 166185
+	}
+	577.1.1 = {
+		holder = 166184
+	}
+	578.1.1 = {
+		holder = 166185
+	}
+	650.1.1 = {
+		liege = "d_makuria"
+	holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	900.1.1 = {
+		holder = 166133
+	}
+	940.1.1 = {
+		holder = 166134
+	}
+	975.1.1 = {
+		holder = 166135
+	}
+	1010.1.1 = {
+		holder = 166136
+	}
+	1032.1.1 = {
+		holder = 166137
+	}
+	1063.1.1 = {
+		holder = 166138
+	}
+	1097.1.1 = {
+		holder = 166139
+	}
+	1115.1.1 = {
+		holder = 166140
+	}
+	1144.1.1 = {
+		holder = 166141
+	}
+	1171.1.1 = {
+		holder = 166142
+	}
+	1199.1.1 = {
+		holder = 166143
+	}
+	1250.1.1 = {
+		holder = 166144
+	}
+	1287.1.1 = {
+		holder = 166145
+	}
+	1312.6.1 = {
+		liege = "d_nobatia"
+	}
+	1327.1.1 = {
+		holder = 166146
+	}
+	1334.1.1 = {
+		holder = 166147
+	}
+	1397.1.1 = {
+		holder = 166148
+	}
+	1410.1.1 = {
+		holder = 166149
+	}
+	1430.1.1 = {
+		holder = 166150
+	}
+	1460.1.1 = {
+		holder = 166151
+	}
+	1484.1.1 = {
+		holder = 166152
+	}
+}
+
+# c_sayala FORMERLY IN c_qurta (barony b_sayala became its own county; history copied from c_qurta)
+c_sayala = {
+	536.1.1 = {
+		liege = "d_nobatia"
+	holder = 166183
+	}
+	555.1.1 = {
+		holder = 166184
+	}
+	559.1.1 = {
+		holder = 166185
+	}
+	574.1.1 = {
+		holder = 166184
+	}
+	575.1.1 = {
+		holder = 166185
+	}
+	577.1.1 = {
+		holder = 166184
+	}
+	578.1.1 = {
+		holder = 166185
+	}
+	650.1.1 = {
+		liege = "d_makuria"
+	holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	900.1.1 = {
+		holder = 166133
+	}
+	940.1.1 = {
+		holder = 166134
+	}
+	975.1.1 = {
+		holder = 166135
+	}
+	1010.1.1 = {
+		holder = 166136
+	}
+	1032.1.1 = {
+		holder = 166137
+	}
+	1063.1.1 = {
+		holder = 166138
+	}
+	1097.1.1 = {
+		holder = 166139
+	}
+	1115.1.1 = {
+		holder = 166140
+	}
+	1144.1.1 = {
+		holder = 166141
+	}
+	1171.1.1 = {
+		holder = 166142
+	}
+	1199.1.1 = {
+		holder = 166143
+	}
+	1250.1.1 = {
+		holder = 166144
+	}
+	1287.1.1 = {
+		holder = 166145
+	}
+	1312.6.1 = {
+		liege = "d_nobatia"
+	}
+	1327.1.1 = {
+		holder = 166146
+	}
+	1334.1.1 = {
+		holder = 166147
+	}
+	1397.1.1 = {
+		holder = 166148
+	}
+	1410.1.1 = {
+		holder = 166149
+	}
+	1430.1.1 = {
+		holder = 166150
+	}
+	1460.1.1 = {
+		holder = 166151
+	}
+	1484.1.1 = {
+		holder = 166152
+	}
+}
+
 
 c_kalabsha = {
+	536.1.1 = {
+		liege = "d_nobatia"
+	holder = 166183
+	}
+	555.1.1 = {
+		holder = 166184
+	}
+	559.1.1 = {
+		holder = 166185
+	}
+	574.1.1 = {
+		holder = 166184
+	}
+	575.1.1 = {
+		holder = 166185
+	}
+	577.1.1 = {
+		holder = 166184
+	}
+	578.1.1 = {
+		holder = 166185
+	}
+	650.1.1 = {
+		liege = "d_makuria"
+	holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	
+	866.1.1 = {
+		holder = bedouin0018 #Abu Abdallah al-Umari
+	}
+	883.1.1 = {
+		holder = 31720
+	}
+	900.1.1 = {
+		holder = 166133
+	}
+	940.1.1 = {
+		holder = 166134
+	}
+	975.1.1 = {
+		holder = 166135
+	}
+	1010.1.1 = {
+		holder = 166136
+	}
+	1032.1.1 = {
+		holder = 166137
+	}
+	1063.1.1 = {
+		holder = 166138
+	}
+	1097.1.1 = {
+		holder = 166139
+	}
+	1115.1.1 = {
+		holder = 166140
+	}
+	1144.1.1 = {
+		holder = 166141
+	}
+	1171.1.1 = {
+		holder = 166142
+	}
+	1199.1.1 = {
+		holder = 166143
+	}
+	1250.1.1 = {
+		holder = 166144
+	}
+	1287.1.1 = {
+		holder = 166145
+	}
+	1312.6.1 = {
+		liege = "d_nobatia"
+	}
+	1327.1.1 = {
+		holder = 166146
+	}
+	1334.1.1 = {
+		holder = 166147
+	}
+	1397.1.1 = {
+		holder = 166148
+	}
+	1410.1.1 = {
+		holder = 166149
+	}
+	1430.1.1 = {
+		holder = 166150
+	}
+	1460.1.1 = {
+		holder = 166151
+	}
+	1484.1.1 = {
+		holder = 166152
+	}
+}
+
+# c_sabagura FORMERLY IN c_kalabsha (barony b_sabagura became its own county; history copied from c_kalabsha)
+c_sabagura = {
 	536.1.1 = {
 		liege = "d_nobatia"
 	holder = 166183
@@ -900,6 +1654,116 @@ c_sai = {
 	}
 }
 
+# c_delgo FORMERLY IN c_sai (barony b_delgo became its own county; history copied from c_sai)
+c_delgo = {
+	650.1.1 = {
+		liege = "d_makuria"
+	}
+	
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	930.1.1 = {
+		holder = 31721
+	}
+	943.1.1 = {
+		holder = 31722
+	}
+	1002.1.1 = {
+		holder = 31723
+	}
+	1006.1.1 = {
+		holder = 31724
+	}
+	1027.1.1 = {
+		holder = 31725
+	}
+	1057.1.1 = {
+		holder = 20572
+	}
+	1080.1.1 = {
+		holder = 31726
+	}
+	1089.1.1 = {
+		holder = 31727
+	}
+	1158.1.1 = {
+		holder = 31728
+	}
+	1174.1.1 = {
+		holder = 31729
+	}
+	1199.1.1 = {
+		holder = 31730
+	}
+	1210.1.1 = {
+		holder = 31731
+	}
+	1268.1.1 = {
+		holder = 31732
+	}
+	1274.1.1 = {
+		holder = 31740
+	}
+	1276.1.1 = {
+		holder = 31733
+	}
+	1277.1.1 = {
+		holder = 31734
+	}
+	1279.1.1 = {
+		holder = 31735
+	}
+	1286.1.1 = {
+		holder = 31736
+	}
+	1293.1.1 = {
+		holder = 31737
+	}
+	1305.1.1 = {
+		holder = 31738
+	}
+	1312.1.1 = {
+		holder = 31739
+	}
+	1312.6.1 = {
+		holder = 34987
+	}
+	1320.1.1 = {
+		holder = 34988
+	}
+}
+
 
 c_dongola = {
 	867.1.1 = {	change_prosperity_level = 8 }
@@ -1014,8 +1878,920 @@ c_dongola = {
 	}
 }
 
+# c_tumbus FORMERLY IN c_dongola (barony b_tumbus became its own county; history copied from c_dongola)
+c_tumbus = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 31 }
+	
+	650.1.1 = {
+		liege = "d_makuria"
+	}
+	
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	930.1.1 = {
+		holder = 31721
+	}
+	943.1.1 = {
+		holder = 31722
+	}
+	1002.1.1 = {
+		holder = 31723
+	}
+	1006.1.1 = {
+		holder = 31724
+	}
+	1027.1.1 = {
+		holder = 31725
+	}
+	1057.1.1 = {
+		holder = 20572
+	}
+	1080.1.1 = {
+		holder = 31726
+	}
+	1089.1.1 = {
+		holder = 31727
+	}
+	1158.1.1 = {
+		holder = 31728
+	}
+	1174.1.1 = {
+		holder = 31729
+	}
+	1199.1.1 = {
+		holder = 31730
+	}
+	1210.1.1 = {
+		holder = 31731
+	}
+	1268.1.1 = {
+		holder = 31732
+	}
+	1274.1.1 = {
+		holder = 31740
+	}
+	1276.1.1 = {
+		holder = 31733
+	}
+	1277.1.1 = {
+		holder = 31734
+	}
+	1279.1.1 = {
+		holder = 31735
+	}
+	1286.1.1 = {
+		holder = 31736
+	}
+	1293.1.1 = {
+		holder = 31737
+	}
+	1305.1.1 = {
+		holder = 31738
+	}
+	1312.1.1 = {
+		holder = 31739
+	}
+	1312.6.1 = {
+		holder = 34987
+	}
+	1320.1.1 = {
+		holder = 34988
+	}
+}
+
+# c_kemna FORMERLY IN c_dongola (barony b_kemna became its own county; history copied from c_dongola)
+c_kemna = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 31 }
+	
+	650.1.1 = {
+		liege = "d_makuria"
+	}
+	
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	930.1.1 = {
+		holder = 31721
+	}
+	943.1.1 = {
+		holder = 31722
+	}
+	1002.1.1 = {
+		holder = 31723
+	}
+	1006.1.1 = {
+		holder = 31724
+	}
+	1027.1.1 = {
+		holder = 31725
+	}
+	1057.1.1 = {
+		holder = 20572
+	}
+	1080.1.1 = {
+		holder = 31726
+	}
+	1089.1.1 = {
+		holder = 31727
+	}
+	1158.1.1 = {
+		holder = 31728
+	}
+	1174.1.1 = {
+		holder = 31729
+	}
+	1199.1.1 = {
+		holder = 31730
+	}
+	1210.1.1 = {
+		holder = 31731
+	}
+	1268.1.1 = {
+		holder = 31732
+	}
+	1274.1.1 = {
+		holder = 31740
+	}
+	1276.1.1 = {
+		holder = 31733
+	}
+	1277.1.1 = {
+		holder = 31734
+	}
+	1279.1.1 = {
+		holder = 31735
+	}
+	1286.1.1 = {
+		holder = 31736
+	}
+	1293.1.1 = {
+		holder = 31737
+	}
+	1305.1.1 = {
+		holder = 31738
+	}
+	1312.1.1 = {
+		holder = 31739
+	}
+	1312.6.1 = {
+		holder = 34987
+	}
+	1320.1.1 = {
+		holder = 34988
+	}
+}
+
+# c_dongola_barony FORMERLY IN c_dongola (barony b_dongola became its own county; history copied from c_dongola)
+c_dongola_barony = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 31 }
+	
+	650.1.1 = {
+		liege = "d_makuria"
+	}
+	
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	930.1.1 = {
+		holder = 31721
+	}
+	943.1.1 = {
+		holder = 31722
+	}
+	1002.1.1 = {
+		holder = 31723
+	}
+	1006.1.1 = {
+		holder = 31724
+	}
+	1027.1.1 = {
+		holder = 31725
+	}
+	1057.1.1 = {
+		holder = 20572
+	}
+	1080.1.1 = {
+		holder = 31726
+	}
+	1089.1.1 = {
+		holder = 31727
+	}
+	1158.1.1 = {
+		holder = 31728
+	}
+	1174.1.1 = {
+		holder = 31729
+	}
+	1199.1.1 = {
+		holder = 31730
+	}
+	1210.1.1 = {
+		holder = 31731
+	}
+	1268.1.1 = {
+		holder = 31732
+	}
+	1274.1.1 = {
+		holder = 31740
+	}
+	1276.1.1 = {
+		holder = 31733
+	}
+	1277.1.1 = {
+		holder = 31734
+	}
+	1279.1.1 = {
+		holder = 31735
+	}
+	1286.1.1 = {
+		holder = 31736
+	}
+	1293.1.1 = {
+		holder = 31737
+	}
+	1305.1.1 = {
+		holder = 31738
+	}
+	1312.1.1 = {
+		holder = 31739
+	}
+	1312.6.1 = {
+		holder = 34987
+	}
+	1320.1.1 = {
+		holder = 34988
+	}
+}
+
+# c_debba FORMERLY IN c_dongola (barony b_debba became its own county; history copied from c_dongola)
+c_debba = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 31 }
+	
+	650.1.1 = {
+		liege = "d_makuria"
+	}
+	
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	930.1.1 = {
+		holder = 31721
+	}
+	943.1.1 = {
+		holder = 31722
+	}
+	1002.1.1 = {
+		holder = 31723
+	}
+	1006.1.1 = {
+		holder = 31724
+	}
+	1027.1.1 = {
+		holder = 31725
+	}
+	1057.1.1 = {
+		holder = 20572
+	}
+	1080.1.1 = {
+		holder = 31726
+	}
+	1089.1.1 = {
+		holder = 31727
+	}
+	1158.1.1 = {
+		holder = 31728
+	}
+	1174.1.1 = {
+		holder = 31729
+	}
+	1199.1.1 = {
+		holder = 31730
+	}
+	1210.1.1 = {
+		holder = 31731
+	}
+	1268.1.1 = {
+		holder = 31732
+	}
+	1274.1.1 = {
+		holder = 31740
+	}
+	1276.1.1 = {
+		holder = 31733
+	}
+	1277.1.1 = {
+		holder = 31734
+	}
+	1279.1.1 = {
+		holder = 31735
+	}
+	1286.1.1 = {
+		holder = 31736
+	}
+	1293.1.1 = {
+		holder = 31737
+	}
+	1305.1.1 = {
+		holder = 31738
+	}
+	1312.1.1 = {
+		holder = 31739
+	}
+	1312.6.1 = {
+		holder = 34987
+	}
+	1320.1.1 = {
+		holder = 34988
+	}
+}
+
 
 c_meroe = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	650.1.1 = {
+		liege = "d_makuria"
+	}
+	
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	930.1.1 = {
+		holder = 31721
+	}
+	943.1.1 = {
+		holder = 31722
+	}
+	1002.1.1 = {
+		holder = 31723
+	}
+	1006.1.1 = {
+		holder = 31724
+	}
+	1027.1.1 = {
+		holder = 31725
+	}
+	1057.1.1 = {
+		holder = 20572
+	}
+	1080.1.1 = {
+		holder = 31726
+	}
+	1089.1.1 = {
+		holder = 31727
+	}
+	1158.1.1 = {
+		holder = 31728
+	}
+	1174.1.1 = {
+		holder = 31729
+	}
+	1199.1.1 = {
+		holder = 31730
+	}
+	1210.1.1 = {
+		holder = 31731
+	}
+	1268.1.1 = {
+		holder = 31732
+	}
+	1274.1.1 = {
+		holder = 31740
+	}
+	1276.1.1 = {
+		holder = 31733
+	}
+	1277.1.1 = {
+		holder = 31734
+	}
+	1279.1.1 = {
+		holder = 31735
+	}
+	1286.1.1 = {
+		holder = 31736
+	}
+	1293.1.1 = {
+		holder = 31737
+	}
+	1305.1.1 = {
+		holder = 31738
+	}
+	1312.1.1 = {
+		holder = 31739
+	}
+	1312.6.1 = {
+		holder = 34987
+	}
+	1320.1.1 = {
+		holder = 34988
+	}
+}
+
+# c_tankasi FORMERLY IN c_meroe (barony b_tankasi became its own county; history copied from c_meroe)
+c_tankasi = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	650.1.1 = {
+		liege = "d_makuria"
+	}
+	
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	930.1.1 = {
+		holder = 31721
+	}
+	943.1.1 = {
+		holder = 31722
+	}
+	1002.1.1 = {
+		holder = 31723
+	}
+	1006.1.1 = {
+		holder = 31724
+	}
+	1027.1.1 = {
+		holder = 31725
+	}
+	1057.1.1 = {
+		holder = 20572
+	}
+	1080.1.1 = {
+		holder = 31726
+	}
+	1089.1.1 = {
+		holder = 31727
+	}
+	1158.1.1 = {
+		holder = 31728
+	}
+	1174.1.1 = {
+		holder = 31729
+	}
+	1199.1.1 = {
+		holder = 31730
+	}
+	1210.1.1 = {
+		holder = 31731
+	}
+	1268.1.1 = {
+		holder = 31732
+	}
+	1274.1.1 = {
+		holder = 31740
+	}
+	1276.1.1 = {
+		holder = 31733
+	}
+	1277.1.1 = {
+		holder = 31734
+	}
+	1279.1.1 = {
+		holder = 31735
+	}
+	1286.1.1 = {
+		holder = 31736
+	}
+	1293.1.1 = {
+		holder = 31737
+	}
+	1305.1.1 = {
+		holder = 31738
+	}
+	1312.1.1 = {
+		holder = 31739
+	}
+	1312.6.1 = {
+		holder = 34987
+	}
+	1320.1.1 = {
+		holder = 34988
+	}
+}
+
+# c_kareima FORMERLY IN c_meroe (barony b_kareima became its own county; history copied from c_meroe)
+c_kareima = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	650.1.1 = {
+		liege = "d_makuria"
+	}
+	
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	930.1.1 = {
+		holder = 31721
+	}
+	943.1.1 = {
+		holder = 31722
+	}
+	1002.1.1 = {
+		holder = 31723
+	}
+	1006.1.1 = {
+		holder = 31724
+	}
+	1027.1.1 = {
+		holder = 31725
+	}
+	1057.1.1 = {
+		holder = 20572
+	}
+	1080.1.1 = {
+		holder = 31726
+	}
+	1089.1.1 = {
+		holder = 31727
+	}
+	1158.1.1 = {
+		holder = 31728
+	}
+	1174.1.1 = {
+		holder = 31729
+	}
+	1199.1.1 = {
+		holder = 31730
+	}
+	1210.1.1 = {
+		holder = 31731
+	}
+	1268.1.1 = {
+		holder = 31732
+	}
+	1274.1.1 = {
+		holder = 31740
+	}
+	1276.1.1 = {
+		holder = 31733
+	}
+	1277.1.1 = {
+		holder = 31734
+	}
+	1279.1.1 = {
+		holder = 31735
+	}
+	1286.1.1 = {
+		holder = 31736
+	}
+	1293.1.1 = {
+		holder = 31737
+	}
+	1305.1.1 = {
+		holder = 31738
+	}
+	1312.1.1 = {
+		holder = 31739
+	}
+	1312.6.1 = {
+		holder = 34987
+	}
+	1320.1.1 = {
+		holder = 34988
+	}
+}
+
+# c_nuri FORMERLY IN c_meroe (barony b_nuri became its own county; history copied from c_meroe)
+c_nuri = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	650.1.1 = {
+		liege = "d_makuria"
+	}
+	
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	930.1.1 = {
+		holder = 31721
+	}
+	943.1.1 = {
+		holder = 31722
+	}
+	1002.1.1 = {
+		holder = 31723
+	}
+	1006.1.1 = {
+		holder = 31724
+	}
+	1027.1.1 = {
+		holder = 31725
+	}
+	1057.1.1 = {
+		holder = 20572
+	}
+	1080.1.1 = {
+		holder = 31726
+	}
+	1089.1.1 = {
+		holder = 31727
+	}
+	1158.1.1 = {
+		holder = 31728
+	}
+	1174.1.1 = {
+		holder = 31729
+	}
+	1199.1.1 = {
+		holder = 31730
+	}
+	1210.1.1 = {
+		holder = 31731
+	}
+	1268.1.1 = {
+		holder = 31732
+	}
+	1274.1.1 = {
+		holder = 31740
+	}
+	1276.1.1 = {
+		holder = 31733
+	}
+	1277.1.1 = {
+		holder = 31734
+	}
+	1279.1.1 = {
+		holder = 31735
+	}
+	1286.1.1 = {
+		holder = 31736
+	}
+	1293.1.1 = {
+		holder = 31737
+	}
+	1305.1.1 = {
+		holder = 31738
+	}
+	1312.1.1 = {
+		holder = 31739
+	}
+	1312.6.1 = {
+		holder = 34987
+	}
+	1320.1.1 = {
+		holder = 34988
+	}
+}
+
+# c_diffar FORMERLY IN c_meroe (barony b_diffar became its own county; history copied from c_meroe)
+c_diffar = {
 	867.1.1 = {	change_prosperity_level = 7 }
 	1066.1.1 = { change_prosperity_level = 10 }
 	1178.1.1 = { change_prosperity_level = 24 }
@@ -1357,6 +3133,236 @@ c_abwab = {
 	}
 }
 
+# c_keli FORMERLY IN c_abwab (barony b_keli became its own county; history copied from c_abwab)
+c_keli = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	650.1.1 = {
+		liege = "d_makuria"
+	}
+	
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	930.1.1 = {
+		holder = 31721
+	}
+	943.1.1 = {
+		holder = 31722
+	}
+	1002.1.1 = {
+		holder = 31723
+	}
+	1006.1.1 = {
+		holder = 31724
+	}
+	1027.1.1 = {
+		holder = 31725
+	}
+	1057.1.1 = {
+		holder = 20572
+	}
+	1080.1.1 = {
+		holder = 31726
+	}
+	1089.1.1 = {
+		holder = 31727
+	}
+	1158.1.1 = {
+		holder = 31728
+	}
+	1174.1.1 = {
+		holder = 31729
+	}
+	1175.1.1 = {
+		holder = 31730 # Dauid
+	}
+	1210.1.1 = {
+		holder = 31731
+	}
+	1268.1.1 = {
+		holder = 31732
+	}
+	1274.1.1 = {
+		holder = 31740
+	}
+	1276.1.1 = {
+		holder = 31733
+	}
+	1277.1.1 = {
+		holder = 31734
+	}
+	1279.1.1 = {
+		holder = 31735
+	}
+	1286.1.1 = {
+		holder = 31736
+	}
+	1293.1.1 = {
+		holder = 31737
+	}
+	1305.1.1 = {
+		holder = 31738
+	}
+	1312.1.1 = {
+		holder = 31739
+	}
+	1317.1.1 = {
+		liege = 0
+	}
+	1323.1.1 = {
+		liege = "d_makuria"
+	holder = 34988
+	}
+}
+
+# c_wad_hamid FORMERLY IN c_abwab (barony b_wad_hamid became its own county; history copied from c_abwab)
+c_wad_hamid = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	650.1.1 = {
+		liege = "d_makuria"
+	}
+	
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	930.1.1 = {
+		holder = 31721
+	}
+	943.1.1 = {
+		holder = 31722
+	}
+	1002.1.1 = {
+		holder = 31723
+	}
+	1006.1.1 = {
+		holder = 31724
+	}
+	1027.1.1 = {
+		holder = 31725
+	}
+	1057.1.1 = {
+		holder = 20572
+	}
+	1080.1.1 = {
+		holder = 31726
+	}
+	1089.1.1 = {
+		holder = 31727
+	}
+	1158.1.1 = {
+		holder = 31728
+	}
+	1174.1.1 = {
+		holder = 31729
+	}
+	1175.1.1 = {
+		holder = 31730 # Dauid
+	}
+	1210.1.1 = {
+		holder = 31731
+	}
+	1268.1.1 = {
+		holder = 31732
+	}
+	1274.1.1 = {
+		holder = 31740
+	}
+	1276.1.1 = {
+		holder = 31733
+	}
+	1277.1.1 = {
+		holder = 31734
+	}
+	1279.1.1 = {
+		holder = 31735
+	}
+	1286.1.1 = {
+		holder = 31736
+	}
+	1293.1.1 = {
+		holder = 31737
+	}
+	1305.1.1 = {
+		holder = 31738
+	}
+	1312.1.1 = {
+		holder = 31739
+	}
+	1317.1.1 = {
+		liege = 0
+	}
+	1323.1.1 = {
+		liege = "d_makuria"
+	holder = 34988
+	}
+}
+
 
 c_atbara = {
 	650.1.1 = {
@@ -1468,8 +3474,458 @@ c_atbara = {
 	}
 }
 
+# c_berber FORMERLY IN c_atbara (barony b_berber became its own county; history copied from c_atbara)
+c_berber = {
+	650.1.1 = {
+		liege = "d_makuria"
+	}
+	
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	930.1.1 = {
+		holder = 31721
+	}
+	943.1.1 = {
+		holder = 31722
+	}
+	1002.1.1 = {
+		holder = 31723
+	}
+	1006.1.1 = {
+		holder = 31724
+	}
+	1027.1.1 = {
+		holder = 31725
+	}
+	1057.1.1 = {
+		holder = 20572
+	}
+	1080.1.1 = {
+		holder = 31726
+	}
+	1089.1.1 = {
+		holder = 31727
+	}
+	1158.1.1 = {
+		holder = 31728
+	}
+	1174.1.1 = {
+		holder = 31729
+	}
+	1175.1.1 = {
+		holder = 31730 # Dauid
+	}
+	1210.1.1 = {
+		holder = 31731
+	}
+	1268.1.1 = {
+		holder = 31732
+	}
+	1274.1.1 = {
+		holder = 31740
+	}
+	1276.1.1 = {
+		holder = 31733
+	}
+	1277.1.1 = {
+		holder = 31734
+	}
+	1279.1.1 = {
+		holder = 31735
+	}
+	1286.1.1 = {
+		holder = 31736
+	}
+	1293.1.1 = {
+		holder = 31737
+	}
+	1305.1.1 = {
+		holder = 31738
+	}
+	1312.1.1 = {
+		holder = 31739
+	}
+	1317.1.1 = {
+		liege = 0
+	}
+	1323.1.1 = {
+		liege = "d_makuria"
+	holder = 34988
+	}
+}
+
+# c_shunqayr FORMERLY IN c_atbara (barony b_shunqayr became its own county; history copied from c_atbara)
+c_shunqayr = {
+	650.1.1 = {
+		liege = "d_makuria"
+	}
+	
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	930.1.1 = {
+		holder = 31721
+	}
+	943.1.1 = {
+		holder = 31722
+	}
+	1002.1.1 = {
+		holder = 31723
+	}
+	1006.1.1 = {
+		holder = 31724
+	}
+	1027.1.1 = {
+		holder = 31725
+	}
+	1057.1.1 = {
+		holder = 20572
+	}
+	1080.1.1 = {
+		holder = 31726
+	}
+	1089.1.1 = {
+		holder = 31727
+	}
+	1158.1.1 = {
+		holder = 31728
+	}
+	1174.1.1 = {
+		holder = 31729
+	}
+	1175.1.1 = {
+		holder = 31730 # Dauid
+	}
+	1210.1.1 = {
+		holder = 31731
+	}
+	1268.1.1 = {
+		holder = 31732
+	}
+	1274.1.1 = {
+		holder = 31740
+	}
+	1276.1.1 = {
+		holder = 31733
+	}
+	1277.1.1 = {
+		holder = 31734
+	}
+	1279.1.1 = {
+		holder = 31735
+	}
+	1286.1.1 = {
+		holder = 31736
+	}
+	1293.1.1 = {
+		holder = 31737
+	}
+	1305.1.1 = {
+		holder = 31738
+	}
+	1312.1.1 = {
+		holder = 31739
+	}
+	1317.1.1 = {
+		liege = 0
+	}
+	1323.1.1 = {
+		liege = "d_makuria"
+	holder = 34988
+	}
+}
+
 
 c_shamir = {
+	650.1.1 = {
+		liege = "d_makuria"
+	}
+	
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	930.1.1 = {
+		holder = 31721
+	}
+	943.1.1 = {
+		holder = 31722
+	}
+	1002.1.1 = {
+		holder = 31723
+	}
+	1006.1.1 = {
+		holder = 31724
+	}
+	1027.1.1 = {
+		holder = 31725
+	}
+	1057.1.1 = {
+		holder = 20572
+	}
+	1080.1.1 = {
+		holder = 31726
+	}
+	1089.1.1 = {
+		holder = 31727
+	}
+	1158.1.1 = {
+		holder = 31728
+	}
+	1174.1.1 = {
+		holder = 31729
+	}
+	1175.1.1 = {
+		holder = 31730 # Dauid
+		liege = d_makuria
+	}
+	1199.1.1 = {
+		holder = 31730
+	}
+	1210.1.1 = {
+		holder = 31731
+	}
+	1268.1.1 = {
+		holder = 31732
+	}
+	1274.1.1 = {
+		holder = 31740
+	}
+	1276.1.1 = {
+		holder = 31733
+	}
+	1277.1.1 = {
+		holder = 31734
+	}
+	1279.1.1 = {
+		holder = 31735
+	}
+	1286.1.1 = {
+		holder = 31736
+	}
+	1293.1.1 = {
+		holder = 31737
+	}
+	1305.1.1 = {
+		holder = 31738
+	}
+	1312.1.1 = {
+		holder = 31739
+	}
+	1312.6.1 = {
+		holder = 34987
+	}
+	1320.1.1 = {
+		holder = 34988
+	}
+}
+
+# c_redab FORMERLY IN c_shamir (barony b_redab became its own county; history copied from c_shamir)
+c_redab = {
+	650.1.1 = {
+		liege = "d_makuria"
+	}
+	
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	930.1.1 = {
+		holder = 31721
+	}
+	943.1.1 = {
+		holder = 31722
+	}
+	1002.1.1 = {
+		holder = 31723
+	}
+	1006.1.1 = {
+		holder = 31724
+	}
+	1027.1.1 = {
+		holder = 31725
+	}
+	1057.1.1 = {
+		holder = 20572
+	}
+	1080.1.1 = {
+		holder = 31726
+	}
+	1089.1.1 = {
+		holder = 31727
+	}
+	1158.1.1 = {
+		holder = 31728
+	}
+	1174.1.1 = {
+		holder = 31729
+	}
+	1175.1.1 = {
+		holder = 31730 # Dauid
+		liege = d_makuria
+	}
+	1199.1.1 = {
+		holder = 31730
+	}
+	1210.1.1 = {
+		holder = 31731
+	}
+	1268.1.1 = {
+		holder = 31732
+	}
+	1274.1.1 = {
+		holder = 31740
+	}
+	1276.1.1 = {
+		holder = 31733
+	}
+	1277.1.1 = {
+		holder = 31734
+	}
+	1279.1.1 = {
+		holder = 31735
+	}
+	1286.1.1 = {
+		holder = 31736
+	}
+	1293.1.1 = {
+		holder = 31737
+	}
+	1305.1.1 = {
+		holder = 31738
+	}
+	1312.1.1 = {
+		holder = 31739
+	}
+	1312.6.1 = {
+		holder = 34987
+	}
+	1320.1.1 = {
+		holder = 34988
+	}
+}
+
+# c_kuweib FORMERLY IN c_shamir (barony b_kuweib became its own county; history copied from c_shamir)
+c_kuweib = {
 	650.1.1 = {
 		liege = "d_makuria"
 	}
@@ -1695,8 +4151,235 @@ c_abu_hammad = {
 	}
 }
 
+# c_korosko_road FORMERLY IN c_abu_hammad (barony b_korosko_road became its own county; history copied from c_abu_hammad)
+c_korosko_road = {
+	650.1.1 = {
+		liege = "d_makuria"
+	}
+	
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	930.1.1 = {
+		holder = 31721
+	}
+	943.1.1 = {
+		holder = 31722
+	}
+	1002.1.1 = {
+		holder = 31723
+	}
+	1006.1.1 = {
+		holder = 31724
+	}
+	1027.1.1 = {
+		holder = 31725
+	}
+	1057.1.1 = {
+		holder = 20572
+	}
+	1080.1.1 = {
+		holder = 31726
+	}
+	1089.1.1 = {
+		holder = 31727
+	}
+	1158.1.1 = {
+		holder = 31728
+	}
+	1174.1.1 = {
+		holder = 31729
+	}
+	1175.1.1 = {
+		holder = 31730 # Dauid
+	}
+	1199.1.1 = {
+		holder = 31730
+	}
+	1210.1.1 = {
+		holder = 31731
+	}
+	1268.1.1 = {
+		holder = 31732
+	}
+	1274.1.1 = {
+		holder = 31740
+	}
+	1276.1.1 = {
+		holder = 31733
+	}
+	1277.1.1 = {
+		holder = 31734
+	}
+	1279.1.1 = {
+		holder = 31735
+	}
+	1286.1.1 = {
+		holder = 31736
+	}
+	1293.1.1 = {
+		holder = 31737
+	}
+	1305.1.1 = {
+		holder = 31738
+	}
+	1312.1.1 = {
+		holder = 31739
+	}
+	1312.6.1 = {
+		holder = 34987
+	}
+	1320.1.1 = {
+		holder = 34988
+	}
+}
+
 
 c_kurgus = {
+	650.1.1 = {
+		liege = "d_makuria"
+	}
+	
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	930.1.1 = {
+		holder = 31721
+	}
+	943.1.1 = {
+		holder = 31722
+	}
+	1002.1.1 = {
+		holder = 31723
+	}
+	1006.1.1 = {
+		holder = 31724
+	}
+	1027.1.1 = {
+		holder = 31725
+	}
+	1057.1.1 = {
+		holder = 20572
+	}
+	1080.1.1 = {
+		holder = 31726
+	}
+	1089.1.1 = {
+		holder = 31727
+	}
+	1158.1.1 = {
+		holder = 31728
+	}
+	1174.1.1 = {
+		holder = 31729
+	}
+	1175.1.1 = {
+		holder = 31730 # Dauid
+	}
+	1199.1.1 = {
+		holder = 31730
+	}
+	1210.1.1 = {
+		holder = 31731
+	}
+	1268.1.1 = {
+		holder = 31732
+	}
+	1274.1.1 = {
+		holder = 31740
+	}
+	1276.1.1 = {
+		holder = 31733
+	}
+	1277.1.1 = {
+		holder = 31734
+	}
+	1279.1.1 = {
+		holder = 31735
+	}
+	1286.1.1 = {
+		holder = 31736
+	}
+	1293.1.1 = {
+		holder = 31737
+	}
+	1305.1.1 = {
+		holder = 31738
+	}
+	1312.1.1 = {
+		holder = 31739
+	}
+	1317.1.1 = {
+		liege = 0
+	}
+	1323.1.1 = {
+		liege = "d_makuria"
+	holder = 34988
+	}
+}
+
+# c_tarfaya FORMERLY IN c_kurgus (barony b_tarfaya became its own county; history copied from c_kurgus)
+c_tarfaya = {
 	650.1.1 = {
 		liege = "d_makuria"
 	}
@@ -1906,6 +4589,374 @@ c_alodia = {
 	}
 }
 
+# c_geili FORMERLY IN c_alodia (barony b_geili became its own county; history copied from c_alodia)
+c_geili = {
+	580.1.1 = {
+		liege = "d_sennar"
+	holder = 166153
+	}
+	634.1.1 = {
+		holder = 166154
+	}
+	687.1.1 = {
+		holder = 166155
+	}
+	720.1.1 = {
+		holder = 166156
+	}
+	772.1.1 = {
+		holder = 166157
+	}
+	803.1.1 = {
+		holder = 166158
+	}
+	831.1.1 = {
+		holder = 166159
+	}
+	887.1.1 = {
+		holder = 166160
+	}
+	920.1.1 = {
+		holder = 166161
+	}
+	943.1.1 = {
+		holder = 166162
+	}
+	958.1.1 = {
+		holder = 166163
+	}
+	969.1.1 = {
+		holder = 166165
+	}
+	1015.1.1 = {
+		holder = 166166
+	}
+	1052.1.1 = {
+		holder = 166167
+	}
+	1094.1.1 = {
+		holder = 166168
+	}
+	1125.1.1 = {
+		holder = 166169
+	}
+	1157.1.1 = {
+		holder = 166170
+	}
+	1174.1.1 = {
+		holder = 166171
+	}
+	1199.1.1 = {
+		holder = 166172
+	}
+	1233.1.1 = {
+		holder = 166173
+	}
+	1255.1.1 = {
+		holder = 166174
+	}
+	1270.1.1 = {
+		holder = 166175
+	}
+	1304.1.1 = {
+		holder = 166176
+	}
+	1338.1.1 = {
+		holder = 166177
+	}
+	1355.1.1 = {
+		holder = 166178
+	}
+	1388.1.1 = {
+		holder = 166179
+	}
+	1414.1.1 = {
+		holder = 166180
+	}
+	1445.1.1 = {
+		holder = 166181
+	}
+	1467.1.1 = {
+		holder = 166182
+	}
+}
+
+# c_kadero FORMERLY IN c_alodia (barony b_kadero became its own county; history copied from c_alodia)
+c_kadero = {
+	580.1.1 = {
+		liege = "d_sennar"
+	holder = 166153
+	}
+	634.1.1 = {
+		holder = 166154
+	}
+	687.1.1 = {
+		holder = 166155
+	}
+	720.1.1 = {
+		holder = 166156
+	}
+	772.1.1 = {
+		holder = 166157
+	}
+	803.1.1 = {
+		holder = 166158
+	}
+	831.1.1 = {
+		holder = 166159
+	}
+	887.1.1 = {
+		holder = 166160
+	}
+	920.1.1 = {
+		holder = 166161
+	}
+	943.1.1 = {
+		holder = 166162
+	}
+	958.1.1 = {
+		holder = 166163
+	}
+	969.1.1 = {
+		holder = 166165
+	}
+	1015.1.1 = {
+		holder = 166166
+	}
+	1052.1.1 = {
+		holder = 166167
+	}
+	1094.1.1 = {
+		holder = 166168
+	}
+	1125.1.1 = {
+		holder = 166169
+	}
+	1157.1.1 = {
+		holder = 166170
+	}
+	1174.1.1 = {
+		holder = 166171
+	}
+	1199.1.1 = {
+		holder = 166172
+	}
+	1233.1.1 = {
+		holder = 166173
+	}
+	1255.1.1 = {
+		holder = 166174
+	}
+	1270.1.1 = {
+		holder = 166175
+	}
+	1304.1.1 = {
+		holder = 166176
+	}
+	1338.1.1 = {
+		holder = 166177
+	}
+	1355.1.1 = {
+		holder = 166178
+	}
+	1388.1.1 = {
+		holder = 166179
+	}
+	1414.1.1 = {
+		holder = 166180
+	}
+	1445.1.1 = {
+		holder = 166181
+	}
+	1467.1.1 = {
+		holder = 166182
+	}
+}
+
+# c_alti FORMERLY IN c_alodia (barony b_alti became its own county; history copied from c_alodia)
+c_alti = {
+	580.1.1 = {
+		liege = "d_sennar"
+	holder = 166153
+	}
+	634.1.1 = {
+		holder = 166154
+	}
+	687.1.1 = {
+		holder = 166155
+	}
+	720.1.1 = {
+		holder = 166156
+	}
+	772.1.1 = {
+		holder = 166157
+	}
+	803.1.1 = {
+		holder = 166158
+	}
+	831.1.1 = {
+		holder = 166159
+	}
+	887.1.1 = {
+		holder = 166160
+	}
+	920.1.1 = {
+		holder = 166161
+	}
+	943.1.1 = {
+		holder = 166162
+	}
+	958.1.1 = {
+		holder = 166163
+	}
+	969.1.1 = {
+		holder = 166165
+	}
+	1015.1.1 = {
+		holder = 166166
+	}
+	1052.1.1 = {
+		holder = 166167
+	}
+	1094.1.1 = {
+		holder = 166168
+	}
+	1125.1.1 = {
+		holder = 166169
+	}
+	1157.1.1 = {
+		holder = 166170
+	}
+	1174.1.1 = {
+		holder = 166171
+	}
+	1199.1.1 = {
+		holder = 166172
+	}
+	1233.1.1 = {
+		holder = 166173
+	}
+	1255.1.1 = {
+		holder = 166174
+	}
+	1270.1.1 = {
+		holder = 166175
+	}
+	1304.1.1 = {
+		holder = 166176
+	}
+	1338.1.1 = {
+		holder = 166177
+	}
+	1355.1.1 = {
+		holder = 166178
+	}
+	1388.1.1 = {
+		holder = 166179
+	}
+	1414.1.1 = {
+		holder = 166180
+	}
+	1445.1.1 = {
+		holder = 166181
+	}
+	1467.1.1 = {
+		holder = 166182
+	}
+}
+
+# c_kamlin FORMERLY IN c_alodia (barony b_kamlin became its own county; history copied from c_alodia)
+c_kamlin = {
+	580.1.1 = {
+		liege = "d_sennar"
+	holder = 166153
+	}
+	634.1.1 = {
+		holder = 166154
+	}
+	687.1.1 = {
+		holder = 166155
+	}
+	720.1.1 = {
+		holder = 166156
+	}
+	772.1.1 = {
+		holder = 166157
+	}
+	803.1.1 = {
+		holder = 166158
+	}
+	831.1.1 = {
+		holder = 166159
+	}
+	887.1.1 = {
+		holder = 166160
+	}
+	920.1.1 = {
+		holder = 166161
+	}
+	943.1.1 = {
+		holder = 166162
+	}
+	958.1.1 = {
+		holder = 166163
+	}
+	969.1.1 = {
+		holder = 166165
+	}
+	1015.1.1 = {
+		holder = 166166
+	}
+	1052.1.1 = {
+		holder = 166167
+	}
+	1094.1.1 = {
+		holder = 166168
+	}
+	1125.1.1 = {
+		holder = 166169
+	}
+	1157.1.1 = {
+		holder = 166170
+	}
+	1174.1.1 = {
+		holder = 166171
+	}
+	1199.1.1 = {
+		holder = 166172
+	}
+	1233.1.1 = {
+		holder = 166173
+	}
+	1255.1.1 = {
+		holder = 166174
+	}
+	1270.1.1 = {
+		holder = 166175
+	}
+	1304.1.1 = {
+		holder = 166176
+	}
+	1338.1.1 = {
+		holder = 166177
+	}
+	1355.1.1 = {
+		holder = 166178
+	}
+	1388.1.1 = {
+		holder = 166179
+	}
+	1414.1.1 = {
+		holder = 166180
+	}
+	1445.1.1 = {
+		holder = 166181
+	}
+	1467.1.1 = {
+		holder = 166182
+	}
+}
+
 
 c_naga = {
 	764.1.1 = {
@@ -1945,8 +4996,401 @@ c_naga = {
 	}
 }
 
+# c_basa FORMERLY IN c_naga (barony b_basa became its own county; history copied from c_naga)
+c_basa = {
+	764.1.1 = {
+		liege = 0
+	holder = 145963
+		government = tribal_government
+	}
+	853.1.1 = {
+		holder = 145767
+	}
+	1055.1.1 = {
+		holder = 145677
+	}
+	1096.1.1 = {
+		holder = 145678
+	}
+	1125.1.1 = {
+		holder = 145679
+	}
+	1176.1.1 = {
+		holder = 145680
+	}
+	1188.1.1 = {
+		holder = 145681
+	}
+	1221.1.1 = {
+		holder = 145682
+	}
+	1253.1.1 = {
+		holder = 145683
+	}
+	1286.1.1 = {
+		holder = 145684
+	}
+	1312.1.1 = {
+		holder = 145685
+	}
+}
+
+# c_umm_usuda FORMERLY IN c_naga (barony b_umm_usuda became its own county; history copied from c_naga)
+c_umm_usuda = {
+	764.1.1 = {
+		liege = 0
+	holder = 145963
+		government = tribal_government
+	}
+	853.1.1 = {
+		holder = 145767
+	}
+	1055.1.1 = {
+		holder = 145677
+	}
+	1096.1.1 = {
+		holder = 145678
+	}
+	1125.1.1 = {
+		holder = 145679
+	}
+	1176.1.1 = {
+		holder = 145680
+	}
+	1188.1.1 = {
+		holder = 145681
+	}
+	1221.1.1 = {
+		holder = 145682
+	}
+	1253.1.1 = {
+		holder = 145683
+	}
+	1286.1.1 = {
+		holder = 145684
+	}
+	1312.1.1 = {
+		holder = 145685
+	}
+}
+
+# c_jebel_geili FORMERLY IN c_naga (barony b_jebel_geili became its own county; history copied from c_naga)
+c_jebel_geili = {
+	764.1.1 = {
+		liege = 0
+	holder = 145963
+		government = tribal_government
+	}
+	853.1.1 = {
+		holder = 145767
+	}
+	1055.1.1 = {
+		holder = 145677
+	}
+	1096.1.1 = {
+		holder = 145678
+	}
+	1125.1.1 = {
+		holder = 145679
+	}
+	1176.1.1 = {
+		holder = 145680
+	}
+	1188.1.1 = {
+		holder = 145681
+	}
+	1221.1.1 = {
+		holder = 145682
+	}
+	1253.1.1 = {
+		holder = 145683
+	}
+	1286.1.1 = {
+		holder = 145684
+	}
+	1312.1.1 = {
+		holder = 145685
+	}
+}
+
 
 c_gezira = {
+	580.1.1 = {
+		liege = "d_sennar"
+	holder = 166153
+	}
+	634.1.1 = {
+		holder = 166154
+	}
+	687.1.1 = {
+		holder = 166155
+	}
+	720.1.1 = {
+		holder = 166156
+	}
+	772.1.1 = {
+		holder = 166157
+	}
+	803.1.1 = {
+		holder = 166158
+	}
+	831.1.1 = {
+		holder = 166159
+	}
+	887.1.1 = {
+		holder = 166160
+	}
+	920.1.1 = {
+		holder = 166161
+	}
+	943.1.1 = {
+		holder = 166162
+	}
+	958.1.1 = {
+		holder = 166163
+	}
+	969.1.1 = {
+		holder = 166165
+	}
+	1015.1.1 = {
+		holder = 166166
+	}
+	1052.1.1 = {
+		holder = 166167
+	}
+	1094.1.1 = {
+		holder = 166168
+	}
+	1125.1.1 = {
+		holder = 166169
+	}
+	1157.1.1 = {
+		holder = 166170
+	}
+	1174.1.1 = {
+		holder = 166171
+	}
+	1199.1.1 = {
+		holder = 166172
+	}
+	1233.1.1 = {
+		holder = 166173
+	}
+	1255.1.1 = {
+		holder = 166174
+	}
+	1270.1.1 = {
+		holder = 166175
+	}
+	1304.1.1 = {
+		holder = 166176
+	}
+	1338.1.1 = {
+		holder = 166177
+	}
+	1355.1.1 = {
+		holder = 166178
+	}
+	1388.1.1 = {
+		holder = 166179
+	}
+	1414.1.1 = {
+		holder = 166180
+	}
+	1445.1.1 = {
+		holder = 166181
+	}
+	1467.1.1 = {
+		holder = 166182
+	}
+}
+
+# c_arbaji FORMERLY IN c_gezira (barony b_arbaji became its own county; history copied from c_gezira)
+c_arbaji = {
+	580.1.1 = {
+		liege = "d_sennar"
+	holder = 166153
+	}
+	634.1.1 = {
+		holder = 166154
+	}
+	687.1.1 = {
+		holder = 166155
+	}
+	720.1.1 = {
+		holder = 166156
+	}
+	772.1.1 = {
+		holder = 166157
+	}
+	803.1.1 = {
+		holder = 166158
+	}
+	831.1.1 = {
+		holder = 166159
+	}
+	887.1.1 = {
+		holder = 166160
+	}
+	920.1.1 = {
+		holder = 166161
+	}
+	943.1.1 = {
+		holder = 166162
+	}
+	958.1.1 = {
+		holder = 166163
+	}
+	969.1.1 = {
+		holder = 166165
+	}
+	1015.1.1 = {
+		holder = 166166
+	}
+	1052.1.1 = {
+		holder = 166167
+	}
+	1094.1.1 = {
+		holder = 166168
+	}
+	1125.1.1 = {
+		holder = 166169
+	}
+	1157.1.1 = {
+		holder = 166170
+	}
+	1174.1.1 = {
+		holder = 166171
+	}
+	1199.1.1 = {
+		holder = 166172
+	}
+	1233.1.1 = {
+		holder = 166173
+	}
+	1255.1.1 = {
+		holder = 166174
+	}
+	1270.1.1 = {
+		holder = 166175
+	}
+	1304.1.1 = {
+		holder = 166176
+	}
+	1338.1.1 = {
+		holder = 166177
+	}
+	1355.1.1 = {
+		holder = 166178
+	}
+	1388.1.1 = {
+		holder = 166179
+	}
+	1414.1.1 = {
+		holder = 166180
+	}
+	1445.1.1 = {
+		holder = 166181
+	}
+	1467.1.1 = {
+		holder = 166182
+	}
+}
+
+# c_um_sunt FORMERLY IN c_gezira (barony b_um_sunt became its own county; history copied from c_gezira)
+c_um_sunt = {
+	580.1.1 = {
+		liege = "d_sennar"
+	holder = 166153
+	}
+	634.1.1 = {
+		holder = 166154
+	}
+	687.1.1 = {
+		holder = 166155
+	}
+	720.1.1 = {
+		holder = 166156
+	}
+	772.1.1 = {
+		holder = 166157
+	}
+	803.1.1 = {
+		holder = 166158
+	}
+	831.1.1 = {
+		holder = 166159
+	}
+	887.1.1 = {
+		holder = 166160
+	}
+	920.1.1 = {
+		holder = 166161
+	}
+	943.1.1 = {
+		holder = 166162
+	}
+	958.1.1 = {
+		holder = 166163
+	}
+	969.1.1 = {
+		holder = 166165
+	}
+	1015.1.1 = {
+		holder = 166166
+	}
+	1052.1.1 = {
+		holder = 166167
+	}
+	1094.1.1 = {
+		holder = 166168
+	}
+	1125.1.1 = {
+		holder = 166169
+	}
+	1157.1.1 = {
+		holder = 166170
+	}
+	1174.1.1 = {
+		holder = 166171
+	}
+	1199.1.1 = {
+		holder = 166172
+	}
+	1233.1.1 = {
+		holder = 166173
+	}
+	1255.1.1 = {
+		holder = 166174
+	}
+	1270.1.1 = {
+		holder = 166175
+	}
+	1304.1.1 = {
+		holder = 166176
+	}
+	1338.1.1 = {
+		holder = 166177
+	}
+	1355.1.1 = {
+		holder = 166178
+	}
+	1388.1.1 = {
+		holder = 166179
+	}
+	1414.1.1 = {
+		holder = 166180
+	}
+	1445.1.1 = {
+		holder = 166181
+	}
+	1467.1.1 = {
+		holder = 166182
+	}
+}
+
+# c_saqadi FORMERLY IN c_gezira (barony b_saqadi became its own county; history copied from c_gezira)
+c_saqadi = {
 	580.1.1 = {
 		liege = "d_sennar"
 	holder = 166153
@@ -2129,8 +5573,192 @@ c_eleila = {
 	}
 }
 
+# c_basharga FORMERLY IN c_eleila (barony b_basharga became its own county; history copied from c_eleila)
+c_basharga = {
+	580.1.1 = {
+		liege = "d_sennar"
+	holder = 166153
+	}
+	634.1.1 = {
+		holder = 166154
+	}
+	687.1.1 = {
+		holder = 166155
+	}
+	720.1.1 = {
+		holder = 166156
+	}
+	772.1.1 = {
+		holder = 166157
+	}
+	803.1.1 = {
+		holder = 166158
+	}
+	831.1.1 = {
+		holder = 166159
+	}
+	887.1.1 = {
+		holder = 166160
+	}
+	920.1.1 = {
+		holder = 166161
+	}
+	943.1.1 = {
+		holder = 166162
+	}
+	958.1.1 = {
+		holder = 166163
+	}
+	969.1.1 = {
+		holder = 166165
+	}
+	1015.1.1 = {
+		holder = 166166
+	}
+	1052.1.1 = {
+		holder = 166167
+	}
+	1094.1.1 = {
+		holder = 166168
+	}
+	1125.1.1 = {
+		holder = 166169
+	}
+	1157.1.1 = {
+		holder = 166170
+	}
+	1174.1.1 = {
+		holder = 166171
+	}
+	1199.1.1 = {
+		holder = 166172
+	}
+	1233.1.1 = {
+		holder = 166173
+	}
+	1255.1.1 = {
+		holder = 166174
+	}
+	1270.1.1 = {
+		holder = 166175
+	}
+	1304.1.1 = {
+		holder = 166176
+	}
+	1338.1.1 = {
+		holder = 166177
+	}
+	1355.1.1 = {
+		holder = 166178
+	}
+	1388.1.1 = {
+		holder = 166179
+	}
+	1414.1.1 = {
+		holder = 166180
+	}
+	1445.1.1 = {
+		holder = 166181
+	}
+	1467.1.1 = {
+		holder = 166182
+	}
+}
+
 
 c_ushara = {
+	580.1.1 = {
+		liege = "d_sennar"
+	holder = 166153
+	}
+	634.1.1 = {
+		holder = 166154
+	}
+	687.1.1 = {
+		holder = 166155
+	}
+	720.1.1 = {
+		holder = 166156
+	}
+	772.1.1 = {
+		holder = 166157
+	}
+	803.1.1 = {
+		holder = 166158
+	}
+	831.1.1 = {
+		holder = 166159
+	}
+	887.1.1 = {
+		holder = 166160
+	}
+	920.1.1 = {
+		holder = 166161
+	}
+	943.1.1 = {
+		holder = 166162
+	}
+	958.1.1 = {
+		holder = 166163
+	}
+	969.1.1 = {
+		holder = 166165
+	}
+	1015.1.1 = {
+		holder = 166166
+	}
+	1052.1.1 = {
+		holder = 166167
+	}
+	1094.1.1 = {
+		holder = 166168
+	}
+	1125.1.1 = {
+		holder = 166169
+	}
+	1157.1.1 = {
+		holder = 166170
+	}
+	1174.1.1 = {
+		holder = 166171
+	}
+	1199.1.1 = {
+		holder = 166172
+	}
+	1233.1.1 = {
+		holder = 166173
+	}
+	1255.1.1 = {
+		holder = 166174
+	}
+	1270.1.1 = {
+		holder = 166175
+	}
+	1304.1.1 = {
+		holder = 166176
+	}
+	1338.1.1 = {
+		holder = 166177
+	}
+	1355.1.1 = {
+		holder = 166178
+	}
+	1388.1.1 = {
+		holder = 166179
+	}
+	1414.1.1 = {
+		holder = 166180
+	}
+	1445.1.1 = {
+		holder = 166181
+	}
+	1467.1.1 = {
+		holder = 166182
+	}
+}
+
+# c_shaheinab FORMERLY IN c_ushara (barony b_shaheinab became its own county; history copied from c_ushara)
+c_shaheinab = {
 	580.1.1 = {
 		liege = "d_sennar"
 	holder = 166153
@@ -2409,8 +6037,376 @@ c_sennar = {
 	}
 }
 
+# c_jebel_moya FORMERLY IN c_sennar (barony b_jebel_moya became its own county; history copied from c_sennar)
+c_jebel_moya = {
+	580.1.1 = {
+		liege = "d_sennar"
+	holder = 166153
+	}
+	634.1.1 = {
+		holder = 166154
+	}
+	687.1.1 = {
+		holder = 166155
+	}
+	720.1.1 = {
+		holder = 166156
+	}
+	772.1.1 = {
+		holder = 166157
+	}
+	803.1.1 = {
+		holder = 166158
+	}
+	831.1.1 = {
+		holder = 166159
+	}
+	887.1.1 = {
+		holder = 166160
+	}
+	920.1.1 = {
+		holder = 166161
+	}
+	943.1.1 = {
+		holder = 166162
+	}
+	958.1.1 = {
+		holder = 166163
+	}
+	969.1.1 = {
+		holder = 166165
+	}
+	1015.1.1 = {
+		holder = 166166
+	}
+	1052.1.1 = {
+		holder = 166167
+	}
+	1094.1.1 = {
+		holder = 166168
+	}
+	1125.1.1 = {
+		holder = 166169
+	}
+	1157.1.1 = {
+		holder = 166170
+	}
+	1174.1.1 = {
+		holder = 166171
+	}
+	1178.1.1 = {
+		holder = 166172 # Israel
+	}
+	1233.1.1 = {
+		holder = 166173
+	}
+	1255.1.1 = {
+		holder = 166174
+	}
+	1270.1.1 = {
+		holder = 166175
+	}
+	1304.1.1 = {
+		holder = 166176
+	}
+	1338.1.1 = {
+		holder = 166177
+	}
+	1355.1.1 = {
+		holder = 166178
+	}
+	1388.1.1 = {
+		holder = 166179
+	}
+	1414.1.1 = {
+		holder = 166180
+	}
+	1445.1.1 = {
+		holder = 166181
+	}
+	1467.1.1 = {
+		holder = 166182
+	}
+}
+
+# c_singa FORMERLY IN c_sennar (barony b_singa became its own county; history copied from c_sennar)
+c_singa = {
+	580.1.1 = {
+		liege = "d_sennar"
+	holder = 166153
+	}
+	634.1.1 = {
+		holder = 166154
+	}
+	687.1.1 = {
+		holder = 166155
+	}
+	720.1.1 = {
+		holder = 166156
+	}
+	772.1.1 = {
+		holder = 166157
+	}
+	803.1.1 = {
+		holder = 166158
+	}
+	831.1.1 = {
+		holder = 166159
+	}
+	887.1.1 = {
+		holder = 166160
+	}
+	920.1.1 = {
+		holder = 166161
+	}
+	943.1.1 = {
+		holder = 166162
+	}
+	958.1.1 = {
+		holder = 166163
+	}
+	969.1.1 = {
+		holder = 166165
+	}
+	1015.1.1 = {
+		holder = 166166
+	}
+	1052.1.1 = {
+		holder = 166167
+	}
+	1094.1.1 = {
+		holder = 166168
+	}
+	1125.1.1 = {
+		holder = 166169
+	}
+	1157.1.1 = {
+		holder = 166170
+	}
+	1174.1.1 = {
+		holder = 166171
+	}
+	1178.1.1 = {
+		holder = 166172 # Israel
+	}
+	1233.1.1 = {
+		holder = 166173
+	}
+	1255.1.1 = {
+		holder = 166174
+	}
+	1270.1.1 = {
+		holder = 166175
+	}
+	1304.1.1 = {
+		holder = 166176
+	}
+	1338.1.1 = {
+		holder = 166177
+	}
+	1355.1.1 = {
+		holder = 166178
+	}
+	1388.1.1 = {
+		holder = 166179
+	}
+	1414.1.1 = {
+		holder = 166180
+	}
+	1445.1.1 = {
+		holder = 166181
+	}
+	1467.1.1 = {
+		holder = 166182
+	}
+}
+
+# c_renk FORMERLY IN c_sennar (barony b_renk became its own county; history copied from c_sennar)
+c_renk = {
+	580.1.1 = {
+		liege = "d_sennar"
+	holder = 166153
+	}
+	634.1.1 = {
+		holder = 166154
+	}
+	687.1.1 = {
+		holder = 166155
+	}
+	720.1.1 = {
+		holder = 166156
+	}
+	772.1.1 = {
+		holder = 166157
+	}
+	803.1.1 = {
+		holder = 166158
+	}
+	831.1.1 = {
+		holder = 166159
+	}
+	887.1.1 = {
+		holder = 166160
+	}
+	920.1.1 = {
+		holder = 166161
+	}
+	943.1.1 = {
+		holder = 166162
+	}
+	958.1.1 = {
+		holder = 166163
+	}
+	969.1.1 = {
+		holder = 166165
+	}
+	1015.1.1 = {
+		holder = 166166
+	}
+	1052.1.1 = {
+		holder = 166167
+	}
+	1094.1.1 = {
+		holder = 166168
+	}
+	1125.1.1 = {
+		holder = 166169
+	}
+	1157.1.1 = {
+		holder = 166170
+	}
+	1174.1.1 = {
+		holder = 166171
+	}
+	1178.1.1 = {
+		holder = 166172 # Israel
+	}
+	1233.1.1 = {
+		holder = 166173
+	}
+	1255.1.1 = {
+		holder = 166174
+	}
+	1270.1.1 = {
+		holder = 166175
+	}
+	1304.1.1 = {
+		holder = 166176
+	}
+	1338.1.1 = {
+		holder = 166177
+	}
+	1355.1.1 = {
+		holder = 166178
+	}
+	1388.1.1 = {
+		holder = 166179
+	}
+	1414.1.1 = {
+		holder = 166180
+	}
+	1445.1.1 = {
+		holder = 166181
+	}
+	1467.1.1 = {
+		holder = 166182
+	}
+}
+
 
 c_fazughli = {
+	580.1.1 = {
+		liege = "d_sennar"
+	holder = 166153
+	}
+	634.1.1 = {
+		holder = 166154
+	}
+	687.1.1 = {
+		holder = 166155
+	}
+	720.1.1 = {
+		holder = 166156
+	}
+	772.1.1 = {
+		holder = 166157
+	}
+	803.1.1 = {
+		holder = 166158
+	}
+	831.1.1 = {
+		holder = 166159
+	}
+	887.1.1 = {
+		holder = 166160
+	}
+	920.1.1 = {
+		holder = 166161
+	}
+	943.1.1 = {
+		holder = 166162
+	}
+	958.1.1 = {
+		holder = 166163
+	}
+	969.1.1 = {
+		holder = 166165
+	}
+	1015.1.1 = {
+		holder = 166166
+	}
+	1052.1.1 = {
+		holder = 166167
+	}
+	1094.1.1 = {
+		holder = 166168
+	}
+	1125.1.1 = {
+		holder = 166169
+	}
+	1157.1.1 = {
+		holder = 166170
+	}
+	1174.1.1 = {
+		holder = 166171
+	}
+	1178.1.1 = {
+		holder = 166172 # Israel
+	}
+	1233.1.1 = {
+		holder = 166173
+	}
+	1255.1.1 = {
+		holder = 166174
+	}
+	1270.1.1 = {
+		holder = 166175
+	}
+	1304.1.1 = {
+		holder = 166176
+	}
+	1338.1.1 = {
+		holder = 166177
+	}
+	1355.1.1 = {
+		holder = 166178
+	}
+	1388.1.1 = {
+		holder = 166179
+	}
+	1414.1.1 = {
+		holder = 166180
+	}
+	1445.1.1 = {
+		holder = 166181
+	}
+	1467.1.1 = {
+		holder = 166182
+	}
+}
+
+# c_fazughli_east FORMERLY IN c_fazughli (barony b_fazughli_east became its own county; history copied from c_fazughli)
+c_fazughli_east = {
 	580.1.1 = {
 		liege = "d_sennar"
 	holder = 166153
@@ -2593,8 +6589,292 @@ c_tagali = {
 	}
 }
 
+# c_tagali_barony FORMERLY IN c_tagali (barony b_tagali became its own county; history copied from c_tagali)
+c_tagali_barony = {
+	580.1.1 = {
+		liege = "d_sennar"
+	holder = 166153
+	}
+	634.1.1 = {
+		holder = 166154
+	}
+	687.1.1 = {
+		holder = 166155
+	}
+	720.1.1 = {
+		holder = 166156
+	}
+	772.1.1 = {
+		holder = 166157
+	}
+	803.1.1 = {
+		holder = 166158
+	}
+	831.1.1 = {
+		holder = 166159
+	}
+	887.1.1 = {
+		holder = 166160
+	}
+	920.1.1 = {
+		holder = 166161
+	}
+	943.1.1 = {
+		holder = 166162
+	}
+	958.1.1 = {
+		holder = 166163
+	}
+	969.1.1 = {
+		holder = 166165
+	}
+	1015.1.1 = {
+		holder = 166166
+	}
+	1052.1.1 = {
+		holder = 166167
+	}
+	1094.1.1 = {
+		holder = 166168
+	}
+	1125.1.1 = {
+		holder = 166169
+	}
+	1157.1.1 = {
+		holder = 166170
+	}
+	1174.1.1 = {
+		holder = 166171
+	}
+	1178.1.1 = {
+		holder = 166172 # Israel
+	}
+	1233.1.1 = {
+		holder = 166173
+	}
+	1255.1.1 = {
+		holder = 166174
+	}
+	1270.1.1 = {
+		holder = 166175
+	}
+	1304.1.1 = {
+		holder = 166176
+	}
+	1338.1.1 = {
+		holder = 166177
+	}
+	1355.1.1 = {
+		holder = 166178
+	}
+	1388.1.1 = {
+		holder = 166179
+	}
+	1414.1.1 = {
+		holder = 166180
+	}
+	1445.1.1 = {
+		holder = 166181
+	}
+	1467.1.1 = {
+		holder = 166182
+	}
+}
+
+# c_tagali_south FORMERLY IN c_tagali (barony b_tagali_south became its own county; history copied from c_tagali)
+c_tagali_south = {
+	580.1.1 = {
+		liege = "d_sennar"
+	holder = 166153
+	}
+	634.1.1 = {
+		holder = 166154
+	}
+	687.1.1 = {
+		holder = 166155
+	}
+	720.1.1 = {
+		holder = 166156
+	}
+	772.1.1 = {
+		holder = 166157
+	}
+	803.1.1 = {
+		holder = 166158
+	}
+	831.1.1 = {
+		holder = 166159
+	}
+	887.1.1 = {
+		holder = 166160
+	}
+	920.1.1 = {
+		holder = 166161
+	}
+	943.1.1 = {
+		holder = 166162
+	}
+	958.1.1 = {
+		holder = 166163
+	}
+	969.1.1 = {
+		holder = 166165
+	}
+	1015.1.1 = {
+		holder = 166166
+	}
+	1052.1.1 = {
+		holder = 166167
+	}
+	1094.1.1 = {
+		holder = 166168
+	}
+	1125.1.1 = {
+		holder = 166169
+	}
+	1157.1.1 = {
+		holder = 166170
+	}
+	1174.1.1 = {
+		holder = 166171
+	}
+	1178.1.1 = {
+		holder = 166172 # Israel
+	}
+	1233.1.1 = {
+		holder = 166173
+	}
+	1255.1.1 = {
+		holder = 166174
+	}
+	1270.1.1 = {
+		holder = 166175
+	}
+	1304.1.1 = {
+		holder = 166176
+	}
+	1338.1.1 = {
+		holder = 166177
+	}
+	1355.1.1 = {
+		holder = 166178
+	}
+	1388.1.1 = {
+		holder = 166179
+	}
+	1414.1.1 = {
+		holder = 166180
+	}
+	1445.1.1 = {
+		holder = 166181
+	}
+	1467.1.1 = {
+		holder = 166182
+	}
+}
+
 
 c_gumuz = {
+	800.1.1 = {
+		change_prosperity_level = 1
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 3
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 5
+	}
+	1178.1.1 = { change_prosperity_level = 6 }
+
+
+	850.1.1 = {
+		liege = "d_sennar"
+		government = tribal_government
+		holder = welayta0051
+	}
+	880.1.1 = {
+		holder = welayta0052
+	}
+	902.1.1 = {
+		holder = welayta0053
+	}
+	953.1.1 = {
+		holder = welayta0054
+	}
+	1008.1.1 = {
+		holder = welayta0055
+	}
+	1050.1.1 = {
+		holder = welayta0056
+	}
+	1094.1.1 = {
+		holder = welayta0057
+	}
+	1140.1.1 = {
+		holder = welayta0058
+	}
+	1181.1.1 = {
+		holder = welayta0059
+	}
+	1216.1.1 = {
+		holder = welayta0060
+	}
+}
+
+# c_gumuz_west FORMERLY IN c_gumuz (barony b_gumuz_west became its own county; history copied from c_gumuz)
+c_gumuz_west = {
+	800.1.1 = {
+		change_prosperity_level = 1
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 3
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 5
+	}
+	1178.1.1 = { change_prosperity_level = 6 }
+
+
+	850.1.1 = {
+		liege = "d_sennar"
+		government = tribal_government
+		holder = welayta0051
+	}
+	880.1.1 = {
+		holder = welayta0052
+	}
+	902.1.1 = {
+		holder = welayta0053
+	}
+	953.1.1 = {
+		holder = welayta0054
+	}
+	1008.1.1 = {
+		holder = welayta0055
+	}
+	1050.1.1 = {
+		holder = welayta0056
+	}
+	1094.1.1 = {
+		holder = welayta0057
+	}
+	1140.1.1 = {
+		holder = welayta0058
+	}
+	1181.1.1 = {
+		holder = welayta0059
+	}
+	1216.1.1 = {
+		holder = welayta0060
+	}
+}
+
+# c_gumuz_south FORMERLY IN c_gumuz (barony b_gumuz_south became its own county; history copied from c_gumuz)
+c_gumuz_south = {
 	800.1.1 = {
 		change_prosperity_level = 1
 	}

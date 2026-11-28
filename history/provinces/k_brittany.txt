@@ -77,6 +77,9 @@
 }
 ####b_porhoet
 2163 = { #PORHOET
+	# culture/faith/rite copied from the capital of c_vannes (barony became its own county)
+	culture = breton
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -84,6 +87,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -120,6 +126,9 @@
 }
 ####b_rohan
 2160 = { #ROHAN
+	# culture/faith/rite copied from the capital of c_vannes (barony became its own county)
+	culture = breton
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -134,6 +143,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -256,6 +268,9 @@
 }
 ####b_rais
 2151 = { #RAIS
+	# culture/faith/rite copied from the capital of c_nantes (barony became its own county)
+	culture = breton
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -266,6 +281,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -306,6 +324,9 @@
 }
 ####b_guerande
 2153 = { #GUERANDE
+	# culture/faith/rite copied from the capital of c_nantes (barony became its own county)
+	culture = breton
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -313,6 +334,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -351,8 +375,14 @@
 }
 ####b_chateaubriant
 2166 = { #CHATEAUBRIANT
-	holding = none
+	# culture/faith/rite copied from the capital of c_nantes (barony became its own county)
+	culture = breton
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1100.1.1 = {
 		holding = castle_holding
 	}
@@ -453,10 +483,16 @@
 }
 ####b_lorient
 2155 = { #LORIENT
-	holding = none
+	# culture/faith/rite copied from the capital of c_cornouaille (barony became its own county)
+	culture = breton
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 	#Abbey of Sainte-Croix de Quimperle built in area
 	1029.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -496,6 +532,9 @@
 }
 ####b_cornouailles
 2159 = { #CORNOUAILLES
+	# culture/faith/rite copied from the capital of c_cornouaille (barony became its own county)
+	culture = breton
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -503,6 +542,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -606,6 +648,9 @@
 }
 ####b_st_pol_de_leon
 2158 = { #ST_POL_DE_LEON
+	# culture/faith/rite copied from the capital of c_french_leon (barony became its own county)
+	culture = breton
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -613,6 +658,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -724,6 +772,9 @@
 }
 ####b_treguier
 2161 = { #TREGUIER
+	# culture/faith/rite copied from the capital of c_penthievre (barony became its own county)
+	culture = breton
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -731,6 +782,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -763,6 +817,9 @@
 }
 ####b_saint_malo
 2164 = { #SAINT_MALO
+	# culture/faith/rite copied from the capital of c_penthievre (barony became its own county)
+	culture = breton
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -770,6 +827,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -880,6 +940,9 @@
 }
 ####b_combourg
 2282 = { #COMBOURG
+	# culture/faith/rite copied from the capital of c_rennes (barony became its own county)
+	culture = breton
+	rite = carolingian_christianity
 	#Founded on a monastery, became the seat of an archbishopric
 	#Changed from city holding
 	holding = church_holding
@@ -892,6 +955,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {

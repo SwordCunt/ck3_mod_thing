@@ -198,6 +198,9 @@
 }
 ####b_popa
 9551 = { #POPA (Mount Popa, AKA: Popa Hill)
+	# culture/faith/rite copied from the capital of c_pagan (barony became its own county)
+	culture = burmese
+	rite = vajrayana
 	#Note: Often mentioned as a place of worship, pilgrimage, and various religious festivals.
 
 	holding = church_holding
@@ -211,7 +214,11 @@
 		}
 	}
 
+	1056.1.1 = {
+		rite = theravada
+	}
 	1066.1.1 = {
+		rite = theravada
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -261,6 +268,9 @@
 }
 ####b_nyaung_u
 9552 = { #NYAUNG_U
+	# culture/faith/rite copied from the capital of c_pagan (barony became its own county)
+	culture = burmese
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -277,7 +287,11 @@
 		}
 	}
 
+	1056.1.1 = {
+		rite = theravada
+	}
 	1066.1.1 = {
+		rite = theravada
 		districts = {
 			district = {
 				type = city_holding_district
@@ -323,17 +337,44 @@
 }
 ####b_tantkyitaung
 9553 = { #TANTKYITAUNG
-	holding = none
+	# culture/faith/rite copied from the capital of c_pagan (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = theravada
+	}
+	1066.1.1 = {
+		rite = theravada
+	}
 }
 ####b_myitche
 9554 = { #MYITCHE
+	# culture/faith/rite copied from the capital of c_pagan (barony became its own county)
+	culture = burmese
+	rite = vajrayana
 	#Note: Mentioned as a small village in Pakokku at the time of Anawrahta (see ref_burma_001).
 
-	holding = none
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = theravada
+	}
+	1066.1.1 = {
+		rite = theravada
+	}
 }
 ####b_powundaung
 9555 = { #POWUNDAUNG
-	holding = none
+	# culture/faith/rite copied from the capital of c_pagan (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = theravada
+	}
+	1066.1.1 = {
+		rite = theravada
+	}
 }
 ###c_ava
 ####b_ava
@@ -424,10 +465,25 @@
 }
 ####b_pinya
 9557 = { #PINYA
-	holding = none
+	# culture/faith/rite copied from the capital of c_ava (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = theravada
+	}
+	1077.4.11 = {
+		rite = theravada
+	}
+	1178.1.1 = {
+		rite = theravada
+	}
 }
 ####b_taungbyon
 9558 = { #TAUNGBYON
+	# culture/faith/rite copied from the capital of c_ava (barony became its own county)
+	culture = burmese
+	rite = vajrayana
 	holding = city_holding
 
 	# History
@@ -443,6 +499,9 @@
 		}
 	}
 
+	1056.1.1 = {
+		rite = theravada
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -459,7 +518,11 @@
 		}
 	}
 
+	1077.4.11 = {
+		rite = theravada
+	}
 	1178.1.1 = {
+		rite = theravada
 		districts = {
 			district = {
 				type = city_holding_district
@@ -563,8 +626,17 @@
 }
 ####b_maingmaw
 9560 = { #MAINGMAW
-	holding = none
+	# culture/faith/rite copied from the capital of c_kyaukse (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 
+	1056.1.1 = {
+		rite = theravada
+	}
+	1066.1.1 = {
+		rite = theravada
+	}
 	1070.1.1 = {
 		holding = city_holding
 	}
@@ -587,18 +659,32 @@
 }
 ####b_mekkhaya
 9561 = { #MEKKHAYA
-	holding = none
+	# culture/faith/rite copied from the capital of c_kyaukse (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = theravada
+	}
+	1066.1.1 = {
+		rite = theravada
+	}
 }
 ####b_yawnghwe
 9570 = { #YAWNGHWE
-	holding = none
+	# culture/faith/rite copied from the capital of c_kyaukse (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 
 	# History
 
 	1056.1.1 = {
+		rite = theravada
 		holding = church_holding
 	}
 	1066.1.1 = {
+		rite = theravada
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -702,6 +788,9 @@
 }
 ####b_salin
 9563 = { #SALIN
+	# culture/faith/rite copied from the capital of c_minbu (barony became its own county)
+	culture = burmese
+	rite = vajrayana
 	holding = city_holding
 
 	# History
@@ -717,6 +806,7 @@
 	}
 
 	1056.1.1 = {
+		rite = theravada
 		holding = church_holding
 	}
 	1066.1.1 = {
@@ -732,7 +822,11 @@
 		}
 	}
 
+	1077.4.11 = {
+		rite = theravada
+	}
 	1178.1.1 = {
+		rite = theravada
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -752,13 +846,37 @@
 }
 ####b_ngape
 9564 = { #NGAPE
+	# culture/faith/rite copied from the capital of c_minbu (barony became its own county)
+	culture = burmese
+	rite = vajrayana
 	# Note: A mountain pass often used to move through the Arakanese Mountains.
 
-	holding = none
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = theravada
+	}
+	1077.4.11 = {
+		rite = theravada
+	}
+	1178.1.1 = {
+		rite = theravada
+	}
 }
 ####b_shwesettaw
 9565 = { #SHWESETTAW
-	holding = none
+	# culture/faith/rite copied from the capital of c_minbu (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = theravada
+	}
+	1077.4.11 = {
+		rite = theravada
+	}
+	1178.1.1 = {
+		rite = theravada
+	}
 }
 ###c_sagaing
 ####b_sagaing
@@ -833,6 +951,9 @@
 }
 ####b_halin
 9569 = { #HALIN
+	# culture/faith/rite copied from the capital of c_sagaing (barony became its own county)
+	culture = burmese
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -843,6 +964,9 @@
 		}
 	}
 
+	1056.1.1 = {
+		rite = theravada
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -856,7 +980,11 @@
 		}
 	}
 
+	1077.4.11 = {
+		rite = theravada
+	}
 	1178.1.1 = {
+		rite = theravada
 		districts = {
 			district = {
 				type = city_holding_district
@@ -875,11 +1003,15 @@
 }
 ####b_myinmu
 9639 = { #MYINMU
-	holding = none
+	# culture/faith/rite copied from the capital of c_sagaing (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 
 	# History
 
 	1056.1.1 = {
+		rite = theravada
 		holding = church_holding
 	}
 	1066.1.1 = {
@@ -898,7 +1030,11 @@
 		}
 	}
 
+	1077.4.11 = {
+		rite = theravada
+	}
 	1178.1.1 = {
+		rite = theravada
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -990,10 +1126,22 @@
 }
 ####b_peikthanomyo
 9574 = { #PEIKTHANOMYO
-	holding = none
+	# culture/faith/rite copied from the capital of c_yamethin (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = theravada
+	}
+	1066.1.1 = {
+		rite = theravada
+	}
 }
 ####b_binnaka
 9573 = { #BINNAKA
+	# culture/faith/rite copied from the capital of c_yamethin (barony became its own county)
+	culture = burmese
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1004,7 +1152,11 @@
 		}
 	}
 
+	1056.1.1 = {
+		rite = theravada
+	}
 	1066.1.1 = {
+		rite = theravada
 		districts = {
 			district = {
 				type = city_holding_district
@@ -1145,6 +1297,9 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_wuntho
 9644 = { #WUNTHO
+	# culture/faith/rite copied from the capital of c_takon (barony became its own county)
+	culture = burmese
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1155,6 +1310,9 @@ special_district_slot = hpakant_mines_01_district
 		}
 	}
 
+	1056.1.1 = {
+		rite = theravada
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1168,7 +1326,11 @@ special_district_slot = hpakant_mines_01_district
 		}
 	}
 
+	1077.4.11 = {
+		rite = theravada
+	}
 	1178.1.1 = {
+		rite = theravada
 		districts = {
 			district = {
 				type = city_holding_district
@@ -1187,11 +1349,35 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_htigyaing
 9645 = { #HTIGYAING
-	holding = none
+	# culture/faith/rite copied from the capital of c_takon (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = theravada
+	}
+	1077.4.11 = {
+		rite = theravada
+	}
+	1178.1.1 = {
+		rite = theravada
+	}
 }
 ####b_myedu
 9646 = { #MYEDU
-	holding = none
+	# culture/faith/rite copied from the capital of c_takon (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = theravada
+	}
+	1077.4.11 = {
+		rite = theravada
+	}
+	1178.1.1 = {
+		rite = theravada
+	}
 }
 ###c_madaya
 ####b_madaya
@@ -1272,6 +1458,9 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_momeik
 9642 = { #MOMEIK
+	# culture/faith/rite copied from the capital of c_madaya (barony became its own county)
+	culture = burmese
+	rite = vajrayana
 	holding = city_holding
 	# History
 
@@ -1288,6 +1477,9 @@ special_district_slot = hpakant_mines_01_district
 			}
 		}
 
+	}
+	1056.1.1 = {
+		rite = theravada
 	}
 	1066.1.1 = {
 		districts = {
@@ -1309,7 +1501,11 @@ special_district_slot = hpakant_mines_01_district
 		}
 	}
 
+	1077.4.11 = {
+		rite = theravada
+	}
 	1178.1.1 = {
+		rite = theravada
 		districts = {
 			district = {
 				type = city_holding_district
@@ -1335,7 +1531,19 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_singu
 9641 = { #SINGU
-	holding = none
+	# culture/faith/rite copied from the capital of c_madaya (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = theravada
+	}
+	1077.4.11 = {
+		rite = theravada
+	}
+	1178.1.1 = {
+		rite = theravada
+	}
 }
 ###c_hanlan
 ####b_hanlan
@@ -1418,11 +1626,35 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_maukkadaw
 9622 = { #MAUKKADAW
-	holding = none
+	# culture/faith/rite copied from the capital of c_hanlan (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = theravada
+	}
+	1077.4.11 = {
+		rite = theravada
+	}
+	1178.1.1 = {
+		rite = theravada
+	}
 }
 ####b_mingiu
 9623 = { #MINGIU
-	holding = none
+	# culture/faith/rite copied from the capital of c_hanlan (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = theravada
+	}
+	1077.4.11 = {
+		rite = theravada
+	}
+	1178.1.1 = {
+		rite = theravada
+	}
 }
 ###c_kale
 ####b_kale
@@ -1494,11 +1726,35 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_chin
 9625 = { #CHIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_kale (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = theravada
+	}
+	1077.4.11 = {
+		rite = theravada
+	}
+	1178.1.1 = {
+		rite = theravada
+	}
 }
 ####b_hsawnghsup
 9658 = { #HSAWNGHSUP
-	holding = none
+	# culture/faith/rite copied from the capital of c_kale (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = theravada
+	}
+	1077.4.11 = {
+		rite = theravada
+	}
+	1178.1.1 = {
+		rite = theravada
+	}
 }
 ##d_sriksetra
 ###c_sriksetra
@@ -1595,6 +1851,9 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_myede
 9589 = { #MYEDE
+	# culture/faith/rite copied from the capital of c_sriksetra (barony became its own county)
+	culture = burmese
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1607,6 +1866,9 @@ special_district_slot = hpakant_mines_01_district
 		}
 	}
 
+	1056.1.1 = {
+		rite = theravada
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1620,7 +1882,11 @@ special_district_slot = hpakant_mines_01_district
 		}
 	}
 
+	1077.4.11 = {
+		rite = theravada
+	}
 	1178.1.1 = {
+		rite = theravada
 		districts = {
 			district = {
 				type = city_holding_district
@@ -1639,10 +1905,25 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_thayetmyo
 9590 = { #THAYETMYO
-	holding = none
+	# culture/faith/rite copied from the capital of c_sriksetra (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = theravada
+	}
+	1077.4.11 = {
+		rite = theravada
+	}
+	1178.1.1 = {
+		rite = theravada
+	}
 }
 ####b_taungdwingyi
 9634 = { #TAUNGDWINGYI
+	# culture/faith/rite copied from the capital of c_sriksetra (barony became its own county)
+	culture = burmese
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1659,6 +1940,9 @@ special_district_slot = hpakant_mines_01_district
 		}
 	}
 
+	1056.1.1 = {
+		rite = theravada
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1679,7 +1963,11 @@ special_district_slot = hpakant_mines_01_district
 		}
 	}
 
+	1077.4.11 = {
+		rite = theravada
+	}
 	1178.1.1 = {
+		rite = theravada
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -1774,7 +2062,16 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_shwemyo
 9572 = { #SHWEMYO
-	holding = none
+	# culture/faith/rite copied from the capital of c_magwe (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = theravada
+	}
+	1066.1.1 = {
+		rite = theravada
+	}
 }
 ###c_hinthada
 ####b_hinthada
@@ -1843,7 +2140,10 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_myanaung
 9592 = { #MYANAUNG
-	holding = none
+	# culture/faith/rite copied from the capital of c_hinthada (barony became its own county)
+	culture = mon
+	rite = theravada
+	holding = castle_holding # formerly empty
 }
 ###c_toungoo
 ####b_toungoo
@@ -1920,10 +2220,28 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_mong_pai
 9594 = { #MONG_PAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_toungoo (barony became its own county)
+	culture = burmese
+	rite = mahayana
+	holding = castle_holding # formerly empty
+	1056.1.1 = {
+		rite = vajrayana
+	}
+	1066.1.1 = {
+		rite = ari
+	}
+	1077.4.11 = {
+		rite = theravada
+	}
+	1178.1.1 = {
+		rite = theravada
+	}
 }
 ####b_swa
 9595 = { #SWA
+	# culture/faith/rite copied from the capital of c_toungoo (barony became its own county)
+	culture = burmese
+	rite = mahayana
 	holding = city_holding
 
 	# History
@@ -1936,7 +2254,11 @@ special_district_slot = hpakant_mines_01_district
 		}
 	}
 
+	1056.1.1 = {
+		rite = vajrayana
+	}
 	1066.1.1 = {
+		rite = ari
 		districts = {
 			district = {
 				type = city_holding_district
@@ -1949,7 +2271,11 @@ special_district_slot = hpakant_mines_01_district
 		}
 	}
 
+	1077.4.11 = {
+		rite = theravada
+	}
 	1178.1.1 = {
+		rite = theravada
 		districts = {
 			district = {
 				type = city_holding_district
@@ -2071,6 +2397,9 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_launggyet
 9577 = { #LAUNGGYET
+	# culture/faith/rite copied from the capital of c_vaisali (barony became its own county)
+	culture = burmese
+	rite = theravada
 	holding = city_holding
 
 	867.1.1 = {
@@ -2125,6 +2454,9 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_mrauk_u
 9578 = { #MRAUK_U
+	# culture/faith/rite copied from the capital of c_vaisali (barony became its own county)
+	culture = burmese
+	rite = theravada
 	holding = church_holding
 
 	867.1.1 = {
@@ -2171,11 +2503,17 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_mahamuni
 9579 = { #MAHAMUNI
-	holding = none
+	# culture/faith/rite copied from the capital of c_vaisali (barony became its own county)
+	culture = burmese
+	rite = theravada
+	holding = castle_holding # formerly empty
 }
 ####b_akyab
 9580 = { #AKYAB
-	holding = none
+	# culture/faith/rite copied from the capital of c_vaisali (barony became its own county)
+	culture = burmese
+	rite = theravada
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -2300,6 +2638,9 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_dianga
 9582 = { #DIANGA
+	# culture/faith/rite copied from the capital of c_ramu (barony became its own county)
+	culture = bengali
+	rite = theravada
 	holding = city_holding
 
 	867.1.1 = {
@@ -2402,7 +2743,10 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_matamuhuri
 9584 = { #MATAMUHURI
-	holding = none
+	# culture/faith/rite copied from the capital of c_thabeik_taung (barony became its own county)
+	culture = bengali
+	rite = theravada
+	holding = castle_holding # formerly empty
 }
 ###c_sandoway
 ####b_sandoway
@@ -2474,10 +2818,22 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_ramree
 9586 = { #RAMREE
-	holding = none
+	# culture/faith/rite copied from the capital of c_sandoway (barony became its own county)
+	culture = burmese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1077.4.11 = {
+		rite = theravada
+	}
+	1178.1.1 = {
+		rite = theravada
+	}
 }
 ####b_an
 9587 = { #AN
+	# culture/faith/rite copied from the capital of c_sandoway (barony became its own county)
+	culture = burmese
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -2498,7 +2854,11 @@ special_district_slot = hpakant_mines_01_district
 		}
 	}
 
+	1077.4.11 = {
+		rite = theravada
+	}
 	1178.1.1 = {
+		rite = theravada
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -2627,6 +2987,9 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_muttina
 9628 = { #MUTTINA
+	# culture/faith/rite copied from the capital of c_thaton (barony became its own county)
+	culture = mon
+	rite = theravada
 	holding = city_holding
 
 	867.1.1 = {
@@ -2672,6 +3035,9 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_mawlamyine
 9629 = { #MAWLAMYINE
+	# culture/faith/rite copied from the capital of c_thaton (barony became its own county)
+	culture = mon
+	rite = theravada
 	holding = church_holding
 
 	867.1.1 = {
@@ -2717,7 +3083,10 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_taikkala
 9630 = { #TAIKKALA
-	holding = none
+	# culture/faith/rite copied from the capital of c_thaton (barony became its own county)
+	culture = mon
+	rite = theravada
+	holding = castle_holding # formerly empty
 }
 ###c_sittaung
 ####b_sittaung
@@ -2787,7 +3156,10 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_shwegyin
 9638 = { #SHWEGYIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_sittaung (barony became its own county)
+	culture = mon
+	rite = theravada
+	holding = castle_holding # formerly empty
 }
 ###c_pegu
 ####b_pegu
@@ -2881,6 +3253,9 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_tharrawaddy
 9635 = { #THARRAWADDY
+	# culture/faith/rite copied from the capital of c_pegu (barony became its own county)
+	culture = mon
+	rite = theravada
 	holding = city_holding
 
 	# History
@@ -2928,7 +3303,10 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_phyu
 9636 = { #PHYU
-	holding = none
+	# culture/faith/rite copied from the capital of c_pegu (barony became its own county)
+	culture = mon
+	rite = theravada
+	holding = castle_holding # formerly empty
 }
 ###c_dagon
 ####b_dagon
@@ -3026,6 +3404,9 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_syriam
 9597 = { #SYRIAM
+	# culture/faith/rite copied from the capital of c_dagon (barony became its own county)
+	culture = mon
+	rite = theravada
 	holding = city_holding
 
 	867.1.1 = {
@@ -3073,7 +3454,10 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_krapan
 9599 = { #KRAPAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_dagon (barony became its own county)
+	culture = mon
+	rite = theravada
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -3119,7 +3503,10 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_bogale
 9626 = { #BOGALE
-	holding = none
+	# culture/faith/rite copied from the capital of c_dagon (barony became its own county)
+	culture = mon
+	rite = theravada
+	holding = castle_holding # formerly empty
 }
 ###c_kusumi
 ####b_kusumi
@@ -3189,11 +3576,17 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_myaungmya
 9633 = { #MYAUNGMYA
-	holding = none
+	# culture/faith/rite copied from the capital of c_kusumi (barony became its own county)
+	culture = mon
+	rite = theravada
+	holding = castle_holding # formerly empty
 }
 ####b_negrais
 9631 = { #NEGRAIS
-	holding = none
+	# culture/faith/rite copied from the capital of c_kusumi (barony became its own county)
+	culture = mon
+	rite = theravada
+	holding = castle_holding # formerly empty
 }
 
 ##d_mongnai
@@ -3256,11 +3649,17 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_mongnawn
 10972 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_mongnai (barony became its own county)
+	culture = tai
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ####b_mawkmai
 10973 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_mongnai (barony became its own county)
+	culture = tai
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ###c_hsenwi
 ####b_hsenwi
@@ -3304,15 +3703,24 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_monghsu
 11486 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_hsenwi (barony became its own county)
+	culture = tai
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ####b_hsipaw
 10975 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_hsenwi (barony became its own county)
+	culture = tai
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ####b_mongmit
 11452 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_hsenwi (barony became its own county)
+	culture = tai
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ###c_nyaungshwe
 ####b_nyaungshwe
@@ -3353,13 +3761,22 @@ special_district_slot = hpakant_mines_01_district
 }
 ####b_taunggyi_south
 11493 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_nyaungshwe (barony became its own county)
+	culture = karen
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ####b_laikha
 10971 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_nyaungshwe (barony became its own county)
+	culture = karen
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ####b_mongkung
 10974 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_nyaungshwe (barony became its own county)
+	culture = karen
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }

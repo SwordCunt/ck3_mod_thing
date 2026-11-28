@@ -496,8 +496,656 @@ c_gowrie = {
 	}
 }
 
+# c_coupar_angus FORMERLY IN c_gowrie (barony b_coupar_angus became its own county; history copied from c_gowrie)
+c_coupar_angus = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	695.1.1 = {
+		liege = "d_moray"
+		holder = 166595
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 166597
+	}
+	736.1.1 = {
+		holder = 166598
+	}
+	750.1.1 = {
+		holder = 166597
+	}
+	761.1.1 = {
+		holder = 166599
+	}
+	763.1.1 = {
+		holder = 166603
+	}
+	770.1.1 = {
+		holder = 166601
+	}
+	782.1.1 = {
+		holder = 166600
+	}
+	783.1.1 = {
+		holder = 166602
+	}
+	785.1.1 = {
+		holder = 166604
+	}
+	820.1.1 = {
+		holder = 166605
+	}
+	834.1.1 = {
+		holder = 166606
+	}
+	837.1.1 = {
+		holder = 166607
+	}
+	839.1.1 = {
+		liege = "k_scotland"
+	}
+	843.1.1 = {
+		holder = 6018
+	}
+	858.1.1 = {
+		holder = 6022
+	}
+	863.1.1 = {
+		holder = 6016
+	}
+	877.1.1 = {
+		holder = 6024
+	}
+	889.1.1 = {
+		holder = 972
+	}
+	900.1.1 = {
+		holder = 6026
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	943.1.1 = {
+		holder = 974
+	}
+	954.1.1 = {
+		holder = 6028
+	}
+	962.1.1 = {
+		holder = 978
+	}
+	967.1.1 = {
+		holder = 6030
+	}
+	971.1.1 = {
+		holder = 976
+	}
+	997.1.1 = {
+		holder = 6004
+	}
+	1005.1.1 = {
+		holder = 980
+	}
+	1034.1.1 = {
+		holder = 982
+	}
+	1040.1.1 = {
+		holder = 5996
+	}
+	1057.1.1 = {
+		holder = 6006
+	}
+	1058.1.1 = {
+		holder = 984
+	}
+	1093.1.1 = {
+		holder = 986
+	}
+	1094.5.1 = {
+		holder = 988
+	}
+	1094.11.12 = {
+		holder = 986
+	}
+	1097.1.1 = {
+		holder = 202968
+	}
+	1107.1.8 = {
+		holder = 232678
+	}
+	1124.4.1 = {
+		holder = 202998
+	}
+	1153.5.24 = {
+		holder = 203000
+	}
+	1165.5.24 = {
+		holder = 202999
+	}
+	1214.12.4 = {
+		holder = 6900
+	}
+	1249.7.6 = {
+		holder = 6902
+	}
+	1286.3.19 = {
+		holder = 6907
+	}
+	1290.9.1 = {
+		holder = 230524
+	}
+	1296.1.1 = {
+		holder = 453501
+	}
+	1329.6.7 = {
+		holder = 453500
+	}
+}
+
+# c_crieff FORMERLY IN c_gowrie (barony b_crieff became its own county; history copied from c_gowrie)
+c_crieff = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	695.1.1 = {
+		liege = "d_moray"
+		holder = 166595
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 166597
+	}
+	736.1.1 = {
+		holder = 166598
+	}
+	750.1.1 = {
+		holder = 166597
+	}
+	761.1.1 = {
+		holder = 166599
+	}
+	763.1.1 = {
+		holder = 166603
+	}
+	770.1.1 = {
+		holder = 166601
+	}
+	782.1.1 = {
+		holder = 166600
+	}
+	783.1.1 = {
+		holder = 166602
+	}
+	785.1.1 = {
+		holder = 166604
+	}
+	820.1.1 = {
+		holder = 166605
+	}
+	834.1.1 = {
+		holder = 166606
+	}
+	837.1.1 = {
+		holder = 166607
+	}
+	839.1.1 = {
+		liege = "k_scotland"
+	}
+	843.1.1 = {
+		holder = 6018
+	}
+	858.1.1 = {
+		holder = 6022
+	}
+	863.1.1 = {
+		holder = 6016
+	}
+	877.1.1 = {
+		holder = 6024
+	}
+	889.1.1 = {
+		holder = 972
+	}
+	900.1.1 = {
+		holder = 6026
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	943.1.1 = {
+		holder = 974
+	}
+	954.1.1 = {
+		holder = 6028
+	}
+	962.1.1 = {
+		holder = 978
+	}
+	967.1.1 = {
+		holder = 6030
+	}
+	971.1.1 = {
+		holder = 976
+	}
+	997.1.1 = {
+		holder = 6004
+	}
+	1005.1.1 = {
+		holder = 980
+	}
+	1034.1.1 = {
+		holder = 982
+	}
+	1040.1.1 = {
+		holder = 5996
+	}
+	1057.1.1 = {
+		holder = 6006
+	}
+	1058.1.1 = {
+		holder = 984
+	}
+	1093.1.1 = {
+		holder = 986
+	}
+	1094.5.1 = {
+		holder = 988
+	}
+	1094.11.12 = {
+		holder = 986
+	}
+	1097.1.1 = {
+		holder = 202968
+	}
+	1107.1.8 = {
+		holder = 232678
+	}
+	1124.4.1 = {
+		holder = 202998
+	}
+	1153.5.24 = {
+		holder = 203000
+	}
+	1165.5.24 = {
+		holder = 202999
+	}
+	1214.12.4 = {
+		holder = 6900
+	}
+	1249.7.6 = {
+		holder = 6902
+	}
+	1286.3.19 = {
+		holder = 6907
+	}
+	1290.9.1 = {
+		holder = 230524
+	}
+	1296.1.1 = {
+		holder = 453501
+	}
+	1329.6.7 = {
+		holder = 453500
+	}
+}
+
 
 c_fife = {
+	210.1.1 = {
+		liege = "k_scotland"
+		holder = 166513
+		government = tribal_government
+	}
+	248.1.1 = {
+		holder = 166514
+	}
+	271.1.1 = {
+		holder = 166515
+	}
+	295.1.1 = {
+		holder = 166516
+	}
+	304.1.1 = {
+		holder = 166517
+	}
+	311.1.1 = {
+		holder = 166518
+	}
+	341.1.1 = {
+		holder = 166519
+	}
+	345.1.1 = {
+		holder = 166520
+	}
+	347.1.1 = {
+		holder = 166521
+	}
+	387.1.1 = {
+		holder = 166525
+	}
+	412.1.1 = {
+		holder = 166527
+	}
+	452.1.1 = {
+		holder = 166524
+	}
+	456.1.1 = {
+		holder = 166528
+	}
+	480.1.1 = {
+		holder = 166530
+	}
+	510.1.1 = {
+		holder = 166531
+	}
+	522.1.1 = {
+		holder = 166533
+	}
+	530.1.1 = {
+		holder = 166535
+	}
+	531.1.1 = {
+		holder = 166536
+	}
+	537.1.1 = {
+		holder = 166537
+	}
+	538.1.1 = {
+		holder = 166540
+	}
+	549.1.1 = {
+		holder = 166541
+	}
+	550.1.1 = {
+		holder = 166542
+	}
+	555.1.1 = {
+		liege = "d_albany"
+	}
+	580.1.1 = {
+		holder = 166553
+	}
+	627.1.1 = {
+		holder = 166554
+	}
+	668.1.1 = {
+		liege = "k_scotland"
+		holder = 166577
+	}
+	673.1.1 = {
+		holder = 166578
+	}
+	687.1.1 = {
+		holder = 166579
+	}
+	712.1.1 = {
+		holder = 166580
+	}
+	737.1.1 = {
+		holder = 166581
+	}
+	742.1.1 = {
+		holder = 166583
+	}
+	775.1.1 = {
+		holder = 166584
+	}
+	780.1.1 = {
+		holder = 166585
+	}
+	785.1.1 = {
+		holder = 166586
+	}
+	807.1.1 = {
+		holder = 166587
+	}
+	810.1.1 = {
+		holder = 166588
+	}
+	837.1.1 = {
+		holder = 166589
+	}
+	839.1.1 = {
+		holder = 166590
+	}
+	842.1.1 = {
+		holder = 166592
+	}
+	843.1.1 = {
+		holder = 166593
+	}
+	844.1.1 = {
+		holder = 166591
+	}
+	845.1.1 = {
+		holder = 166594
+	}
+	848.1.1 = {
+		liege = "k_scotland"
+		holder = 6018
+	}
+	858.1.1 = {
+		liege = "k_scotland"
+	}
+	858.1.1 = {
+		holder = 183511
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		holder = 131002
+	}
+	1098.1.1 = {
+		holder = 131004
+	}
+	1128.1.1 = {
+		holder = 202978
+	}
+	1133.1.1 = {
+		holder = 202977
+	}
+	1154.1.1 = {
+		holder = 203010
+	}
+	1204.1.1 = {
+		holder = 203033
+	}
+	1228.1.1 = {
+		holder = 7398
+	}
+	1266.1.1 = {
+		holder = 7399
+	}
+	1270.1.1 = {
+		holder = 453065
+	}
+	1288.1.1 = {
+		holder = 453010
+	}
+}
+
+# c_kircaldy FORMERLY IN c_fife (barony b_kircaldy became its own county; history copied from c_fife)
+c_kircaldy = {
+	210.1.1 = {
+		liege = "k_scotland"
+		holder = 166513
+		government = tribal_government
+	}
+	248.1.1 = {
+		holder = 166514
+	}
+	271.1.1 = {
+		holder = 166515
+	}
+	295.1.1 = {
+		holder = 166516
+	}
+	304.1.1 = {
+		holder = 166517
+	}
+	311.1.1 = {
+		holder = 166518
+	}
+	341.1.1 = {
+		holder = 166519
+	}
+	345.1.1 = {
+		holder = 166520
+	}
+	347.1.1 = {
+		holder = 166521
+	}
+	387.1.1 = {
+		holder = 166525
+	}
+	412.1.1 = {
+		holder = 166527
+	}
+	452.1.1 = {
+		holder = 166524
+	}
+	456.1.1 = {
+		holder = 166528
+	}
+	480.1.1 = {
+		holder = 166530
+	}
+	510.1.1 = {
+		holder = 166531
+	}
+	522.1.1 = {
+		holder = 166533
+	}
+	530.1.1 = {
+		holder = 166535
+	}
+	531.1.1 = {
+		holder = 166536
+	}
+	537.1.1 = {
+		holder = 166537
+	}
+	538.1.1 = {
+		holder = 166540
+	}
+	549.1.1 = {
+		holder = 166541
+	}
+	550.1.1 = {
+		holder = 166542
+	}
+	555.1.1 = {
+		liege = "d_albany"
+	}
+	580.1.1 = {
+		holder = 166553
+	}
+	627.1.1 = {
+		holder = 166554
+	}
+	668.1.1 = {
+		liege = "k_scotland"
+		holder = 166577
+	}
+	673.1.1 = {
+		holder = 166578
+	}
+	687.1.1 = {
+		holder = 166579
+	}
+	712.1.1 = {
+		holder = 166580
+	}
+	737.1.1 = {
+		holder = 166581
+	}
+	742.1.1 = {
+		holder = 166583
+	}
+	775.1.1 = {
+		holder = 166584
+	}
+	780.1.1 = {
+		holder = 166585
+	}
+	785.1.1 = {
+		holder = 166586
+	}
+	807.1.1 = {
+		holder = 166587
+	}
+	810.1.1 = {
+		holder = 166588
+	}
+	837.1.1 = {
+		holder = 166589
+	}
+	839.1.1 = {
+		holder = 166590
+	}
+	842.1.1 = {
+		holder = 166592
+	}
+	843.1.1 = {
+		holder = 166593
+	}
+	844.1.1 = {
+		holder = 166591
+	}
+	845.1.1 = {
+		holder = 166594
+	}
+	848.1.1 = {
+		liege = "k_scotland"
+		holder = 6018
+	}
+	858.1.1 = {
+		liege = "k_scotland"
+	}
+	858.1.1 = {
+		holder = 183511
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		holder = 131002
+	}
+	1098.1.1 = {
+		holder = 131004
+	}
+	1128.1.1 = {
+		holder = 202978
+	}
+	1133.1.1 = {
+		holder = 202977
+	}
+	1154.1.1 = {
+		holder = 203010
+	}
+	1204.1.1 = {
+		holder = 203033
+	}
+	1228.1.1 = {
+		holder = 7398
+	}
+	1266.1.1 = {
+		holder = 7399
+	}
+	1270.1.1 = {
+		holder = 453065
+	}
+	1288.1.1 = {
+		holder = 453010
+	}
+}
+
+# c_st_andrews FORMERLY IN c_fife (barony b_st_andrews became its own county; history copied from c_fife)
+c_st_andrews = {
 	210.1.1 = {
 		liege = "k_scotland"
 		holder = 166513
@@ -849,8 +1497,424 @@ c_strathearn = {
 	}
 }
 
+# c_callander FORMERLY IN c_strathearn (barony b_callander became its own county; history copied from c_strathearn)
+c_callander = {
+	210.1.1 = {
+		liege = "k_scotland"
+		holder = 166513
+		government = tribal_government
+	}
+	248.1.1 = {
+		holder = 166514
+	}
+	271.1.1 = {
+		holder = 166515
+	}
+	295.1.1 = {
+		holder = 166516
+	}
+	304.1.1 = {
+		holder = 166517
+	}
+	311.1.1 = {
+		holder = 166518
+	}
+	341.1.1 = {
+		holder = 166519
+	}
+	345.1.1 = {
+		holder = 166520
+	}
+	347.1.1 = {
+		holder = 166521
+	}
+	387.1.1 = {
+		holder = 166525
+	}
+	412.1.1 = {
+		holder = 166527
+	}
+	452.1.1 = {
+		holder = 166524
+	}
+	456.1.1 = {
+		holder = 166528
+	}
+	480.1.1 = {
+		holder = 166530
+	}
+	510.1.1 = {
+		holder = 166531
+	}
+	522.1.1 = {
+		holder = 166533
+	}
+	530.1.1 = {
+		holder = 166535
+	}
+	531.1.1 = {
+		holder = 166536
+	}
+	537.1.1 = {
+		holder = 166537
+	}
+	538.1.1 = {
+		holder = 166540
+	}
+	549.1.1 = {
+		holder = 166541
+	}
+	550.1.1 = {
+		holder = 166542
+	}
+	555.1.1 = {
+		liege = "d_albany"
+	}
+	580.1.1 = {
+		holder = 166553
+	}
+	627.1.1 = {
+		holder = 166554
+	}
+	668.1.1 = {
+		liege = "k_scotland"
+		holder = 166577
+	}
+	673.1.1 = {
+		holder = 166578
+	}
+	687.1.1 = {
+		holder = 166579
+	}
+	712.1.1 = {
+		holder = 166580
+	}
+	737.1.1 = {
+		holder = 166581
+	}
+	742.1.1 = {
+		holder = 166583
+	}
+	775.1.1 = {
+		holder = 166584
+	}
+	780.1.1 = {
+		holder = 166585
+	}
+	785.1.1 = {
+		holder = 166586
+	}
+	807.1.1 = {
+		holder = 166587
+	}
+	810.1.1 = {
+		holder = 166588
+	}
+	837.1.1 = {
+		holder = 166589
+	}
+	839.1.1 = {
+		holder = 166590
+	}
+	842.1.1 = {
+		holder = 166592
+	}
+	843.1.1 = {
+		holder = 166593
+	}
+	844.1.1 = {
+		holder = 166591
+	}
+	845.1.1 = {
+		holder = 166594
+	}
+	848.1.1 = {
+		liege = "k_scotland"
+		holder = 6018
+	}
+	858.1.1 = {
+		holder = 183528
+		liege = k_scotland
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1040.1.1 = {
+		holder = 82011
+	}
+	1085.1.2 = {
+		holder = 82012
+	}
+	1112.1.2 = {
+		holder = 82013
+	}
+	1150.1.2 = {
+		holder = 82014
+	}
+	1171.1.2 = {
+		holder = 82016
+	}
+	1223.1.1 = {
+		holder = 82023
+	}
+	1245.7.1 = {
+		holder = 82030
+	}
+	1271.9.1 = {
+		holder = 82033
+	}
+	1313.1.28 = {
+		holder = 450821
+	}
+	1329.1.1 = {
+		holder = 450820 #Mael-Iosa
+	}
+	1334.6.1 = {
+		holder = 453500
+	}
+}
+
+# c_clackmannan FORMERLY IN c_strathearn (barony b_clackmannan became its own county; history copied from c_strathearn)
+c_clackmannan = {
+	210.1.1 = {
+		liege = "k_scotland"
+		holder = 166513
+		government = tribal_government
+	}
+	248.1.1 = {
+		holder = 166514
+	}
+	271.1.1 = {
+		holder = 166515
+	}
+	295.1.1 = {
+		holder = 166516
+	}
+	304.1.1 = {
+		holder = 166517
+	}
+	311.1.1 = {
+		holder = 166518
+	}
+	341.1.1 = {
+		holder = 166519
+	}
+	345.1.1 = {
+		holder = 166520
+	}
+	347.1.1 = {
+		holder = 166521
+	}
+	387.1.1 = {
+		holder = 166525
+	}
+	412.1.1 = {
+		holder = 166527
+	}
+	452.1.1 = {
+		holder = 166524
+	}
+	456.1.1 = {
+		holder = 166528
+	}
+	480.1.1 = {
+		holder = 166530
+	}
+	510.1.1 = {
+		holder = 166531
+	}
+	522.1.1 = {
+		holder = 166533
+	}
+	530.1.1 = {
+		holder = 166535
+	}
+	531.1.1 = {
+		holder = 166536
+	}
+	537.1.1 = {
+		holder = 166537
+	}
+	538.1.1 = {
+		holder = 166540
+	}
+	549.1.1 = {
+		holder = 166541
+	}
+	550.1.1 = {
+		holder = 166542
+	}
+	555.1.1 = {
+		liege = "d_albany"
+	}
+	580.1.1 = {
+		holder = 166553
+	}
+	627.1.1 = {
+		holder = 166554
+	}
+	668.1.1 = {
+		liege = "k_scotland"
+		holder = 166577
+	}
+	673.1.1 = {
+		holder = 166578
+	}
+	687.1.1 = {
+		holder = 166579
+	}
+	712.1.1 = {
+		holder = 166580
+	}
+	737.1.1 = {
+		holder = 166581
+	}
+	742.1.1 = {
+		holder = 166583
+	}
+	775.1.1 = {
+		holder = 166584
+	}
+	780.1.1 = {
+		holder = 166585
+	}
+	785.1.1 = {
+		holder = 166586
+	}
+	807.1.1 = {
+		holder = 166587
+	}
+	810.1.1 = {
+		holder = 166588
+	}
+	837.1.1 = {
+		holder = 166589
+	}
+	839.1.1 = {
+		holder = 166590
+	}
+	842.1.1 = {
+		holder = 166592
+	}
+	843.1.1 = {
+		holder = 166593
+	}
+	844.1.1 = {
+		holder = 166591
+	}
+	845.1.1 = {
+		holder = 166594
+	}
+	848.1.1 = {
+		liege = "k_scotland"
+		holder = 6018
+	}
+	858.1.1 = {
+		holder = 183528
+		liege = k_scotland
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1040.1.1 = {
+		holder = 82011
+	}
+	1085.1.2 = {
+		holder = 82012
+	}
+	1112.1.2 = {
+		holder = 82013
+	}
+	1150.1.2 = {
+		holder = 82014
+	}
+	1171.1.2 = {
+		holder = 82016
+	}
+	1223.1.1 = {
+		holder = 82023
+	}
+	1245.7.1 = {
+		holder = 82030
+	}
+	1271.9.1 = {
+		holder = 82033
+	}
+	1313.1.28 = {
+		holder = 450821
+	}
+	1329.1.1 = {
+		holder = 450820 #Mael-Iosa
+	}
+	1334.6.1 = {
+		holder = 453500
+	}
+}
+
 
 c_atholl = {
+	760.1.1 = {
+		liege = "d_moray"
+		holder = 166618
+		government = tribal_government
+	}
+	848.1.1 = {
+		liege = "k_scotland"
+		holder = 6018
+	}
+	858.1.1 = {
+		holder = 183518
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1058.1.1 = {
+		liege = k_scotland
+		holder = 994
+	}
+	1130.1.1 = {
+		holder = 7390
+	}
+	1153.1.1 = {
+		holder = 7389
+	}
+	1190.1.1 = {
+		holder = 7411
+	}
+	1211.1.1 = {
+		holder = 7384
+	}
+	1235.1.1 = {
+		holder = 7383
+	}
+	1242.1.1 = {
+		holder = 7385
+	}
+	1254.1.1 = {
+		holder = 7370
+	}
+	1264.1.1 = {
+		holder = 7366
+	}
+	1270.8.6 = {
+		holder = 453038
+	}
+	1306.11.7 = {
+		holder = 453039
+	}
+	1308.1.1 = {
+		holder = 453501 # Robert de Bruce
+	}
+	1320.1.1 = {
+		holder = 453075 # John Campbell
+	}
+	1333.7.19 = {
+		holder = 453500 # David II of Scotland
+	}
+}
+
+# c_aberfeldy FORMERLY IN c_atholl (barony b_aberfeldy became its own county; history copied from c_atholl)
+c_aberfeldy = {
 	760.1.1 = {
 		liege = "d_moray"
 		holder = 166618
@@ -1054,8 +2118,594 @@ c_angus = {
 
 }
 
+# c_kirriemuir FORMERLY IN c_angus (barony b_kirriemuir became its own county; history copied from c_angus)
+c_kirriemuir = {
+	695.1.1 = {
+		liege = "d_moray"
+		holder = 166595
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 166597
+	}
+	736.1.1 = {
+		holder = 166598
+	}
+	750.1.1 = {
+		holder = 166597
+	}
+	761.1.1 = {
+		holder = 166599
+	}
+	763.1.1 = {
+		holder = 166603
+	}
+	770.1.1 = {
+		holder = 166601
+	}
+	782.1.1 = {
+		holder = 166600
+	}
+	783.1.1 = {
+		holder = 166602
+	}
+	785.1.1 = {
+		holder = 166604
+	}
+	820.1.1 = {
+		holder = 166605
+	}
+	834.1.1 = {
+		holder = 166606
+	}
+	837.1.1 = {
+		holder = 166607
+	}
+	839.1.1 = {
+		liege = "k_scotland"
+	}
+	843.1.1 = {
+		holder = 6018
+	}
+	858.1.1 = {
+		holder = 6022
+	}
+	863.1.1 = {
+		holder = 6016
+	}
+	877.1.1 = {
+		holder = 6024
+	}
+	889.1.1 = {
+		holder = 972
+	}
+	900.1.1 = {
+		holder = 6026
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	943.1.1 = {
+		holder = 974
+	}
+	954.1.1 = {
+		holder = 6028
+	}
+	962.1.1 = {
+		holder = 978
+	}
+	967.1.1 = {
+		holder = 6030
+	}
+	971.1.1 = {
+		holder = 976
+	}
+	997.1.1 = {
+		holder = 6004
+	}
+	1005.1.1 = {
+		holder = 980
+	}
+	1034.1.1 = {
+		holder = 982
+	}
+	1040.1.1 = {
+		holder = 5996
+	}
+	1057.1.1 = {
+		holder = 6006
+	}
+	1058.1.1 = {
+		liege = k_scotland
+		holder = 994
+	}
+	1093.1.1 = {
+		holder = 986
+	}
+	1094.5.1 = {
+		holder = 988
+	}
+	1094.11.12 = {
+		holder = 986
+	}
+	1097.1.1 = {
+		holder = 202968
+	}
+	1107.1.8 = {
+		holder = 232678
+	}
+	1124.4.1 = {
+		holder = 202998
+	}
+	1150.1.1 = {
+		holder = 203021 # Gille Brigte, Earl of Angus
+	}
+	1214.12.4 = {
+		holder = 6900
+	}
+	1249.7.6 = {
+		holder = 6902
+	}
+	1286.3.19 = {
+		holder = 6907
+	}
+	1290.9.1 = {
+		holder = 230524
+	}
+	1296.1.1 = {
+		holder = 453501
+	}
+	1329.6.7 = {
+		holder = 453500
+	}
+
+}
+
+# c_mar FORMERLY IN c_angus (barony b_mar became its own county; history copied from c_angus)
+c_mar = {
+	695.1.1 = {
+		liege = "d_moray"
+		holder = 166595
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 166597
+	}
+	736.1.1 = {
+		holder = 166598
+	}
+	750.1.1 = {
+		holder = 166597
+	}
+	761.1.1 = {
+		holder = 166599
+	}
+	763.1.1 = {
+		holder = 166603
+	}
+	770.1.1 = {
+		holder = 166601
+	}
+	782.1.1 = {
+		holder = 166600
+	}
+	783.1.1 = {
+		holder = 166602
+	}
+	785.1.1 = {
+		holder = 166604
+	}
+	820.1.1 = {
+		holder = 166605
+	}
+	834.1.1 = {
+		holder = 166606
+	}
+	837.1.1 = {
+		holder = 166607
+	}
+	839.1.1 = {
+		liege = "k_scotland"
+	}
+	843.1.1 = {
+		holder = 6018
+	}
+	858.1.1 = {
+		holder = 6022
+	}
+	863.1.1 = {
+		holder = 6016
+	}
+	877.1.1 = {
+		holder = 6024
+	}
+	889.1.1 = {
+		holder = 972
+	}
+	900.1.1 = {
+		holder = 6026
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	943.1.1 = {
+		holder = 974
+	}
+	954.1.1 = {
+		holder = 6028
+	}
+	962.1.1 = {
+		holder = 978
+	}
+	967.1.1 = {
+		holder = 6030
+	}
+	971.1.1 = {
+		holder = 976
+	}
+	997.1.1 = {
+		holder = 6004
+	}
+	1005.1.1 = {
+		holder = 980
+	}
+	1034.1.1 = {
+		holder = 982
+	}
+	1040.1.1 = {
+		holder = 5996
+	}
+	1057.1.1 = {
+		holder = 6006
+	}
+	1058.1.1 = {
+		liege = k_scotland
+		holder = 994
+	}
+	1093.1.1 = {
+		holder = 986
+	}
+	1094.5.1 = {
+		holder = 988
+	}
+	1094.11.12 = {
+		holder = 986
+	}
+	1097.1.1 = {
+		holder = 202968
+	}
+	1107.1.8 = {
+		holder = 232678
+	}
+	1124.4.1 = {
+		holder = 202998
+	}
+	1150.1.1 = {
+		holder = 203021 # Gille Brigte, Earl of Angus
+	}
+	1214.12.4 = {
+		holder = 6900
+	}
+	1249.7.6 = {
+		holder = 6902
+	}
+	1286.3.19 = {
+		holder = 6907
+	}
+	1290.9.1 = {
+		holder = 230524
+	}
+	1296.1.1 = {
+		holder = 453501
+	}
+	1329.6.7 = {
+		holder = 453500
+	}
+
+}
+
 
 c_mearns = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	695.1.1 = {
+		liege = "d_moray"
+		holder = 166595
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 166597
+	}
+	736.1.1 = {
+		holder = 166598
+	}
+	750.1.1 = {
+		holder = 166597
+	}
+	761.1.1 = {
+		holder = 166599
+	}
+	763.1.1 = {
+		holder = 166603
+	}
+	770.1.1 = {
+		holder = 166601
+	}
+	782.1.1 = {
+		holder = 166600
+	}
+	783.1.1 = {
+		holder = 166602
+	}
+	785.1.1 = {
+		holder = 166604
+	}
+	820.1.1 = {
+		holder = 166605
+	}
+	834.1.1 = {
+		holder = 166606
+	}
+	837.1.1 = {
+		holder = 166607
+	}
+	839.1.1 = {
+		liege = "k_scotland"
+	}
+	843.1.1 = {
+		holder = 6018
+	}
+	858.1.1 = {
+		holder = 6022
+	}
+	863.1.1 = {
+		holder = 6016
+	}
+	877.1.1 = {
+		holder = 6024
+	}
+	889.1.1 = {
+		holder = 972
+	}
+	900.1.1 = {
+		holder = 6026
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	943.1.1 = {
+		holder = 974
+	}
+	954.1.1 = {
+		holder = 6028
+	}
+	962.1.1 = {
+		holder = 978
+	}
+	967.1.1 = {
+		holder = 6030
+	}
+	971.1.1 = {
+		holder = 976
+	}
+	997.1.1 = {
+		holder = 6004
+	}
+	1005.1.1 = {
+		holder = 980
+	}
+	1034.1.1 = {
+		holder = 982
+	}
+	1040.1.1 = {
+		holder = 5996
+	}
+	1057.1.1 = {
+		holder = 6006
+	}
+	1058.1.1 = {
+		liege = k_scotland
+		holder = 994
+	}
+	1093.1.1 = {
+		holder = 986
+	}
+	1094.5.1 = {
+		holder = 988
+	}
+	1094.11.12 = {
+		holder = 986
+	}
+	1097.1.1 = {
+		holder = 202968
+	}
+	1107.1.8 = {
+		holder = 232678
+	}
+	1124.4.1 = {
+		holder = 202998
+	}
+	1153.5.24 = {
+		holder = 203000
+	}
+	1165.5.24 = {
+		holder = 202999
+	}
+	1214.12.4 = {
+		holder = 6900
+	}
+	1249.7.6 = {
+		holder = 6902
+	}
+	1286.3.19 = {
+		holder = 6907
+	}
+	1290.9.1 = {
+		holder = 230524
+	}
+	1296.1.1 = {
+		holder = 453501
+	}
+	1329.6.7 = {
+		holder = 453500
+	}
+
+}
+
+# c_kincardine FORMERLY IN c_mearns (barony b_kincardine became its own county; history copied from c_mearns)
+c_kincardine = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	695.1.1 = {
+		liege = "d_moray"
+		holder = 166595
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 166597
+	}
+	736.1.1 = {
+		holder = 166598
+	}
+	750.1.1 = {
+		holder = 166597
+	}
+	761.1.1 = {
+		holder = 166599
+	}
+	763.1.1 = {
+		holder = 166603
+	}
+	770.1.1 = {
+		holder = 166601
+	}
+	782.1.1 = {
+		holder = 166600
+	}
+	783.1.1 = {
+		holder = 166602
+	}
+	785.1.1 = {
+		holder = 166604
+	}
+	820.1.1 = {
+		holder = 166605
+	}
+	834.1.1 = {
+		holder = 166606
+	}
+	837.1.1 = {
+		holder = 166607
+	}
+	839.1.1 = {
+		liege = "k_scotland"
+	}
+	843.1.1 = {
+		holder = 6018
+	}
+	858.1.1 = {
+		holder = 6022
+	}
+	863.1.1 = {
+		holder = 6016
+	}
+	877.1.1 = {
+		holder = 6024
+	}
+	889.1.1 = {
+		holder = 972
+	}
+	900.1.1 = {
+		holder = 6026
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	943.1.1 = {
+		holder = 974
+	}
+	954.1.1 = {
+		holder = 6028
+	}
+	962.1.1 = {
+		holder = 978
+	}
+	967.1.1 = {
+		holder = 6030
+	}
+	971.1.1 = {
+		holder = 976
+	}
+	997.1.1 = {
+		holder = 6004
+	}
+	1005.1.1 = {
+		holder = 980
+	}
+	1034.1.1 = {
+		holder = 982
+	}
+	1040.1.1 = {
+		holder = 5996
+	}
+	1057.1.1 = {
+		holder = 6006
+	}
+	1058.1.1 = {
+		liege = k_scotland
+		holder = 994
+	}
+	1093.1.1 = {
+		holder = 986
+	}
+	1094.5.1 = {
+		holder = 988
+	}
+	1094.11.12 = {
+		holder = 986
+	}
+	1097.1.1 = {
+		holder = 202968
+	}
+	1107.1.8 = {
+		holder = 232678
+	}
+	1124.4.1 = {
+		holder = 202998
+	}
+	1153.5.24 = {
+		holder = 203000
+	}
+	1165.5.24 = {
+		holder = 202999
+	}
+	1214.12.4 = {
+		holder = 6900
+	}
+	1249.7.6 = {
+		holder = 6902
+	}
+	1286.3.19 = {
+		holder = 6907
+	}
+	1290.9.1 = {
+		holder = 230524
+	}
+	1296.1.1 = {
+		holder = 453501
+	}
+	1329.6.7 = {
+		holder = 453500
+	}
+
+}
+
+# c_ballater FORMERLY IN c_mearns (barony b_ballater became its own county; history copied from c_mearns)
+c_ballater = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 9 }
 	1178.1.1 = { change_prosperity_level = 20 }
@@ -1393,6 +3043,135 @@ c_isle_of_man = {
 
 }
 
+# c_ramsey FORMERLY IN c_isle_of_man (barony b_ramsey became its own county; history copied from c_isle_of_man)
+c_ramsey = {
+	431.1.1 = {
+		holder = 159935 #Dingad ap Tudwal
+		government = tribal_government
+	}
+	481.1.1 = {
+		holder = 159936 #Senyllt ap Dingad
+	}
+	501.1.1 = {
+		holder = 159937 #Neithon ap Senyllt
+	}
+	549.1.1 = {
+		holder = 159938 #Rhun ap Neithon
+	}
+	577.1.1 = {
+		holder = 159939 #Tudwal ap Rhun
+	}
+	598.1.1 = {
+		holder = 159940 #Anllech ap Tudwal
+	}
+	634.1.1 = {
+		holder = 159941 #Cynin ap Anllech
+	}
+	650.1.1 = {
+		holder = 159942 #Merfyn ap Cynin
+	}
+	681.1.1 = {
+		holder = 159943 #Anarawd Gwalchcrwn ap Merfyn
+	}
+	691.1.1 = {
+		holder = 159934 #Tudwal ap Anarawd
+	}
+	720.1.1 = {
+		holder = 159029 #Sandde ap Algwyn
+	}
+	730.1.1 = {
+		holder = 159028 #Elidyr ap Sandde
+	}
+	#750.1.1 = {
+	#	de_jure_liege = "d_gwynedd"
+	#}
+	800.1.1 = {
+		holder = 159026 #Gwriad ap Elidyr, King of Manaw
+	}
+	825.1.1 = {
+		holder = 159027 #Merfyn ap Gwriad, father of Rhodri Mawr
+	}
+	#839.1.1 = {
+	#	de_jure_liege = "d_western_isles"
+	#}
+	855.1.1 = {
+		liege = "d_western_isles"
+		holder = 168610
+	}
+	935.1.1 = {
+		liege = 0
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		holder = 131524
+	}
+	1074.1.1 = {
+		holder = 131526
+	}
+	
+	1079.1.1 = {
+		holder = 5788
+	}
+	1099.1.1 = {
+		holder = 202511
+	}
+	1103.1.25 = {
+		holder = 7395
+	}
+	1110.1.1 = {
+		holder = 220023
+	}
+	1153.1.1 = {
+		holder = 220021 # Gudrod Crovan
+	}
+	1164.1.1 = {
+		liege = 0
+	}
+	1187.11.23 = {
+		holder = 220022
+	}
+	1229.1.1 = {
+		holder = 220046
+	}
+	1237.1.1 = {
+		holder = 7394
+	}
+	1248.1.1 = {
+		holder = 7393
+	}
+	1249.1.1 = {
+		holder = 7392
+	}
+	1266.1.1 = {
+		liege = "k_scotland"
+		holder = 6902
+	}
+	1286.3.19 = {
+		liege = "k_england"
+		holder = 454520
+	}
+	1293.1.1 = {
+		liege = "k_scotland"
+		holder = 230524
+	}
+	1296.1.1 = {
+		liege = "k_england"
+		holder = 454520
+	}
+	1307.1.2 = {
+		holder = 454510
+	}
+	1317.1.1 = {
+		liege = "k_scotland"
+		holder = 453501
+	}
+	1329.6.7 = {
+		liege = "k_england"
+		holder = 420021
+	}
+
+}
+
 
 d_galloway = {
 	355.1.1 = {
@@ -1578,8 +3357,187 @@ c_galloway = {
 	}
 }
 
+# c_sanquhar FORMERLY IN c_galloway (barony b_sanquhar became its own county; history copied from c_galloway)
+c_sanquhar = {
+	765.1.1 = {
+		liege = "d_northumberland"
+		holder = 205246
+		government = tribal_government
+	}
+	849.1.1 = {
+		liege = "d_galloway"
+	}
+	849.1.1 = {
+		holder = 163104
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.2 = {
+		liege = "d_western_isles"
+	}
+	1066.1.3 = {
+		holder = 131525
+	}
+	1072.1.1 = {
+		holder = 131526
+	}
+	1098.1.1 = {
+		liege = "d_galloway"
+	}
+	1098.1.1 = {
+		holder = 203560
+	}
+	1161.1.1 = {
+		holder = 203555
+	}
+	1174.1.1 = {
+		holder = 203570
+	}
+	1200.12.12 = {
+		holder = 203572
+	}
+	1236.1.2 = {
+		liege = k_scotland
+		holder = 230523
+	}
+	1268.10.25 = {
+		holder = 230524
+	}
+	1296.1.1 = {
+		holder = 453501
+	}
+	1329.6.7 = {
+		holder = 453500
+	}
+}
+
+# c_wigtown FORMERLY IN c_galloway (barony b_wigtown became its own county; history copied from c_galloway)
+c_wigtown = {
+	765.1.1 = {
+		liege = "d_northumberland"
+		holder = 205246
+		government = tribal_government
+	}
+	849.1.1 = {
+		liege = "d_galloway"
+	}
+	849.1.1 = {
+		holder = 163104
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.2 = {
+		liege = "d_western_isles"
+	}
+	1066.1.3 = {
+		holder = 131525
+	}
+	1072.1.1 = {
+		holder = 131526
+	}
+	1098.1.1 = {
+		liege = "d_galloway"
+	}
+	1098.1.1 = {
+		holder = 203560
+	}
+	1161.1.1 = {
+		holder = 203555
+	}
+	1174.1.1 = {
+		holder = 203570
+	}
+	1200.12.12 = {
+		holder = 203572
+	}
+	1236.1.2 = {
+		liege = k_scotland
+		holder = 230523
+	}
+	1268.10.25 = {
+		holder = 230524
+	}
+	1296.1.1 = {
+		holder = 453501
+	}
+	1329.6.7 = {
+		holder = 453500
+	}
+}
+
 
 c_carrick = {
+	765.1.1 = {
+		liege = "d_northumberland"
+		holder = 205246
+		government = tribal_government
+	}
+	849.1.1 = {
+		liege = "d_galloway"
+	}
+	849.1.1 = {
+		holder = 163104
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "d_western_isles"
+	}
+	1066.1.1 = {
+		holder = 131526
+	}
+	1093.1.1 = {
+		holder = 5788
+	}
+	1098.1.1 = {
+		liege = "d_galloway"
+	}
+	1098.1.1 = {
+		holder = 203560
+	}
+	1161.1.1 = {
+		holder = 203555
+	}
+	1174.1.1 = {
+		holder = 203550
+	}
+	1185.1.2 = {
+		holder = 203540
+	}
+	1236.1.2 = {
+		liege = k_scotland
+	}
+	1250.1.2 = {
+		holder = 203542
+	}
+	1256.1.2 = {
+		holder = 203543
+	}
+	1292.11.9 = {
+		holder = 453501
+	}
+	1314.1.1 = {
+		holder = 453515
+	}
+	1318.1.1 = {
+		holder = 453501
+	}
+	1328.1.1 = {
+		holder = 453500
+	}
+	1329.6.7 = {
+		holder = 453517
+	}
+	1333.1.1 = {
+		holder = 453518
+	}
+}
+
+# c_girvan FORMERLY IN c_carrick (barony b_girvan became its own county; history copied from c_carrick)
+c_girvan = {
 	765.1.1 = {
 		liege = "d_northumberland"
 		holder = 205246
@@ -1719,6 +3677,150 @@ c_ayrshire = {
 
 }
 
+# c_strathgryte FORMERLY IN c_ayrshire (barony b_strathgryte became its own county; history copied from c_ayrshire)
+c_strathgryte = {
+	765.1.1 = {
+		liege = "d_northumberland"
+		holder = 205246
+		government = tribal_government
+	}
+	849.1.1 = {
+		liege = "d_galloway"
+	}
+	849.1.1 = {
+		holder = 163104
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1058.1.1 = {
+		holder = 984 # Malcolm Canmore
+	}
+	1066.1.1 = {
+		liege = "d_western_isles"
+	}
+	1066.1.1 = {
+		holder = 131526
+	}
+	1093.1.1 = {
+		holder = 5788
+	}
+	1098.1.1 = {
+		liege = "d_galloway"
+	}
+	1098.1.1 = {
+		holder = 203560
+	}
+	1161.1.1 = {
+		holder = 203027 # Walter Stewart
+		liege = k_scotland
+	}
+	1177.1.1 = {
+		holder = 203011 # Alan Stewart
+	}
+	1185.1.2 = {
+		holder = 203540
+	}
+	1250.1.2 = {
+		holder = 203542
+	}
+	1256.1.2 = {
+		holder = 203543
+	}
+	1292.11.9 = {
+		holder = 453501
+	}
+	1314.1.1 = {
+		holder = 453515
+	}
+	1318.1.1 = {
+		holder = 453501
+	}
+	1328.1.1 = {
+		holder = 453500
+	}
+	1329.6.7 = {
+		holder = 453517
+	}
+	1333.1.1 = {
+		holder = 453518
+	}
+	
+
+}
+
+# c_cunningham FORMERLY IN c_ayrshire (barony b_cunningham became its own county; history copied from c_ayrshire)
+c_cunningham = {
+	765.1.1 = {
+		liege = "d_northumberland"
+		holder = 205246
+		government = tribal_government
+	}
+	849.1.1 = {
+		liege = "d_galloway"
+	}
+	849.1.1 = {
+		holder = 163104
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1058.1.1 = {
+		holder = 984 # Malcolm Canmore
+	}
+	1066.1.1 = {
+		liege = "d_western_isles"
+	}
+	1066.1.1 = {
+		holder = 131526
+	}
+	1093.1.1 = {
+		holder = 5788
+	}
+	1098.1.1 = {
+		liege = "d_galloway"
+	}
+	1098.1.1 = {
+		holder = 203560
+	}
+	1161.1.1 = {
+		holder = 203027 # Walter Stewart
+		liege = k_scotland
+	}
+	1177.1.1 = {
+		holder = 203011 # Alan Stewart
+	}
+	1185.1.2 = {
+		holder = 203540
+	}
+	1250.1.2 = {
+		holder = 203542
+	}
+	1256.1.2 = {
+		holder = 203543
+	}
+	1292.11.9 = {
+		holder = 453501
+	}
+	1314.1.1 = {
+		holder = 453515
+	}
+	1318.1.1 = {
+		holder = 453501
+	}
+	1328.1.1 = {
+		holder = 453500
+	}
+	1329.6.7 = {
+		holder = 453517
+	}
+	1333.1.1 = {
+		holder = 453518
+	}
+	
+
+}
+
 
 c_annandale = {
 	765.1.1 = {
@@ -1743,8 +3845,264 @@ c_annandale = {
 	}
 }
 
+# c_dumfries FORMERLY IN c_annandale (barony b_dumfries became its own county; history copied from c_annandale)
+c_dumfries = {
+	765.1.1 = {
+		holder = 205050
+		liege = d_northumberland
+	}
+	862.1.1 = {
+		holder = 163103
+	}
+	867.1.1 = {
+		holder = 6875 # Aelfgar
+	}
+	1018.1.2 = {
+		holder = 166433
+	}
+	1113.1.1 = {
+		holder = 144949 # Robert de Brus, 1st Lord of Annandale
+		liege = "k_scotland"
+	}
+	1141.1.1 = {
+		holder = 144948 # Robert de Brus, 2nd Lord of Annandale
+	}
+}
+
 
 c_lennox = {
+	355.1.1 = {
+		holder = 166466
+	}
+	384.1.1 = {
+		holder = 166465
+	}
+	412.1.1 = {
+		holder = 166464
+	}
+	436.1.1 = {
+		holder = 166463
+	}
+	488.1.1 = {
+		holder = 166462
+	}
+	501.1.1 = {
+		holder = 166461
+	}
+	525.1.1 = {
+		holder = 166459
+	}
+	535.1.1 = {
+		holder = 166458
+	}
+	562.1.1 = {
+		holder = 166457
+	}
+	612.1.1 = {
+		holder = 166456
+	}
+	618.1.1 = {
+		holder = 166455
+	}
+	620.1.1 = {
+		holder = 166454
+	}
+	627.1.1 = {
+		holder = 166453
+	}
+	652.1.1 = {
+		holder = 166452
+	}
+	658.1.1 = {
+		holder = 166451
+	}
+	686.1.1 = {
+		holder = 166450
+	}
+	694.1.1 = {
+		holder = 166449
+	}
+	722.1.1 = {
+		holder = 166448
+	}
+	752.1.1 = {
+		holder = 159021
+	}
+	754.1.1 = {
+		holder = 166447
+	}
+	760.1.1 = {
+		holder = 166446
+	}
+	804.1.1 = {
+		holder = 166445
+	}
+	835.1.1 = {
+		holder = 166444
+	}
+	851.1.1 = {
+		holder = 163104
+	}
+	872.1.1 = {
+		holder = 166442
+	}
+	878.1.1 = {
+		holder = 166441
+	}
+	889.1.1 = {
+		holder = 166440
+	}
+	916.1.1 = {
+		holder = 166439
+	}
+	934.1.1 = {
+		holder = 166438
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	937.1.1 = {
+		holder = 166439
+	}
+	941.1.1 = {
+		holder = 166437
+	}
+	973.1.1 = {
+		holder = 166434
+	}
+	997.1.1 = {
+		holder = 131110
+	}
+	1018.1.2 = {
+		holder = 166433
+	}
+	1058.1.1 = {
+		holder = 984 # Malcolm Canmore
+	}
+	1178.1.1 = {
+		holder = 203520 # Granted to David of Scotland by his brother, King William
+		liege = "k_scotland"
+	}
+}
+
+# c_glasgow FORMERLY IN c_lennox (barony b_glasgow became its own county; history copied from c_lennox)
+c_glasgow = {
+	355.1.1 = {
+		holder = 166466
+	}
+	384.1.1 = {
+		holder = 166465
+	}
+	412.1.1 = {
+		holder = 166464
+	}
+	436.1.1 = {
+		holder = 166463
+	}
+	488.1.1 = {
+		holder = 166462
+	}
+	501.1.1 = {
+		holder = 166461
+	}
+	525.1.1 = {
+		holder = 166459
+	}
+	535.1.1 = {
+		holder = 166458
+	}
+	562.1.1 = {
+		holder = 166457
+	}
+	612.1.1 = {
+		holder = 166456
+	}
+	618.1.1 = {
+		holder = 166455
+	}
+	620.1.1 = {
+		holder = 166454
+	}
+	627.1.1 = {
+		holder = 166453
+	}
+	652.1.1 = {
+		holder = 166452
+	}
+	658.1.1 = {
+		holder = 166451
+	}
+	686.1.1 = {
+		holder = 166450
+	}
+	694.1.1 = {
+		holder = 166449
+	}
+	722.1.1 = {
+		holder = 166448
+	}
+	752.1.1 = {
+		holder = 159021
+	}
+	754.1.1 = {
+		holder = 166447
+	}
+	760.1.1 = {
+		holder = 166446
+	}
+	804.1.1 = {
+		holder = 166445
+	}
+	835.1.1 = {
+		holder = 166444
+	}
+	851.1.1 = {
+		holder = 163104
+	}
+	872.1.1 = {
+		holder = 166442
+	}
+	878.1.1 = {
+		holder = 166441
+	}
+	889.1.1 = {
+		holder = 166440
+	}
+	916.1.1 = {
+		holder = 166439
+	}
+	934.1.1 = {
+		holder = 166438
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	937.1.1 = {
+		holder = 166439
+	}
+	941.1.1 = {
+		holder = 166437
+	}
+	973.1.1 = {
+		holder = 166434
+	}
+	997.1.1 = {
+		holder = 131110
+	}
+	1018.1.2 = {
+		holder = 166433
+	}
+	1058.1.1 = {
+		holder = 984 # Malcolm Canmore
+	}
+	1178.1.1 = {
+		holder = 203520 # Granted to David of Scotland by his brother, King William
+		liege = "k_scotland"
+	}
+}
+
+# c_meneith FORMERLY IN c_lennox (barony b_meneith became its own county; history copied from c_lennox)
+c_meneith = {
 	355.1.1 = {
 		holder = 166466
 	}
@@ -2271,8 +4629,812 @@ c_inner_hebrides = {
 	}
 }
 
+# c_arran FORMERLY IN c_inner_hebrides (barony b_arran became its own county; history copied from c_inner_hebrides)
+c_arran = {
+	#Dal Riata
+	490.1.1 = {
+		holder = 166468
+		government = tribal_government
+	}
+	497.1.1 = {
+		holder = 83574
+	}
+	501.1.1 = {
+		holder = 83575
+	}
+	507.1.1 = {
+		holder = 166469
+	}
+	540.1.1 = {
+		holder = 83576
+	}
+	560.1.1 = {
+		holder = 166470
+	}
+	574.1.1 = {
+		holder = 83577
+	}
+	606.1.1 = {
+		holder = 166471
+	}
+	622.1.1 = {
+		holder = 83578
+	}
+	629.7.1 = {
+		holder = 83579
+	}
+	642.1.1 = {
+		holder = 166472
+	}
+	649.1.1 = {
+		holder = 166474
+	}
+	654.1.1 = {
+		holder = 166475
+	}
+	660.1.1 = {
+		holder = 83580
+	}
+	672.1.1 = {
+		holder = 166476
+	}
+	689.1.1 = {
+		holder = 166477
+	}
+	696.1.1 = {
+		holder = 166484
+	}
+	697.1.1 = {
+		holder = 83581
+	}
+	697.7.1 = {
+		holder = 166485
+	}
+	698.1.1 = {
+		holder = 166489
+	}
+	700.1.1 = {
+		holder = 166490
+	}
+	707.1.1 = {
+		holder = 166491
+	}
+	721.1.1 = {
+		holder = 166486
+	}
+	723.1.1 = {
+		holder = 166492
+	}
+	726.1.1 = {
+		holder = 83582
+	}
+	733.1.1 = {
+		holder = 166493
+	}
+	736.1.1 = {
+		liege = "k_scotland"
+	}
+	736.1.1 = {
+		holder = 166494
+	}
+	738.1.1 = {
+		holder = 166495
+	}
+	740.1.1 = {
+		holder = 166496
+	}
+	741.1.1 = {
+		holder = 166498
+	}
+	749.1.1 = {
+		holder = 166499
+	}
+	762.1.1 = {
+		liege = 0
+	}
+	762.1.1 = {
+		holder = 83583
+	}
+	778.1.1 = {
+		holder = 166508
+	}
+	781.1.1 = {
+		holder = 83584
+	}
+	791.1.1 = {
+		holder = 166500
+	}
+	792.1.1 = {
+		holder = 166509
+	}
+	794.1.1 = {
+		holder = 166501
+	}
+	805.1.1 = {
+		holder = 166504
+	}
+	807.1.1 = {
+		holder = 166507
+	}
+	811.1.1 = {
+		holder = 166510
+	}
+	833.1.1 = {
+		holder = 166511
+	}
+	834.1.1 = {
+		holder = 166512
+	}
+	835.1.1 = {
+		holder = 166503
+	}
+	836.1.1 = {
+		holder = 6020
+	}
+	836.7.1 = {
+		holder = 6018
+	}
+	843.1.1 = {
+		liege = "k_scotland"
+	}
+	843.1.1 = {
+		holder = 166506
+	}
+	855.1.1 = {
+		liege = 0
+	}
+	855.1.1 = {
+		holder = 163111
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		holder = 5788
+	}
+	1099.1.1 = {
+		liege = "k_norway"
+	}
+	1099.1.1 = {
+		holder = 202511
+	}
+	1103.1.25 = {
+		holder = 7395
+	}
+	1110.1.1 = {
+		holder = 220023
+	}
+	1153.1.1 = {
+		holder = 220021 # Gudrod Crovan
+	}
+	1158.1.1 = {
+		holder = 220027
+	}
+	1164.1.1 = {
+		holder = 220019
+	}
+	1198.1.1 = {
+		holder = 220031
+	}
+	1249.1.1 = {
+		holder = 7391
+	}
+	1266.1.1 = {
+		liege = "k_scotland"
+	}
+	1296.1.1 = {
+		holder = 453055
+	}
+	1330.1.1 = {
+		holder = 420019
+	}
+}
+
+# c_mull FORMERLY IN c_inner_hebrides (barony b_mull became its own county; history copied from c_inner_hebrides)
+c_mull = {
+	#Dal Riata
+	490.1.1 = {
+		holder = 166468
+		government = tribal_government
+	}
+	497.1.1 = {
+		holder = 83574
+	}
+	501.1.1 = {
+		holder = 83575
+	}
+	507.1.1 = {
+		holder = 166469
+	}
+	540.1.1 = {
+		holder = 83576
+	}
+	560.1.1 = {
+		holder = 166470
+	}
+	574.1.1 = {
+		holder = 83577
+	}
+	606.1.1 = {
+		holder = 166471
+	}
+	622.1.1 = {
+		holder = 83578
+	}
+	629.7.1 = {
+		holder = 83579
+	}
+	642.1.1 = {
+		holder = 166472
+	}
+	649.1.1 = {
+		holder = 166474
+	}
+	654.1.1 = {
+		holder = 166475
+	}
+	660.1.1 = {
+		holder = 83580
+	}
+	672.1.1 = {
+		holder = 166476
+	}
+	689.1.1 = {
+		holder = 166477
+	}
+	696.1.1 = {
+		holder = 166484
+	}
+	697.1.1 = {
+		holder = 83581
+	}
+	697.7.1 = {
+		holder = 166485
+	}
+	698.1.1 = {
+		holder = 166489
+	}
+	700.1.1 = {
+		holder = 166490
+	}
+	707.1.1 = {
+		holder = 166491
+	}
+	721.1.1 = {
+		holder = 166486
+	}
+	723.1.1 = {
+		holder = 166492
+	}
+	726.1.1 = {
+		holder = 83582
+	}
+	733.1.1 = {
+		holder = 166493
+	}
+	736.1.1 = {
+		liege = "k_scotland"
+	}
+	736.1.1 = {
+		holder = 166494
+	}
+	738.1.1 = {
+		holder = 166495
+	}
+	740.1.1 = {
+		holder = 166496
+	}
+	741.1.1 = {
+		holder = 166498
+	}
+	749.1.1 = {
+		holder = 166499
+	}
+	762.1.1 = {
+		liege = 0
+	}
+	762.1.1 = {
+		holder = 83583
+	}
+	778.1.1 = {
+		holder = 166508
+	}
+	781.1.1 = {
+		holder = 83584
+	}
+	791.1.1 = {
+		holder = 166500
+	}
+	792.1.1 = {
+		holder = 166509
+	}
+	794.1.1 = {
+		holder = 166501
+	}
+	805.1.1 = {
+		holder = 166504
+	}
+	807.1.1 = {
+		holder = 166507
+	}
+	811.1.1 = {
+		holder = 166510
+	}
+	833.1.1 = {
+		holder = 166511
+	}
+	834.1.1 = {
+		holder = 166512
+	}
+	835.1.1 = {
+		holder = 166503
+	}
+	836.1.1 = {
+		holder = 6020
+	}
+	836.7.1 = {
+		holder = 6018
+	}
+	843.1.1 = {
+		liege = "k_scotland"
+	}
+	843.1.1 = {
+		holder = 166506
+	}
+	855.1.1 = {
+		liege = 0
+	}
+	855.1.1 = {
+		holder = 163111
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		holder = 5788
+	}
+	1099.1.1 = {
+		liege = "k_norway"
+	}
+	1099.1.1 = {
+		holder = 202511
+	}
+	1103.1.25 = {
+		holder = 7395
+	}
+	1110.1.1 = {
+		holder = 220023
+	}
+	1153.1.1 = {
+		holder = 220021 # Gudrod Crovan
+	}
+	1158.1.1 = {
+		holder = 220027
+	}
+	1164.1.1 = {
+		holder = 220019
+	}
+	1198.1.1 = {
+		holder = 220031
+	}
+	1249.1.1 = {
+		holder = 7391
+	}
+	1266.1.1 = {
+		liege = "k_scotland"
+	}
+	1296.1.1 = {
+		holder = 453055
+	}
+	1330.1.1 = {
+		holder = 420019
+	}
+}
+
 
 c_outer_hebrides = {
+	
+	
+	#Dal Riata
+	490.1.1 = {
+		holder = 166468
+		government = tribal_government
+	}
+	497.1.1 = {
+		holder = 83574
+	}
+	501.1.1 = {
+		holder = 83575
+	}
+	507.1.1 = {
+		holder = 166469
+	}
+	540.1.1 = {
+		holder = 83576
+	}
+	560.1.1 = {
+		holder = 166470
+	}
+	574.1.1 = {
+		holder = 83577
+	}
+	606.1.1 = {
+		holder = 166471
+	}
+	622.1.1 = {
+		holder = 83578
+	}
+	629.7.1 = {
+		holder = 83579
+	}
+	642.1.1 = {
+		holder = 166472
+	}
+	649.1.1 = {
+		holder = 166474
+	}
+	654.1.1 = {
+		holder = 166475
+	}
+	660.1.1 = {
+		holder = 83580
+	}
+	672.1.1 = {
+		holder = 166476
+	}
+	689.1.1 = {
+		holder = 166477
+	}
+	696.1.1 = {
+		holder = 166484
+	}
+	697.1.1 = {
+		holder = 83581
+	}
+	697.7.1 = {
+		holder = 166485
+	}
+	698.1.1 = {
+		holder = 166489
+	}
+	700.1.1 = {
+		holder = 166490
+	}
+	707.1.1 = {
+		holder = 166491
+	}
+	721.1.1 = {
+		holder = 166486
+	}
+	723.1.1 = {
+		holder = 166492
+	}
+	726.1.1 = {
+		holder = 83582
+	}
+	733.1.1 = {
+		holder = 166493
+	}
+	736.1.1 = {
+		liege = "k_scotland"
+	}
+	736.1.1 = {
+		holder = 166494
+	}
+	738.1.1 = {
+		holder = 166495
+	}
+	740.1.1 = {
+		holder = 166496
+	}
+	741.1.1 = {
+		holder = 166498
+	}
+	749.1.1 = {
+		holder = 166499
+	}
+	762.1.1 = {
+		liege = 0
+	}
+	762.1.1 = {
+		holder = 83583
+	}
+	778.1.1 = {
+		holder = 166508
+	}
+	781.1.1 = {
+		holder = 83584
+	}
+	791.1.1 = {
+		holder = 166500
+	}
+	792.1.1 = {
+		holder = 166509
+	}
+	794.1.1 = {
+		holder = 166501
+	}
+	805.1.1 = {
+		holder = 166504
+	}
+	807.1.1 = {
+		holder = 166507
+	}
+	811.1.1 = {
+		holder = 166510
+	}
+	833.1.1 = {
+		holder = 166511
+	}
+	834.1.1 = {
+		holder = 166512
+	}
+	835.1.1 = {
+		holder = 166503
+	}
+	
+	836.1.1 = {
+		holder = 6020
+	}
+	836.7.1 = {
+		holder = 6018
+	}
+	843.1.1 = {
+		liege = "k_scotland"
+	}
+	843.1.1 = {
+		holder = 166506
+	}
+	855.1.1 = {
+		liege = 0
+	}
+	855.1.1 = {
+		holder = 163111
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	
+	}
+	1066.1.1 = {
+		holder = 131526
+	}
+	1099.1.1 = {
+		liege = "k_norway"
+	}
+	1099.1.1 = {
+		holder = 202511
+	}
+	1103.1.25 = {
+		holder = 7395
+	}
+	1110.1.1 = {
+		holder = 220023
+	}
+	1153.1.1 = {
+		holder = 220021 # Gudrod Crovan
+	}
+	1198.1.1 = {
+		holder = 220031
+	}
+	1249.1.1 = {
+		holder = 7391
+	}
+	1266.1.1 = {
+		liege = "k_scotland"
+	}
+	1296.1.1 = {
+		holder = 453055
+	}
+	1330.1.1 = {
+		holder = 420019
+	}
+	
+
+}
+
+# c_lewis FORMERLY IN c_outer_hebrides (barony b_lewis became its own county; history copied from c_outer_hebrides)
+c_lewis = {
+	
+	
+	#Dal Riata
+	490.1.1 = {
+		holder = 166468
+		government = tribal_government
+	}
+	497.1.1 = {
+		holder = 83574
+	}
+	501.1.1 = {
+		holder = 83575
+	}
+	507.1.1 = {
+		holder = 166469
+	}
+	540.1.1 = {
+		holder = 83576
+	}
+	560.1.1 = {
+		holder = 166470
+	}
+	574.1.1 = {
+		holder = 83577
+	}
+	606.1.1 = {
+		holder = 166471
+	}
+	622.1.1 = {
+		holder = 83578
+	}
+	629.7.1 = {
+		holder = 83579
+	}
+	642.1.1 = {
+		holder = 166472
+	}
+	649.1.1 = {
+		holder = 166474
+	}
+	654.1.1 = {
+		holder = 166475
+	}
+	660.1.1 = {
+		holder = 83580
+	}
+	672.1.1 = {
+		holder = 166476
+	}
+	689.1.1 = {
+		holder = 166477
+	}
+	696.1.1 = {
+		holder = 166484
+	}
+	697.1.1 = {
+		holder = 83581
+	}
+	697.7.1 = {
+		holder = 166485
+	}
+	698.1.1 = {
+		holder = 166489
+	}
+	700.1.1 = {
+		holder = 166490
+	}
+	707.1.1 = {
+		holder = 166491
+	}
+	721.1.1 = {
+		holder = 166486
+	}
+	723.1.1 = {
+		holder = 166492
+	}
+	726.1.1 = {
+		holder = 83582
+	}
+	733.1.1 = {
+		holder = 166493
+	}
+	736.1.1 = {
+		liege = "k_scotland"
+	}
+	736.1.1 = {
+		holder = 166494
+	}
+	738.1.1 = {
+		holder = 166495
+	}
+	740.1.1 = {
+		holder = 166496
+	}
+	741.1.1 = {
+		holder = 166498
+	}
+	749.1.1 = {
+		holder = 166499
+	}
+	762.1.1 = {
+		liege = 0
+	}
+	762.1.1 = {
+		holder = 83583
+	}
+	778.1.1 = {
+		holder = 166508
+	}
+	781.1.1 = {
+		holder = 83584
+	}
+	791.1.1 = {
+		holder = 166500
+	}
+	792.1.1 = {
+		holder = 166509
+	}
+	794.1.1 = {
+		holder = 166501
+	}
+	805.1.1 = {
+		holder = 166504
+	}
+	807.1.1 = {
+		holder = 166507
+	}
+	811.1.1 = {
+		holder = 166510
+	}
+	833.1.1 = {
+		holder = 166511
+	}
+	834.1.1 = {
+		holder = 166512
+	}
+	835.1.1 = {
+		holder = 166503
+	}
+	
+	836.1.1 = {
+		holder = 6020
+	}
+	836.7.1 = {
+		holder = 6018
+	}
+	843.1.1 = {
+		liege = "k_scotland"
+	}
+	843.1.1 = {
+		holder = 166506
+	}
+	855.1.1 = {
+		liege = 0
+	}
+	855.1.1 = {
+		holder = 163111
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	
+	}
+	1066.1.1 = {
+		holder = 131526
+	}
+	1099.1.1 = {
+		liege = "k_norway"
+	}
+	1099.1.1 = {
+		holder = 202511
+	}
+	1103.1.25 = {
+		holder = 7395
+	}
+	1110.1.1 = {
+		holder = 220023
+	}
+	1153.1.1 = {
+		holder = 220021 # Gudrod Crovan
+	}
+	1198.1.1 = {
+		holder = 220031
+	}
+	1249.1.1 = {
+		holder = 7391
+	}
+	1266.1.1 = {
+		liege = "k_scotland"
+	}
+	1296.1.1 = {
+		holder = 453055
+	}
+	1330.1.1 = {
+		holder = 420019
+	}
+	
+
+}
+
+# c_the_uists FORMERLY IN c_outer_hebrides (barony b_the_uists became its own county; history copied from c_outer_hebrides)
+c_the_uists = {
 	
 	
 	#Dal Riata
@@ -2661,6 +5823,573 @@ c_argyll = {
 	}
 }
 
+# c_glencoe FORMERLY IN c_argyll (barony b_glencoe became its own county; history copied from c_argyll)
+c_glencoe = {
+	490.1.1 = {
+		liege = "d_western_isles"
+		government = tribal_government
+	}
+	490.1.1 = {
+		holder = 166468
+	}
+	497.1.1 = {
+		holder = 83574
+	}
+	501.1.1 = {
+		holder = 83575
+	}
+	507.1.1 = {
+		holder = 166469
+	}
+	540.1.1 = {
+		holder = 83576
+	}
+	560.1.1 = {
+		holder = 166470
+	}
+	574.1.1 = {
+		holder = 83577
+	}
+	606.1.1 = {
+		holder = 166471
+	}
+	622.1.1 = {
+		holder = 83578
+	}
+	629.7.1 = {
+		holder = 83579
+	}
+	642.1.1 = {
+		holder = 166472
+	}
+	649.1.1 = {
+		holder = 166474
+	}
+	654.1.1 = {
+		holder = 166475
+	}
+	660.1.1 = {
+		holder = 83580
+	}
+	672.1.1 = {
+		holder = 166476
+	}
+	689.1.1 = {
+		holder = 166477
+	}
+	696.1.1 = {
+		holder = 166484
+	}
+	697.1.1 = {
+		holder = 83581
+	}
+	697.7.1 = {
+		holder = 166485
+	}
+	698.1.1 = {
+		holder = 166489
+	}
+	700.1.1 = {
+		holder = 166490
+	}
+	707.1.1 = {
+		holder = 166491
+	}
+	721.1.1 = {
+		holder = 166486
+	}
+	723.1.1 = {
+		holder = 166492
+	}
+	726.1.1 = {
+		holder = 83582
+	}
+	733.1.1 = {
+		holder = 166493
+	}
+	736.1.1 = {
+		holder = 166494
+	}
+	738.1.1 = {
+		holder = 166495
+	}
+	740.1.1 = {
+		holder = 166496
+	}
+	741.1.1 = {
+		holder = 166498
+	}
+	749.1.1 = {
+		holder = 166499
+	}
+	762.1.1 = {
+		holder = 83583
+	}
+	778.1.1 = {
+		holder = 166508
+	}
+	781.1.1 = {
+		holder = 83584
+	}
+	791.1.1 = {
+		holder = 166500
+	}
+	792.1.1 = {
+		holder = 166509
+	}
+	794.1.1 = {
+		holder = 166501
+	}
+	805.1.1 = {
+		holder = 166504
+	}
+	807.1.1 = {
+		holder = 166507
+	}
+	811.1.1 = {
+		holder = 166510
+	}
+	833.1.1 = {
+		holder = 166511
+	}
+	834.1.1 = {
+		holder = 166512
+	}
+	835.1.1 = {
+		holder = 166503
+	}
+	836.1.1 = {
+		holder = 6020
+	}
+	836.7.1 = {
+		holder = 6018
+	}
+	843.1.1 = {
+		holder = 166506
+	}
+	855.1.1 = {
+		holder = 163111
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.2 = {
+		holder = 131104
+	}
+	1093.1.1 = {
+		holder = 202511
+	}
+	1103.1.25 = {
+		holder = 7395
+	}
+	1110.1.1 = {
+		holder = 220023
+	}
+	1153.1.1 = {
+		holder = 220021 # Gudrod Crovan
+	}
+	1156.1.1 = {
+		holder = 220027
+	}
+	1164.1.1 = {
+		holder = 232683
+	}
+	1175.1.1 = {
+		holder = 232684
+	}
+	1237.1.1 = {
+		holder = 7278
+	}
+	1266.1.1 = {
+		holder = 7279 # Cailean MÃ³r Campbell
+		liege = k_scotland
+	}
+	1296.10.1 = {
+		holder = 453071 # Niall mac Cailean Campbell
+	}
+	1316.4.26 = {
+		holder = 453009 # Colin Og Campbell
+	}
+}
+
+# c_lomond FORMERLY IN c_argyll (barony b_lomond became its own county; history copied from c_argyll)
+c_lomond = {
+	490.1.1 = {
+		liege = "d_western_isles"
+		government = tribal_government
+	}
+	490.1.1 = {
+		holder = 166468
+	}
+	497.1.1 = {
+		holder = 83574
+	}
+	501.1.1 = {
+		holder = 83575
+	}
+	507.1.1 = {
+		holder = 166469
+	}
+	540.1.1 = {
+		holder = 83576
+	}
+	560.1.1 = {
+		holder = 166470
+	}
+	574.1.1 = {
+		holder = 83577
+	}
+	606.1.1 = {
+		holder = 166471
+	}
+	622.1.1 = {
+		holder = 83578
+	}
+	629.7.1 = {
+		holder = 83579
+	}
+	642.1.1 = {
+		holder = 166472
+	}
+	649.1.1 = {
+		holder = 166474
+	}
+	654.1.1 = {
+		holder = 166475
+	}
+	660.1.1 = {
+		holder = 83580
+	}
+	672.1.1 = {
+		holder = 166476
+	}
+	689.1.1 = {
+		holder = 166477
+	}
+	696.1.1 = {
+		holder = 166484
+	}
+	697.1.1 = {
+		holder = 83581
+	}
+	697.7.1 = {
+		holder = 166485
+	}
+	698.1.1 = {
+		holder = 166489
+	}
+	700.1.1 = {
+		holder = 166490
+	}
+	707.1.1 = {
+		holder = 166491
+	}
+	721.1.1 = {
+		holder = 166486
+	}
+	723.1.1 = {
+		holder = 166492
+	}
+	726.1.1 = {
+		holder = 83582
+	}
+	733.1.1 = {
+		holder = 166493
+	}
+	736.1.1 = {
+		holder = 166494
+	}
+	738.1.1 = {
+		holder = 166495
+	}
+	740.1.1 = {
+		holder = 166496
+	}
+	741.1.1 = {
+		holder = 166498
+	}
+	749.1.1 = {
+		holder = 166499
+	}
+	762.1.1 = {
+		holder = 83583
+	}
+	778.1.1 = {
+		holder = 166508
+	}
+	781.1.1 = {
+		holder = 83584
+	}
+	791.1.1 = {
+		holder = 166500
+	}
+	792.1.1 = {
+		holder = 166509
+	}
+	794.1.1 = {
+		holder = 166501
+	}
+	805.1.1 = {
+		holder = 166504
+	}
+	807.1.1 = {
+		holder = 166507
+	}
+	811.1.1 = {
+		holder = 166510
+	}
+	833.1.1 = {
+		holder = 166511
+	}
+	834.1.1 = {
+		holder = 166512
+	}
+	835.1.1 = {
+		holder = 166503
+	}
+	836.1.1 = {
+		holder = 6020
+	}
+	836.7.1 = {
+		holder = 6018
+	}
+	843.1.1 = {
+		holder = 166506
+	}
+	855.1.1 = {
+		holder = 163111
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.2 = {
+		holder = 131104
+	}
+	1093.1.1 = {
+		holder = 202511
+	}
+	1103.1.25 = {
+		holder = 7395
+	}
+	1110.1.1 = {
+		holder = 220023
+	}
+	1153.1.1 = {
+		holder = 220021 # Gudrod Crovan
+	}
+	1156.1.1 = {
+		holder = 220027
+	}
+	1164.1.1 = {
+		holder = 232683
+	}
+	1175.1.1 = {
+		holder = 232684
+	}
+	1237.1.1 = {
+		holder = 7278
+	}
+	1266.1.1 = {
+		holder = 7279 # Cailean MÃ³r Campbell
+		liege = k_scotland
+	}
+	1296.10.1 = {
+		holder = 453071 # Niall mac Cailean Campbell
+	}
+	1316.4.26 = {
+		holder = 453009 # Colin Og Campbell
+	}
+}
+
+# c_ardnamurchon FORMERLY IN c_argyll (barony b_ardnamurchon became its own county; history copied from c_argyll)
+c_ardnamurchon = {
+	490.1.1 = {
+		liege = "d_western_isles"
+		government = tribal_government
+	}
+	490.1.1 = {
+		holder = 166468
+	}
+	497.1.1 = {
+		holder = 83574
+	}
+	501.1.1 = {
+		holder = 83575
+	}
+	507.1.1 = {
+		holder = 166469
+	}
+	540.1.1 = {
+		holder = 83576
+	}
+	560.1.1 = {
+		holder = 166470
+	}
+	574.1.1 = {
+		holder = 83577
+	}
+	606.1.1 = {
+		holder = 166471
+	}
+	622.1.1 = {
+		holder = 83578
+	}
+	629.7.1 = {
+		holder = 83579
+	}
+	642.1.1 = {
+		holder = 166472
+	}
+	649.1.1 = {
+		holder = 166474
+	}
+	654.1.1 = {
+		holder = 166475
+	}
+	660.1.1 = {
+		holder = 83580
+	}
+	672.1.1 = {
+		holder = 166476
+	}
+	689.1.1 = {
+		holder = 166477
+	}
+	696.1.1 = {
+		holder = 166484
+	}
+	697.1.1 = {
+		holder = 83581
+	}
+	697.7.1 = {
+		holder = 166485
+	}
+	698.1.1 = {
+		holder = 166489
+	}
+	700.1.1 = {
+		holder = 166490
+	}
+	707.1.1 = {
+		holder = 166491
+	}
+	721.1.1 = {
+		holder = 166486
+	}
+	723.1.1 = {
+		holder = 166492
+	}
+	726.1.1 = {
+		holder = 83582
+	}
+	733.1.1 = {
+		holder = 166493
+	}
+	736.1.1 = {
+		holder = 166494
+	}
+	738.1.1 = {
+		holder = 166495
+	}
+	740.1.1 = {
+		holder = 166496
+	}
+	741.1.1 = {
+		holder = 166498
+	}
+	749.1.1 = {
+		holder = 166499
+	}
+	762.1.1 = {
+		holder = 83583
+	}
+	778.1.1 = {
+		holder = 166508
+	}
+	781.1.1 = {
+		holder = 83584
+	}
+	791.1.1 = {
+		holder = 166500
+	}
+	792.1.1 = {
+		holder = 166509
+	}
+	794.1.1 = {
+		holder = 166501
+	}
+	805.1.1 = {
+		holder = 166504
+	}
+	807.1.1 = {
+		holder = 166507
+	}
+	811.1.1 = {
+		holder = 166510
+	}
+	833.1.1 = {
+		holder = 166511
+	}
+	834.1.1 = {
+		holder = 166512
+	}
+	835.1.1 = {
+		holder = 166503
+	}
+	836.1.1 = {
+		holder = 6020
+	}
+	836.7.1 = {
+		holder = 6018
+	}
+	843.1.1 = {
+		holder = 166506
+	}
+	855.1.1 = {
+		holder = 163111
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.2 = {
+		holder = 131104
+	}
+	1093.1.1 = {
+		holder = 202511
+	}
+	1103.1.25 = {
+		holder = 7395
+	}
+	1110.1.1 = {
+		holder = 220023
+	}
+	1153.1.1 = {
+		holder = 220021 # Gudrod Crovan
+	}
+	1156.1.1 = {
+		holder = 220027
+	}
+	1164.1.1 = {
+		holder = 232683
+	}
+	1175.1.1 = {
+		holder = 232684
+	}
+	1237.1.1 = {
+		holder = 7278
+	}
+	1266.1.1 = {
+		holder = 7279 # Cailean MÃ³r Campbell
+		liege = k_scotland
+	}
+	1296.10.1 = {
+		holder = 453071 # Niall mac Cailean Campbell
+	}
+	1316.4.26 = {
+		holder = 453009 # Colin Og Campbell
+	}
+}
+
 
 d_lothian = {
 	270.1.1 = {
@@ -2769,8 +6498,216 @@ c_lothian = {
 	}
 }
 
+# c_haddington FORMERLY IN c_lothian (barony b_haddington became its own county; history copied from c_lothian)
+c_haddington = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	765.1.1 = {
+		liege = "d_northumberland"
+		holder = 205250
+	}
+	862.1.1 = {
+		holder = 163103
+	}
+	1066.1.1 = {
+		liege = "d_lothian"
+	}
+	1066.1.1 = {
+		holder = 85018
+	}
+	1070.1.1 = {
+		liege = "k_scotland"
+	}
+	1070.1.1 = {
+		holder = 984
+	}
+	1073.1.1 = {
+		holder = 203019 # Gospatric Dunbar
+	}
+	1138.1.1 = {
+		holder = 203018 # Gospatric Dunbar
+	}
+	1166.1.1 = {
+		holder = 203017 # Waldeve Dunbar
+	}
+	1214.12.4 = {
+		holder = 6900
+	}
+	1249.7.6 = {
+		holder = 6902
+	}
+	1286.3.19 = {
+		holder = 6907
+	}
+	1290.9.1 = {
+		holder = 230524
+	}
+	1296.1.1 = {
+		holder = 453501
+	}
+	1329.6.7 = {
+		holder = 453500
+	}
+}
+
+# c_galashiels FORMERLY IN c_lothian (barony b_galashiels became its own county; history copied from c_lothian)
+c_galashiels = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	765.1.1 = {
+		liege = "d_northumberland"
+		holder = 205250
+	}
+	862.1.1 = {
+		holder = 163103
+	}
+	1066.1.1 = {
+		liege = "d_lothian"
+	}
+	1066.1.1 = {
+		holder = 85018
+	}
+	1070.1.1 = {
+		liege = "k_scotland"
+	}
+	1070.1.1 = {
+		holder = 984
+	}
+	1073.1.1 = {
+		holder = 203019 # Gospatric Dunbar
+	}
+	1138.1.1 = {
+		holder = 203018 # Gospatric Dunbar
+	}
+	1166.1.1 = {
+		holder = 203017 # Waldeve Dunbar
+	}
+	1214.12.4 = {
+		holder = 6900
+	}
+	1249.7.6 = {
+		holder = 6902
+	}
+	1286.3.19 = {
+		holder = 6907
+	}
+	1290.9.1 = {
+		holder = 230524
+	}
+	1296.1.1 = {
+		holder = 453501
+	}
+	1329.6.7 = {
+		holder = 453500
+	}
+}
+
+# c_penicuick FORMERLY IN c_lothian (barony b_penicuick became its own county; history copied from c_lothian)
+c_penicuick = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	765.1.1 = {
+		liege = "d_northumberland"
+		holder = 205250
+	}
+	862.1.1 = {
+		holder = 163103
+	}
+	1066.1.1 = {
+		liege = "d_lothian"
+	}
+	1066.1.1 = {
+		holder = 85018
+	}
+	1070.1.1 = {
+		liege = "k_scotland"
+	}
+	1070.1.1 = {
+		holder = 984
+	}
+	1073.1.1 = {
+		holder = 203019 # Gospatric Dunbar
+	}
+	1138.1.1 = {
+		holder = 203018 # Gospatric Dunbar
+	}
+	1166.1.1 = {
+		holder = 203017 # Waldeve Dunbar
+	}
+	1214.12.4 = {
+		holder = 6900
+	}
+	1249.7.6 = {
+		holder = 6902
+	}
+	1286.3.19 = {
+		holder = 6907
+	}
+	1290.9.1 = {
+		holder = 230524
+	}
+	1296.1.1 = {
+		holder = 453501
+	}
+	1329.6.7 = {
+		holder = 453500
+	}
+}
+
 
 c_dunbar = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	765.1.1 = {
+		liege = "d_northumberland"
+		holder = 205249
+	}
+	862.1.1 = {
+		holder = 163103
+	}
+	1066.1.1 = {
+		liege = "d_lothian"
+	}
+	1066.1.1 = {
+		holder = 85018
+	}
+	1073.1.1 = {
+		holder = 203019 # Gospatric Dunbar
+	}
+	1138.1.1 = {
+		holder = 203018 # Gospatric Dunbar
+	}
+	1166.1.1 = {
+		holder = 203017 # Waldeve Dunbar
+	}
+	1182.1.1 = {
+		holder = 203014
+	}
+	1232.1.1 = {
+		holder = 203016
+	}
+	1249.1.1 = {
+		holder = 7616
+	}
+	1289.8.24 = {
+		holder = 453063
+	}
+	1308.10.10 = {
+		holder = 453014
+	}
+
+}
+
+# c_berwick FORMERLY IN c_dunbar (barony b_berwick became its own county; history copied from c_dunbar)
+c_berwick = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 10 }
 	1178.1.1 = { change_prosperity_level = 24 }
@@ -2863,6 +6800,102 @@ c_teviotdale = {
 
 }
 
+# c_jedburgh FORMERLY IN c_teviotdale (barony b_jedburgh became its own county; history copied from c_teviotdale)
+c_jedburgh = {
+	765.1.1 = {
+		holder = 205050
+		liege = d_northumberland
+	}
+	862.1.1 = {
+		holder = 163103
+	}
+	867.1.1 = {
+		holder = 6875 # Aelfgar
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.2 = {
+		liege = "d_lothian"
+	}
+	1066.1.2 = {
+		holder = 82001
+	}
+	1165.5.24 = {
+		holder = 202999
+	}
+	1174.1.1 = {
+		holder = 7291
+	}
+	1214.1.1 = {
+		holder = 7290
+	}
+	1240.1.1 = {
+		holder = 7289
+	}
+	1274.1.1 = {
+		holder = 453600
+	}
+	1298.1.1 = {
+		holder = 453603
+	}
+	1330.8.25 = {
+		holder = 453605
+	}
+	1333.1.1 = {
+		holder = 453607
+	}
+
+}
+
+# c_selkirk FORMERLY IN c_teviotdale (barony b_selkirk became its own county; history copied from c_teviotdale)
+c_selkirk = {
+	765.1.1 = {
+		holder = 205050
+		liege = d_northumberland
+	}
+	862.1.1 = {
+		holder = 163103
+	}
+	867.1.1 = {
+		holder = 6875 # Aelfgar
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.2 = {
+		liege = "d_lothian"
+	}
+	1066.1.2 = {
+		holder = 82001
+	}
+	1165.5.24 = {
+		holder = 202999
+	}
+	1174.1.1 = {
+		holder = 7291
+	}
+	1214.1.1 = {
+		holder = 7290
+	}
+	1240.1.1 = {
+		holder = 7289
+	}
+	1274.1.1 = {
+		holder = 453600
+	}
+	1298.1.1 = {
+		holder = 453603
+	}
+	1330.8.25 = {
+		holder = 453605
+	}
+	1333.1.1 = {
+		holder = 453607
+	}
+
+}
+
 
 c_linlithgowshire = {
 	858.1.1 = {
@@ -2883,8 +6916,134 @@ c_linlithgowshire = {
 	}
 }
 
+# c_queensferry FORMERLY IN c_linlithgowshire (barony b_queensferry became its own county; history copied from c_linlithgowshire)
+c_queensferry = {
+	858.1.1 = {
+		holder = 183528
+		liege = k_scotland
+		government = tribal_government
+	}
+	
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	1058.1.1 = {
+		holder = 984 # Malcolm Canmore
+	}
+	1165.5.24 = {
+		holder = 202999 # William
+	}
+}
+
+# c_falkirk FORMERLY IN c_linlithgowshire (barony b_falkirk became its own county; history copied from c_linlithgowshire)
+c_falkirk = {
+	858.1.1 = {
+		holder = 183528
+		liege = k_scotland
+		government = tribal_government
+	}
+	
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	1058.1.1 = {
+		holder = 984 # Malcolm Canmore
+	}
+	1165.5.24 = {
+		holder = 202999 # William
+	}
+}
+
 
 c_lanarkshire = {
+	765.1.1 = {
+		holder = 205050
+		liege = d_northumberland
+		government = tribal_government
+	}
+	862.1.1 = {
+		holder = 163103
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.2 = {
+		liege = "d_lothian"
+	}
+	1066.1.2 = {
+		holder = 82001
+	}
+	1174.1.1 = {
+		holder = 7291
+	}
+	1214.1.1 = {
+		holder = 7290
+	}
+	1240.1.1 = {
+		holder = 7289
+	}
+	1274.1.1 = {
+		holder = 453600
+	}
+	1298.1.1 = {
+		holder = 453603
+	}
+	1330.8.25 = {
+		holder = 453605
+	}
+	1333.1.1 = {
+		holder = 453607
+	}
+
+}
+
+# c_cadyou FORMERLY IN c_lanarkshire (barony b_cadyou became its own county; history copied from c_lanarkshire)
+c_cadyou = {
+	765.1.1 = {
+		holder = 205050
+		liege = d_northumberland
+		government = tribal_government
+	}
+	862.1.1 = {
+		holder = 163103
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.2 = {
+		liege = "d_lothian"
+	}
+	1066.1.2 = {
+		holder = 82001
+	}
+	1174.1.1 = {
+		holder = 7291
+	}
+	1214.1.1 = {
+		holder = 7290
+	}
+	1240.1.1 = {
+		holder = 7289
+	}
+	1274.1.1 = {
+		holder = 453600
+	}
+	1298.1.1 = {
+		holder = 453603
+	}
+	1330.8.25 = {
+		holder = 453605
+	}
+	1333.1.1 = {
+		holder = 453607
+	}
+
+}
+
+# c_biggar FORMERLY IN c_lanarkshire (barony b_biggar became its own county; history copied from c_lanarkshire)
+c_biggar = {
 	765.1.1 = {
 		holder = 205050
 		liege = d_northumberland
@@ -3241,8 +7400,482 @@ c_moray = {
 	}
 }
 
+# c_keith FORMERLY IN c_moray (barony b_keith became its own county; history copied from c_moray)
+c_keith = {
+	517.1.1 = {
+		holder = 166543
+		liege = "d_moray"
+		government = tribal_government
+	}
+	531.1.1 = {
+		holder = 166544
+	}
+	552.1.1 = {
+		holder = 166545
+	}
+	584.1.1 = {
+		holder = 166547
+	}
+	595.1.1 = {
+		holder = 166549
+	}
+	616.1.1 = {
+		holder = 166551
+	}
+	631.1.1 = {
+		holder = 166555
+	}
+	635.1.1 = {
+		holder = 166556
+	}
+	641.1.1 = {
+		holder = 166557
+	}
+	653.1.1 = {
+		holder = 166559
+	}
+	657.1.1 = {
+		holder = 166561
+	}
+	663.1.1 = {
+		holder = 166562
+	}
+	672.1.1 = {
+		holder = 166566
+	}
+	693.1.1 = {
+		holder = 166571
+	}
+	697.1.1 = {
+		holder = 166573
+	}
+	706.1.1 = {
+		holder = 166574
+	}
+	724.1.1 = {
+		holder = 166575
+	}
+	726.1.1 = {
+		holder = 166576
+	}
+	728.1.1 = {
+		holder = 166574
+	}
+	734.1.1 = {
+		holder = 166619
+	}
+	749.1.1 = {
+		holder = 166620
+	}
+	858.1.2 = {
+		liege = "d_moray"
+	}
+	858.1.2 = {
+		holder = 6024
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1005.7.1 = {
+		holder = 5998 #Findláech mac Ruaidri
+	}
+	1020.7.1 = {
+		holder = 83587 #Máel Coluim mac Maíl Brigte
+	}
+	1029.7.1 = {
+		holder = 6002 #Gille-Comgáin mac Maíl-Brigte
+	}
+	1032.7.1 = {
+		holder = 5996 #Mac Bethad mac Findlaích
+	}
+	1040.1.1 = {
+		holder = 6006 #Lulach mac Gille-Comgáin
+	}
+	1058.1.2 = {
+		holder = 6008 #Máel-Snechtai mac Lulaigh
+	}
+	1085.1.1 = {
+		holder = 6012 #Aengus mac ingine Lulaigh
+	}
+	1130.4.16 = {
+		holder = 202969 #Uilleam mac Donnchada
+	}
+	1154.1.13 = {
+		holder = 202971 #Domnall mac Uilleim
+	}
+	1187.7.1 = {
+		holder = 202973 #Gofraid mac Uilleim
+	}
+	1213.1.1 = {
+		holder = 202974 #Domnall Bán mac Uilleim
+	}
+	1215.6.15 = {
+		holder = 203005 #William Comyn
+	}
+	1221.1.1 = {
+		holder = 7358
+	}
+	1249.1.1 = {
+		holder = 7362
+	}
+	1277.1.1 = {
+		holder = 7361
+	}
+	1302.1.1 = {
+		holder = 7359
+	}
+	1306.2.10 = {
+		holder = 7342
+	}
+	1314.6.24 = {
+		holder = 453058
+	}
+	1332.7.20 = {
+		holder = 7397
+	}
+	1332.8.11 = {
+		holder = 453004
+	}
+}
+
+# c_garioch FORMERLY IN c_moray (barony b_garioch became its own county; history copied from c_moray)
+c_garioch = {
+	517.1.1 = {
+		holder = 166543
+		liege = "d_moray"
+		government = tribal_government
+	}
+	531.1.1 = {
+		holder = 166544
+	}
+	552.1.1 = {
+		holder = 166545
+	}
+	584.1.1 = {
+		holder = 166547
+	}
+	595.1.1 = {
+		holder = 166549
+	}
+	616.1.1 = {
+		holder = 166551
+	}
+	631.1.1 = {
+		holder = 166555
+	}
+	635.1.1 = {
+		holder = 166556
+	}
+	641.1.1 = {
+		holder = 166557
+	}
+	653.1.1 = {
+		holder = 166559
+	}
+	657.1.1 = {
+		holder = 166561
+	}
+	663.1.1 = {
+		holder = 166562
+	}
+	672.1.1 = {
+		holder = 166566
+	}
+	693.1.1 = {
+		holder = 166571
+	}
+	697.1.1 = {
+		holder = 166573
+	}
+	706.1.1 = {
+		holder = 166574
+	}
+	724.1.1 = {
+		holder = 166575
+	}
+	726.1.1 = {
+		holder = 166576
+	}
+	728.1.1 = {
+		holder = 166574
+	}
+	734.1.1 = {
+		holder = 166619
+	}
+	749.1.1 = {
+		holder = 166620
+	}
+	858.1.2 = {
+		liege = "d_moray"
+	}
+	858.1.2 = {
+		holder = 6024
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1005.7.1 = {
+		holder = 5998 #Findláech mac Ruaidri
+	}
+	1020.7.1 = {
+		holder = 83587 #Máel Coluim mac Maíl Brigte
+	}
+	1029.7.1 = {
+		holder = 6002 #Gille-Comgáin mac Maíl-Brigte
+	}
+	1032.7.1 = {
+		holder = 5996 #Mac Bethad mac Findlaích
+	}
+	1040.1.1 = {
+		holder = 6006 #Lulach mac Gille-Comgáin
+	}
+	1058.1.2 = {
+		holder = 6008 #Máel-Snechtai mac Lulaigh
+	}
+	1085.1.1 = {
+		holder = 6012 #Aengus mac ingine Lulaigh
+	}
+	1130.4.16 = {
+		holder = 202969 #Uilleam mac Donnchada
+	}
+	1154.1.13 = {
+		holder = 202971 #Domnall mac Uilleim
+	}
+	1187.7.1 = {
+		holder = 202973 #Gofraid mac Uilleim
+	}
+	1213.1.1 = {
+		holder = 202974 #Domnall Bán mac Uilleim
+	}
+	1215.6.15 = {
+		holder = 203005 #William Comyn
+	}
+	1221.1.1 = {
+		holder = 7358
+	}
+	1249.1.1 = {
+		holder = 7362
+	}
+	1277.1.1 = {
+		holder = 7361
+	}
+	1302.1.1 = {
+		holder = 7359
+	}
+	1306.2.10 = {
+		holder = 7342
+	}
+	1314.6.24 = {
+		holder = 453058
+	}
+	1332.7.20 = {
+		holder = 7397
+	}
+	1332.8.11 = {
+		holder = 453004
+	}
+}
+
 
 c_ross = {
+	760.1.1 = {
+		liege = "d_moray"
+		holder = 166617
+		government = tribal_government
+	}
+	858.1.1 = {
+		liege = "d_moray"
+	}
+	858.1.1 = {
+		holder = 183521
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1005.7.1 = {
+		holder = 5998 #Findláech mac Ruaidri
+	}
+	1020.7.1 = {
+		holder = 83587 #Máel Coluim mac Maíl Brigte
+	}
+	1029.7.1 = {
+		holder = 6002 #Gille-Comgáin mac Maíl-Brigte
+	}
+	1032.7.1 = {
+		holder = 5996 #Mac Bethad mac Findlaích
+	}
+	1040.1.1 = {
+		holder = 6006 #Lulach mac Gille-Comgáin
+	}
+	1058.1.2 = {
+		holder = 6008 #Máel-Snechtai mac Lulaigh
+	}
+	1085.1.1 = {
+		holder = 6014 #Máel-Coluim mac ingine Lulaigh
+	}
+	1116.7.1 = {
+		holder = 83588 #Aed of the Macheths
+	}
+	1129.7.1 = {
+		liege = "k_scotland"
+	}
+	1129.7.1 = {
+		holder = 83589 #Máel-Coluim Macheth
+	}
+	1168.10.23 = {
+		holder = 202971 # Domnall mac Uilleim
+	}
+	1215.7.1 = {
+		holder = 83593 #Ferchar mac in tSagairt
+	}
+	1251.7.1 = {
+		holder = 7297
+	}
+	1274.5.1 = {
+		holder = 7298
+	}
+	1323.1.28 = {
+		holder = 453052
+	}
+	1333.7.19 = {
+		holder = 453003
+	}
+}
+
+# c_gairloch FORMERLY IN c_ross (barony b_gairloch became its own county; history copied from c_ross)
+c_gairloch = {
+	760.1.1 = {
+		liege = "d_moray"
+		holder = 166617
+		government = tribal_government
+	}
+	858.1.1 = {
+		liege = "d_moray"
+	}
+	858.1.1 = {
+		holder = 183521
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1005.7.1 = {
+		holder = 5998 #Findláech mac Ruaidri
+	}
+	1020.7.1 = {
+		holder = 83587 #Máel Coluim mac Maíl Brigte
+	}
+	1029.7.1 = {
+		holder = 6002 #Gille-Comgáin mac Maíl-Brigte
+	}
+	1032.7.1 = {
+		holder = 5996 #Mac Bethad mac Findlaích
+	}
+	1040.1.1 = {
+		holder = 6006 #Lulach mac Gille-Comgáin
+	}
+	1058.1.2 = {
+		holder = 6008 #Máel-Snechtai mac Lulaigh
+	}
+	1085.1.1 = {
+		holder = 6014 #Máel-Coluim mac ingine Lulaigh
+	}
+	1116.7.1 = {
+		holder = 83588 #Aed of the Macheths
+	}
+	1129.7.1 = {
+		liege = "k_scotland"
+	}
+	1129.7.1 = {
+		holder = 83589 #Máel-Coluim Macheth
+	}
+	1168.10.23 = {
+		holder = 202971 # Domnall mac Uilleim
+	}
+	1215.7.1 = {
+		holder = 83593 #Ferchar mac in tSagairt
+	}
+	1251.7.1 = {
+		holder = 7297
+	}
+	1274.5.1 = {
+		holder = 7298
+	}
+	1323.1.28 = {
+		holder = 453052
+	}
+	1333.7.19 = {
+		holder = 453003
+	}
+}
+
+# c_tain FORMERLY IN c_ross (barony b_tain became its own county; history copied from c_ross)
+c_tain = {
+	760.1.1 = {
+		liege = "d_moray"
+		holder = 166617
+		government = tribal_government
+	}
+	858.1.1 = {
+		liege = "d_moray"
+	}
+	858.1.1 = {
+		holder = 183521
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1005.7.1 = {
+		holder = 5998 #Findláech mac Ruaidri
+	}
+	1020.7.1 = {
+		holder = 83587 #Máel Coluim mac Maíl Brigte
+	}
+	1029.7.1 = {
+		holder = 6002 #Gille-Comgáin mac Maíl-Brigte
+	}
+	1032.7.1 = {
+		holder = 5996 #Mac Bethad mac Findlaích
+	}
+	1040.1.1 = {
+		holder = 6006 #Lulach mac Gille-Comgáin
+	}
+	1058.1.2 = {
+		holder = 6008 #Máel-Snechtai mac Lulaigh
+	}
+	1085.1.1 = {
+		holder = 6014 #Máel-Coluim mac ingine Lulaigh
+	}
+	1116.7.1 = {
+		holder = 83588 #Aed of the Macheths
+	}
+	1129.7.1 = {
+		liege = "k_scotland"
+	}
+	1129.7.1 = {
+		holder = 83589 #Máel-Coluim Macheth
+	}
+	1168.10.23 = {
+		holder = 202971 # Domnall mac Uilleim
+	}
+	1215.7.1 = {
+		holder = 83593 #Ferchar mac in tSagairt
+	}
+	1251.7.1 = {
+		holder = 7297
+	}
+	1274.5.1 = {
+		holder = 7298
+	}
+	1323.1.28 = {
+		holder = 453052
+	}
+	1333.7.19 = {
+		holder = 453003
+	}
+}
+
+# c_applecross FORMERLY IN c_ross (barony b_applecross became its own county; history copied from c_ross)
+c_applecross = {
 	760.1.1 = {
 		liege = "d_moray"
 		holder = 166617
@@ -3358,8 +7991,256 @@ c_buchan = {
 	}
 }
 
+# c_mortlach FORMERLY IN c_buchan (barony b_mortlach became its own county; history copied from c_buchan)
+c_mortlach = {
+	760.1.1 = {
+		liege = "d_moray"
+		holder = 166612
+		government = tribal_government
+	}
+	858.1.1 = {
+		liege = "d_moray"
+	}
+	858.1.1 = {
+		holder = 183525
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_scotland"
+	}
+	1066.1.1 = {
+		holder = 131006
+	}
+	1101.1.1 = {
+		holder = 232598
+	}
+	1135.1.1 = {
+		holder = 232600
+	}
+	1180.1.1 = {
+		holder = 232601
+	}
+	1190.1.1 = {
+		holder = 232602
+	}
+	1210.1.1 = {
+		holder = 332001
+	}
+	1244.1.1 = {
+		holder = 7363
+	}
+	1290.5.4 = {
+		holder = 7295
+	}
+	1308.12.1 = {
+		holder = 453501
+	}
+	1329.6.7 = {
+		holder = 453500
+	}
+}
+
+# c_peterhead FORMERLY IN c_buchan (barony b_peterhead became its own county; history copied from c_buchan)
+c_peterhead = {
+	760.1.1 = {
+		liege = "d_moray"
+		holder = 166612
+		government = tribal_government
+	}
+	858.1.1 = {
+		liege = "d_moray"
+	}
+	858.1.1 = {
+		holder = 183525
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_scotland"
+	}
+	1066.1.1 = {
+		holder = 131006
+	}
+	1101.1.1 = {
+		holder = 232598
+	}
+	1135.1.1 = {
+		holder = 232600
+	}
+	1180.1.1 = {
+		holder = 232601
+	}
+	1190.1.1 = {
+		holder = 232602
+	}
+	1210.1.1 = {
+		holder = 332001
+	}
+	1244.1.1 = {
+		holder = 7363
+	}
+	1290.5.4 = {
+		holder = 7295
+	}
+	1308.12.1 = {
+		holder = 453501
+	}
+	1329.6.7 = {
+		holder = 453500
+	}
+}
+
 
 c_sutherland = {
+	
+	
+	760.1.1 = {
+		liege = "d_moray"
+		holder = 166614
+		government = tribal_government
+	}
+	
+	
+	858.1.1 = {
+		liege = "d_moray"
+	}
+	858.1.1 = {
+		holder = 183514
+	}
+	865.1.1 = {
+		holder = 183515
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1058.1.2 = {
+		holder = 6008 #MÃ¡el-Snechtai mac Lulaigh
+	}
+	1066.1.1 = {
+		liege = "d_northern_isles"
+	}
+	1066.1.1 = {
+		holder = 102539
+	}
+	1098.1.1 = {
+		holder = 7352
+	}
+	1117.4.16 = {
+		holder = 220036
+	}
+	1123.1.1 = {
+		holder = 7351
+	}
+	1127.1.1 = {
+		holder = 7349
+	}
+	1154.1.1 = {
+		holder = 220020
+	}
+	
+	1206.1.1 = {
+		holder = 220040
+	}
+	1231.1.1 = {
+		holder = 203080
+	}
+	1239.1.1 = {
+		holder = 7347
+	}
+	1256.1.1 = {
+		holder = 7346
+	}
+	1273.1.1 = {
+		holder = 7344
+	}
+	1312.10.28 = {
+		holder = 7343
+	}
+	1321.1.1 = {
+		holder = 450820
+	}
+	
+
+}
+
+# c_durness FORMERLY IN c_sutherland (barony b_durness became its own county; history copied from c_sutherland)
+c_durness = {
+	
+	
+	760.1.1 = {
+		liege = "d_moray"
+		holder = 166614
+		government = tribal_government
+	}
+	
+	
+	858.1.1 = {
+		liege = "d_moray"
+	}
+	858.1.1 = {
+		holder = 183514
+	}
+	865.1.1 = {
+		holder = 183515
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1058.1.2 = {
+		holder = 6008 #MÃ¡el-Snechtai mac Lulaigh
+	}
+	1066.1.1 = {
+		liege = "d_northern_isles"
+	}
+	1066.1.1 = {
+		holder = 102539
+	}
+	1098.1.1 = {
+		holder = 7352
+	}
+	1117.4.16 = {
+		holder = 220036
+	}
+	1123.1.1 = {
+		holder = 7351
+	}
+	1127.1.1 = {
+		holder = 7349
+	}
+	1154.1.1 = {
+		holder = 220020
+	}
+	
+	1206.1.1 = {
+		holder = 220040
+	}
+	1231.1.1 = {
+		holder = 203080
+	}
+	1239.1.1 = {
+		holder = 7347
+	}
+	1256.1.1 = {
+		holder = 7346
+	}
+	1273.1.1 = {
+		holder = 7344
+	}
+	1312.10.28 = {
+		holder = 7343
+	}
+	1321.1.1 = {
+		holder = 450820
+	}
+	
+
+}
+
+# c_assynt FORMERLY IN c_sutherland (barony b_assynt became its own county; history copied from c_sutherland)
+c_assynt = {
 	
 	
 	760.1.1 = {
@@ -3494,8 +8375,639 @@ c_caithness = {
 	}
 }
 
+# c_wick FORMERLY IN c_caithness (barony b_wick became its own county; history copied from c_caithness)
+c_wick = {
+	760.1.1 = {
+		liege = "d_moray"
+		holder = 166614
+		government = tribal_government
+	}
+	858.1.1 = {
+		liege = "d_moray"
+	}
+	858.1.1 = {
+		holder = 183514
+	}
+	865.1.1 = {
+		holder = 183515
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "d_northern_isles"
+	}
+	1066.1.1 = {
+		holder = 102539
+	}
+	1098.1.1 = {
+		holder = 7352
+	}
+	1117.4.16 = {
+		holder = 220036
+	}
+	1123.1.1 = {
+		holder = 7351
+	}
+	1127.1.1 = {
+		holder = 7349
+	}
+	1154.1.1 = {
+		holder = 220020
+	}
+	1206.1.1 = {
+		holder = 220040
+	}
+	1231.1.1 = {
+		holder = 203080
+	}
+	1239.1.1 = {
+		holder = 7347
+	}
+	1256.1.1 = {
+		holder = 7346
+	}
+	1273.1.1 = {
+		holder = 7344
+	}
+	1312.10.28 = {
+		holder = 7343
+	}
+	1321.1.1 = {
+		holder = 450820
+	}
+}
+
 
 c_inverness = {
+	
+	517.1.1 = {
+		holder = 166543
+		liege = "d_moray"
+		government = tribal_government
+	}
+	531.1.1 = {
+		holder = 166544
+	}
+	552.1.1 = {
+		holder = 166545
+	}
+	584.1.1 = {
+		holder = 166547
+	}
+	595.1.1 = {
+		holder = 166549
+	}
+	616.1.1 = {
+		holder = 166551
+	}
+	631.1.1 = {
+		holder = 166555
+	}
+	635.1.1 = {
+		holder = 166556
+	}
+	641.1.1 = {
+		holder = 166557
+	}
+	653.1.1 = {
+		holder = 166559
+	}
+	657.1.1 = {
+		holder = 166561
+	}
+	663.1.1 = {
+		holder = 166562
+	}
+	672.1.1 = {
+		holder = 166566
+	}
+	693.1.1 = {
+		holder = 166571
+	}
+	697.1.1 = {
+		holder = 166573
+	}
+	706.1.1 = {
+		holder = 166574
+	}
+	724.1.1 = {
+		holder = 166575
+	}
+	726.1.1 = {
+		holder = 166576
+	}
+	728.1.1 = {
+		holder = 166574
+	}
+	734.1.1 = {
+		holder = 166619
+	}
+	749.1.1 = {
+		holder = 166620
+	}
+	858.1.2 = {
+		liege = "d_moray"
+	}
+	858.1.2 = {
+		holder = 6024
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1005.7.1 = {
+		holder = 5998 #FindlÃ¡ech mac Ruaidri
+	}
+	1020.7.1 = {
+		holder = 83587 #MÃ¡el Coluim mac MaÃ­l Brigte
+	}
+	1029.7.1 = {
+		holder = 6002 #Gille-ComgÃ¡in mac MaÃ­l-Brigte
+	}
+	1032.7.1 = {
+		holder = 5996 #Mac Bethad mac FindlaÃ­ch
+	}
+	1040.1.1 = {
+		holder = 6006 #Lulach mac Gille-ComgÃ¡in
+	}
+	1058.1.2 = {
+		holder = 6008 #MÃ¡el-Snechtai mac Lulaigh
+		government = tribal_government
+	}
+	1085.1.1 = {
+		holder = 6012 #Aengus mac ingine Lulaigh
+	}
+	1130.4.16 = {
+		holder = 202969 #Uilleam mac Donnchada
+	}
+	1154.1.13 = {
+		holder = 202971 #Domnall mac Uilleim
+	}
+	1187.7.1 = {
+		holder = 202973 #Gofraid mac Uilleim
+	}
+	1213.1.1 = {
+		holder = 202974 #Domnall BÃ¡n mac Uilleim
+	}
+	1215.6.15 = {
+		holder = 203005 #William Comyn
+	}
+	1221.1.1 = {
+		holder = 7358
+	}
+	1249.1.1 = {
+		holder = 7362
+	}
+	1277.1.1 = {
+		holder = 7361
+	}
+	1302.1.1 = {
+		holder = 7359
+	}
+	1306.2.10 = {
+		holder = 7342
+	}
+	1314.6.24 = {
+		holder = 453058
+	}
+	1332.7.20 = {
+		holder = 7397
+	}
+	1332.8.11 = {
+		holder = 453004
+	}
+	
+
+}
+
+# c_badenoch FORMERLY IN c_inverness (barony b_badenoch became its own county; history copied from c_inverness)
+c_badenoch = {
+	
+	517.1.1 = {
+		holder = 166543
+		liege = "d_moray"
+		government = tribal_government
+	}
+	531.1.1 = {
+		holder = 166544
+	}
+	552.1.1 = {
+		holder = 166545
+	}
+	584.1.1 = {
+		holder = 166547
+	}
+	595.1.1 = {
+		holder = 166549
+	}
+	616.1.1 = {
+		holder = 166551
+	}
+	631.1.1 = {
+		holder = 166555
+	}
+	635.1.1 = {
+		holder = 166556
+	}
+	641.1.1 = {
+		holder = 166557
+	}
+	653.1.1 = {
+		holder = 166559
+	}
+	657.1.1 = {
+		holder = 166561
+	}
+	663.1.1 = {
+		holder = 166562
+	}
+	672.1.1 = {
+		holder = 166566
+	}
+	693.1.1 = {
+		holder = 166571
+	}
+	697.1.1 = {
+		holder = 166573
+	}
+	706.1.1 = {
+		holder = 166574
+	}
+	724.1.1 = {
+		holder = 166575
+	}
+	726.1.1 = {
+		holder = 166576
+	}
+	728.1.1 = {
+		holder = 166574
+	}
+	734.1.1 = {
+		holder = 166619
+	}
+	749.1.1 = {
+		holder = 166620
+	}
+	858.1.2 = {
+		liege = "d_moray"
+	}
+	858.1.2 = {
+		holder = 6024
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1005.7.1 = {
+		holder = 5998 #FindlÃ¡ech mac Ruaidri
+	}
+	1020.7.1 = {
+		holder = 83587 #MÃ¡el Coluim mac MaÃ­l Brigte
+	}
+	1029.7.1 = {
+		holder = 6002 #Gille-ComgÃ¡in mac MaÃ­l-Brigte
+	}
+	1032.7.1 = {
+		holder = 5996 #Mac Bethad mac FindlaÃ­ch
+	}
+	1040.1.1 = {
+		holder = 6006 #Lulach mac Gille-ComgÃ¡in
+	}
+	1058.1.2 = {
+		holder = 6008 #MÃ¡el-Snechtai mac Lulaigh
+		government = tribal_government
+	}
+	1085.1.1 = {
+		holder = 6012 #Aengus mac ingine Lulaigh
+	}
+	1130.4.16 = {
+		holder = 202969 #Uilleam mac Donnchada
+	}
+	1154.1.13 = {
+		holder = 202971 #Domnall mac Uilleim
+	}
+	1187.7.1 = {
+		holder = 202973 #Gofraid mac Uilleim
+	}
+	1213.1.1 = {
+		holder = 202974 #Domnall BÃ¡n mac Uilleim
+	}
+	1215.6.15 = {
+		holder = 203005 #William Comyn
+	}
+	1221.1.1 = {
+		holder = 7358
+	}
+	1249.1.1 = {
+		holder = 7362
+	}
+	1277.1.1 = {
+		holder = 7361
+	}
+	1302.1.1 = {
+		holder = 7359
+	}
+	1306.2.10 = {
+		holder = 7342
+	}
+	1314.6.24 = {
+		holder = 453058
+	}
+	1332.7.20 = {
+		holder = 7397
+	}
+	1332.8.11 = {
+		holder = 453004
+	}
+	
+
+}
+
+# c_glenfinnan FORMERLY IN c_inverness (barony b_glenfinnan became its own county; history copied from c_inverness)
+c_glenfinnan = {
+	
+	517.1.1 = {
+		holder = 166543
+		liege = "d_moray"
+		government = tribal_government
+	}
+	531.1.1 = {
+		holder = 166544
+	}
+	552.1.1 = {
+		holder = 166545
+	}
+	584.1.1 = {
+		holder = 166547
+	}
+	595.1.1 = {
+		holder = 166549
+	}
+	616.1.1 = {
+		holder = 166551
+	}
+	631.1.1 = {
+		holder = 166555
+	}
+	635.1.1 = {
+		holder = 166556
+	}
+	641.1.1 = {
+		holder = 166557
+	}
+	653.1.1 = {
+		holder = 166559
+	}
+	657.1.1 = {
+		holder = 166561
+	}
+	663.1.1 = {
+		holder = 166562
+	}
+	672.1.1 = {
+		holder = 166566
+	}
+	693.1.1 = {
+		holder = 166571
+	}
+	697.1.1 = {
+		holder = 166573
+	}
+	706.1.1 = {
+		holder = 166574
+	}
+	724.1.1 = {
+		holder = 166575
+	}
+	726.1.1 = {
+		holder = 166576
+	}
+	728.1.1 = {
+		holder = 166574
+	}
+	734.1.1 = {
+		holder = 166619
+	}
+	749.1.1 = {
+		holder = 166620
+	}
+	858.1.2 = {
+		liege = "d_moray"
+	}
+	858.1.2 = {
+		holder = 6024
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1005.7.1 = {
+		holder = 5998 #FindlÃ¡ech mac Ruaidri
+	}
+	1020.7.1 = {
+		holder = 83587 #MÃ¡el Coluim mac MaÃ­l Brigte
+	}
+	1029.7.1 = {
+		holder = 6002 #Gille-ComgÃ¡in mac MaÃ­l-Brigte
+	}
+	1032.7.1 = {
+		holder = 5996 #Mac Bethad mac FindlaÃ­ch
+	}
+	1040.1.1 = {
+		holder = 6006 #Lulach mac Gille-ComgÃ¡in
+	}
+	1058.1.2 = {
+		holder = 6008 #MÃ¡el-Snechtai mac Lulaigh
+		government = tribal_government
+	}
+	1085.1.1 = {
+		holder = 6012 #Aengus mac ingine Lulaigh
+	}
+	1130.4.16 = {
+		holder = 202969 #Uilleam mac Donnchada
+	}
+	1154.1.13 = {
+		holder = 202971 #Domnall mac Uilleim
+	}
+	1187.7.1 = {
+		holder = 202973 #Gofraid mac Uilleim
+	}
+	1213.1.1 = {
+		holder = 202974 #Domnall BÃ¡n mac Uilleim
+	}
+	1215.6.15 = {
+		holder = 203005 #William Comyn
+	}
+	1221.1.1 = {
+		holder = 7358
+	}
+	1249.1.1 = {
+		holder = 7362
+	}
+	1277.1.1 = {
+		holder = 7361
+	}
+	1302.1.1 = {
+		holder = 7359
+	}
+	1306.2.10 = {
+		holder = 7342
+	}
+	1314.6.24 = {
+		holder = 453058
+	}
+	1332.7.20 = {
+		holder = 7397
+	}
+	1332.8.11 = {
+		holder = 453004
+	}
+	
+
+}
+
+# c_urquhart FORMERLY IN c_inverness (barony b_urquhart became its own county; history copied from c_inverness)
+c_urquhart = {
+	
+	517.1.1 = {
+		holder = 166543
+		liege = "d_moray"
+		government = tribal_government
+	}
+	531.1.1 = {
+		holder = 166544
+	}
+	552.1.1 = {
+		holder = 166545
+	}
+	584.1.1 = {
+		holder = 166547
+	}
+	595.1.1 = {
+		holder = 166549
+	}
+	616.1.1 = {
+		holder = 166551
+	}
+	631.1.1 = {
+		holder = 166555
+	}
+	635.1.1 = {
+		holder = 166556
+	}
+	641.1.1 = {
+		holder = 166557
+	}
+	653.1.1 = {
+		holder = 166559
+	}
+	657.1.1 = {
+		holder = 166561
+	}
+	663.1.1 = {
+		holder = 166562
+	}
+	672.1.1 = {
+		holder = 166566
+	}
+	693.1.1 = {
+		holder = 166571
+	}
+	697.1.1 = {
+		holder = 166573
+	}
+	706.1.1 = {
+		holder = 166574
+	}
+	724.1.1 = {
+		holder = 166575
+	}
+	726.1.1 = {
+		holder = 166576
+	}
+	728.1.1 = {
+		holder = 166574
+	}
+	734.1.1 = {
+		holder = 166619
+	}
+	749.1.1 = {
+		holder = 166620
+	}
+	858.1.2 = {
+		liege = "d_moray"
+	}
+	858.1.2 = {
+		holder = 6024
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1005.7.1 = {
+		holder = 5998 #FindlÃ¡ech mac Ruaidri
+	}
+	1020.7.1 = {
+		holder = 83587 #MÃ¡el Coluim mac MaÃ­l Brigte
+	}
+	1029.7.1 = {
+		holder = 6002 #Gille-ComgÃ¡in mac MaÃ­l-Brigte
+	}
+	1032.7.1 = {
+		holder = 5996 #Mac Bethad mac FindlaÃ­ch
+	}
+	1040.1.1 = {
+		holder = 6006 #Lulach mac Gille-ComgÃ¡in
+	}
+	1058.1.2 = {
+		holder = 6008 #MÃ¡el-Snechtai mac Lulaigh
+		government = tribal_government
+	}
+	1085.1.1 = {
+		holder = 6012 #Aengus mac ingine Lulaigh
+	}
+	1130.4.16 = {
+		holder = 202969 #Uilleam mac Donnchada
+	}
+	1154.1.13 = {
+		holder = 202971 #Domnall mac Uilleim
+	}
+	1187.7.1 = {
+		holder = 202973 #Gofraid mac Uilleim
+	}
+	1213.1.1 = {
+		holder = 202974 #Domnall BÃ¡n mac Uilleim
+	}
+	1215.6.15 = {
+		holder = 203005 #William Comyn
+	}
+	1221.1.1 = {
+		holder = 7358
+	}
+	1249.1.1 = {
+		holder = 7362
+	}
+	1277.1.1 = {
+		holder = 7361
+	}
+	1302.1.1 = {
+		holder = 7359
+	}
+	1306.2.10 = {
+		holder = 7342
+	}
+	1314.6.24 = {
+		holder = 453058
+	}
+	1332.7.20 = {
+		holder = 7397
+	}
+	1332.8.11 = {
+		holder = 453004
+	}
+	
+
+}
+
+# c_glenelg FORMERLY IN c_inverness (barony b_glenelg became its own county; history copied from c_inverness)
+c_glenelg = {
 	
 	517.1.1 = {
 		holder = 166543

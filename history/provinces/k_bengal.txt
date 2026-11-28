@@ -3,6 +3,8 @@
 ###c_samatata
 ####b_chatigama
 828 = { #CHATIGAMA
+	# culture/faith/rite copied from the capital of c_samatata (barony became its own county)
+	culture = bengali
 	rite = theravada
 
 	# Misc
@@ -65,6 +67,9 @@
 }
 ####b_candranatha
 829 = { #CANDRANATHA
+	# culture/faith/rite copied from the capital of c_samatata (barony became its own county)
+	culture = bengali
+	rite = theravada
 
 	# Misc
 
@@ -115,6 +120,9 @@
 }
 ####b_pattikera
 830 = { #PATTIKERA
+	# culture/faith/rite copied from the capital of c_samatata (barony became its own county)
+	culture = bengali
+	rite = theravada
 
 	# Misc
 
@@ -187,6 +195,8 @@
 ###c_karmanta
 ####b_tripura
 831 = { #TRIPURA
+	# culture/faith/rite copied from the capital of c_karmanta (barony became its own county)
+	culture = bengali
 	rite = theravada
 
 	# Misc
@@ -238,6 +248,9 @@
 }
 ####b_mainamati
 832 = { #MAINAMATI
+	# culture/faith/rite copied from the capital of c_karmanta (barony became its own county)
+	culture = bengali
+	rite = theravada
 
 	# Misc
 
@@ -297,6 +310,8 @@
 ###c_bikrampur
 ####b_ekdala
 833 = { #EKDALA
+	# culture/faith/rite copied from the capital of c_bikrampur (barony became its own county)
+	culture = bengali
 	rite = theravada
 
 	# Misc
@@ -396,6 +411,9 @@
 }
 ####b_chandpur
 834 = { #CHANDPUR
+	# culture/faith/rite copied from the capital of c_bikrampur (barony became its own county)
+	culture = bengali
+	rite = theravada
 
 	# Misc
 
@@ -451,20 +469,25 @@
 ###c_candradvipa
 ####b_bagerhat
 835 = { #BAGERHAT
+	# culture/faith/rite copied from the capital of c_candradvipa (barony became its own county)
+	culture = bengali
 	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_ishwaripur
 836 = { #ISHWARIPUR
+	# culture/faith/rite copied from the capital of c_candradvipa (barony became its own county)
+	culture = bengali
+	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -608,6 +631,9 @@
 }
 ####b_hazrat_pandua
 838 = { #HAZRAT_PANDUA
+	# culture/faith/rite copied from the capital of c_laksmanavati (barony became its own county)
+	culture = bengali
+	rite = theravada
 
 	# Misc
 
@@ -670,10 +696,13 @@
 }
 ####b_rampur_boalia
 839 = { #RAMPUR_BOALIA
+	# culture/faith/rite copied from the capital of c_laksmanavati (barony became its own county)
+	culture = bengali
+	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -760,6 +789,9 @@
 }
 ####b_devkot
 841 = { #DEVKOT
+	# culture/faith/rite copied from the capital of c_kotivarsa (barony became its own county)
+	culture = bengali
+	rite = vajrayana
 
 	# Misc
 
@@ -832,6 +864,8 @@
 ###c_gauda
 ####b_raktamrittika
 842 = { #RAKTAMRITTIKA
+	# culture/faith/rite copied from the capital of c_gauda (barony became its own county)
+	culture = bengali
 	rite = mahayana
 
 	# Misc
@@ -889,16 +923,21 @@
 }
 ####b_agmahl
 843 = { #AGMAHL
+	# culture/faith/rite copied from the capital of c_gauda (barony became its own county)
+	culture = bengali
+	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_radha
 ####b_kalyaneshwari
 844 = { #KALYANESHWARI
+	# culture/faith/rite copied from the capital of c_radha (barony became its own county)
+	culture = bengali
 	rite = theravada
 
 	# Misc
@@ -950,10 +989,13 @@
 }
 ####b_gopbhum
 845 = { #GOPBHUM
+	# culture/faith/rite copied from the capital of c_radha (barony became its own county)
+	culture = bengali
+	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -961,6 +1003,8 @@
 ###c_pundravardhana
 ####b_mahasthangarh
 846 = { #MAHASTHANGARH
+	# culture/faith/rite copied from the capital of c_pundravardhana (barony became its own county)
+	culture = bengali
 	rite = theravada
 
 	# Misc
@@ -1018,6 +1062,9 @@
 }
 ####b_ghoraghat
 847 = { #GHORAGHAT
+	# culture/faith/rite copied from the capital of c_pundravardhana (barony became its own county)
+	culture = bengali
+	rite = theravada
 
 	# Misc
 
@@ -1079,6 +1126,8 @@
 ###c_madhupur
 ####b_somapur
 848 = { #SOMAPUR
+	# culture/faith/rite copied from the capital of c_madhupur (barony became its own county)
+	culture = bengali
 	rite = theravada
 
 	# Misc
@@ -1143,6 +1192,8 @@
 ###c_suvarnagram
 ####b_bokainagar
 850 = { #BOKAINAGAR
+	# culture/faith/rite copied from the capital of c_suvarnagram (barony became its own county)
+	culture = assamese
 	rite = theravada
 
 	# Misc
@@ -1210,6 +1261,9 @@
 }
 ####b_dhakeshwari_jatiya_mandir
 851 = { #DHAKESHWARI_JATIYA_MANDIR
+	# culture/faith/rite copied from the capital of c_suvarnagram (barony became its own county)
+	culture = assamese
+	rite = theravada
 
 	# Misc
 
@@ -1269,10 +1323,13 @@
 }
 ####b_nasirabad
 852 = { #NASIRABAD
+	# culture/faith/rite copied from the capital of c_suvarnagram (barony became its own county)
+	culture = assamese
+	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -1357,10 +1414,13 @@
 }
 ####b_tlawng
 854 = { #TLAWNG
+	# culture/faith/rite copied from the capital of c_harikela (barony became its own county)
+	culture = bengali
+	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -1368,6 +1428,8 @@
 ###c_nabadwipa
 ####b_attahasa
 855 = { #ATTAHASA
+	# culture/faith/rite copied from the capital of c_nabadwipa (barony became its own county)
+	culture = bengali
 	rite = theravada
 
 	# Misc
@@ -1419,6 +1481,9 @@
 }
 ####b_santipura
 856 = { #SANTIPURA
+	# culture/faith/rite copied from the capital of c_nabadwipa (barony became its own county)
+	culture = bengali
+	rite = theravada
 
 	# Misc
 
@@ -1478,6 +1543,8 @@
 ###c_saptagrama
 ####b_pandua
 857 = { #PANDUA
+	# culture/faith/rite copied from the capital of c_saptagrama (barony became its own county)
+	culture = bengali
 	rite = theravada
 
 	# Misc
@@ -1539,16 +1606,21 @@
 }
 ####b_kumarhati
 858 = { #KUMARHATI
+	# culture/faith/rite copied from the capital of c_saptagrama (barony became its own county)
+	culture = bengali
+	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_vijayapura
 ####b_visnupura
 859 = { #VISNUPURA
+	# culture/faith/rite copied from the capital of c_vijayapura (barony became its own county)
+	culture = bengali
 	rite = theravada
 
 	# Misc
@@ -1616,10 +1688,13 @@
 }
 ####b_umardan
 860 = { #UMARDAN
+	# culture/faith/rite copied from the capital of c_vijayapura (barony became its own county)
+	culture = bengali
+	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -1627,11 +1702,13 @@
 ###c_madhupur
 ####b_pabna
 861 = { #PABNA
+	# culture/faith/rite copied from the capital of c_madhupur (barony became its own county)
+	culture = bengali
 	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -1639,6 +1716,8 @@
 ###c_tamralipti
 ####b_sagardwip
 862 = { #SAGARDWIP
+	# culture/faith/rite copied from the capital of c_tamralipti (barony became its own county)
+	culture = bengali
 	rite = theravada
 
 	# Misc
@@ -1702,41 +1781,51 @@
 }
 ####b_chatrabhog
 863 = { #CHATRABHOG
+	# culture/faith/rite copied from the capital of c_tamralipti (barony became its own county)
+	culture = bengali
+	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_chandraketugarh
 864 = { #CHANDRAKETUGARH
+	# culture/faith/rite copied from the capital of c_tamralipti (barony became its own county)
+	culture = bengali
+	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_midnapore
 ####b_dantan
 865 = { #DANTAN
+	# culture/faith/rite copied from the capital of c_midnapore (barony became its own county)
+	culture = oriya
 	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_mallabhum
 ####b_baghmundi
 866 = { #BAGHMUNDI
+	# culture/faith/rite copied from the capital of c_mallabhum (barony became its own county)
+	culture = bengali
 	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -1744,11 +1833,13 @@
 ###c_radha
 ####b_kashipur
 913 = { #KASHIPUR
+	# culture/faith/rite copied from the capital of c_radha (barony became its own county)
+	culture = bengali
 	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -1908,6 +1999,8 @@
 ###c_kotivarsa
 ####b_kotivarsa
 1153 = { #KOTIVARSA
+	# culture/faith/rite copied from the capital of c_kotivarsa (barony became its own county)
+	culture = bengali
 	rite = vajrayana
 
 	# Misc
@@ -2509,11 +2602,13 @@
 ###c_bikrampur
 ####b_fathabad
 1240 = { #FATHABAD
+	# culture/faith/rite copied from the capital of c_bikrampur (barony became its own county)
+	culture = bengali
 	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -3235,22 +3330,26 @@
 ###c_samatata
 ####b_karnaphuli
 8722 = { #KARNAPHULI
+	# culture/faith/rite copied from the capital of c_samatata (barony became its own county)
+	culture = bengali
 	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_karmanta
 ####b_udaipur
 9657 = { #UDAIPUR
+	# culture/faith/rite copied from the capital of c_karmanta (barony became its own county)
+	culture = bengali
 	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }

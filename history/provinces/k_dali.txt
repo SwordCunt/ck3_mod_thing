@@ -159,7 +159,10 @@
 ###c_moeng_laem
 ####b_mong_yang
 11329 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_moeng_laem (barony became its own county)
+	culture = tai
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
 		holding = castle_holding
@@ -188,6 +191,9 @@
 ###c_yongchang_jingmadian
 ####b_lincang
 12544 = {
+	# culture/faith/rite copied from the capital of c_yongchang_jingmadian (barony became its own county)
+	culture = bai
+	rite = vajrayana
 	holding = city_holding
 	867.1.1 = {
 		districts = {
@@ -235,6 +241,9 @@
 ###c_dali
 ####b_ningbei
 12863 = { #NINGBEI
+	# culture/faith/rite copied from the capital of c_dali (barony became its own county)
+	culture = bai
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -285,6 +294,9 @@
 }
 ####b_yunnan
 11490 = { #YUNNAN
+	# culture/faith/rite copied from the capital of c_dali (barony became its own county)
+	culture = bai
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -407,6 +419,9 @@
 }
 ####b_shenli
 10866 = { #SHENLI
+	# culture/faith/rite copied from the capital of c_nongdong (barony became its own county)
+	culture = bai
+	rite = bimoism
 	holding = church_holding
 
 	867.1.1 = {
@@ -526,6 +541,9 @@
 }
 ####b_moyu
 10867 = { #MOYU
+	# culture/faith/rite copied from the capital of c_weichu (barony became its own county)
+	culture = bai
+	rite = bimoism
 	holding = city_holding
 
 	867.1.1 = {
@@ -636,6 +654,9 @@
 }
 ####b_lanxi
 10876 = { #LANXI
+	# culture/faith/rite copied from the capital of c_jianchuan (barony became its own county)
+	culture = bai
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -684,6 +705,9 @@
 }
 ####b_yunlong
 10870 = { #YUNLONG
+	# culture/faith/rite copied from the capital of c_jianchuan (barony became its own county)
+	culture = bai
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -781,6 +805,9 @@
 }
 ####b_lidou
 10885 = { #LIDOU
+	# culture/faith/rite copied from the capital of c_xiangcheng (barony became its own county)
+	culture = yi
+	rite = bimoism
 	holding = city_holding
 
 	867.1.1 = {
@@ -820,6 +847,9 @@
 }
 ####b_loutou
 10886 = { #LOUTOU
+	# culture/faith/rite copied from the capital of c_xiangcheng (barony became its own county)
+	culture = yi
+	rite = bimoism
 	holding = church_holding
 
 	867.1.1 = {
@@ -913,6 +943,9 @@
 }
 ####b_luogong
 10888 = { #LUOGONG
+	# culture/faith/rite copied from the capital of c_chengji (barony became its own county)
+	culture = yi
+	rite = bimoism
 	holding = city_holding
 
 	867.1.1 = {
@@ -941,6 +974,9 @@
 }
 ####b_songwai
 10887 = { #SONGWAI
+	# culture/faith/rite copied from the capital of c_chengji (barony became its own county)
+	culture = yi
+	rite = bimoism
 	holding = church_holding
 
 	867.1.1 = {
@@ -1045,6 +1081,9 @@
 }
 ####b_nuodan
 10883 = { #NUODAN
+	# culture/faith/rite copied from the capital of c_huichuan (barony became its own county)
+	culture = yi
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1090,6 +1129,9 @@
 }
 ####b_xituo
 10871 = { #XITUO
+	# culture/faith/rite copied from the capital of c_huichuan (barony became its own county)
+	culture = yi
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1196,6 +1238,9 @@
 }
 ####b_taideng
 10881 = { #TAIDENG
+	# culture/faith/rite copied from the capital of c_jianchang_1 (barony became its own county)
+	culture = yi
+	rite = bimoism
 	holding = city_holding
 
 	867.1.1 = {
@@ -1304,6 +1349,9 @@
 }
 ####b_kainan
 11488 = { #KAINAN
+	# culture/faith/rite copied from the capital of c_yinsheng (barony became its own county)
+	culture = bai
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1347,6 +1395,9 @@
 }
 ####b_hepu
 10905 = { #HEPU
+	# culture/faith/rite copied from the capital of c_yinsheng (barony became its own county)
+	culture = bai
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1447,7 +1498,10 @@
 }
 ####b_buteng
 10902 = { #BUTENG
-	holding = none
+	# culture/faith/rite copied from the capital of c_buri (barony became its own county)
+	culture = bai
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
 		holding = city_holding
@@ -1475,7 +1529,10 @@
 }
 ####b_fengyi
 10906 = { #FENGYI
-	holding = none
+	# culture/faith/rite copied from the capital of c_buri (barony became its own county)
+	culture = bai
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 }
 ###c_weiyuan
 ####b_weiyuan_1
@@ -1539,6 +1596,9 @@
 }
 ####b_luotuo
 10903 = { #LUOTUO
+	# culture/faith/rite copied from the capital of c_weiyuan (barony became its own county)
+	culture = bai
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1645,6 +1705,9 @@
 }
 ####b_anning
 11474 = { #ANNING
+	# culture/faith/rite copied from the capital of c_shanchan (barony became its own county)
+	culture = bai
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1692,6 +1755,9 @@
 }
 ####b_que
 10445 = { #QUE
+	# culture/faith/rite copied from the capital of c_shanchan (barony became its own county)
+	culture = bai
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1802,6 +1868,9 @@
 }
 ####b_yushi
 10444 = { #YUSHI
+	# culture/faith/rite copied from the capital of c_shicheng (barony became its own county)
+	culture = yi
+	rite = bimoism
 	holding = city_holding
 
 	867.1.1 = {
@@ -1850,6 +1919,9 @@
 }
 ####b_shizong
 10448 = { #SHIZONG
+	# culture/faith/rite copied from the capital of c_shicheng (barony became its own county)
+	culture = yi
+	rite = bimoism
 	holding = church_holding
 
 	867.1.1 = {
@@ -1963,6 +2035,9 @@
 }
 ####b_lulu
 10437 = { #LULU
+	# culture/faith/rite copied from the capital of c_dongchuan (barony became its own county)
+	culture = yi
+	rite = bimoism
 	holding = city_holding
 
 	867.1.1 = {
@@ -2008,6 +2083,9 @@
 }
 ####b_yilong
 11487 = { #YILONG
+	# culture/faith/rite copied from the capital of c_dongchuan (barony became its own county)
+	culture = yi
+	rite = bimoism
 	holding = church_holding
 
 	867.1.1 = {
@@ -2129,6 +2207,9 @@
 }
 ####b_ayue
 12508 = { #AYUE
+	# culture/faith/rite copied from the capital of c_muze (barony became its own county)
+	culture = yi
+	rite = bimoism
 	holding = city_holding
 
 	867.1.1 = {
@@ -2171,6 +2252,9 @@
 }
 ####b_mengpeng
 10889 = { #MENGPENG
+	# culture/faith/rite copied from the capital of c_muze (barony became its own county)
+	culture = yi
+	rite = bimoism
 	holding = church_holding
 
 	867.1.1 = {
@@ -2270,6 +2354,9 @@
 }
 ####b_xie
 11489 = { #XIE
+	# culture/faith/rite copied from the capital of c_tonghai (barony became its own county)
+	culture = bai
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -2312,6 +2399,9 @@
 }
 ####b_qixi
 10890 = { #QIXI
+	# culture/faith/rite copied from the capital of c_tonghai (barony became its own county)
+	culture = bai
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -2365,7 +2455,10 @@
 }
 ####b_jianshui
 11477 = { #JIANSHUI
-	holding = none
+	# culture/faith/rite copied from the capital of c_tonghai (barony became its own county)
+	culture = bai
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 }
 ###c_zuining
 ####b_hami_2
@@ -2434,6 +2527,9 @@
 }
 ####b_baogu
 10907 = { #BAOGU
+	# culture/faith/rite copied from the capital of c_zuining (barony became its own county)
+	culture = yi
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -2481,6 +2577,9 @@
 }
 ####b_mile
 10467 = {
+	# culture/faith/rite copied from the capital of c_zuining (barony became its own county)
+	culture = yi
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -2606,6 +2705,9 @@
 }
 ####b_gengma
 11470 = { #GENGMA
+	# culture/faith/rite copied from the capital of c_yongchang_jingmadian (barony became its own county)
+	culture = bai
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -2653,7 +2755,10 @@
 ###c_nandian
 ####b_kokang
 11473 = { #KOKANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_nandian (barony became its own county)
+	culture = kachin
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ##d_yongchang
 ###c_yongchang_yongchang
@@ -2746,6 +2851,9 @@
 }
 ####b_yongchang_shengxiang
 10899 = { #YONGCHANG_SHENGXIANG
+	# culture/faith/rite copied from the capital of c_yongchang_yongchang (barony became its own county)
+	culture = bai
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -2792,6 +2900,9 @@
 }
 ####b_yongchang_qingdian
 10900 = { #YONGCHANG_QINGDIAN
+	# culture/faith/rite copied from the capital of c_yongchang_yongchang (barony became its own county)
+	culture = bai
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -2888,7 +2999,10 @@
 }
 ####b_keng_tung
 11479 = { #KENG_TUNG
-	holding = none
+	# culture/faith/rite copied from the capital of c_moeng_laem (barony became its own county)
+	culture = tai
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ##d_tengchong
 ###c_myitkyina
@@ -2931,11 +3045,17 @@
 }
 ####b_sumpra_bum
 10981 = { #SUMPRA_BUM
-	holding = none
+	# culture/faith/rite copied from the capital of c_myitkyina (barony became its own county)
+	culture = kachin
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ####b_danai
 10984 = { #DANAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_myitkyina (barony became its own county)
+	culture = kachin
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ###c_momauk
 ####b_momauk
@@ -3008,11 +3128,17 @@
 }
 ####b_waingmaw
 10988 = { #WAINGMAW
-	holding = none
+	# culture/faith/rite copied from the capital of c_momauk (barony became its own county)
+	culture = kachin
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ####b_bumangdian
 11480 = { #BUMANGDIAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_momauk (barony became its own county)
+	culture = kachin
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ###c_monyin
 ####b_monyin
@@ -3060,15 +3186,24 @@
 }
 ####b_shwegu
 10986 = { #SHWEGU
-	holding = none
+	# culture/faith/rite copied from the capital of c_monyin (barony became its own county)
+	culture = kachin
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ####b_hpakant
 10983 = { #HPAKANT
-	holding = none
+	# culture/faith/rite copied from the capital of c_monyin (barony became its own county)
+	culture = kachin
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ####b_mogaung
 10985 = { #MOGAUNG
-	holding = none
+	# culture/faith/rite copied from the capital of c_monyin (barony became its own county)
+	culture = kachin
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ###c_putao
 ####b_putao
@@ -3109,11 +3244,17 @@
 }
 ####b_nongmun
 10977 = { #NONGMUN
-	holding = none
+	# culture/faith/rite copied from the capital of c_putao (barony became its own county)
+	culture = kachin
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ####b_hkawlanghu
 10978 = { #HKAWLANGHU
-	holding = none
+	# culture/faith/rite copied from the capital of c_putao (barony became its own county)
+	culture = kachin
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ###c_nandian
 ####b_nandian
@@ -3170,13 +3311,22 @@
 }
 ####b_nujiang_lisu
 10991 = { #NUJIANG_LISU
-	holding = none
+	# culture/faith/rite copied from the capital of c_nandian (barony became its own county)
+	culture = kachin
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ####b_chihpwi
 10990 = { #CHIHPWI
-	holding = none
+	# culture/faith/rite copied from the capital of c_nandian (barony became its own county)
+	culture = kachin
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }
 ####b_sawlaw
 10980 = { #SAWLAW
-	holding = none
+	# culture/faith/rite copied from the capital of c_nandian (barony became its own county)
+	culture = kachin
+	rite = satsana_phi
+	holding = castle_holding # formerly empty
 }

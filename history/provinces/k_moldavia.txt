@@ -72,8 +72,17 @@
 }
 ####b_baia
 5034 = { #BAIA
-	holding = none
+	# culture/faith/rite copied from the capital of c_suceava (barony became its own county)
+	culture = russian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 
+	1000.1.1 = {
+		rite = slavic_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -84,6 +93,7 @@
 		holding = church_holding
 	}
 	1178.1.1 = {
+		culture = vlach
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -103,16 +113,49 @@
 }
 ####b_vatra_dornei
 5035 = { #VATRA_DORNEI
-	holding = none
+	# culture/faith/rite copied from the capital of c_suceava (barony became its own county)
+	culture = russian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = slavic_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
+	1178.1.1 = {
+		culture = vlach
+	}
 }
 ####b_campulung_moldovenesc
 5036 = { #CAMPULUNG_MOLDOVENESC
-	holding = none
+	# culture/faith/rite copied from the capital of c_suceava (barony became its own county)
+	culture = russian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = slavic_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
+	1178.1.1 = {
+		culture = vlach
+	}
 }
 ####b_siret
 5037 = { #SIRET
-	holding = none
+	# culture/faith/rite copied from the capital of c_suceava (barony became its own county)
+	culture = russian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 
+	1000.1.1 = {
+		rite = slavic_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -123,6 +166,7 @@
 		holding = city_holding
 	}
 	1178.1.1 = {
+		culture = vlach
 		districts = {
 			district = {
 				type = city_holding_district
@@ -203,10 +247,17 @@
 }
 ####b_targu_neamnt
 5032 = { #TARGU_NEAMNT
-	holding = none
+	# culture/faith/rite copied from the capital of c_neamnt (barony became its own county)
+	culture = vlach
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
 
 	1000.1.1 = {
+		rite = byzantine_rite
 		holding = city_holding
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -229,7 +280,16 @@
 }
 ####b_roman
 5033 = { #ROMAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_neamnt (barony became its own county)
+	culture = vlach
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ###c_dorohoi
 ####b_dorohoi
@@ -298,7 +358,19 @@
 }
 ####b_harlau
 5039 = { #HARLAU
-	holding = none
+	# culture/faith/rite copied from the capital of c_dorohoi (barony became its own county)
+	culture = russian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = slavic_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
+	1178.1.1 = {
+		culture = vlach
+	}
 }
 ###c_hotin
 ####b_hotin
@@ -390,11 +462,29 @@
 }
 ####b_tetina
 5041 = { #TETINA
-	holding = none
+	# culture/faith/rite copied from the capital of c_hotin (barony became its own county)
+	culture = russian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = slavic_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ####b_cernauti
 5042 = { #CERNAUTI
-	holding = none
+	# culture/faith/rite copied from the capital of c_hotin (barony became its own county)
+	culture = russian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = slavic_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ##d_moldova
 ###c_iasi
@@ -465,11 +555,35 @@
 }
 ####b_ungheni
 5023 = { #UNGHENI
-	holding = none
+	# culture/faith/rite copied from the capital of c_iasi (barony became its own county)
+	culture = russian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = slavic_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
+	1178.1.1 = {
+		culture = vlach
+	}
 }
 ####b_falesti
 5024 = { #FALESTI
-	holding = none
+	# culture/faith/rite copied from the capital of c_iasi (barony became its own county)
+	culture = russian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = slavic_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
+	1178.1.1 = {
+		culture = vlach
+	}
 }
 ###c_orhei
 ####b_orhei
@@ -514,7 +628,18 @@
 }
 ####b_tuzara
 5020 = { #TUZARA
-	holding = none
+	# culture/faith/rite copied from the capital of c_orhei (barony became its own county)
+	culture = russian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = pecheneg
+		rite = tengri_pagan
+	}
+	1178.1.1 = {
+		culture = vlach
+		rite = slavic_rite
+	}
 }
 ###c_soroca
 ####b_soroca
@@ -569,7 +694,26 @@
 }
 ####b_balti
 5022 = { #BALTI
-	holding = none
+	# culture/faith/rite copied from the capital of c_soroca (barony became its own county)
+	culture = russian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		culture = mogyer
+		rite = magyar_pagan
+	}
+	935.1.1 = {
+		culture = russian
+		rite = slavic_pagan
+	}
+	1066.1.1 = {
+		culture = pecheneg
+		rite = tengri_pagan
+	}
+	1178.1.1 = {
+		culture = vlach
+		rite = slavic_rite
+	}
 }
 ###c_barlad
 ####b_barlad
@@ -632,10 +776,17 @@
 }
 ####b_vaslui
 5025 = { #VASLUI
-	holding = none
+	# culture/faith/rite copied from the capital of c_barlad (barony became its own county)
+	culture = vlach
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
 
 	1000.1.1 = {
+		rite = byzantine_rite
 		holding = city_holding
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -665,7 +816,16 @@
 }
 ####b_husi
 5026 = { #HUSI
-	holding = none
+	# culture/faith/rite copied from the capital of c_barlad (barony became its own county)
+	culture = vlach
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ###c_galati
 ####b_galati
@@ -734,10 +894,19 @@
 }
 ####b_tecuci
 5027 = { #TECUCI
-	holding = none
+	# culture/faith/rite copied from the capital of c_galati (barony became its own county)
+	culture = vlach
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
 
 	935.1.1 = {
 		holding = city_holding
+	}
+	1000.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -760,10 +929,17 @@
 }
 ####b_focsani
 5028 = { #FOCSANI
-	holding = none
+	# culture/faith/rite copied from the capital of c_galati (barony became its own county)
+	culture = vlach
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
 
 	1000.1.1 = {
+		rite = byzantine_rite
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -841,7 +1017,16 @@
 }
 ####b_bacau
 5030 = { #BACAU
-	holding = none
+	# culture/faith/rite copied from the capital of c_stoenesti (barony became its own county)
+	culture = vlach
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ##d_bugeac
 ###c_tigheci
@@ -892,7 +1077,16 @@
 }
 ####b_cahul
 5016 = { #CAHUL
-	holding = none
+	# culture/faith/rite copied from the capital of c_tigheci (barony became its own county)
+	culture = vlach
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ###c_cetatea_alba
 ####b_cetatea_alba
@@ -941,7 +1135,18 @@
 }
 ####b_tighina
 5011 = { #TIGHINA
-	holding = none
+	# culture/faith/rite copied from the capital of c_cetatea_alba (barony became its own county)
+	culture = vlach
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = pecheneg
+		rite = tengri_pagan
+	}
+	1178.1.1 = {
+		culture = vlach
+		rite = byzantine_rite
+	}
 }
 ###c_chilia
 ####b_chilia
@@ -1003,8 +1208,17 @@
 }
 ####b_oblucita
 5013 = { #OBLUCITA
-	holding = none
+	# culture/faith/rite copied from the capital of c_chilia (barony became its own county)
+	culture = vlach
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
 
+	1000.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1070.1.1 = {
 		holding = city_holding
 	}
@@ -1016,7 +1230,16 @@
 }
 ####b_artsyz
 5014 = { #ARTSYZ
-	holding = none
+	# culture/faith/rite copied from the capital of c_chilia (barony became its own county)
+	culture = vlach
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ###c_lapusna
 ####b_lapusna
@@ -1099,5 +1322,17 @@
 }
 ####b_chisinau
 5018 = { #CHISINAU
-	holding = none
+	# culture/faith/rite copied from the capital of c_lapusna (barony became its own county)
+	culture = russian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = slavic_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
+	1178.1.1 = {
+		culture = vlach
+	}
 }

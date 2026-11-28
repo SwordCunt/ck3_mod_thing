@@ -163,6 +163,9 @@
 }
 ####b_aitiyat
 4713 = { #AITIYAT
+	# culture/faith/rite copied from the capital of c_marrakesh (barony became its own county)
+	culture = baranis
+	rite = hanafi
 
 	holding = church_holding
 
@@ -198,6 +201,9 @@
 		}
 	}
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -272,7 +278,13 @@
 }
 ####b_boulawan
 4731 = { #BOULAWAN
+	# culture/faith/rite copied from the capital of c_marrakesh (barony became its own county)
+	culture = baranis
+	rite = hanafi
 	#holding = none
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ###c_tadla
 ####b_tadla
@@ -352,10 +364,19 @@
 }
 ####b_dai
 4710 = { #DAI
+	# culture/faith/rite copied from the capital of c_tadla (barony became its own county)
+	culture = baranis
+	rite = hanafi
 	#holding = none
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ####b_wazeqqur
 4707 = { #WAZEQQUR
+	# culture/faith/rite copied from the capital of c_tadla (barony became its own county)
+	culture = baranis
+	rite = hanafi
 	holding = city_holding
 
 	867.1.1 = {
@@ -377,6 +398,9 @@
 		}
 	}
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -396,6 +420,9 @@
 }
 ####b_wawmana
 4708 = { #WAWMANA
+	# culture/faith/rite copied from the capital of c_tadla (barony became its own county)
+	culture = baranis
+	rite = hanafi
 
 	holding = church_holding
 
@@ -423,6 +450,9 @@
 		}
 	}
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -442,11 +472,23 @@
 }
 ####b_afza
 4711 = { #AFZA
+	# culture/faith/rite copied from the capital of c_tadla (barony became its own county)
+	culture = baranis
+	rite = hanafi
 	#holding = none
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ####b_aititab
 4712 = { #AITITAB
+	# culture/faith/rite copied from the capital of c_tadla (barony became its own county)
+	culture = baranis
+	rite = hanafi
 	#holding = none
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ###c_fazaz
 ####b_mrira
@@ -526,6 +568,9 @@
 }
 ####b_el_borouj
 4746 = { #EL_BOROUJ
+	# culture/faith/rite copied from the capital of c_fazaz (barony became its own county)
+	culture = baranis
+	rite = hanafi
 
 	holding = city_holding
 
@@ -548,6 +593,9 @@
 		}
 	}
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -649,6 +697,9 @@
 }
 ####b_fadala
 4702 = { #FADALA
+	# culture/faith/rite copied from the capital of c_tamasna (barony became its own county)
+	culture = baranis
+	rite = ibadi
 	holding = city_holding
 
 	867.1.1 = {
@@ -673,6 +724,12 @@
 		}
 	}
 
+	1070.1.1 = {
+		rite = hanafi
+	}
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -695,6 +752,9 @@
 }
 ####b_azzamur
 4704 = { #AZZAMUR
+	# culture/faith/rite copied from the capital of c_tamasna (barony became its own county)
+	culture = baranis
+	rite = ibadi
 	holding = church_holding
 
 	867.1.1 = {
@@ -721,6 +781,12 @@
 		}
 	}
 
+	1070.1.1 = {
+		rite = hanafi
+	}
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -740,6 +806,9 @@
 }
 ####b_mazaghan
 4705 = { #MAZAGHAN
+	# culture/faith/rite copied from the capital of c_tamasna (barony became its own county)
+	culture = baranis
+	rite = ibadi
 	holding = city_holding
 
 	867.1.1 = {
@@ -759,6 +828,12 @@
 		}
 	}
 
+	1070.1.1 = {
+		rite = hanafi
+	}
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -856,6 +931,9 @@
 }
 ####b_aghuz
 4721 = { #AGHUZ
+	# culture/faith/rite copied from the capital of c_asfi (barony became its own county)
+	culture = baranis
+	rite = ibadi
 
 	holding = city_holding
 
@@ -880,6 +958,12 @@
 		}
 	}
 
+	1070.1.1 = {
+		rite = hanafi
+	}
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -902,6 +986,9 @@
 }
 ####b_igiradyatuf
 4722 = { #IGIRADYATUF
+	# culture/faith/rite copied from the capital of c_asfi (barony became its own county)
+	culture = baranis
+	rite = ibadi
 
 	holding = church_holding
 
@@ -929,6 +1016,12 @@
 		}
 	}
 
+	1070.1.1 = {
+		rite = hanafi
+	}
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1017,6 +1110,9 @@
 }
 ####b_tasgimut
 4715 = { #TASGIMUT
+	# culture/faith/rite copied from the capital of c_tinmallal (barony became its own county)
+	culture = baranis
+	rite = hanafi
 	holding = castle_holding
 
 	867.1.1 = {
@@ -1040,6 +1136,9 @@
 		}
 	}
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1059,6 +1158,9 @@
 }
 ####b_naffis
 4717 = { #NAFFIS
+	# culture/faith/rite copied from the capital of c_tinmallal (barony became its own county)
+	culture = baranis
+	rite = hanafi
 
 	holding = city_holding
 
@@ -1089,6 +1191,9 @@
 		}
 	}
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1190,8 +1295,11 @@
 }
 ####b_igilliz
 4725 = { #IGILLIZ
+	# culture/faith/rite copied from the capital of c_sous (barony became its own county)
+	culture = baranis
+	rite = hanafi
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
 		holding = city_holding
@@ -1207,6 +1315,9 @@
 		}
 
 	}
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		holding = tribal_holding
 		districts = {
@@ -1220,7 +1331,13 @@
 }
 ####b_sirwan
 4732 = { #SIRWAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_sous (barony became its own county)
+	culture = baranis
+	rite = hanafi
+	holding = castle_holding # formerly empty
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ###c_agadir
 ####b_agadir
@@ -1293,8 +1410,11 @@
 }
 ####b_massa
 4726 = { #MASSA
+	# culture/faith/rite copied from the capital of c_agadir (barony became its own county)
+	culture = baranis
+	rite = hanafi
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
 		holding = city_holding
@@ -1307,6 +1427,9 @@
 			}
 		}
 
+	}
+	1139.1.1 = {
+		rite = masmudi
 	}
 	1178.1.1 = {
 		holding = tribal_holding
@@ -1367,13 +1490,25 @@
 }
 ####b_nul_lamta
 4728 = { #NUL_LAMTA
-	holding = none
+	# culture/faith/rite copied from the capital of c_ifni (barony became its own county)
+	culture = butr
+	rite = hanafi
+	holding = castle_holding # formerly empty
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ####b_taghmut
 4729 = { #TAGHMUT
+	# culture/faith/rite copied from the capital of c_ifni (barony became its own county)
+	culture = butr
+	rite = hanafi
 	#holding = none
-	holding = none
+	holding = castle_holding # formerly empty
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		holding = castle_holding
 		districts = {
@@ -1395,9 +1530,15 @@
 }
 ####b_assa
 4730 = { #ASSA
+	# culture/faith/rite copied from the capital of c_ifni (barony became its own county)
+	culture = butr
+	rite = hanafi
 	#holding = none
-	holding = none
+	holding = castle_holding # formerly empty
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		holding = city_holding
 		districts = {
@@ -1422,9 +1563,15 @@
 }
 ####b_tagawst
 4757 = { #TAGAWST
+	# culture/faith/rite copied from the capital of c_ifni (barony became its own county)
+	culture = butr
+	rite = hanafi
 	#holding = none
-	holding = none
+	holding = castle_holding # formerly empty
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		holding = church_holding
 		districts = {
@@ -1448,7 +1595,13 @@
 }
 ####b_iligh
 4758 = { #ILIGH
+	# culture/faith/rite copied from the capital of c_ifni (barony became its own county)
+	culture = butr
+	rite = hanafi
 	#holding = none
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ###c_draa
 ####b_tazagourt
@@ -1502,15 +1655,33 @@
 }
 ####b_aqqa
 4741 = { #AQQA
+	# culture/faith/rite copied from the capital of c_draa (barony became its own county)
+	culture = butr
+	rite = hanafi
 	#holding = none
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ####b_tagmadart
 4755 = { #TAGMADART
+	# culture/faith/rite copied from the capital of c_draa (barony became its own county)
+	culture = butr
+	rite = hanafi
 	#holding = none
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ####b_tidri
 4756 = { #TIDRI
+	# culture/faith/rite copied from the capital of c_draa (barony became its own county)
+	culture = butr
+	rite = hanafi
 	#holding = none
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ##d_tafilalt
 ###c_sijilmasa
@@ -1647,6 +1818,9 @@
 }
 ####b_tafilalt
 4738 = { #TAFILALT
+	# culture/faith/rite copied from the capital of c_sijilmasa (barony became its own county)
+	culture = butr
+	rite = ibadi
 	holding = city_holding
 
 	867.1.1 = {
@@ -1659,6 +1833,9 @@
 		}
 	}
 
+	1055.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1670,6 +1847,9 @@
 		}
 	}
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1692,7 +1872,16 @@
 }
 ####b_taouz
 4759 = { #TAOUZ
-	holding = none
+	# culture/faith/rite copied from the capital of c_sijilmasa (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	1055.1.1 = {
+		rite = hanafi
+	}
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ###c_tudgha
 ####b_tudgha
@@ -1768,11 +1957,23 @@
 }
 ####b_tasagdah
 4733 = { #TASAGDAH
-	holding = none
+	# culture/faith/rite copied from the capital of c_tudgha (barony became its own county)
+	culture = butr
+	rite = hanafi
+	holding = castle_holding # formerly empty
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ####b_warzazat
 4734 = { #WARZAZAT
-	holding = none
+	# culture/faith/rite copied from the capital of c_tudgha (barony became its own county)
+	culture = butr
+	rite = hanafi
+	holding = castle_holding # formerly empty
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ###c_ziz
 ####b_ziz
@@ -1853,7 +2054,16 @@
 }
 ####b_ghazwan
 4742 = { #GHAZWAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_ziz (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	1055.1.1 = {
+		rite = hanafi
+	}
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ##d_fes
 ###c_fes
@@ -2023,6 +2233,9 @@
 }
 ####b_wargha
 4688 = { #WARGHA
+	# culture/faith/rite copied from the capital of c_fes (barony became its own county)
+	culture = baranis
+	rite = hanafi
 
 	holding = city_holding
 
@@ -2048,6 +2261,9 @@
 		}
 	}
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2071,16 +2287,31 @@
 }
 ####b_warzigh
 4692 = { #WARZIGH
+	# culture/faith/rite copied from the capital of c_fes (barony became its own county)
+	culture = baranis
+	rite = hanafi
 	#holding = none
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ####b_al_aliya
 4695 = { #AL_ALIYA
+	# culture/faith/rite copied from the capital of c_fes (barony became its own county)
+	culture = baranis
+	rite = hanafi
 	#holding = none
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ####b_subu
 4696 = { #SUBU
+	# culture/faith/rite copied from the capital of c_fes (barony became its own county)
+	culture = baranis
+	rite = hanafi
 	holding = church_holding
 
 	867.1.1 = {
@@ -2107,6 +2338,9 @@
 		}
 	}
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2208,6 +2442,9 @@
 }
 ####b_tikoutamine
 4743 = { #TIKOUTAMINE
+	# culture/faith/rite copied from the capital of c_muluya (barony became its own county)
+	culture = butr
+	rite = hanafi
 
 	holding = city_holding
 
@@ -2232,6 +2469,9 @@
 		}
 	}
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2254,6 +2494,9 @@
 }
 ####b_el_ksabi
 4744 = { #EL_KSABI
+	# culture/faith/rite copied from the capital of c_muluya (barony became its own county)
+	culture = butr
+	rite = hanafi
 
 	holding = church_holding
 
@@ -2281,6 +2524,9 @@
 		}
 	}
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2376,7 +2622,13 @@
 }
 ####b_nador
 4748 = { #NADOR
-	holding = none
+	# culture/faith/rite copied from the capital of c_taza (barony became its own county)
+	culture = baranis
+	rite = hanafi
+	holding = castle_holding # formerly empty
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ###c_meknes
 ####b_meknes
@@ -2466,6 +2718,9 @@
 }
 ####b_baht
 4693 = { #BAHT
+	# culture/faith/rite copied from the capital of c_meknes (barony became its own county)
+	culture = baranis
+	rite = hanafi
 
 	holding = church_holding
 
@@ -2498,6 +2753,9 @@
 		}
 	}
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2521,6 +2779,9 @@
 }
 ####b_sefrou
 4697 = { #SEFROU
+	# culture/faith/rite copied from the capital of c_meknes (barony became its own county)
+	culture = baranis
+	rite = hanafi
 	holding = city_holding
 
 	867.1.1 = {
@@ -2544,6 +2805,9 @@
 		}
 	}
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2567,7 +2831,13 @@
 }
 ####b_tagragra
 4698 = { #TAGRAGRA
-	holding = none
+	# culture/faith/rite copied from the capital of c_meknes (barony became its own county)
+	culture = baranis
+	rite = hanafi
+	holding = castle_holding # formerly empty
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ###c_gharb
 ####b_sala
@@ -2683,6 +2953,9 @@
 }
 ####b_izerhan
 4689 = { #IZERHAN
+	# culture/faith/rite copied from the capital of c_gharb (barony became its own county)
+	culture = baranis
+	rite = hanafi
 
 	holding = church_holding
 
@@ -2718,6 +2991,9 @@
 		}
 	}
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2742,11 +3018,23 @@
 }
 ####b_watit
 4690 = { #WATIT
+	# culture/faith/rite copied from the capital of c_gharb (barony became its own county)
+	culture = baranis
+	rite = hanafi
 	#holding = none
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ####b_walila
 4691 = { #WALILA
+	# culture/faith/rite copied from the capital of c_gharb (barony became its own county)
+	culture = baranis
+	rite = hanafi
 	#holding = none
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ####b_ribat_al-fath
 4701 = { #RIBAT_AL-FATH
@@ -2841,6 +3129,9 @@
 }
 ####b_asila
 4684 = { #ASILA
+	# culture/faith/rite copied from the capital of c_tangiers (barony became its own county)
+	culture = baranis
+	rite = hanafi
 	holding = city_holding
 
 	867.1.1 = {
@@ -2862,6 +3153,9 @@
 		}
 	}
 
+	1139.1.1 = {
+		rite = masmudi
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2932,7 +3226,13 @@
 }
 ####b_tahlit
 4686 = { #TAHLIT
-	holding = none
+	# culture/faith/rite copied from the capital of c_tangiers (barony became its own county)
+	culture = baranis
+	rite = hanafi
+	holding = castle_holding # formerly empty
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ###c_ceuta
 ####b_sabta
@@ -3048,11 +3348,23 @@
 }
 ####b_tittawan
 4681 = { #TITTAWAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_ceuta (barony became its own county)
+	culture = baranis
+	rite = hanafi
+	holding = castle_holding # formerly empty
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ####b_ghumira
 4680 = { #GHUMIRA
-	holding = none
+	# culture/faith/rite copied from the capital of c_ceuta (barony became its own county)
+	culture = baranis
+	rite = hanafi
+	holding = castle_holding # formerly empty
+	1139.1.1 = {
+		rite = masmudi
+	}
 }
 ###c_melilla
 ####b_melilla
@@ -3128,12 +3440,18 @@
 }
 ####b_nakur
 4679 = { #NAKUR
-	holding = none
+	# culture/faith/rite copied from the capital of c_melilla (barony became its own county)
+	culture = baranis
+	rite = hanafi
+	holding = castle_holding # formerly empty
 	867.1.1 = {
 		province_size = 3
 	}
 	1066.1.1 = {
 		province_size = 1
+	}
+	1139.1.1 = {
+		rite = masmudi
 	}
 	1178.1.1 = {
 		province_size = 1
@@ -3183,7 +3501,10 @@
 }
 ####b_grancanaria
 849 = { #GRANCANARIA
-	holding = none
+	# culture/faith/rite copied from the capital of c_canarias (barony became its own county)
+	culture = guanches
+	rite = north_african_acham_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_fuerteventura
 ####b_fuerteventura
@@ -3245,7 +3566,10 @@
 }
 ####b_lanzarote
 8715 = { #LANZAROTE
-	holding = none
+	# culture/faith/rite copied from the capital of c_fuerteventura (barony became its own county)
+	culture = guanches
+	rite = north_african_acham_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_madeira
 ####b_madeira

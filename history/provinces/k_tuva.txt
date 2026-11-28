@@ -19,11 +19,23 @@
 }
 ####b_saryg_sep
 7617 = { #SARYG_SEP (Local settlement)
-	holding = none
+	# culture/faith/rite copied from the capital of c_arzhan (barony became its own county)
+	culture = buryat
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1150.1.2 = {
+		culture = oirat
+	}
 }
 ####b_por_bajin
 7618 = { #POR_BAJIN (Uyghur fortress ruins)
-	holding = none
+	# culture/faith/rite copied from the capital of c_arzhan (barony became its own county)
+	culture = buryat
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1150.1.2 = {
+		culture = oirat
+	}
 }
 ###c_tapsa
 ####b_tapsa
@@ -41,15 +53,33 @@
 }
 ####b_ikh_nogoon
 7620 = { #IKH_NOGOON (Completely fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tapsa (barony became its own county)
+	culture = buryat
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1150.1.2 = {
+		culture = oirat
+	}
 }
 ####b_ak_altyg_khol
 7621 = { #AK_ALTYG_KHOL (Named after local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tapsa (barony became its own county)
+	culture = buryat
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1150.1.2 = {
+		culture = oirat
+	}
 }
 ####b_bilin
 7622 = { #BILIN (Named after local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tapsa (barony became its own county)
+	culture = buryat
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1150.1.2 = {
+		culture = oirat
+	}
 }
 ###c_azas
 ####b_azas
@@ -67,7 +97,13 @@
 }
 ####b_eki_khem
 7623 = { #EKI_KHEM (Named after local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_azas (barony became its own county)
+	culture = buryat
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1150.1.2 = {
+		culture = oirat
+	}
 }
 ##d_tannu_ola
 ###c_eastern_tannu
@@ -81,7 +117,10 @@
 }
 ####b_despen
 7630 = { #DESPEN (Named after local mountain)
-	holding = none
+	# culture/faith/rite copied from the capital of c_eastern_tannu (barony became its own county)
+	culture = uriankhai
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_central_tannu
 ####b_khemchiq
@@ -93,7 +132,10 @@
 }
 ####b_sagly
 7629 = { #SAGLY (Named after local mountain)
-	holding = none
+	# culture/faith/rite copied from the capital of c_central_tannu (barony became its own county)
+	culture = uriankhai
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_western_tannu
 ####b_turgen_uul_bis
@@ -111,11 +153,17 @@
 }
 ####b_mungun_taiga
 7626 = { #MUNGUN_TAIGA (Named after local mountain)
-	holding = none
+	# culture/faith/rite copied from the capital of c_western_tannu (barony became its own county)
+	culture = uriankhai
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_khindigtik_khol
 7627 = { #KHINDIGTIK_KHOL (Named after local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_western_tannu (barony became its own county)
+	culture = uriankhai
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_katu_yaryk
 ###c_katu_yaryk
@@ -128,7 +176,10 @@
 }
 ####b_altyn_kol
 7631 = { #ALTYN_KOL (Named after local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_katu_yaryk (barony became its own county)
+	culture = uriankhai
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_kara_khol
 ####b_kara_khol_TUV
@@ -143,7 +194,10 @@
 }
 ####b_tsagaan_gazar
 7634 = { #TSAGAAN_GAZAR (Local region)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kara_khol (barony became its own county)
+	culture = uriankhai
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_western_sayan
 ###c_stoyanka
@@ -159,15 +213,24 @@
 }
 ####b_urbun
 7640 = { #URBUN (Named after local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_stoyanka (barony became its own county)
+	culture = uriankhai
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_ulaan_gol
 7641 = { #ULAAN_GOL (Named after local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_stoyanka (barony became its own county)
+	culture = uriankhai
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_arja
 7642 = { #ARJA
-	holding = none
+	# culture/faith/rite copied from the capital of c_stoyanka (barony became its own county)
+	culture = uriankhai
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_kantegir
 ####b_gosudar
@@ -182,7 +245,10 @@
 }
 ####b_kantegir
 7637 = { #KANTEGIR (Named after local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kantegir (barony became its own county)
+	culture = uriankhai
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_sayanchu
 ####b_sayanchu
@@ -200,5 +266,8 @@
 }
 ####b_sutkhol
 7636 = { #SUTKHOL (Named after local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_sayanchu (barony became its own county)
+	culture = uriankhai
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }

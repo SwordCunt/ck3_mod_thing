@@ -114,8 +114,14 @@
 }
 ####b_sarria
 1822 = { #SARRIA
+	# culture/faith/rite copied from the capital of c_leon (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = city_holding
 
+	800.1.1 = {
+		culture = asturleonese
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -124,6 +130,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -141,6 +150,7 @@
 	}
 
 	1178.1.1 = {
+		rite = roman_rite
 		districts = {
 			district = {
 				type = city_holding_district
@@ -159,8 +169,14 @@
 }
 ####b_villablino
 1824 = { #VILLABLINO
+	# culture/faith/rite copied from the capital of c_leon (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = church_holding
 
+	800.1.1 = {
+		culture = asturleonese
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -173,6 +189,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -194,6 +213,7 @@
 	}
 
 	1178.1.1 = {
+		rite = roman_rite
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -218,8 +238,17 @@
 }
 ####b_guardo
 1825 = { #GUARDO (Cea)
-	holding = none
+	# culture/faith/rite copied from the capital of c_leon (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
+	holding = castle_holding # formerly empty
 
+	800.1.1 = {
+		culture = asturleonese
+	}
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
 	1066.1.1 = {
 		holding = castle_holding
 		districts = {
@@ -238,6 +267,7 @@
 
 	}
 	1178.1.1 = {
+		rite = roman_rite
 		districts = {
 			district = {
 				type = castle_holding_district
@@ -261,7 +291,19 @@
 }
 ####b_valenciadecampos
 1911 = { #VALENCIADECAMPOS
-	holding = none
+	# culture/faith/rite copied from the capital of c_leon (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
+	holding = castle_holding # formerly empty
+	800.1.1 = {
+		culture = asturleonese
+	}
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
+	1178.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_benavente
 ####b_benavente
@@ -348,13 +390,22 @@
 }
 ####b_alba
 1827 = { #ALBA
+	# culture/faith/rite copied from the capital of c_benavente (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = church_holding
 
+	800.1.1 = {
+		culture = asturleonese
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -372,6 +423,7 @@
 	}
 
 	1178.1.1 = {
+		rite = roman_rite
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -481,13 +533,22 @@
 }
 ####b_toro
 1895 = { #TORO
+	# culture/faith/rite copied from the capital of c_zamora (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = church_holding
 
+	800.1.1 = {
+		culture = asturleonese
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -506,6 +567,7 @@
 	}
 
 	1178.1.1 = {
+		rite = roman_rite
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -529,13 +591,22 @@
 }
 ####b_villafafila
 1910 = { #VILLAFAFILA
+	# culture/faith/rite copied from the capital of c_zamora (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = city_holding
 
+	800.1.1 = {
+		culture = asturleonese
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -553,6 +624,7 @@
 	}
 
 	1178.1.1 = {
+		rite = roman_rite
 		districts = {
 			district = {
 				type = city_holding_district
@@ -667,13 +739,22 @@
 }
 ####b_salamanca
 1828 = { #SALAMANCA
+	# culture/faith/rite copied from the capital of c_salamanca (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = church_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	955.1.1 = {
+		culture = asturleonese
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -687,6 +768,9 @@
 		}
 	}
 
+	1080.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -707,13 +791,22 @@
 }
 ####b_ciduadrodrigo
 1829 = { #CIDUADRODRIGO
+	# culture/faith/rite copied from the capital of c_salamanca (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = city_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	955.1.1 = {
+		culture = asturleonese
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -727,6 +820,9 @@
 		}
 	}
 
+	1080.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -836,13 +932,22 @@
 }
 ####b_medinadelcampo
 1914 = { #MEDINADELCAMPO
+	# culture/faith/rite copied from the capital of c_avila (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = city_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	955.1.1 = {
+		culture = asturleonese
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -859,6 +964,9 @@
 		}
 	}
 
+	1080.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -881,17 +989,38 @@
 }
 ####b_laadrada
 1921 = { #LAADRADA
-	holding = none
+	# culture/faith/rite copied from the capital of c_avila (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	800.1.1 = {
+		culture = andalusian
+	}
+	955.1.1 = {
+		culture = asturleonese
+	}
+	1080.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_sierradegredos
 1916 = { #SIERRADEGREDOS
+	# culture/faith/rite copied from the capital of c_avila (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = church_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	955.1.1 = {
+		culture = asturleonese
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -908,6 +1037,9 @@
 		}
 	}
 
+	1080.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1032,13 +1164,22 @@
 }
 ####b_riano
 1817 = { #RIANO
+	# culture/faith/rite copied from the capital of c_asturias_de_oviedo (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = church_holding
 
+	800.1.1 = {
+		culture = asturleonese
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1053,6 +1194,7 @@
 	}
 
 	1178.1.1 = {
+		rite = roman_rite
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -1072,8 +1214,14 @@
 }
 ####b_villaviciosa
 1798 = { #VILLAVICIOSA
+	# culture/faith/rite copied from the capital of c_asturias_de_oviedo (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = city_holding
 
+	800.1.1 = {
+		culture = asturleonese
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -1082,6 +1230,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1096,6 +1247,7 @@
 	}
 
 	1178.1.1 = {
+		rite = roman_rite
 		districts = {
 			district = {
 				type = city_holding_district
@@ -1114,7 +1266,19 @@
 }
 ####b_gijon
 1796 = { #GIJON
-	holding = none
+	# culture/faith/rite copied from the capital of c_asturias_de_oviedo (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
+	holding = castle_holding # formerly empty
+	800.1.1 = {
+		culture = asturleonese
+	}
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
+	1178.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_pravia
 ####b_pravia
@@ -1209,13 +1373,22 @@
 }
 ####b_luarca
 1794 = { #LUARCA
+	# culture/faith/rite copied from the capital of c_pravia (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = church_holding
 
+	800.1.1 = {
+		culture = asturleonese
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1230,6 +1403,7 @@
 	}
 
 	1178.1.1 = {
+		rite = roman_rite
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -1249,9 +1423,33 @@
 }
 ####b_gangasdelnarcea
 1823 = { #GANGASDELNARCEA
-	holding = none
+	# culture/faith/rite copied from the capital of c_pravia (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
+	holding = castle_holding # formerly empty
+	800.1.1 = {
+		culture = asturleonese
+	}
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
+	1178.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_carballido
 1793 = { #CARBALLIDO
-	holding = none
+	# culture/faith/rite copied from the capital of c_pravia (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
+	holding = castle_holding # formerly empty
+	800.1.1 = {
+		culture = asturleonese
+	}
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
+	1178.1.1 = {
+		rite = roman_rite
+	}
 }

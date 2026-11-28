@@ -78,6 +78,9 @@
 }
 ####b_gilan
 4000 = { #GILAN
+	# culture/faith/rite copied from the capital of c_gilan (barony became its own county)
+	culture = daylamite
+	rite = afridunism
 	holding = city_holding
 
 	867.1.1 = {
@@ -85,6 +88,9 @@
 		}
 	}
 
+	900.1.1 = {
+		rite = ismaili
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -122,9 +128,15 @@
 		}
 	}
 
+	1187.1.1 = {
+		rite = ismaili
+	}
 }
 ####b_lahij
 4004 = { #LAHIJ
+	# culture/faith/rite copied from the capital of c_gilan (barony became its own county)
+	culture = daylamite
+	rite = afridunism
 	holding = church_holding
 
 	867.1.1 = {
@@ -132,6 +144,9 @@
 		}
 	}
 
+	900.1.1 = {
+		rite = ismaili
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -161,6 +176,9 @@
 		}
 	}
 
+	1187.1.1 = {
+		rite = ismaili
+	}
 }
 ###c_zanjan
 ####b_zanjan
@@ -239,10 +257,19 @@
 }
 ####b_afshar
 4326 = { #AFSHAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_zanjan (barony became its own county)
+	culture = daylamite
+	rite = ismaili
+	holding = castle_holding # formerly empty
+	1130.1.1 = {
+		rite = ismaili
+	}
 }
 ####b_suhravard
 4327 = { #SUHRAVARD
+	# culture/faith/rite copied from the capital of c_zanjan (barony became its own county)
+	culture = daylamite
+	rite = ismaili
 	holding = church_holding
 
 	867.1.1 = {
@@ -269,6 +296,9 @@
 		}
 	}
 
+	1130.1.1 = {
+		rite = ismaili
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -405,6 +435,9 @@
 }
 ####b_alamut
 4006 = { #ALAMUT
+	# culture/faith/rite copied from the capital of c_qazwin (barony became its own county)
+	culture = daylamite
+	rite = ismaili
 	holding = church_holding
 	#Fortress built in 840
 
@@ -459,7 +492,11 @@
 		}
 	}
 
+	1130.1.1 = {
+		rite = hanafi
+	}
 	1178.1.1 = {
+		rite = nizari
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -486,6 +523,9 @@
 }
 ####b_abhar
 4324 = { #ABHAR
+	# culture/faith/rite copied from the capital of c_qazwin (barony became its own county)
+	culture = daylamite
+	rite = ismaili
 	holding = city_holding
 
 	867.1.1 = {
@@ -517,7 +557,11 @@
 		}
 	}
 
+	1130.1.1 = {
+		rite = hanafi
+	}
 	1178.1.1 = {
+		rite = nizari
 		districts = {
 			district = {
 				type = city_holding_district
@@ -661,6 +705,9 @@
 }
 ####b_tamisha
 4310 = { #TAMISHA
+	# culture/faith/rite copied from the capital of c_mazandaran (barony became its own county)
+	culture = daylamite
+	rite = afridunism
 	holding = church_holding
 	#Medieval city
 
@@ -672,6 +719,9 @@
 		}
 	}
 
+	1060.1.1 = {
+		rite = ismaili
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -707,6 +757,9 @@
 }
 ####b_sariya
 4311 = { #SARIYA
+	# culture/faith/rite copied from the capital of c_mazandaran (barony became its own county)
+	culture = daylamite
+	rite = afridunism
 	holding = city_holding
 	#Very old city
 
@@ -718,6 +771,9 @@
 		}
 	}
 
+	1060.1.1 = {
+		rite = ismaili
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -822,10 +878,19 @@
 }
 ####b_natil
 4313 = { #NATIL
-	holding = none
+	# culture/faith/rite copied from the capital of c_ruyan (barony became its own county)
+	culture = daylamite
+	rite = afridunism
+	holding = castle_holding # formerly empty
+	1060.1.1 = {
+		rite = ismaili
+	}
 }
 ####b_shalush
 4314 = { #SHALUSH
+	# culture/faith/rite copied from the capital of c_ruyan (barony became its own county)
+	culture = daylamite
+	rite = afridunism
 	holding = city_holding
 
 	867.1.1 = {
@@ -836,6 +901,9 @@
 		}
 	}
 
+	1060.1.1 = {
+		rite = ismaili
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -959,6 +1027,9 @@
 }
 ####b_larijan
 4315 = { #LARIJAN
+	# culture/faith/rite copied from the capital of c_baduspan (barony became its own county)
+	culture = daylamite
+	rite = afridunism
 	holding = city_holding
 
 	867.1.1 = {
@@ -966,6 +1037,9 @@
 		}
 	}
 
+	1060.1.1 = {
+		rite = ismaili
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1002,7 +1076,13 @@
 }
 ####b_uram
 4317 = { #URAM
-	holding = none
+	# culture/faith/rite copied from the capital of c_baduspan (barony became its own county)
+	culture = daylamite
+	rite = afridunism
+	holding = castle_holding # formerly empty
+	1060.1.1 = {
+		rite = ismaili
+	}
 }
 ##d_gurgan
 ###c_gurgan
@@ -1115,6 +1195,9 @@
 }
 ####b_astarabad
 4028 = { #ASTARABAD
+	# culture/faith/rite copied from the capital of c_gurgan (barony became its own county)
+	culture = daylamite
+	rite = khurramism
 	holding = church_holding
 	#Used as a "district" of Gurgan
 	#Set as church_holding to have all 3 types of holdings
@@ -1130,6 +1213,9 @@
 		}
 	}
 
+	1060.1.1 = {
+		rite = ismaili
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1171,6 +1257,9 @@
 }
 ####b_bakrabad
 4030 = { #BAKRABAD
+	# culture/faith/rite copied from the capital of c_gurgan (barony became its own county)
+	culture = daylamite
+	rite = khurramism
 	holding = city_holding
 	districts = {
 		district = {
@@ -1196,6 +1285,9 @@
 		}
 	}
 
+	1060.1.1 = {
+		rite = ismaili
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1252,6 +1344,9 @@
 }
 ####b_abaskun
 4031 = { #ABASKUN
+	# culture/faith/rite copied from the capital of c_gurgan (barony became its own county)
+	culture = daylamite
+	rite = khurramism
 	holding = city_holding
 	districts = {
 		district = {
@@ -1273,6 +1368,9 @@
 		}
 	}
 
+	1060.1.1 = {
+		rite = ismaili
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1379,15 +1477,36 @@
 }
 ####b_dihistan
 4033 = { #DIHISTAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_dihistan (barony became its own county)
+	culture = daylamite
+	rite = mazdayasna
+	holding = castle_holding # formerly empty
+	1060.1.1 = {
+		culture = turkish
+		rite = hanafi
+	}
 }
 ####b_khodzhakala
 4034 = { #KHODZHAKALA
-	holding = none
+	# culture/faith/rite copied from the capital of c_dihistan (barony became its own county)
+	culture = daylamite
+	rite = mazdayasna
+	holding = castle_holding # formerly empty
+	1060.1.1 = {
+		culture = turkish
+		rite = hanafi
+	}
 }
 ####b_oboy
 4035 = { #OBOY
-	holding = none
+	# culture/faith/rite copied from the capital of c_dihistan (barony became its own county)
+	culture = daylamite
+	rite = mazdayasna
+	holding = castle_holding # formerly empty
+	1060.1.1 = {
+		culture = turkish
+		rite = hanafi
+	}
 }
 ##d_azerbaijan
 ###c_tabriz
@@ -1547,6 +1666,9 @@
 }
 ####b_marand
 4536 = { #MARAND
+	# culture/faith/rite copied from the capital of c_tabriz (barony became its own county)
+	culture = persian
+	rite = khurramism
 	holding = city_holding
 
 	867.1.1 = {
@@ -1559,7 +1681,11 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = city_holding_district
@@ -1602,14 +1728,35 @@
 }
 ####b_dihnakhirjan
 4538 = { #DIHNAKHIRJAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_tabriz (barony became its own county)
+	culture = persian
+	rite = khurramism
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = hanafi
+	}
+	1066.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_ujan
 4539 = { #UJAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_tabriz (barony became its own county)
+	culture = persian
+	rite = khurramism
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = hanafi
+	}
+	1066.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_ahar
 4540 = { #AHAR
+	# culture/faith/rite copied from the capital of c_tabriz (barony became its own county)
+	culture = persian
+	rite = khurramism
 	holding = castle_holding
 	districts = {
 		district = {
@@ -1638,7 +1785,11 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = castle_holding_district
@@ -1695,7 +1846,16 @@
 }
 ####b_dizmar
 4541 = { #DIZMAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_tabriz (barony became its own county)
+	culture = persian
+	rite = khurramism
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = hanafi
+	}
+	1066.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_talish
 ####b_talish
@@ -1769,7 +1929,16 @@
 }
 ####b_aparshahr
 4535 = { #APARSHAHR
-	holding = none
+	# culture/faith/rite copied from the capital of c_talish (barony became its own county)
+	culture = daylamite
+	rite = mazdayasna
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = ismaili
+	}
+	1187.1.1 = {
+		rite = ismaili
+	}
 }
 ###c_ardabil
 ####b_ardabil
@@ -1893,6 +2062,9 @@
 }
 ####b_khalkhal
 4002 = { #KHALKHAL
+	# culture/faith/rite copied from the capital of c_ardabil (barony became its own county)
+	culture = daylamite
+	rite = khurramism
 	holding = city_holding
 
 	867.1.1 = {
@@ -1903,6 +2075,12 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = hanafi
+	}
+	1060.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1938,6 +2116,9 @@
 }
 ####b_unar
 4542 = { #UNAR
+	# culture/faith/rite copied from the capital of c_ardabil (barony became its own county)
+	culture = daylamite
+	rite = khurramism
 	holding = church_holding
 
 	867.1.1 = {
@@ -1948,6 +2129,12 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = hanafi
+	}
+	1060.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1983,7 +2170,16 @@
 }
 ####b_sarat
 4544 = { #SARAT
-	holding = none
+	# culture/faith/rite copied from the capital of c_ardabil (barony became its own county)
+	culture = daylamite
+	rite = khurramism
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = hanafi
+	}
+	1060.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_maragha
 ####b_maragha
@@ -2088,10 +2284,23 @@
 }
 ####b_kursara
 4003 = { #KURSARA
-	holding = none
+	# culture/faith/rite copied from the capital of c_maragha (barony became its own county)
+	culture = kurdish
+	rite = khurramism
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = hanafi
+	}
+	1050.1.1 = {
+		culture = turkish
+		rite = hanafi
+	}
 }
 ####b_leylan
 4546 = { #LEYLAN
+	# culture/faith/rite copied from the capital of c_maragha (barony became its own county)
+	culture = kurdish
+	rite = khurramism
 	holding = city_holding
 
 	867.1.1 = {
@@ -2099,6 +2308,13 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = hanafi
+	}
+	1050.1.1 = {
+		culture = turkish
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2138,7 +2354,17 @@
 }
 ####b_khunaj
 4547 = { #KHUNAJ
-	holding = none
+	# culture/faith/rite copied from the capital of c_maragha (barony became its own county)
+	culture = kurdish
+	rite = khurramism
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = hanafi
+	}
+	1050.1.1 = {
+		culture = turkish
+		rite = hanafi
+	}
 }
 ####b_ar-ran
 4548 = { #AR-RAN
@@ -2146,6 +2372,9 @@
 }
 ####b_shiz
 4549 = { #SHIZ
+	# culture/faith/rite copied from the capital of c_maragha (barony became its own county)
+	culture = kurdish
+	rite = khurramism
 	holding = church_holding
 
 	867.1.1 = {
@@ -2153,6 +2382,13 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = hanafi
+	}
+	1050.1.1 = {
+		culture = turkish
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2246,6 +2482,9 @@
 }
 ####b_barza
 4766 = { #BARZA
+	# culture/faith/rite copied from the capital of c_bailaqan (barony became its own county)
+	culture = kurdish
+	rite = hanafi
 	holding = city_holding
 
 	867.1.1 = {
@@ -2290,7 +2529,10 @@
 }
 ####b_basawa
 4769 = { #BASAWA
-	holding = none
+	# culture/faith/rite copied from the capital of c_bailaqan (barony became its own county)
+	culture = kurdish
+	rite = hanafi
+	holding = castle_holding # formerly empty
 }
 ###c_urmiya
 ####b_urmiya
@@ -2392,10 +2634,16 @@
 }
 ####b_ushnuya
 4770 = { #USHNUYA
-	holding = none
+	# culture/faith/rite copied from the capital of c_urmiya (barony became its own county)
+	culture = kurdish
+	rite = hanafi
+	holding = castle_holding # formerly empty
 }
 ####b_salmas
 4772 = { #SALMAS (Ancient city of renown)
+	# culture/faith/rite copied from the capital of c_urmiya (barony became its own county)
+	culture = kurdish
+	rite = hanafi
 	holding = church_holding
 
 	867.1.1 = {
@@ -2466,7 +2714,10 @@
 }
 ####b_gher
 5794 = { #GHER
-	holding = none
+	# culture/faith/rite copied from the capital of c_urmiya (barony became its own county)
+	culture = kurdish
+	rite = hanafi
+	holding = castle_holding # formerly empty
 }
 ##d_shirvan
 ###c_shirvan
@@ -2579,6 +2830,9 @@
 }
 ####b_maras
 5772 = { #MARAS
+	# culture/faith/rite copied from the capital of c_shirvan (barony became its own county)
+	culture = persian
+	rite = mazdayasna
 	holding = city_holding
 
 	867.1.1 = {
@@ -2593,6 +2847,12 @@
 		}
 	}
 
+	900.1.1 = {
+		rite = hanafi
+	}
+	1060.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2637,11 +2897,29 @@
 }
 ####b_shirvan
 668 = { #SHIRVAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_shirvan (barony became its own county)
+	culture = persian
+	rite = mazdayasna
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = hanafi
+	}
+	1060.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_salyan
 5773 = { #SALYAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_shirvan (barony became its own county)
+	culture = persian
+	rite = mazdayasna
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = hanafi
+	}
+	1060.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_shaki
 ####b_shemakha
@@ -2731,6 +3009,9 @@
 }
 ####b_kabala
 5774 = { #KABALA
+	# culture/faith/rite copied from the capital of c_shaki (barony became its own county)
+	culture = persian
+	rite = mazdayasna
 	holding = city_holding
 
 	867.1.1 = {
@@ -2741,6 +3022,12 @@
 		}
 	}
 
+	900.1.1 = {
+		rite = hanafi
+	}
+	1060.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2785,11 +3072,29 @@
 }
 ####b_kudevan
 5775 = { #KUDEVAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_shaki (barony became its own county)
+	culture = persian
+	rite = mazdayasna
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = hanafi
+	}
+	1060.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_paidangaran
 5776 = { #PAIDANGARAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_shaki (barony became its own county)
+	culture = persian
+	rite = mazdayasna
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = hanafi
+	}
+	1060.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_aran
 ####b_ganja
@@ -2917,6 +3222,9 @@
 }
 ####b_mingachevir
 5778 = { #MINGACHEVIR
+	# culture/faith/rite copied from the capital of c_aran (barony became its own county)
+	culture = georgian
+	rite = georgian_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -2927,7 +3235,11 @@
 		}
 	}
 
+	917.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -2962,6 +3274,9 @@
 }
 ####b_barda
 5779 = { #BARDA
+	# culture/faith/rite copied from the capital of c_aran (barony became its own county)
+	culture = georgian
+	rite = georgian_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -2972,7 +3287,11 @@
 		}
 	}
 
+	917.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = city_holding_district
@@ -3084,22 +3403,61 @@
 }
 ####b_gabarawan
 5788 = { #GABARAWAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_mugan (barony became its own county)
+	culture = persian
+	rite = khurramism
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = hanafi
+	}
+	1060.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_varsan
 5789 = { #VARSAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_mugan (barony became its own county)
+	culture = persian
+	rite = khurramism
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = hanafi
+	}
+	1060.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_langarkanan
 5791 = { #LANGARKANAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_mugan (barony became its own county)
+	culture = persian
+	rite = khurramism
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = hanafi
+	}
+	1060.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_nakorzan
 5792 = { #NAKORZAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_mugan (barony became its own county)
+	culture = persian
+	rite = khurramism
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = hanafi
+	}
+	1060.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_barzand
 5793 = { #BARZAND
+	# culture/faith/rite copied from the capital of c_mugan (barony became its own county)
+	culture = persian
+	rite = khurramism
 	holding = city_holding
 
 	867.1.1 = {
@@ -3107,6 +3465,12 @@
 		}
 	}
 
+	900.1.1 = {
+		rite = hanafi
+	}
+	1060.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {

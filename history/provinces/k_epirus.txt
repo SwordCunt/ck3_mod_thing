@@ -87,14 +87,29 @@
 }
 ####b_sivista
 3699 = { #SIVISTA
-	holding = none
+	# culture/faith/rite copied from the capital of c_nicopolis (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_angelokastron
 3700 = { #ANGELOKASTRON
-	holding = none
+	# culture/faith/rite copied from the capital of c_nicopolis (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_vonitsa
 3701 = { #VONITSA
+	# culture/faith/rite copied from the capital of c_nicopolis (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = city_holding
 	#Founded during BYZ times
 
@@ -106,6 +121,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -230,11 +248,20 @@
 }
 ####b_konitsa
 3706 = { #KONITSA
-	holding = none
+	# culture/faith/rite copied from the capital of c_epeiros (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
 	#1st mention in 1380
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_vella
 3707 = { #VELLA
+	# culture/faith/rite copied from the capital of c_epeiros (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = church_holding
 	#1st mention in 840
 
@@ -250,6 +277,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -294,7 +324,13 @@
 }
 ####b_grava
 3709 = { #GRAVA
-	holding = none
+	# culture/faith/rite copied from the capital of c_epeiros (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ###c_aetolia
 ####b_naupaktos
@@ -375,10 +411,19 @@
 }
 ####b_prousos
 3697 = { #PROUSOS
-	holding = none
+	# culture/faith/rite copied from the capital of c_aetolia (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_lidoriki
 3698 = { #LIDORIKI
+	# culture/faith/rite copied from the capital of c_aetolia (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = church_holding
 	#Bishopric since the IXth
 
@@ -390,6 +435,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -490,14 +538,35 @@
 }
 ####b_gardiki
 3703 = { #GARDIKI
-	holding = none
+	# culture/faith/rite copied from the capital of c_metzovo (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		culture = vlach
+	}
 }
 ####b_vrestenitsa
 3704 = { #VRESTENITSA
-	holding = none
+	# culture/faith/rite copied from the capital of c_metzovo (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		culture = vlach
+	}
 }
 ####b_agrafa
 3705 = { #AGRAFA
+	# culture/faith/rite copied from the capital of c_metzovo (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -512,7 +581,11 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
+		culture = vlach
 		districts = {
 			district = {
 				type = city_holding_district
@@ -634,7 +707,13 @@
 }
 ####b_savra
 3717 = { #SAVRA (near modern day Lushnj)
-	holding = none
+	# culture/faith/rite copied from the capital of c_dyrrachion (barony became its own county)
+	culture = albanian
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ###c_arbanon
 ####b_kruje
@@ -709,10 +788,19 @@
 }
 ####b_mat
 3718 = { #MAT
-	holding = none
+	# culture/faith/rite copied from the capital of c_arbanon (barony became its own county)
+	culture = albanian
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_lezhe
 3719 = { #LEZHE (Lezha)
+	# culture/faith/rite copied from the capital of c_arbanon (barony became its own county)
+	culture = albanian
+	rite = byzantine_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -725,6 +813,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -766,8 +857,14 @@
 }
 ####b_hiskampis
 3721 = { #HISKAMPIS (Elbasan)
-	holding = none
+	# culture/faith/rite copied from the capital of c_arbanon (barony became its own county)
+	culture = albanian
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
 	#Destroyed by bulgarians, then unsettled until ottomans arrival
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ###c_debar
 ####b_debar
@@ -845,6 +942,9 @@
 }
 ####b_peshkopi
 3723 = { #PESHKOPI
+	# culture/faith/rite copied from the capital of c_debar (barony became its own county)
+	culture = albanian
+	rite = byzantine_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -855,6 +955,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -890,7 +993,13 @@
 }
 ####b_kukes
 3722 = { #KUKES
-	holding = none
+	# culture/faith/rite copied from the capital of c_debar (barony became its own county)
+	culture = albanian
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ###c_antipatreia
 ####b_antipatreia
@@ -960,6 +1069,9 @@
 }
 ####b_skrapar
 3714 = { #SKRAPAR
+	# culture/faith/rite copied from the capital of c_antipatreia (barony became its own county)
+	culture = albanian
+	rite = byzantine_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -972,6 +1084,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1013,6 +1128,9 @@
 }
 ####b_argyrokastron
 3715 = { #ARGYROKASTRON
+	# culture/faith/rite copied from the capital of c_antipatreia (barony became its own county)
+	culture = albanian
+	rite = byzantine_rite
 	holding = castle_holding
 
 	867.1.1 = {
@@ -1023,6 +1141,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1054,12 +1175,24 @@
 }
 ####b_kelycyre
 3716 = { #KELYCYRE (Klisura)
-	holding = none
+	# culture/faith/rite copied from the capital of c_antipatreia (barony became its own county)
+	culture = albanian
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
 	#Some mention in 1272
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_valamara
 3520 = { #VALAMARA
-	holding = none
+	# culture/faith/rite copied from the capital of c_antipatreia (barony became its own county)
+	culture = albanian
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ###c_avlonas
 ####b_avlonas
@@ -1127,6 +1260,9 @@
 }
 ####b_himara
 3712 = { #HIMARA
+	# culture/faith/rite copied from the capital of c_avlonas (barony became its own county)
+	culture = albanian
+	rite = byzantine_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1139,6 +1275,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1266,6 +1405,9 @@
 }
 ####b_zakynthos
 3696 = { #ZAKYNTHOS
+	# culture/faith/rite copied from the capital of c_cephalonia (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1276,6 +1418,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1320,6 +1465,8 @@
 ###c_epeiros
 ####b_buthrotum
 472 = { #BUTHROTUM (Epeiros)
+	# culture/faith/rite copied from the capital of c_epeiros (barony became its own county)
+	culture = greek
 	rite = byzantine_rite
 	holding = castle_holding
 

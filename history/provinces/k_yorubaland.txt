@@ -3,6 +3,9 @@
 ###c_owu
 ####b_oshun
 8067 = { #OSHUN
+	# culture/faith/rite copied from the capital of c_owu (barony became its own county)
+	culture = yoruba
+	rite = west_african_orisha_pagan
 
 
 }
@@ -97,6 +100,9 @@
 ###c_owu
 ####b_siluko
 8070 = { #SILUKO
+	# culture/faith/rite copied from the capital of c_owu (barony became its own county)
+	culture = yoruba
+	rite = west_african_orisha_pagan
 
 
 }
@@ -266,9 +272,12 @@
 ###c_ilesa
 ####b_okuta
 6920 = { #OKUTA
+	# culture/faith/rite copied from the capital of c_ilesa (barony became its own county)
+	culture = yoruba
+	rite = west_african_orisha_pagan
 
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	1178.1.1 = {
 		holding = city_holding
@@ -285,9 +294,12 @@
 }
 ####b_kenu
 6921 = { #KENU
+	# culture/faith/rite copied from the capital of c_ilesa (barony became its own county)
+	culture = yoruba
+	rite = west_african_orisha_pagan
 
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	1178.1.1 = {
 		holding = church_holding
@@ -437,9 +449,12 @@
 }
 ####b_save
 8049 = { #SAVE
+	# culture/faith/rite copied from the capital of c_shabe (barony became its own county)
+	culture = yoruba
+	rite = west_african_orisha_pagan
 
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	1178.1.1 = {
 		holding = church_holding
@@ -502,12 +517,18 @@
 ###c_ifonyin
 ####b_ilaro
 8053 = { #ILARO
+	# culture/faith/rite copied from the capital of c_ifonyin (barony became its own county)
+	culture = ewe
+	rite = west_african_orisha_pagan
 
 
 }
 ###c_ketu
 ####b_ibarapa
 8054 = { #IBARAPA
+	# culture/faith/rite copied from the capital of c_ketu (barony became its own county)
+	culture = yoruba
+	rite = west_african_orisha_pagan
 
 
 }
@@ -556,6 +577,9 @@
 }
 ####b_iseyin
 8056 = { #ISEYIN
+	# culture/faith/rite copied from the capital of c_igana (barony became its own county)
+	culture = yoruba
+	rite = west_african_orisha_pagan
 
 
 }
@@ -584,6 +608,9 @@
 ###c_ibadan
 ####b_ijaye
 8061 = { #IJAYE
+	# culture/faith/rite copied from the capital of c_ibadan (barony became its own county)
+	culture = yoruba
+	rite = west_african_orisha_pagan
 
 
 }
@@ -644,6 +671,9 @@
 }
 ####b_abeokuta
 8063 = { #ABEOKUTA
+	# culture/faith/rite copied from the capital of c_ibadan (barony became its own county)
+	culture = yoruba
+	rite = west_african_orisha_pagan
 
 
 }
@@ -651,6 +681,9 @@
 ###c_ijebu
 ####b_ikorodu
 8064 = { #IKORODU
+	# culture/faith/rite copied from the capital of c_ijebu (barony became its own county)
+	culture = yoruba
+	rite = west_african_orisha_pagan
 
 
 }
@@ -826,9 +859,12 @@
 ###c_edo
 ####b_osse
 8076 = { #OSSE
+	# culture/faith/rite copied from the capital of c_edo (barony became its own county)
+	culture = edo
+	rite = west_african_orisha_pagan
 
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	1178.1.1 = {
 		holding = city_holding
@@ -850,6 +886,9 @@
 ###c_kyadya
 ####b_lokoja
 8077 = { #LOKOJA
+	# culture/faith/rite copied from the capital of c_kyadya (barony became its own county)
+	culture = nupe
+	rite = west_african_bori_pagan
 
 
 }
@@ -899,6 +938,9 @@
 }
 ####b_ekiti
 8080 = { #EKITI
+	# culture/faith/rite copied from the capital of c_yagba (barony became its own county)
+	culture = yoruba
+	rite = west_african_orisha_pagan
 
 
 }
@@ -947,6 +989,9 @@
 }
 ####b_idofian
 8082 = { #IDOFIAN
+	# culture/faith/rite copied from the capital of c_igbomina (barony became its own county)
+	culture = yoruba
+	rite = west_african_orisha_pagan
 
 
 }
@@ -954,9 +999,12 @@
 ###c_edo
 ####b_ode_itseriki
 8086 = { #ODE_ITSERIKI
+	# culture/faith/rite copied from the capital of c_edo (barony became its own county)
+	culture = edo
+	rite = west_african_orisha_pagan
 
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	1178.1.1 = {
 		holding = church_holding
@@ -974,6 +1022,9 @@
 ###c_ijaw
 ####b_nembe
 8087 = { #NEMBE
+	# culture/faith/rite copied from the capital of c_ijaw (barony became its own county)
+	culture = edo
+	rite = west_african_orisha_pagan
 
 
 }
@@ -982,6 +1033,8 @@
 ###c_benin
 ####b_benin_marshes
 8088 = { #BENIN_MARSHES
+	# culture/faith/rite copied from the capital of c_benin (barony became its own county)
+	rite = west_african_orisha_pagan
 
 
 }

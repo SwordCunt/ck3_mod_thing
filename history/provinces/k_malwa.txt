@@ -488,6 +488,8 @@
 ###c_mandapika
 ####b_bawangaja
 1182 = { #BAWANGAJA
+	# culture/faith/rite copied from the capital of c_mandapika (barony became its own county)
+	culture = malvi
 	rite = digambara
 
 	# Misc
@@ -549,6 +551,9 @@
 }
 ####b_borgarh
 1183 = { #BORGARH
+	# culture/faith/rite copied from the capital of c_mandapika (barony became its own county)
+	culture = malvi
+	rite = digambara
 
 	# Misc
 
@@ -618,6 +623,8 @@
 ###c_asirgarh
 ####b_khargone
 1184 = { #KHARGONE
+	# culture/faith/rite copied from the capital of c_asirgarh (barony became its own county)
+	culture = marathi
 	rite = svetambara
 
 	# Misc
@@ -670,6 +677,9 @@
 }
 ####b_khandwa
 1185 = { #KHANDWA
+	# culture/faith/rite copied from the capital of c_asirgarh (barony became its own county)
+	culture = marathi
+	rite = digambara
 
 	# Misc
 
@@ -690,6 +700,7 @@
 	}
 
 	1066.1.1 = {
+		rite = srikula_shaktism
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -733,6 +744,8 @@
 ###c_burhanpur
 ####b_changdev
 1187 = { #CHANGDEV
+	# culture/faith/rite copied from the capital of c_burhanpur (barony became its own county)
+	culture = marathi
 	rite = vaishnavism
 
 	# Misc
@@ -790,6 +803,9 @@
 }
 ####b_erandol
 1188 = { #ERANDOL
+	# culture/faith/rite copied from the capital of c_burhanpur (barony became its own county)
+	culture = marathi
+	rite = vaishnavism
 
 	# Misc
 
@@ -840,6 +856,8 @@
 ###c_thalner
 ####b_amalner
 1189 = { #AMALNER
+	# culture/faith/rite copied from the capital of c_thalner (barony became its own county)
+	culture = marathi
 	rite = digambara
 
 	# Misc
@@ -901,6 +919,9 @@
 }
 ####b_sindkheda
 1194 = { #SINDKHEDA
+	# culture/faith/rite copied from the capital of c_thalner (barony became its own county)
+	culture = marathi
+	rite = digambara
 
 	# Misc
 
@@ -950,6 +971,9 @@
 }
 ####b_bhamer
 1195 = { #BHAMER
+	# culture/faith/rite copied from the capital of c_thalner (barony became its own county)
+	culture = marathi
+	rite = digambara
 
 	# Misc
 
@@ -1630,6 +1654,8 @@
 ###c_chanderi
 ####b_jhansi
 3315 = { #JHANSI
+	# culture/faith/rite copied from the capital of c_chanderi (barony became its own county)
+	culture = malvi
 	rite = smartism
 
 	# Misc
@@ -1686,6 +1712,9 @@
 }
 ####b_luacchagiri
 3316 = { #LUACCHAGIRI
+	# culture/faith/rite copied from the capital of c_chanderi (barony became its own county)
+	culture = malvi
+	rite = smartism
 
 	# Misc
 
@@ -1756,6 +1785,8 @@
 ###c_candhoba
 ####b_guna
 3317 = { #GUNA
+	# culture/faith/rite copied from the capital of c_candhoba (barony became its own county)
+	culture = malvi
 	rite = svetambara
 
 	# Misc
@@ -1812,6 +1843,8 @@
 ###c_chanderi
 ####b_garh_kundar
 3318 = { #GARH_KUNDAR
+	# culture/faith/rite copied from the capital of c_chanderi (barony became its own county)
+	culture = malvi
 	rite = smartism
 
 	# Misc
@@ -1820,6 +1853,9 @@
 }
 ####b_jarai_ka_math
 3319 = { #JARAI_KA_MATH
+	# culture/faith/rite copied from the capital of c_chanderi (barony became its own county)
+	culture = malvi
+	rite = smartism
 
 	# Misc
 
@@ -1828,6 +1864,8 @@
 ###c_candhoba
 ####b_kadwaya
 3320 = { #KADWAYA
+	# culture/faith/rite copied from the capital of c_candhoba (barony became its own county)
+	culture = malvi
 	rite = svetambara
 
 	# Misc
@@ -1897,6 +1935,8 @@
 ###c_vidisa
 ####b_raisin
 3321 = { #RAISIN
+	# culture/faith/rite copied from the capital of c_vidisa (barony became its own county)
+	culture = malvi
 	rite = vaishnavism
 
 	# Misc
@@ -1958,15 +1998,24 @@
 }
 ####b_sironj
 3322 = { #SIRONJ
+	# culture/faith/rite copied from the capital of c_vidisa (barony became its own county)
+	culture = malvi
+	rite = vaishnavism
 
 	# Misc
 
 
 	# History
 
+	1066.1.1 = {
+		rite = smartism
+	}
 }
 ####b_sanchi
 3323 = { #SANCHI
+	# culture/faith/rite copied from the capital of c_vidisa (barony became its own county)
+	culture = malvi
+	rite = vaishnavism
 
 	# Misc
 
@@ -1991,6 +2040,7 @@
 	}
 
 	1066.1.1 = {
+		rite = smartism
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -2025,16 +2075,24 @@
 }
 ####b_bhojpur
 3324 = { #BHOJPUR
+	# culture/faith/rite copied from the capital of c_vidisa (barony became its own county)
+	culture = malvi
+	rite = vaishnavism
 
 	# Misc
 
 
 	# History
 
+	1066.1.1 = {
+		rite = smartism
+	}
 }
 ###c_sarangpur
 ####b_ashta
 3325 = { #ASHTA
+	# culture/faith/rite copied from the capital of c_sarangpur (barony became its own county)
+	culture = malvi
 	rite = svetambara
 
 	# Misc
@@ -2093,6 +2151,9 @@
 }
 ####b_jhalawar
 3326 = { #JHALAWAR
+	# culture/faith/rite copied from the capital of c_sarangpur (barony became its own county)
+	culture = malvi
+	rite = digambara
 
 	# Misc
 
@@ -2116,6 +2177,7 @@
 	}
 
 	1066.1.1 = {
+		rite = srikula_shaktism
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -2156,16 +2218,24 @@
 }
 ####b_gagraun
 3327 = { #GAGRAUN
+	# culture/faith/rite copied from the capital of c_sarangpur (barony became its own county)
+	culture = malvi
+	rite = digambara
 
 	# Misc
 
 	# History
 
+	1066.1.1 = {
+		rite = srikula_shaktism
+	}
 }
 ##d_dadhipadra
 ###c_dasapura
 ####b_dharmrajeshwar
 3328 = { #DHARMRAJESHWAR
+	# culture/faith/rite copied from the capital of c_dasapura (barony became its own county)
+	culture = malvi
 	rite = svetambara
 
 	# Misc
@@ -2226,6 +2296,9 @@
 }
 ####b_vatapadraka
 3329 = { #VATAPADRAKA
+	# culture/faith/rite copied from the capital of c_dasapura (barony became its own county)
+	culture = malvi
+	rite = digambara
 
 	# Misc
 
@@ -2280,6 +2353,8 @@
 ###c_dhara
 ####b_betma
 3330 = { #BETMA
+	# culture/faith/rite copied from the capital of c_dhara (barony became its own county)
+	culture = malvi
 	rite = digambara
 
 	# Misc
@@ -2351,6 +2426,9 @@
 }
 ####b_depalpur
 3331 = { #DEPALPUR
+	# culture/faith/rite copied from the capital of c_dhara (barony became its own county)
+	culture = malvi
+	rite = digambara
 
 	# Misc
 
@@ -2422,6 +2500,9 @@
 }
 ####b_dharampuri
 3332 = { #DHARAMPURI
+	# culture/faith/rite copied from the capital of c_dhara (barony became its own county)
+	culture = malvi
+	rite = digambara
 
 	# Misc
 
@@ -2430,6 +2511,8 @@
 ###c_dadhipadra
 ####b_champaner
 3333 = { #CHAMPANER
+	# culture/faith/rite copied from the capital of c_dadhipadra (barony became its own county)
+	culture = malvi
 	rite = digambara
 
 	# Misc
@@ -2484,6 +2567,8 @@
 ###c_ujjayini
 ####b_dewas
 3334 = { #DEWAS
+	# culture/faith/rite copied from the capital of c_ujjayini (barony became its own county)
+	culture = malvi
 	rite = shaivism
 
 	# Misc
@@ -2545,6 +2630,9 @@
 }
 ####b_maksi
 3335 = { #MAKSI
+	# culture/faith/rite copied from the capital of c_ujjayini (barony became its own county)
+	culture = malvi
+	rite = shaivism
 
 	# Misc
 
@@ -2600,6 +2688,9 @@
 }
 ####b_mehidpur
 3336 = { #MEHIDPUR
+	# culture/faith/rite copied from the capital of c_ujjayini (barony became its own county)
+	culture = malvi
+	rite = shaivism
 
 	# Misc
 
@@ -2607,6 +2698,9 @@
 }
 ####b_agar
 3337 = { #AGAR
+	# culture/faith/rite copied from the capital of c_ujjayini (barony became its own county)
+	culture = malvi
+	rite = shaivism
 
 	# Misc
 

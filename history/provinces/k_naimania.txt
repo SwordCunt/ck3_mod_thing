@@ -18,18 +18,36 @@
 }
 ####b_guchin_us
 7571 = { #GUCHIN_US
+	# culture/faith/rite copied from the capital of c_tovkhon (barony became its own county)
+	culture = kerait
+	rite = tengri_pagan
 	#Provincial district
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ####b_avraikheer
 7572 = { #AVRAIKHEER
+	# culture/faith/rite copied from the capital of c_tovkhon (barony became its own county)
+	culture = kerait
+	rite = tengri_pagan
 	#Local settlement
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ####b_khuisiin_naiman_nuur
 7567 = { #KHUISIIN_NAIMAN_NUUR
+	# culture/faith/rite copied from the capital of c_tovkhon (barony became its own county)
+	culture = kerait
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ###c_ongi
 ####b_ongi
@@ -45,13 +63,25 @@
 }
 ####b_taatsiin_tsagaan
 7568 = { #TAATSIIN_TSAGAAN
+	# culture/faith/rite copied from the capital of c_ongi (barony became its own county)
+	culture = kerait
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ####b_myangan_yamaat
 7569 = { #MYANGAN_YAMAAT
+	# culture/faith/rite copied from the capital of c_ongi (barony became its own county)
+	culture = kerait
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ###c_ikh_bogd
 ####b_ikh_bogd
@@ -70,13 +100,25 @@
 }
 ####b_tuin
 7565 = { #TUIN
+	# culture/faith/rite copied from the capital of c_ikh_bogd (barony became its own county)
+	culture = kerait
+	rite = tengri_pagan
 	#Named after local river
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ####b_orog
 7566 = { #OROG
+	# culture/faith/rite copied from the capital of c_ikh_bogd (barony became its own county)
+	culture = kerait
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ###c_bombogor
 ####b_bombogor
@@ -92,13 +134,25 @@
 }
 ####b_boon_tsagaan
 7563 = { #BOON_TSAGAAN
+	# culture/faith/rite copied from the capital of c_bombogor (barony became its own county)
+	culture = kerait
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ####b_khutag
 7564 = { #KHUTAG
+	# culture/faith/rite copied from the capital of c_bombogor (barony became its own county)
+	culture = kerait
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ###c_khasagt_khairkhan
 ####b_khasagt_khairkhan
@@ -119,13 +173,25 @@
 }
 ####b_gegeen
 7560 = { #GEGEEN
+	# culture/faith/rite copied from the capital of c_khasagt_khairkhan (barony became its own county)
+	culture = kerait
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ####b_taigan
 7561 = { #TAIGAN
+	# culture/faith/rite copied from the capital of c_khasagt_khairkhan (barony became its own county)
+	culture = kerait
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ###c_gobi_gurvan_saikhan
 ####b_gobi_gashunn
@@ -137,11 +203,17 @@
 }
 ####b_gobi_gurvan_saikhan
 12562 = { #GOBI_GURVAN_SAIKHAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_gobi_gurvan_saikhan (barony became its own county)
+	culture = kerait
+	rite = nestorian
+	holding = castle_holding # formerly empty
 }
 ####b_gobi_khatan_suudal
 12561 = { #GOBI_KHATAN_SUUDAL
-	holding = none
+	# culture/faith/rite copied from the capital of c_gobi_gurvan_saikhan (barony became its own county)
+	culture = kerait
+	rite = nestorian
+	holding = castle_holding # formerly empty
 }
 ##d_arkhangai
 ###c_tarvagatai
@@ -155,13 +227,19 @@
 }
 ####b_galt
 7581 = { #GALT
+	# culture/faith/rite copied from the capital of c_tarvagatai (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Provincial district
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_tariat
 7582 = { #TARIAT
+	# culture/faith/rite copied from the capital of c_tarvagatai (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_oigon
 ####b_oigon
@@ -174,8 +252,11 @@
 }
 ####b_tsetsen_khairkhan
 7577 = { #TSETSEN_KHAIRKHAN
+	# culture/faith/rite copied from the capital of c_oigon (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_telmen
 ####b_telmen
@@ -191,8 +272,11 @@
 }
 ####b_ikh_uul
 7576 = { #IKH_UUL
+	# culture/faith/rite copied from the capital of c_telmen (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Provincial district
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ##d_zavkhan
 ###c_uliastai
@@ -209,13 +293,19 @@
 }
 ####b_ulaagchiin_khar
 7578 = { #ULAAGCHIIN_KHAR
+	# culture/faith/rite copied from the capital of c_uliastai (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_otgontenger
 7580 = { #OTGONTENGER
+	# culture/faith/rite copied from the capital of c_uliastai (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ##d_khovsgol
 ###c_darkhad_valley
@@ -229,13 +319,19 @@
 }
 ####b_khoridol_saridag
 7589 = { #KHORIDOL_SARIDAG
+	# culture/faith/rite copied from the capital of c_darkhad_valley (barony became its own county)
+	culture = oirat
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_tsagaanuur
 1455 = { #TSAGAANUUR
+	# culture/faith/rite copied from the capital of c_darkhad_valley (barony became its own county)
+	culture = oirat
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_tomorbulag
 ####b_tomorbulag
@@ -254,13 +350,19 @@
 }
 ####b_karates
 7583 = { #KARATES
+	# culture/faith/rite copied from the capital of c_tomorbulag (barony became its own county)
+	culture = oirat
+	rite = tengri_pagan
 	#Entirely fictional
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_sangiin_dalai
 7584 = { #SANGIIN_DALAI
+	# culture/faith/rite copied from the capital of c_tomorbulag (barony became its own county)
+	culture = oirat
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_ulantaiga
 ####b_dood_tsagaan_nuur
@@ -273,8 +375,11 @@
 }
 ####b_ulaantaiga
 7587 = { #ULAANTAIGA
+	# culture/faith/rite copied from the capital of c_ulantaiga (barony became its own county)
+	culture = oirat
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ##d_gobi_altai
 ###c_tseel
@@ -291,13 +396,25 @@
 }
 ####b_alag_khairkhan
 7591 = { #ALAG_KHAIRKHAN
+	# culture/faith/rite copied from the capital of c_tseel (barony became its own county)
+	culture = naiman
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ####b_aj_bogd
 1453 = { #AJ_BOGD
+	# culture/faith/rite copied from the capital of c_tseel (barony became its own county)
+	culture = naiman
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ###c_sharga
 ####b_sharga
@@ -316,8 +433,14 @@
 }
 ####b_bumbag_hayrhan_uul
 7590 = { #BUMBAG_HAYRHAN_UUL
+	# culture/faith/rite copied from the capital of c_sharga (barony became its own county)
+	culture = naiman
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ###c_zarman
 ####b_nutsgen_uul
@@ -333,12 +456,24 @@
 }
 ####b_eej_khairkhan
 7594 = { #EEJ_KHAIRKHAN
+	# culture/faith/rite copied from the capital of c_zarman (barony became its own county)
+	culture = naiman
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ####b_zarman
 7595 = { #ZARMAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_zarman (barony became its own county)
+	culture = naiman
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ##d_ubsunur_hollow
 ###c_uvs_nuur
@@ -355,13 +490,19 @@
 }
 ####b_khan_khokhii
 7603 = { #KHAN_KHOKHII
+	# culture/faith/rite copied from the capital of c_uvs_nuur (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_khan_huhiin
 7604 = { #KHAN_HUHIIN
+	# culture/faith/rite copied from the capital of c_uvs_nuur (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_ulaangom
 ####b_ulaangom
@@ -377,13 +518,25 @@
 }
 ####b_turgen
 7598 = { #TURGEN
+	# culture/faith/rite copied from the capital of c_ulaangom (barony became its own county)
+	culture = naiman
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ####b_khyarhgas
 7599 = { #KHYARHGAS
+	# culture/faith/rite copied from the capital of c_ulaangom (barony became its own county)
+	culture = naiman
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ###c_tesiin_gol
 ####b_tesiin_gol
@@ -405,13 +558,19 @@
 }
 ####b_bayan_UVS
 7601 = { #BAYAN_UVS
+	# culture/faith/rite copied from the capital of c_tesiin_gol (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_altan_els
 7602 = { #ALTAN_ELS
+	# culture/faith/rite copied from the capital of c_tesiin_gol (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local desert
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ##d_zavkhan
 ###c_urgamal
@@ -431,13 +590,19 @@
 }
 ####b_urgamal
 7606 = { #URGAMAL
+	# culture/faith/rite copied from the capital of c_urgamal (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Provincial district
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_setsen_sart
 7607 = { #SETSEN_SART
+	# culture/faith/rite copied from the capital of c_urgamal (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_khar_us
 ####b_khar_us
@@ -453,13 +618,25 @@
 }
 ####b_durgun
 7608 = { #DURGUN
+	# culture/faith/rite copied from the capital of c_khar_us (barony became its own county)
+	culture = naiman
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ####b_elsen_tasarkhai
 7609 = { #ELSEN_TASARKHAI
+	# culture/faith/rite copied from the capital of c_khar_us (barony became its own county)
+	culture = naiman
+	rite = tengri_pagan
 	#Named after local desert
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ##d_khovd
 ###c_harhiraa
@@ -476,13 +653,25 @@
 }
 ####b_tsagan_shibetu
 7612 = { #TSAGAN_SHIBETU
+	# culture/faith/rite copied from the capital of c_harhiraa (barony became its own county)
+	culture = naiman
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ####b_turgen_uul
 7613 = { #TURGEN_UUL
+	# culture/faith/rite copied from the capital of c_harhiraa (barony became its own county)
+	culture = naiman
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ###c_tsambagarau
 ####b_tsambagarau
@@ -504,11 +693,23 @@
 }
 ####b_tal_tugal
 7614 = { #TAL_TUGAL
+	# culture/faith/rite copied from the capital of c_tsambagarau (barony became its own county)
+	culture = naiman
+	rite = tengri_pagan
 	#Named after local lakes
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ####b_munkh_khairkhan
 7616 = { #MUNKH_KHAIRKHAN
+	# culture/faith/rite copied from the capital of c_tsambagarau (barony became its own county)
+	culture = naiman
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }

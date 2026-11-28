@@ -83,6 +83,9 @@
 }
 ####b_south_seraye
 8290 = { #SOUTH_SERAYE
+	# culture/faith/rite copied from the capital of c_tigre (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	#holding = none
 	holding = city_holding
 
@@ -121,6 +124,9 @@
 }
 ####b_tigre
 8291 = { #TIGRE
+	# culture/faith/rite copied from the capital of c_tigre (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	holding = church_holding	#Needed for the monastic lease at all start dates
 
 	867.1.1 = {
@@ -175,10 +181,16 @@
 }
 ####b_waldabba
 8292 = { #WALDABBA
+	# culture/faith/rite copied from the capital of c_tigre (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	#holding = none
 }
 ####b_joha
 8293 = { #JOHA
+	# culture/faith/rite copied from the capital of c_tigre (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	#holding = none
 }
 ###c_serae
@@ -241,10 +253,16 @@
 }
 ####b_hamasen
 8282 = {	#HAMASEN
+	# culture/faith/rite copied from the capital of c_serae (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	#holding = none
 }
 ####b_shimazana
 8285 = {	#SHIMAZANA
+	# culture/faith/rite copied from the capital of c_serae (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	holding = church_holding
 }
 ###c_intarta
@@ -302,6 +320,9 @@
 }
 ####b_qohaito
 8284 = { #QOHAITO
+	# culture/faith/rite copied from the capital of c_intarta (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -333,6 +354,9 @@
 }
 ####b_matara
 8288 = { #MATARA
+	# culture/faith/rite copied from the capital of c_intarta (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -364,10 +388,16 @@
 }
 ####b_intarta
 8295 = { #INTARTA
-	holding = none
+	# culture/faith/rite copied from the capital of c_intarta (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
+	holding = castle_holding # formerly empty
 }
 ####b_qiha
 8296 = { #QIHA
+	# culture/faith/rite copied from the capital of c_intarta (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -505,7 +535,10 @@
 }
 ####b_gimhile
 8281 = { #GIMHILE
-	holding = none
+	# culture/faith/rite copied from the capital of c_dahlak (barony became its own county)
+	culture = bedouin
+	rite = hanafi
+	holding = castle_holding # formerly empty
 }
 ###c_massawa
 ####b_massawa
@@ -550,7 +583,10 @@
 }
 ####b_dehono
 8279 = { #DEHONO
-	holding = none
+	# culture/faith/rite copied from the capital of c_massawa (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_bur
 ####b_buri
@@ -613,11 +649,17 @@
 }
 ####b_bur
 8287 = { #BUR
-	holding = none
+	# culture/faith/rite copied from the capital of c_bur (barony became its own county)
+	culture = afar
+	rite = hanafi
+	holding = castle_holding # formerly empty
 }
 ####b_saho
 8330 = { #SAHO
-	holding = none
+	# culture/faith/rite copied from the capital of c_bur (barony became its own county)
+	culture = afar
+	rite = hanafi
+	holding = castle_holding # formerly empty
 }
 ##d_lasta
 ###c_lasta
@@ -695,6 +737,9 @@
 }
 ####b_tekeze
 8297 = { #TEKEZE
+	# culture/faith/rite copied from the capital of c_lasta (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	#holding = none
 	holding = city_holding
 
@@ -732,6 +777,9 @@
 }
 ####b_lasta
 8298 = { #LASTA
+	# culture/faith/rite copied from the capital of c_lasta (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	#holding = none
 	holding = church_holding
 
@@ -778,10 +826,16 @@
 }
 ####b_adafa
 8299 = { #ADAFA
+	# culture/faith/rite copied from the capital of c_lasta (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	#holding = none
 }
 ####b_doba
 8300 = { #DOBA
+	# culture/faith/rite copied from the capital of c_lasta (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	#holding = none
 	1066.1.1 = {
 		holding = church_holding
@@ -831,7 +885,10 @@
 }
 ####b_dabahu
 8336 = { #DABAHU
-	holding = none
+	# culture/faith/rite copied from the capital of c_hayq (barony became its own county)
+	culture = afar
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 	#holding = castle_holding
 }
 ###c_angot
@@ -900,6 +957,9 @@
 }
 ####b_bashila
 8318 = { #BASHILA
+	# culture/faith/rite copied from the capital of c_angot (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	#holding = none
 	holding = city_holding
 
@@ -931,6 +991,9 @@
 }
 ####b_gishe
 8319 = { #GISHE
+	# culture/faith/rite copied from the capital of c_angot (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -1039,10 +1102,16 @@
 }
 ####b_east_amhara
 8325 = { #EAST_AMHARA
-	holding = none
+	# culture/faith/rite copied from the capital of c_amhara (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
+	holding = castle_holding # formerly empty
 }
 ####b_wagda
 8328 = { #WAGDA
+	# culture/faith/rite copied from the capital of c_amhara (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1071,6 +1140,9 @@
 }
 ####b_walaqa
 8329 = { #WALAQA
+	# culture/faith/rite copied from the capital of c_amhara (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	#holding = none
 	holding = church_holding
 
@@ -1178,6 +1250,9 @@
 }
 ####b_dembiya
 8307 = { #DEMBIYA
+	# culture/faith/rite copied from the capital of c_dembiya (barony became its own county)
+	culture = ethiopian
+	rite = haymanot
 	holding = city_holding
 
 	867.1.1 = {
@@ -1210,7 +1285,10 @@
 }
 ####b_galila
 8313 = { #GALILA
-	holding = none
+	# culture/faith/rite copied from the capital of c_dembiya (barony became its own county)
+	culture = ethiopian
+	rite = haymanot
+	holding = castle_holding # formerly empty
 }
 ###c_begemder
 ####b_begemdir
@@ -1282,6 +1360,9 @@
 }
 ####b_belasa
 8306 = { #BELASA
+	# culture/faith/rite copied from the capital of c_begemder (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1310,6 +1391,9 @@
 }
 ####b_sana
 8310 = { #SANA
+	# culture/faith/rite copied from the capital of c_begemder (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -1350,10 +1434,16 @@
 }
 ####b_gouzara
 8311 = { #GOUZARA
+	# culture/faith/rite copied from the capital of c_begemder (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	#holding = none
 }
 ####b_kibran
 8317 = { #KIBRAN
+	# culture/faith/rite copied from the capital of c_begemder (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	#holding = none
 }
 ###c_semien
@@ -1415,6 +1505,9 @@
 }
 ####b_semien
 8304 = { #SEMIEN
+	# culture/faith/rite copied from the capital of c_semien (barony became its own county)
+	culture = ethiopian
+	rite = haymanot
 	holding = city_holding
 
 	867.1.1 = {
@@ -1464,7 +1557,10 @@
 }
 ####b_falasha
 8305 = { #FALASHA
-	holding = none
+	# culture/faith/rite copied from the capital of c_semien (barony became its own county)
+	culture = ethiopian
+	rite = haymanot
+	holding = castle_holding # formerly empty
 }
 ##d_gojjam
 ###c_gojjam
@@ -1522,19 +1618,31 @@
 }
 ####b_bad
 8316 = { #BAD
-	holding = none
+	# culture/faith/rite copied from the capital of c_gojjam (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
+	holding = castle_holding # formerly empty
 }
 ####b_bahir_giyorgis
 8320 = { #BAHIR_GIYORGIS
-	holding = none
+	# culture/faith/rite copied from the capital of c_gojjam (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
+	holding = castle_holding # formerly empty
 }
 ####b_warq
 8322 = { #WARQ
-	holding = none
+	# culture/faith/rite copied from the capital of c_gojjam (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
+	holding = castle_holding # formerly empty
 }
 ####b_dima
 8323 = { #DIMA
-	holding = none
+	# culture/faith/rite copied from the capital of c_gojjam (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
+	holding = castle_holding # formerly empty
 }
 ###c_gafat
 ####b_gafat
@@ -1589,7 +1697,10 @@
 }
 ####b_west_gojjam
 8372 = { #WEST_GOJJAM
-	holding = none
+	# culture/faith/rite copied from the capital of c_gafat (barony became its own county)
+	culture = ethiopian
+	rite = haymanot
+	holding = castle_holding # formerly empty
 }
 ###c_agaw_meder
 ####b_agaw_meder
@@ -1644,11 +1755,17 @@
 }
 ####b_upper_dinder
 8314 = { #UPPER_DINDER
-	holding = none
+	# culture/faith/rite copied from the capital of c_agaw_meder (barony became its own county)
+	culture = ethiopian
+	rite = haymanot
+	holding = castle_holding # formerly empty
 }
 ####b_dinder
 8315 = { #DINDER
-	holding = none
+	# culture/faith/rite copied from the capital of c_agaw_meder (barony became its own county)
+	culture = ethiopian
+	rite = haymanot
+	holding = castle_holding # formerly empty
 }
 ##d_showa
 ###c_showa
@@ -1701,6 +1818,9 @@
 }
 ####b_debre_libanos
 8353 = { #DEBRE_LIBANOS
+	# culture/faith/rite copied from the capital of c_showa (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1752,15 +1872,24 @@
 }
 ####b_warab
 8350 = { #WARAB
-	holding = none
+	# culture/faith/rite copied from the capital of c_showa (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
+	holding = castle_holding # formerly empty
 }
 ####b_mugar
 8367 = { #MUGAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_showa (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
+	holding = castle_holding # formerly empty
 }
 ####b_indegabtan
 8386 = { #INDEGABTAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_showa (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
+	holding = castle_holding # formerly empty
 }
 ###c_fetegar
 ####b_fatagar
@@ -1820,11 +1949,23 @@
 }
 ####b_sarmat
 8351 = { #SARMAT
-	holding = none
+	# culture/faith/rite copied from the capital of c_fetegar (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_silalish
 8349 = { #SILALISH
-	holding = none
+	# culture/faith/rite copied from the capital of c_fetegar (barony became its own county)
+	culture = ethiopian
+	rite = coptic_rite
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_waj
 ####b_waj
@@ -1882,7 +2023,10 @@
 }
 ####b_geberge
 8385 = { #GEBERGE
-	holding = none
+	# culture/faith/rite copied from the capital of c_waj (barony became its own county)
+	culture = ethiopian
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_ifat
 ####b_ifat
@@ -1934,9 +2078,15 @@
 }
 ####b_warjih
 8348 = { #WARJIH
-	holding = none
+	# culture/faith/rite copied from the capital of c_ifat (barony became its own county)
+	culture = somali
+	rite = hanafi
+	holding = castle_holding # formerly empty
 }
 ####b_gidim
 8327 = { #GIDIM
-	holding = none
+	# culture/faith/rite copied from the capital of c_ifat (barony became its own county)
+	culture = somali
+	rite = hanafi
+	holding = castle_holding # formerly empty
 }

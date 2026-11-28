@@ -245,6 +245,9 @@
 }
 ####b_jingyang
 10150 = { #JINGYANG
+	# culture/faith/rite copied from the capital of c_jingzhao (barony became its own county)
+	culture = han
+	rite = jingxue
 	holding = city_holding
 
 	867.1.1 = {
@@ -255,7 +258,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = daoxue
+	}
 	1066.1.1 = {
+		rite = daoxue
 		districts = {
 			district = {
 				type = city_holding_district
@@ -290,6 +297,9 @@
 }
 ####b_lantian
 10149 = { #LANTIAN
+	# culture/faith/rite copied from the capital of c_jingzhao (barony became its own county)
+	culture = han
+	rite = jingxue
 	holding = church_holding
 	special_district_slot = lantian_mines_01_district
 
@@ -314,7 +324,11 @@
 		}
 
 	}
+	1000.1.1 = {
+		rite = daoxue
+	}
 	1066.1.1 = {
+		rite = daoxue
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -363,6 +377,9 @@
 }
 ####b_zhouzhi
 10148 = { #ZHOUZHI
+	# culture/faith/rite copied from the capital of c_jingzhao (barony became its own county)
+	culture = han
+	rite = jingxue
 	holding = castle_holding
 	867.1.1 = {
 		districts = {
@@ -374,7 +391,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = daoxue
+	}
 	1066.1.1 = {
+		rite = daoxue
 		districts = {
 			district = {
 				type = castle_holding_district
@@ -409,6 +430,9 @@
 }
 ####b_liquan
 10151 = { #LIQUAN
+	# culture/faith/rite copied from the capital of c_jingzhao (barony became its own county)
+	culture = han
+	rite = jingxue
 	holding = castle_holding
 	special_district_slot = qianling_mausoleum_01_district
 
@@ -436,7 +460,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = daoxue
+	}
 	1066.1.1 = {
+		rite = daoxue
 		districts = {
 			district = {
 				type = castle_holding_district
@@ -565,6 +593,9 @@
 }
 ####b_huayin
 10418 = { #HUAYIN
+	# culture/faith/rite copied from the capital of c_huayin (barony became its own county)
+	culture = han
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -575,7 +606,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = daoxue
+	}
 	1066.1.1 = {
+		rite = daoxue
 		districts = {
 			district = {
 				type = city_holding_district
@@ -613,6 +648,9 @@
 }
 ####b_xiagui
 10419 = { #XIAGUI
+	# culture/faith/rite copied from the capital of c_huayin (barony became its own county)
+	culture = han
+	rite = mahayana
 	holding = castle_holding
 
 	867.1.1 = {
@@ -625,7 +663,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = daoxue
+	}
 	1066.1.1 = {
+		rite = daoxue
 		districts = {
 			district = {
 				type = castle_holding_district
@@ -754,6 +796,9 @@
 }
 ####b_heyang_1
 13039 = { #HEYANG_1
+	# culture/faith/rite copied from the capital of c_tongzhou (barony became its own county)
+	culture = han
+	rite = mahayana
 	holding = castle_holding
 
 	867.1.1 = {
@@ -767,7 +812,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = daoxue
+	}
 	1066.1.1 = {
+		rite = daoxue
 		districts = {
 			district = {
 				type = castle_holding_district
@@ -812,6 +861,9 @@
 }
 ####b_fucheng
 10139 = { #FUCHENG
+	# culture/faith/rite copied from the capital of c_tongzhou (barony became its own county)
+	culture = han
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -822,7 +874,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = daoxue
+	}
 	1066.1.1 = {
+		rite = daoxue
 		districts = {
 			district = {
 				type = city_holding_district
@@ -942,6 +998,9 @@
 }
 ####b_fuping
 10145 = { #FUPING
+	# culture/faith/rite copied from the capital of c_yaozhou (barony became its own county)
+	culture = han
+	rite = jingxue
 	holding = city_holding
 
 	867.1.1 = {
@@ -955,7 +1014,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = daoxue
+	}
 	1066.1.1 = {
+		rite = daoxue
 		districts = {
 			district = {
 				type = city_holding_district
@@ -997,6 +1060,9 @@
 }
 ####b_yunyang
 10147 = { #YUNYANG
+	# culture/faith/rite copied from the capital of c_yaozhou (barony became its own county)
+	culture = han
+	rite = jingxue
 	holding = church_holding
 
 	867.1.1 = {
@@ -1014,7 +1080,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = daoxue
+	}
 	1066.1.1 = {
+		rite = daoxue
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -1134,6 +1204,9 @@
 }
 ####b_purun
 10133 = { #PURUN
+	# culture/faith/rite copied from the capital of c_fengxiang (barony became its own county)
+	culture = han
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1187,6 +1260,9 @@
 }
 ####b_mei
 10134 = { #MEI
+	# culture/faith/rite copied from the capital of c_fengxiang (barony became its own county)
+	culture = han
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1355,6 +1431,9 @@
 }
 ####b_qianyang
 10130 = { #QIANYANG
+	# culture/faith/rite copied from the capital of c_longzhou_2 (barony became its own county)
+	culture = han
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1403,6 +1482,9 @@
 }
 ####b_wushan
 10131 = { #WUSHAN
+	# culture/faith/rite copied from the capital of c_longzhou_2 (barony became its own county)
+	culture = han
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1539,6 +1621,9 @@
 }
 ####b_ankang
 10049 = { #ANKANG
+	# culture/faith/rite copied from the capital of c_jinzhou_1 (barony became its own county)
+	culture = han
+	rite = vajrayana
 	holding = castle_holding
 
 	867.1.1 = {
@@ -1549,6 +1634,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = vajrayana
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1597,6 +1685,9 @@
 }
 ####b_shiquan
 10050 = { #SHIQUAN
+	# culture/faith/rite copied from the capital of c_jinzhou_1 (barony became its own county)
+	culture = han
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1610,6 +1701,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = vajrayana
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1651,7 +1745,13 @@
 }
 ####b_xunyang_2
 13063 = { #XUNYANG_2
-	holding = none
+	# culture/faith/rite copied from the capital of c_jinzhou_1 (barony became its own county)
+	culture = han
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = vajrayana
+	}
 }
 ###c_shangzhou
 ####b_shangluo
@@ -1731,6 +1831,9 @@
 }
 ####b_shangjin
 10054 = { #SHANGJIN
+	# culture/faith/rite copied from the capital of c_shangzhou (barony became its own county)
+	culture = han
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1741,7 +1844,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = mahayana
+	}
 	1066.1.1 = {
+		rite = mahayana
 		districts = {
 			district = {
 				type = city_holding_district
@@ -1781,6 +1888,9 @@
 }
 ####b_shanglo
 10052 = { #SHANGLO
+	# culture/faith/rite copied from the capital of c_shangzhou (barony became its own county)
+	culture = han
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1791,7 +1901,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = mahayana
+	}
 	1066.1.1 = {
+		rite = mahayana
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -1834,7 +1948,16 @@
 }
 ####b_qianyuan_1
 10053 = { #QIANYUAN_1
-	holding = none
+	# culture/faith/rite copied from the capital of c_shangzhou (barony became its own county)
+	culture = han
+	rite = mahayana
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = mahayana
+	}
+	1066.1.1 = {
+		rite = mahayana
+	}
 }
 ##d_binning
 ###c_binzhou
@@ -1934,6 +2057,9 @@
 }
 ####b_sanshui
 10125 = { #SANSHUI
+	# culture/faith/rite copied from the capital of c_binzhou (barony became its own county)
+	culture = han
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1979,6 +2105,9 @@
 }
 ####b_yilu
 13084 = { #YILU
+	# culture/faith/rite copied from the capital of c_binzhou (barony became its own county)
+	culture = han
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -2115,6 +2244,9 @@
 }
 ####b_pengyuan
 13085 = { #PENGYUAN
+	# culture/faith/rite copied from the capital of c_jinzhou (barony became its own county)
+	culture = han
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -2125,6 +2257,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = vajrayana
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2160,6 +2295,9 @@
 }
 ####b_xiangle
 10122 = { #XIANGLE
+	# culture/faith/rite copied from the capital of c_jinzhou (barony became its own county)
+	culture = han
+	rite = vajrayana
 	holding = castle_holding
 
 	867.1.1 = {
@@ -2170,6 +2308,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = vajrayana
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2297,6 +2438,9 @@
 }
 ####b_tongchuan
 10120 = { #TONGCHUAN
+	# culture/faith/rite copied from the capital of c_qingyang (barony became its own county)
+	culture = han
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -2312,7 +2456,11 @@
 		}
 
 	}
+	1000.1.1 = {
+		rite = vajrayana
+	}
 	1066.1.1 = {
+		rite = mahayana
 		province_size = 4
 		districts = {
 			district = {
@@ -2371,6 +2519,9 @@
 }
 ####b_huachi
 10121 = { #HUACHI
+	# culture/faith/rite copied from the capital of c_qingyang (barony became its own county)
+	culture = han
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -2388,7 +2539,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = vajrayana
+	}
 	1066.1.1 = {
+		rite = mahayana
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -2522,6 +2677,9 @@
 }
 ####b_luoyuan
 10118 = { #LUOYUAN
+	# culture/faith/rite copied from the capital of c_huanzhou (barony became its own county)
+	culture = han
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -2532,7 +2690,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = vajrayana
+	}
 	1066.1.1 = {
+		rite = mahayana
 		districts = {
 			district = {
 				type = city_holding_district
@@ -2571,6 +2733,9 @@
 }
 ####b_huaian_2
 10117 = { #HUAIAN_2
+	# culture/faith/rite copied from the capital of c_huanzhou (barony became its own county)
+	culture = han
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -2581,7 +2746,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = vajrayana
+	}
 	1066.1.1 = {
+		rite = mahayana
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -2696,6 +2865,9 @@
 }
 ####b_luochuan
 10136 = { #LUOCHUAN
+	# culture/faith/rite copied from the capital of c_fuzhou_5 (barony became its own county)
+	culture = han
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -2710,7 +2882,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = vajrayana
+	}
 	1066.1.1 = {
+		rite = mahayana
 		districts = {
 			district = {
 				type = city_holding_district
@@ -2747,6 +2923,9 @@
 }
 ####b_zhiluo
 10137 = { #ZHILUO
+	# culture/faith/rite copied from the capital of c_fuzhou_5 (barony became its own county)
+	culture = han
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -2760,7 +2939,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = vajrayana
+	}
 	1066.1.1 = {
+		rite = mahayana
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -2870,6 +3053,9 @@
 }
 ####b_fuzheng
 10143 = { #FUZHENG
+	# culture/faith/rite copied from the capital of c_yan_an (barony became its own county)
+	culture = tangut
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -2880,7 +3066,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = vajrayana
+	}
 	1066.1.1 = {
+		rite = mahayana
 		districts = {
 			district = {
 				type = villages_district
@@ -2909,6 +3099,9 @@
 }
 ####b_jinming
 10144 = { #JINMING
+	# culture/faith/rite copied from the capital of c_yan_an (barony became its own county)
+	culture = tangut
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -2919,7 +3112,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = vajrayana
+	}
 	1066.1.1 = {
+		rite = mahayana
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -2954,11 +3151,29 @@
 }
 ####b_yanchuan
 10142 = { #YANCHUAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_yan_an (barony became its own county)
+	culture = tangut
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = vajrayana
+	}
+	1066.1.1 = {
+		rite = mahayana
+	}
 }
 ####b_baoan
 13124 = { #BAOAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_yan_an (barony became its own county)
+	culture = tangut
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = vajrayana
+	}
+	1066.1.1 = {
+		rite = mahayana
+	}
 }
 ###c_danzhou
 ####b_yichuan
@@ -3045,6 +3260,9 @@
 }
 ####b_yunyan
 10155 = { #YUNYAN
+	# culture/faith/rite copied from the capital of c_danzhou (barony became its own county)
+	culture = han
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -3059,7 +3277,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = vajrayana
+	}
 	1066.1.1 = {
+		rite = mahayana
 		districts = {
 			district = {
 				type = city_holding_district
@@ -3197,6 +3419,9 @@
 }
 ####b_shengping
 10140 = { #SHENGPING
+	# culture/faith/rite copied from the capital of c_fangzhou (barony became its own county)
+	culture = han
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -3214,7 +3439,11 @@
 		}
 	}
 
+	960.1.1 = {
+		rite = mahayana
+	}
 	1066.1.1 = {
+		rite = mahayana
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -3249,6 +3478,9 @@
 }
 ####b_chengcheng
 10152 = { #CHENGCHENG
+	# culture/faith/rite copied from the capital of c_fangzhou (barony became its own county)
+	culture = han
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -3269,7 +3501,11 @@
 		}
 	}
 
+	960.1.1 = {
+		rite = mahayana
+	}
 	1066.1.1 = {
+		rite = mahayana
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -3392,6 +3628,9 @@
 }
 ####b_linjing
 10127 = { #LINJING
+	# culture/faith/rite copied from the capital of c_jingzhou (barony became its own county)
+	culture = han
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -3406,7 +3645,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = vajrayana
+	}
 	1066.1.1 = {
+		rite = mahayana
 		districts = {
 			district = {
 				type = city_holding_district
@@ -3449,6 +3692,9 @@
 }
 ####b_liangyuan
 10128 = { #LIANGYUAN
+	# culture/faith/rite copied from the capital of c_jingzhou (barony became its own county)
+	culture = han
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -3461,7 +3707,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = vajrayana
+	}
 	1066.1.1 = {
+		rite = mahayana
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -3591,6 +3841,9 @@
 }
 ####b_baiquan
 10115 = { #BAIQUAN
+	# culture/faith/rite copied from the capital of c_yuanzhou_2 (barony became its own county)
+	culture = sogdian
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -3601,6 +3854,10 @@
 		}
 	}
 
+	960.1.1 = {
+		culture = han
+		rite = mahayana
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3636,6 +3893,9 @@
 }
 ####b_pingliang
 10114 = { #PINGLIANG
+	# culture/faith/rite copied from the capital of c_yuanzhou_2 (barony became its own county)
+	culture = sogdian
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -3653,6 +3913,10 @@
 		}
 	}
 
+	960.1.1 = {
+		culture = han
+		rite = mahayana
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3778,6 +4042,9 @@
 }
 ####b_huaide
 10112 = { #HUAIDE
+	# culture/faith/rite copied from the capital of c_xiaoguan (barony became its own county)
+	culture = han
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -3788,7 +4055,11 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = vajrayana
+	}
 	1066.1.1 = {
+		rite = mahayana
 		districts = {
 			district = {
 				type = city_holding_district
@@ -3931,6 +4202,9 @@
 }
 ####b_qingshui
 12356 = { #QINGSHUI
+	# culture/faith/rite copied from the capital of c_qinzhou_1 (barony became its own county)
+	culture = han
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -3982,6 +4256,9 @@
 }
 ####b_shanggui
 12358 = { #SHANGGUI
+	# culture/faith/rite copied from the capital of c_qinzhou_1 (barony became its own county)
+	culture = han
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -4048,7 +4325,10 @@
 }
 ####b_longcheng_2
 12355 = { #LONGCHENG_2
-	holding = none
+	# culture/faith/rite copied from the capital of c_qinzhou_1 (barony became its own county)
+	culture = han
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_weizhou_2
 ####b_longxi
@@ -4122,6 +4402,9 @@
 }
 ####b_weiyuan
 12354 = { #WEIYUAN
+	# culture/faith/rite copied from the capital of c_weizhou_2 (barony became its own county)
+	culture = han
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -4223,6 +4506,9 @@
 }
 ####b_shanglu
 12361 = { #SHANGLU
+	# culture/faith/rite copied from the capital of c_chengzhou (barony became its own county)
+	culture = qiang
+	rite = zhengyi
 	holding = city_holding
 
 	867.1.1 = {
@@ -4254,6 +4540,9 @@
 }
 ####b_changdao
 10266 = { #CHANGDAO
+	# culture/faith/rite copied from the capital of c_chengzhou (barony became its own county)
+	culture = qiang
+	rite = zhengyi
 	holding = church_holding
 
 	867.1.1 = {
@@ -4373,6 +4662,9 @@
 }
 ####b_youchuan
 12363 = { #YOUCHUAN
+	# culture/faith/rite copied from the capital of c_minzhou (barony became its own county)
+	culture = qiang
+	rite = zhengyi
 	holding = city_holding
 
 	867.1.1 = {
@@ -4406,6 +4698,9 @@
 }
 ####b_huaidao
 12364 = { #HUAIDAO
+	# culture/faith/rite copied from the capital of c_minzhou (barony became its own county)
+	culture = qiang
+	rite = zhengyi
 	holding = church_holding
 
 	867.1.1 = {
@@ -4500,6 +4795,9 @@
 }
 ####b_fujin
 9775 = { #FUJIN
+	# culture/faith/rite copied from the capital of c_jiezhou (barony became its own county)
+	culture = qiang
+	rite = zhengyi
 	holding = city_holding
 
 	867.1.1 = {
@@ -4615,6 +4913,9 @@
 }
 ####b_hechi
 10268 = { #HECHI
+	# culture/faith/rite copied from the capital of c_fengzhou (barony became its own county)
+	culture = han
+	rite = shangqing
 	holding = city_holding
 
 	867.1.1 = {
@@ -4789,6 +5090,9 @@
 }
 ####b_changju
 12339 = { #CHANGJU
+	# culture/faith/rite copied from the capital of c_xingqing (barony became its own county)
+	culture = han
+	rite = shangqing
 	holding = city_holding
 
 	867.1.1 = {

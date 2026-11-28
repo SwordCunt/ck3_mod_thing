@@ -55,6 +55,9 @@
 }
 ####b_attapeu
 11459 = {
+	# culture/faith/rite copied from the capital of c_sanasomboon (barony became its own county)
+	culture = khmu
+	rite = shaivism
 	holding = church_holding
 
 	867.1.1 = {
@@ -75,11 +78,17 @@
 }
 ####b_salavan
 11460 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_sanasomboon (barony became its own county)
+	culture = khmu
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ####b_mouang_camphon
 10948 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_sanasomboon (barony became its own county)
+	culture = khmu
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ###c_vien_chan
 ####b_vien_chan
@@ -142,6 +151,9 @@
 }
 ####b_ban_pang
 10946 = {
+	# culture/faith/rite copied from the capital of c_vien_chan (barony became its own county)
+	culture = khmu
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -150,6 +162,7 @@
 	}
 
 	1066.1.1 = {
+		rite = shaivism
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -187,13 +200,23 @@
 }
 ####b_vang_vieng
 10966 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_vien_chan (barony became its own county)
+	culture = khmu
+	rite = mahayana
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = shaivism
+	}
 }
 ####b_muang_fuang
 12542 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_vien_chan (barony became its own county)
+	culture = khmu
+	rite = mahayana
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
+		rite = shaivism
 		holding = city_holding
 		districts = {
 			district = {
@@ -229,7 +252,13 @@
 }
 ####b_muang_khoun
 12543 = { #MUANG_KHOUN
-	holding = none
+	# culture/faith/rite copied from the capital of c_vien_chan (barony became its own county)
+	culture = khmu
+	rite = mahayana
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = shaivism
+	}
 }
 ###c_salo_tai
 ####b_salo_tai
@@ -270,6 +299,9 @@
 }
 ####b_ban_nathan
 11466 = {
+	# culture/faith/rite copied from the capital of c_salo_tai (barony became its own county)
+	culture = khmu
+	rite = shaivism
 	holding = church_holding
 
 	867.1.1 = {
@@ -302,11 +334,17 @@
 }
 ####b_hinboun
 11462 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_salo_tai (barony became its own county)
+	culture = khmu
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ####b_borikham
 11463 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_salo_tai (barony became its own county)
+	culture = khmu
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ##d_mukdahan
 ###c_canasha
@@ -369,6 +407,9 @@
 }
 ####b_phimai
 11442 = {
+	# culture/faith/rite copied from the capital of c_canasha (barony became its own county)
+	culture = khmer
+	rite = vaishnavism
 	holding = church_holding
 
 	867.1.1 = {
@@ -408,6 +449,9 @@
 }
 ####b_chaiyaphum
 10998 = {
+	# culture/faith/rite copied from the capital of c_canasha (barony became its own county)
+	culture = khmer
+	rite = vaishnavism
 	holding = city_holding
 
 	867.1.1 = {
@@ -507,6 +551,9 @@
 }
 ####b_nong_bua
 11444 = {
+	# culture/faith/rite copied from the capital of c_ku_kaeo (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -515,6 +562,8 @@
 	}
 
 	1066.1.1 = {
+		culture = khmer
+		rite = shaivism
 		districts = {
 		}
 	}
@@ -535,6 +584,9 @@
 }
 ####b_nong_bua_lam_phu
 10959 = {
+	# culture/faith/rite copied from the capital of c_ku_kaeo (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -543,6 +595,8 @@
 	}
 
 	1066.1.1 = {
+		culture = khmer
+		rite = shaivism
 		districts = {
 			district = {
 				type = city_holding_district
@@ -570,6 +624,9 @@
 }
 ####b_nong_khai
 10947 = {
+	# culture/faith/rite copied from the capital of c_ku_kaeo (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -578,6 +635,8 @@
 	}
 
 	1066.1.1 = {
+		culture = khmer
+		rite = shaivism
 		districts = {
 		}
 	}
@@ -601,7 +660,14 @@
 }
 ####b_loei
 10944 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_ku_kaeo (barony became its own county)
+	culture = mon
+	rite = mahayana
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = khmer
+		rite = shaivism
+	}
 }
 ###c_mukdahan
 ####b_mukdahan
@@ -663,6 +729,9 @@
 }
 ####b_sakhon_nakhon
 10938 = {
+	# culture/faith/rite copied from the capital of c_mukdahan (barony became its own county)
+	culture = khmu
+	rite = shaivism
 	holding = church_holding
 
 	867.1.1 = {
@@ -694,7 +763,10 @@
 }
 ####b_bueng_kan
 10939 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_mukdahan (barony became its own county)
+	culture = khmu
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ###c_ubon_ratchathani
 ####b_ubon_ratchathani
@@ -768,6 +840,9 @@
 }
 ####b_ubon_ratchathani_northwest
 11498 = {
+	# culture/faith/rite copied from the capital of c_ubon_ratchathani (barony became its own county)
+	culture = khmer
+	rite = shaivism
 	holding = church_holding
 
 	867.1.1 = {
@@ -807,7 +882,10 @@
 }
 ####b_phon_sai
 11439 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_ubon_ratchathani (barony became its own county)
+	culture = khmer
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ###c_muang_fa_daet
 ####b_muang_fa_daet
@@ -871,6 +949,9 @@
 }
 ####b_maha_sarakham
 10957 = {
+	# culture/faith/rite copied from the capital of c_muang_fa_daet (barony became its own county)
+	culture = mon
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -879,6 +960,8 @@
 	}
 
 	1066.1.1 = {
+		culture = khmer
+		rite = shaivism
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -918,5 +1001,12 @@
 }
 ####b_khon_kaen
 10958 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_muang_fa_daet (barony became its own county)
+	culture = mon
+	rite = mahayana
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = khmer
+		rite = shaivism
+	}
 }

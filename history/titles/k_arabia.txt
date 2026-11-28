@@ -53,6 +53,56 @@ c_al_jawf = {
 	}
 }
 
+# c_sakaka FORMERLY IN c_al_jawf (barony b_sakaka became its own county; history copied from c_al_jawf)
+c_sakaka = {
+	627.1.1 = {
+		liege = e_arabia
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188613
+	}
+	
+	860.1.1 = {
+		holder = bedouin0074
+	}
+	897.1.1 = {
+		liege = 0
+		holder = bedouin0075
+	}
+	921.1.1 = {
+		holder = bedouin0076
+	}
+	951.1.1 = {
+		holder = bedouin0077
+	}
+	1003.1.1 = {
+		holder = bedouin0078
+	}
+	1038.1.1 = {
+		holder = bedouin0079
+	}
+	1066.1.1 = {
+		government = clan_government
+	}
+	1076.1.1 = {
+		holder = bedouin0080
+	}
+	1096.1.1 = {
+		holder = bedouin0081
+	}
+	1129.1.1 = {
+		holder = bedouin0082
+	}
+	1161.1.1 = {
+		holder = bedouin0083
+	}
+	1195.1.1 = {
+		holder = bedouin0084
+	}
+}
+
 
 c_thalabiya = {
 	867.1.1 = {	change_prosperity_level = 7 }
@@ -112,8 +162,182 @@ c_thalabiya = {
 	}
 }
 
+# c_lina FORMERLY IN c_thalabiya (barony b_lina became its own county; history copied from c_thalabiya)
+c_lina = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	627.1.1 = {
+		liege = e_arabia
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188615
+	}
+	
+	836.1.1 = {
+		holder = bedouin0059
+	}
+	863.1.1 = {
+		holder = bedouin0060
+	}
+	902.1.1 = {
+		holder = bedouin0061
+	}
+	
+	1066.1.1 = {
+		liege = "d_yamama"
+		holder = 34485
+	}
+	1100.1.1 = {
+		liege = "d_najd"
+		holder = 34486
+	}
+	1130.1.1 = {
+		holder = 34487
+	}
+	1160.1.1 = {
+		holder = 34488
+	}
+	1200.1.1 = {
+		holder = 34489
+	}
+	1220.1.1 = {
+		holder = 34490
+	}
+	1250.1.1 = {
+		holder = 34491
+	}
+	1285.1.1 = {
+		holder = 34492
+	}
+	1300.1.1 = {
+		holder = 34493
+	}
+	1320.1.1 = {
+		holder = 34494
+	}
+}
+
+# c_bitan FORMERLY IN c_thalabiya (barony b_bitan became its own county; history copied from c_thalabiya)
+c_bitan = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	627.1.1 = {
+		liege = e_arabia
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188615
+	}
+	
+	836.1.1 = {
+		holder = bedouin0059
+	}
+	863.1.1 = {
+		holder = bedouin0060
+	}
+	902.1.1 = {
+		holder = bedouin0061
+	}
+	
+	1066.1.1 = {
+		liege = "d_yamama"
+		holder = 34485
+	}
+	1100.1.1 = {
+		liege = "d_najd"
+		holder = 34486
+	}
+	1130.1.1 = {
+		holder = 34487
+	}
+	1160.1.1 = {
+		holder = 34488
+	}
+	1200.1.1 = {
+		holder = 34489
+	}
+	1220.1.1 = {
+		holder = 34490
+	}
+	1250.1.1 = {
+		holder = 34491
+	}
+	1285.1.1 = {
+		holder = 34492
+	}
+	1300.1.1 = {
+		holder = 34493
+	}
+	1320.1.1 = {
+		holder = 34494
+	}
+}
+
 
 c_sirhan = {
+	690.1.1 = {
+		liege = "d_palestine"
+		holder = 146022
+	}
+	735.1.1 = {
+		holder = 188574
+	}
+	749.8.29 = {
+		holder = 188575
+	}
+	754.1.1 = {
+		holder = 188576
+	}
+
+	860.1.1 = {
+		liege = 0
+		holder = bedouin0074
+	}
+	897.1.1 = {
+		holder = bedouin0075
+	}
+	921.1.1 = {
+		holder = bedouin0076
+	}
+	951.1.1 = {
+		holder = bedouin0077
+	}
+	1003.1.1 = {
+		holder = bedouin0078
+	}
+	1038.1.1 = {
+		holder = bedouin0079
+	}
+	1066.1.1 = {
+		government = clan_government
+	}
+	1076.1.1 = {
+		holder = bedouin0080
+	}
+	1096.1.1 = {
+		holder = bedouin0081
+	}
+	1129.1.1 = {
+		holder = bedouin0082
+	}
+	1161.1.1 = {
+		holder = bedouin0083
+	}
+	1195.1.1 = {
+		holder = bedouin0084
+	}
+
+}
+
+# c_sirhan_barony FORMERLY IN c_sirhan (barony b_sirhan became its own county; history copied from c_sirhan)
+c_sirhan_barony = {
 	690.1.1 = {
 		liege = "d_palestine"
 		holder = 146022
@@ -292,6 +516,242 @@ c_balqa = {
 }
 
 c_maab = {
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 18 }
+	
+	690.1.1 = {
+		liege = "d_palestine"
+		holder = 146022
+	}
+	735.1.1 = {
+		holder = 188574
+	}
+	749.8.29 = {
+		holder = 188575
+	}
+	754.1.1 = {
+		holder = 188576
+	}
+	815.1.1 = {
+		holder = 146073
+	}
+	822.1.1 = {
+		holder = 159731
+	}
+	847.1.1 = {
+		holder = 159732
+	}
+	866.1.1 = {
+		holder = 146080
+	}
+	877.1.1 = {
+		liege = 0
+	}
+	1066.1.1 = {
+		liege = "d_damascus"
+	}
+	1066.1.1 = {
+		holder = 20780
+	}
+	1089.1.1 = {
+		holder = 3044
+	}
+	1095.1.1 = {
+		holder = 144023
+	}
+	1104.6.1 = {
+		holder = 144024
+	}
+	1105.1.1 = {
+		holder = 93436
+	}
+	
+	1115.1.1 = {
+		liege = "d_palestine"
+		holder = 10073 #Badouin I de Boulogne
+	}
+	1118.4.2 = {
+		liege = "d_oultrejourdain"
+	}
+	1118.4.2 = {
+		holder = 93000
+	}
+	1126.1.1 = {
+		holder = 93003
+	}
+	1147.1.1 = {
+		holder = 93005
+	}
+	1161.1.1 = {
+		holder = 232700
+	}	
+	1168.1.1 = {
+		holder = 223561
+	}
+	1173.1.1 = {
+		holder = 93009
+	}
+	1174.10.1 = {
+		holder = 223592
+	}
+	#1176.1.1 = {
+	#	holder = 223590
+	#}
+	1187.7.4 = {
+		holder = 223560
+	}
+	
+	1187.10.2 = {
+		holder = 226052
+	}
+	1218.8.1 = {
+		holder = 144077
+	}
+	1227.1.1 = {
+		holder = 144078
+	}
+	1248.1.1 = {
+		holder = 93034
+	}
+	1263.1.1 = {
+		holder = 32936
+	}
+	1279.7.1 = {
+		holder = 34984
+	}
+	1292.1.1 = {
+		holder = 34985
+	}
+	1312.1.1 = {
+		holder = 485000
+	}
+	1336.1.1 = {
+		holder = 485002
+	}
+
+}
+
+# c_zaiza FORMERLY IN c_maab (barony b_zaiza became its own county; history copied from c_maab)
+c_zaiza = {
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 18 }
+	
+	690.1.1 = {
+		liege = "d_palestine"
+		holder = 146022
+	}
+	735.1.1 = {
+		holder = 188574
+	}
+	749.8.29 = {
+		holder = 188575
+	}
+	754.1.1 = {
+		holder = 188576
+	}
+	815.1.1 = {
+		holder = 146073
+	}
+	822.1.1 = {
+		holder = 159731
+	}
+	847.1.1 = {
+		holder = 159732
+	}
+	866.1.1 = {
+		holder = 146080
+	}
+	877.1.1 = {
+		liege = 0
+	}
+	1066.1.1 = {
+		liege = "d_damascus"
+	}
+	1066.1.1 = {
+		holder = 20780
+	}
+	1089.1.1 = {
+		holder = 3044
+	}
+	1095.1.1 = {
+		holder = 144023
+	}
+	1104.6.1 = {
+		holder = 144024
+	}
+	1105.1.1 = {
+		holder = 93436
+	}
+	
+	1115.1.1 = {
+		liege = "d_palestine"
+		holder = 10073 #Badouin I de Boulogne
+	}
+	1118.4.2 = {
+		liege = "d_oultrejourdain"
+	}
+	1118.4.2 = {
+		holder = 93000
+	}
+	1126.1.1 = {
+		holder = 93003
+	}
+	1147.1.1 = {
+		holder = 93005
+	}
+	1161.1.1 = {
+		holder = 232700
+	}	
+	1168.1.1 = {
+		holder = 223561
+	}
+	1173.1.1 = {
+		holder = 93009
+	}
+	1174.10.1 = {
+		holder = 223592
+	}
+	#1176.1.1 = {
+	#	holder = 223590
+	#}
+	1187.7.4 = {
+		holder = 223560
+	}
+	
+	1187.10.2 = {
+		holder = 226052
+	}
+	1218.8.1 = {
+		holder = 144077
+	}
+	1227.1.1 = {
+		holder = 144078
+	}
+	1248.1.1 = {
+		holder = 93034
+	}
+	1263.1.1 = {
+		holder = 32936
+	}
+	1279.7.1 = {
+		holder = 34984
+	}
+	1292.1.1 = {
+		holder = 34985
+	}
+	1312.1.1 = {
+		holder = 485000
+	}
+	1336.1.1 = {
+		holder = 485002
+	}
+
+}
+
+# c_mujib FORMERLY IN c_maab (barony b_mujib became its own county; history copied from c_maab)
+c_mujib = {
 	867.1.1 = {	change_prosperity_level = 10 }
 	1066.1.1 = { change_prosperity_level = 16 }
 	1178.1.1 = { change_prosperity_level = 18 }
@@ -593,6 +1053,102 @@ c_tabuk = {
 	}
 }
 
+# c_sarj FORMERLY IN c_tabuk (barony b_sarj became its own county; history copied from c_tabuk)
+c_sarj = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	767.1.1 = {
+		liege = "d_medina"
+		holder = 188619
+	}
+	
+	855.1.1 = {
+		liege = "d_shammar"
+		holder = bedouin00161
+	}
+	869.1.1 = {
+		liege = 0
+	}
+	
+	1066.1.1 = {
+		liege = "d_medina"
+	}
+	1066.1.1 = {
+		holder = 20794
+	}
+	1089.1.1 = {
+		holder = 93359
+	}
+	1120.1.1 = {
+		holder = 93360
+	}
+	1160.1.1 = {
+		holder = 93361
+	}
+	1200.1.1 = {
+		holder = 93362
+	}
+	1240.1.1 = {
+		holder = 93363
+	}
+	1280.1.1 = {
+		holder = 93364
+	}
+	1320.1.1 = {
+		holder = 93365
+	}
+}
+
+# c_fajr FORMERLY IN c_tabuk (barony b_fajr became its own county; history copied from c_tabuk)
+c_fajr = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	767.1.1 = {
+		liege = "d_medina"
+		holder = 188619
+	}
+	
+	855.1.1 = {
+		liege = "d_shammar"
+		holder = bedouin00161
+	}
+	869.1.1 = {
+		liege = 0
+	}
+	
+	1066.1.1 = {
+		liege = "d_medina"
+	}
+	1066.1.1 = {
+		holder = 20794
+	}
+	1089.1.1 = {
+		holder = 93359
+	}
+	1120.1.1 = {
+		holder = 93360
+	}
+	1160.1.1 = {
+		holder = 93361
+	}
+	1200.1.1 = {
+		holder = 93362
+	}
+	1240.1.1 = {
+		holder = 93363
+	}
+	1280.1.1 = {
+		holder = 93364
+	}
+	1320.1.1 = {
+		holder = 93365
+	}
+}
+
 
 c_al_aqabah = {
 	867.1.1 = {	change_prosperity_level = 7 }
@@ -648,7 +1204,296 @@ c_al_aqabah = {
 	}
 }
 
+# c_maqna FORMERLY IN c_al_aqabah (barony b_maqna became its own county; history copied from c_al_aqabah)
+c_maqna = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	755.1.1 = {
+		liege = "d_medina"
+		holder = 188618
+	}
+	855.1.1 = {
+		liege = "d_shammar"
+	}
+	855.1.1 = {
+		holder = bedouin00161
+	}
+	869.1.1 = {
+		liege = 0
+	}
+	
+	1066.1.1 = {
+		liege = "k_egypt"
+	}
+	1066.1.1 = {
+		holder = 20786
+	}
+	1076.1.1 = {
+		liege = "d_damascus"
+	}
+	1089.1.1 = {
+		holder = 93366
+	}
+	1120.1.1 = {
+		holder = 93367
+	}
+	1160.1.1 = {
+		holder = 93368
+	}
+	1187.10.2 = {
+		liege = "d_oultrejourdain"
+	}
+	1200.1.1 = {
+		holder = 93369
+	}
+	1240.1.1 = {
+		holder = 93370
+	}
+	1280.1.1 = {
+		holder = 93371
+	}
+	1320.1.1 = {
+		holder = 93372
+	}
+}
+
+# c_ainun FORMERLY IN c_al_aqabah (barony b_ainun became its own county; history copied from c_al_aqabah)
+c_ainun = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	755.1.1 = {
+		liege = "d_medina"
+		holder = 188618
+	}
+	855.1.1 = {
+		liege = "d_shammar"
+	}
+	855.1.1 = {
+		holder = bedouin00161
+	}
+	869.1.1 = {
+		liege = 0
+	}
+	
+	1066.1.1 = {
+		liege = "k_egypt"
+	}
+	1066.1.1 = {
+		holder = 20786
+	}
+	1076.1.1 = {
+		liege = "d_damascus"
+	}
+	1089.1.1 = {
+		holder = 93366
+	}
+	1120.1.1 = {
+		holder = 93367
+	}
+	1160.1.1 = {
+		holder = 93368
+	}
+	1187.10.2 = {
+		liege = "d_oultrejourdain"
+	}
+	1200.1.1 = {
+		holder = 93369
+	}
+	1240.1.1 = {
+		holder = 93370
+	}
+	1280.1.1 = {
+		holder = 93371
+	}
+	1320.1.1 = {
+		holder = 93372
+	}
+}
+
+# c_madyan FORMERLY IN c_al_aqabah (barony b_madyan became its own county; history copied from c_al_aqabah)
+c_madyan = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	755.1.1 = {
+		liege = "d_medina"
+		holder = 188618
+	}
+	855.1.1 = {
+		liege = "d_shammar"
+	}
+	855.1.1 = {
+		holder = bedouin00161
+	}
+	869.1.1 = {
+		liege = 0
+	}
+	
+	1066.1.1 = {
+		liege = "k_egypt"
+	}
+	1066.1.1 = {
+		holder = 20786
+	}
+	1076.1.1 = {
+		liege = "d_damascus"
+	}
+	1089.1.1 = {
+		holder = 93366
+	}
+	1120.1.1 = {
+		holder = 93367
+	}
+	1160.1.1 = {
+		holder = 93368
+	}
+	1187.10.2 = {
+		liege = "d_oultrejourdain"
+	}
+	1200.1.1 = {
+		holder = 93369
+	}
+	1240.1.1 = {
+		holder = 93370
+	}
+	1280.1.1 = {
+		holder = 93371
+	}
+	1320.1.1 = {
+		holder = 93372
+	}
+}
+
+# c_ziba FORMERLY IN c_al_aqabah (barony b_ziba became its own county; history copied from c_al_aqabah)
+c_ziba = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	755.1.1 = {
+		liege = "d_medina"
+		holder = 188618
+	}
+	855.1.1 = {
+		liege = "d_shammar"
+	}
+	855.1.1 = {
+		holder = bedouin00161
+	}
+	869.1.1 = {
+		liege = 0
+	}
+	
+	1066.1.1 = {
+		liege = "k_egypt"
+	}
+	1066.1.1 = {
+		holder = 20786
+	}
+	1076.1.1 = {
+		liege = "d_damascus"
+	}
+	1089.1.1 = {
+		holder = 93366
+	}
+	1120.1.1 = {
+		holder = 93367
+	}
+	1160.1.1 = {
+		holder = 93368
+	}
+	1187.10.2 = {
+		liege = "d_oultrejourdain"
+	}
+	1200.1.1 = {
+		holder = 93369
+	}
+	1240.1.1 = {
+		holder = 93370
+	}
+	1280.1.1 = {
+		holder = 93371
+	}
+	1320.1.1 = {
+		holder = 93372
+	}
+}
+
 c_maan = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	690.1.1 = {
+		liege = "d_shammar"
+		holder = 146054
+	}
+	710.1.1 = {
+		holder = 146055
+	}
+	726.1.1 = {
+		holder = 146056
+	}
+	744.1.1 = {
+		holder = 146057
+	}
+	750.1.1 = {
+		liege = "d_damascus"
+	}
+	752.1.1 = {
+		holder = 146058
+	}
+	756.1.1 = {
+		holder = 146059
+	}
+	855.1.1 = {
+		liege = "d_shammar"
+	}
+	855.1.1 = {
+		holder = bedouin00161
+	}
+	869.1.1 = {
+		liege = 0
+	}
+	1066.1.1 = {
+		liege = "d_damascus"
+	}
+	1066.1.1 = {
+		holder = 20785
+	}
+	1089.1.1 = {
+		holder = 93352
+	}
+	1120.1.1 = {
+		holder = 93353
+	}
+	1160.1.1 = {
+		holder = 93354
+	}
+	1187.10.2 = {
+		liege = "d_oultrejourdain"
+	}
+	1200.1.1 = {
+		holder = 93355
+	}
+	1240.1.1 = {
+		holder = 93356
+	}
+	1280.1.1 = {
+		holder = 93357
+	}
+	1320.1.1 = {
+		holder = 93358
+	}
+}
+
+# c_adruh FORMERLY IN c_maan (barony b_adruh became its own county; history copied from c_maan)
+c_adruh = {
 	867.1.1 = {	change_prosperity_level = 7 }
 	1066.1.1 = { change_prosperity_level = 10 }
 	1178.1.1 = { change_prosperity_level = 24 }
@@ -1226,6 +2071,73 @@ c_harrat_rahat = {
 	}
 }
 
+# c_sufaina FORMERLY IN c_harrat_rahat (barony b_sufaina became its own county; history copied from c_harrat_rahat)
+c_sufaina = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	767.1.1 = {
+		government = tribal_government
+		liege = d_medina
+		holder = 163125 # Hasan ibn Zayd ibn Hasan
+	}
+	
+	#Banu Sulaym/Suleimids
+	820.1.1 = {
+		liege = 0
+		holder = bedouin0043
+	}
+	843.1.1 = {
+		holder = bedouin0042
+	}
+	864.1.1 = {
+		holder = bedouin0041
+	}
+	889.1.1 = {
+		holder = bedouin0040
+	}
+	915.1.1 = {
+		holder = 155194
+	}
+	947.1.1 = {
+		holder = 155195
+	}
+	972.1.1 = {
+		holder = 155196
+	}
+	
+	#After defeat of Qarmatids Sulam pushed out by the Harb
+	980.1.1 = {
+		holder = bedouin0089
+	}
+	987.1.1 = {
+		holder = bedouin0090
+	}
+	1032.1.1 = {
+		holder = bedouin0091
+	}
+	1059.1.1 = {
+		liege = d_asir
+		holder = bedouin0092
+	}
+	1097.1.1 = {
+		holder = bedouin0093
+	}
+	1131.1.1 = {
+		holder = bedouin0094
+	}
+	1169.1.1 = {
+		holder = bedouin0095
+	}
+	1200.1.1 = {
+		holder = bedouin0096
+	}
+	1234.1.1 = {
+		holder = bedouin0097
+	}
+}
+
 
 d_mecca = {
 	867.1.1 = {	change_prosperity_level = 12 }
@@ -1250,6 +2162,290 @@ d_mecca = {
 }
 
 c_mecca = {
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 34 }
+	
+	767.1.1 = {
+		liege = d_medina
+		holder = 188610 # Muhammad b Ibrahim
+	}
+	
+	830.1.1 = {
+		holder = bedouin00162
+	}
+	
+	1061.1.1 = {
+		holder = 34046 # Hussayn - not actually the Emir of Mecca (it was Abul-Hashim ibn Muhammed )
+	}
+	1094.1.1 = {
+		holder = 34047 # Issa - not actually the Emir of Mecca (it was Ibn Abul-Hashim Al-Thalab )
+	}
+	1101.1.1 = {
+		holder = 34048 # Abd al-Karim - probably not Emir of Mecca
+	}
+	1130.1.1 = {
+		holder = 34049 # Muta'in - probably not Emir of Mecca
+	}
+	1150.1.1 = {
+		holder = 34050 # Idris - probably not Emir of Mecca
+	}
+	1201.1.1 = {
+		holder = 34051 # Qatada - Emir of Mecca
+	}
+	1220.1.1 = {
+		holder = 34052
+	}
+	1232.1.1 = {
+		holder = 34053
+	}
+	1239.1.1 = {
+		holder = 34054
+	}
+	1240.1.1 = {
+		holder = 34053
+	}
+	1241.1.1 = {
+		holder = 34055
+	}
+	1245.1.1 = {
+		holder = 34053
+	}
+	1254.1.1 = {
+		holder = 34057
+	}
+	1255.1.1 = {
+		holder = 34058
+	}
+	1270.1.1 = {
+		holder = 34056
+	}
+	1301.1.1 = {
+		holder = 34060
+	}
+	1302.1.1 = {
+		holder = 34062
+	}
+	1314.1.1 = {
+		holder = 34060
+	}
+}
+
+# c_rabigh FORMERLY IN c_mecca (barony b_rabigh became its own county; history copied from c_mecca)
+c_rabigh = {
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 34 }
+	
+	767.1.1 = {
+		liege = d_medina
+		holder = 188610 # Muhammad b Ibrahim
+	}
+	
+	830.1.1 = {
+		holder = bedouin00162
+	}
+	
+	1061.1.1 = {
+		holder = 34046 # Hussayn - not actually the Emir of Mecca (it was Abul-Hashim ibn Muhammed )
+	}
+	1094.1.1 = {
+		holder = 34047 # Issa - not actually the Emir of Mecca (it was Ibn Abul-Hashim Al-Thalab )
+	}
+	1101.1.1 = {
+		holder = 34048 # Abd al-Karim - probably not Emir of Mecca
+	}
+	1130.1.1 = {
+		holder = 34049 # Muta'in - probably not Emir of Mecca
+	}
+	1150.1.1 = {
+		holder = 34050 # Idris - probably not Emir of Mecca
+	}
+	1201.1.1 = {
+		holder = 34051 # Qatada - Emir of Mecca
+	}
+	1220.1.1 = {
+		holder = 34052
+	}
+	1232.1.1 = {
+		holder = 34053
+	}
+	1239.1.1 = {
+		holder = 34054
+	}
+	1240.1.1 = {
+		holder = 34053
+	}
+	1241.1.1 = {
+		holder = 34055
+	}
+	1245.1.1 = {
+		holder = 34053
+	}
+	1254.1.1 = {
+		holder = 34057
+	}
+	1255.1.1 = {
+		holder = 34058
+	}
+	1270.1.1 = {
+		holder = 34056
+	}
+	1301.1.1 = {
+		holder = 34060
+	}
+	1302.1.1 = {
+		holder = 34062
+	}
+	1314.1.1 = {
+		holder = 34060
+	}
+}
+
+# c_khulays FORMERLY IN c_mecca (barony b_khulays became its own county; history copied from c_mecca)
+c_khulays = {
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 34 }
+	
+	767.1.1 = {
+		liege = d_medina
+		holder = 188610 # Muhammad b Ibrahim
+	}
+	
+	830.1.1 = {
+		holder = bedouin00162
+	}
+	
+	1061.1.1 = {
+		holder = 34046 # Hussayn - not actually the Emir of Mecca (it was Abul-Hashim ibn Muhammed )
+	}
+	1094.1.1 = {
+		holder = 34047 # Issa - not actually the Emir of Mecca (it was Ibn Abul-Hashim Al-Thalab )
+	}
+	1101.1.1 = {
+		holder = 34048 # Abd al-Karim - probably not Emir of Mecca
+	}
+	1130.1.1 = {
+		holder = 34049 # Muta'in - probably not Emir of Mecca
+	}
+	1150.1.1 = {
+		holder = 34050 # Idris - probably not Emir of Mecca
+	}
+	1201.1.1 = {
+		holder = 34051 # Qatada - Emir of Mecca
+	}
+	1220.1.1 = {
+		holder = 34052
+	}
+	1232.1.1 = {
+		holder = 34053
+	}
+	1239.1.1 = {
+		holder = 34054
+	}
+	1240.1.1 = {
+		holder = 34053
+	}
+	1241.1.1 = {
+		holder = 34055
+	}
+	1245.1.1 = {
+		holder = 34053
+	}
+	1254.1.1 = {
+		holder = 34057
+	}
+	1255.1.1 = {
+		holder = 34058
+	}
+	1270.1.1 = {
+		holder = 34056
+	}
+	1301.1.1 = {
+		holder = 34060
+	}
+	1302.1.1 = {
+		holder = 34062
+	}
+	1314.1.1 = {
+		holder = 34060
+	}
+}
+
+# c_jidda FORMERLY IN c_mecca (barony b_jidda became its own county; history copied from c_mecca)
+c_jidda = {
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 34 }
+	
+	767.1.1 = {
+		liege = d_medina
+		holder = 188610 # Muhammad b Ibrahim
+	}
+	
+	830.1.1 = {
+		holder = bedouin00162
+	}
+	
+	1061.1.1 = {
+		holder = 34046 # Hussayn - not actually the Emir of Mecca (it was Abul-Hashim ibn Muhammed )
+	}
+	1094.1.1 = {
+		holder = 34047 # Issa - not actually the Emir of Mecca (it was Ibn Abul-Hashim Al-Thalab )
+	}
+	1101.1.1 = {
+		holder = 34048 # Abd al-Karim - probably not Emir of Mecca
+	}
+	1130.1.1 = {
+		holder = 34049 # Muta'in - probably not Emir of Mecca
+	}
+	1150.1.1 = {
+		holder = 34050 # Idris - probably not Emir of Mecca
+	}
+	1201.1.1 = {
+		holder = 34051 # Qatada - Emir of Mecca
+	}
+	1220.1.1 = {
+		holder = 34052
+	}
+	1232.1.1 = {
+		holder = 34053
+	}
+	1239.1.1 = {
+		holder = 34054
+	}
+	1240.1.1 = {
+		holder = 34053
+	}
+	1241.1.1 = {
+		holder = 34055
+	}
+	1245.1.1 = {
+		holder = 34053
+	}
+	1254.1.1 = {
+		holder = 34057
+	}
+	1255.1.1 = {
+		holder = 34058
+	}
+	1270.1.1 = {
+		holder = 34056
+	}
+	1301.1.1 = {
+		holder = 34060
+	}
+	1302.1.1 = {
+		holder = 34062
+	}
+	1314.1.1 = {
+		holder = 34060
+	}
+}
+
+# c_usfain FORMERLY IN c_mecca (barony b_usfain became its own county; history copied from c_mecca)
+c_usfain = {
 	867.1.1 = {	change_prosperity_level = 12 }
 	1066.1.1 = { change_prosperity_level = 18 }
 	1178.1.1 = { change_prosperity_level = 34 }
@@ -1509,8 +2705,222 @@ c_bisha = {
 	}
 }
 
+# c_jurash FORMERLY IN c_bisha (barony b_jurash became its own county; history copied from c_bisha)
+c_jurash = {
+	767.1.1 = {
+		government = tribal_government
+		liege = "d_medina"
+		holder = 188621
+	}
+	
+	#Banu Hilal/Hilalid
+	800.1.1 = {
+		liege = 0
+		holder = 155148
+	}
+	860.1.1 = {
+		holder = 155149
+	}
+	885.1.1 = {
+		holder = 155150
+	}
+	910.1.1 = {
+		holder = 155151
+	}
+	960.1.1 = {
+		holder = 155152
+	}
+	
+	#After defeat of Qarmatids Hilal pushed out by the Harb
+	980.1.1 = {
+		holder = bedouin0100
+	}
+	985.1.1 = {
+		holder = bedouin0101
+	}
+	1043.1.1 = {
+		holder = bedouin0102
+	}
+	1059.1.1 = {
+		liege = d_asir
+	}
+	1068.1.1 = {
+		holder = bedouin0103
+	}
+	1099.1.1 = {
+		holder = bedouin0104
+	}
+	1135.1.1 = {
+		holder = bedouin0105
+	}
+	1171.1.1 = {
+		holder = bedouin0106
+	}
+	1197.1.1 = {
+		holder = bedouin0107
+	}
+	1222.1.1 = {
+		holder = bedouin0108
+	}
+}
+
+# c_kuthba FORMERLY IN c_bisha (barony b_kuthba became its own county; history copied from c_bisha)
+c_kuthba = {
+	767.1.1 = {
+		government = tribal_government
+		liege = "d_medina"
+		holder = 188621
+	}
+	
+	#Banu Hilal/Hilalid
+	800.1.1 = {
+		liege = 0
+		holder = 155148
+	}
+	860.1.1 = {
+		holder = 155149
+	}
+	885.1.1 = {
+		holder = 155150
+	}
+	910.1.1 = {
+		holder = 155151
+	}
+	960.1.1 = {
+		holder = 155152
+	}
+	
+	#After defeat of Qarmatids Hilal pushed out by the Harb
+	980.1.1 = {
+		holder = bedouin0100
+	}
+	985.1.1 = {
+		holder = bedouin0101
+	}
+	1043.1.1 = {
+		holder = bedouin0102
+	}
+	1059.1.1 = {
+		liege = d_asir
+	}
+	1068.1.1 = {
+		holder = bedouin0103
+	}
+	1099.1.1 = {
+		holder = bedouin0104
+	}
+	1135.1.1 = {
+		holder = bedouin0105
+	}
+	1171.1.1 = {
+		holder = bedouin0106
+	}
+	1197.1.1 = {
+		holder = bedouin0107
+	}
+	1222.1.1 = {
+		holder = bedouin0108
+	}
+}
+
 
 c_aqiq = {
+	760.1.1 = {
+		liege = d_najd
+		holder = 188612 # Qutham Abbasid
+		government = tribal_government
+	}
+	
+	864.1.1 = {
+		holder = 74041
+	}
+	
+	#After defeat of Qarmatids Hilal pushed out by the Harb
+	980.1.1 = {
+		holder = bedouin0100
+	}
+	985.1.1 = {
+		holder = bedouin0101
+	}
+	1043.1.1 = {
+		holder = bedouin0102
+	}
+	1059.1.1 = {
+		liege = d_asir
+	}
+	1066.1.1 = {
+		holder = bedouin0110
+	}
+	1089.1.1 = {
+		holder = bedouin0103
+	}
+	1099.1.1 = {
+		holder = bedouin0104
+	}
+	1135.1.1 = {
+		holder = bedouin0105
+	}
+	1171.1.1 = {
+		holder = bedouin0106
+	}
+	1197.1.1 = {
+		holder = bedouin0107
+	}
+	1222.1.1 = {
+		holder = bedouin0108
+	}
+}
+
+# c_dam FORMERLY IN c_aqiq (barony b_dam became its own county; history copied from c_aqiq)
+c_dam = {
+	760.1.1 = {
+		liege = d_najd
+		holder = 188612 # Qutham Abbasid
+		government = tribal_government
+	}
+	
+	864.1.1 = {
+		holder = 74041
+	}
+	
+	#After defeat of Qarmatids Hilal pushed out by the Harb
+	980.1.1 = {
+		holder = bedouin0100
+	}
+	985.1.1 = {
+		holder = bedouin0101
+	}
+	1043.1.1 = {
+		holder = bedouin0102
+	}
+	1059.1.1 = {
+		liege = d_asir
+	}
+	1066.1.1 = {
+		holder = bedouin0110
+	}
+	1089.1.1 = {
+		holder = bedouin0103
+	}
+	1099.1.1 = {
+		holder = bedouin0104
+	}
+	1135.1.1 = {
+		holder = bedouin0105
+	}
+	1171.1.1 = {
+		holder = bedouin0106
+	}
+	1197.1.1 = {
+		holder = bedouin0107
+	}
+	1222.1.1 = {
+		holder = bedouin0108
+	}
+}
+
+# c_sarba FORMERLY IN c_aqiq (barony b_sarba became its own county; history copied from c_aqiq)
+c_sarba = {
 	760.1.1 = {
 		liege = d_najd
 		holder = 188612 # Qutham Abbasid
@@ -1583,6 +2993,68 @@ d_asir = {
 
 
 c_asir = {
+	767.1.1 = {
+		government = tribal_government
+		liege = "d_medina"
+		holder = 188621
+	}
+	
+	#Banu Hilal/Hilalid
+	800.1.1 = {
+		liege = 0
+		holder = 155148
+	}
+	860.1.1 = {
+		holder = 155149
+	}
+	885.1.1 = {
+		holder = 155150
+	}
+	910.1.1 = {
+		holder = 155151
+	}
+	935.1.1 = {
+		holder = 159380
+	}
+	950.1.1 = {
+		holder = 159381
+	}
+	
+	#After defeat of Qarmatids Hilal pushed out by the Harb
+	980.1.1 = {
+		holder = bedouin0100
+	}
+	985.1.1 = {
+		holder = bedouin0101
+	}
+	1043.1.1 = {
+		holder = bedouin0102
+	}
+	1059.1.1 = {
+		liege = d_asir
+	}
+	1068.1.1 = {
+		holder = bedouin0103
+	}
+	1099.1.1 = {
+		holder = bedouin0104
+	}
+	1135.1.1 = {
+		holder = bedouin0105
+	}
+	1171.1.1 = {
+		holder = bedouin0106
+	}
+	1197.1.1 = {
+		holder = bedouin0107
+	}
+	1222.1.1 = {
+		holder = bedouin0108
+	}
+}
+
+# c_wadi_ghamid FORMERLY IN c_asir (barony b_wadi_ghamid became its own county; history copied from c_asir)
+c_wadi_ghamid = {
 	767.1.1 = {
 		government = tribal_government
 		liege = "d_medina"
@@ -1751,6 +3223,290 @@ c_sharaf = {
 	}
 }
 
+# c_hajir FORMERLY IN c_sharaf (barony b_hajir became its own county; history copied from c_sharaf)
+c_hajir = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	627.1.1 = {
+		liege = e_arabia
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188613
+	}
+	
+	810.1.1 = {
+		liege = 0
+		holder = bedouin0053
+	}
+	848.1.1 = {
+		holder = bedouin0054
+	}
+	863.1.1 = {
+		liege = "d_najd"
+		holder = bedouin0055
+	}
+	900.1.1 = {
+		holder = bedouin0056
+	}
+	869.1.1 = {
+		liege = 0
+	}
+	
+	1066.1.1 = {
+		liege = "d_najd"
+	}
+	1066.1.1 = {
+		holder = 34507
+	}
+	1084.1.1 = {
+		holder = 34508
+	}
+	1110.1.1 = {
+		holder = 34509
+	}
+	1150.1.1 = {
+		holder = 34510
+	}
+	1175.1.1 = {
+		holder = 34511
+	}
+	1195.1.1 = {
+		holder = 34512
+	}
+	1230.1.1 = {
+		holder = 34513
+	}
+	1250.1.1 = {
+		holder = 34514
+	}
+	1285.1.1 = {
+		holder = 34515
+	}
+	1310.1.1 = {
+		holder = 34516
+	}
+	1325.1.1 = {
+		holder = 34517
+	}
+}
+
+# c_rabadha FORMERLY IN c_sharaf (barony b_rabadha became its own county; history copied from c_sharaf)
+c_rabadha = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	627.1.1 = {
+		liege = e_arabia
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188613
+	}
+	
+	810.1.1 = {
+		liege = 0
+		holder = bedouin0053
+	}
+	848.1.1 = {
+		holder = bedouin0054
+	}
+	863.1.1 = {
+		liege = "d_najd"
+		holder = bedouin0055
+	}
+	900.1.1 = {
+		holder = bedouin0056
+	}
+	869.1.1 = {
+		liege = 0
+	}
+	
+	1066.1.1 = {
+		liege = "d_najd"
+	}
+	1066.1.1 = {
+		holder = 34507
+	}
+	1084.1.1 = {
+		holder = 34508
+	}
+	1110.1.1 = {
+		holder = 34509
+	}
+	1150.1.1 = {
+		holder = 34510
+	}
+	1175.1.1 = {
+		holder = 34511
+	}
+	1195.1.1 = {
+		holder = 34512
+	}
+	1230.1.1 = {
+		holder = 34513
+	}
+	1250.1.1 = {
+		holder = 34514
+	}
+	1285.1.1 = {
+		holder = 34515
+	}
+	1310.1.1 = {
+		holder = 34516
+	}
+	1325.1.1 = {
+		holder = 34517
+	}
+}
+
+# c_jadila FORMERLY IN c_sharaf (barony b_jadila became its own county; history copied from c_sharaf)
+c_jadila = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	627.1.1 = {
+		liege = e_arabia
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188613
+	}
+	
+	810.1.1 = {
+		liege = 0
+		holder = bedouin0053
+	}
+	848.1.1 = {
+		holder = bedouin0054
+	}
+	863.1.1 = {
+		liege = "d_najd"
+		holder = bedouin0055
+	}
+	900.1.1 = {
+		holder = bedouin0056
+	}
+	869.1.1 = {
+		liege = 0
+	}
+	
+	1066.1.1 = {
+		liege = "d_najd"
+	}
+	1066.1.1 = {
+		holder = 34507
+	}
+	1084.1.1 = {
+		holder = 34508
+	}
+	1110.1.1 = {
+		holder = 34509
+	}
+	1150.1.1 = {
+		holder = 34510
+	}
+	1175.1.1 = {
+		holder = 34511
+	}
+	1195.1.1 = {
+		holder = 34512
+	}
+	1230.1.1 = {
+		holder = 34513
+	}
+	1250.1.1 = {
+		holder = 34514
+	}
+	1285.1.1 = {
+		holder = 34515
+	}
+	1310.1.1 = {
+		holder = 34516
+	}
+	1325.1.1 = {
+		holder = 34517
+	}
+}
+
+# c_fajla FORMERLY IN c_sharaf (barony b_fajla became its own county; history copied from c_sharaf)
+c_fajla = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	627.1.1 = {
+		liege = e_arabia
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188613
+	}
+	
+	810.1.1 = {
+		liege = 0
+		holder = bedouin0053
+	}
+	848.1.1 = {
+		holder = bedouin0054
+	}
+	863.1.1 = {
+		liege = "d_najd"
+		holder = bedouin0055
+	}
+	900.1.1 = {
+		holder = bedouin0056
+	}
+	869.1.1 = {
+		liege = 0
+	}
+	
+	1066.1.1 = {
+		liege = "d_najd"
+	}
+	1066.1.1 = {
+		holder = 34507
+	}
+	1084.1.1 = {
+		holder = 34508
+	}
+	1110.1.1 = {
+		holder = 34509
+	}
+	1150.1.1 = {
+		holder = 34510
+	}
+	1175.1.1 = {
+		holder = 34511
+	}
+	1195.1.1 = {
+		holder = 34512
+	}
+	1230.1.1 = {
+		holder = 34513
+	}
+	1250.1.1 = {
+		holder = 34514
+	}
+	1285.1.1 = {
+		holder = 34515
+	}
+	1310.1.1 = {
+		holder = 34516
+	}
+	1325.1.1 = {
+		holder = 34517
+	}
+}
+
 
 c_subay = {
 	767.1.1 = {
@@ -1814,8 +3570,338 @@ c_subay = {
 	
 }
 
+# c_subay_barony FORMERLY IN c_subay (barony b_subay became its own county; history copied from c_subay)
+c_subay_barony = {
+	767.1.1 = {
+		government = tribal_government
+		liege = d_medina
+		holder = 188610 # Muhammad b Ibrahim
+	}
+	
+	#Banu Sulaym/Suleimids
+	820.1.1 = {
+		liege = 0
+		holder = bedouin0043
+	}
+	843.1.1 = {
+		holder = bedouin0042
+	}
+	864.1.1 = {
+		holder = bedouin0041
+	}
+	889.1.1 = {
+		holder = bedouin0040
+	}
+	915.1.1 = {
+		holder = 155194
+	}
+	947.1.1 = {
+		holder = 155195
+	}
+	972.1.1 = {
+		holder = 155196
+	}
+
+	#After defeat of Qarmatids Sulam pushed out by the Harb
+	980.1.1 = {
+		holder = bedouin0089
+	}
+	987.1.1 = {
+		holder = bedouin0090
+	}
+	1032.1.1 = {
+		holder = bedouin0091
+	}
+	1059.1.1 = {
+		holder = bedouin0092
+	}
+	1097.1.1 = {
+		holder = bedouin0093
+	}
+	1131.1.1 = {
+		holder = bedouin0094
+	}
+	1169.1.1 = {
+		holder = bedouin0095
+	}
+	1200.1.1 = {
+		holder = bedouin0096
+	}
+	1234.1.1 = {
+		holder = bedouin0097
+	}
+	
+}
+
+# c_ranya FORMERLY IN c_subay (barony b_ranya became its own county; history copied from c_subay)
+c_ranya = {
+	767.1.1 = {
+		government = tribal_government
+		liege = d_medina
+		holder = 188610 # Muhammad b Ibrahim
+	}
+	
+	#Banu Sulaym/Suleimids
+	820.1.1 = {
+		liege = 0
+		holder = bedouin0043
+	}
+	843.1.1 = {
+		holder = bedouin0042
+	}
+	864.1.1 = {
+		holder = bedouin0041
+	}
+	889.1.1 = {
+		holder = bedouin0040
+	}
+	915.1.1 = {
+		holder = 155194
+	}
+	947.1.1 = {
+		holder = 155195
+	}
+	972.1.1 = {
+		holder = 155196
+	}
+
+	#After defeat of Qarmatids Sulam pushed out by the Harb
+	980.1.1 = {
+		holder = bedouin0089
+	}
+	987.1.1 = {
+		holder = bedouin0090
+	}
+	1032.1.1 = {
+		holder = bedouin0091
+	}
+	1059.1.1 = {
+		holder = bedouin0092
+	}
+	1097.1.1 = {
+		holder = bedouin0093
+	}
+	1131.1.1 = {
+		holder = bedouin0094
+	}
+	1169.1.1 = {
+		holder = bedouin0095
+	}
+	1200.1.1 = {
+		holder = bedouin0096
+	}
+	1234.1.1 = {
+		holder = bedouin0097
+	}
+	
+}
+
 
 c_hail = {
+	627.1.1 = {
+		liege = e_arabia
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188616
+	}
+	
+	863.1.1 = {
+		liege = 0
+		holder = bedouin0057
+	}
+	866.10.1 = {
+		liege = d_najd
+	}
+	896.1.1 = {
+		holder = bedouin0063
+	}
+	918.1.1 = {
+		holder = bedouin0064
+	}
+	947.1.1 = {
+		holder = bedouin0065
+	}
+	994.1.1 = {
+		holder = bedouin0066
+	}
+	1042.1.1 = {
+		holder = bedouin0067
+	}
+	1065.1.1 = {
+		holder = bedouin0068
+	}
+	1096.1.1 = {
+		holder = bedouin0069
+	}
+	1132.1.1 = {
+		holder = bedouin0070
+	}
+	1166.1.1 = {
+		holder = bedouin0071
+	}
+	1201.1.1 = {
+		holder = bedouin0072
+	}
+
+}
+
+# c_mawqaq FORMERLY IN c_hail (barony b_mawqaq became its own county; history copied from c_hail)
+c_mawqaq = {
+	627.1.1 = {
+		liege = e_arabia
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188616
+	}
+	
+	863.1.1 = {
+		liege = 0
+		holder = bedouin0057
+	}
+	866.10.1 = {
+		liege = d_najd
+	}
+	896.1.1 = {
+		holder = bedouin0063
+	}
+	918.1.1 = {
+		holder = bedouin0064
+	}
+	947.1.1 = {
+		holder = bedouin0065
+	}
+	994.1.1 = {
+		holder = bedouin0066
+	}
+	1042.1.1 = {
+		holder = bedouin0067
+	}
+	1065.1.1 = {
+		holder = bedouin0068
+	}
+	1096.1.1 = {
+		holder = bedouin0069
+	}
+	1132.1.1 = {
+		holder = bedouin0070
+	}
+	1166.1.1 = {
+		holder = bedouin0071
+	}
+	1201.1.1 = {
+		holder = bedouin0072
+	}
+
+}
+
+# c_fadak FORMERLY IN c_hail (barony b_fadak became its own county; history copied from c_hail)
+c_fadak = {
+	627.1.1 = {
+		liege = e_arabia
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188616
+	}
+	
+	863.1.1 = {
+		liege = 0
+		holder = bedouin0057
+	}
+	866.10.1 = {
+		liege = d_najd
+	}
+	896.1.1 = {
+		holder = bedouin0063
+	}
+	918.1.1 = {
+		holder = bedouin0064
+	}
+	947.1.1 = {
+		holder = bedouin0065
+	}
+	994.1.1 = {
+		holder = bedouin0066
+	}
+	1042.1.1 = {
+		holder = bedouin0067
+	}
+	1065.1.1 = {
+		holder = bedouin0068
+	}
+	1096.1.1 = {
+		holder = bedouin0069
+	}
+	1132.1.1 = {
+		holder = bedouin0070
+	}
+	1166.1.1 = {
+		holder = bedouin0071
+	}
+	1201.1.1 = {
+		holder = bedouin0072
+	}
+
+}
+
+# c_fayd FORMERLY IN c_hail (barony b_fayd became its own county; history copied from c_hail)
+c_fayd = {
+	627.1.1 = {
+		liege = e_arabia
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188616
+	}
+	
+	863.1.1 = {
+		liege = 0
+		holder = bedouin0057
+	}
+	866.10.1 = {
+		liege = d_najd
+	}
+	896.1.1 = {
+		holder = bedouin0063
+	}
+	918.1.1 = {
+		holder = bedouin0064
+	}
+	947.1.1 = {
+		holder = bedouin0065
+	}
+	994.1.1 = {
+		holder = bedouin0066
+	}
+	1042.1.1 = {
+		holder = bedouin0067
+	}
+	1065.1.1 = {
+		holder = bedouin0068
+	}
+	1096.1.1 = {
+		holder = bedouin0069
+	}
+	1132.1.1 = {
+		holder = bedouin0070
+	}
+	1166.1.1 = {
+		holder = bedouin0071
+	}
+	1201.1.1 = {
+		holder = bedouin0072
+	}
+
+}
+
+# c_tuz FORMERLY IN c_hail (barony b_tuz became its own county; history copied from c_hail)
+c_tuz = {
 	627.1.1 = {
 		liege = e_arabia
 		government = tribal_government
@@ -1937,6 +4023,114 @@ c_shaqiq = {
 
 
 c_qasim = {
+	627.1.1 = {
+		liege = e_arabia
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188616
+	}
+	
+	830.1.1 = {
+		liege = e_arabia
+		holder = bedouin0073
+	}
+	858.1.1 = {
+		holder = bedouin0062
+	}
+	866.1.1 = {
+		liege = d_najd
+	}
+	896.1.1 = {
+		holder = bedouin0063
+	}
+	918.1.1 = {
+		holder = bedouin0064
+	}
+	947.1.1 = {
+		holder = bedouin0065
+	}
+	994.1.1 = {
+		holder = bedouin0066
+	}
+	1042.1.1 = {
+		holder = bedouin0067
+	}
+	1065.1.1 = {
+		holder = bedouin0068
+	}
+	1096.1.1 = {
+		holder = bedouin0069
+	}
+	1132.1.1 = {
+		holder = bedouin0070
+	}
+	1166.1.1 = {
+		holder = bedouin0071
+	}
+	1201.1.1 = {
+		holder = bedouin0072
+	}
+
+}
+
+# c_rama_barony FORMERLY IN c_qasim (barony b_rama became its own county; history copied from c_qasim)
+c_rama_barony = {
+	627.1.1 = {
+		liege = e_arabia
+		government = tribal_government
+	}
+	
+	765.1.1 = {
+		holder = 188616
+	}
+	
+	830.1.1 = {
+		liege = e_arabia
+		holder = bedouin0073
+	}
+	858.1.1 = {
+		holder = bedouin0062
+	}
+	866.1.1 = {
+		liege = d_najd
+	}
+	896.1.1 = {
+		holder = bedouin0063
+	}
+	918.1.1 = {
+		holder = bedouin0064
+	}
+	947.1.1 = {
+		holder = bedouin0065
+	}
+	994.1.1 = {
+		holder = bedouin0066
+	}
+	1042.1.1 = {
+		holder = bedouin0067
+	}
+	1065.1.1 = {
+		holder = bedouin0068
+	}
+	1096.1.1 = {
+		holder = bedouin0069
+	}
+	1132.1.1 = {
+		holder = bedouin0070
+	}
+	1166.1.1 = {
+		holder = bedouin0071
+	}
+	1201.1.1 = {
+		holder = bedouin0072
+	}
+
+}
+
+# c_tikhfa FORMERLY IN c_qasim (barony b_tikhfa became its own county; history copied from c_qasim)
+c_tikhfa = {
 	627.1.1 = {
 		liege = e_arabia
 		government = tribal_government
@@ -2514,6 +4708,82 @@ c_uqayr = {
 
 }
 
+# c_mashqar FORMERLY IN c_uqayr (barony b_mashqar became its own county; history copied from c_uqayr)
+c_mashqar = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	661.2.28 = {
+		liege = d_bahrain
+	}
+	
+	764.1.1 = {
+		holder = 188626 # Sulayman b Hakim
+	}
+	768.1.1 = {
+		government = tribal_government
+	}
+	
+	860.1.1 = {
+		liege = e_arabia
+		holder = 74038
+	}
+	
+	1066.1.1 = {
+		holder = 20900
+	}
+	1126.1.1 = {
+		holder = 144146
+	}
+	1139.1.1 = {
+		holder = 144147
+	}
+	1149.1.1 = {
+		holder = 144148
+	}
+	1151.1.1 = {
+		holder = 144149
+	}
+	1152.1.1 = {
+		holder = 144150
+	}
+	1161.1.1 = {
+		holder = 144152
+	}
+	1180.1.1 = {
+		holder = 144154
+	}
+	1209.1.1 = {
+		holder = 34471
+	}
+	1219.1.1 = {
+		holder = 34473
+	}
+	1220.1.1 = {
+		holder = 34474
+	}
+	1229.1.1 = {
+		holder = 34476
+	}
+	1236.1.1 = {
+		holder = 34477
+	}
+	1253.1.1 = {
+		holder = 34479
+	}
+	1270.1.1 = {
+		holder = 34481
+	}
+	1292.1.1 = {
+		holder = 34482
+	}
+	1310.1.1 = {
+		holder = 34483
+	}
+
+}
+
 
 c_yabrin = {
 	661.2.28 = {
@@ -2870,6 +5140,79 @@ c_samman = {
 
 }
 
+# c_hafar FORMERLY IN c_samman (barony b_hafar became its own county; history copied from c_samman)
+c_hafar = {
+	764.1.1 = {
+		liege = e_arabia
+		holder = 188608 # Jabir b Tubah al-Kibani
+	}
+	
+	836.1.1 = {
+		holder = bedouin0059
+	}
+	863.1.1 = {
+		holder = bedouin0060
+	}
+	902.1.1 = {
+		holder = bedouin0061
+	}
+	1066.1.1 = {
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = 20900
+	}
+	1126.1.1 = {
+		holder = 144146
+	}
+	1139.1.1 = {
+		holder = 144147
+	}
+	1149.1.1 = {
+		holder = 144148
+	}
+	1151.1.1 = {
+		holder = 144149
+	}
+	1152.1.1 = {
+		holder = 144150
+	}
+	1161.1.1 = {
+		holder = 144152
+	}
+	1180.1.1 = {
+		holder = 144154
+	}
+	1209.1.1 = {
+		holder = 34471
+	}
+	1219.1.1 = {
+		holder = 34473
+	}
+	1220.1.1 = {
+		holder = 34474
+	}
+	1229.1.1 = {
+		holder = 34476
+	}
+	1236.1.1 = {
+		holder = 34477
+	}
+	1253.1.1 = {
+		holder = 34479
+	}
+	1270.1.1 = {
+		holder = 34481
+	}
+	1292.1.1 = {
+		holder = 34482
+	}
+	1310.1.1 = {
+		holder = 34483
+	}
+
+}
+
 
 d_oman = {
 	665.1.1 = {
@@ -3062,8 +5405,446 @@ c_nizwa = {
 	}
 }
 
+# c_bahla FORMERLY IN c_nizwa (barony b_bahla became its own county; history copied from c_nizwa)
+c_bahla = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	
+	665.1.1 = {
+		liege = d_oman
+	}
+	
+	751.1.1 = {
+		holder = bedouin0144 # Abi Affan
+	}
+	792.1.1 = {
+		holder = bedouin0145 # Muhammad b. Abi Affan
+	}
+	805.1.1 = {
+		holder = bedouin0146 # Malik
+	}
+	866.1.1 = {
+		holder = bedouin0147 # as-Salt b. Malik
+	}
+	890.1.1 = {
+		holder = bedouin0148 # Azzan b.Tamim
+	}
+	903.1.1 = {
+		holder = bedouin0157 # Affan (fictional)
+	}
+	931.1.1 = {
+		holder = bedouin0149 # Rashid (fictional)
+	}
+	970.1.1 = {
+		holder = bedouin0150 # Hafs (fictional)
+	}
+	994.1.1 = {
+		holder = bedouin0151 # Said
+	}
+	994.1.1 = {
+		holder = bedouin0152 # Rashid b. Said
+	}
+	1053.1.1 = {
+		holder = bedouin0153 # Hafs b. Rashid
+	}
+	1054.1.1 = {
+		liege = "d_kirman"
+	}
+	1086.1.1 = {
+		holder = bedouin0155 # Rashid b. Ali
+	}
+
+	#Old history
+	1101.1.1 = {
+		holder = 144034
+	}
+	1142.1.1 = {
+		holder = 144035
+	}
+
+	#Nabhanids
+	1154.1.1 = {
+		liege = "d_oman"
+		holder = bedouin0134
+	}
+	1176.1.1 = {
+		holder = bedouin0138
+	}
+	1202.1.1 = {
+		holder = bedouin0139
+	}
+	1247.1.1 = {
+		holder = bedouin0140
+	}
+	1275.1.1 = {
+		holder = bedouin0141
+	}
+	1299.1.1 = {
+		holder = bedouin0142
+	}
+	1322.1.1 = {
+		holder = bedouin0143
+	}
+}
+
+# c_samad FORMERLY IN c_nizwa (barony b_samad became its own county; history copied from c_nizwa)
+c_samad = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	
+	665.1.1 = {
+		liege = d_oman
+	}
+	
+	751.1.1 = {
+		holder = bedouin0144 # Abi Affan
+	}
+	792.1.1 = {
+		holder = bedouin0145 # Muhammad b. Abi Affan
+	}
+	805.1.1 = {
+		holder = bedouin0146 # Malik
+	}
+	866.1.1 = {
+		holder = bedouin0147 # as-Salt b. Malik
+	}
+	890.1.1 = {
+		holder = bedouin0148 # Azzan b.Tamim
+	}
+	903.1.1 = {
+		holder = bedouin0157 # Affan (fictional)
+	}
+	931.1.1 = {
+		holder = bedouin0149 # Rashid (fictional)
+	}
+	970.1.1 = {
+		holder = bedouin0150 # Hafs (fictional)
+	}
+	994.1.1 = {
+		holder = bedouin0151 # Said
+	}
+	994.1.1 = {
+		holder = bedouin0152 # Rashid b. Said
+	}
+	1053.1.1 = {
+		holder = bedouin0153 # Hafs b. Rashid
+	}
+	1054.1.1 = {
+		liege = "d_kirman"
+	}
+	1086.1.1 = {
+		holder = bedouin0155 # Rashid b. Ali
+	}
+
+	#Old history
+	1101.1.1 = {
+		holder = 144034
+	}
+	1142.1.1 = {
+		holder = 144035
+	}
+
+	#Nabhanids
+	1154.1.1 = {
+		liege = "d_oman"
+		holder = bedouin0134
+	}
+	1176.1.1 = {
+		holder = bedouin0138
+	}
+	1202.1.1 = {
+		holder = bedouin0139
+	}
+	1247.1.1 = {
+		holder = bedouin0140
+	}
+	1275.1.1 = {
+		holder = bedouin0141
+	}
+	1299.1.1 = {
+		holder = bedouin0142
+	}
+	1322.1.1 = {
+		holder = bedouin0143
+	}
+}
+
 
 c_julfar = {
+	665.1.1 = {
+		government = tribal_government
+		liege = d_oman
+	}
+	
+	768.1.1 = {
+		holder = 188766
+	}
+	
+	830.1.1 = {
+		holder = bedouin0158
+	}
+	854.1.1 = {
+		holder = bedouin0159
+	}
+	882.1.1 = {
+		holder = bedouin0160
+	}
+
+	1066.1.1 = {
+		liege = "d_kirman"
+	}
+	1066.1.1 = {
+		holder = 3041
+	}
+	1073.1.1 = {
+		holder = 144025
+	}
+	1074.1.1 = {
+		holder = 144026
+	}
+	1075.1.1 = {
+		holder = 144027
+	}
+	1097.1.1 = {
+		holder = 144028
+	}
+	1101.1.1 = {
+		holder = 144034
+	}
+	1142.1.1 = {
+		holder = 144035
+	}
+	1154.1.1 = {
+		liege = "d_oman"
+	}
+	1154.1.1 = {
+		holder = 144145
+	}
+	1161.1.1 = {
+		holder = 144560
+	}
+	1210.1.1 = {
+		holder = 144561
+	}
+	1250.1.1 = {
+		holder = 144562
+	}
+	1278.1.1 = {
+		holder = 144563
+	}
+	1285.1.1 = {
+		holder = 144564
+	}
+}
+
+# c_tawwam FORMERLY IN c_julfar (barony b_tawwam became its own county; history copied from c_julfar)
+c_tawwam = {
+	665.1.1 = {
+		government = tribal_government
+		liege = d_oman
+	}
+	
+	768.1.1 = {
+		holder = 188766
+	}
+	
+	830.1.1 = {
+		holder = bedouin0158
+	}
+	854.1.1 = {
+		holder = bedouin0159
+	}
+	882.1.1 = {
+		holder = bedouin0160
+	}
+
+	1066.1.1 = {
+		liege = "d_kirman"
+	}
+	1066.1.1 = {
+		holder = 3041
+	}
+	1073.1.1 = {
+		holder = 144025
+	}
+	1074.1.1 = {
+		holder = 144026
+	}
+	1075.1.1 = {
+		holder = 144027
+	}
+	1097.1.1 = {
+		holder = 144028
+	}
+	1101.1.1 = {
+		holder = 144034
+	}
+	1142.1.1 = {
+		holder = 144035
+	}
+	1154.1.1 = {
+		liege = "d_oman"
+	}
+	1154.1.1 = {
+		holder = 144145
+	}
+	1161.1.1 = {
+		holder = 144560
+	}
+	1210.1.1 = {
+		holder = 144561
+	}
+	1250.1.1 = {
+		holder = 144562
+	}
+	1278.1.1 = {
+		holder = 144563
+	}
+	1285.1.1 = {
+		holder = 144564
+	}
+}
+
+# c_tawwam_west FORMERLY IN c_julfar (barony b_tawwam_west became its own county; history copied from c_julfar)
+c_tawwam_west = {
+	665.1.1 = {
+		government = tribal_government
+		liege = d_oman
+	}
+	
+	768.1.1 = {
+		holder = 188766
+	}
+	
+	830.1.1 = {
+		holder = bedouin0158
+	}
+	854.1.1 = {
+		holder = bedouin0159
+	}
+	882.1.1 = {
+		holder = bedouin0160
+	}
+
+	1066.1.1 = {
+		liege = "d_kirman"
+	}
+	1066.1.1 = {
+		holder = 3041
+	}
+	1073.1.1 = {
+		holder = 144025
+	}
+	1074.1.1 = {
+		holder = 144026
+	}
+	1075.1.1 = {
+		holder = 144027
+	}
+	1097.1.1 = {
+		holder = 144028
+	}
+	1101.1.1 = {
+		holder = 144034
+	}
+	1142.1.1 = {
+		holder = 144035
+	}
+	1154.1.1 = {
+		liege = "d_oman"
+	}
+	1154.1.1 = {
+		holder = 144145
+	}
+	1161.1.1 = {
+		holder = 144560
+	}
+	1210.1.1 = {
+		holder = 144561
+	}
+	1250.1.1 = {
+		holder = 144562
+	}
+	1278.1.1 = {
+		holder = 144563
+	}
+	1285.1.1 = {
+		holder = 144564
+	}
+}
+
+# c_musandam FORMERLY IN c_julfar (barony b_musandam became its own county; history copied from c_julfar)
+c_musandam = {
+	665.1.1 = {
+		government = tribal_government
+		liege = d_oman
+	}
+	
+	768.1.1 = {
+		holder = 188766
+	}
+	
+	830.1.1 = {
+		holder = bedouin0158
+	}
+	854.1.1 = {
+		holder = bedouin0159
+	}
+	882.1.1 = {
+		holder = bedouin0160
+	}
+
+	1066.1.1 = {
+		liege = "d_kirman"
+	}
+	1066.1.1 = {
+		holder = 3041
+	}
+	1073.1.1 = {
+		holder = 144025
+	}
+	1074.1.1 = {
+		holder = 144026
+	}
+	1075.1.1 = {
+		holder = 144027
+	}
+	1097.1.1 = {
+		holder = 144028
+	}
+	1101.1.1 = {
+		holder = 144034
+	}
+	1142.1.1 = {
+		holder = 144035
+	}
+	1154.1.1 = {
+		liege = "d_oman"
+	}
+	1154.1.1 = {
+		holder = 144145
+	}
+	1161.1.1 = {
+		holder = 144560
+	}
+	1210.1.1 = {
+		holder = 144561
+	}
+	1250.1.1 = {
+		holder = 144562
+	}
+	1278.1.1 = {
+		holder = 144563
+	}
+	1285.1.1 = {
+		holder = 144564
+	}
+}
+
+# c_dabba FORMERLY IN c_julfar (barony b_dabba became its own county; history copied from c_julfar)
+c_dabba = {
 	665.1.1 = {
 		government = tribal_government
 		liege = d_oman
@@ -3332,8 +6113,423 @@ c_muscat = {
 	}
 }
 
+# c_matrah FORMERLY IN c_muscat (barony b_matrah became its own county; history copied from c_muscat)
+c_matrah = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	665.1.1 = {
+		liege = d_oman
+	}
+	
+	751.1.1 = {
+		holder = bedouin0144 # Abi Affan
+	}
+	792.1.1 = {
+		holder = bedouin0145 # Muhammad b. Abi Affan
+	}
+	805.1.1 = {
+		holder = bedouin0146 # Malik
+	}
+	866.1.1 = {
+		holder = bedouin0147 # as-Salt b. Malik
+	}
+	890.1.1 = {
+		holder = bedouin0148 # Azzan b.Tamim
+	}
+	903.1.1 = {
+		holder = bedouin0157 # Affan (fictional)
+	}
+	931.1.1 = {
+		holder = bedouin0149 # Rashid (fictional)
+	}
+	970.1.1 = {
+		holder = bedouin0150 # Hafs (fictional)
+	}
+	994.1.1 = {
+		holder = bedouin0151 # Said
+	}
+	994.1.1 = {
+		holder = bedouin0152 # Rashid b. Said
+	}
+	1053.1.1 = {
+		holder = bedouin0153 # Hafs b. Rashid
+	}
+	1054.1.1 = {
+		liege = "d_kirman"
+	}
+	1086.1.1 = {
+		holder = bedouin0155 # Rashid b. Ali
+	}
+
+	#Old history
+	1101.1.1 = {
+		holder = 144034
+	}
+	1142.1.1 = {
+		holder = 144035
+	}
+	
+	#Nabhanids
+	1154.1.1 = {
+		liege = "d_oman"
+		holder = bedouin0134
+	}
+	1176.1.1 = {
+		holder = bedouin0138
+	}
+	1202.1.1 = {
+		holder = bedouin0139
+	}
+	1247.1.1 = {
+		holder = bedouin0140
+	}
+	1275.1.1 = {
+		holder = bedouin0141
+	}
+	1299.1.1 = {
+		holder = bedouin0142
+	}
+	1322.1.1 = {
+		holder = bedouin0143
+	}
+}
+
+# c_qalhat FORMERLY IN c_muscat (barony b_qalhat became its own county; history copied from c_muscat)
+c_qalhat = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	665.1.1 = {
+		liege = d_oman
+	}
+	
+	751.1.1 = {
+		holder = bedouin0144 # Abi Affan
+	}
+	792.1.1 = {
+		holder = bedouin0145 # Muhammad b. Abi Affan
+	}
+	805.1.1 = {
+		holder = bedouin0146 # Malik
+	}
+	866.1.1 = {
+		holder = bedouin0147 # as-Salt b. Malik
+	}
+	890.1.1 = {
+		holder = bedouin0148 # Azzan b.Tamim
+	}
+	903.1.1 = {
+		holder = bedouin0157 # Affan (fictional)
+	}
+	931.1.1 = {
+		holder = bedouin0149 # Rashid (fictional)
+	}
+	970.1.1 = {
+		holder = bedouin0150 # Hafs (fictional)
+	}
+	994.1.1 = {
+		holder = bedouin0151 # Said
+	}
+	994.1.1 = {
+		holder = bedouin0152 # Rashid b. Said
+	}
+	1053.1.1 = {
+		holder = bedouin0153 # Hafs b. Rashid
+	}
+	1054.1.1 = {
+		liege = "d_kirman"
+	}
+	1086.1.1 = {
+		holder = bedouin0155 # Rashid b. Ali
+	}
+
+	#Old history
+	1101.1.1 = {
+		holder = 144034
+	}
+	1142.1.1 = {
+		holder = 144035
+	}
+	
+	#Nabhanids
+	1154.1.1 = {
+		liege = "d_oman"
+		holder = bedouin0134
+	}
+	1176.1.1 = {
+		holder = bedouin0138
+	}
+	1202.1.1 = {
+		holder = bedouin0139
+	}
+	1247.1.1 = {
+		holder = bedouin0140
+	}
+	1275.1.1 = {
+		holder = bedouin0141
+	}
+	1299.1.1 = {
+		holder = bedouin0142
+	}
+	1322.1.1 = {
+		holder = bedouin0143
+	}
+}
+
+# c_sur FORMERLY IN c_muscat (barony b_sur became its own county; history copied from c_muscat)
+c_sur = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	665.1.1 = {
+		liege = d_oman
+	}
+	
+	751.1.1 = {
+		holder = bedouin0144 # Abi Affan
+	}
+	792.1.1 = {
+		holder = bedouin0145 # Muhammad b. Abi Affan
+	}
+	805.1.1 = {
+		holder = bedouin0146 # Malik
+	}
+	866.1.1 = {
+		holder = bedouin0147 # as-Salt b. Malik
+	}
+	890.1.1 = {
+		holder = bedouin0148 # Azzan b.Tamim
+	}
+	903.1.1 = {
+		holder = bedouin0157 # Affan (fictional)
+	}
+	931.1.1 = {
+		holder = bedouin0149 # Rashid (fictional)
+	}
+	970.1.1 = {
+		holder = bedouin0150 # Hafs (fictional)
+	}
+	994.1.1 = {
+		holder = bedouin0151 # Said
+	}
+	994.1.1 = {
+		holder = bedouin0152 # Rashid b. Said
+	}
+	1053.1.1 = {
+		holder = bedouin0153 # Hafs b. Rashid
+	}
+	1054.1.1 = {
+		liege = "d_kirman"
+	}
+	1086.1.1 = {
+		holder = bedouin0155 # Rashid b. Ali
+	}
+
+	#Old history
+	1101.1.1 = {
+		holder = 144034
+	}
+	1142.1.1 = {
+		holder = 144035
+	}
+	
+	#Nabhanids
+	1154.1.1 = {
+		liege = "d_oman"
+		holder = bedouin0134
+	}
+	1176.1.1 = {
+		holder = bedouin0138
+	}
+	1202.1.1 = {
+		holder = bedouin0139
+	}
+	1247.1.1 = {
+		holder = bedouin0140
+	}
+	1275.1.1 = {
+		holder = bedouin0141
+	}
+	1299.1.1 = {
+		holder = bedouin0142
+	}
+	1322.1.1 = {
+		holder = bedouin0143
+	}
+}
+
+# c_jaalan FORMERLY IN c_muscat (barony b_jaalan became its own county; history copied from c_muscat)
+c_jaalan = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	665.1.1 = {
+		liege = d_oman
+	}
+	
+	751.1.1 = {
+		holder = bedouin0144 # Abi Affan
+	}
+	792.1.1 = {
+		holder = bedouin0145 # Muhammad b. Abi Affan
+	}
+	805.1.1 = {
+		holder = bedouin0146 # Malik
+	}
+	866.1.1 = {
+		holder = bedouin0147 # as-Salt b. Malik
+	}
+	890.1.1 = {
+		holder = bedouin0148 # Azzan b.Tamim
+	}
+	903.1.1 = {
+		holder = bedouin0157 # Affan (fictional)
+	}
+	931.1.1 = {
+		holder = bedouin0149 # Rashid (fictional)
+	}
+	970.1.1 = {
+		holder = bedouin0150 # Hafs (fictional)
+	}
+	994.1.1 = {
+		holder = bedouin0151 # Said
+	}
+	994.1.1 = {
+		holder = bedouin0152 # Rashid b. Said
+	}
+	1053.1.1 = {
+		holder = bedouin0153 # Hafs b. Rashid
+	}
+	1054.1.1 = {
+		liege = "d_kirman"
+	}
+	1086.1.1 = {
+		holder = bedouin0155 # Rashid b. Ali
+	}
+
+	#Old history
+	1101.1.1 = {
+		holder = 144034
+	}
+	1142.1.1 = {
+		holder = 144035
+	}
+	
+	#Nabhanids
+	1154.1.1 = {
+		liege = "d_oman"
+		holder = bedouin0134
+	}
+	1176.1.1 = {
+		holder = bedouin0138
+	}
+	1202.1.1 = {
+		holder = bedouin0139
+	}
+	1247.1.1 = {
+		holder = bedouin0140
+	}
+	1275.1.1 = {
+		holder = bedouin0141
+	}
+	1299.1.1 = {
+		holder = bedouin0142
+	}
+	1322.1.1 = {
+		holder = bedouin0143
+	}
+}
+
 
 c_duqm = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	
+	665.1.1 = {
+		liege = d_oman
+	}
+	
+	751.1.1 = {
+		holder = bedouin0144 # Abi Affan
+	}
+	792.1.1 = {
+		holder = bedouin0145 # Muhammad b. Abi Affan
+	}
+	805.1.1 = {
+		holder = bedouin0146 # Malik
+	}
+	866.1.1 = {
+		holder = bedouin0147 # as-Salt b. Malik
+	}
+	890.1.1 = {
+		holder = bedouin0148 # Azzan b.Tamim
+	}
+	903.1.1 = {
+		holder = bedouin0157 # Affan (fictional)
+	}
+	931.1.1 = {
+		holder = bedouin0149 # Rashid (fictional)
+	}
+	970.1.1 = {
+		holder = bedouin0150 # Hafs (fictional)
+	}
+	994.1.1 = {
+		holder = bedouin0151 # Said
+	}
+	994.1.1 = {
+		holder = bedouin0152 # Rashid b. Said
+	}
+	1053.1.1 = {
+		holder = bedouin0153 # Hafs b. Rashid
+	}
+	1054.1.1 = {
+		liege = "d_kirman"
+	}
+	1086.1.1 = {
+		holder = bedouin0155 # Rashid b. Ali
+	}
+
+	#Old history
+	1101.1.1 = {
+		holder = 144034
+	}
+	1142.1.1 = {
+		holder = 144035
+	}
+
+	#Nabhanids
+	1154.1.1 = {
+		liege = "d_oman"
+		holder = bedouin0134
+	}
+	1176.1.1 = {
+		holder = bedouin0138
+	}
+	1202.1.1 = {
+		holder = bedouin0139
+	}
+	1247.1.1 = {
+		holder = bedouin0140
+	}
+	1275.1.1 = {
+		holder = bedouin0141
+	}
+	1299.1.1 = {
+		holder = bedouin0142
+	}
+	1322.1.1 = {
+		holder = bedouin0143
+	}
+}
+
+# c_wahiba FORMERLY IN c_duqm (barony b_wahiba became its own county; history copied from c_duqm)
+c_wahiba = {
 	867.1.1 = {	change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 6 }
 	1178.1.1 = { change_prosperity_level = 8 }

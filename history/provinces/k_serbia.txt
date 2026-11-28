@@ -88,15 +88,42 @@
 }
 ####b_budlimlje
 3592 = { #BUDLIMLJE
-	holding = none
+	# culture/faith/rite copied from the capital of c_rashka (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ####b_zica
 3588 = { #ZICA (XIIIth century)
-	holding = none
+	# culture/faith/rite copied from the capital of c_rashka (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ####b_gradac
 3587 = { #GRADAC
-	holding = none
+	# culture/faith/rite copied from the capital of c_rashka (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ###c_zlatibor
 ####b_sjenica
@@ -176,11 +203,29 @@
 }
 ####b_arilje
 3589 = { #ARILJE (1219)
-	holding = none
+	# culture/faith/rite copied from the capital of c_zlatibor (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ####b_rujno
 3590 = { #RUJNO (XVIth century ?)
-	holding = none
+	# culture/faith/rite copied from the capital of c_zlatibor (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ###c_sumadija
 ####b_krusevac
@@ -250,10 +295,19 @@
 }
 ####b_koznik
 3599 = { #KOZNIK (1st mention in XIVth century)
-	holding = none
+	# culture/faith/rite copied from the capital of c_sumadija (barony became its own county)
+	culture = serbian
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ####b_prokuplje
 3600 = { #PROKUPLJE (1st mention of the city in XIVth, however area inhabited since old times already)
+	# culture/faith/rite copied from the capital of c_sumadija (barony became its own county)
+	culture = serbian
+	rite = byzantine_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -261,6 +315,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -385,10 +442,22 @@
 }
 ####b_breznica
 3585 = { #BREZNICA
-	holding = none
+	# culture/faith/rite copied from the capital of c_podrinje (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ####b_visegrad
 3581 = { #VISEGRAD
+	# culture/faith/rite copied from the capital of c_podrinje (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
 	holding = city_holding
 	#culture = avar
 	#religion = tengri_pagan
@@ -400,6 +469,12 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -441,6 +516,9 @@
 }
 ####b_gorazde
 3582 = { #GORAZDE (Potentially important during the middle age, not sure when exactly, set as church_holding so we have all 3 holding types)
+	# culture/faith/rite copied from the capital of c_podrinje (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
 	holding = church_holding
 
 	867.1.1 = {
@@ -448,6 +526,12 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -480,6 +564,9 @@
 }
 ####b_prijepolje
 3584 = { #PRIJEPOLJE
+	# culture/faith/rite copied from the capital of c_podrinje (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
 	holding = castle_holding
 
 	#Settled in 1234
@@ -489,6 +576,12 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -521,7 +614,16 @@
 }
 ####b_brskovo
 3586 = { #BRSKOVO (1st mention in XIIIth century)
-	holding = none
+	# culture/faith/rite copied from the capital of c_podrinje (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ###c_hvosno
 ####b_pristina
@@ -595,6 +697,9 @@
 }
 ####b_prizren
 3597 = { #PRIZREN (Important city, already from roman times)
+	# culture/faith/rite copied from the capital of c_hvosno (barony became its own county)
+	culture = serbian
+	rite = byzantine_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -611,6 +716,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 	1066.1.1 = {
 		province_size = 2
 		districts = {
@@ -659,6 +767,9 @@
 }
 ####b_pec
 3595 = { #PEC (Set as church_holding to have all 3 holding types)
+	# culture/faith/rite copied from the capital of c_hvosno (barony became its own county)
+	culture = serbian
+	rite = byzantine_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -666,6 +777,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -698,6 +812,9 @@
 }
 ####b_zvecan
 3594 = { #ZVECAN (1st mention around 1090)
+	# culture/faith/rite copied from the capital of c_hvosno (barony became its own county)
+	culture = serbian
+	rite = byzantine_rite
 	holding = castle_holding
 	special_district_slot = trepca_mines_01_district
 
@@ -708,6 +825,9 @@
 
 	1050.1.1 = {
 		#holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = slavic_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -748,7 +868,13 @@
 }
 ####b_podujevo
 3593 = { #PODUJEVO
-	holding = none
+	# culture/faith/rite copied from the capital of c_hvosno (barony became its own county)
+	culture = serbian
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ##d_macva
 ###c_macva
@@ -831,6 +957,9 @@
 }
 ####b_debrc
 3605 = { #DEBRC (Roman ruins over there, not sure how big the initial settlement was; Also unsure how it "evolved" and if it was a proper city before XIIIth century; Set as city in 1066 to give the place some settlements)
+	# culture/faith/rite copied from the capital of c_macva (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
 	holding = city_holding
 
 	867.1.1 = {
@@ -838,6 +967,12 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -876,10 +1011,22 @@
 }
 ####b_krupanj
 3606 = { #KRUPANJ (First mention in 1417)
-	holding = none
+	# culture/faith/rite copied from the capital of c_macva (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ####b_uzice
 3607 = { #UZICE (Occupied by slavs even before 867)
+	# culture/faith/rite copied from the capital of c_macva (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
 	holding = castle_holding
 
 	867.1.1 = {
@@ -887,6 +1034,12 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1017,10 +1170,19 @@
 }
 ####b_smederevo
 3601 = { #SMEDEREVO (Built in the XVth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_beograd (barony became its own county)
+	culture = serbian
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ####b_rudnik
 3602 = { #RUDNIK
+	# culture/faith/rite copied from the capital of c_beograd (barony became its own county)
+	culture = serbian
+	rite = byzantine_rite
 	holding = castle_holding
 
 	867.1.1 = {
@@ -1032,6 +1194,9 @@
 			}
 		}
 
+	}
+	1054.7.16 = {
+		rite = slavic_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -1065,6 +1230,9 @@
 }
 ####b_kragujevac
 3603 = { #KRAGUJEVAC (Supposed to have been settled by the time the slavs came in)
+	# culture/faith/rite copied from the capital of c_beograd (barony became its own county)
+	culture = serbian
+	rite = byzantine_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1075,6 +1243,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1186,14 +1357,26 @@
 }
 ####b_plav
 503 = { #PLAV
-	holding = none
+	# culture/faith/rite copied from the capital of c_duklja (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 	#1050.1.1 = {
 	#	religion = bogomilist
 	#}
 	#1200.1.1 = { religion = orthodox }
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_drivast
 3578 = { #DRIVAST
+	# culture/faith/rite copied from the capital of c_duklja (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
 	holding = church_holding
 
 	867.1.1 = {
@@ -1201,6 +1384,12 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1239,6 +1428,9 @@
 }
 ####b_danj
 3579 = { #DANJ
+	# culture/faith/rite copied from the capital of c_duklja (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
 	holding = city_holding
 
 	867.1.1 = {
@@ -1246,6 +1438,12 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1286,6 +1484,9 @@
 }
 ####b_skadar
 3580 = { #SKADAR
+	# culture/faith/rite copied from the capital of c_duklja (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
 	holding = castle_holding
 	#Inhabitted since Antiquity
 
@@ -1299,6 +1500,12 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1336,7 +1543,16 @@
 }
 ####b_moraca
 3577 = { #MORACA
-	holding = none
+	# culture/faith/rite copied from the capital of c_duklja (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ###c_pomorje
 ####b_antivari
@@ -1414,6 +1630,9 @@
 }
 ####b_ulcinj
 3576 = { #ULCINJ (Already used long before CK timeframe)
+	# culture/faith/rite copied from the capital of c_pomorje (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
 	holding = city_holding
 
 
@@ -1422,6 +1641,12 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1458,6 +1683,9 @@
 }
 ####b_cattaro
 3574 = { #CATTARO (Old settlement, set as church_holding to have all 3 holding types)
+	# culture/faith/rite copied from the capital of c_pomorje (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
 	holding = church_holding
 
 	867.1.1 = {
@@ -1465,6 +1693,12 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1578,6 +1812,9 @@
 }
 ####b_onogost
 3571 = { #ONOGOST (Existed already before the Xth century)
+	# culture/faith/rite copied from the capital of c_travunia (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
 	holding = city_holding
 
 	867.1.1 = {
@@ -1590,6 +1827,12 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1629,6 +1872,9 @@
 }
 ####b_risan
 3573 = { #RISAN (Very old settlement, set as church_holding to have all 3 holding types)
+	# culture/faith/rite copied from the capital of c_travunia (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
 	holding = church_holding
 
 	867.1.1 = {
@@ -1636,6 +1882,12 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {

@@ -96,6 +96,88 @@ c_arzhan = {
 	}
 }
 
+# c_saryg_sep FORMERLY IN c_arzhan (barony b_saryg_sep became its own county; history copied from c_arzhan)
+c_saryg_sep = {
+	#867
+	865.6.18 = {
+		liege = d_togina
+		holder = 303080		#fictional Tolui Khori-Tumed
+		government = nomad_government
+	}
+	900.10.14 = {
+		holder = 303081		#fictional Tuyana Khori-Tumed
+	}
+	916.9.21 = {
+		holder = 303082		#fictional Zorikto Khori-Tumed
+	}
+	
+	#1066
+	1057.6.28 = {
+		holder = 303083		#fictional Eshegen Khori-Tumed
+	}
+	1094.4.28 = {
+		holder = 303084		#fictional Guluun Khori-Tumed
+	}
+	1114.9.30 = {
+		holder = 303085		#fictional Rinchin Khori-Tumed
+	}
+	
+	#Added to Oirat sphere of influence
+	1140.1.2 = {
+		liege = d_khovsgol	#Oirats
+		holder = 303021	#fictional Kitbugha Dörbet
+	}
+	1153.7.15 = {
+		holder = 303022	#fictional Kundelung Dörbet
+		government = herder_government
+	}
+	1180.12.24 = {
+		holder = 303023	#fictional IshtO_mO_r Dörbet
+		# government = nomad_government
+	}
+}
+
+# c_por_bajin FORMERLY IN c_arzhan (barony b_por_bajin became its own county; history copied from c_arzhan)
+c_por_bajin = {
+	#867
+	865.6.18 = {
+		liege = d_togina
+		holder = 303080		#fictional Tolui Khori-Tumed
+		government = nomad_government
+	}
+	900.10.14 = {
+		holder = 303081		#fictional Tuyana Khori-Tumed
+	}
+	916.9.21 = {
+		holder = 303082		#fictional Zorikto Khori-Tumed
+	}
+	
+	#1066
+	1057.6.28 = {
+		holder = 303083		#fictional Eshegen Khori-Tumed
+	}
+	1094.4.28 = {
+		holder = 303084		#fictional Guluun Khori-Tumed
+	}
+	1114.9.30 = {
+		holder = 303085		#fictional Rinchin Khori-Tumed
+	}
+	
+	#Added to Oirat sphere of influence
+	1140.1.2 = {
+		liege = d_khovsgol	#Oirats
+		holder = 303021	#fictional Kitbugha Dörbet
+	}
+	1153.7.15 = {
+		holder = 303022	#fictional Kundelung Dörbet
+		government = herder_government
+	}
+	1180.12.24 = {
+		holder = 303023	#fictional IshtO_mO_r Dörbet
+		# government = nomad_government
+	}
+}
+
 
 c_tapsa = {
 	#867
@@ -136,8 +218,165 @@ c_tapsa = {
 	}
 }
 
+# c_ikh_nogoon FORMERLY IN c_tapsa (barony b_ikh_nogoon became its own county; history copied from c_tapsa)
+c_ikh_nogoon = {
+	#867
+	865.6.18 = {
+		liege = d_togina
+		holder = 303080		#fictional Tolui Khori-Tumed
+		government = nomad_government
+	}
+	900.10.14 = {
+		holder = 303081		#fictional Tuyana Khori-Tumed
+	}
+	916.9.21 = {
+		holder = 303082		#fictional Zorikto Khori-Tumed
+	}
+	
+	#1066
+	1057.6.28 = {
+		holder = fictional_buryats_1	#fictional herder
+		government = herder_government
+		liege = d_togina
+	}
+	1094.4.28 = {
+		holder = 303084		#fictional Guluun Khori-Tumed
+		# government = nomad_government
+	}
+	1114.9.30 = {
+		holder = 303085		#fictional Rinchin Khori-Tumed
+	}
+	
+	#Added to Oirat sphere of influence
+	1140.1.2 = {
+		liege = d_khovsgol	#Oirats
+		holder = 303021 #Fictional Kitbugha
+	}
+	1153.7.15 = {
+		holder = fictional_oirats_1	#fictional  herder
+		government = herder_government
+	}
+}
+
+# c_ak_altyg_khol FORMERLY IN c_tapsa (barony b_ak_altyg_khol became its own county; history copied from c_tapsa)
+c_ak_altyg_khol = {
+	#867
+	865.6.18 = {
+		liege = d_togina
+		holder = 303080		#fictional Tolui Khori-Tumed
+		government = nomad_government
+	}
+	900.10.14 = {
+		holder = 303081		#fictional Tuyana Khori-Tumed
+	}
+	916.9.21 = {
+		holder = 303082		#fictional Zorikto Khori-Tumed
+	}
+	
+	#1066
+	1057.6.28 = {
+		holder = fictional_buryats_1	#fictional herder
+		government = herder_government
+		liege = d_togina
+	}
+	1094.4.28 = {
+		holder = 303084		#fictional Guluun Khori-Tumed
+		# government = nomad_government
+	}
+	1114.9.30 = {
+		holder = 303085		#fictional Rinchin Khori-Tumed
+	}
+	
+	#Added to Oirat sphere of influence
+	1140.1.2 = {
+		liege = d_khovsgol	#Oirats
+		holder = 303021 #Fictional Kitbugha
+	}
+	1153.7.15 = {
+		holder = fictional_oirats_1	#fictional  herder
+		government = herder_government
+	}
+}
+
+# c_bilin FORMERLY IN c_tapsa (barony b_bilin became its own county; history copied from c_tapsa)
+c_bilin = {
+	#867
+	865.6.18 = {
+		liege = d_togina
+		holder = 303080		#fictional Tolui Khori-Tumed
+		government = nomad_government
+	}
+	900.10.14 = {
+		holder = 303081		#fictional Tuyana Khori-Tumed
+	}
+	916.9.21 = {
+		holder = 303082		#fictional Zorikto Khori-Tumed
+	}
+	
+	#1066
+	1057.6.28 = {
+		holder = fictional_buryats_1	#fictional herder
+		government = herder_government
+		liege = d_togina
+	}
+	1094.4.28 = {
+		holder = 303084		#fictional Guluun Khori-Tumed
+		# government = nomad_government
+	}
+	1114.9.30 = {
+		holder = 303085		#fictional Rinchin Khori-Tumed
+	}
+	
+	#Added to Oirat sphere of influence
+	1140.1.2 = {
+		liege = d_khovsgol	#Oirats
+		holder = 303021 #Fictional Kitbugha
+	}
+	1153.7.15 = {
+		holder = fictional_oirats_1	#fictional  herder
+		government = herder_government
+	}
+}
+
 
 c_azas = {
+	#867
+	865.6.18 = {
+		liege = d_togina
+		holder = fictional_buryats_2		#fictional herder
+		government = herder_government
+	}
+	900.10.14 = {
+		holder = 303081		#fictional Tuyana Khori-Tumed
+		# government = nomad_government
+	}
+	916.9.21 = {
+		holder = 303082		#fictional Zorikto Khori-Tumed
+	}
+	
+	#1066
+	1057.6.28 = {
+		holder = 303083		#fictional Eshegen Khori-Tumed
+	}
+	1094.4.28 = {
+		holder = 303084		#fictional Guluun Khori-Tumed
+	}
+	1114.9.30 = {
+		holder = 303085		#fictional Rinchin Khori-Tumed
+	}
+	
+	#Added to Oirat sphere of influence
+	1155.1.2 = {
+		liege = d_khovsgol	#Oirats
+		holder = 303025	#fictional Sengge Kolyokod
+	}
+	1195.4.18 = {
+		holder = 303026	#fictional Bembö Kolyokod
+	}
+}
+
+# c_eki_khem FORMERLY IN c_azas (barony b_eki_khem became its own county; history copied from c_azas)
+c_eki_khem = {
 	#867
 	865.6.18 = {
 		liege = d_togina
@@ -264,7 +503,79 @@ c_eastern_tannu = {
 	}
 }
 
+# c_despen FORMERLY IN c_eastern_tannu (barony b_despen became its own county; history copied from c_eastern_tannu)
+c_despen = {
+	#867
+	864.3.3 = {
+		liege = d_tannu_ola
+		holder = 303057		#fictional Kaadyr_ool Tuva
+		government = nomad_government
+	}
+	866.12.13 = {
+		holder = 303061		#fictional Kizil_ool Tuva
+	}
+	
+	#1066
+	1050.2.2 = {
+		holder = 303062		#fictional Choyan_ool Tuva
+	}
+	1082.3.22 = {
+		holder = 303063		#fictional Ay_dash Tuva
+	}
+	1103.1.12 = {
+		holder = 303065		#fictional Kongar_ool Tuva
+	}
+	1115.11.16 = {
+		holder = 303066		#fictional Xures_ool
+	}
+	1143.4.8 = {
+		holder = 303067		#fictional Kongar_ool
+	}
+	1167.2.27 = {
+		holder = 303068		#fictional Kaadyr_ool
+	}
+	1187.10.19 = {
+		holder = 303069		#fictional Xirlig_ool
+	}
+}
+
 c_central_tannu = {
+	#867
+	864.3.3 = {
+		liege = d_tannu_ola
+		holder = 303057		#fictional Kaadyr_ool Tuva
+		government = nomad_government
+	}
+	866.12.13 = {
+		holder = 303061		#fictional Kizil_ool Tuva
+	}
+	
+	#1066
+	1050.2.2 = {
+		holder = 303062		#fictional Choyan_ool Tuva
+	}
+	1082.3.22 = {
+		holder = 303063		#fictional Ay_dash Tuva
+	}
+	1103.1.12 = {
+		holder = 303065		#fictional Kongar_ool Tuva
+	}
+	1115.11.16 = {
+		holder = 303066		#fictional Xures_ool
+	}
+	1143.4.8 = {
+		holder = 303067		#fictional Kongar_ool
+	}
+	1167.2.27 = {
+		holder = 303068		#fictional Kaadyr_ool
+	}
+	1187.10.19 = {
+		holder = 303069		#fictional Xirlig_ool
+	}
+}
+
+# c_sagly FORMERLY IN c_central_tannu (barony b_sagly became its own county; history copied from c_central_tannu)
+c_sagly = {
 	#867
 	864.3.3 = {
 		liege = d_tannu_ola
@@ -342,8 +653,184 @@ c_western_tannu = {
 	}
 }
 
+# c_mungun_taiga FORMERLY IN c_western_tannu (barony b_mungun_taiga became its own county; history copied from c_western_tannu)
+c_mungun_taiga = {
+	#867
+	864.3.3 = {
+		liege = d_tannu_ola
+		holder = 303057		#fictional Kaadyr_ool Tuva
+		government = nomad_government
+	}
+	866.12.13 = {
+		holder = 303060		#fictional Dalay_ool Tuva
+	}
+	870.2.24 = {
+		holder = 303061		#fictional Kizil_ool Tuva
+	}
+	
+	#1066
+	1058.1.1 = {
+		holder = fictional_uriankhais_10	#fictional to add chars and avoid domain overlimit
+		liege = e_great_liao
+		government = herder_government
+	}
+	1082.3.22 = {
+		holder = 303063		#fictional Ay_dash Tuva
+		liege = d_tannu_ola
+		government = nomad_government
+	}
+	1103.1.12 = {
+		holder = 303065		#fictional Kongar_ool Tuva
+	}
+	1115.11.16 = {
+		holder = 303066		#fictional Xures_ool
+	}
+	1143.4.8 = {
+		holder = 303067		#fictional Kongar_ool
+	}
+	1167.2.27 = {
+		holder = 303068		#fictional Kaadyr_ool
+	}
+	1187.10.19 = {
+		holder = 303069		#fictional Xirlig_ool
+	}
+}
+
+# c_khindigtik_khol FORMERLY IN c_western_tannu (barony b_khindigtik_khol became its own county; history copied from c_western_tannu)
+c_khindigtik_khol = {
+	#867
+	864.3.3 = {
+		liege = d_tannu_ola
+		holder = 303057		#fictional Kaadyr_ool Tuva
+		government = nomad_government
+	}
+	866.12.13 = {
+		holder = 303060		#fictional Dalay_ool Tuva
+	}
+	870.2.24 = {
+		holder = 303061		#fictional Kizil_ool Tuva
+	}
+	
+	#1066
+	1058.1.1 = {
+		holder = fictional_uriankhais_10	#fictional to add chars and avoid domain overlimit
+		liege = e_great_liao
+		government = herder_government
+	}
+	1082.3.22 = {
+		holder = 303063		#fictional Ay_dash Tuva
+		liege = d_tannu_ola
+		government = nomad_government
+	}
+	1103.1.12 = {
+		holder = 303065		#fictional Kongar_ool Tuva
+	}
+	1115.11.16 = {
+		holder = 303066		#fictional Xures_ool
+	}
+	1143.4.8 = {
+		holder = 303067		#fictional Kongar_ool
+	}
+	1167.2.27 = {
+		holder = 303068		#fictional Kaadyr_ool
+	}
+	1187.10.19 = {
+		holder = 303069		#fictional Xirlig_ool
+	}
+}
+
 
 c_stoyanka = {
+	#867
+	864.3.3 = {
+		liege = d_tannu_ola
+		holder = 303057		#fictional Kaadyr_ool Tuva
+		government = nomad_government
+	}
+	866.12.13 = {
+		holder = 303059		#fictional Sary_ool Tuva
+	}
+	876.3.21 = {
+		holder = 303061		#fictional Kizil_ool Tuva
+	}
+	
+	#1066
+	1064.1.1 = {
+		holder = fictional_uriankhais_1		#fictional to add chars and avoid domain overlimit
+		liege = e_great_liao
+		government = herder_government
+	}
+	
+	#1178
+	1170.1.1 = {
+		holder = fictional_uriankhais_5	#fic to have more chars and avoid domain overlimit
+		liege = 0
+		government = herder_government
+	}
+}
+
+# c_urbun FORMERLY IN c_stoyanka (barony b_urbun became its own county; history copied from c_stoyanka)
+c_urbun = {
+	#867
+	864.3.3 = {
+		liege = d_tannu_ola
+		holder = 303057		#fictional Kaadyr_ool Tuva
+		government = nomad_government
+	}
+	866.12.13 = {
+		holder = 303059		#fictional Sary_ool Tuva
+	}
+	876.3.21 = {
+		holder = 303061		#fictional Kizil_ool Tuva
+	}
+	
+	#1066
+	1064.1.1 = {
+		holder = fictional_uriankhais_1		#fictional to add chars and avoid domain overlimit
+		liege = e_great_liao
+		government = herder_government
+	}
+	
+	#1178
+	1170.1.1 = {
+		holder = fictional_uriankhais_5	#fic to have more chars and avoid domain overlimit
+		liege = 0
+		government = herder_government
+	}
+}
+
+# c_ulaan_gol FORMERLY IN c_stoyanka (barony b_ulaan_gol became its own county; history copied from c_stoyanka)
+c_ulaan_gol = {
+	#867
+	864.3.3 = {
+		liege = d_tannu_ola
+		holder = 303057		#fictional Kaadyr_ool Tuva
+		government = nomad_government
+	}
+	866.12.13 = {
+		holder = 303059		#fictional Sary_ool Tuva
+	}
+	876.3.21 = {
+		holder = 303061		#fictional Kizil_ool Tuva
+	}
+	
+	#1066
+	1064.1.1 = {
+		holder = fictional_uriankhais_1		#fictional to add chars and avoid domain overlimit
+		liege = e_great_liao
+		government = herder_government
+	}
+	
+	#1178
+	1170.1.1 = {
+		holder = fictional_uriankhais_5	#fic to have more chars and avoid domain overlimit
+		liege = 0
+		government = herder_government
+	}
+}
+
+# c_arja FORMERLY IN c_stoyanka (barony b_arja became its own county; history copied from c_stoyanka)
+c_arja = {
 	#867
 	864.3.3 = {
 		liege = d_tannu_ola
@@ -398,7 +885,62 @@ c_katu_yaryk = {
 	}
 }
 
+# c_altyn_kol FORMERLY IN c_katu_yaryk (barony b_altyn_kol became its own county; history copied from c_katu_yaryk)
+c_altyn_kol = {
+	#867
+	864.3.3 = {
+		liege = d_tannu_ola
+		holder = fictional_uriankhais_11	#fictional herder
+		government = herder_government
+	}
+	870.2.24 = {
+		holder = 303061		#fictional Kizil_ool Tuva
+	}
+	
+	#1066
+	1046.1.1 = {
+		holder = fictional_uriankhais_3		#fictional to add chars and avoid domain overlimit
+		liege = e_great_liao
+	}
+	
+	#1178
+	1161.1.1 = {
+		holder = fictional_uriankhais_7	#fic to have more chars and avoid domain overlimit
+		liege = 0
+		government = herder_government
+	}
+}
+
 c_kara_khol = {
+	#867
+	864.3.3 = {
+		liege = d_tannu_ola
+		holder = 303057		#fictional Kaadyr_ool Tuva
+		government = nomad_government
+	}
+	866.12.13 = {
+		holder = 303060		#fictional Dalay_ool Tuva
+	}
+	870.2.24 = {
+		holder = 303061		#fictional Kizil_ool Tuva
+	}
+	
+	#1066
+	1058.1.1 = {
+		holder = fictional_uriankhais_4		#fictional to add chars and avoid domain overlimit
+		liege = e_great_liao
+	}
+	
+	#1178
+	1161.1.1 = {
+		holder = fictional_uriankhais_8	#fic to have more chars and avoid domain overlimit
+		liege = 0
+		government = herder_government
+	}
+}
+
+# c_tsagaan_gazar FORMERLY IN c_kara_khol (barony b_tsagaan_gazar became its own county; history copied from c_kara_khol)
+c_tsagaan_gazar = {
 	#867
 	864.3.3 = {
 		liege = d_tannu_ola
@@ -455,7 +997,63 @@ c_kantegir = {
 	}
 }
 
+# c_kantegir_barony FORMERLY IN c_kantegir (barony b_kantegir became its own county; history copied from c_kantegir)
+c_kantegir_barony = {
+	#867
+	864.3.3 = {
+		liege = d_tannu_ola
+		holder = 303057		#fictional Kaadyr_ool Tuva
+		government = nomad_government
+	}
+	866.12.13 = {
+		holder = 303059		#fictional Sary_ool Tuva
+	}
+	876.3.21 = {
+		holder = 303061		#fictional Kizil_ool Tuva
+	}
+	
+	#1066
+	1053.1.1 = {
+		holder = fictional_uriankhais_2		#fictional to add chars and avoid domain overlimit
+		liege = e_great_liao
+	}
+	
+	#1178
+	1162.1.1 = {
+		holder = fictional_uriankhais_6	#fic to have more chars and avoid domain overlimit
+		liege = 0
+		government = herder_government
+	}
+}
+
 c_sayanchu = {
+	#867
+	864.3.3 = {
+		liege = d_tannu_ola
+		holder = fictional_uriankhais_12	#fictional herder
+		government = herder_government
+	}
+	876.3.21 = {
+		holder = 303061		#fictional Kizil_ool Tuva
+	}
+	
+	#1066
+	1053.1.1 = {
+		holder = fictional_uriankhais_2		#fictional to add chars and avoid domain overlimit
+		liege = e_great_liao
+		government = nomad_government
+	}
+	
+	#1178
+	1170.1.1 = {
+		holder = fictional_uriankhais_9	#fic to have more chars and avoid domain overlimit
+		liege = 0
+		government = herder_government
+	}
+}
+
+# c_sutkhol FORMERLY IN c_sayanchu (barony b_sutkhol became its own county; history copied from c_sayanchu)
+c_sutkhol = {
 	#867
 	864.3.3 = {
 		liege = d_tannu_ola

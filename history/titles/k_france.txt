@@ -449,8 +449,801 @@ c_ile_de_france = {
 	}
 }
 
+# c_saint_denis FORMERLY IN c_ile_de_france (barony b_saint_denis became its own county; history copied from c_ile_de_france)
+c_saint_denis = {
+	867.1.1 = { change_prosperity_level = 15 }	
+	1066.1.1 = { change_prosperity_level = 22 }
+	1178.1.1 = { change_prosperity_level = 48 }
+	
+	#county of Paris
+	#Karling
+	687.1.1 = {
+		holder = 131720
+	}
+	714.1.17 = {
+		holder = 131721
+	}
+	741.1.23 = {
+		holder = 144989
+	}
+	751.11.1 = {
+		liege = "k_france"
+	}
+	#Chantenois
+	752.1.1 = {
+		holder = 31700
+	}
+	769.1.1 = {
+		liege = k_lotharingia
+	}
+	779.1.2 = {
+		holder = 31701
+	}
+	
+	#Elder house of Welf
+	859.1.1 = {
+		holder = 7988
+	}
+	862.1.1 = {
+		holder = 90104	#King Charles the Bald
+		liege = k_france
+	}
+	
+	#Robertian ( = Capetians)
+	882.1.1 = {
+		holder = 6448 #Eudes I
+	}
+	888.1.1 = {
+		holder = 6442 #Robert I
+	}
+	923.1.1 = {
+		holder = 6444 #Hugues I le Grand
+	}
+	
+	#Direct Capetians
+	956.6.16 = {
+		holder = 200 #Hugues Capet
+	}
+	996.10.24 = {
+		holder = 206 #Robert II le Pieux
+	}
+	1031.7.20 = {
+		holder = 208 #Henri Ier
+	}
+	1060.8.4 = {
+		holder = 214 #Philippe I
+	}
+	1108.7.29 = {
+		holder = 205502 #Louis VI le Gros
+	}
+	1137.8.1 = {
+		holder = 205500 #Louis VII le Jeune
+	}
+	1180.9.18 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5 as a posthumus heir, but we don't handle interregnum
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = { #corrected from 1316.6.5
+		holder = 455509 # Philippe V le Long, son of 455526
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe VI
+	}
+}
+
+# c_montreuil FORMERLY IN c_ile_de_france (barony b_montreuil became its own county; history copied from c_ile_de_france)
+c_montreuil = {
+	867.1.1 = { change_prosperity_level = 15 }	
+	1066.1.1 = { change_prosperity_level = 22 }
+	1178.1.1 = { change_prosperity_level = 48 }
+	
+	#county of Paris
+	#Karling
+	687.1.1 = {
+		holder = 131720
+	}
+	714.1.17 = {
+		holder = 131721
+	}
+	741.1.23 = {
+		holder = 144989
+	}
+	751.11.1 = {
+		liege = "k_france"
+	}
+	#Chantenois
+	752.1.1 = {
+		holder = 31700
+	}
+	769.1.1 = {
+		liege = k_lotharingia
+	}
+	779.1.2 = {
+		holder = 31701
+	}
+	
+	#Elder house of Welf
+	859.1.1 = {
+		holder = 7988
+	}
+	862.1.1 = {
+		holder = 90104	#King Charles the Bald
+		liege = k_france
+	}
+	
+	#Robertian ( = Capetians)
+	882.1.1 = {
+		holder = 6448 #Eudes I
+	}
+	888.1.1 = {
+		holder = 6442 #Robert I
+	}
+	923.1.1 = {
+		holder = 6444 #Hugues I le Grand
+	}
+	
+	#Direct Capetians
+	956.6.16 = {
+		holder = 200 #Hugues Capet
+	}
+	996.10.24 = {
+		holder = 206 #Robert II le Pieux
+	}
+	1031.7.20 = {
+		holder = 208 #Henri Ier
+	}
+	1060.8.4 = {
+		holder = 214 #Philippe I
+	}
+	1108.7.29 = {
+		holder = 205502 #Louis VI le Gros
+	}
+	1137.8.1 = {
+		holder = 205500 #Louis VII le Jeune
+	}
+	1180.9.18 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5 as a posthumus heir, but we don't handle interregnum
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = { #corrected from 1316.6.5
+		holder = 455509 # Philippe V le Long, son of 455526
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe VI
+	}
+}
+
+# c_versailles FORMERLY IN c_ile_de_france (barony b_versailles became its own county; history copied from c_ile_de_france)
+c_versailles = {
+	867.1.1 = { change_prosperity_level = 15 }	
+	1066.1.1 = { change_prosperity_level = 22 }
+	1178.1.1 = { change_prosperity_level = 48 }
+	
+	#county of Paris
+	#Karling
+	687.1.1 = {
+		holder = 131720
+	}
+	714.1.17 = {
+		holder = 131721
+	}
+	741.1.23 = {
+		holder = 144989
+	}
+	751.11.1 = {
+		liege = "k_france"
+	}
+	#Chantenois
+	752.1.1 = {
+		holder = 31700
+	}
+	769.1.1 = {
+		liege = k_lotharingia
+	}
+	779.1.2 = {
+		holder = 31701
+	}
+	
+	#Elder house of Welf
+	859.1.1 = {
+		holder = 7988
+	}
+	862.1.1 = {
+		holder = 90104	#King Charles the Bald
+		liege = k_france
+	}
+	
+	#Robertian ( = Capetians)
+	882.1.1 = {
+		holder = 6448 #Eudes I
+	}
+	888.1.1 = {
+		holder = 6442 #Robert I
+	}
+	923.1.1 = {
+		holder = 6444 #Hugues I le Grand
+	}
+	
+	#Direct Capetians
+	956.6.16 = {
+		holder = 200 #Hugues Capet
+	}
+	996.10.24 = {
+		holder = 206 #Robert II le Pieux
+	}
+	1031.7.20 = {
+		holder = 208 #Henri Ier
+	}
+	1060.8.4 = {
+		holder = 214 #Philippe I
+	}
+	1108.7.29 = {
+		holder = 205502 #Louis VI le Gros
+	}
+	1137.8.1 = {
+		holder = 205500 #Louis VII le Jeune
+	}
+	1180.9.18 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5 as a posthumus heir, but we don't handle interregnum
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = { #corrected from 1316.6.5
+		holder = 455509 # Philippe V le Long, son of 455526
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe VI
+	}
+}
+
+# c_montlhery FORMERLY IN c_ile_de_france (barony b_montlhery became its own county; history copied from c_ile_de_france)
+c_montlhery = {
+	867.1.1 = { change_prosperity_level = 15 }	
+	1066.1.1 = { change_prosperity_level = 22 }
+	1178.1.1 = { change_prosperity_level = 48 }
+	
+	#county of Paris
+	#Karling
+	687.1.1 = {
+		holder = 131720
+	}
+	714.1.17 = {
+		holder = 131721
+	}
+	741.1.23 = {
+		holder = 144989
+	}
+	751.11.1 = {
+		liege = "k_france"
+	}
+	#Chantenois
+	752.1.1 = {
+		holder = 31700
+	}
+	769.1.1 = {
+		liege = k_lotharingia
+	}
+	779.1.2 = {
+		holder = 31701
+	}
+	
+	#Elder house of Welf
+	859.1.1 = {
+		holder = 7988
+	}
+	862.1.1 = {
+		holder = 90104	#King Charles the Bald
+		liege = k_france
+	}
+	
+	#Robertian ( = Capetians)
+	882.1.1 = {
+		holder = 6448 #Eudes I
+	}
+	888.1.1 = {
+		holder = 6442 #Robert I
+	}
+	923.1.1 = {
+		holder = 6444 #Hugues I le Grand
+	}
+	
+	#Direct Capetians
+	956.6.16 = {
+		holder = 200 #Hugues Capet
+	}
+	996.10.24 = {
+		holder = 206 #Robert II le Pieux
+	}
+	1031.7.20 = {
+		holder = 208 #Henri Ier
+	}
+	1060.8.4 = {
+		holder = 214 #Philippe I
+	}
+	1108.7.29 = {
+		holder = 205502 #Louis VI le Gros
+	}
+	1137.8.1 = {
+		holder = 205500 #Louis VII le Jeune
+	}
+	1180.9.18 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5 as a posthumus heir, but we don't handle interregnum
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = { #corrected from 1316.6.5
+		holder = 455509 # Philippe V le Long, son of 455526
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe VI
+	}
+}
+
+# c_etampes FORMERLY IN c_ile_de_france (barony b_etampes became its own county; history copied from c_ile_de_france)
+c_etampes = {
+	867.1.1 = { change_prosperity_level = 15 }	
+	1066.1.1 = { change_prosperity_level = 22 }
+	1178.1.1 = { change_prosperity_level = 48 }
+	
+	#county of Paris
+	#Karling
+	687.1.1 = {
+		holder = 131720
+	}
+	714.1.17 = {
+		holder = 131721
+	}
+	741.1.23 = {
+		holder = 144989
+	}
+	751.11.1 = {
+		liege = "k_france"
+	}
+	#Chantenois
+	752.1.1 = {
+		holder = 31700
+	}
+	769.1.1 = {
+		liege = k_lotharingia
+	}
+	779.1.2 = {
+		holder = 31701
+	}
+	
+	#Elder house of Welf
+	859.1.1 = {
+		holder = 7988
+	}
+	862.1.1 = {
+		holder = 90104	#King Charles the Bald
+		liege = k_france
+	}
+	
+	#Robertian ( = Capetians)
+	882.1.1 = {
+		holder = 6448 #Eudes I
+	}
+	888.1.1 = {
+		holder = 6442 #Robert I
+	}
+	923.1.1 = {
+		holder = 6444 #Hugues I le Grand
+	}
+	
+	#Direct Capetians
+	956.6.16 = {
+		holder = 200 #Hugues Capet
+	}
+	996.10.24 = {
+		holder = 206 #Robert II le Pieux
+	}
+	1031.7.20 = {
+		holder = 208 #Henri Ier
+	}
+	1060.8.4 = {
+		holder = 214 #Philippe I
+	}
+	1108.7.29 = {
+		holder = 205502 #Louis VI le Gros
+	}
+	1137.8.1 = {
+		holder = 205500 #Louis VII le Jeune
+	}
+	1180.9.18 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5 as a posthumus heir, but we don't handle interregnum
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = { #corrected from 1316.6.5
+		holder = 455509 # Philippe V le Long, son of 455526
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe VI
+	}
+}
+
 
 c_brie_francaise = {
+	#Karling
+	687.1.1 = {
+		holder = 131720
+	}
+	714.1.17 = {
+		holder = 131721
+	}
+	741.1.23 = {
+		holder = 144989
+	}
+	#Chantenois
+	752.1.1 = {
+		holder = 31700
+	}
+	779.1.2 = {
+		holder = 31701
+	}
+	
+	#Elder house of Welf
+	859.1.1 = {
+		holder = 7988
+	}
+	862.1.1 = {
+		holder = 90104
+	}
+	#Robertian ( = Capetians)
+	882.1.1 = {
+		holder = 6448 #Eudes I
+	}
+	888.1.1 = {
+		holder = 6442 #Robert I
+	}
+	923.1.1 = {
+		holder = 6444 #Hugues I le Grand
+	}
+	
+	#Direct Capetians
+	956.6.16 = {
+		holder = 200 #Hugues Capet
+	}
+	996.10.24 = {
+		holder = 206 #Robert II le Pieux
+	}
+	1031.7.20 = {
+		holder = 208 #Henri Ier
+	}
+	1060.8.4 = {
+		holder = 214 #Philippe I
+	}
+	1108.7.29 = {
+		holder = 205502 #Louis VI le Gros
+	}
+	1137.8.1 = {
+		holder = 205500 #Louis VII le Jeune
+	}
+	1180.9.18 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5 as a posthumus heir, but ck2 can't handle interregnum
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = { #corrected from 1316.6.5
+		holder = 455509 # Philippe V le Long, son of 455526.
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe VI
+	}
+}
+
+# c_bray FORMERLY IN c_brie_francaise (barony b_bray became its own county; history copied from c_brie_francaise)
+c_bray = {
+	#Karling
+	687.1.1 = {
+		holder = 131720
+	}
+	714.1.17 = {
+		holder = 131721
+	}
+	741.1.23 = {
+		holder = 144989
+	}
+	#Chantenois
+	752.1.1 = {
+		holder = 31700
+	}
+	779.1.2 = {
+		holder = 31701
+	}
+	
+	#Elder house of Welf
+	859.1.1 = {
+		holder = 7988
+	}
+	862.1.1 = {
+		holder = 90104
+	}
+	#Robertian ( = Capetians)
+	882.1.1 = {
+		holder = 6448 #Eudes I
+	}
+	888.1.1 = {
+		holder = 6442 #Robert I
+	}
+	923.1.1 = {
+		holder = 6444 #Hugues I le Grand
+	}
+	
+	#Direct Capetians
+	956.6.16 = {
+		holder = 200 #Hugues Capet
+	}
+	996.10.24 = {
+		holder = 206 #Robert II le Pieux
+	}
+	1031.7.20 = {
+		holder = 208 #Henri Ier
+	}
+	1060.8.4 = {
+		holder = 214 #Philippe I
+	}
+	1108.7.29 = {
+		holder = 205502 #Louis VI le Gros
+	}
+	1137.8.1 = {
+		holder = 205500 #Louis VII le Jeune
+	}
+	1180.9.18 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5 as a posthumus heir, but ck2 can't handle interregnum
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = { #corrected from 1316.6.5
+		holder = 455509 # Philippe V le Long, son of 455526.
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe VI
+	}
+}
+
+# c_nemours FORMERLY IN c_brie_francaise (barony b_nemours became its own county; history copied from c_brie_francaise)
+c_nemours = {
+	#Karling
+	687.1.1 = {
+		holder = 131720
+	}
+	714.1.17 = {
+		holder = 131721
+	}
+	741.1.23 = {
+		holder = 144989
+	}
+	#Chantenois
+	752.1.1 = {
+		holder = 31700
+	}
+	779.1.2 = {
+		holder = 31701
+	}
+	
+	#Elder house of Welf
+	859.1.1 = {
+		holder = 7988
+	}
+	862.1.1 = {
+		holder = 90104
+	}
+	#Robertian ( = Capetians)
+	882.1.1 = {
+		holder = 6448 #Eudes I
+	}
+	888.1.1 = {
+		holder = 6442 #Robert I
+	}
+	923.1.1 = {
+		holder = 6444 #Hugues I le Grand
+	}
+	
+	#Direct Capetians
+	956.6.16 = {
+		holder = 200 #Hugues Capet
+	}
+	996.10.24 = {
+		holder = 206 #Robert II le Pieux
+	}
+	1031.7.20 = {
+		holder = 208 #Henri Ier
+	}
+	1060.8.4 = {
+		holder = 214 #Philippe I
+	}
+	1108.7.29 = {
+		holder = 205502 #Louis VI le Gros
+	}
+	1137.8.1 = {
+		holder = 205500 #Louis VII le Jeune
+	}
+	1180.9.18 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5 as a posthumus heir, but ck2 can't handle interregnum
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = { #corrected from 1316.6.5
+		holder = 455509 # Philippe V le Long, son of 455526.
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe VI
+	}
+}
+
+# c_montereau FORMERLY IN c_brie_francaise (barony b_montereau became its own county; history copied from c_brie_francaise)
+c_montereau = {
 	#Karling
 	687.1.1 = {
 		holder = 131720
@@ -616,7 +1409,364 @@ c_vermandois = {
 	}
 }
 
+# c_laon FORMERLY IN c_vermandois (barony b_laon became its own county; history copied from c_vermandois)
+c_laon = {
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 29 }
+	
+	#Carolingian house of Vermandois
+	687.1.1 = {
+		holder = 131720
+	}
+	714.1.17 = {
+		holder = 131721
+	}
+	769.1.1 = {
+		holder = 6392
+	}
+	834.1.1 = {
+		liege = "k_france"
+		holder = 6398 #Pépin
+	}
+	892.1.1 = {
+		holder = 6400 #Herbert I
+	}
+	907.1.1 = {
+		holder = 6402 #Herbert II
+	}
+	943.1.1 = {
+		holder = 412 #Albert I
+	}
+	987.1.1 = {
+		holder = 414 #Albert II
+	}
+	1000.10.18 = {
+		holder = 416 #Otton de Vermandois
+	}
+	1045.1.1 = {
+		holder = 418 #Herbert IV
+	}
+	1080.1.1 = {
+		holder = 419 #Adèle de Vermandois
+	}
+	
+	#Capetian house of Vermandois
+	1085.1.1 = {
+		holder = 216 #Hugues le Grand
+	}
+	1101.10.18 = {
+		holder = 550 #Raoul de Vermandois
+	}
+	1152.10.13 = {
+		holder = 91079 #Élisabeth de Vermandois
+	}
+	1183.1.1 = {
+		holder = 212591 #Philippe I d'Alsace
+	}
+	1191.1.1 = {
+		holder = 91081 # Éléonore de Vermandois
+	}
+	
+	#de Coucy
+	1213.6.1 = {
+		holder = 204981
+	}
+	1242.1.1 = {
+		holder = 454996
+	}
+	1311.1.1 = {
+		holder = 454991
+	}
+	1322.1.24 = {
+		holder = 454990
+	}
+	1335.1.1 = {
+		holder = 454980
+	}
+}
+
+# c_guise FORMERLY IN c_vermandois (barony b_guise became its own county; history copied from c_vermandois)
+c_guise = {
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 29 }
+	
+	#Carolingian house of Vermandois
+	687.1.1 = {
+		holder = 131720
+	}
+	714.1.17 = {
+		holder = 131721
+	}
+	769.1.1 = {
+		holder = 6392
+	}
+	834.1.1 = {
+		liege = "k_france"
+		holder = 6398 #Pépin
+	}
+	892.1.1 = {
+		holder = 6400 #Herbert I
+	}
+	907.1.1 = {
+		holder = 6402 #Herbert II
+	}
+	943.1.1 = {
+		holder = 412 #Albert I
+	}
+	987.1.1 = {
+		holder = 414 #Albert II
+	}
+	1000.10.18 = {
+		holder = 416 #Otton de Vermandois
+	}
+	1045.1.1 = {
+		holder = 418 #Herbert IV
+	}
+	1080.1.1 = {
+		holder = 419 #Adèle de Vermandois
+	}
+	
+	#Capetian house of Vermandois
+	1085.1.1 = {
+		holder = 216 #Hugues le Grand
+	}
+	1101.10.18 = {
+		holder = 550 #Raoul de Vermandois
+	}
+	1152.10.13 = {
+		holder = 91079 #Élisabeth de Vermandois
+	}
+	1183.1.1 = {
+		holder = 212591 #Philippe I d'Alsace
+	}
+	1191.1.1 = {
+		holder = 91081 # Éléonore de Vermandois
+	}
+	
+	#de Coucy
+	1213.6.1 = {
+		holder = 204981
+	}
+	1242.1.1 = {
+		holder = 454996
+	}
+	1311.1.1 = {
+		holder = 454991
+	}
+	1322.1.24 = {
+		holder = 454990
+	}
+	1335.1.1 = {
+		holder = 454980
+	}
+}
+
+# c_roucy FORMERLY IN c_vermandois (barony b_roucy became its own county; history copied from c_vermandois)
+c_roucy = {
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 29 }
+	
+	#Carolingian house of Vermandois
+	687.1.1 = {
+		holder = 131720
+	}
+	714.1.17 = {
+		holder = 131721
+	}
+	769.1.1 = {
+		holder = 6392
+	}
+	834.1.1 = {
+		liege = "k_france"
+		holder = 6398 #Pépin
+	}
+	892.1.1 = {
+		holder = 6400 #Herbert I
+	}
+	907.1.1 = {
+		holder = 6402 #Herbert II
+	}
+	943.1.1 = {
+		holder = 412 #Albert I
+	}
+	987.1.1 = {
+		holder = 414 #Albert II
+	}
+	1000.10.18 = {
+		holder = 416 #Otton de Vermandois
+	}
+	1045.1.1 = {
+		holder = 418 #Herbert IV
+	}
+	1080.1.1 = {
+		holder = 419 #Adèle de Vermandois
+	}
+	
+	#Capetian house of Vermandois
+	1085.1.1 = {
+		holder = 216 #Hugues le Grand
+	}
+	1101.10.18 = {
+		holder = 550 #Raoul de Vermandois
+	}
+	1152.10.13 = {
+		holder = 91079 #Élisabeth de Vermandois
+	}
+	1183.1.1 = {
+		holder = 212591 #Philippe I d'Alsace
+	}
+	1191.1.1 = {
+		holder = 91081 # Éléonore de Vermandois
+	}
+	
+	#de Coucy
+	1213.6.1 = {
+		holder = 204981
+	}
+	1242.1.1 = {
+		holder = 454996
+	}
+	1311.1.1 = {
+		holder = 454991
+	}
+	1322.1.24 = {
+		holder = 454990
+	}
+	1335.1.1 = {
+		holder = 454980
+	}
+}
+
 c_valois = {
+	829.1.1 = {
+		holder = 7976	#Boson/Boso the Old, founder of Bosonid dynasty
+		liege = k_france
+	}
+	867.1.1 = {
+		holder = 90104	#Charles the Bald, no historical data so we give it to him to default
+	}
+	
+	915.1.1 = {	
+		holder = 40398 # Raoul I
+	}
+	926.1.1 = {	
+		holder = 40399 # Raoul II
+	}
+	943.1.1 = {	
+		holder = 40400 # Gautier I
+	}
+	992.1.1 = {
+		holder = 40402 # Gautier II
+	}
+	1024.1.1 = {
+		holder = 40416 # Dreux
+	}
+	1035.7.2 = {
+		holder = 40404 # Gautier III
+	}
+	1038.1.1 = {
+		holder = 40406 # Raoul
+	}
+	1074.1.1 = {
+		holder = 90150 #Simon
+	}
+	1077.1.1 = {
+		holder = 144235
+	}
+	1101.10.18 = {
+		holder = 550 #Raoul de Vermandois
+	}
+	1152.10.13 = {
+		holder = 91079 #Élisabeth de Vermandois
+	}
+	1191.6.19 = {
+		holder = 161394
+	}
+	1235.1.4 = {
+		holder = 161397
+	}
+	1270.4.1 = {
+		holder = 161399
+	}
+	1286.10.8 = {
+		holder = 161405
+	}
+	1302.5.1 = {
+		holder = 161406
+	}
+	1306.2.1 = {
+		holder = 161408
+	}
+}
+
+# c_crepy FORMERLY IN c_valois (barony b_crepy became its own county; history copied from c_valois)
+c_crepy = {
+	829.1.1 = {
+		holder = 7976	#Boson/Boso the Old, founder of Bosonid dynasty
+		liege = k_france
+	}
+	867.1.1 = {
+		holder = 90104	#Charles the Bald, no historical data so we give it to him to default
+	}
+	
+	915.1.1 = {	
+		holder = 40398 # Raoul I
+	}
+	926.1.1 = {	
+		holder = 40399 # Raoul II
+	}
+	943.1.1 = {	
+		holder = 40400 # Gautier I
+	}
+	992.1.1 = {
+		holder = 40402 # Gautier II
+	}
+	1024.1.1 = {
+		holder = 40416 # Dreux
+	}
+	1035.7.2 = {
+		holder = 40404 # Gautier III
+	}
+	1038.1.1 = {
+		holder = 40406 # Raoul
+	}
+	1074.1.1 = {
+		holder = 90150 #Simon
+	}
+	1077.1.1 = {
+		holder = 144235
+	}
+	1101.10.18 = {
+		holder = 550 #Raoul de Vermandois
+	}
+	1152.10.13 = {
+		holder = 91079 #Élisabeth de Vermandois
+	}
+	1191.6.19 = {
+		holder = 161394
+	}
+	1235.1.4 = {
+		holder = 161397
+	}
+	1270.4.1 = {
+		holder = 161399
+	}
+	1286.10.8 = {
+		holder = 161405
+	}
+	1302.5.1 = {
+		holder = 161406
+	}
+	1306.2.1 = {
+		holder = 161408
+	}
+}
+
+# c_coucy FORMERLY IN c_valois (barony b_coucy became its own county; history copied from c_valois)
+c_coucy = {
 	829.1.1 = {
 		holder = 7976	#Boson/Boso the Old, founder of Bosonid dynasty
 		liege = k_france
@@ -750,6 +1900,134 @@ c_amiens = {
 	}
 }
 
+# c_corbie FORMERLY IN c_amiens (barony b_corbie became its own county; history copied from c_amiens)
+c_corbie = {
+	840.1.1 = {
+		holder = 303408	#Béranger I of Amiens
+		liege = k_france
+	}
+	859.1.1 = {
+		holder = 303409	#Béranger II of Amiens
+	}
+	
+	915.1.1 = {	
+		holder = 40398 # Raoul I
+	}
+	926.1.1 = {	
+		holder = 40399 # Raoul II
+	}
+	943.1.1 = {	
+		holder = 40400 # Gautier I
+	}
+	992.1.1 = {
+		holder = 40402 # Gautier II
+	}
+	1024.1.1 = {
+		holder = 40416 # Dreux
+	}
+	1035.7.2 = {
+		holder = 40404 # Gautier III
+	}
+	1063.1.1 = {
+		holder = 40406 # Raoul
+	}
+	1074.1.1 = {
+		holder = 90150 #Simon
+	}
+	
+	1077.1.1 = {
+		holder = 144235
+	}
+	1101.10.18 = {
+		holder = 550 #Raoul de Vermandois
+	}
+	1152.10.13 = {
+		holder = 91079 #Élisabeth de Vermandois
+	}
+	1191.6.19 = {
+		holder = 161394
+	}
+	1235.1.4 = {
+		holder = 161397
+	}
+	1270.4.1 = {
+		holder = 161399
+	}
+	1286.10.8 = {
+		holder = 161405
+	}
+	1302.5.1 = {
+		holder = 161406
+	}
+	1306.2.1 = {
+		holder = 161408
+	}
+}
+
+# c_peronne FORMERLY IN c_amiens (barony b_peronne became its own county; history copied from c_amiens)
+c_peronne = {
+	840.1.1 = {
+		holder = 303408	#Béranger I of Amiens
+		liege = k_france
+	}
+	859.1.1 = {
+		holder = 303409	#Béranger II of Amiens
+	}
+	
+	915.1.1 = {	
+		holder = 40398 # Raoul I
+	}
+	926.1.1 = {	
+		holder = 40399 # Raoul II
+	}
+	943.1.1 = {	
+		holder = 40400 # Gautier I
+	}
+	992.1.1 = {
+		holder = 40402 # Gautier II
+	}
+	1024.1.1 = {
+		holder = 40416 # Dreux
+	}
+	1035.7.2 = {
+		holder = 40404 # Gautier III
+	}
+	1063.1.1 = {
+		holder = 40406 # Raoul
+	}
+	1074.1.1 = {
+		holder = 90150 #Simon
+	}
+	
+	1077.1.1 = {
+		holder = 144235
+	}
+	1101.10.18 = {
+		holder = 550 #Raoul de Vermandois
+	}
+	1152.10.13 = {
+		holder = 91079 #Élisabeth de Vermandois
+	}
+	1191.6.19 = {
+		holder = 161394
+	}
+	1235.1.4 = {
+		holder = 161397
+	}
+	1270.4.1 = {
+		holder = 161399
+	}
+	1286.10.8 = {
+		holder = 161405
+	}
+	1302.5.1 = {
+		holder = 161406
+	}
+	1306.2.1 = {
+		holder = 161408
+	}
+}
+
 c_artois = {
 	865.1.1 = {
 		liege = d_flanders
@@ -763,7 +2041,313 @@ c_artois = {
 	}
 }
 
+# c_aire FORMERLY IN c_artois (barony b_aire became its own county; history copied from c_artois)
+c_aire = {
+	865.1.1 = {
+		liege = d_flanders
+		holder = 90109 #Boudewijn
+	}
+	1035.5.30 = {
+		holder = 364 #Boudewijn
+	}
+	1168.1.4 = {
+		holder = 212591 #Philippe
+	}
+}
+
+# c_bethune FORMERLY IN c_artois (barony b_bethune became its own county; history copied from c_artois)
+c_bethune = {
+	865.1.1 = {
+		liege = d_flanders
+		holder = 90109 #Boudewijn
+	}
+	1035.5.30 = {
+		holder = 364 #Boudewijn
+	}
+	1168.1.4 = {
+		holder = 212591 #Philippe
+	}
+}
+
+# c_saint_pol FORMERLY IN c_artois (barony b_saint_pol became its own county; history copied from c_artois)
+c_saint_pol = {
+	865.1.1 = {
+		liege = d_flanders
+		holder = 90109 #Boudewijn
+	}
+	1035.5.30 = {
+		holder = 364 #Boudewijn
+	}
+	1168.1.4 = {
+		holder = 212591 #Philippe
+	}
+}
+
 c_beaumont = {
+	#Karling
+	687.1.1 = {
+		holder = 131720
+	}
+	714.1.17 = {
+		holder = 131721
+	}
+	741.1.23 = {
+		holder = 144989
+	}
+	#Chantenois
+	752.1.1 = {
+		holder = 31700
+	}
+	779.1.2 = {
+		holder = 31701
+	}
+	#Elder house of Welf
+	859.1.1 = {
+		holder = 7988
+	}
+	862.1.1 = {
+		holder = 90104
+	}
+	#Robertian ( = Capetians)
+	882.1.1 = {
+		holder = 6448 #Eudes I
+	}
+	888.1.1 = {
+		holder = 6442 #Robert I
+	}
+	923.1.1 = {
+		holder = 6444 #Hugues I le Grand
+	}
+	#Direct Capetians
+	956.6.16 = {
+		holder = 200 #Hugues Capet
+	}
+	996.10.24 = {
+		holder = 206 #Robert II le Pieux
+	}
+	1031.7.20 = {
+		holder = 208 #Henri Ier
+	}
+	1060.8.4 = {
+		holder = 214 #Philippe I
+	}
+	1108.7.29 = {
+		holder = 205502 #Louis VI le Gros
+	}
+	1137.8.1 = {
+		holder = 205500 #Louis VII le Jeune
+	}
+	1180.9.18 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = { #corrected from 1316.6.5
+		holder = 455509 # Philippe V le Long, son of 455526.
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe VI
+	}
+}
+
+# c_mantes FORMERLY IN c_beaumont (barony b_mantes became its own county; history copied from c_beaumont)
+c_mantes = {
+	#Karling
+	687.1.1 = {
+		holder = 131720
+	}
+	714.1.17 = {
+		holder = 131721
+	}
+	741.1.23 = {
+		holder = 144989
+	}
+	#Chantenois
+	752.1.1 = {
+		holder = 31700
+	}
+	779.1.2 = {
+		holder = 31701
+	}
+	#Elder house of Welf
+	859.1.1 = {
+		holder = 7988
+	}
+	862.1.1 = {
+		holder = 90104
+	}
+	#Robertian ( = Capetians)
+	882.1.1 = {
+		holder = 6448 #Eudes I
+	}
+	888.1.1 = {
+		holder = 6442 #Robert I
+	}
+	923.1.1 = {
+		holder = 6444 #Hugues I le Grand
+	}
+	#Direct Capetians
+	956.6.16 = {
+		holder = 200 #Hugues Capet
+	}
+	996.10.24 = {
+		holder = 206 #Robert II le Pieux
+	}
+	1031.7.20 = {
+		holder = 208 #Henri Ier
+	}
+	1060.8.4 = {
+		holder = 214 #Philippe I
+	}
+	1108.7.29 = {
+		holder = 205502 #Louis VI le Gros
+	}
+	1137.8.1 = {
+		holder = 205500 #Louis VII le Jeune
+	}
+	1180.9.18 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = { #corrected from 1316.6.5
+		holder = 455509 # Philippe V le Long, son of 455526.
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe VI
+	}
+}
+
+# c_beauvais FORMERLY IN c_beaumont (barony b_beauvais became its own county; history copied from c_beaumont)
+c_beauvais = {
+	#Karling
+	687.1.1 = {
+		holder = 131720
+	}
+	714.1.17 = {
+		holder = 131721
+	}
+	741.1.23 = {
+		holder = 144989
+	}
+	#Chantenois
+	752.1.1 = {
+		holder = 31700
+	}
+	779.1.2 = {
+		holder = 31701
+	}
+	#Elder house of Welf
+	859.1.1 = {
+		holder = 7988
+	}
+	862.1.1 = {
+		holder = 90104
+	}
+	#Robertian ( = Capetians)
+	882.1.1 = {
+		holder = 6448 #Eudes I
+	}
+	888.1.1 = {
+		holder = 6442 #Robert I
+	}
+	923.1.1 = {
+		holder = 6444 #Hugues I le Grand
+	}
+	#Direct Capetians
+	956.6.16 = {
+		holder = 200 #Hugues Capet
+	}
+	996.10.24 = {
+		holder = 206 #Robert II le Pieux
+	}
+	1031.7.20 = {
+		holder = 208 #Henri Ier
+	}
+	1060.8.4 = {
+		holder = 214 #Philippe I
+	}
+	1108.7.29 = {
+		holder = 205502 #Louis VI le Gros
+	}
+	1137.8.1 = {
+		holder = 205500 #Louis VII le Jeune
+	}
+	1180.9.18 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = { #corrected from 1316.6.5
+		holder = 455509 # Philippe V le Long, son of 455526.
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe VI
+	}
+}
+
+# c_montfort FORMERLY IN c_beaumont (barony b_montfort became its own county; history copied from c_beaumont)
+c_montfort = {
 	#Karling
 	687.1.1 = {
 		holder = 131720
@@ -883,6 +2467,74 @@ c_clermont = {
 	}
 }
 
+# c_noyon FORMERLY IN c_clermont (barony b_noyon became its own county; history copied from c_clermont)
+c_noyon = {
+	#No data, placeholder
+	840.1.1 = {
+		holder = 303408	#Béranger I of Amiens
+		liege = k_france
+	}
+	859.1.1 = {
+		holder = 303409	#Béranger II of Amiens
+	}
+	
+	#Start of History
+	1000.1.1 = {
+		holder = 303410	#Baudoin Ie
+	}
+	1023.1.1 = {
+		holder = 303411	#Baudoin II
+	}
+	1042.1.1 = {
+		holder = 303412	#Renaud Ie de Creil
+	}
+	
+	#House of Clermont
+	1088.1.1 = {
+		holder = french0003 # Hugues de Clermont
+	}
+	1101.1.1 = {
+		holder = clermont_1 # Renaud de Clermont
+	}
+	1162.1.1 = {
+		holder = clermont_2 # Raoul de Clermont
+	}
+}
+
+# c_saint_quentin FORMERLY IN c_clermont (barony b_saint_quentin became its own county; history copied from c_clermont)
+c_saint_quentin = {
+	#No data, placeholder
+	840.1.1 = {
+		holder = 303408	#Béranger I of Amiens
+		liege = k_france
+	}
+	859.1.1 = {
+		holder = 303409	#Béranger II of Amiens
+	}
+	
+	#Start of History
+	1000.1.1 = {
+		holder = 303410	#Baudoin Ie
+	}
+	1023.1.1 = {
+		holder = 303411	#Baudoin II
+	}
+	1042.1.1 = {
+		holder = 303412	#Renaud Ie de Creil
+	}
+	
+	#House of Clermont
+	1088.1.1 = {
+		holder = french0003 # Hugues de Clermont
+	}
+	1101.1.1 = {
+		holder = clermont_1 # Renaud de Clermont
+	}
+	1162.1.1 = {
+		holder = clermont_2 # Raoul de Clermont
+	}
+}
+
 #d_berry = {
 #}
 
@@ -926,7 +2578,303 @@ c_berry = {
 	}
 }
 
+# c_chateauroux FORMERLY IN c_berry (barony b_chateauroux became its own county; history copied from c_berry)
+c_chateauroux = {
+	867.1.1 = {
+		liege = k_france
+		holder = 90104	#No data, default to king of France
+	}
+	
+	#Barons of Châteauroux
+	915.1.1 = {
+		holder = 303424	#Ebbes "the Noble" of Deols
+	}
+	935.1.1 = {
+		holder = 303425	#Raoul I "the Great / the Large" of Deols
+	}
+	952.1.1 = {
+		holder = 303426	#Raoul II "the Bald" of Deols
+	}
+	1012.1.1 = {
+		holder = 303427	#Eudes I of Deols
+	}
+	1038.1.1 = {
+		holder = 303428	#Raoul III "the Prudent" of Deols
+	}
+	1052.1.1 = {
+		holder = 303429	#Raoul IV Thibaut of Deols
+	}
+	1099.1.1 = {
+		holder = 303430	#Raoul V "the Old" of Deols
+	}
+	1128.1.1 = {
+		holder = 303431	#Ebbes II of Deols
+	}
+	1160.1.1 = {
+		holder = 303432	#Raoul VI of Deols
+	}
+	1176.1.1 = {
+		holder = deols_1 # Denise de Deols
+		liege = k_england
+	}
+}
+
+# c_la_haye FORMERLY IN c_berry (barony b_la_haye became its own county; history copied from c_berry)
+c_la_haye = {
+	867.1.1 = {
+		liege = k_france
+		holder = 90104	#No data, default to king of France
+	}
+	
+	#Barons of Châteauroux
+	915.1.1 = {
+		holder = 303424	#Ebbes "the Noble" of Deols
+	}
+	935.1.1 = {
+		holder = 303425	#Raoul I "the Great / the Large" of Deols
+	}
+	952.1.1 = {
+		holder = 303426	#Raoul II "the Bald" of Deols
+	}
+	1012.1.1 = {
+		holder = 303427	#Eudes I of Deols
+	}
+	1038.1.1 = {
+		holder = 303428	#Raoul III "the Prudent" of Deols
+	}
+	1052.1.1 = {
+		holder = 303429	#Raoul IV Thibaut of Deols
+	}
+	1099.1.1 = {
+		holder = 303430	#Raoul V "the Old" of Deols
+	}
+	1128.1.1 = {
+		holder = 303431	#Ebbes II of Deols
+	}
+	1160.1.1 = {
+		holder = 303432	#Raoul VI of Deols
+	}
+	1176.1.1 = {
+		holder = deols_1 # Denise de Deols
+		liege = k_england
+	}
+}
+
 c_tourraine = {
+	867.1.1 = { change_prosperity_level = 9 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	860.1.1 = {
+		holder = 6440	#Robert the Strong
+		liege = d_anjou	#as March of Neustria
+	}
+	866.7.2 = {
+		holder = 168246 #Hugo 'the Abbot' Welf
+		government = ecclesiastical_government
+	}
+	886.5.12 = {
+		holder = 6448	#Eudes I of France
+		government = feudal_government
+	}
+	902.1.1 = {
+		holder = 6442	#Robert I of France
+	}
+	#Thibaud l'ancien in between
+	943.1.1 = {
+		holder = 382	#Thibaut le Tricheur
+	}
+	
+	#Thibaldiens / House of Blois
+	975.1.17 = {
+		holder = 384	#Eudes I Thibaldien
+	}	
+	
+	987.1.1 = {		#End of the march of Neustria
+		liege = k_france
+	}	
+	
+	996.1.2 = {
+		holder = 388	#Thibaud II
+	}
+	1004.1.2 = {
+		holder = 390	#Eudes II
+	}
+	1037.11.15 = {
+		holder = 394 	#Thibaut III
+	}
+	#Ingelgeriens & Plantagenêts
+	1041.1.1 = {
+		holder = 376 #Geoffroy II Martel
+	}
+	1060.1.1 = {
+		holder = 378 #Geoffroy III le Barbu
+	}
+	1066.1.1 = {
+		holder = 380 #Foulque IV le Réchin
+	}
+	1109.4.14 = {
+		holder = 223525 #Foulque V le Jeune
+	}
+	1129.1.1 = {
+		holder = 204506 #Geoffroy V le Bel
+	}
+	1151.9.7 = {
+		holder = 204500 #Henri I Courtmanteau
+	}
+	1183.1.1 = {
+		holder = 204510 #Richard I Cœur-de-Lion
+	}
+	1199.4.6 = {
+		holder = 204514 #Jean I Sans Terre
+	}
+	
+	1204.1.1 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1217.1.1 = {
+		holder = 161414
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = {
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = { #corrected from 1316.6.5
+		holder = 455509 # Philippe V le Long, son of 455526.
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	
+	#House of Valois
+	1328.2.1 = {
+		holder = 455502 #Jean II
+	}
+}
+
+# c_tourraine_barony FORMERLY IN c_tourraine (barony b_tourraine became its own county; history copied from c_tourraine)
+c_tourraine_barony = {
+	867.1.1 = { change_prosperity_level = 9 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	860.1.1 = {
+		holder = 6440	#Robert the Strong
+		liege = d_anjou	#as March of Neustria
+	}
+	866.7.2 = {
+		holder = 168246 #Hugo 'the Abbot' Welf
+		government = ecclesiastical_government
+	}
+	886.5.12 = {
+		holder = 6448	#Eudes I of France
+		government = feudal_government
+	}
+	902.1.1 = {
+		holder = 6442	#Robert I of France
+	}
+	#Thibaud l'ancien in between
+	943.1.1 = {
+		holder = 382	#Thibaut le Tricheur
+	}
+	
+	#Thibaldiens / House of Blois
+	975.1.17 = {
+		holder = 384	#Eudes I Thibaldien
+	}	
+	
+	987.1.1 = {		#End of the march of Neustria
+		liege = k_france
+	}	
+	
+	996.1.2 = {
+		holder = 388	#Thibaud II
+	}
+	1004.1.2 = {
+		holder = 390	#Eudes II
+	}
+	1037.11.15 = {
+		holder = 394 	#Thibaut III
+	}
+	#Ingelgeriens & Plantagenêts
+	1041.1.1 = {
+		holder = 376 #Geoffroy II Martel
+	}
+	1060.1.1 = {
+		holder = 378 #Geoffroy III le Barbu
+	}
+	1066.1.1 = {
+		holder = 380 #Foulque IV le Réchin
+	}
+	1109.4.14 = {
+		holder = 223525 #Foulque V le Jeune
+	}
+	1129.1.1 = {
+		holder = 204506 #Geoffroy V le Bel
+	}
+	1151.9.7 = {
+		holder = 204500 #Henri I Courtmanteau
+	}
+	1183.1.1 = {
+		holder = 204510 #Richard I Cœur-de-Lion
+	}
+	1199.4.6 = {
+		holder = 204514 #Jean I Sans Terre
+	}
+	
+	1204.1.1 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1217.1.1 = {
+		holder = 161414
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = {
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = { #corrected from 1316.6.5
+		holder = 455509 # Philippe V le Long, son of 455526.
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	
+	#House of Valois
+	1328.2.1 = {
+		holder = 455502 #Jean II
+	}
+}
+
+# c_loches FORMERLY IN c_tourraine (barony b_loches became its own county; history copied from c_tourraine)
+c_loches = {
 	867.1.1 = { change_prosperity_level = 9 }
 	1066.1.1 = { change_prosperity_level = 12 }
 	1178.1.1 = { change_prosperity_level = 14 }
@@ -1080,7 +3028,185 @@ c_blois = {
 	}
 }
 
+# c_contres FORMERLY IN c_blois (barony b_contres became its own county; history copied from c_blois)
+c_contres = {
+	834.1.1 = {
+		liege = k_france
+		holder = 163065 #Eudes
+	}
+	1037.11.15 = {
+		liege = "d_champagne"
+		holder = 394 #Thibaut I de Blois
+	}
+	1089.9.30 = {
+		holder = 205897 #Étienne-Henri I de Blois
+	}
+	1102.5.19 = {
+		holder = 91331 #Guillaume de Blois
+	}
+	1107.1.1 = {
+		holder = 205891 #Thibaut III le Grand
+	}
+	1152.1.10 = {
+		holder = 205892 # Thibaut IV le Bon
+		liege = "k_france"
+	}
+	1191.1.20 = {
+		holder = 205895 #Louis I
+	}
+	1205.4.14 = {
+		holder = 91040 #Thibaut VI
+	}
+	1218.1.1 = {
+		holder = 205894 #Marguerite de Blois
+	}
+	1230.1.1 = {
+		holder = 91061 #Marie d'Avesnes
+	}
+	1241.1.1 = {
+		holder = 91119 #Jean I de Blois-Châtillon
+	}
+	1279.12.28 = {
+		holder = 91136 #Jeanne de Blois-Châtillon
+	}
+	1292.1.1 = {
+		holder = 455782 #Hugues II de Blois-Châtillon
+	}
+	1307.1.1 = {
+		holder = 455781 #Guy I de Blois-Châtillon
+	}
+}
+
+# c_romorantin FORMERLY IN c_blois (barony b_romorantin became its own county; history copied from c_blois)
+c_romorantin = {
+	834.1.1 = {
+		liege = k_france
+		holder = 163065 #Eudes
+	}
+	1037.11.15 = {
+		liege = "d_champagne"
+		holder = 394 #Thibaut I de Blois
+	}
+	1089.9.30 = {
+		holder = 205897 #Étienne-Henri I de Blois
+	}
+	1102.5.19 = {
+		holder = 91331 #Guillaume de Blois
+	}
+	1107.1.1 = {
+		holder = 205891 #Thibaut III le Grand
+	}
+	1152.1.10 = {
+		holder = 205892 # Thibaut IV le Bon
+		liege = "k_france"
+	}
+	1191.1.20 = {
+		holder = 205895 #Louis I
+	}
+	1205.4.14 = {
+		holder = 91040 #Thibaut VI
+	}
+	1218.1.1 = {
+		holder = 205894 #Marguerite de Blois
+	}
+	1230.1.1 = {
+		holder = 91061 #Marie d'Avesnes
+	}
+	1241.1.1 = {
+		holder = 91119 #Jean I de Blois-Châtillon
+	}
+	1279.12.28 = {
+		holder = 91136 #Jeanne de Blois-Châtillon
+	}
+	1292.1.1 = {
+		holder = 455782 #Hugues II de Blois-Châtillon
+	}
+	1307.1.1 = {
+		holder = 455781 #Guy I de Blois-Châtillon
+	}
+}
+
 c_issoudun = {
+	867.1.1 = {
+		liege = k_france
+		holder = 90104	#No data, default to king of France
+	}
+	
+	#Barons of Châteauroux
+	915.1.1 = {
+		holder = 303424	#Ebbes "the Noble" of Deols
+	}
+	935.1.1 = {
+		holder = 303425	#Raoul I "the Great / the Large" of Deols
+	}
+	952.1.1 = {
+		holder = 303426	#Raoul II "the Bald" of Deols
+	}
+	1012.1.1 = {
+		holder = 303427	#Eudes I of Deols
+	}
+	1038.1.1 = {
+		holder = 303428	#Raoul III "the Prudent" of Deols
+	}
+	1052.1.1 = {
+		holder = 303429	#Raoul IV Thibaut of Deols
+	}
+	1099.1.1 = {
+		holder = 303430	#Raoul V "the Old" of Deols
+	}
+	1128.1.1 = {
+		holder = 303431	#Ebbes II of Deols
+	}
+	1160.1.1 = {
+		holder = 303432	#Raoul VI of Deols
+	}
+	1176.1.1 = {
+		holder = deols_1 # Denise de Deols
+	}
+}
+
+# c_valencay FORMERLY IN c_issoudun (barony b_valencay became its own county; history copied from c_issoudun)
+c_valencay = {
+	867.1.1 = {
+		liege = k_france
+		holder = 90104	#No data, default to king of France
+	}
+	
+	#Barons of Châteauroux
+	915.1.1 = {
+		holder = 303424	#Ebbes "the Noble" of Deols
+	}
+	935.1.1 = {
+		holder = 303425	#Raoul I "the Great / the Large" of Deols
+	}
+	952.1.1 = {
+		holder = 303426	#Raoul II "the Bald" of Deols
+	}
+	1012.1.1 = {
+		holder = 303427	#Eudes I of Deols
+	}
+	1038.1.1 = {
+		holder = 303428	#Raoul III "the Prudent" of Deols
+	}
+	1052.1.1 = {
+		holder = 303429	#Raoul IV Thibaut of Deols
+	}
+	1099.1.1 = {
+		holder = 303430	#Raoul V "the Old" of Deols
+	}
+	1128.1.1 = {
+		holder = 303431	#Ebbes II of Deols
+	}
+	1160.1.1 = {
+		holder = 303432	#Raoul VI of Deols
+	}
+	1176.1.1 = {
+		holder = deols_1 # Denise de Deols
+	}
+}
+
+# c_bourges FORMERLY IN c_issoudun (barony b_bourges became its own county; history copied from c_issoudun)
+c_bourges = {
 	867.1.1 = {
 		liege = k_france
 		holder = 90104	#No data, default to king of France
@@ -1234,7 +3360,415 @@ c_anjou = {
 	}
 }
 
+# c_luigne FORMERLY IN c_anjou (barony b_luigne became its own county; history copied from c_anjou)
+c_luigne = {
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	853.1.1 = {
+		liege = "d_anjou"	#as the March of Neustria against the bretons
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 6448	#Eudes, future Eudes I of France
+	}
+	
+	#House Ingelger
+	890.1.1 = {
+		holder = 168061 #Ingelger
+		liege = k_france
+	}
+	929.1.1 = {
+		holder = 1799 #Foulques I le Roux
+	}
+	942.1.1 = {
+		holder = 370 #Foulque II le Bon
+	}
+	958.11.11 = {
+		holder = 372 #Geoffroy I Grisegonelle
+	}
+	987.7.21 = {
+		holder = 374 #Foulque III Nerra
+	}
+	1040.6.21 = {
+		holder = 376 #Geoffroy II Martel
+	}
+	1060.1.1 = {
+		holder = 378 #Geoffroy III le Barbu
+	}
+	1068.1.1 = {
+		holder = 380 #Foulque IV le Réchin
+	}
+	1103.1.1 = {
+		holder = 183345 #Geoffroy IV Martel
+	}
+	1106.5.19 = {
+		holder = 380 #Foulque IV le Réchin (restored)
+	}
+	1109.4.14 = {
+		holder = 223525 #Foulque V le Jeune
+	}
+	1129.1.1 = {
+		holder = 204506 #Geoffroy V le Bel
+	}
+	1151.9.7 = {
+		holder = 204500 #Henri I Courtmanteau
+	}
+	1183.1.1 = {
+		holder = 204510 #Richard I Cœur-de-Lion
+	}
+	1199.4.6 = {
+		holder = 204505 #Arthur I de Bretagne
+	}
+	1203.1.1 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455406 #Charles I
+	}
+	1285.1.7 = {
+		holder = 461710 #Charles II
+	}
+	1290.8.16 = {
+		holder = 455512 #Marguerite
+	}
+	1299.12.13 = {
+		holder = 455500 #Philippe
+	}
+	1328.4.1 = {
+		holder = 455502 #Jean II
+	}
+}
+
+# c_la_fleche FORMERLY IN c_anjou (barony b_la_fleche became its own county; history copied from c_anjou)
+c_la_fleche = {
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	853.1.1 = {
+		liege = "d_anjou"	#as the March of Neustria against the bretons
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 6448	#Eudes, future Eudes I of France
+	}
+	
+	#House Ingelger
+	890.1.1 = {
+		holder = 168061 #Ingelger
+		liege = k_france
+	}
+	929.1.1 = {
+		holder = 1799 #Foulques I le Roux
+	}
+	942.1.1 = {
+		holder = 370 #Foulque II le Bon
+	}
+	958.11.11 = {
+		holder = 372 #Geoffroy I Grisegonelle
+	}
+	987.7.21 = {
+		holder = 374 #Foulque III Nerra
+	}
+	1040.6.21 = {
+		holder = 376 #Geoffroy II Martel
+	}
+	1060.1.1 = {
+		holder = 378 #Geoffroy III le Barbu
+	}
+	1068.1.1 = {
+		holder = 380 #Foulque IV le Réchin
+	}
+	1103.1.1 = {
+		holder = 183345 #Geoffroy IV Martel
+	}
+	1106.5.19 = {
+		holder = 380 #Foulque IV le Réchin (restored)
+	}
+	1109.4.14 = {
+		holder = 223525 #Foulque V le Jeune
+	}
+	1129.1.1 = {
+		holder = 204506 #Geoffroy V le Bel
+	}
+	1151.9.7 = {
+		holder = 204500 #Henri I Courtmanteau
+	}
+	1183.1.1 = {
+		holder = 204510 #Richard I Cœur-de-Lion
+	}
+	1199.4.6 = {
+		holder = 204505 #Arthur I de Bretagne
+	}
+	1203.1.1 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455406 #Charles I
+	}
+	1285.1.7 = {
+		holder = 461710 #Charles II
+	}
+	1290.8.16 = {
+		holder = 455512 #Marguerite
+	}
+	1299.12.13 = {
+		holder = 455500 #Philippe
+	}
+	1328.4.1 = {
+		holder = 455502 #Jean II
+	}
+}
+
+# c_le_lude FORMERLY IN c_anjou (barony b_le_lude became its own county; history copied from c_anjou)
+c_le_lude = {
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	853.1.1 = {
+		liege = "d_anjou"	#as the March of Neustria against the bretons
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 6448	#Eudes, future Eudes I of France
+	}
+	
+	#House Ingelger
+	890.1.1 = {
+		holder = 168061 #Ingelger
+		liege = k_france
+	}
+	929.1.1 = {
+		holder = 1799 #Foulques I le Roux
+	}
+	942.1.1 = {
+		holder = 370 #Foulque II le Bon
+	}
+	958.11.11 = {
+		holder = 372 #Geoffroy I Grisegonelle
+	}
+	987.7.21 = {
+		holder = 374 #Foulque III Nerra
+	}
+	1040.6.21 = {
+		holder = 376 #Geoffroy II Martel
+	}
+	1060.1.1 = {
+		holder = 378 #Geoffroy III le Barbu
+	}
+	1068.1.1 = {
+		holder = 380 #Foulque IV le Réchin
+	}
+	1103.1.1 = {
+		holder = 183345 #Geoffroy IV Martel
+	}
+	1106.5.19 = {
+		holder = 380 #Foulque IV le Réchin (restored)
+	}
+	1109.4.14 = {
+		holder = 223525 #Foulque V le Jeune
+	}
+	1129.1.1 = {
+		holder = 204506 #Geoffroy V le Bel
+	}
+	1151.9.7 = {
+		holder = 204500 #Henri I Courtmanteau
+	}
+	1183.1.1 = {
+		holder = 204510 #Richard I Cœur-de-Lion
+	}
+	1199.4.6 = {
+		holder = 204505 #Arthur I de Bretagne
+	}
+	1203.1.1 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455406 #Charles I
+	}
+	1285.1.7 = {
+		holder = 461710 #Charles II
+	}
+	1290.8.16 = {
+		holder = 455512 #Marguerite
+	}
+	1299.12.13 = {
+		holder = 455500 #Philippe
+	}
+	1328.4.1 = {
+		holder = 455502 #Jean II
+	}
+}
+
+# c_craon FORMERLY IN c_anjou (barony b_craon became its own county; history copied from c_anjou)
+c_craon = {
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	853.1.1 = {
+		liege = "d_anjou"	#as the March of Neustria against the bretons
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 6448	#Eudes, future Eudes I of France
+	}
+	
+	#House Ingelger
+	890.1.1 = {
+		holder = 168061 #Ingelger
+		liege = k_france
+	}
+	929.1.1 = {
+		holder = 1799 #Foulques I le Roux
+	}
+	942.1.1 = {
+		holder = 370 #Foulque II le Bon
+	}
+	958.11.11 = {
+		holder = 372 #Geoffroy I Grisegonelle
+	}
+	987.7.21 = {
+		holder = 374 #Foulque III Nerra
+	}
+	1040.6.21 = {
+		holder = 376 #Geoffroy II Martel
+	}
+	1060.1.1 = {
+		holder = 378 #Geoffroy III le Barbu
+	}
+	1068.1.1 = {
+		holder = 380 #Foulque IV le Réchin
+	}
+	1103.1.1 = {
+		holder = 183345 #Geoffroy IV Martel
+	}
+	1106.5.19 = {
+		holder = 380 #Foulque IV le Réchin (restored)
+	}
+	1109.4.14 = {
+		holder = 223525 #Foulque V le Jeune
+	}
+	1129.1.1 = {
+		holder = 204506 #Geoffroy V le Bel
+	}
+	1151.9.7 = {
+		holder = 204500 #Henri I Courtmanteau
+	}
+	1183.1.1 = {
+		holder = 204510 #Richard I Cœur-de-Lion
+	}
+	1199.4.6 = {
+		holder = 204505 #Arthur I de Bretagne
+	}
+	1203.1.1 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455406 #Charles I
+	}
+	1285.1.7 = {
+		holder = 461710 #Charles II
+	}
+	1290.8.16 = {
+		holder = 455512 #Marguerite
+	}
+	1299.12.13 = {
+		holder = 455500 #Philippe
+	}
+	1328.4.1 = {
+		holder = 455502 #Jean II
+	}
+}
+
 c_saumur = {
+	853.1.1 = {
+		liege = "d_anjou"	#as the March of Neustria against the bretons
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 6448	#Eudes, future Eudes I of France
+	}
+	
+	#House Ingelger
+	890.1.1 = {
+		holder = 168061 #Ingelger
+		liege = k_france
+	}
+	929.1.1 = {
+		holder = 1799 #Foulques I le Roux
+	}
+	942.1.1 = {
+		holder = 370 #Foulque II le Bon
+	}
+	958.11.11 = {
+		holder = 372 #Geoffroy I Grisegonelle
+	}
+	987.7.21 = {
+		holder = 374 #Foulque III Nerra
+	}
+	1040.6.21 = {
+		holder = 376 #Geoffroy II Martel
+	}
+	1060.1.1 = {
+		holder = 378 #Geoffroy III le Barbu
+	}
+	1068.1.1 = {
+		holder = 380 #Foulque IV le Réchin
+	}
+	1103.1.1 = {
+		holder = 183345 #Geoffroy IV Martel
+	}
+	1106.5.19 = {
+		holder = 380 #Foulque IV le Réchin (restored)
+	}
+	1109.4.14 = {
+		holder = 223525 #Foulque V le Jeune
+	}
+	1129.1.1 = {
+		holder = 204506 #Geoffroy V le Bel
+	}
+	1151.9.7 = {
+		holder = 204500 #Henri I Courtmanteau
+	}
+	1183.1.1 = {
+		holder = 204510 #Richard I Cœur-de-Lion
+	}
+	1199.4.6 = {
+		holder = 204505 #Arthur I de Bretagne
+	}
+	1203.1.1 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455406 #Charles I
+	}
+	1285.1.7 = {
+		holder = 461710 #Charles II
+	}
+	1290.8.16 = {
+		holder = 455512 #Marguerite
+	}
+	1299.12.13 = {
+		holder = 455500 #Philippe
+	}
+	1328.4.1 = {
+		holder = 455502 #Jean II
+	}
+}
+
+# c_melay FORMERLY IN c_saumur (barony b_melay became its own county; history copied from c_saumur)
+c_melay = {
 	853.1.1 = {
 		liege = "d_anjou"	#as the March of Neustria against the bretons
 		holder = 6440 #Robert le fort
@@ -1427,8 +3961,464 @@ c_maine = {
 	}
 }
 
+# c_courcillon FORMERLY IN c_maine (barony b_courcillon became its own county; history copied from c_maine)
+c_courcillon = {
+	820.1.1 = {
+		holder = 168020	#Rorgon I
+		liege = k_france
+	}
+	839.6.16 = {
+		holder = 168019	#Gauzbert I the Young
+	}
+	851.1.1 = {
+		holder = 168030 #Rorgon II, brother of 168027
+	}
+	853.1.1 = {
+		liege = "d_normandy"	#as March of Neustria
+	}
+	865.1.1 = {
+		holder = 168027	#Gauzfrid Rorgonide, marquis of Neustria
+	}
+	#878.1.1 = {
+	#	holder = _ #Ragenold, possible son of Renaud of Hebrauges
+	#}
+	896.1.1 = {	#we kill d_normandy as march of Neustria here
+		liege = k_france
+	}
+	
+	#Contested
+	#886 - Roger Hugonid, count of Maine
+	#893 - Gauzlin II Rorgonid, son of Gauzfrid of Maine
+	#895 - Roger Hugonid, count of Maine again
+	
+	914.1.1 = 	{
+		holder = 144952	#Hughes I
+	}
+	931.3.26 = {
+		holder = 144951	#Hughes II
+	}
+	992.1.1 = {
+		holder = 1354	#Hughes III
+	}
+	1016.7.6 = {
+		holder = 1358	#Herbet I "Eveille-Chien" / "Wakedog"
+	}
+	1036.1.1 = {
+		holder = 1356	#Hughes IV
+	}
+	1051.3.26 = {
+		holder = 144954	#Herbert II
+	}
+	
+	#Contested
+	1062.3.9 = {
+		holder = 40404 # Gautier III of Vexin
+	}
+	1063.1.1 = {
+		liege = "d_normandy"
+		holder = 142 #Robert I Courteheuse
+	}
+	1093.1.1 = {
+		liege = "k_france"
+		holder = 232008 #Élie I de Beaugency
+	}
+	1110.1.1 = {
+		holder = 232009 #Erembourg
+	}
+	1126.1.1 = {
+		holder = 204506 #Geoffroy V le Bel
+	}
+	1151.1.15 = {
+		holder = 204500 #Henri II Plantagenêt
+	}
+	1154.9.7 = {
+		liege = k_england
+	}
+	1156.1.1 = {
+		holder = 103000 #Geoffroy VI
+	}
+	1158.7.27 = {
+		holder = 204500 #Henri II Plantagenêt
+	}
+	1169.1.1 = {
+		holder = 204508 #Henri le Jeune
+	}
+	1183.1.1 = {
+		holder = 204510 #Richard Cœur de Lion
+	}
+	1199.4.6 = {
+		holder = 204514 #Jean I Sans Terre
+	}
+	
+	#Capetians
+	1204.1.1 = {
+		liege = "k_france"
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.18 = {
+		holder = 455406 #Charles I
+	}
+	1285.1.7 = {
+		holder = 461710 #Charles II
+	}
+	1290.8.16 = {
+		holder = 455512 #Marguerite
+	}
+	1299.12.13 = {
+		holder = 455500 #Philippe
+	}
+	1328.4.1 = {
+		holder = 455502 #Jean II
+	}
+}
+
+# c_sarthe FORMERLY IN c_maine (barony b_sarthe became its own county; history copied from c_maine)
+c_sarthe = {
+	820.1.1 = {
+		holder = 168020	#Rorgon I
+		liege = k_france
+	}
+	839.6.16 = {
+		holder = 168019	#Gauzbert I the Young
+	}
+	851.1.1 = {
+		holder = 168030 #Rorgon II, brother of 168027
+	}
+	853.1.1 = {
+		liege = "d_normandy"	#as March of Neustria
+	}
+	865.1.1 = {
+		holder = 168027	#Gauzfrid Rorgonide, marquis of Neustria
+	}
+	#878.1.1 = {
+	#	holder = _ #Ragenold, possible son of Renaud of Hebrauges
+	#}
+	896.1.1 = {	#we kill d_normandy as march of Neustria here
+		liege = k_france
+	}
+	
+	#Contested
+	#886 - Roger Hugonid, count of Maine
+	#893 - Gauzlin II Rorgonid, son of Gauzfrid of Maine
+	#895 - Roger Hugonid, count of Maine again
+	
+	914.1.1 = 	{
+		holder = 144952	#Hughes I
+	}
+	931.3.26 = {
+		holder = 144951	#Hughes II
+	}
+	992.1.1 = {
+		holder = 1354	#Hughes III
+	}
+	1016.7.6 = {
+		holder = 1358	#Herbet I "Eveille-Chien" / "Wakedog"
+	}
+	1036.1.1 = {
+		holder = 1356	#Hughes IV
+	}
+	1051.3.26 = {
+		holder = 144954	#Herbert II
+	}
+	
+	#Contested
+	1062.3.9 = {
+		holder = 40404 # Gautier III of Vexin
+	}
+	1063.1.1 = {
+		liege = "d_normandy"
+		holder = 142 #Robert I Courteheuse
+	}
+	1093.1.1 = {
+		liege = "k_france"
+		holder = 232008 #Élie I de Beaugency
+	}
+	1110.1.1 = {
+		holder = 232009 #Erembourg
+	}
+	1126.1.1 = {
+		holder = 204506 #Geoffroy V le Bel
+	}
+	1151.1.15 = {
+		holder = 204500 #Henri II Plantagenêt
+	}
+	1154.9.7 = {
+		liege = k_england
+	}
+	1156.1.1 = {
+		holder = 103000 #Geoffroy VI
+	}
+	1158.7.27 = {
+		holder = 204500 #Henri II Plantagenêt
+	}
+	1169.1.1 = {
+		holder = 204508 #Henri le Jeune
+	}
+	1183.1.1 = {
+		holder = 204510 #Richard Cœur de Lion
+	}
+	1199.4.6 = {
+		holder = 204514 #Jean I Sans Terre
+	}
+	
+	#Capetians
+	1204.1.1 = {
+		liege = "k_france"
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.18 = {
+		holder = 455406 #Charles I
+	}
+	1285.1.7 = {
+		holder = 461710 #Charles II
+	}
+	1290.8.16 = {
+		holder = 455512 #Marguerite
+	}
+	1299.12.13 = {
+		holder = 455500 #Philippe
+	}
+	1328.4.1 = {
+		holder = 455502 #Jean II
+	}
+}
+
 
 c_sable = {
+	820.1.1 = {
+		holder = 168020	#Rorgon I
+		liege = k_france
+	}
+	839.6.16 = {
+		holder = 168019	#Gauzbert I the Young
+	}
+	851.1.1 = {
+		holder = 168030 #Rorgon II, brother of 168027
+	}
+	853.1.1 = {
+		liege = "d_normandy"	#as March of Neustria
+	}
+	865.1.1 = {
+		holder = 168027	#Gauzfrid Rorgonide, marquis of Neustria
+	}
+	#878.1.1 = {
+	#	holder = _ #Ragenold, possible son of Renaud of Hebrauges
+	#}
+	896.1.1 = {	#we kill d_normandy as march of Neustria here
+		liege = k_france
+	}
+	
+	#Contested
+	#886 - Roger Hugonid, count of Maine
+	#893 - Gauzlin II Rorgonid, son of Gauzfrid of Maine
+	#895 - Roger Hugonid, count of Maine again
+	
+	914.1.1 = 	{
+		holder = 144952	#Hughes I
+	}
+	931.3.26 = {
+		holder = 144951	#Hughes II
+	}
+	992.1.1 = {
+		holder = 1354	#Hughes III
+	}
+	1016.7.6 = {
+		holder = 1358	#Herbet I "Eveille-Chien" / "Wakedog"
+	}
+	1036.1.1 = {
+		holder = 1356	#Hughes IV
+	}
+	1051.3.26 = {
+		holder = 144954	#Herbert II
+	}
+	
+	#Contested
+	1062.3.9 = {
+		holder = 40404 # Gautier III of Vexin
+	}
+	1063.1.1 = {
+		liege = "d_normandy"
+		holder = 142 #Robert I Courteheuse
+	}
+	1093.1.1 = {
+		liege = "k_france"
+		holder = 232008 #Élie I de Beaugency
+	}
+	1110.1.1 = {
+		holder = 232009 #Erembourg
+	}
+	1126.1.1 = {
+		holder = 204506 #Geoffroy V le Bel
+	}
+	1151.1.15 = {
+		holder = 204500 #Henri II Plantagenêt
+	}
+	1154.9.7 = {
+		liege = k_england
+	}
+	1156.1.1 = {
+		holder = 103000 #Geoffroy VI
+	}
+	1158.7.27 = {
+		holder = 204500 #Henri II Plantagenêt
+	}
+	1169.1.1 = {
+		holder = 204508 #Henri le Jeune
+	}
+	1183.1.1 = {
+		holder = 204510 #Richard Cœur de Lion
+	}
+	1199.4.6 = {
+		holder = 204514 #Jean I Sans Terre
+	}
+	
+	#Capetians
+	1204.1.1 = {
+		liege = "k_france"
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.18 = {
+		holder = 455406 #Charles I
+	}
+	1285.1.7 = {
+		holder = 461710 #Charles II
+	}
+	1290.8.16 = {
+		holder = 455512 #Marguerite
+	}
+	1299.12.13 = {
+		holder = 455500 #Philippe
+	}
+	1328.4.1 = {
+		holder = 455502 #Jean II
+	}
+}
+
+# c_mayenne FORMERLY IN c_sable (barony b_mayenne became its own county; history copied from c_sable)
+c_mayenne = {
+	820.1.1 = {
+		holder = 168020	#Rorgon I
+		liege = k_france
+	}
+	839.6.16 = {
+		holder = 168019	#Gauzbert I the Young
+	}
+	851.1.1 = {
+		holder = 168030 #Rorgon II, brother of 168027
+	}
+	853.1.1 = {
+		liege = "d_normandy"	#as March of Neustria
+	}
+	865.1.1 = {
+		holder = 168027	#Gauzfrid Rorgonide, marquis of Neustria
+	}
+	#878.1.1 = {
+	#	holder = _ #Ragenold, possible son of Renaud of Hebrauges
+	#}
+	896.1.1 = {	#we kill d_normandy as march of Neustria here
+		liege = k_france
+	}
+	
+	#Contested
+	#886 - Roger Hugonid, count of Maine
+	#893 - Gauzlin II Rorgonid, son of Gauzfrid of Maine
+	#895 - Roger Hugonid, count of Maine again
+	
+	914.1.1 = 	{
+		holder = 144952	#Hughes I
+	}
+	931.3.26 = {
+		holder = 144951	#Hughes II
+	}
+	992.1.1 = {
+		holder = 1354	#Hughes III
+	}
+	1016.7.6 = {
+		holder = 1358	#Herbet I "Eveille-Chien" / "Wakedog"
+	}
+	1036.1.1 = {
+		holder = 1356	#Hughes IV
+	}
+	1051.3.26 = {
+		holder = 144954	#Herbert II
+	}
+	
+	#Contested
+	1062.3.9 = {
+		holder = 40404 # Gautier III of Vexin
+	}
+	1063.1.1 = {
+		liege = "d_normandy"
+		holder = 142 #Robert I Courteheuse
+	}
+	1093.1.1 = {
+		liege = "k_france"
+		holder = 232008 #Élie I de Beaugency
+	}
+	1110.1.1 = {
+		holder = 232009 #Erembourg
+	}
+	1126.1.1 = {
+		holder = 204506 #Geoffroy V le Bel
+	}
+	1151.1.15 = {
+		holder = 204500 #Henri II Plantagenêt
+	}
+	1154.9.7 = {
+		liege = k_england
+	}
+	1156.1.1 = {
+		holder = 103000 #Geoffroy VI
+	}
+	1158.7.27 = {
+		holder = 204500 #Henri II Plantagenêt
+	}
+	1169.1.1 = {
+		holder = 204508 #Henri le Jeune
+	}
+	1183.1.1 = {
+		holder = 204510 #Richard Cœur de Lion
+	}
+	1199.4.6 = {
+		holder = 204514 #Jean I Sans Terre
+	}
+	
+	#Capetians
+	1204.1.1 = {
+		liege = "k_france"
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.18 = {
+		holder = 455406 #Charles I
+	}
+	1285.1.7 = {
+		holder = 461710 #Charles II
+	}
+	1290.8.16 = {
+		holder = 455512 #Marguerite
+	}
+	1299.12.13 = {
+		holder = 455500 #Philippe
+	}
+	1328.4.1 = {
+		holder = 455502 #Jean II
+	}
+}
+
+# c_laval FORMERLY IN c_sable (barony b_laval became its own county; history copied from c_sable)
+c_laval = {
 	820.1.1 = {
 		holder = 168020	#Rorgon I
 		liege = k_france
@@ -1749,6 +4739,158 @@ c_rouen = {
 	}
 }
 
+# c_gisors FORMERLY IN c_rouen (barony b_gisors became its own county; history copied from c_rouen)
+c_gisors = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 29 }
+	
+	853.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 168041
+		liege = "d_normandy"	#as March of Neustria against the Normands/Vikings
+	}
+	989.1.1 = {
+		liege = "d_normandy"
+		holder = 260 #Robert le Danois
+	}
+	1037.1.1 = {
+		holder = 20112 #Richard d'Évreux
+	}
+	1067.1.1 = {
+		holder = 10016 #Guillaume d'Évreux
+	}
+	1118.1.1 = {
+		holder = 41222 #Amaury III de Montfort
+	}
+	1137.1.1 = {
+		holder = 91201 #Amaury IV
+	}
+	1140.1.1 = {
+		holder = 205822 #Simon III de Montfort
+	}
+	1154.1.1 = {
+		holder = harcourt_1 # Robert d'Harcourt, as lord of Harcourt
+	}
+	1181.1.1 = {
+		holder = 205821 #Amaury V de Montfort
+	}
+	1182.1.1 = {
+		holder = 205820 #Amaury VI de Montfort
+	}
+	1195.1.1 = {
+		holder = 204514 #Jean I Sans Terre
+	}
+	1200.1.1 = {
+		liege = "k_france"
+		holder = 205506 # Philippe II Auguste
+	}
+	1204.1.1 = {
+		liege = "d_normandy"
+	}
+	1212.1.1 = {
+		holder = 91030 #Philippe Hurepel
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1298.1.1 = {
+		holder = 455811 #Louis de France
+	}
+	1319.5.19 = {
+		liege = "k_navarra"
+		holder = 455810 #Philippe d'Évreux
+	}
+}
+
+# c_harcourt FORMERLY IN c_rouen (barony b_harcourt became its own county; history copied from c_rouen)
+c_harcourt = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 29 }
+	
+	853.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 168041
+		liege = "d_normandy"	#as March of Neustria against the Normands/Vikings
+	}
+	989.1.1 = {
+		liege = "d_normandy"
+		holder = 260 #Robert le Danois
+	}
+	1037.1.1 = {
+		holder = 20112 #Richard d'Évreux
+	}
+	1067.1.1 = {
+		holder = 10016 #Guillaume d'Évreux
+	}
+	1118.1.1 = {
+		holder = 41222 #Amaury III de Montfort
+	}
+	1137.1.1 = {
+		holder = 91201 #Amaury IV
+	}
+	1140.1.1 = {
+		holder = 205822 #Simon III de Montfort
+	}
+	1154.1.1 = {
+		holder = harcourt_1 # Robert d'Harcourt, as lord of Harcourt
+	}
+	1181.1.1 = {
+		holder = 205821 #Amaury V de Montfort
+	}
+	1182.1.1 = {
+		holder = 205820 #Amaury VI de Montfort
+	}
+	1195.1.1 = {
+		holder = 204514 #Jean I Sans Terre
+	}
+	1200.1.1 = {
+		liege = "k_france"
+		holder = 205506 # Philippe II Auguste
+	}
+	1204.1.1 = {
+		liege = "d_normandy"
+	}
+	1212.1.1 = {
+		holder = 91030 #Philippe Hurepel
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1298.1.1 = {
+		holder = 455811 #Louis de France
+	}
+	1319.5.19 = {
+		liege = "k_navarra"
+		holder = 455810 #Philippe d'Évreux
+	}
+}
+
 c_evreux = {
 	750.1.1 = {
 		liege = "k_france"
@@ -1821,7 +4963,313 @@ c_evreux = {
 	}
 }
 
+# c_vernon FORMERLY IN c_evreux (barony b_vernon became its own county; history copied from c_evreux)
+c_vernon = {
+	750.1.1 = {
+		liege = "k_france"
+		holder = 91476 #Australdis, historical placeholder
+	}
+	853.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 168041
+		liege = "d_normandy"	#as March of Neustria against the Normands/Vikings
+	}
+	989.1.1 = {
+		liege = "d_normandy"
+		holder = 260 #Robert le Danois
+	}
+	1037.1.1 = {
+		holder = 20112 #Richard d'Évreux
+	}
+	1067.1.1 = {
+		holder = 10016 #Guillaume d'Évreux
+	}
+	1118.1.1 = {
+		holder = 41222 #Amaury III de Montfort
+	}
+	1137.1.1 = {
+		holder = 91201 #Amaury IV
+	}
+	1140.1.1 = {
+		holder = 205822 #Simon III de Montfort
+	}
+	1181.1.1 = {
+		holder = 205821 #Amaury V de Montfort
+	}
+	1182.1.1 = {
+		holder = 205820 #Amaury VI de Montfort
+	}
+	1195.1.1 = {
+		holder = 204514 #Jean I Sans Terre
+	}
+	1200.1.1 = {
+		liege = "k_france"
+		holder = 205506 # Philippe II Auguste
+	}
+	1204.1.1 = {
+		liege = "d_normandy"
+	}
+	1212.1.1 = {
+		holder = 91030 #Philippe Hurepel
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1298.1.1 = {
+		holder = 455811 #Louis de France
+	}
+	1319.5.19 = {
+		liege = "k_navarra"
+		holder = 455810 #Philippe d'Évreux
+	}
+}
+
+# c_verneuil FORMERLY IN c_evreux (barony b_verneuil became its own county; history copied from c_evreux)
+c_verneuil = {
+	750.1.1 = {
+		liege = "k_france"
+		holder = 91476 #Australdis, historical placeholder
+	}
+	853.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 168041
+		liege = "d_normandy"	#as March of Neustria against the Normands/Vikings
+	}
+	989.1.1 = {
+		liege = "d_normandy"
+		holder = 260 #Robert le Danois
+	}
+	1037.1.1 = {
+		holder = 20112 #Richard d'Évreux
+	}
+	1067.1.1 = {
+		holder = 10016 #Guillaume d'Évreux
+	}
+	1118.1.1 = {
+		holder = 41222 #Amaury III de Montfort
+	}
+	1137.1.1 = {
+		holder = 91201 #Amaury IV
+	}
+	1140.1.1 = {
+		holder = 205822 #Simon III de Montfort
+	}
+	1181.1.1 = {
+		holder = 205821 #Amaury V de Montfort
+	}
+	1182.1.1 = {
+		holder = 205820 #Amaury VI de Montfort
+	}
+	1195.1.1 = {
+		holder = 204514 #Jean I Sans Terre
+	}
+	1200.1.1 = {
+		liege = "k_france"
+		holder = 205506 # Philippe II Auguste
+	}
+	1204.1.1 = {
+		liege = "d_normandy"
+	}
+	1212.1.1 = {
+		holder = 91030 #Philippe Hurepel
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1298.1.1 = {
+		holder = 455811 #Louis de France
+	}
+	1319.5.19 = {
+		liege = "k_navarra"
+		holder = 455810 #Philippe d'Évreux
+	}
+}
+
 c_bayeux = {
+	#county of Mortain
+	740.1.1 = {
+		liege = "k_france"
+		holder = 91474 #Wildo, historical placeholder
+	}
+	853.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 168041
+		liege = "d_normandy"	#as March of Neustria against the Normands/Vikings
+	}
+	
+	1049.1.1 = {
+		liege = "d_normandy"
+		holder = 148 #Odo de Bayeux
+		government = ecclesiastical_government
+	}
+	
+	1090.12.9 = {
+		holder = 158 #Guillaume de Mortain
+		government = feudal_government
+	}
+	1106.1.1 = {
+		holder = 91197 #Robert II le Vieux
+	}
+	1112.1.1 = {
+		holder = 205851 #Étienne de Blois
+	}
+	1120.11.25 = {
+		holder = 82062 # Ranulf (I) de Briquessart, 3rd Earl of Chester
+	}
+	1129.1.10 = {
+		holder = 204687 # Ranulf (II) de Briquessart, 4th Earl of Chester
+	}
+	1153.12.16 = {
+		holder = 204685 # Hugh de Briquessart, 5th Earl of Chester
+	}
+	1189.1.1 = {
+		holder = 204514 #Jean I Sans Terre
+	}
+	1204.1.1 = {
+		holder = 205506 # Philippe I Auguste
+	}
+	1209.1.1 = {
+		holder = 91194 #Renaud de Dammartin
+	}
+	1212.1.1 = {
+		liege = d_normandy
+		holder = 91030 #Philippe Hurepel
+	}
+	1234.1.18 = {
+		holder = 91196 #Aubry de Dammartin
+	}
+	
+	1240.1.1 = {
+		holder = 91195 #Jeanne de Dammartin
+	}
+	
+	1252.1.14 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe II le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe III le Bel
+	}
+	1298.1.1 = {
+		holder = 455811 #Louis de France
+	}
+	1319.5.19 = {
+		liege = "k_navarra"
+		holder = 455810 #Philippe d'Évreux
+	}
+}
+
+# c_caen FORMERLY IN c_bayeux (barony b_caen became its own county; history copied from c_bayeux)
+c_caen = {
+	#county of Mortain
+	740.1.1 = {
+		liege = "k_france"
+		holder = 91474 #Wildo, historical placeholder
+	}
+	853.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 168041
+		liege = "d_normandy"	#as March of Neustria against the Normands/Vikings
+	}
+	
+	1049.1.1 = {
+		liege = "d_normandy"
+		holder = 148 #Odo de Bayeux
+		government = ecclesiastical_government
+	}
+	
+	1090.12.9 = {
+		holder = 158 #Guillaume de Mortain
+		government = feudal_government
+	}
+	1106.1.1 = {
+		holder = 91197 #Robert II le Vieux
+	}
+	1112.1.1 = {
+		holder = 205851 #Étienne de Blois
+	}
+	1120.11.25 = {
+		holder = 82062 # Ranulf (I) de Briquessart, 3rd Earl of Chester
+	}
+	1129.1.10 = {
+		holder = 204687 # Ranulf (II) de Briquessart, 4th Earl of Chester
+	}
+	1153.12.16 = {
+		holder = 204685 # Hugh de Briquessart, 5th Earl of Chester
+	}
+	1189.1.1 = {
+		holder = 204514 #Jean I Sans Terre
+	}
+	1204.1.1 = {
+		holder = 205506 # Philippe I Auguste
+	}
+	1209.1.1 = {
+		holder = 91194 #Renaud de Dammartin
+	}
+	1212.1.1 = {
+		liege = d_normandy
+		holder = 91030 #Philippe Hurepel
+	}
+	1234.1.18 = {
+		holder = 91196 #Aubry de Dammartin
+	}
+	
+	1240.1.1 = {
+		holder = 91195 #Jeanne de Dammartin
+	}
+	
+	1252.1.14 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe II le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe III le Bel
+	}
+	1298.1.1 = {
+		holder = 455811 #Louis de France
+	}
+	1319.5.19 = {
+		liege = "k_navarra"
+		holder = 455810 #Philippe d'Évreux
+	}
+}
+
+# c_falaise FORMERLY IN c_bayeux (barony b_falaise became its own county; history copied from c_bayeux)
+c_falaise = {
 	#county of Mortain
 	740.1.1 = {
 		liege = "k_france"
@@ -1982,7 +5430,319 @@ c_avranches = {
 	}
 }
 
+# c_cherbourg FORMERLY IN c_avranches (barony b_cherbourg became its own county; history copied from c_avranches)
+c_cherbourg = {
+	#county of Mortain
+	740.1.1 = {
+		liege = "k_france"
+		holder = 91474 #Wildo, historical placeholder
+	}
+	853.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 168041
+		liege = "d_normandy"	#as March of Neustria against the Normands/Vikings
+	}
+	867.8.1 = {	#Treaty of Compiègne
+		liege = "d_brittany"
+		holder = 163105 # Solomon of Brittany takes it
+	}
+	
+	1056.1.1 = {
+		liege = "d_normandy"
+		holder = 150 #Robert de Conteville
+	}
+	1090.12.9 = {
+		holder = 158 #Guillaume de Mortain
+	}
+	1106.1.1 = {
+		holder = 91197 #Robert II le Vieux
+	}
+	1112.1.1 = {
+		holder = 205851 #Étienne de Blois
+	}
+	1120.11.25 = {
+		holder = 82062 # Ranulf (I) de Briquessart, 3rd Earl of Chester
+	}
+	1129.1.10 = {
+		holder = 204687 # Ranulf (II) de Briquessart, 4th Earl of Chester
+	}
+	1153.12.16 = {
+		holder = 204685 # Hugh de Briquessart, 5th Earl of Chester
+	}
+	1189.1.1 = {
+		holder = 204514 #Jean I Sans Terre
+	}
+	1204.1.1 = {
+		holder = 205506 # Philippe I Auguste
+	}
+	1209.1.1 = {
+		holder = 91194 #Renaud de Dammartin
+	}
+	
+	1212.1.1 = {
+		liege = d_normandy
+		holder = 91030 #Philippe Hurepel
+	}
+	
+	1234.1.18 = {
+		holder = 91196 #Aubry de Dammartin
+	}
+	
+	1240.1.1 = {
+		holder = 91195 #Jeanne de Dammartin
+	}
+	
+	1252.1.14 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe II le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe III le Bel
+	}
+	1298.1.1 = {
+		holder = 455811 #Louis de France
+	}
+	1319.5.19 = {
+		liege = "k_navarra"
+		holder = 455810 #Philippe d'Évreux
+	}
+}
+
+# c_coutances FORMERLY IN c_avranches (barony b_coutances became its own county; history copied from c_avranches)
+c_coutances = {
+	#county of Mortain
+	740.1.1 = {
+		liege = "k_france"
+		holder = 91474 #Wildo, historical placeholder
+	}
+	853.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 168041
+		liege = "d_normandy"	#as March of Neustria against the Normands/Vikings
+	}
+	867.8.1 = {	#Treaty of Compiègne
+		liege = "d_brittany"
+		holder = 163105 # Solomon of Brittany takes it
+	}
+	
+	1056.1.1 = {
+		liege = "d_normandy"
+		holder = 150 #Robert de Conteville
+	}
+	1090.12.9 = {
+		holder = 158 #Guillaume de Mortain
+	}
+	1106.1.1 = {
+		holder = 91197 #Robert II le Vieux
+	}
+	1112.1.1 = {
+		holder = 205851 #Étienne de Blois
+	}
+	1120.11.25 = {
+		holder = 82062 # Ranulf (I) de Briquessart, 3rd Earl of Chester
+	}
+	1129.1.10 = {
+		holder = 204687 # Ranulf (II) de Briquessart, 4th Earl of Chester
+	}
+	1153.12.16 = {
+		holder = 204685 # Hugh de Briquessart, 5th Earl of Chester
+	}
+	1189.1.1 = {
+		holder = 204514 #Jean I Sans Terre
+	}
+	1204.1.1 = {
+		holder = 205506 # Philippe I Auguste
+	}
+	1209.1.1 = {
+		holder = 91194 #Renaud de Dammartin
+	}
+	
+	1212.1.1 = {
+		liege = d_normandy
+		holder = 91030 #Philippe Hurepel
+	}
+	
+	1234.1.18 = {
+		holder = 91196 #Aubry de Dammartin
+	}
+	
+	1240.1.1 = {
+		holder = 91195 #Jeanne de Dammartin
+	}
+	
+	1252.1.14 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe II le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe III le Bel
+	}
+	1298.1.1 = {
+		holder = 455811 #Louis de France
+	}
+	1319.5.19 = {
+		liege = "k_navarra"
+		holder = 455810 #Philippe d'Évreux
+	}
+}
+
 c_alencon = {
+	750.1.1 = {
+		liege = "k_france"
+		holder = 91476 #Australdis, historical placeholder
+	}
+	853.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 168041
+		liege = "d_normandy"	#as March of Neustria against the Normands/Vikings
+	}
+	989.1.1 = {
+		liege = "d_normandy"
+		holder = 260 #Robert le Danois
+	}
+	1037.1.1 = {
+		holder = 140 #Guillaume II le Conquérant
+	}
+	1067.1.1 = {
+		holder = 10016 #Guillaume d'Évreux
+	}
+	1118.1.1 = {
+		holder = 41222 #Amaury III de Montfort
+	}
+	1119.1.1 = {
+		holder = 168182 # William de Montgomery
+	}
+	1171.6.30 = {
+		holder = montgomery_1 # John I, Count of Alençon
+	}
+	1181.1.1 = {
+		holder = 205821 #Amaury V de Montfort
+	}
+	1182.1.1 = {
+		holder = 205820 #Amaury VI de Montfort
+	}
+	1195.1.1 = {
+		holder = 204514 #Jean I Sans Terre
+	}
+	1200.1.1 = {
+		liege = "k_france"
+		holder = 205506 # Philippe II Auguste
+	}
+	1204.1.1 = {
+		liege = "d_normandy"
+	}
+	1212.1.1 = {
+		holder = 91030 #Philippe Hurepel
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1298.1.1 = {
+		holder = 455811 #Louis de France
+	}
+	1319.5.19 = {
+		liege = "k_navarra"
+		holder = 455810 #Philippe d'Évreux
+	}
+}
+
+# c_mortain FORMERLY IN c_alencon (barony b_mortain became its own county; history copied from c_alencon)
+c_mortain = {
+	750.1.1 = {
+		liege = "k_france"
+		holder = 91476 #Australdis, historical placeholder
+	}
+	853.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 168041
+		liege = "d_normandy"	#as March of Neustria against the Normands/Vikings
+	}
+	989.1.1 = {
+		liege = "d_normandy"
+		holder = 260 #Robert le Danois
+	}
+	1037.1.1 = {
+		holder = 140 #Guillaume II le Conquérant
+	}
+	1067.1.1 = {
+		holder = 10016 #Guillaume d'Évreux
+	}
+	1118.1.1 = {
+		holder = 41222 #Amaury III de Montfort
+	}
+	1119.1.1 = {
+		holder = 168182 # William de Montgomery
+	}
+	1171.6.30 = {
+		holder = montgomery_1 # John I, Count of Alençon
+	}
+	1181.1.1 = {
+		holder = 205821 #Amaury V de Montfort
+	}
+	1182.1.1 = {
+		holder = 205820 #Amaury VI de Montfort
+	}
+	1195.1.1 = {
+		holder = 204514 #Jean I Sans Terre
+	}
+	1200.1.1 = {
+		liege = "k_france"
+		holder = 205506 # Philippe II Auguste
+	}
+	1204.1.1 = {
+		liege = "d_normandy"
+	}
+	1212.1.1 = {
+		holder = 91030 #Philippe Hurepel
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1298.1.1 = {
+		holder = 455811 #Louis de France
+	}
+	1319.5.19 = {
+		liege = "k_navarra"
+		holder = 455810 #Philippe d'Évreux
+	}
+}
+
+# c_argentan FORMERLY IN c_alencon (barony b_argentan became its own county; history copied from c_alencon)
+c_argentan = {
 	750.1.1 = {
 		liege = "k_france"
 		holder = 91476 #Australdis, historical placeholder
@@ -2130,7 +5890,309 @@ c_lisieux = {
 	}
 }
 
+# c_sees FORMERLY IN c_lisieux (barony b_sees became its own county; history copied from c_lisieux)
+c_sees = {
+	750.1.1 = {
+		liege = "k_france"
+		holder = 91476 #Australdis, historical placeholder
+	}
+	853.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 168041
+		liege = "d_normandy"	#as March of Neustria against the Normands/Vikings
+	}
+	989.1.1 = {
+		liege = "d_normandy"
+		holder = 260 #Robert le Danois
+	}
+	1037.1.1 = {
+		holder = 20112 #Richard d'Évreux
+	}
+	1067.1.1 = {
+		holder = 10016 #Guillaume d'Évreux
+	}
+	1118.1.1 = {
+		holder = 41222 #Amaury III de Montfort
+	}
+	1137.1.1 = {
+		holder = 91201 #Amaury IV
+	}
+	1140.1.1 = {
+		holder = 205822 #Simon III de Montfort
+	}
+	1141.1.1 = {
+		holder = neuville_1 # Arnoul de Neuville, bishop of Lisieux
+		government = ecclesiastical_government
+	}
+	1181.1.1 = {
+		holder = 205821 #Amaury V de Montfort
+	}
+	1182.1.1 = {
+		holder = 205820 #Amaury VI de Montfort
+	}
+	1195.1.1 = {
+		holder = 204514 #Jean I Sans Terre
+	}
+	1200.1.1 = {
+		liege = "k_france"
+		holder = 205506 # Philippe II Auguste
+	}
+	1204.1.1 = {
+		liege = "d_normandy"
+	}
+	1212.1.1 = {
+		holder = 91030 #Philippe Hurepel
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1298.1.1 = {
+		holder = 455811 #Louis de France
+	}
+	1319.5.19 = {
+		liege = "k_navarra"
+		holder = 455810 #Philippe d'Évreux
+	}
+}
+
 c_eu = {
+	760.1.1 = {
+		liege = "k_france"
+		holder = 91477 #BAUGULF, historical count as placeholder
+	}
+	853.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 168171
+		liege = "d_normandy"	#as March of Neustria against the Normands/Vikings
+	}
+	#de Normandie
+	996.1.1 = {
+		liege = "d_normandy"
+		holder = 41012 #Godefroi de Brionne
+	}
+	1015.1.1 = {
+		holder = 41013 #Gilbert de Brionne
+	}
+	1040.1.1 = {
+		holder = 258 #Guillaume I
+	}
+	1058.1.1 = {
+		holder = 6818 #Guillaume Busac
+	}
+	1077.1.27 = {
+		holder = 6820 #Robert
+	}
+	1089.9.8 = {
+		holder = 6822 #Guillaume II
+	}
+	1096.1.2 = {
+		holder = 32211 #Henri
+	}
+	1140.7.12 = {
+		holder = 32214 #Jean
+	}
+	1170.6.26 = {
+		holder = 205920 #Henri II
+	}
+	
+	#de Lusignan
+	1195.1.2 = {
+		liege = "k_france"
+		holder = 205659 #Raoul I de Lusignan as count consort
+	}
+	1219.5.1 = {
+		holder = 138000 #Alice d'Eu
+	}
+	1246.5.13 = {
+		holder = 138007 #Raoul II de Lusignan
+	}
+	1246.9.2 = {
+		holder = 138008 #Marie de Lusignan
+	}
+	
+	#de Brienne
+	
+	1249.1.1 = {
+		holder = 461744 #Alphonse de Brienne
+	}
+	1270.1.1 = {
+		holder = 461745 #Jean de Brienne
+	}
+	1294.1.1 = {
+		holder = 461746 #Jean de Brienne
+	}
+	1302.7.11 = {
+		holder = 455850 #Raoul de Brienne
+	}
+}
+
+# c_fecamp FORMERLY IN c_eu (barony b_fecamp became its own county; history copied from c_eu)
+c_fecamp = {
+	760.1.1 = {
+		liege = "k_france"
+		holder = 91477 #BAUGULF, historical count as placeholder
+	}
+	853.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 168171
+		liege = "d_normandy"	#as March of Neustria against the Normands/Vikings
+	}
+	#de Normandie
+	996.1.1 = {
+		liege = "d_normandy"
+		holder = 41012 #Godefroi de Brionne
+	}
+	1015.1.1 = {
+		holder = 41013 #Gilbert de Brionne
+	}
+	1040.1.1 = {
+		holder = 258 #Guillaume I
+	}
+	1058.1.1 = {
+		holder = 6818 #Guillaume Busac
+	}
+	1077.1.27 = {
+		holder = 6820 #Robert
+	}
+	1089.9.8 = {
+		holder = 6822 #Guillaume II
+	}
+	1096.1.2 = {
+		holder = 32211 #Henri
+	}
+	1140.7.12 = {
+		holder = 32214 #Jean
+	}
+	1170.6.26 = {
+		holder = 205920 #Henri II
+	}
+	
+	#de Lusignan
+	1195.1.2 = {
+		liege = "k_france"
+		holder = 205659 #Raoul I de Lusignan as count consort
+	}
+	1219.5.1 = {
+		holder = 138000 #Alice d'Eu
+	}
+	1246.5.13 = {
+		holder = 138007 #Raoul II de Lusignan
+	}
+	1246.9.2 = {
+		holder = 138008 #Marie de Lusignan
+	}
+	
+	#de Brienne
+	
+	1249.1.1 = {
+		holder = 461744 #Alphonse de Brienne
+	}
+	1270.1.1 = {
+		holder = 461745 #Jean de Brienne
+	}
+	1294.1.1 = {
+		holder = 461746 #Jean de Brienne
+	}
+	1302.7.11 = {
+		holder = 455850 #Raoul de Brienne
+	}
+}
+
+# c_dieppe FORMERLY IN c_eu (barony b_dieppe became its own county; history copied from c_eu)
+c_dieppe = {
+	760.1.1 = {
+		liege = "k_france"
+		holder = 91477 #BAUGULF, historical count as placeholder
+	}
+	853.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 168171
+		liege = "d_normandy"	#as March of Neustria against the Normands/Vikings
+	}
+	#de Normandie
+	996.1.1 = {
+		liege = "d_normandy"
+		holder = 41012 #Godefroi de Brionne
+	}
+	1015.1.1 = {
+		holder = 41013 #Gilbert de Brionne
+	}
+	1040.1.1 = {
+		holder = 258 #Guillaume I
+	}
+	1058.1.1 = {
+		holder = 6818 #Guillaume Busac
+	}
+	1077.1.27 = {
+		holder = 6820 #Robert
+	}
+	1089.9.8 = {
+		holder = 6822 #Guillaume II
+	}
+	1096.1.2 = {
+		holder = 32211 #Henri
+	}
+	1140.7.12 = {
+		holder = 32214 #Jean
+	}
+	1170.6.26 = {
+		holder = 205920 #Henri II
+	}
+	
+	#de Lusignan
+	1195.1.2 = {
+		liege = "k_france"
+		holder = 205659 #Raoul I de Lusignan as count consort
+	}
+	1219.5.1 = {
+		holder = 138000 #Alice d'Eu
+	}
+	1246.5.13 = {
+		holder = 138007 #Raoul II de Lusignan
+	}
+	1246.9.2 = {
+		holder = 138008 #Marie de Lusignan
+	}
+	
+	#de Brienne
+	
+	1249.1.1 = {
+		holder = 461744 #Alphonse de Brienne
+	}
+	1270.1.1 = {
+		holder = 461745 #Jean de Brienne
+	}
+	1294.1.1 = {
+		holder = 461746 #Jean de Brienne
+	}
+	1302.7.11 = {
+		holder = 455850 #Raoul de Brienne
+	}
+}
+
+# c_aumale FORMERLY IN c_eu (barony b_aumale became its own county; history copied from c_eu)
+c_aumale = {
 	760.1.1 = {
 		liege = "k_france"
 		holder = 91477 #BAUGULF, historical count as placeholder
@@ -2297,6 +6359,279 @@ c_orleans = {
 	}
 }
 
+# c_beaugency FORMERLY IN c_orleans (barony b_beaugency became its own county; history copied from c_orleans)
+c_beaugency = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 30 }
+	
+	#county of Orléans
+	790.1.1 = {
+		holder = 303421	#Adrien of Orleans
+		liege = "k_france"
+	}
+	818.1.1 = {
+		holder = 163092	#Matfried
+	}
+	821.1.1 = {
+		holder = 167829	#Eudes of Orleans
+	}
+	834.1.1 = {
+		holder = 303423	#Guillaume d'Orleans
+	}
+	866.1.1 = {
+		holder = 90104	#Charles the Bald /unknown holder, so we default to him
+	}
+	#Robertian ( = Capetians)
+	882.1.1 = {
+		holder = 6448 #Eudes I
+	}
+	888.1.1 = {
+		holder = 6442 #Robert I
+	}
+	923.1.1 = {
+		holder = 6444 #Hugues I le Grand
+	}
+	956.6.16 = {
+		holder = 200 #Hugues Capet
+	}
+	
+	#987 - Orleans becomes part of the Crown Lands = default to holder of k_france
+	#Direct Capetians
+	987.7.3 = {
+		holder = 200 #Hugues Capet
+	}
+	996.10.24 = {
+		holder = 206 #Robert II le Pieux
+	}
+	1031.7.20 = {
+		holder = 208 #Henri Ier
+	}
+	1060.8.4 = {
+		holder = 214 #Philippe I
+	}
+	1108.7.29 = {
+		holder = 205502 #Louis VI le Gros
+	}
+	1137.8.1 = {
+		holder = 205500 #Louis VII le Jeune
+	}
+	1180.9.18 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = {
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = {
+		holder = 455509 # Philippe V le Long, son of 455526.
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe VI
+	}
+}
+
+# c_olivet FORMERLY IN c_orleans (barony b_olivet became its own county; history copied from c_orleans)
+c_olivet = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 30 }
+	
+	#county of Orléans
+	790.1.1 = {
+		holder = 303421	#Adrien of Orleans
+		liege = "k_france"
+	}
+	818.1.1 = {
+		holder = 163092	#Matfried
+	}
+	821.1.1 = {
+		holder = 167829	#Eudes of Orleans
+	}
+	834.1.1 = {
+		holder = 303423	#Guillaume d'Orleans
+	}
+	866.1.1 = {
+		holder = 90104	#Charles the Bald /unknown holder, so we default to him
+	}
+	#Robertian ( = Capetians)
+	882.1.1 = {
+		holder = 6448 #Eudes I
+	}
+	888.1.1 = {
+		holder = 6442 #Robert I
+	}
+	923.1.1 = {
+		holder = 6444 #Hugues I le Grand
+	}
+	956.6.16 = {
+		holder = 200 #Hugues Capet
+	}
+	
+	#987 - Orleans becomes part of the Crown Lands = default to holder of k_france
+	#Direct Capetians
+	987.7.3 = {
+		holder = 200 #Hugues Capet
+	}
+	996.10.24 = {
+		holder = 206 #Robert II le Pieux
+	}
+	1031.7.20 = {
+		holder = 208 #Henri Ier
+	}
+	1060.8.4 = {
+		holder = 214 #Philippe I
+	}
+	1108.7.29 = {
+		holder = 205502 #Louis VI le Gros
+	}
+	1137.8.1 = {
+		holder = 205500 #Louis VII le Jeune
+	}
+	1180.9.18 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = {
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = {
+		holder = 455509 # Philippe V le Long, son of 455526.
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe VI
+	}
+}
+
+# c_vierzon FORMERLY IN c_orleans (barony b_vierzon became its own county; history copied from c_orleans)
+c_vierzon = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 30 }
+	
+	#county of Orléans
+	790.1.1 = {
+		holder = 303421	#Adrien of Orleans
+		liege = "k_france"
+	}
+	818.1.1 = {
+		holder = 163092	#Matfried
+	}
+	821.1.1 = {
+		holder = 167829	#Eudes of Orleans
+	}
+	834.1.1 = {
+		holder = 303423	#Guillaume d'Orleans
+	}
+	866.1.1 = {
+		holder = 90104	#Charles the Bald /unknown holder, so we default to him
+	}
+	#Robertian ( = Capetians)
+	882.1.1 = {
+		holder = 6448 #Eudes I
+	}
+	888.1.1 = {
+		holder = 6442 #Robert I
+	}
+	923.1.1 = {
+		holder = 6444 #Hugues I le Grand
+	}
+	956.6.16 = {
+		holder = 200 #Hugues Capet
+	}
+	
+	#987 - Orleans becomes part of the Crown Lands = default to holder of k_france
+	#Direct Capetians
+	987.7.3 = {
+		holder = 200 #Hugues Capet
+	}
+	996.10.24 = {
+		holder = 206 #Robert II le Pieux
+	}
+	1031.7.20 = {
+		holder = 208 #Henri Ier
+	}
+	1060.8.4 = {
+		holder = 214 #Philippe I
+	}
+	1108.7.29 = {
+		holder = 205502 #Louis VI le Gros
+	}
+	1137.8.1 = {
+		holder = 205500 #Louis VII le Jeune
+	}
+	1180.9.18 = {
+		holder = 205506 # Philippe II Auguste
+	}
+	1223.7.14 = {
+		holder = 455402 #Louis VIII le Lion
+	}
+	1226.11.8 = {
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = {
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = {
+		holder = 455509 # Philippe V le Long, son of 455526.
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe VI
+	}
+}
+
 c_montargis = {
 	840.6.20 = {
 		holder = 90104 #Charles II le Chauve
@@ -2314,7 +6649,127 @@ c_montargis = {
 	}
 }
 
+# c_coutenay FORMERLY IN c_montargis (barony b_coutenay became its own county; history copied from c_montargis)
+c_coutenay = {
+	840.6.20 = {
+		holder = 90104 #Charles II le Chauve
+		liege = k_france
+	}
+	
+	1066.1.1 = {	#Don't know when exactly she "started", so we default to 1066
+		holder = 90068	#Hildegarde Herou
+	}
+	1148.1.1 = {
+		holder = 231016 # Renaud de Courtenay
+	}
+	1153.1.1 = {
+		holder = 205509 # Pierre de Courtenay
+	}
+}
+
+# c_chateau_renard FORMERLY IN c_montargis (barony b_chateau_renard became its own county; history copied from c_montargis)
+c_chateau_renard = {
+	840.6.20 = {
+		holder = 90104 #Charles II le Chauve
+		liege = k_france
+	}
+	
+	1066.1.1 = {	#Don't know when exactly she "started", so we default to 1066
+		holder = 90068	#Hildegarde Herou
+	}
+	1148.1.1 = {
+		holder = 231016 # Renaud de Courtenay
+	}
+	1153.1.1 = {
+		holder = 205509 # Pierre de Courtenay
+	}
+}
+
 c_vendome = {
+	853.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	#Bouchardides
+	866.7.2 = {
+		holder = 168011		#fictional Bouchard Boucharid
+	}
+	905.1.1 = {
+		holder = 168012	#Bouchard Ratepilate
+	}
+	955.1.1 = {
+		holder = 168013	#Bouchard I the Venerable
+	}
+	987.1.1 = {		#End of the march of Neustria
+		liege = k_france
+	}
+	1007.1.9 = {
+		holder = 168014	#Renaud
+	}
+	
+	#House of Nevers
+	1016.1.6 = {
+		holder = 40372 #Bodon
+	}
+	
+	1023.1.1 = {
+		holder = 91259 #Bouchard II le Chauve
+	}
+	
+	1028.1.1 = {
+		holder = 40374 #Foulques l'Oison
+	}
+	
+	#House of Anjou
+	1032.1.1 = {
+		holder = 376 #Geoffroy I Martel, count of Anjou
+	}
+	
+	#House of Nevers
+	1056.1.1 = {
+		holder = 40374 #Foulques l'Oison
+	}
+	1066.1.1 = {
+		holder = 40905 #Bouchard III le jeune
+	}
+	
+	#House of Preuilly
+	1085.1.1 = {
+		holder = 91305 #Geoffroy II Jourdain
+	}
+	1102.1.1 = {
+		holder = 91308 #Geoffroy III Grisegonnelle
+	}
+	1137.1.1 = {
+		holder = 205761 #Jean I
+	}
+	1180.1.1 = {
+		holder = 205970 #Bouchard IV
+	}
+	1202.1.1 = {
+		holder = 205977 #Jean II
+	}
+	
+	#House of Montoire
+	1217.1.1 = {
+		holder = 205976 #Jean IV de Vendôme
+	}
+	1230.1.1 = {
+		holder = 91322 #Pierre de Vendôme
+	}
+	1249.1.1 = {
+		holder = 91323 #Bouchard V de Vendôme
+	}
+	1271.1.1 = {
+		holder = 455009 #Jean V de Vendôme
+	}
+	1315.1.1 = {
+		holder = 455006 #Bouchard VI de Vendôme
+	}
+}
+
+# c_chateaudun FORMERLY IN c_vendome (barony b_chateaudun became its own county; history copied from c_vendome)
+c_chateaudun = {
 	853.1.1 = {
 		liege = "d_anjou"
 		holder = 6440 #Robert le fort
@@ -2463,7 +6918,256 @@ c_chartres = {
 	}
 }
 
+# c_chartres_barony FORMERLY IN c_chartres (barony b_chartres became its own county; history copied from c_chartres)
+c_chartres_barony = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	834.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 6448 #Eudes Robertine, Bookmark character
+	}
+	
+	#882-886 Hasting/Hastein viking ruler
+	
+	#House of Blois
+	#960 - Thibaud I of Blois
+	#976 - Eudes I of Blois
+	#995 - Thibaut II of Blois
+	#1004 - Eudes II of Blois
+	1037.11.15 = {
+		liege = "d_champagne"
+		holder = 394 #Thibaut III de Blois
+	}
+	1089.9.30 = {
+		holder = 205897 #Étienne-Henri I de Blois
+	}
+	1102.5.19 = {
+		holder = 91331 #Guillaume de Blois
+	}
+	
+	1107.1.1 = {
+		holder = 205891 #Thibaut III le Grand
+	}
+	1152.1.10 = {
+		holder = 205892 # Thibaut IV le Bon
+		liege = "k_france"
+	}
+	1191.1.20 = {
+		holder = 205895 #Louis I
+	}
+	1205.4.14 = {
+		holder = 91040 #Thibaut VI
+	}
+	
+	1218.1.1 = {
+		holder = 205889 #Isabelle I
+	}
+	#Blois-Châtillon
+	1248.1.1 = {
+		holder = 91119 #Jean I de Blois-Châtillon
+	}
+	1280.1.1 = {
+		holder = 91136 #Jeanne de Blois-Châtillon
+	}
+	1286.1.1 = {
+		holder = 455526 # Philippe I le Bel
+	}
+	1293.1.1 = {
+		holder = 455512 # Charles I de Valois
+	}
+	1325.12.16 = {
+		holder = 455513 # Charles II le Magnanime
+	}
+}
+
+# c_perche FORMERLY IN c_chartres (barony b_perche became its own county; history copied from c_chartres)
+c_perche = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	834.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 6448 #Eudes Robertine, Bookmark character
+	}
+	
+	#882-886 Hasting/Hastein viking ruler
+	
+	#House of Blois
+	#960 - Thibaud I of Blois
+	#976 - Eudes I of Blois
+	#995 - Thibaut II of Blois
+	#1004 - Eudes II of Blois
+	1037.11.15 = {
+		liege = "d_champagne"
+		holder = 394 #Thibaut III de Blois
+	}
+	1089.9.30 = {
+		holder = 205897 #Étienne-Henri I de Blois
+	}
+	1102.5.19 = {
+		holder = 91331 #Guillaume de Blois
+	}
+	
+	1107.1.1 = {
+		holder = 205891 #Thibaut III le Grand
+	}
+	1152.1.10 = {
+		holder = 205892 # Thibaut IV le Bon
+		liege = "k_france"
+	}
+	1191.1.20 = {
+		holder = 205895 #Louis I
+	}
+	1205.4.14 = {
+		holder = 91040 #Thibaut VI
+	}
+	
+	1218.1.1 = {
+		holder = 205889 #Isabelle I
+	}
+	#Blois-Châtillon
+	1248.1.1 = {
+		holder = 91119 #Jean I de Blois-Châtillon
+	}
+	1280.1.1 = {
+		holder = 91136 #Jeanne de Blois-Châtillon
+	}
+	1286.1.1 = {
+		holder = 455526 # Philippe I le Bel
+	}
+	1293.1.1 = {
+		holder = 455512 # Charles I de Valois
+	}
+	1325.12.16 = {
+		holder = 455513 # Charles II le Magnanime
+	}
+}
+
+# c_nogent_le_rotrou FORMERLY IN c_chartres (barony b_nogent_le_rotrou became its own county; history copied from c_chartres)
+c_nogent_le_rotrou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	834.1.1 = {
+		liege = "d_anjou"
+		holder = 6440 #Robert le fort
+	}
+	866.7.2 = {
+		holder = 6448 #Eudes Robertine, Bookmark character
+	}
+	
+	#882-886 Hasting/Hastein viking ruler
+	
+	#House of Blois
+	#960 - Thibaud I of Blois
+	#976 - Eudes I of Blois
+	#995 - Thibaut II of Blois
+	#1004 - Eudes II of Blois
+	1037.11.15 = {
+		liege = "d_champagne"
+		holder = 394 #Thibaut III de Blois
+	}
+	1089.9.30 = {
+		holder = 205897 #Étienne-Henri I de Blois
+	}
+	1102.5.19 = {
+		holder = 91331 #Guillaume de Blois
+	}
+	
+	1107.1.1 = {
+		holder = 205891 #Thibaut III le Grand
+	}
+	1152.1.10 = {
+		holder = 205892 # Thibaut IV le Bon
+		liege = "k_france"
+	}
+	1191.1.20 = {
+		holder = 205895 #Louis I
+	}
+	1205.4.14 = {
+		holder = 91040 #Thibaut VI
+	}
+	
+	1218.1.1 = {
+		holder = 205889 #Isabelle I
+	}
+	#Blois-Châtillon
+	1248.1.1 = {
+		holder = 91119 #Jean I de Blois-Châtillon
+	}
+	1280.1.1 = {
+		holder = 91136 #Jeanne de Blois-Châtillon
+	}
+	1286.1.1 = {
+		holder = 455526 # Philippe I le Bel
+	}
+	1293.1.1 = {
+		holder = 455512 # Charles I de Valois
+	}
+	1325.12.16 = {
+		holder = 455513 # Charles II le Magnanime
+	}
+}
+
 c_sancerre = {
+	866.1.1 = {
+		holder = 90104 #Charles II le Chauve
+		liege = "k_france"
+	}
+	
+	#960 - Thibaud le Tricheur
+	#975 - Eudes I
+	#996 - Thibaud II	
+	1004.1.1 = {
+		holder = 390 #Eudes II de Blois
+		liege = d_champagne
+	}
+	1066.1.1 = {
+		holder = 394 #Thibaut III de Blois
+	}
+	#1089 - Etienne II Henri de Blois
+	1152.1.1 = {
+		holder = 161410 # Etienne I de Blois-Sancerre
+		liege = "k_france"
+	}
+}
+
+# c_sully_sur_loire FORMERLY IN c_sancerre (barony b_sully_sur_loire became its own county; history copied from c_sancerre)
+c_sully_sur_loire = {
+	866.1.1 = {
+		holder = 90104 #Charles II le Chauve
+		liege = "k_france"
+	}
+	
+	#960 - Thibaud le Tricheur
+	#975 - Eudes I
+	#996 - Thibaud II	
+	1004.1.1 = {
+		holder = 390 #Eudes II de Blois
+		liege = d_champagne
+	}
+	1066.1.1 = {
+		holder = 394 #Thibaut III de Blois
+	}
+	#1089 - Etienne II Henri de Blois
+	1152.1.1 = {
+		holder = 161410 # Etienne I de Blois-Sancerre
+		liege = "k_france"
+	}
+}
+
+# c_herry FORMERLY IN c_sancerre (barony b_herry became its own county; history copied from c_sancerre)
+c_herry = {
 	866.1.1 = {
 		holder = 90104 #Charles II le Chauve
 		liege = "k_france"
@@ -2490,6 +7194,102 @@ c_sancerre = {
 #}
 
 c_bar = {
+	728.1.1 = {
+		holder = 91395 #Madelgaud Bivinid
+	}
+	728.1.1 = {
+		liege = k_lotharingia
+	}
+	817.1.1 = {
+		holder = 30227 #Lothair I
+	}
+	855.8.23 = {
+		holder = 144998
+	}
+	871.1.1 = {
+		holder = 90104 #Charles I the Bald
+	}
+	877.6.10 = {
+		holder = 42019 #Louis I the Younger
+	}
+	882.1.20 = {
+		holder = 90105 #Charles II the Fat
+	}
+	888.1.1 = {
+		holder = 7945 #Arnulf of Carinthia
+	}
+	895.1.1 = {
+		holder = 144997 #Zwentibold
+	}
+	895.8.14 = {
+		holder = 144994
+	}
+	923.1.1 = {
+		liege = "d_upper_lorraine"
+	}
+	923.11.15 = {
+		holder = 144993
+	}
+	944.1.1 = {
+		holder = 1306
+	}
+	963.1.1 = {
+		holder = 144992 # Gottfried I
+	}
+	998.9.3 = {
+		holder = 11036 # Gottfried II
+	}
+	1022.1.6 = {
+		holder = 161911 # Friedrich
+	}
+	1023.9.26 = {
+		holder = 11037 # Hermann
+	}
+	1024.1.1 = {
+		holder = 161916 # Louis
+	}
+	1025.1.1 = {
+		holder = 11030 # Gottfried III
+	}
+	1069.12.30 = {
+		holder = 20248 # Gottfried IV
+	}
+	1071.1.1 = {
+		holder = 20250 #Thierry de Scarponnois
+	}
+	1103.1.2 = {
+		holder = 7565
+	}
+	1149.3.10 = {
+		holder = 7566
+	}
+	1170.7.25 = {
+		holder = 34300
+	}
+	1190.10.1 = {
+		holder = 7568
+	}
+	1214.2.13 = {
+		holder = 7569
+	}
+	1239.11.13 = {
+		holder = 7570
+	}
+	1291.1.1 = {
+		liege = "k_france"
+		holder = 455763
+	}
+	1302.9.1 = {
+		holder = 455761
+	}
+	1336.11.1 = {
+		holder = 455760
+	}
+
+}
+
+# c_argonne FORMERLY IN c_bar (barony b_argonne became its own county; history copied from c_bar)
+c_argonne = {
 	728.1.1 = {
 		holder = 91395 #Madelgaud Bivinid
 	}
@@ -2615,8 +7415,159 @@ c_verdun = {
 	}
 }
 
+# c_stenay FORMERLY IN c_verdun (barony b_stenay became its own county; history copied from c_verdun)
+c_stenay = {
+	847.1.1 = {
+		liege = k_lotharingia
+		holder = verdun_hatto #Hatto
+		government = ecclesiastical_government
+	}
+	1025.1.1 = {
+		liege = d_upper_lorraine
+		holder = 11030 #Gottfried
+	}
+	1069.12.30 = {
+		holder = 20248 #Gottfried
+	}
+	1071.1.1 = {
+		holder = 20250 #Thierry
+	}
+	1103.1.2 = {
+		holder = 7565 #Renaud
+	}
+	1149.3.10 = {
+		holder = 7566 #Renaud
+	}
+	1170.7.25 = {
+		holder = 34300 #Henri
+	}
+	1171.10.1 = {
+		liege = e_hre
+		holder = 161913 #Arnoul
+	}
+}
+
+# c_grandpre FORMERLY IN c_verdun (barony b_grandpre became its own county; history copied from c_verdun)
+c_grandpre = {
+	847.1.1 = {
+		liege = k_lotharingia
+		holder = verdun_hatto #Hatto
+		government = ecclesiastical_government
+	}
+	1025.1.1 = {
+		liege = d_upper_lorraine
+		holder = 11030 #Gottfried
+	}
+	1069.12.30 = {
+		holder = 20248 #Gottfried
+	}
+	1071.1.1 = {
+		holder = 20250 #Thierry
+	}
+	1103.1.2 = {
+		holder = 7565 #Renaud
+	}
+	1149.3.10 = {
+		holder = 7566 #Renaud
+	}
+	1170.7.25 = {
+		holder = 34300 #Henri
+	}
+	1171.10.1 = {
+		liege = e_hre
+		holder = 161913 #Arnoul
+	}
+}
+
 
 c_briey = {
+	728.1.1 = {
+		holder = 91395 #Madelgaud Bivinid
+	}
+	728.1.1 = {
+		liege = k_lotharingia
+	}
+	817.1.1 = {
+		holder = 30227 #Lothair I
+	}
+	855.8.23 = {
+		holder = 144998
+	}
+	871.1.1 = {
+		holder = 90104 #Charles I the Bald
+	}
+	877.6.10 = {
+		holder = 42019 #Louis I the Younger
+	}
+	882.1.20 = {
+		holder = 90105 #Charles II the Fat
+	}
+	888.1.1 = {
+		holder = 7945 #Arnulf of Carinthia
+	}
+	895.1.1 = {
+		holder = 144997 #Zwentibold
+	}
+	895.8.14 = {
+		holder = 144994
+	}
+	923.1.1 = {
+		liege = "d_upper_lorraine"
+	}
+	923.11.15 = {
+		holder = 144993
+	}
+	944.1.1 = {
+		holder = 1306
+	}
+	959.1.1 = {
+		holder = 11008 #Friedrich Wigeriche
+	}
+	978.5.18 = {
+		holder = 11004 #Dietrich Wigeriche (22007)
+	}
+	1027.4.11 = {
+		holder = 7974 #Friedrich III Wigeriche
+	}
+	1033.1.1 = {
+		holder = 11001 #Sophia Wigeriche
+	}
+	1071.1.1 = {
+		holder = 20250 #Thierry de Scarponnois
+	}
+	1103.1.2 = {
+		holder = 7565
+	}
+	1149.3.10 = {
+		holder = 7566
+	}
+	1170.7.25 = {
+		holder = 34300
+	}
+	1190.10.1 = {
+		holder = 7568
+	}
+	1214.2.13 = {
+		holder = 7569
+	}
+	1239.11.13 = {
+		holder = 7570
+	}
+	1291.1.1 = {
+		liege = "k_france"
+		holder = 455763
+	}
+	1302.9.1 = {
+		holder = 455761
+	}
+	1336.11.1 = {
+		holder = 455760
+	}
+
+}
+
+# c_hayange FORMERLY IN c_briey (barony b_hayange became its own county; history copied from c_briey)
+c_hayange = {
 	728.1.1 = {
 		holder = 91395 #Madelgaud Bivinid
 	}
@@ -2729,7 +7680,251 @@ c_langres = {
 	}
 }
 
+# c_grand FORMERLY IN c_langres (barony b_grand became its own county; history copied from c_langres)
+c_grand = {
+	#830 - Balactier
+	#? - Amédée d'Oscheret
+	#? - Richard ?
+	853.1.1 = {
+		holder = 303414	#Milon I Milonid
+		liege = k_france
+	}
+	887.1.1 = {
+		holder = 303415	#Milon II Milonid
+	}
+	#894 - Manasses I de Chalon
+	
+	1040.1.1 = {	#No data, random guess
+		holder = 303416	#Guy I de Saulx
+	}
+	1060.1.1 = {
+		holder = 303417	#Guy II de Saulx
+	}
+	#1110 - #Guy III de Saulx ?
+	1178.1.1 = {
+		holder = 91084 # Gauthier de Bourgogne
+		government = ecclesiastical_government
+		liege = d_burgundy
+	}
+}
+
+# c_champs FORMERLY IN c_langres (barony b_champs became its own county; history copied from c_langres)
+c_champs = {
+	#830 - Balactier
+	#? - Amédée d'Oscheret
+	#? - Richard ?
+	853.1.1 = {
+		holder = 303414	#Milon I Milonid
+		liege = k_france
+	}
+	887.1.1 = {
+		holder = 303415	#Milon II Milonid
+	}
+	#894 - Manasses I de Chalon
+	
+	1040.1.1 = {	#No data, random guess
+		holder = 303416	#Guy I de Saulx
+	}
+	1060.1.1 = {
+		holder = 303417	#Guy II de Saulx
+	}
+	#1110 - #Guy III de Saulx ?
+	1178.1.1 = {
+		holder = 91084 # Gauthier de Bourgogne
+		government = ecclesiastical_government
+		liege = d_burgundy
+	}
+}
+
 c_vaucouleurs = {
+	732.1.1 = {
+		liege = d_swabia
+	}
+	732.1.1 = {
+		holder = 190361 #Hadrad
+	}
+	760.1.1 = {
+		holder = 190362 #Rothard
+	}
+	796.1.1 = {
+		holder = 7985 #Welf
+	}
+	817.1.1 = {
+		liege = "k_lotharingia"
+		holder = 30227 #Lothair I
+	}
+	855.8.23 = {
+		holder = 144998 #Lothair II
+	}
+	869.8.8 = {
+		holder = 90104 #Charles I the Bald
+	}
+	877.6.10 = {
+		holder = 42019 #Louis I the Younger
+	}
+	880.7.24 = {
+		holder = 31703
+	}
+	890.1.2 = {
+		holder = 31704
+	}
+	910.6.22 = {
+		holder = 31708
+	}
+	923.1.1 = {
+		liege = "d_upper_lorraine"
+	}
+	930.1.2 = {
+		holder = 31709
+	}
+	944.2.1 = {
+		holder = 31706
+	}
+	963.6.1 = {
+		holder = 31707
+	}
+	986.1.2 = {
+		holder = 6630
+	}
+	1033.1.2 = {
+		holder = 6632
+	}
+	1048.11.11 = {
+		holder = 6642 #Gerhard Chatenois (667)
+	}
+	1070.4.14 = {
+		holder = 6644 #Dietrich Chatenois (667)
+	}
+	1115.12.30 = {
+		holder = 394999 #Simon Chatenois (667)
+	}
+	1137.1.1 = {
+		holder = 212651 # Geoffroy de Joinville
+		liege = d_champagne
+	}
+	1206.4.1 = {
+		holder = 212583 #Ferry Chatenois (667)
+	}
+	1207.4.7 = {
+		holder = 212594 #Ferry Chatenois (667)
+	}
+	1213.10.8 = {	
+		holder = 129005 #Theobold Chatenois (667)
+	}
+	1220.1.2 = {	
+		holder = 129006 #Matthias Chatenois (667)
+	}
+	1251.2.9 = {
+		holder = 129008 #Ferry Chatenois (667)
+	}
+	1302.12.31 = {
+		holder = 129010 #Theobold Chatenois (667)
+	}
+	1312.5.13 = {
+		holder = 129013 #Ferry Chatenois (667)
+	}
+	1328.8.23 = {
+		holder = 129014 #Rudolf Chatenois (667)
+	}
+
+}
+
+# c_commercy FORMERLY IN c_vaucouleurs (barony b_commercy became its own county; history copied from c_vaucouleurs)
+c_commercy = {
+	732.1.1 = {
+		liege = d_swabia
+	}
+	732.1.1 = {
+		holder = 190361 #Hadrad
+	}
+	760.1.1 = {
+		holder = 190362 #Rothard
+	}
+	796.1.1 = {
+		holder = 7985 #Welf
+	}
+	817.1.1 = {
+		liege = "k_lotharingia"
+		holder = 30227 #Lothair I
+	}
+	855.8.23 = {
+		holder = 144998 #Lothair II
+	}
+	869.8.8 = {
+		holder = 90104 #Charles I the Bald
+	}
+	877.6.10 = {
+		holder = 42019 #Louis I the Younger
+	}
+	880.7.24 = {
+		holder = 31703
+	}
+	890.1.2 = {
+		holder = 31704
+	}
+	910.6.22 = {
+		holder = 31708
+	}
+	923.1.1 = {
+		liege = "d_upper_lorraine"
+	}
+	930.1.2 = {
+		holder = 31709
+	}
+	944.2.1 = {
+		holder = 31706
+	}
+	963.6.1 = {
+		holder = 31707
+	}
+	986.1.2 = {
+		holder = 6630
+	}
+	1033.1.2 = {
+		holder = 6632
+	}
+	1048.11.11 = {
+		holder = 6642 #Gerhard Chatenois (667)
+	}
+	1070.4.14 = {
+		holder = 6644 #Dietrich Chatenois (667)
+	}
+	1115.12.30 = {
+		holder = 394999 #Simon Chatenois (667)
+	}
+	1137.1.1 = {
+		holder = 212651 # Geoffroy de Joinville
+		liege = d_champagne
+	}
+	1206.4.1 = {
+		holder = 212583 #Ferry Chatenois (667)
+	}
+	1207.4.7 = {
+		holder = 212594 #Ferry Chatenois (667)
+	}
+	1213.10.8 = {	
+		holder = 129005 #Theobold Chatenois (667)
+	}
+	1220.1.2 = {	
+		holder = 129006 #Matthias Chatenois (667)
+	}
+	1251.2.9 = {
+		holder = 129008 #Ferry Chatenois (667)
+	}
+	1302.12.31 = {
+		holder = 129010 #Theobold Chatenois (667)
+	}
+	1312.5.13 = {
+		holder = 129013 #Ferry Chatenois (667)
+	}
+	1328.8.23 = {
+		holder = 129014 #Rudolf Chatenois (667)
+	}
+
+}
+
+# c_toul FORMERLY IN c_vaucouleurs (barony b_toul became its own county; history copied from c_vaucouleurs)
+c_toul = {
 	732.1.1 = {
 		liege = d_swabia
 	}
@@ -2980,7 +8175,310 @@ c_brugge = {
 	}
 }
 
+# c_oudenburg FORMERLY IN c_brugge (barony b_oudenburg became its own county; history copied from c_brugge)
+c_oudenburg = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	865.1.1 = {
+		liege = d_flanders
+		holder = 90109 #Boudewijn I "Iron Arm"
+	}
+	879.1.1 = {
+		holder = 90108 #Boudewijn II
+	}
+	918.9.10 = {
+		holder = 358 #Arnulf I
+	}
+	958.1.1 = {
+		holder = 360 #Boudewijn III
+	}
+	962.11.1 = {
+		holder = 361 #Arnulf II
+	}
+	987.3.10 = {
+		holder = 362 #Boudewijn IV
+	}
+	1035.5.30 = {
+		holder = 364 #Boudewijn V
+	}
+	1067.9.1 = {
+		holder = 106643 #Boudewijn VI
+	}
+	1070.7.17 = {
+		holder = 366 #Arnulf III
+	}
+	1071.2.22 = {
+		holder = 368 #Robert I
+	}
+	1093.10.13 = {
+		holder = 10076 #Robert II
+	}
+	1111.10.5 = {
+		holder = 31125 #Boudewijn VII
+	}
+	1119.6.17 = {
+		holder = 31158 #Karl I
+	}
+	1127.3.2 = {
+		holder = 31155 #William Clito
+	}
+	1128.7.28 = {
+		holder = 212590 #Dietrich I
+	}
+	1168.1.4 = {
+		holder = 212591 #Philippe I
+	}
+	1191.6.1 = {
+		holder = 212589 #Margaretha I
+	}
+	1194.11.15 = {
+		holder = 205520 #Boudewijn VIII
+	}
+	1195.12.17 = {
+		holder = 205523 #Boudewijn IX
+	}
+}
+
+# c_roeselare FORMERLY IN c_brugge (barony b_roeselare became its own county; history copied from c_brugge)
+c_roeselare = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	865.1.1 = {
+		liege = d_flanders
+		holder = 90109 #Boudewijn I "Iron Arm"
+	}
+	879.1.1 = {
+		holder = 90108 #Boudewijn II
+	}
+	918.9.10 = {
+		holder = 358 #Arnulf I
+	}
+	958.1.1 = {
+		holder = 360 #Boudewijn III
+	}
+	962.11.1 = {
+		holder = 361 #Arnulf II
+	}
+	987.3.10 = {
+		holder = 362 #Boudewijn IV
+	}
+	1035.5.30 = {
+		holder = 364 #Boudewijn V
+	}
+	1067.9.1 = {
+		holder = 106643 #Boudewijn VI
+	}
+	1070.7.17 = {
+		holder = 366 #Arnulf III
+	}
+	1071.2.22 = {
+		holder = 368 #Robert I
+	}
+	1093.10.13 = {
+		holder = 10076 #Robert II
+	}
+	1111.10.5 = {
+		holder = 31125 #Boudewijn VII
+	}
+	1119.6.17 = {
+		holder = 31158 #Karl I
+	}
+	1127.3.2 = {
+		holder = 31155 #William Clito
+	}
+	1128.7.28 = {
+		holder = 212590 #Dietrich I
+	}
+	1168.1.4 = {
+		holder = 212591 #Philippe I
+	}
+	1191.6.1 = {
+		holder = 212589 #Margaretha I
+	}
+	1194.11.15 = {
+		holder = 205520 #Boudewijn VIII
+	}
+	1195.12.17 = {
+		holder = 205523 #Boudewijn IX
+	}
+}
+
 c_gent = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	865.1.1 = {
+		liege = d_flanders
+		holder = 90109 #Boudewijn
+	}
+	879.1.1 = {
+		holder = 90108 #Boudewijn
+	}
+	918.9.10 = {
+		holder = 358 #Arnulf
+	}
+	958.1.1 = {
+		holder = 360 #Boudewijn
+	}
+	962.11.1 = {
+		holder = 361 #Arnulf
+	}
+	987.3.10 = {
+		holder = 362 #Boudewijn
+	}
+	1035.5.30 = {
+		holder = 364 #Boudewijn
+	}
+	1067.9.1 = {
+		holder = 106643 #Boudewijn
+	}
+	1070.7.17 = {
+		holder = 366 #Arnulf
+	}
+	1071.2.22 = {
+		holder = 368 #Robrecht
+	}
+	1093.10.13 = {
+		holder = 10076 #Robrecht
+	}
+	1111.10.5 = {
+		holder = 31125 #Boudewijn
+	}
+	1119.6.17 = {
+		holder = 31158 #Karl
+	}
+	1127.3.2 = {
+		holder = 31155 #William
+	}
+	1128.7.28 = {
+		holder = 212590 #Dietrich
+	}
+	1168.1.4 = {
+		holder = 212591 #Philippe
+	}
+}
+
+# c_hulst FORMERLY IN c_gent (barony b_hulst became its own county; history copied from c_gent)
+c_hulst = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	865.1.1 = {
+		liege = d_flanders
+		holder = 90109 #Boudewijn
+	}
+	879.1.1 = {
+		holder = 90108 #Boudewijn
+	}
+	918.9.10 = {
+		holder = 358 #Arnulf
+	}
+	958.1.1 = {
+		holder = 360 #Boudewijn
+	}
+	962.11.1 = {
+		holder = 361 #Arnulf
+	}
+	987.3.10 = {
+		holder = 362 #Boudewijn
+	}
+	1035.5.30 = {
+		holder = 364 #Boudewijn
+	}
+	1067.9.1 = {
+		holder = 106643 #Boudewijn
+	}
+	1070.7.17 = {
+		holder = 366 #Arnulf
+	}
+	1071.2.22 = {
+		holder = 368 #Robrecht
+	}
+	1093.10.13 = {
+		holder = 10076 #Robrecht
+	}
+	1111.10.5 = {
+		holder = 31125 #Boudewijn
+	}
+	1119.6.17 = {
+		holder = 31158 #Karl
+	}
+	1127.3.2 = {
+		holder = 31155 #William
+	}
+	1128.7.28 = {
+		holder = 212590 #Dietrich
+	}
+	1168.1.4 = {
+		holder = 212591 #Philippe
+	}
+}
+
+# c_aalst FORMERLY IN c_gent (barony b_aalst became its own county; history copied from c_gent)
+c_aalst = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	865.1.1 = {
+		liege = d_flanders
+		holder = 90109 #Boudewijn
+	}
+	879.1.1 = {
+		holder = 90108 #Boudewijn
+	}
+	918.9.10 = {
+		holder = 358 #Arnulf
+	}
+	958.1.1 = {
+		holder = 360 #Boudewijn
+	}
+	962.11.1 = {
+		holder = 361 #Arnulf
+	}
+	987.3.10 = {
+		holder = 362 #Boudewijn
+	}
+	1035.5.30 = {
+		holder = 364 #Boudewijn
+	}
+	1067.9.1 = {
+		holder = 106643 #Boudewijn
+	}
+	1070.7.17 = {
+		holder = 366 #Arnulf
+	}
+	1071.2.22 = {
+		holder = 368 #Robrecht
+	}
+	1093.10.13 = {
+		holder = 10076 #Robrecht
+	}
+	1111.10.5 = {
+		holder = 31125 #Boudewijn
+	}
+	1119.6.17 = {
+		holder = 31158 #Karl
+	}
+	1127.3.2 = {
+		holder = 31155 #William
+	}
+	1128.7.28 = {
+		holder = 212590 #Dietrich
+	}
+	1168.1.4 = {
+		holder = 212591 #Philippe
+	}
+}
+
+# c_oudenaarde FORMERLY IN c_gent (barony b_oudenaarde became its own county; history copied from c_gent)
+c_oudenaarde = {
 	867.1.1 = { change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 12 }
 	1178.1.1 = { change_prosperity_level = 24 }
@@ -3098,7 +8596,406 @@ c_yperen = {
 	}
 }
 
+# c_diksmuide FORMERLY IN c_yperen (barony b_diksmuide became its own county; history copied from c_yperen)
+c_diksmuide = {
+	865.1.1 = {
+		liege = d_flanders
+		holder = 90109 #Boudewijn I "Iron Arm"
+	}
+	879.1.1 = {
+		holder = 90108 #Boudewijn II
+	}
+	918.9.10 = {
+		holder = 358 #Arnulf I
+	}
+	958.1.1 = {
+		holder = 360 #Boudewijn III
+	}
+	962.11.1 = {
+		holder = 361 #Arnulf II
+	}
+	987.3.10 = {
+		holder = 362 #Boudewijn IV
+	}
+	1035.5.30 = {
+		holder = 364 #Boudewijn V
+	}
+	1067.9.1 = {
+		holder = 106643 #Boudewijn VI
+	}
+	1070.7.17 = {
+		holder = 366 #Arnulf III
+	}
+	1071.2.22 = {
+		holder = 368 #Robert I
+	}
+	1093.10.13 = {
+		holder = 10076 #Robert II
+	}
+	1111.10.5 = {
+		holder = 31125 #Boudewijn VII
+	}
+	1119.6.17 = {
+		holder = 31158 #Karl I
+	}
+	1127.3.2 = {
+		holder = 31155 #William Clito
+	}
+	1128.7.28 = {
+		holder = 212590 #Dietrich I
+	}
+	1168.1.4 = {
+		holder = 212591 #Philippe I
+	}
+	1191.6.1 = {
+		holder = 212589 #Margaretha I
+	}
+	1194.11.15 = {
+		holder = 205520 #Boudewijn VIII
+	}
+	1195.12.17 = {
+		holder = 205523 #Boudewijn IX
+	}
+}
+
+# c_veurne FORMERLY IN c_yperen (barony b_veurne became its own county; history copied from c_yperen)
+c_veurne = {
+	865.1.1 = {
+		liege = d_flanders
+		holder = 90109 #Boudewijn I "Iron Arm"
+	}
+	879.1.1 = {
+		holder = 90108 #Boudewijn II
+	}
+	918.9.10 = {
+		holder = 358 #Arnulf I
+	}
+	958.1.1 = {
+		holder = 360 #Boudewijn III
+	}
+	962.11.1 = {
+		holder = 361 #Arnulf II
+	}
+	987.3.10 = {
+		holder = 362 #Boudewijn IV
+	}
+	1035.5.30 = {
+		holder = 364 #Boudewijn V
+	}
+	1067.9.1 = {
+		holder = 106643 #Boudewijn VI
+	}
+	1070.7.17 = {
+		holder = 366 #Arnulf III
+	}
+	1071.2.22 = {
+		holder = 368 #Robert I
+	}
+	1093.10.13 = {
+		holder = 10076 #Robert II
+	}
+	1111.10.5 = {
+		holder = 31125 #Boudewijn VII
+	}
+	1119.6.17 = {
+		holder = 31158 #Karl I
+	}
+	1127.3.2 = {
+		holder = 31155 #William Clito
+	}
+	1128.7.28 = {
+		holder = 212590 #Dietrich I
+	}
+	1168.1.4 = {
+		holder = 212591 #Philippe I
+	}
+	1191.6.1 = {
+		holder = 212589 #Margaretha I
+	}
+	1194.11.15 = {
+		holder = 205520 #Boudewijn VIII
+	}
+	1195.12.17 = {
+		holder = 205523 #Boudewijn IX
+	}
+}
+
+# c_dunkirk FORMERLY IN c_yperen (barony b_dunkirk became its own county; history copied from c_yperen)
+c_dunkirk = {
+	865.1.1 = {
+		liege = d_flanders
+		holder = 90109 #Boudewijn I "Iron Arm"
+	}
+	879.1.1 = {
+		holder = 90108 #Boudewijn II
+	}
+	918.9.10 = {
+		holder = 358 #Arnulf I
+	}
+	958.1.1 = {
+		holder = 360 #Boudewijn III
+	}
+	962.11.1 = {
+		holder = 361 #Arnulf II
+	}
+	987.3.10 = {
+		holder = 362 #Boudewijn IV
+	}
+	1035.5.30 = {
+		holder = 364 #Boudewijn V
+	}
+	1067.9.1 = {
+		holder = 106643 #Boudewijn VI
+	}
+	1070.7.17 = {
+		holder = 366 #Arnulf III
+	}
+	1071.2.22 = {
+		holder = 368 #Robert I
+	}
+	1093.10.13 = {
+		holder = 10076 #Robert II
+	}
+	1111.10.5 = {
+		holder = 31125 #Boudewijn VII
+	}
+	1119.6.17 = {
+		holder = 31158 #Karl I
+	}
+	1127.3.2 = {
+		holder = 31155 #William Clito
+	}
+	1128.7.28 = {
+		holder = 212590 #Dietrich I
+	}
+	1168.1.4 = {
+		holder = 212591 #Philippe I
+	}
+	1191.6.1 = {
+		holder = 212589 #Margaretha I
+	}
+	1194.11.15 = {
+		holder = 205520 #Boudewijn VIII
+	}
+	1195.12.17 = {
+		holder = 205523 #Boudewijn IX
+	}
+}
+
 c_guines = {
+	862.1.1 = {
+		liege = k_france
+		holder = 168183 #Rudolf Unruochinger
+	}
+	865.1.1 = {
+		liege = "d_flanders"
+	}
+	877.10.6 = {
+		holder = 90109 #Boudewijn I
+	}
+	879.1.1 = {
+		holder = 90108 #Boudewijn II
+	}
+	918.9.10 = {
+		holder = 358 #Arnulf I
+	}
+	950.1.1 = {
+		holder = 41234 #Sigurd de Guines
+	}
+	965.1.1 = {
+		holder = 41233 #Ardolf
+	}
+	1000.1.1 = {
+		holder = 41232 #Raoul I
+	}
+	1036.1.1 = {
+		holder = 41230 #Eustache
+	}
+	1065.1.1 = {
+		holder = 40900 #Baudouin I
+	}
+	1091.1.1 = {
+		holder = 32137 #Manasses
+	}
+	1137.1.1 = {
+		holder = 32151 #Henri de Bourbourg
+	}
+	1138.1.1 = {
+		holder = 32152 #Beatrice de Bourbourg
+	}
+	1146.1.1 = {
+		holder = 232011 #Arnould I de Guines
+	}
+	1169.1.1 = {
+		holder = 32155 #Baudouin II
+	}
+	1187.1.1 = {
+		liege = "k_france"
+	}
+	1205.1.2 = {
+		holder = 32160 #Arnould II
+	}
+	1220.1.1 = {
+		holder = 32168 #Baudouin III
+	}
+	1244.1.1 = {
+		holder = 454994 #Arnould III
+	}
+	1282.2.1 = {
+		holder = 32175 #Baudouin IV
+	}
+	1293.1.1 = {
+		holder = 461746 #Jean I de Brienne
+	}
+	1302.7.11 = {
+		holder = 455850 #Raoul II
+	}
+}
+
+# c_grevelines FORMERLY IN c_guines (barony b_grevelines became its own county; history copied from c_guines)
+c_grevelines = {
+	862.1.1 = {
+		liege = k_france
+		holder = 168183 #Rudolf Unruochinger
+	}
+	865.1.1 = {
+		liege = "d_flanders"
+	}
+	877.10.6 = {
+		holder = 90109 #Boudewijn I
+	}
+	879.1.1 = {
+		holder = 90108 #Boudewijn II
+	}
+	918.9.10 = {
+		holder = 358 #Arnulf I
+	}
+	950.1.1 = {
+		holder = 41234 #Sigurd de Guines
+	}
+	965.1.1 = {
+		holder = 41233 #Ardolf
+	}
+	1000.1.1 = {
+		holder = 41232 #Raoul I
+	}
+	1036.1.1 = {
+		holder = 41230 #Eustache
+	}
+	1065.1.1 = {
+		holder = 40900 #Baudouin I
+	}
+	1091.1.1 = {
+		holder = 32137 #Manasses
+	}
+	1137.1.1 = {
+		holder = 32151 #Henri de Bourbourg
+	}
+	1138.1.1 = {
+		holder = 32152 #Beatrice de Bourbourg
+	}
+	1146.1.1 = {
+		holder = 232011 #Arnould I de Guines
+	}
+	1169.1.1 = {
+		holder = 32155 #Baudouin II
+	}
+	1187.1.1 = {
+		liege = "k_france"
+	}
+	1205.1.2 = {
+		holder = 32160 #Arnould II
+	}
+	1220.1.1 = {
+		holder = 32168 #Baudouin III
+	}
+	1244.1.1 = {
+		holder = 454994 #Arnould III
+	}
+	1282.2.1 = {
+		holder = 32175 #Baudouin IV
+	}
+	1293.1.1 = {
+		holder = 461746 #Jean I de Brienne
+	}
+	1302.7.11 = {
+		holder = 455850 #Raoul II
+	}
+}
+
+# c_saint_omer FORMERLY IN c_guines (barony b_saint_omer became its own county; history copied from c_guines)
+c_saint_omer = {
+	862.1.1 = {
+		liege = k_france
+		holder = 168183 #Rudolf Unruochinger
+	}
+	865.1.1 = {
+		liege = "d_flanders"
+	}
+	877.10.6 = {
+		holder = 90109 #Boudewijn I
+	}
+	879.1.1 = {
+		holder = 90108 #Boudewijn II
+	}
+	918.9.10 = {
+		holder = 358 #Arnulf I
+	}
+	950.1.1 = {
+		holder = 41234 #Sigurd de Guines
+	}
+	965.1.1 = {
+		holder = 41233 #Ardolf
+	}
+	1000.1.1 = {
+		holder = 41232 #Raoul I
+	}
+	1036.1.1 = {
+		holder = 41230 #Eustache
+	}
+	1065.1.1 = {
+		holder = 40900 #Baudouin I
+	}
+	1091.1.1 = {
+		holder = 32137 #Manasses
+	}
+	1137.1.1 = {
+		holder = 32151 #Henri de Bourbourg
+	}
+	1138.1.1 = {
+		holder = 32152 #Beatrice de Bourbourg
+	}
+	1146.1.1 = {
+		holder = 232011 #Arnould I de Guines
+	}
+	1169.1.1 = {
+		holder = 32155 #Baudouin II
+	}
+	1187.1.1 = {
+		liege = "k_france"
+	}
+	1205.1.2 = {
+		holder = 32160 #Arnould II
+	}
+	1220.1.1 = {
+		holder = 32168 #Baudouin III
+	}
+	1244.1.1 = {
+		holder = 454994 #Arnould III
+	}
+	1282.2.1 = {
+		holder = 32175 #Baudouin IV
+	}
+	1293.1.1 = {
+		holder = 461746 #Jean I de Brienne
+	}
+	1302.7.11 = {
+		holder = 455850 #Raoul II
+	}
+}
+
+# c_cassel FORMERLY IN c_guines (barony b_cassel became its own county; history copied from c_guines)
+c_cassel = {
 	862.1.1 = {
 		liege = k_france
 		holder = 168183 #Rudolf Unruochinger
@@ -3234,7 +9131,439 @@ c_lille = {
 	}
 }
 
+# c_courtrai FORMERLY IN c_lille (barony b_courtrai became its own county; history copied from c_lille)
+c_courtrai = {
+	862.1.1 = {
+		holder = 71901 # Berengar Unruochinger
+	}
+	865.1.1 = {
+		liege = d_flanders
+	}
+	890.1.1 = {
+		holder = 40398
+	}
+	926.1.1 = {
+		holder = 358 #Arnulf I
+	}
+	958.1.1 = {
+		holder = 360 #Boudewijn III
+	}
+	987.3.10 = {
+		holder = 362 #Boudewijn IV
+	}
+	1035.5.30 = {
+		holder = 364 #Boudewijn V
+	}
+	1066.1.1 = {
+		holder = 93502
+	}
+	1100.1.1 = {
+		holder = 93503
+	}
+	1105.1.1 = {
+		holder = 93504
+	}
+	1138.1.1 = {
+		holder = 93505
+	}
+	1180.4.28 = {
+		liege = "k_france"
+	}
+	1180.4.28 = {
+		holder = 205522
+	}
+	1190.3.15 = {
+		holder = 205506
+	}
+	1220.1.1 = {
+		holder = 32168
+	}
+	1223.7.14 = {
+		holder = 455402
+	}
+	1226.11.8 = {
+		holder = 455405
+	}
+	1250.2.8 = {
+		holder = 455546
+	}
+	1302.7.11 = {
+		holder = 91147
+	}
+	1329.10.28 = {
+		holder = 455741
+	}
+	1330.1.21 = {
+		holder = 455913
+	}
+}
+
+# c_douai FORMERLY IN c_lille (barony b_douai became its own county; history copied from c_lille)
+c_douai = {
+	862.1.1 = {
+		holder = 71901 # Berengar Unruochinger
+	}
+	865.1.1 = {
+		liege = d_flanders
+	}
+	890.1.1 = {
+		holder = 40398
+	}
+	926.1.1 = {
+		holder = 358 #Arnulf I
+	}
+	958.1.1 = {
+		holder = 360 #Boudewijn III
+	}
+	987.3.10 = {
+		holder = 362 #Boudewijn IV
+	}
+	1035.5.30 = {
+		holder = 364 #Boudewijn V
+	}
+	1066.1.1 = {
+		holder = 93502
+	}
+	1100.1.1 = {
+		holder = 93503
+	}
+	1105.1.1 = {
+		holder = 93504
+	}
+	1138.1.1 = {
+		holder = 93505
+	}
+	1180.4.28 = {
+		liege = "k_france"
+	}
+	1180.4.28 = {
+		holder = 205522
+	}
+	1190.3.15 = {
+		holder = 205506
+	}
+	1220.1.1 = {
+		holder = 32168
+	}
+	1223.7.14 = {
+		holder = 455402
+	}
+	1226.11.8 = {
+		holder = 455405
+	}
+	1250.2.8 = {
+		holder = 455546
+	}
+	1302.7.11 = {
+		holder = 91147
+	}
+	1329.10.28 = {
+		holder = 455741
+	}
+	1330.1.21 = {
+		holder = 455913
+	}
+}
+
+# c_tournai FORMERLY IN c_lille (barony b_tournai became its own county; history copied from c_lille)
+c_tournai = {
+	862.1.1 = {
+		holder = 71901 # Berengar Unruochinger
+	}
+	865.1.1 = {
+		liege = d_flanders
+	}
+	890.1.1 = {
+		holder = 40398
+	}
+	926.1.1 = {
+		holder = 358 #Arnulf I
+	}
+	958.1.1 = {
+		holder = 360 #Boudewijn III
+	}
+	987.3.10 = {
+		holder = 362 #Boudewijn IV
+	}
+	1035.5.30 = {
+		holder = 364 #Boudewijn V
+	}
+	1066.1.1 = {
+		holder = 93502
+	}
+	1100.1.1 = {
+		holder = 93503
+	}
+	1105.1.1 = {
+		holder = 93504
+	}
+	1138.1.1 = {
+		holder = 93505
+	}
+	1180.4.28 = {
+		liege = "k_france"
+	}
+	1180.4.28 = {
+		holder = 205522
+	}
+	1190.3.15 = {
+		holder = 205506
+	}
+	1220.1.1 = {
+		holder = 32168
+	}
+	1223.7.14 = {
+		holder = 455402
+	}
+	1226.11.8 = {
+		holder = 455405
+	}
+	1250.2.8 = {
+		holder = 455546
+	}
+	1302.7.11 = {
+		holder = 91147
+	}
+	1329.10.28 = {
+		holder = 455741
+	}
+	1330.1.21 = {
+		holder = 455913
+	}
+}
+
 c_boulogne = {
+	859.1.1 = {
+		holder = 303413	#placeholder HervE_
+		liege = k_france
+	}
+	865.1.1 = {
+		liege = "d_flanders"
+	}
+	896.1.1 = {
+		holder = 90108	#Boudewijn/Baudoin II
+	}
+	918.9.10 = {
+		holder = 32135	#Adelof of Boulogne
+	}
+	933.11.13 = {
+		holder = 10069
+	}
+	971.1.1 = {
+		holder = 10067
+	}
+	1025.1.1 = {
+		holder = 10065
+	}
+	1049.1.1 = {
+		holder = 20142 #Eustache II
+	}
+	1087.1.1 = {
+		holder = 10071 #Eustache III
+	}
+	1125.1.1 = {
+		holder = 205860 #Mathilde
+	}
+	1151.7.3 = {
+		holder = 7475
+	}
+	1153.8.17 = {
+		holder = 7474
+	}
+	1159.10.11 = {
+		holder = 205850 #Marie, married Matthew of Alsace
+	}
+	1170.1.1 = {
+		holder = 205852
+	}
+	1173.1.5 = {
+		holder = 205853
+	}
+	1190.1.1 = {
+		liege = "k_france"
+	}
+	1216.1.1 = {
+		holder = 91132 #Mathilde II de Dammartin
+	}
+	1259.1.1 = {
+		holder = 7473
+	}
+	1261.1.1 = {
+		holder = 7468
+	}
+	1277.1.1 = {
+		holder = 7469
+	}
+	1280.1.1 = {
+		holder = 7470
+	}
+	1314.1.1 = {
+		holder = 7471
+	}
+	1325.10.13 = {
+		holder = 455821
+	}
+	1332.8.6 = {
+		holder = 455820
+	}
+}
+
+# c_montreuil_sur_mer FORMERLY IN c_boulogne (barony b_montreuil_sur_mer became its own county; history copied from c_boulogne)
+c_montreuil_sur_mer = {
+	859.1.1 = {
+		holder = 303413	#placeholder HervE_
+		liege = k_france
+	}
+	865.1.1 = {
+		liege = "d_flanders"
+	}
+	896.1.1 = {
+		holder = 90108	#Boudewijn/Baudoin II
+	}
+	918.9.10 = {
+		holder = 32135	#Adelof of Boulogne
+	}
+	933.11.13 = {
+		holder = 10069
+	}
+	971.1.1 = {
+		holder = 10067
+	}
+	1025.1.1 = {
+		holder = 10065
+	}
+	1049.1.1 = {
+		holder = 20142 #Eustache II
+	}
+	1087.1.1 = {
+		holder = 10071 #Eustache III
+	}
+	1125.1.1 = {
+		holder = 205860 #Mathilde
+	}
+	1151.7.3 = {
+		holder = 7475
+	}
+	1153.8.17 = {
+		holder = 7474
+	}
+	1159.10.11 = {
+		holder = 205850 #Marie, married Matthew of Alsace
+	}
+	1170.1.1 = {
+		holder = 205852
+	}
+	1173.1.5 = {
+		holder = 205853
+	}
+	1190.1.1 = {
+		liege = "k_france"
+	}
+	1216.1.1 = {
+		holder = 91132 #Mathilde II de Dammartin
+	}
+	1259.1.1 = {
+		holder = 7473
+	}
+	1261.1.1 = {
+		holder = 7468
+	}
+	1277.1.1 = {
+		holder = 7469
+	}
+	1280.1.1 = {
+		holder = 7470
+	}
+	1314.1.1 = {
+		holder = 7471
+	}
+	1325.10.13 = {
+		holder = 455821
+	}
+	1332.8.6 = {
+		holder = 455820
+	}
+}
+
+# c_abbeville FORMERLY IN c_boulogne (barony b_abbeville became its own county; history copied from c_boulogne)
+c_abbeville = {
+	859.1.1 = {
+		holder = 303413	#placeholder HervE_
+		liege = k_france
+	}
+	865.1.1 = {
+		liege = "d_flanders"
+	}
+	896.1.1 = {
+		holder = 90108	#Boudewijn/Baudoin II
+	}
+	918.9.10 = {
+		holder = 32135	#Adelof of Boulogne
+	}
+	933.11.13 = {
+		holder = 10069
+	}
+	971.1.1 = {
+		holder = 10067
+	}
+	1025.1.1 = {
+		holder = 10065
+	}
+	1049.1.1 = {
+		holder = 20142 #Eustache II
+	}
+	1087.1.1 = {
+		holder = 10071 #Eustache III
+	}
+	1125.1.1 = {
+		holder = 205860 #Mathilde
+	}
+	1151.7.3 = {
+		holder = 7475
+	}
+	1153.8.17 = {
+		holder = 7474
+	}
+	1159.10.11 = {
+		holder = 205850 #Marie, married Matthew of Alsace
+	}
+	1170.1.1 = {
+		holder = 205852
+	}
+	1173.1.5 = {
+		holder = 205853
+	}
+	1190.1.1 = {
+		liege = "k_france"
+	}
+	1216.1.1 = {
+		holder = 91132 #Mathilde II de Dammartin
+	}
+	1259.1.1 = {
+		holder = 7473
+	}
+	1261.1.1 = {
+		holder = 7468
+	}
+	1277.1.1 = {
+		holder = 7469
+	}
+	1280.1.1 = {
+		holder = 7470
+	}
+	1314.1.1 = {
+		holder = 7471
+	}
+	1325.10.13 = {
+		holder = 455821
+	}
+	1332.8.6 = {
+		holder = 455820
+	}
+}
+
+# c_hesdin FORMERLY IN c_boulogne (barony b_hesdin became its own county; history copied from c_boulogne)
+c_hesdin = {
 	859.1.1 = {
 		holder = 303413	#placeholder HervE_
 		liege = k_france
@@ -3487,6 +9816,237 @@ c_dijon = {
 	}
 }
 
+# c_chaumont FORMERLY IN c_dijon (barony b_chaumont became its own county; history copied from c_dijon)
+c_chaumont = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	867.1.1 = {
+		holder = 303420	#Raoul I of Dijon
+		liege = k_france
+	}
+	
+	#Bosonids
+	880.1.1 = {
+		holder = 7994 # Richard 'the Justicar'
+		liege = d_burgundy
+	}
+	921.1.1 = {
+		holder = 7995 # Raoul
+	}
+	923.1.1 = {
+		holder = 168167 # Hugh 'the Black'
+	}
+	# Chalon
+	952.12.17 = {
+		holder = 40322 #Gilbert
+	}
+	#Capetians
+	956.1.1 = {
+		holder = 91006 #Otton, son of Hugues the Great
+	}
+	965.1.1 = {
+		holder = 91007 #Henri I, the Great
+	}
+	1002.1.1 = {
+		holder = 272 #Othon-Guillaume
+	}
+	1004.1.1 = {
+		holder = 206 #Robert II of France
+	}
+	1016.1.1 = {
+		holder = 208 # Henri I of France
+	}
+	1032.1.1 = {
+		holder = 210 #Robert I le Vieux
+	}
+	1076.3.21 = {
+		holder = 224 #Hugues I
+	}
+	1079.1.1 = {
+		holder = 225 #Eudes I Borel
+	}
+	1103.3.23 = {
+		holder = 206003 #Hugues II
+	}
+	1143.3.1 = {
+		holder = 206001 #Eudes II
+	}
+	1162.9.27 = {
+		holder = 206000 #Hugues III
+	}
+	1192.1.1 = {
+		holder = 206011 #Eudes III
+	}
+	1218.7.6 = {
+		holder = 7618 #Hugues IV
+	}
+	1271.10.27 = {
+		holder = 455535 #Robert II
+	}
+	1306.3.21 = {
+		holder = 455911 #Hugues V
+	}
+	1315.5.9 = {
+		holder = 455910 #Eudes IV
+	}
+}
+
+# c_auxonne FORMERLY IN c_dijon (barony b_auxonne became its own county; history copied from c_dijon)
+c_auxonne = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	867.1.1 = {
+		holder = 303420	#Raoul I of Dijon
+		liege = k_france
+	}
+	
+	#Bosonids
+	880.1.1 = {
+		holder = 7994 # Richard 'the Justicar'
+		liege = d_burgundy
+	}
+	921.1.1 = {
+		holder = 7995 # Raoul
+	}
+	923.1.1 = {
+		holder = 168167 # Hugh 'the Black'
+	}
+	# Chalon
+	952.12.17 = {
+		holder = 40322 #Gilbert
+	}
+	#Capetians
+	956.1.1 = {
+		holder = 91006 #Otton, son of Hugues the Great
+	}
+	965.1.1 = {
+		holder = 91007 #Henri I, the Great
+	}
+	1002.1.1 = {
+		holder = 272 #Othon-Guillaume
+	}
+	1004.1.1 = {
+		holder = 206 #Robert II of France
+	}
+	1016.1.1 = {
+		holder = 208 # Henri I of France
+	}
+	1032.1.1 = {
+		holder = 210 #Robert I le Vieux
+	}
+	1076.3.21 = {
+		holder = 224 #Hugues I
+	}
+	1079.1.1 = {
+		holder = 225 #Eudes I Borel
+	}
+	1103.3.23 = {
+		holder = 206003 #Hugues II
+	}
+	1143.3.1 = {
+		holder = 206001 #Eudes II
+	}
+	1162.9.27 = {
+		holder = 206000 #Hugues III
+	}
+	1192.1.1 = {
+		holder = 206011 #Eudes III
+	}
+	1218.7.6 = {
+		holder = 7618 #Hugues IV
+	}
+	1271.10.27 = {
+		holder = 455535 #Robert II
+	}
+	1306.3.21 = {
+		holder = 455911 #Hugues V
+	}
+	1315.5.9 = {
+		holder = 455910 #Eudes IV
+	}
+}
+
+# c_gray FORMERLY IN c_dijon (barony b_gray became its own county; history copied from c_dijon)
+c_gray = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	867.1.1 = {
+		holder = 303420	#Raoul I of Dijon
+		liege = k_france
+	}
+	
+	#Bosonids
+	880.1.1 = {
+		holder = 7994 # Richard 'the Justicar'
+		liege = d_burgundy
+	}
+	921.1.1 = {
+		holder = 7995 # Raoul
+	}
+	923.1.1 = {
+		holder = 168167 # Hugh 'the Black'
+	}
+	# Chalon
+	952.12.17 = {
+		holder = 40322 #Gilbert
+	}
+	#Capetians
+	956.1.1 = {
+		holder = 91006 #Otton, son of Hugues the Great
+	}
+	965.1.1 = {
+		holder = 91007 #Henri I, the Great
+	}
+	1002.1.1 = {
+		holder = 272 #Othon-Guillaume
+	}
+	1004.1.1 = {
+		holder = 206 #Robert II of France
+	}
+	1016.1.1 = {
+		holder = 208 # Henri I of France
+	}
+	1032.1.1 = {
+		holder = 210 #Robert I le Vieux
+	}
+	1076.3.21 = {
+		holder = 224 #Hugues I
+	}
+	1079.1.1 = {
+		holder = 225 #Eudes I Borel
+	}
+	1103.3.23 = {
+		holder = 206003 #Hugues II
+	}
+	1143.3.1 = {
+		holder = 206001 #Eudes II
+	}
+	1162.9.27 = {
+		holder = 206000 #Hugues III
+	}
+	1192.1.1 = {
+		holder = 206011 #Eudes III
+	}
+	1218.7.6 = {
+		holder = 7618 #Hugues IV
+	}
+	1271.10.27 = {
+		holder = 455535 #Robert II
+	}
+	1306.3.21 = {
+		holder = 455911 #Hugues V
+	}
+	1315.5.9 = {
+		holder = 455910 #Eudes IV
+	}
+}
+
 c_chalon = {
 	863.1.1 = {
 		holder = 163066	#Ecchard of Mâcon
@@ -3510,7 +10070,191 @@ c_chalon = {
 	}
 }
 
+# c_citeaux FORMERLY IN c_chalon (barony b_citeaux became its own county; history copied from c_chalon)
+c_citeaux = {
+	863.1.1 = {
+		holder = 163066	#Ecchard of Mâcon
+		liege = k_france
+	}
+	
+	880.1.1 = {
+		liege = d_burgundy
+	}
+	987.1.1 = {
+		holder = 40332	#Hughes Ie de Chalon
+	}
+	1039.1.1 = {
+		holder = 40362	#Thibaud de Chalon, maternal nephew of Hughes I of Chalon
+	}
+	1065.1.1 = {
+		holder = 40364	#Hughes II de Chalon
+	}
+	1166.1.1 = {
+		holder = 205690 # Guillaume de Chalon
+	}
+}
+
+# c_beaune FORMERLY IN c_chalon (barony b_beaune became its own county; history copied from c_chalon)
+c_beaune = {
+	863.1.1 = {
+		holder = 163066	#Ecchard of Mâcon
+		liege = k_france
+	}
+	
+	880.1.1 = {
+		liege = d_burgundy
+	}
+	987.1.1 = {
+		holder = 40332	#Hughes Ie de Chalon
+	}
+	1039.1.1 = {
+		holder = 40362	#Thibaud de Chalon, maternal nephew of Hughes I of Chalon
+	}
+	1065.1.1 = {
+		holder = 40364	#Hughes II de Chalon
+	}
+	1166.1.1 = {
+		holder = 205690 # Guillaume de Chalon
+	}
+}
+
+# c_autun FORMERLY IN c_chalon (barony b_autun became its own county; history copied from c_chalon)
+c_autun = {
+	863.1.1 = {
+		holder = 163066	#Ecchard of Mâcon
+		liege = k_france
+	}
+	
+	880.1.1 = {
+		liege = d_burgundy
+	}
+	987.1.1 = {
+		holder = 40332	#Hughes Ie de Chalon
+	}
+	1039.1.1 = {
+		holder = 40362	#Thibaud de Chalon, maternal nephew of Hughes I of Chalon
+	}
+	1065.1.1 = {
+		holder = 40364	#Hughes II de Chalon
+	}
+	1166.1.1 = {
+		holder = 205690 # Guillaume de Chalon
+	}
+}
+
 c_auxerre = {
+	859.1.1 = {
+		liege = k_france
+		holder = 7988	#Konrad Welf
+	}
+	862.1.1 = {
+		holder = 7989
+	}
+	866.1.1 = {
+		holder = 168246	#Hugo / Hugh the Abbot / Hughes l'Abbé
+		government = ecclesiastical_government
+	}
+	
+	#Bosonid & Robertians
+	886.5.12 = {
+		holder = 7994	#Richard the Justicar
+		liege = d_burgundy
+		government = feudal_government
+	}
+	921.1.1 = {
+		holder = 7995	#Raoul/Rudolph of France
+	}
+	
+	#House of Nevers
+	1031.1.1 = {
+		holder = 10026 #Renaud I de Nevers
+		liege = k_france
+	}
+	1040.1.1 = {
+		holder = 20176 #Guillaume I de Nevers
+	}
+	1083.1.1 = {
+		holder = 10025	#Renaud II de Nevers
+	}
+	1097.1.1 = {
+		holder = 40378 #Guillaume II de Nevers
+	}
+	1147.1.1 = {
+		holder = 205715 #Guillaume III de Nevers
+	}
+	1161.1.1 = {
+		holder = 205711 #Guillaume IV de Nevers
+	}
+	1168.10.24 = {
+		holder = 205713 #Guy
+	}
+	1175.10.19 = {
+		holder = 91151 #Guillaume VI
+	}
+	1181.10.17 = {
+		liege = "k_france"
+		holder = 205710 #Agnès I
+	}
+}
+
+# c_donzy FORMERLY IN c_auxerre (barony b_donzy became its own county; history copied from c_auxerre)
+c_donzy = {
+	859.1.1 = {
+		liege = k_france
+		holder = 7988	#Konrad Welf
+	}
+	862.1.1 = {
+		holder = 7989
+	}
+	866.1.1 = {
+		holder = 168246	#Hugo / Hugh the Abbot / Hughes l'Abbé
+		government = ecclesiastical_government
+	}
+	
+	#Bosonid & Robertians
+	886.5.12 = {
+		holder = 7994	#Richard the Justicar
+		liege = d_burgundy
+		government = feudal_government
+	}
+	921.1.1 = {
+		holder = 7995	#Raoul/Rudolph of France
+	}
+	
+	#House of Nevers
+	1031.1.1 = {
+		holder = 10026 #Renaud I de Nevers
+		liege = k_france
+	}
+	1040.1.1 = {
+		holder = 20176 #Guillaume I de Nevers
+	}
+	1083.1.1 = {
+		holder = 10025	#Renaud II de Nevers
+	}
+	1097.1.1 = {
+		holder = 40378 #Guillaume II de Nevers
+	}
+	1147.1.1 = {
+		holder = 205715 #Guillaume III de Nevers
+	}
+	1161.1.1 = {
+		holder = 205711 #Guillaume IV de Nevers
+	}
+	1168.10.24 = {
+		holder = 205713 #Guy
+	}
+	1175.10.19 = {
+		holder = 91151 #Guillaume VI
+	}
+	1181.10.17 = {
+		liege = "k_france"
+		holder = 205710 #Agnès I
+	}
+}
+
+# c_chablis FORMERLY IN c_auxerre (barony b_chablis became its own county; history copied from c_auxerre)
+c_chablis = {
 	859.1.1 = {
 		liege = k_france
 		holder = 7988	#Konrad Welf
@@ -3604,7 +10348,77 @@ c_tonnerrois = {
 	}
 }
 
+# c_montbard FORMERLY IN c_tonnerrois (barony b_montbard became its own county; history copied from c_tonnerrois)
+c_montbard = {
+	#814-954 : bishops of Langres
+	867.1.1 = {	#Placeholder-ish to the king of France
+		holder = 90104	#king Charles the Bald
+		liege = k_france
+	}
+	
+	#Milonid
+	#954 - Milon I, nephew of Achard the bishop of Langres
+	#987 - Guy I, son of Milon I
+	#992 - Milon II, son of Guy I
+	#998 - Herbet III of Vermandois
+	#1002 - Rainard/Renaud, son of Milon II
+	#1039 - Guy II, son of Milon II, no heirs
+	#1040 - Milon III, brother of Guy II
+	#1046 - Hugues-Renaud, son of Milon II
+	
+	#House of Nevers
+	1045.1.1 = {
+		holder = 20176 #Guillaume I de Nevers
+	}
+	1100.1.1 = {
+		holder = 40378 #Guillaume II de Nevers
+	}
+	1147.1.1 = {
+		holder = 205715 #Guillaume III de Nevers
+	}
+	1161.1.1 = {
+		holder = 205711 #Guillaume IV de Nevers
+	}
+	1168.10.24 = {
+		holder = 205713 #Guy
+	}
+	1175.10.19 = {
+		holder = 91151 #Guillaume VI
+	}
+}
+
 c_avalois = {
+	867.1.1 = {
+		holder = 303419	#Jean, placeholder as there's no data
+		liege = k_france
+		government = ecclesiastical_government
+	}
+	886.5.12 = {
+		liege = d_burgundy
+	}
+	#1008 - Evrard
+	#1011 - Hermann
+	#1037 - Geoffrey
+	1052.1.1 = {
+		holder = 303418	#Boniface
+	}
+	#1074 - Bernon
+	#1083 - Etienne
+	#1087 - Josseran
+	#1096 - Artaud
+	1103.3.23 = {
+		holder = 206003 #Hugues II
+	}
+	1143.3.1 = {
+		holder = 206001 #Eudes II
+	}
+	1162.9.27 = {
+		holder = 206000 #Hugues III
+	}
+}
+
+# c_morvan FORMERLY IN c_avalois (barony b_morvan became its own county; history copied from c_avalois)
+c_morvan = {
 	867.1.1 = {
 		holder = 303419	#Jean, placeholder as there's no data
 		liege = k_france
@@ -3715,7 +10529,393 @@ c_macon = {
 	}
 }
 
+# c_cluny FORMERLY IN c_macon (barony b_cluny became its own county; history copied from c_macon)
+c_cluny = {
+	863.1.1 = {
+		holder = 163066	#Ecchard of Mâcon
+		#Technically should only be from 876-876, but can't find info on his predecessor, Eudes I, son of Arduin I
+		liege = k_france
+	}
+
+	982.1.1 = {
+		liege = "d_burgundy"
+		holder = 272 #Otte-Guillaume de Bourgogne
+	}
+	1002.1.1 = {
+		holder = 274 #Guy I de Mâcon
+	}
+	1004.1.1 = {
+		holder = 282 #Otton II de Macon
+	}
+	1049.1.1 = {
+		holder = 284 #Geoffroy de Macon
+	}
+	1065.1.1 = {
+		holder = 288 #Guy II de Mâcon
+	}
+	1078.1.1 = {
+		holder = 280 #Guillaume I de Bourgogne
+	}
+	1085.1.1 = {
+		holder = 290 #Renaud II de Bourgogne
+	}
+	1097.1.1 = {
+		holder = 91150 #Guillaume II de Bourgogne
+	}
+	1125.1.1 = {
+		holder = 91145 #Guillaume III de Bourgogne
+	}
+	1127.3.1 = {
+		holder = 205704 #Guillaume III de Mâcon
+	}
+	1157.1.1 = {
+		holder = 205701 #Géraud I de Mâcon
+	}
+	1184.1.1 = {
+		holder = 205700 #Guillaume IV de Mâcon
+	}
+	1224.1.1 = {
+		holder = 205703 #Gérard II de Mâcon
+	}
+	1224.6.1 = {
+		holder = 91140 #Alix de Mâcon
+	}
+	
+	1239.1.1 = {
+		liege = "k_france"
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5 as a posthumus heir, but ck2 can't handle interregnum
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = { #corrected from 1316.6.5
+		holder = 455509 # Philippe V le Long, son of Philippe IV le Bel
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	
+	#House of Valois
+	
+	1328.2.1 = {
+		holder = 455910
+	}
+}
+
+# c_charolles FORMERLY IN c_macon (barony b_charolles became its own county; history copied from c_macon)
+c_charolles = {
+	863.1.1 = {
+		holder = 163066	#Ecchard of Mâcon
+		#Technically should only be from 876-876, but can't find info on his predecessor, Eudes I, son of Arduin I
+		liege = k_france
+	}
+
+	982.1.1 = {
+		liege = "d_burgundy"
+		holder = 272 #Otte-Guillaume de Bourgogne
+	}
+	1002.1.1 = {
+		holder = 274 #Guy I de Mâcon
+	}
+	1004.1.1 = {
+		holder = 282 #Otton II de Macon
+	}
+	1049.1.1 = {
+		holder = 284 #Geoffroy de Macon
+	}
+	1065.1.1 = {
+		holder = 288 #Guy II de Mâcon
+	}
+	1078.1.1 = {
+		holder = 280 #Guillaume I de Bourgogne
+	}
+	1085.1.1 = {
+		holder = 290 #Renaud II de Bourgogne
+	}
+	1097.1.1 = {
+		holder = 91150 #Guillaume II de Bourgogne
+	}
+	1125.1.1 = {
+		holder = 91145 #Guillaume III de Bourgogne
+	}
+	1127.3.1 = {
+		holder = 205704 #Guillaume III de Mâcon
+	}
+	1157.1.1 = {
+		holder = 205701 #Géraud I de Mâcon
+	}
+	1184.1.1 = {
+		holder = 205700 #Guillaume IV de Mâcon
+	}
+	1224.1.1 = {
+		holder = 205703 #Gérard II de Mâcon
+	}
+	1224.6.1 = {
+		holder = 91140 #Alix de Mâcon
+	}
+	
+	1239.1.1 = {
+		liege = "k_france"
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5 as a posthumus heir, but ck2 can't handle interregnum
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = { #corrected from 1316.6.5
+		holder = 455509 # Philippe V le Long, son of Philippe IV le Bel
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	
+	#House of Valois
+	
+	1328.2.1 = {
+		holder = 455910
+	}
+}
+
+# c_semur_en_brionnais FORMERLY IN c_macon (barony b_semur_en_brionnais became its own county; history copied from c_macon)
+c_semur_en_brionnais = {
+	863.1.1 = {
+		holder = 163066	#Ecchard of Mâcon
+		#Technically should only be from 876-876, but can't find info on his predecessor, Eudes I, son of Arduin I
+		liege = k_france
+	}
+
+	982.1.1 = {
+		liege = "d_burgundy"
+		holder = 272 #Otte-Guillaume de Bourgogne
+	}
+	1002.1.1 = {
+		holder = 274 #Guy I de Mâcon
+	}
+	1004.1.1 = {
+		holder = 282 #Otton II de Macon
+	}
+	1049.1.1 = {
+		holder = 284 #Geoffroy de Macon
+	}
+	1065.1.1 = {
+		holder = 288 #Guy II de Mâcon
+	}
+	1078.1.1 = {
+		holder = 280 #Guillaume I de Bourgogne
+	}
+	1085.1.1 = {
+		holder = 290 #Renaud II de Bourgogne
+	}
+	1097.1.1 = {
+		holder = 91150 #Guillaume II de Bourgogne
+	}
+	1125.1.1 = {
+		holder = 91145 #Guillaume III de Bourgogne
+	}
+	1127.3.1 = {
+		holder = 205704 #Guillaume III de Mâcon
+	}
+	1157.1.1 = {
+		holder = 205701 #Géraud I de Mâcon
+	}
+	1184.1.1 = {
+		holder = 205700 #Guillaume IV de Mâcon
+	}
+	1224.1.1 = {
+		holder = 205703 #Gérard II de Mâcon
+	}
+	1224.6.1 = {
+		holder = 91140 #Alix de Mâcon
+	}
+	
+	1239.1.1 = {
+		liege = "k_france"
+		holder = 455404 #Louis IX (saint Louis)
+	}
+	1270.8.25 = {
+		holder = 455528 # Philippe III le Hardi
+	}
+	1285.10.5 = {
+		holder = 455526 # Philippe IV le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis V le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5 as a posthumus heir, but ck2 can't handle interregnum
+		holder = 70137 # Jean Ier le Posthume
+	}
+	1316.11.19 = { #corrected from 1316.6.5
+		holder = 455509 # Philippe V le Long, son of Philippe IV le Bel
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles IV le Bel
+	}
+	
+	#House of Valois
+	
+	1328.2.1 = {
+		holder = 455910
+	}
+}
+
 c_nevers = {
+	#No data before house of Nevers
+	866.1.1 = {
+		holder = 168246	#Hugo / Hugh the Abbot / Hughes l'Abbé
+		liege = k_france
+		government = ecclesiastical_government
+	}
+	886.5.12 = {
+		holder = 7994	#Richard the Justicar
+		liege = d_burgundy
+		government = feudal_government
+	}
+	
+	#House de Nevers
+	1026.1.1 = {
+		holder = 40370 #Landry de Monceau
+		liege = k_france
+	}
+	1028.1.1 = {
+		holder = 10026 #Renaud I de Nevers
+		liege = k_france
+	}
+	1040.1.1 = {
+		holder = 20176 #Guillaume I
+	}
+	1079.1.1 = {
+		holder = 10025	#Renaud II de Nevers
+	}
+	1097.1.20 = {
+		holder = 40378 #Guillaume II
+	}
+	1147.1.1 = {
+		holder = 205715 #Guillaume III
+	}
+	1161.1.1 = {
+		holder = 205711 #Guillaume IV
+	}
+	1168.10.24 = {
+		holder = 205713 #Guy
+	}
+	1175.10.19 = {
+		holder = 91151 #Guillaume VI
+	}
+	1181.10.17 = {
+		liege = "k_france"
+		holder = 205710 #Agnès I
+	}
+	
+	#House of Courtenay
+	1193.2.6 = {
+		holder = 205726 #Mathilde de Courtenay
+	}
+	1257.7.29 = {
+		holder = 91155 #Mathilde de Bourbon
+	}
+	1262.9.1 = {
+		holder = 91156 #Yolande de Bourgogne
+	}
+	1272.3.1 = {
+		liege = "d_flanders"
+	}
+	1280.6.2 = {
+		holder = 455711 #Louis I de Dampierre
+	}
+	1322.7.24 = {
+		holder = 455710 #Louis I de Flandre
+	}
+}
+
+# c_moulins FORMERLY IN c_nevers (barony b_moulins became its own county; history copied from c_nevers)
+c_moulins = {
+	#No data before house of Nevers
+	866.1.1 = {
+		holder = 168246	#Hugo / Hugh the Abbot / Hughes l'Abbé
+		liege = k_france
+		government = ecclesiastical_government
+	}
+	886.5.12 = {
+		holder = 7994	#Richard the Justicar
+		liege = d_burgundy
+		government = feudal_government
+	}
+	
+	#House de Nevers
+	1026.1.1 = {
+		holder = 40370 #Landry de Monceau
+		liege = k_france
+	}
+	1028.1.1 = {
+		holder = 10026 #Renaud I de Nevers
+		liege = k_france
+	}
+	1040.1.1 = {
+		holder = 20176 #Guillaume I
+	}
+	1079.1.1 = {
+		holder = 10025	#Renaud II de Nevers
+	}
+	1097.1.20 = {
+		holder = 40378 #Guillaume II
+	}
+	1147.1.1 = {
+		holder = 205715 #Guillaume III
+	}
+	1161.1.1 = {
+		holder = 205711 #Guillaume IV
+	}
+	1168.10.24 = {
+		holder = 205713 #Guy
+	}
+	1175.10.19 = {
+		holder = 91151 #Guillaume VI
+	}
+	1181.10.17 = {
+		liege = "k_france"
+		holder = 205710 #Agnès I
+	}
+	
+	#House of Courtenay
+	1193.2.6 = {
+		holder = 205726 #Mathilde de Courtenay
+	}
+	1257.7.29 = {
+		holder = 91155 #Mathilde de Bourbon
+	}
+	1262.9.1 = {
+		holder = 91156 #Yolande de Bourgogne
+	}
+	1272.3.1 = {
+		liege = "d_flanders"
+	}
+	1280.6.2 = {
+		holder = 455711 #Louis I de Dampierre
+	}
+	1322.7.24 = {
+		holder = 455710 #Louis I de Flandre
+	}
+}
+
+# c_pougues_les_eaux FORMERLY IN c_nevers (barony b_pougues_les_eaux became its own county; history copied from c_nevers)
+c_pougues_les_eaux = {
 	#No data before house of Nevers
 	866.1.1 = {
 		holder = 168246	#Hugo / Hugh the Abbot / Hughes l'Abbé
@@ -3878,6 +11078,363 @@ d_champagne = {
 
 
 c_reims = {
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 16 }
+	
+	753.1.1 = {
+		liege = "k_lotharingia"
+		holder = 91506 #Jean Turpin, archbishop of Reims
+		government = ecclesiastical_government
+	}
+	845.1.1 = {
+		government = ecclesiastical_government
+		liege = "k_france"
+		holder = 163049		#Hincmar of Reims
+	}
+	882.1.1 = {
+		holder = 167927		#Foulques le vénérable
+	}
+	#900.1.1 = {
+	#	holder = Hervé (or Herivé) de Reims
+	#}
+	#922.1.1 = {
+	#	holder = Seulfe de Reims
+	#}
+	925.1.1 = {
+		holder = 144977		#Hugues de Vermandois
+	}
+	931.1.1 = {
+		holder = 144976		#Artaud
+	}
+	940.1.1 = {
+		holder = 144977		#Hugues de Vermandois
+	}
+	946.1.1 = {
+		holder = 144976		#Artaud
+	}
+	#962 - Olderic
+	#969 - Adalbéron
+	988.1.1 = {
+		holder = 144978		#Arnoul de France
+	}
+	991.1.1 = {
+		holder = 7824	#Gilbert d'Aurillac = Pope Sylvester II
+	}
+	995.2.18 = {
+		holder = 144978		#Arnoul de France
+	}
+	#1021 - Ebles Ie de Roucy
+	#1033 - Guy Ie de Soissons
+	1055.1.1 = {
+		holder = 91173 #Gervais de Bellème
+	}
+	#1067-1070 - vacant ?
+	1070.7.4 = {
+		holder = 20132 #Manassès I de Gournay
+	}
+	1081.12.27 = {
+		holder = 91174 #Renauld I du Bellay
+	}
+	1096.1.1 = {
+		holder = 91175 #Manassès II de Châtillon
+	}
+	1102.1.1 = {
+		liege = "d_champagne"
+	}
+	1106.9.17 = {
+		holder = 232013 #Gervais de Rethel
+	}
+	1107.5.23 = {
+		holder = 91176 #Raoul le Verd
+	}
+	1124.1.1 = {
+		holder = 91177 #Raymond de Martingné
+	}
+	1138.1.1 = {
+		holder = 91178 #Samson de Mauvoisin
+	}
+	1161.1.1 = {
+		holder = 91033 #Henri I de France
+	}
+	1176.1.1 = {
+		holder = 91160 #Guillaume aux Blanches Mains
+	}
+	1202.1.1 = {
+		holder = 91179 #Guy Paré
+	}
+	1207.1.1 = {
+		holder = 91180 #Albéric de Humbert
+	}
+	1219.1.1 = {
+		holder = 91181 #Guillaume de Joinville
+	}
+	1227.1.1 = {
+		holder = 91044 #Henri II de Dreux
+	}
+	1240.1.1 = {
+		holder = 91182 #Yves de Saint-Martain
+	}
+	1250.1.1 = {
+		holder = 91183 #Thomas de Beaumetz
+	}
+	1263.1.1 = {
+		holder = 91170 #Jean I de Courtenay-Champignelles
+	}
+	1270.8.20 = {
+		holder = 91184 #Pierre Barbet
+	}
+	1298.1.1 = {
+		holder = 91172 #Robert de Courtenay-Champignelles
+	}
+	1324.1.1 = {
+		holder = 91185 #Guillaume de Trie
+	}
+	1331.1.1 = {
+		holder = 91186 #Jean II de Vienne
+	}
+}
+
+# c_epernay FORMERLY IN c_reims (barony b_epernay became its own county; history copied from c_reims)
+c_epernay = {
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 16 }
+	
+	753.1.1 = {
+		liege = "k_lotharingia"
+		holder = 91506 #Jean Turpin, archbishop of Reims
+		government = ecclesiastical_government
+	}
+	845.1.1 = {
+		government = ecclesiastical_government
+		liege = "k_france"
+		holder = 163049		#Hincmar of Reims
+	}
+	882.1.1 = {
+		holder = 167927		#Foulques le vénérable
+	}
+	#900.1.1 = {
+	#	holder = Hervé (or Herivé) de Reims
+	#}
+	#922.1.1 = {
+	#	holder = Seulfe de Reims
+	#}
+	925.1.1 = {
+		holder = 144977		#Hugues de Vermandois
+	}
+	931.1.1 = {
+		holder = 144976		#Artaud
+	}
+	940.1.1 = {
+		holder = 144977		#Hugues de Vermandois
+	}
+	946.1.1 = {
+		holder = 144976		#Artaud
+	}
+	#962 - Olderic
+	#969 - Adalbéron
+	988.1.1 = {
+		holder = 144978		#Arnoul de France
+	}
+	991.1.1 = {
+		holder = 7824	#Gilbert d'Aurillac = Pope Sylvester II
+	}
+	995.2.18 = {
+		holder = 144978		#Arnoul de France
+	}
+	#1021 - Ebles Ie de Roucy
+	#1033 - Guy Ie de Soissons
+	1055.1.1 = {
+		holder = 91173 #Gervais de Bellème
+	}
+	#1067-1070 - vacant ?
+	1070.7.4 = {
+		holder = 20132 #Manassès I de Gournay
+	}
+	1081.12.27 = {
+		holder = 91174 #Renauld I du Bellay
+	}
+	1096.1.1 = {
+		holder = 91175 #Manassès II de Châtillon
+	}
+	1102.1.1 = {
+		liege = "d_champagne"
+	}
+	1106.9.17 = {
+		holder = 232013 #Gervais de Rethel
+	}
+	1107.5.23 = {
+		holder = 91176 #Raoul le Verd
+	}
+	1124.1.1 = {
+		holder = 91177 #Raymond de Martingné
+	}
+	1138.1.1 = {
+		holder = 91178 #Samson de Mauvoisin
+	}
+	1161.1.1 = {
+		holder = 91033 #Henri I de France
+	}
+	1176.1.1 = {
+		holder = 91160 #Guillaume aux Blanches Mains
+	}
+	1202.1.1 = {
+		holder = 91179 #Guy Paré
+	}
+	1207.1.1 = {
+		holder = 91180 #Albéric de Humbert
+	}
+	1219.1.1 = {
+		holder = 91181 #Guillaume de Joinville
+	}
+	1227.1.1 = {
+		holder = 91044 #Henri II de Dreux
+	}
+	1240.1.1 = {
+		holder = 91182 #Yves de Saint-Martain
+	}
+	1250.1.1 = {
+		holder = 91183 #Thomas de Beaumetz
+	}
+	1263.1.1 = {
+		holder = 91170 #Jean I de Courtenay-Champignelles
+	}
+	1270.8.20 = {
+		holder = 91184 #Pierre Barbet
+	}
+	1298.1.1 = {
+		holder = 91172 #Robert de Courtenay-Champignelles
+	}
+	1324.1.1 = {
+		holder = 91185 #Guillaume de Trie
+	}
+	1331.1.1 = {
+		holder = 91186 #Jean II de Vienne
+	}
+}
+
+# c_chatillon FORMERLY IN c_reims (barony b_chatillon became its own county; history copied from c_reims)
+c_chatillon = {
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 16 }
+	
+	753.1.1 = {
+		liege = "k_lotharingia"
+		holder = 91506 #Jean Turpin, archbishop of Reims
+		government = ecclesiastical_government
+	}
+	845.1.1 = {
+		government = ecclesiastical_government
+		liege = "k_france"
+		holder = 163049		#Hincmar of Reims
+	}
+	882.1.1 = {
+		holder = 167927		#Foulques le vénérable
+	}
+	#900.1.1 = {
+	#	holder = Hervé (or Herivé) de Reims
+	#}
+	#922.1.1 = {
+	#	holder = Seulfe de Reims
+	#}
+	925.1.1 = {
+		holder = 144977		#Hugues de Vermandois
+	}
+	931.1.1 = {
+		holder = 144976		#Artaud
+	}
+	940.1.1 = {
+		holder = 144977		#Hugues de Vermandois
+	}
+	946.1.1 = {
+		holder = 144976		#Artaud
+	}
+	#962 - Olderic
+	#969 - Adalbéron
+	988.1.1 = {
+		holder = 144978		#Arnoul de France
+	}
+	991.1.1 = {
+		holder = 7824	#Gilbert d'Aurillac = Pope Sylvester II
+	}
+	995.2.18 = {
+		holder = 144978		#Arnoul de France
+	}
+	#1021 - Ebles Ie de Roucy
+	#1033 - Guy Ie de Soissons
+	1055.1.1 = {
+		holder = 91173 #Gervais de Bellème
+	}
+	#1067-1070 - vacant ?
+	1070.7.4 = {
+		holder = 20132 #Manassès I de Gournay
+	}
+	1081.12.27 = {
+		holder = 91174 #Renauld I du Bellay
+	}
+	1096.1.1 = {
+		holder = 91175 #Manassès II de Châtillon
+	}
+	1102.1.1 = {
+		liege = "d_champagne"
+	}
+	1106.9.17 = {
+		holder = 232013 #Gervais de Rethel
+	}
+	1107.5.23 = {
+		holder = 91176 #Raoul le Verd
+	}
+	1124.1.1 = {
+		holder = 91177 #Raymond de Martingné
+	}
+	1138.1.1 = {
+		holder = 91178 #Samson de Mauvoisin
+	}
+	1161.1.1 = {
+		holder = 91033 #Henri I de France
+	}
+	1176.1.1 = {
+		holder = 91160 #Guillaume aux Blanches Mains
+	}
+	1202.1.1 = {
+		holder = 91179 #Guy Paré
+	}
+	1207.1.1 = {
+		holder = 91180 #Albéric de Humbert
+	}
+	1219.1.1 = {
+		holder = 91181 #Guillaume de Joinville
+	}
+	1227.1.1 = {
+		holder = 91044 #Henri II de Dreux
+	}
+	1240.1.1 = {
+		holder = 91182 #Yves de Saint-Martain
+	}
+	1250.1.1 = {
+		holder = 91183 #Thomas de Beaumetz
+	}
+	1263.1.1 = {
+		holder = 91170 #Jean I de Courtenay-Champignelles
+	}
+	1270.8.20 = {
+		holder = 91184 #Pierre Barbet
+	}
+	1298.1.1 = {
+		holder = 91172 #Robert de Courtenay-Champignelles
+	}
+	1324.1.1 = {
+		holder = 91185 #Guillaume de Trie
+	}
+	1331.1.1 = {
+		holder = 91186 #Jean II de Vienne
+	}
+}
+
+# c_chateau_thierry FORMERLY IN c_reims (barony b_chateau_thierry became its own county; history copied from c_reims)
+c_chateau_thierry = {
 	867.1.1 = { change_prosperity_level = 10 }
 	1066.1.1 = { change_prosperity_level = 14 }
 	1178.1.1 = { change_prosperity_level = 16 }
@@ -4163,7 +11720,373 @@ c_troyes = {
 	}
 }
 
+# c_clairvaux FORMERLY IN c_troyes (barony b_clairvaux became its own county; history copied from c_troyes)
+c_clairvaux = {
+	1178.1.1 = { change_prosperity_level = 27 }
+
+	#768.1.1 = {
+	#	holder = 144999
+	#}
+	#817.1.1 = {
+	#	liege = "k_france"
+	#	holder = 144975
+	#}
+	#841.1.1 = {
+	#	holder = 144974
+	#}
+	
+	#820 - Aleran
+	853.1.1 = {
+		holder = 163065	#Eudes Ie of Troyes
+		liege = k_france
+	}
+	#858.1.1 = {
+	#	holder = Rodolphe de Ponthieu
+	#}
+	866.1.1 = {
+		holder = 163065	#Eudes Ie of Troyes
+	}
+	#871 - Eudes II of Troyes, son of Eudes I of Troyes
+	882.1.1 = {
+		holder = 6448
+	}
+	898.1.3 = {
+		holder = 7994
+	}
+	921.1.1 = {
+		holder = 144971
+	}
+	924.12.6 = {
+		holder = 144970
+	}
+	931.1.1 = {
+		holder = 7995 #Raoul (Rudolph)
+	}
+	936.1.15 = {
+		holder = 90120 #Louis IV d'Outre-mer
+	}
+	954.11.12 = {
+		holder = 90125 #Lothaire
+	}
+	956.1.1 = {
+		liege = "d_champagne"
+		holder = 6404 #Robert de Vermandois
+	}
+	966.1.1 = {
+		holder = 91210 #Herbert IV de Vermandois
+	}
+	996.1.28 = {
+		holder = 91211 #Étienne I de Troyes
+	}
+	
+	#House of Blois
+	1021.6.9 = {
+		holder = 390 #Eudes II de Blois
+	}
+	1037.1.1 = {
+		holder = 392 #Étienne II de Blois
+	}
+	1047.1.1 = {
+		holder = 391 #Eudes II de Troyes
+	}
+	1066.1.1 = {
+		holder = 394 #Thibaut I de Blois
+	}
+	1089.9.30 = {
+		holder = 395 #Eudes III de Troyes
+	}
+	1093.1.1 = {
+		holder = 397 #Hugues I de Champagne
+	}
+	1125.1.1 = {
+		holder = 205891 #Thibaut II
+	}
+	1152.1.10 = {
+		holder = 205966 #Henri I le Libéral
+	}
+	1181.3.16 = {
+		holder = 205960 #Henri II
+	}
+	1197.9.10 = {
+		holder = 205961 #Thibaut III
+	}
+	1201.5.24 = {
+		holder = 205964 #Thibaut IV
+	}
+	1253.7.14 = {
+		holder = 205967 #Thibaut V
+	}
+	1270.12.4 = {
+		holder = 205968 #Henri III le Gros
+	}
+	1274.7.22 = {
+		holder = 455531 #Jeanne de Champagne
+	}
+	
+	#Capetian
+	1305.4.4 = {
+		holder = 455526 # Philippe I le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis I le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5 as a posthumus heir, but ck2 can't handle that
+		holder = 70137 # Jean I le Posthume
+	}
+	1316.11.19 = {
+		holder = 455509 # Philippe II le Long, son of 455526.
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles I le Bel
+	}
+	
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe III
+	}
+}
+
+# c_bar_sur_aube FORMERLY IN c_troyes (barony b_bar_sur_aube became its own county; history copied from c_troyes)
+c_bar_sur_aube = {
+	1178.1.1 = { change_prosperity_level = 27 }
+
+	#768.1.1 = {
+	#	holder = 144999
+	#}
+	#817.1.1 = {
+	#	liege = "k_france"
+	#	holder = 144975
+	#}
+	#841.1.1 = {
+	#	holder = 144974
+	#}
+	
+	#820 - Aleran
+	853.1.1 = {
+		holder = 163065	#Eudes Ie of Troyes
+		liege = k_france
+	}
+	#858.1.1 = {
+	#	holder = Rodolphe de Ponthieu
+	#}
+	866.1.1 = {
+		holder = 163065	#Eudes Ie of Troyes
+	}
+	#871 - Eudes II of Troyes, son of Eudes I of Troyes
+	882.1.1 = {
+		holder = 6448
+	}
+	898.1.3 = {
+		holder = 7994
+	}
+	921.1.1 = {
+		holder = 144971
+	}
+	924.12.6 = {
+		holder = 144970
+	}
+	931.1.1 = {
+		holder = 7995 #Raoul (Rudolph)
+	}
+	936.1.15 = {
+		holder = 90120 #Louis IV d'Outre-mer
+	}
+	954.11.12 = {
+		holder = 90125 #Lothaire
+	}
+	956.1.1 = {
+		liege = "d_champagne"
+		holder = 6404 #Robert de Vermandois
+	}
+	966.1.1 = {
+		holder = 91210 #Herbert IV de Vermandois
+	}
+	996.1.28 = {
+		holder = 91211 #Étienne I de Troyes
+	}
+	
+	#House of Blois
+	1021.6.9 = {
+		holder = 390 #Eudes II de Blois
+	}
+	1037.1.1 = {
+		holder = 392 #Étienne II de Blois
+	}
+	1047.1.1 = {
+		holder = 391 #Eudes II de Troyes
+	}
+	1066.1.1 = {
+		holder = 394 #Thibaut I de Blois
+	}
+	1089.9.30 = {
+		holder = 395 #Eudes III de Troyes
+	}
+	1093.1.1 = {
+		holder = 397 #Hugues I de Champagne
+	}
+	1125.1.1 = {
+		holder = 205891 #Thibaut II
+	}
+	1152.1.10 = {
+		holder = 205966 #Henri I le Libéral
+	}
+	1181.3.16 = {
+		holder = 205960 #Henri II
+	}
+	1197.9.10 = {
+		holder = 205961 #Thibaut III
+	}
+	1201.5.24 = {
+		holder = 205964 #Thibaut IV
+	}
+	1253.7.14 = {
+		holder = 205967 #Thibaut V
+	}
+	1270.12.4 = {
+		holder = 205968 #Henri III le Gros
+	}
+	1274.7.22 = {
+		holder = 455531 #Jeanne de Champagne
+	}
+	
+	#Capetian
+	1305.4.4 = {
+		holder = 455526 # Philippe I le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis I le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5 as a posthumus heir, but ck2 can't handle that
+		holder = 70137 # Jean I le Posthume
+	}
+	1316.11.19 = {
+		holder = 455509 # Philippe II le Long, son of 455526.
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles I le Bel
+	}
+	
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe III
+	}
+}
+
 c_joinville = {
+	1178.1.1 = { change_prosperity_level = 27 }
+
+	834.1.1 = {
+		liege = k_france
+		holder = 163065 #Eudes
+	}
+	882.1.1 = {
+		holder = 6448 #Eudes
+	}
+	898.1.3 = {
+		holder = 7994 #Richard
+	}
+	921.1.1 = {
+		holder = 144971 #Warner
+	}
+	924.12.6 = {
+		holder = 144970 #Richard
+	}
+	931.1.1 = {
+		holder = 7995 #Raoul
+	}
+	936.1.15 = {
+		holder = 90120 #Louis
+	}
+	954.11.12 = {
+		holder = 90125 #Lothaire
+	}
+	956.1.1 = {
+		liege = d_champagne
+		holder = 6404 #Robert
+	}
+	966.1.1 = {
+		holder = 91210 #Heribert
+	}
+	996.1.28 = {
+		holder = 91211 #Étienne
+	}
+	1021.6.9 = {
+		holder = 390 #Eudes
+	}
+	1037.1.1 = {
+		holder = 392 #Étienne
+	}
+	1047.1.1 = {
+		holder = 391 #Eudes
+	}
+	1059.9.15 = {
+		holder = 90051 #Geoffroy
+		government = feudal_government
+	}
+	1137.1.1 = {
+		holder = 212651 #Geoffroy
+	}
+}
+
+# c_wassy FORMERLY IN c_joinville (barony b_wassy became its own county; history copied from c_joinville)
+c_wassy = {
+	1178.1.1 = { change_prosperity_level = 27 }
+
+	834.1.1 = {
+		liege = k_france
+		holder = 163065 #Eudes
+	}
+	882.1.1 = {
+		holder = 6448 #Eudes
+	}
+	898.1.3 = {
+		holder = 7994 #Richard
+	}
+	921.1.1 = {
+		holder = 144971 #Warner
+	}
+	924.12.6 = {
+		holder = 144970 #Richard
+	}
+	931.1.1 = {
+		holder = 7995 #Raoul
+	}
+	936.1.15 = {
+		holder = 90120 #Louis
+	}
+	954.11.12 = {
+		holder = 90125 #Lothaire
+	}
+	956.1.1 = {
+		liege = d_champagne
+		holder = 6404 #Robert
+	}
+	966.1.1 = {
+		holder = 91210 #Heribert
+	}
+	996.1.28 = {
+		holder = 91211 #Étienne
+	}
+	1021.6.9 = {
+		holder = 390 #Eudes
+	}
+	1037.1.1 = {
+		holder = 392 #Étienne
+	}
+	1047.1.1 = {
+		holder = 391 #Eudes
+	}
+	1059.9.15 = {
+		holder = 90051 #Geoffroy
+		government = feudal_government
+	}
+	1137.1.1 = {
+		holder = 212651 #Geoffroy
+	}
+}
+
+# c_ligny FORMERLY IN c_joinville (barony b_ligny became its own county; history copied from c_joinville)
+c_ligny = {
 	1178.1.1 = { change_prosperity_level = 27 }
 
 	834.1.1 = {
@@ -4348,8 +12271,311 @@ c_coulommiers = {
 	}
 }
 
+# c_coulommiers_barony FORMERLY IN c_coulommiers (barony b_coulommiers became its own county; history copied from c_coulommiers)
+c_coulommiers_barony = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 16 }
+	
+#Copied from Troyes's history
+	#768.1.1 = {
+	#	holder = 144999
+	#}
+	#817.1.1 = {
+	#	liege = "k_france"
+	#	holder = 144975
+	#}
+	#841.1.1 = {
+	#	holder = 144974
+	#}
+	
+	#820 - Aleran
+	853.1.1 = {
+		holder = 163065	#Eudes Ie of Troyes
+		liege = k_france
+	}
+	#858.1.1 = {
+	#	holder = Rodolphe de Ponthieu
+	#}
+	866.1.1 = {
+		holder = 163065	#Eudes Ie of Troyes
+	}
+	#871 - Eudes II of Troyes, son of Eudes I of Troyes
+	882.1.1 = {
+		holder = 6448
+	}
+	898.1.3 = {
+		holder = 7994
+	}
+	921.1.1 = {
+		holder = 144971
+	}
+	924.12.6 = {
+		holder = 144970
+	}
+	931.1.1 = {
+		holder = 7995 #Raoul (Rudolph)
+	}
+	936.1.15 = {
+		holder = 90120 #Louis IV d'Outre-mer
+	}
+	954.11.12 = {
+		holder = 90125 #Lothaire
+	}
+		
+	956.1.1 = {
+		liege = "d_champagne"
+		holder = 6404 #Robert de Vermandois
+	}
+	966.1.1 = {
+		holder = 91210 #Herbert IV de Vermandois
+	}
+	996.1.28 = {
+		holder = 91211 #Étienne I de Troyes
+	}
+	
+	#House of Blois
+	1021.6.9 = {
+		holder = 390 #Eudes II de Blois
+	}
+	1037.1.1 = {
+		holder = 392 #Étienne II de Blois
+	}
+	1047.1.1 = {
+		holder = 391 #Eudes II de Troyes
+	}
+	1066.1.1 = {
+		holder = 394 #Thibaut I de Blois
+	}
+	1089.9.30 = {
+		holder = 395 #Eudes III de Troyes
+	}
+	1093.1.1 = {
+		holder = 397 #Hugues I de Champagne
+	}
+	1125.1.1 = {
+		holder = 205891 #Thibaut II
+	}
+	1152.1.10 = {
+		holder = 205966 #Henri I le Libéral
+	}
+	1181.3.16 = {
+		holder = 205960 #Henri II
+	}
+	1197.9.10 = {
+		holder = 205961 #Thibaut III
+	}
+	1201.5.24 = {
+		holder = 205964 #Thibaut IV
+	}
+	1253.7.14 = {
+		holder = 205967 #Thibaut V
+	}
+	1270.12.4 = {
+		holder = 205968 #Henri III le Gros
+	}
+	1274.7.22 = {
+		holder = 455531 #Jeanne de Champagne
+	}
+	
+	#Capetian
+	1305.4.4 = {
+		holder = 455526 # Philippe I le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis I le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5 as a posthumus heir, but ck2 can't handle that
+		holder = 70137 # Jean I le Posthume
+	}
+	1316.11.19 = {
+		holder = 455509 # Philippe II le Long, son of 455526.
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles I le Bel
+	}
+	
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe III
+	}
+}
+
+# c_romilly FORMERLY IN c_coulommiers (barony b_romilly became its own county; history copied from c_coulommiers)
+c_romilly = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 16 }
+	
+#Copied from Troyes's history
+	#768.1.1 = {
+	#	holder = 144999
+	#}
+	#817.1.1 = {
+	#	liege = "k_france"
+	#	holder = 144975
+	#}
+	#841.1.1 = {
+	#	holder = 144974
+	#}
+	
+	#820 - Aleran
+	853.1.1 = {
+		holder = 163065	#Eudes Ie of Troyes
+		liege = k_france
+	}
+	#858.1.1 = {
+	#	holder = Rodolphe de Ponthieu
+	#}
+	866.1.1 = {
+		holder = 163065	#Eudes Ie of Troyes
+	}
+	#871 - Eudes II of Troyes, son of Eudes I of Troyes
+	882.1.1 = {
+		holder = 6448
+	}
+	898.1.3 = {
+		holder = 7994
+	}
+	921.1.1 = {
+		holder = 144971
+	}
+	924.12.6 = {
+		holder = 144970
+	}
+	931.1.1 = {
+		holder = 7995 #Raoul (Rudolph)
+	}
+	936.1.15 = {
+		holder = 90120 #Louis IV d'Outre-mer
+	}
+	954.11.12 = {
+		holder = 90125 #Lothaire
+	}
+		
+	956.1.1 = {
+		liege = "d_champagne"
+		holder = 6404 #Robert de Vermandois
+	}
+	966.1.1 = {
+		holder = 91210 #Herbert IV de Vermandois
+	}
+	996.1.28 = {
+		holder = 91211 #Étienne I de Troyes
+	}
+	
+	#House of Blois
+	1021.6.9 = {
+		holder = 390 #Eudes II de Blois
+	}
+	1037.1.1 = {
+		holder = 392 #Étienne II de Blois
+	}
+	1047.1.1 = {
+		holder = 391 #Eudes II de Troyes
+	}
+	1066.1.1 = {
+		holder = 394 #Thibaut I de Blois
+	}
+	1089.9.30 = {
+		holder = 395 #Eudes III de Troyes
+	}
+	1093.1.1 = {
+		holder = 397 #Hugues I de Champagne
+	}
+	1125.1.1 = {
+		holder = 205891 #Thibaut II
+	}
+	1152.1.10 = {
+		holder = 205966 #Henri I le Libéral
+	}
+	1181.3.16 = {
+		holder = 205960 #Henri II
+	}
+	1197.9.10 = {
+		holder = 205961 #Thibaut III
+	}
+	1201.5.24 = {
+		holder = 205964 #Thibaut IV
+	}
+	1253.7.14 = {
+		holder = 205967 #Thibaut V
+	}
+	1270.12.4 = {
+		holder = 205968 #Henri III le Gros
+	}
+	1274.7.22 = {
+		holder = 455531 #Jeanne de Champagne
+	}
+	
+	#Capetian
+	1305.4.4 = {
+		holder = 455526 # Philippe I le Bel
+	}
+	1314.11.29 = {
+		holder = 455836 # Louis I le Hutin
+	}
+	1316.6.5 = { #in fact 1316.11.5 as a posthumus heir, but ck2 can't handle that
+		holder = 70137 # Jean I le Posthume
+	}
+	1316.11.19 = {
+		holder = 455509 # Philippe II le Long, son of 455526.
+	}
+	1322.1.3 = {
+		holder = 455414 # Charles I le Bel
+	}
+	
+	#House of Valois
+	1328.2.1 = {
+		holder = 455500 # Philippe III
+	}
+}
+
 
 c_meaux = {
+	#Should be Louis II, but he is currently holding an independant k_aquitaine in 867 (Aquitaine should be a part of West Francia at this time)
+	#862.1.1 = {
+	#	holder = 90123 #Louis II le Bègue
+	#	liege = k_france
+	#}
+	
+	866.1.1 = {	#Placeholder, to keep Meaux within Champagne/France in 867
+		holder = 163065	#Eudes Ie of Troyes
+		liege = k_france
+	}
+	#877 - Thibert / Teutbert / Théodebert Nibelungen ?
+	
+	943.1.1 = {
+		holder = 6404 #Robert de Vermandois
+	}
+	956.1.1 = {
+		liege = "d_champagne"
+	}
+	966.1.1 = {
+		holder = 91210 #Herbert IV de Vermandois
+	}
+	996.1.28 = {
+		holder = 91211 #Étienne I de Troyes
+	}
+	1021.6.9 = {
+		holder = 390 #Eudes II de Blois
+	}
+	1037.1.1 = {
+		holder = 392 #Étienne II de Blois
+	}
+	1047.1.1 = {
+		holder = 391 #Eudes II de Troyes
+	}
+	1066.1.1 = {
+		holder = 394 #Thibaut I de Blois
+	}
+	1152.1.10 = {
+		holder = 205966 #Henri I le Libéral
+	}
+}
+
+# c_crecy FORMERLY IN c_meaux (barony b_crecy became its own county; history copied from c_meaux)
+c_crecy = {
 	#Should be Louis II, but he is currently holding an independant k_aquitaine in 867 (Aquitaine should be a part of West Francia at this time)
 	#862.1.1 = {
 	#	holder = 90123 #Louis II le Bègue
@@ -4410,6 +12636,63 @@ c_chalons = {
 	}
 }
 
+# c_sainte_menehould FORMERLY IN c_chalons (barony b_sainte_menehould became its own county; history copied from c_chalons)
+c_sainte_menehould = {
+	857.1.1 = {
+		holder = 303406	#Erchenrad bishop of Chalons in 857-868
+		liege = k_france
+	}
+	1066.1.1 = {
+		holder = 161295	#Roger/Rogier III de Hainaut
+		government = ecclesiastical_government #Was the Bishop of Chalons from 1066 until his death 1093
+	}
+	1093.1.1 = {
+		holder = 398	#Philippe Ie de Champagne
+		government = feudal_government
+	}
+	1152.1.10 = {
+		holder = 205966 #Henri I le Libéral
+	}
+}
+
+# c_saint_dizier FORMERLY IN c_chalons (barony b_saint_dizier became its own county; history copied from c_chalons)
+c_saint_dizier = {
+	857.1.1 = {
+		holder = 303406	#Erchenrad bishop of Chalons in 857-868
+		liege = k_france
+	}
+	1066.1.1 = {
+		holder = 161295	#Roger/Rogier III de Hainaut
+		government = ecclesiastical_government #Was the Bishop of Chalons from 1066 until his death 1093
+	}
+	1093.1.1 = {
+		holder = 398	#Philippe Ie de Champagne
+		government = feudal_government
+	}
+	1152.1.10 = {
+		holder = 205966 #Henri I le Libéral
+	}
+}
+
+# c_vitry_en_perthois FORMERLY IN c_chalons (barony b_vitry_en_perthois became its own county; history copied from c_chalons)
+c_vitry_en_perthois = {
+	857.1.1 = {
+		holder = 303406	#Erchenrad bishop of Chalons in 857-868
+		liege = k_france
+	}
+	1066.1.1 = {
+		holder = 161295	#Roger/Rogier III de Hainaut
+		government = ecclesiastical_government #Was the Bishop of Chalons from 1066 until his death 1093
+	}
+	1093.1.1 = {
+		holder = 398	#Philippe Ie de Champagne
+		government = feudal_government
+	}
+	1152.1.10 = {
+		holder = 205966 #Henri I le Libéral
+	}
+}
+
 
 c_rethel = {
 	867.1.1 = {
@@ -4440,8 +12723,212 @@ c_rethel = {
 	}
 }
 
+# c_mezieres FORMERLY IN c_rethel (barony b_mezieres became its own county; history copied from c_rethel)
+c_mezieres = {
+	867.1.1 = {
+		holder = 303407	#placeholder, couldn't find data
+		liege = k_france
+	}	
+	#??? - Manasses I
+	989.1.1 = {
+		holder = 131710	#Manasses II of Rethel
+	}
+	1032.3.29 = {
+		holder = 90080	#Manasses III of Rethel
+	}
+	1081.1.1 = {
+		holder = 90082	#Hughes I of Rethel
+	}
+	1118.12.28 = {
+		holder = 232013	#Gervais of Rethel
+	}
+	1124.1.1 = {
+		holder = 232014	#Mathilde of Rethel
+	}
+	1151.1.1 = {
+		holder = 232016 # Ithier de Rethel
+	}
+	1171.1.1 = {
+		holder = 232017 # Manasses IV de Rethel
+	}
+}
+
+# c_romigny FORMERLY IN c_rethel (barony b_romigny became its own county; history copied from c_rethel)
+c_romigny = {
+	867.1.1 = {
+		holder = 303407	#placeholder, couldn't find data
+		liege = k_france
+	}	
+	#??? - Manasses I
+	989.1.1 = {
+		holder = 131710	#Manasses II of Rethel
+	}
+	1032.3.29 = {
+		holder = 90080	#Manasses III of Rethel
+	}
+	1081.1.1 = {
+		holder = 90082	#Hughes I of Rethel
+	}
+	1118.12.28 = {
+		holder = 232013	#Gervais of Rethel
+	}
+	1124.1.1 = {
+		holder = 232014	#Mathilde of Rethel
+	}
+	1151.1.1 = {
+		holder = 232016 # Ithier de Rethel
+	}
+	1171.1.1 = {
+		holder = 232017 # Manasses IV de Rethel
+	}
+}
+
 
 c_sens = {
+	817.1.1 = {
+		liege = k_france
+		holder = 144975	#Arnoul / Arnulf
+	}
+	841.1.1 = {
+		holder = 144974	#Rudolf
+	}
+	866.1.1 = {
+		holder = 168244	#Welf, son of Rudolf
+	}
+	939.1.1 = {
+		holder = 144969	#Fromond Ie de Sens
+	}
+	948.1.1 = {
+		holder = 144968	#Renard Ie de Sens
+	}
+	996.1.1 = {
+		holder = 144967	#Fromond II de Sens
+	}
+	1012.1.1 = {
+		holder = 144966	#Renard II de Sens
+	}
+	1015.1.1 = {
+		holder = 206 #Robert II le Pieux
+	}
+	1031.7.20 = {
+		holder = 208 #Henri Ier
+	}
+	
+	#1055 attached to the Domaine Royal of France
+	#1055 - Daimbert de Sens
+	1062.10.18 = {
+		holder = 91202 #Guerin I de Sens
+	}
+	1074.1.1 = {
+		holder = 91203 #Manassès de Sens
+	}
+	1115.1.1 = {
+		holder = 91205 #Salon I de Sens
+	}
+	1168.4.5 = {
+		holder = 91206 #Guerin II de Sens
+		liege = d_champagne
+	}
+}
+
+# c_nogent FORMERLY IN c_sens (barony b_nogent became its own county; history copied from c_sens)
+c_nogent = {
+	817.1.1 = {
+		liege = k_france
+		holder = 144975	#Arnoul / Arnulf
+	}
+	841.1.1 = {
+		holder = 144974	#Rudolf
+	}
+	866.1.1 = {
+		holder = 168244	#Welf, son of Rudolf
+	}
+	939.1.1 = {
+		holder = 144969	#Fromond Ie de Sens
+	}
+	948.1.1 = {
+		holder = 144968	#Renard Ie de Sens
+	}
+	996.1.1 = {
+		holder = 144967	#Fromond II de Sens
+	}
+	1012.1.1 = {
+		holder = 144966	#Renard II de Sens
+	}
+	1015.1.1 = {
+		holder = 206 #Robert II le Pieux
+	}
+	1031.7.20 = {
+		holder = 208 #Henri Ier
+	}
+	
+	#1055 attached to the Domaine Royal of France
+	#1055 - Daimbert de Sens
+	1062.10.18 = {
+		holder = 91202 #Guerin I de Sens
+	}
+	1074.1.1 = {
+		holder = 91203 #Manassès de Sens
+	}
+	1115.1.1 = {
+		holder = 91205 #Salon I de Sens
+	}
+	1168.4.5 = {
+		holder = 91206 #Guerin II de Sens
+		liege = d_champagne
+	}
+}
+
+# c_aube FORMERLY IN c_sens (barony b_aube became its own county; history copied from c_sens)
+c_aube = {
+	817.1.1 = {
+		liege = k_france
+		holder = 144975	#Arnoul / Arnulf
+	}
+	841.1.1 = {
+		holder = 144974	#Rudolf
+	}
+	866.1.1 = {
+		holder = 168244	#Welf, son of Rudolf
+	}
+	939.1.1 = {
+		holder = 144969	#Fromond Ie de Sens
+	}
+	948.1.1 = {
+		holder = 144968	#Renard Ie de Sens
+	}
+	996.1.1 = {
+		holder = 144967	#Fromond II de Sens
+	}
+	1012.1.1 = {
+		holder = 144966	#Renard II de Sens
+	}
+	1015.1.1 = {
+		holder = 206 #Robert II le Pieux
+	}
+	1031.7.20 = {
+		holder = 208 #Henri Ier
+	}
+	
+	#1055 attached to the Domaine Royal of France
+	#1055 - Daimbert de Sens
+	1062.10.18 = {
+		holder = 91202 #Guerin I de Sens
+	}
+	1074.1.1 = {
+		holder = 91203 #Manassès de Sens
+	}
+	1115.1.1 = {
+		holder = 91205 #Salon I de Sens
+	}
+	1168.4.5 = {
+		holder = 91206 #Guerin II de Sens
+		liege = d_champagne
+	}
+}
+
+# c_bar_sur_seine FORMERLY IN c_sens (barony b_bar_sur_seine became its own county; history copied from c_sens)
+c_bar_sur_seine = {
 	817.1.1 = {
 		liege = k_france
 		holder = 144975	#Arnoul / Arnulf

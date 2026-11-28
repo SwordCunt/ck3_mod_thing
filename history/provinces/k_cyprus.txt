@@ -3,6 +3,8 @@
 ###c_nicosia
 ####b_limisol
 756 = { #LIMISOL
+	# culture/faith/rite copied from the capital of c_nicosia (barony became its own county)
+	culture = greek
 	rite = byzantine_rite
 
 	# Misc
@@ -159,6 +161,9 @@
 }
 ####b_cerynia
 5679 = { #CERYNIA
+	# culture/faith/rite copied from the capital of c_famagusta (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 
 	# Misc
 
@@ -174,6 +179,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -215,13 +223,19 @@
 }
 ####b_soli_CYP
 5680 = { #SOLI_CYP
+	# culture/faith/rite copied from the capital of c_famagusta (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -379,13 +393,19 @@
 }
 ####b_paphos
 5682 = { #PAPHOS
+	# culture/faith/rite copied from the capital of c_nicosia (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {

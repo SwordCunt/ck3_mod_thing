@@ -3,6 +3,8 @@
 ###c_fellata
 ####b_ngama
 6845 = { #NGAMA
+	# culture/faith/rite copied from the capital of c_fellata (barony became its own county)
+	culture = sao
 	rite = west_african_bori_pagan
 
 	# Misc
@@ -51,6 +53,9 @@
 }
 ####b_lairi
 6847 = { #LAIRI
+	# culture/faith/rite copied from the capital of c_fellata (barony became its own county)
+	culture = sao
+	rite = west_african_bori_pagan
 
 	# Misc
 
@@ -59,6 +64,8 @@
 ###c_fitri
 ####b_kouki
 6848 = { #KOUKI
+	# culture/faith/rite copied from the capital of c_fitri (barony became its own county)
+	culture = zaghawa
 
 	# Misc
 
@@ -70,6 +77,8 @@
 ###c_ghazzal
 ####b_wagna
 6849 = { #WAGNA
+	# culture/faith/rite copied from the capital of c_ghazzal (barony became its own county)
+	culture = zaghawa
 
 	# Misc
 
@@ -139,6 +148,9 @@
 }
 ####b_manga
 6851 = { #MANGA
+	# culture/faith/rite copied from the capital of c_ghazzal (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
 
 	# Misc
 
@@ -191,6 +203,9 @@
 }
 ####b_gasga
 6853 = { #GASGA
+	# culture/faith/rite copied from the capital of c_fitri (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
 
 	# Misc
 
@@ -298,6 +313,9 @@
 }
 ####b_dar_sila
 6861 = { #DAR_SILA
+	# culture/faith/rite copied from the capital of c_dar_sila (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
 
 	# Misc
 
@@ -307,6 +325,8 @@
 ###c_wadai
 ####b_abeche
 6862 = { #ABECHE
+	# culture/faith/rite copied from the capital of c_wadai (barony became its own county)
+	culture = zaghawa
 	rite = west_african_bori_pagan
 
 	# Misc
@@ -376,6 +396,9 @@
 }
 ####b_wadai
 6864 = { #WADAI
+	# culture/faith/rite copied from the capital of c_wadai (barony became its own county)
+	culture = zaghawa
+	rite = west_african_bori_pagan
 
 	# Misc
 
@@ -432,6 +455,9 @@
 }
 ####b_wadi_azwa
 6866 = { #WADI_AZWA
+	# culture/faith/rite copied from the capital of c_masalit (barony became its own county)
+	culture = daju
+	rite = kushitism_pagan
 
 	# Misc
 
@@ -440,6 +466,9 @@
 }
 ####b_kabkabiya
 6867 = { #KABKABIYA
+	# culture/faith/rite copied from the capital of c_masalit (barony became its own county)
+	culture = daju
+	rite = kushitism_pagan
 
 	# Misc
 
@@ -449,6 +478,8 @@
 ###c_ayn_farah
 ####b_kubayh
 6868 = { #KUBAYH
+	# culture/faith/rite copied from the capital of c_ayn_farah (barony became its own county)
+	culture = daju
 	rite = kushitism_pagan
 
 	# Misc
@@ -522,6 +553,9 @@
 }
 ####b_turra
 6870 = { #TURRA
+	# culture/faith/rite copied from the capital of c_el_fasher (barony became its own county)
+	culture = daju
+	rite = kushitism_pagan
 
 	# Misc
 
@@ -585,6 +619,8 @@
 ###c_el_fasher
 ####b_masa_fasher
 6873 = { #MASA_FASHER
+	# culture/faith/rite copied from the capital of c_el_fasher (barony became its own county)
+	culture = daju
 	rite = kushitism_pagan
 
 	# Misc
@@ -596,6 +632,8 @@
 ###c_ayn_farah
 ####b_uri
 6874 = { #URI
+	# culture/faith/rite copied from the capital of c_ayn_farah (barony became its own county)
+	culture = daju
 	rite = kushitism_pagan
 
 	# Misc
@@ -712,6 +750,8 @@
 ###c_el_fasher
 ####b_hileila
 6877 = { #HILEILA
+	# culture/faith/rite copied from the capital of c_el_fasher (barony became its own county)
+	culture = daju
 	rite = kushitism_pagan
 
 	# Misc
@@ -776,6 +816,9 @@
 }
 ####b_ghubaysh
 6880 = { #GHUBAYSH
+	# culture/faith/rite copied from the capital of c_east_darfur (barony became its own county)
+	culture = daju
+	rite = kushitism_pagan
 
 	# Misc
 
@@ -925,6 +968,8 @@
 ###c_east_darfur
 ####b_umm_kedada
 6887 = { #UMM_KEDADA
+	# culture/faith/rite copied from the capital of c_east_darfur (barony became its own county)
+	culture = daju
 	rite = kushitism_pagan
 
 	# Misc
@@ -953,6 +998,8 @@
 ###c_el_fasher
 ####b_simiat
 6890 = { #SIMIAT
+	# culture/faith/rite copied from the capital of c_el_fasher (barony became its own county)
+	culture = daju
 	rite = kushitism_pagan
 
 	# Misc
@@ -1005,6 +1052,9 @@
 }
 ####b_qimr
 6892 = { #QIMR
+	# culture/faith/rite copied from the capital of c_qimr (barony became its own county)
+	culture = daju
+	rite = kushitism_pagan
 
 	# Misc
 
@@ -1013,6 +1063,9 @@
 }
 ####b_tama
 6893 = { #TAMA
+	# culture/faith/rite copied from the capital of c_qimr (barony became its own county)
+	culture = daju
+	rite = kushitism_pagan
 
 	# Misc
 
@@ -1023,6 +1076,8 @@
 ###c_dar_sila
 ####b_east_sila
 6894 = { #EAST_SILA
+	# culture/faith/rite copied from the capital of c_dar_sila (barony became its own county)
+	culture = zaghawa
 	rite = kushitism_pagan
 
 	# Misc
@@ -1034,6 +1089,8 @@
 ###c_east_darfur
 ####b_east_darfur
 6895 = { #EAST_DARFUR
+	# culture/faith/rite copied from the capital of c_east_darfur (barony became its own county)
+	culture = daju
 	rite = kushitism_pagan
 
 	# Misc
@@ -1096,6 +1153,9 @@
 }
 ####b_liguri
 6899 = { #LIGURI
+	# culture/faith/rite copied from the capital of c_south_kordofan (barony became its own county)
+	culture = daju
+	rite = kushitism_pagan
 
 	# Misc
 	
@@ -1106,6 +1166,9 @@
 }
 ####b_central_kordofan
 6900 = { #CENTRAL_KORDOFAN
+	# culture/faith/rite copied from the capital of c_south_kordofan (barony became its own county)
+	culture = daju
+	rite = kushitism_pagan
 
 	# Misc
 

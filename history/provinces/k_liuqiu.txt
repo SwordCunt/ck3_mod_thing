@@ -54,15 +54,24 @@
 }
 ####b_taiwan_miaoli
 9850 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_hoanya (barony became its own county)
+	culture = amis
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ####b_taiwan_taipei
 9851 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_hoanya (barony became its own county)
+	culture = amis
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ####b_taiwan_new_4
 10473 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_hoanya (barony became its own county)
+	culture = amis
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ###c_siraya
 ####b_taiwan_chiayi
@@ -102,11 +111,17 @@
 }
 ####b_taiwan_kaohsiung
 9848 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_siraya (barony became its own county)
+	culture = amis
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ####b_taiwan_pingtung
 9849 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_siraya (barony became its own county)
+	culture = amis
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ###c_amis
 ####b_taiwan_new_1
@@ -163,9 +178,15 @@
 }
 ####b_taiwan_new_2
 10465 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_amis (barony became its own county)
+	culture = amis
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ####b_taiwan_new_3
 10466 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_amis (barony became its own county)
+	culture = amis
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }

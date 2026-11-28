@@ -3,6 +3,8 @@
 ###c_kundina
 ####b_tinsukia
 808 = { #TINSUKIA
+	# culture/faith/rite copied from the capital of c_kundina (barony became its own county)
+	culture = assamese
 	rite = theravada
 
 	# Misc
@@ -55,10 +57,13 @@
 }
 ####b_ghuguha_dol
 809 = { #GHUGUHA_DOL
+	# culture/faith/rite copied from the capital of c_kundina (barony became its own county)
+	culture = assamese
+	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -144,6 +149,9 @@
 }
 ####b_carguya
 811 = { #CARGUYA
+	# culture/faith/rite copied from the capital of c_charaideo (barony became its own county)
+	culture = assamese
+	rite = theravada
 
 	# Misc
 
@@ -194,14 +202,19 @@
 }
 ####b_patkai
 10488 = { #PATKAI
+	# culture/faith/rite copied from the capital of c_charaideo (barony became its own county)
+	culture = assamese
+	rite = theravada
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_haruppeswara
 ####b_narayanpur
 812 = { #NARAYANPUR
+	# culture/faith/rite copied from the capital of c_haruppeswara (barony became its own county)
+	culture = assamese
 	rite = theravada
 
 	# Misc
@@ -247,6 +260,9 @@
 }
 ####b_numaligarh
 813 = { #NUMALIGARH
+	# culture/faith/rite copied from the capital of c_haruppeswara (barony became its own county)
+	culture = assamese
+	rite = theravada
 
 	# Misc
 
@@ -293,6 +309,8 @@
 ###c_kamarupanagara
 ####b_manikuta
 814 = { #MANIKUTA
+	# culture/faith/rite copied from the capital of c_kamarupanagara (barony became its own county)
+	culture = assamese
 	rite = vajrayana
 
 	# Misc
@@ -353,6 +371,9 @@
 }
 ####b_pragyotisapura
 815 = { #PRAGYOTISAPURA
+	# culture/faith/rite copied from the capital of c_kamarupanagara (barony became its own county)
+	culture = assamese
+	rite = vajrayana
 
 	# Misc
 
@@ -414,16 +435,21 @@
 }
 ####b_dhubri
 816 = { #DHUBRI
+	# culture/faith/rite copied from the capital of c_kamarupanagara (barony became its own county)
+	culture = assamese
+	rite = vajrayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_kamatapur
 ####b_nalrajar_garh
 817 = { #NALRAJAR_GARH
+	# culture/faith/rite copied from the capital of c_kamatapur (barony became its own county)
+	culture = assamese
 	rite = vajrayana
 
 	# Misc
@@ -495,10 +521,13 @@
 }
 ####b_bhitagarh
 818 = { #BHITAGARH
+	# culture/faith/rite copied from the capital of c_kamatapur (barony became its own county)
+	culture = assamese
+	rite = vajrayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -506,6 +535,8 @@
 ###c_goalpara
 ####b_sri_surya_pahar
 819 = { #SRI_SURYA_PAHAR
+	# culture/faith/rite copied from the capital of c_goalpara (barony became its own county)
+	culture = assamese
 	rite = vajrayana
 
 	# Misc
@@ -544,6 +575,9 @@
 }
 ####b_kamakhya
 820 = { #KAMAKHYA
+	# culture/faith/rite copied from the capital of c_goalpara (barony became its own county)
+	culture = assamese
+	rite = vajrayana
 
 	# Misc
 
@@ -588,25 +622,33 @@
 ###c_dimapur
 ####b_herombial
 821 = { #HEROMBIAL
+	# culture/faith/rite copied from the capital of c_dimapur (barony became its own county)
+	culture = assamese
 	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_maibong
 822 = { #MAIBONG
+	# culture/faith/rite copied from the capital of c_dimapur (barony became its own county)
+	culture = assamese
+	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_oddiyana2
 823 = { #ODDIYANA2
+	# culture/faith/rite copied from the capital of c_dimapur (barony became its own county)
+	culture = assamese
+	rite = theravada
 
 	# Misc
 
@@ -641,6 +683,8 @@
 ###c_srihatta
 ####b_jangalbari
 824 = { #JANGALBARI
+	# culture/faith/rite copied from the capital of c_srihatta (barony became its own county)
+	culture = assamese
 	rite = theravada
 
 	# Misc
@@ -679,10 +723,13 @@
 }
 ####b_habiganj
 825 = { #HABIGANJ
+	# culture/faith/rite copied from the capital of c_srihatta (barony became its own county)
+	culture = assamese
+	rite = theravada
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -730,10 +777,13 @@
 }
 ####b_khoupum
 827 = { #KHOUPUM
+	# culture/faith/rite copied from the capital of c_manipur (barony became its own county)
+	culture = assamese
+	rite = sedism
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }

@@ -64,19 +64,31 @@
 }
 ####b_maasilinna
 89 = { #MAASILINNA
+	# culture/faith/rite copied from the capital of c_osel (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
 
 	# Misc
 
 	# History
 
+	1228.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_muhu
 90 = { #MUHU
+	# culture/faith/rite copied from the capital of c_osel (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
 
 	# Misc
 
 	# History
 
+	1228.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_hiiumaa
 ####b_hiiumaa
@@ -175,11 +187,17 @@
 }
 ####b_leal
 93 = { #LEAL
+	# culture/faith/rite copied from the capital of c_wiek (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
 
 	# Misc
 
 	# History
 
+	1290.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_reval
 ####b_reval
@@ -232,15 +250,27 @@
 }
 ####b_keila
 13433 = { #KEILA
-	holding = none
+	# culture/faith/rite copied from the capital of c_reval (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	1279.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_harjumaa
 95 = { #HARJUMAA
+	# culture/faith/rite copied from the capital of c_reval (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
 
 	# Misc
 
 	# History
 
+	1279.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_jarva
 96 = { #JARVA
@@ -304,11 +334,19 @@
 }
 ####b_paide
 13434 = { #PAIDE
-	holding = none
+	# culture/faith/rite copied from the capital of c_jarva (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	1279.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_narva
 ####b_wesenburg
 97 = { #WESENBURG
+	# culture/faith/rite copied from the capital of c_narva (barony became its own county)
+	culture = estonian
 	rite = finnish_pagan
 
 	# Misc
@@ -417,11 +455,17 @@
 }
 ####b_viljandi
 100 = { #VILJANDI
+	# culture/faith/rite copied from the capital of c_livs (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
 
 	# Misc
 
 	# History
 
+	1290.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_vidzeme
 ####b_lemisele
@@ -533,11 +577,19 @@
 }
 ####b_daugavgriva
 13431 = { #DAUGAVGRIVA
-	holding = none
+	# culture/faith/rite copied from the capital of c_riga (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	1290.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_dorpat
 ####b_vastseliina
 143 = { #VASTSELIINA
+	# culture/faith/rite copied from the capital of c_dorpat (barony became its own county)
+	culture = estonian
 	rite = finnish_pagan
 
 	# Misc
@@ -550,19 +602,37 @@
 }
 ####b_kirumpaa
 13396 = { #KIRUMPAA
-	holding = none
+	# culture/faith/rite copied from the capital of c_aluksne (barony became its own county)
+	culture = latgalian
+	rite = baltic_pagan
+	holding = castle_holding # formerly empty
+	1290.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_valga
 144 = { #VALGA
+	# culture/faith/rite copied from the capital of c_dorpat (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
 
 	# Misc
 
 	# History
 
+	1224.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_otepaa
 13438 = { #OTEPAA
-	holding = none
+	# culture/faith/rite copied from the capital of c_dorpat (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	1224.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_tartu
 145 = { #TARTU
@@ -610,34 +680,59 @@
 }
 ####b_vaiga
 13437 = { #VAIGA
-	holding = none
+	# culture/faith/rite copied from the capital of c_dorpat (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	1224.1.1 = {
+		rite = roman_rite
+	}
 }
 ##d_esthonia
 ###c_narva
 ####b_poltsamaa
 146 = { #POLTSAMAA
+	# culture/faith/rite copied from the capital of c_narva (barony became its own county)
+	culture = estonian
 	rite = finnish_pagan
 
 	# Misc
 
 	# History
 
+	1220.1.1 = {
+		rite = roman_rite
+	}
 	1224.1.1 = {
 		rite = roman_rite
 	}
 }
 ####b_nurmekund
 13435 = { #NURMEKUND
-	holding = none
+	# culture/faith/rite copied from the capital of c_jarva (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	1279.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_vasknarva
 13436 = { #VASKNARVA
-	holding = none
+	# culture/faith/rite copied from the capital of c_narva (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	1220.1.1 = {
+		rite = roman_rite
+	}
 }
 ##d_livonia
 ###c_livs
 ####b_alistegunde
 147 = { #ALISTEGUNDE
+	# culture/faith/rite copied from the capital of c_livs (barony became its own county)
+	culture = estonian
 	rite = finnish_pagan
 
 	# Misc
@@ -651,6 +746,8 @@
 ###c_vidzeme
 ####b_salacgriva
 148 = { #SALACGRIVA
+	# culture/faith/rite copied from the capital of c_vidzeme (barony became its own county)
+	culture = estonian
 	rite = finnish_pagan
 
 	# Misc
@@ -716,11 +813,23 @@
 }
 ####b_venden
 109 = { #VENDEN
-	holding = none
+	# culture/faith/rite copied from the capital of c_talava (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	1290.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_rauna
 142 = { #RAUNA
-	holding = none
+	# culture/faith/rite copied from the capital of c_talava (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	1290.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_kokenois
 ####b_kokenois
@@ -769,11 +878,27 @@
 }
 ####b_cesvaine
 139 = { #CESVAINE
-	holding = none
+	# culture/faith/rite copied from the capital of c_kokenois (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	1050.1.1 = {
+		culture = latgalian
+		rite = baltic_pagan
+	}
+	1290.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_lennewarden
 134 = { #LENNEWARDEN
-	holding = none
+	# culture/faith/rite copied from the capital of c_riga (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	1290.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_jersika
 ####b_jersika
@@ -834,15 +959,37 @@
 }
 ####b_jekabpils
 135 = { #JEKABPILS
-	holding = none
+	# culture/faith/rite copied from the capital of c_kokenois (barony became its own county)
+	culture = estonian
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	1050.1.1 = {
+		culture = latgalian
+		rite = baltic_pagan
+	}
+	1290.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_daugavpils
 137 = { #DAUGAVPILS
-	holding = none
+	# culture/faith/rite copied from the capital of c_jersika (barony became its own county)
+	culture = latgalian
+	rite = baltic_pagan
+	holding = castle_holding # formerly empty
+	1290.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_rezekne
 138 = { #REZEKNE
-	holding = none
+	# culture/faith/rite copied from the capital of c_jersika (barony became its own county)
+	culture = latgalian
+	rite = baltic_pagan
+	holding = castle_holding # formerly empty
+	1290.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_aluksne
 ####b_aluksne
@@ -886,9 +1033,21 @@
 }
 ####b_gaujiena
 13432 = { #GAUJIENA
-	holding = none
+	# culture/faith/rite copied from the capital of c_aluksne (barony became its own county)
+	culture = latgalian
+	rite = baltic_pagan
+	holding = castle_holding # formerly empty
+	1290.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_gulbene
 140 = { #GULBENE
-	holding = none
+	# culture/faith/rite copied from the capital of c_aluksne (barony became its own county)
+	culture = latgalian
+	rite = baltic_pagan
+	holding = castle_holding # formerly empty
+	1290.1.1 = {
+		rite = roman_rite
+	}
 }

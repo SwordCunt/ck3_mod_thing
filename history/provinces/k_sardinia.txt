@@ -77,6 +77,9 @@
 }
 ####b_calvi
 2649 = { #CALVI
+	# culture/faith/rite copied from the capital of c_ajaccio (barony became its own county)
+	culture = sardinian
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -89,6 +92,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -198,7 +204,13 @@
 }
 ####b_corte
 2648 = { #CORTE
-	holding = none
+	# culture/faith/rite copied from the capital of c_bastia (barony became its own county)
+	culture = sardinian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_vecchio
 ####b_bonifacio
@@ -277,6 +289,9 @@
 }
 ####b_vecchio
 2651 = { #VECCHIO
+	# culture/faith/rite copied from the capital of c_vecchio (barony became its own county)
+	culture = sardinian
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -284,6 +299,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -423,6 +441,9 @@
 }
 ####b_iglesias
 2654 = { #IGLESIAS
+	# culture/faith/rite copied from the capital of c_cagliari (barony became its own county)
+	culture = sardinian
+	rite = roman_rite
 	holding = castle_holding
 	special_district_slot = argentiera_mines_01_district
 
@@ -443,6 +464,12 @@
 				level = 1
 			}
 		}
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1060.1.1 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -492,7 +519,16 @@
 }
 ####b_samassi
 2660 = { #SAMASSI
-	holding = none
+	# culture/faith/rite copied from the capital of c_cagliari (barony became its own county)
+	culture = sardinian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1060.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_arborea
 ####b_oristano
@@ -572,7 +608,16 @@
 }
 ####b_isili
 2661 = { #ISILI
-	holding = none
+	# culture/faith/rite copied from the capital of c_arborea (barony became its own county)
+	culture = sardinian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1060.1.1 = {
+		rite = roman_rite
+	}
 	1113.1.1 = {
 		holding = church_holding
 	}
@@ -673,6 +718,9 @@
 }
 ####b_galtelli
 2657 = { #GALTELLI
+	# culture/faith/rite copied from the capital of c_gallura (barony became its own county)
+	culture = sardinian
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -680,6 +728,12 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1060.1.1 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -782,6 +836,9 @@
 }
 ####b_alghero
 2665 = { #ALGHERO
+	# culture/faith/rite copied from the capital of c_logudoro (barony became its own county)
+	culture = sardinian
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -789,6 +846,12 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1060.1.1 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -824,6 +887,9 @@
 }
 ####b_porto_torres
 2664 = { #PORTO_TORRES
+	# culture/faith/rite copied from the capital of c_logudoro (barony became its own county)
+	culture = sardinian
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -831,6 +897,12 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1060.1.1 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -866,7 +938,16 @@
 }
 ####b_ardara
 2663 = { #ARDARA
-	holding = none
+	# culture/faith/rite copied from the capital of c_logudoro (barony became its own county)
+	culture = sardinian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1060.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_tortoli
 ####b_tortoli
@@ -941,5 +1022,14 @@
 }
 ####b_carbonara
 2655 = { #CARBONARA
-	holding = none
+	# culture/faith/rite copied from the capital of c_tortoli (barony became its own county)
+	culture = sardinian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1060.1.1 = {
+		rite = roman_rite
+	}
 }

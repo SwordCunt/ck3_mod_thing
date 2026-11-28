@@ -3,6 +3,8 @@
 ###c_garwhal
 ####b_dehradun
 9087 = { #DEHRADUN
+	# culture/faith/rite copied from the capital of c_garwhal (barony became its own county)
+	culture = nepali
 	rite = vaishnavism
 
 	# Misc
@@ -49,6 +51,9 @@
 }
 ####b_uttarkashi
 9088 = { #UTTARKASHI
+	# culture/faith/rite copied from the capital of c_garwhal (barony became its own county)
+	culture = nepali
+	rite = shaivism
 
 	# Misc
 
@@ -99,6 +104,9 @@
 }
 ####b_srinagar
 9089 = { #SRINAGAR
+	# culture/faith/rite copied from the capital of c_garwhal (barony became its own county)
+	culture = nepali
+	rite = shaivism
 
 	# Misc
 
@@ -365,6 +373,8 @@
 ###c_kumaon
 ####b_almora
 9093 = { #ALMORA
+	# culture/faith/rite copied from the capital of c_kumaon (barony became its own county)
+	culture = nepali
 	rite = vaishnavism
 
 	# Misc
@@ -404,6 +414,8 @@
 ###c_kali_kumaon
 ####b_bhimtal
 9094 = { #BHIMTAL
+	# culture/faith/rite copied from the capital of c_kali_kumaon (barony became its own county)
+	culture = nepali
 	rite = shaivism
 
 	# Misc
@@ -523,6 +535,9 @@
 }
 ####b_godawari
 9096 = { #GODAWARI
+	# culture/faith/rite copied from the capital of c_doti (barony became its own county)
+	culture = nepali
+	rite = shaivism
 
 	# Misc
 
@@ -566,6 +581,8 @@
 ###c_kumaon
 ####b_askot
 9097 = { #ASKOT
+	# culture/faith/rite copied from the capital of c_kumaon (barony became its own county)
+	culture = nepali
 	rite = shaivism
 
 	# Misc
@@ -612,6 +629,8 @@
 ###c_doti
 ####b_baitadi
 9098 = { #BAITADI
+	# culture/faith/rite copied from the capital of c_doti (barony became its own county)
+	culture = nepali
 	rite = vaishnavism
 
 	# Misc
@@ -727,6 +746,9 @@
 }
 ####b_simikot
 9100 = { #SIMIKOT
+	# culture/faith/rite copied from the capital of c_bajura (barony became its own county)
+	culture = nepali
+	rite = shaivism
 
 	# Misc
 
@@ -842,6 +864,9 @@
 }
 ####b_jumla
 9102 = { #JUMLA
+	# culture/faith/rite copied from the capital of c_jumla (barony became its own county)
+	culture = nepali
+	rite = shaivism
 
 	# Misc
 
@@ -885,6 +910,9 @@
 }
 ####b_dullu
 9103 = { #DULLU
+	# culture/faith/rite copied from the capital of c_jumla (barony became its own county)
+	culture = nepali
+	rite = shaivism
 
 	# Misc
 
@@ -1004,6 +1032,9 @@
 }
 ####b_gautamkot
 9105 = { #GAUTAMKOT
+	# culture/faith/rite copied from the capital of c_jagatipur (barony became its own county)
+	culture = nepali
+	rite = shaivism
 
 	# Misc
 
@@ -1048,6 +1079,9 @@
 }
 ####b_rukum
 9106 = { #RUKUM
+	# culture/faith/rite copied from the capital of c_jagatipur (barony became its own county)
+	culture = nepali
+	rite = shaivism
 
 	# Misc
 
@@ -1086,6 +1120,8 @@
 ###c_dang
 ####b_gulariya
 9107 = { #GULARIYA
+	# culture/faith/rite copied from the capital of c_dang (barony became its own county)
+	culture = nepali
 	rite = vaishnavism
 
 	# Misc
@@ -1270,6 +1306,9 @@
 }
 ####b_gulmi
 9110 = { #GULMI
+	# culture/faith/rite copied from the capital of c_lumbini (barony became its own county)
+	culture = nepali
+	rite = mahayana
 
 	# Misc
 
@@ -1385,6 +1424,9 @@
 }
 ####b_tanahun
 9112 = { #TANAHUN
+	# culture/faith/rite copied from the capital of c_kaski (barony became its own county)
+	culture = nepali
+	rite = shaivism
 
 	# Misc
 
@@ -1429,6 +1471,9 @@
 }
 ####b_gorkha
 9113 = { #GORKHA
+	# culture/faith/rite copied from the capital of c_kaski (barony became its own county)
+	culture = nepali
+	rite = shaivism
 
 	# Misc
 
@@ -1482,6 +1527,8 @@
 ###c_khotang
 ####b_dolakha
 9114 = { #DOLAKHA
+	# culture/faith/rite copied from the capital of c_khotang (barony became its own county)
+	culture = kirati
 	rite = kiratism
 
 	# Misc
@@ -1522,6 +1569,8 @@
 ###c_kathmandu
 ####b_hetauda
 9115 = { #HETAUDA
+	# culture/faith/rite copied from the capital of c_kathmandu (barony became its own county)
+	culture = nepali
 	rite = shaivism
 
 	# Misc
@@ -1841,11 +1890,13 @@
 ###c_khotang
 ####b_okhaldhunga
 9119 = { #OKHALDHUNGA
+	# culture/faith/rite copied from the capital of c_khotang (barony became its own county)
+	culture = kirati
 	rite = kiratism
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -1905,11 +1956,13 @@
 ###c_yangwarok
 ####b_bhojpur_tibet
 9121 = { #BHOJPUR_TIBET
+	# culture/faith/rite copied from the capital of c_yangwarok (barony became its own county)
+	culture = kirati
 	rite = kiratism
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -1917,6 +1970,8 @@
 ###c_janakpur
 ####b_rajbiraj
 9122 = { #RAJBIRAJ
+	# culture/faith/rite copied from the capital of c_janakpur (barony became its own county)
+	culture = nepali
 	rite = shaivism
 
 	# Misc
@@ -1963,6 +2018,8 @@
 ###c_kathmandu
 ####b_bharatpur
 9123 = { #BHARATPUR
+	# culture/faith/rite copied from the capital of c_kathmandu (barony became its own county)
+	culture = nepali
 	rite = shaivism
 
 	# Misc
@@ -2006,6 +2063,8 @@
 ###c_ilam
 ####b_gograha
 9124 = { #GOGRAHA
+	# culture/faith/rite copied from the capital of c_ilam (barony became its own county)
+	culture = kirati
 	rite = krishnaism
 
 	# Misc
@@ -2112,6 +2171,8 @@
 ###c_yangwarok
 ####b_dhankuta
 9126 = { #DHANKUTA
+	# culture/faith/rite copied from the capital of c_yangwarok (barony became its own county)
+	culture = kirati
 	rite = kiratism
 
 	# Misc
@@ -2147,6 +2208,8 @@
 ###c_ilam
 ####b_panchthar
 9127 = { #PANCHTHAR
+	# culture/faith/rite copied from the capital of c_ilam (barony became its own county)
+	culture = kirati
 	rite = kiratism
 
 	# Misc
@@ -2183,6 +2246,8 @@
 ###c_kathmandu
 ####b_kirtipur
 9130 = { #KIRTIPUR
+	# culture/faith/rite copied from the capital of c_kathmandu (barony became its own county)
+	culture = nepali
 	rite = shaivism
 
 	# Misc
@@ -2222,6 +2287,8 @@
 ###c_bhaktapur
 ####b_lalitpur
 9131 = { #LALITPUR
+	# culture/faith/rite copied from the capital of c_bhaktapur (barony became its own county)
+	culture = nepali
 	rite = shaivism
 
 	# Misc
@@ -2264,6 +2331,9 @@
 }
 ####b_dhulikhel
 9132 = { #DHULIKHEL
+	# culture/faith/rite copied from the capital of c_bhaktapur (barony became its own county)
+	culture = nepali
+	rite = shaivism
 
 	# Misc
 

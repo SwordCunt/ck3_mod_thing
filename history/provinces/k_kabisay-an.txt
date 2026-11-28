@@ -64,11 +64,17 @@
 }
 ####b_PHI_Hamtik
 11063 = { #PHI_HAMTIK
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_panay (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ####b_PHI_Akean
 11064 = { #PHI_AKEAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_panay (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ####b_PHI_Himal-os
 11061 = { #PHI_HIMAL-OS
@@ -131,15 +137,24 @@
 }
 ####b_PHI_Ilog
 11058 = { #PHI_ILOG
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_buglas (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ####b_PHI_Dananguet
 11057 = { #PHI_DANANGUET
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_buglas (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ####b_PHI_Nabingkalan
 11059 = { #PHI_NABINGKALAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_buglas (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ###c_PHI_bool_and_cebu
 ####b_PHI_Bool
@@ -188,15 +203,24 @@
 }
 ####b_PHI_Sugbu
 11054 = { #PHI_SUGBU
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_bool_and_cebu (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ####b_PHI_Siaro
 11055 = { #PHI_SIARO
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_bool_and_cebu (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ####b_PHI_Katugasan
 11056 = { #PHI_KATUGASAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_bool_and_cebu (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ###c_PHI_tandaya
 ####b_PHI_Baybay
@@ -255,11 +279,17 @@
 }
 ####b_PHI_Kankabatok
 11051 = { #PHI_KANKABATOK
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_tandaya (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ####b_PHI_Panamao
 11050 = { #PHI_PANAMAO
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_tandaya (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ###c_PHI_samar
 ####b_PHI_Catarman
@@ -300,11 +330,17 @@
 }
 ####b_PHI_Catbalogan
 11048 = { #PHI_CATBALOGAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_samar (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ####b_PHI_Borongan
 11049 = { #PHI_BORONGAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_samar (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ##d_PHI_maguindanao
 ###c_PHI_lanao
@@ -364,15 +400,24 @@
 }
 ####b_PHI_Masiu
 11079 = { #PHI_MASIU
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_lanao (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ####b_PHI_Marahui
 11081 = { #PHI_MARAHUI
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_lanao (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ####b_PHI_Tagoloan
 11076 = { #PHI_TAGOLOAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_lanao (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ###c_PHI_cotabato
 ####b_PHI_Bagua_Inged
@@ -434,11 +479,17 @@
 }
 ####b_PHI_Malaybalay
 11077 = { #PHI_MALAYBALAY
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_cotabato (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ####b_PHI_Idalemen
 11078 = { #PHI_IDALEMEN
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_cotabato (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ###c_PHI_zamboanga
 ####b_PHI_Tukuran
@@ -483,10 +534,16 @@
 }
 ####b_PHI_Kumalarang
 11083 = { #PHI_KUMALARANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_zamboanga (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 
 	900.1.1 = {
 		holding = city_holding
+	}
+	1000.1.1 = {
+		rite = shaivism
 	}
 	1066.1.1 = {
 		districts = {
@@ -511,7 +568,13 @@
 }
 ####b_PHI_Bolong
 11084 = { #PHI_BOLONG
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_zamboanga (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = shaivism
+	}
 }
 ###c_PHI_maguindanao
 ####b_PHI_Tamontaka
@@ -559,15 +622,33 @@
 }
 ####b_PHI_Lebak
 11090 = { #PHI_LEBAK
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_maguindanao (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = shaivism
+	}
 }
 ####b_PHI_Sapakan
 11091 = { #PHI_SAPAKAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_maguindanao (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = shaivism
+	}
 }
 ####b_PHI_Makar
 11095 = { #PHI_MAKAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_maguindanao (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = shaivism
+	}
 }
 ###c_PHI_sulu
 ####b_PHI_Matangal
@@ -634,15 +715,33 @@
 }
 ####b_PHI_Sulug
 11086 = { #PHI_SULUG
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_sulu (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = shaivism
+	}
 }
 ####b_PHI_Pangutaran
 11087 = { #PHI_PANGUTARAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_sulu (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = shaivism
+	}
 }
 ####b_PHI_Tawi_Tawi
 11088 = { #PHI_TAWI_TAWI
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_sulu (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = shaivism
+	}
 }
 ##d_PHI_butuan
 ###c_PHI_butuan
@@ -689,7 +788,10 @@
 }
 ####b_PHI_Cabadbaran
 11069 = { #PHI_CABADBARAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_butuan (barony became its own county)
+	culture = bisayan
+	rite = shaivism
+	holding = castle_holding # formerly empty
 
 	980.1.1 = {
 		holding = city_holding
@@ -717,11 +819,17 @@
 }
 ####b_PHI_Baganga
 11070 = { #PHI_BAGANGA
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_butuan (barony became its own county)
+	culture = bisayan
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ####b_PHI_Agusan
 11074 = { #PHI_AGUSAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_butuan (barony became its own county)
+	culture = bisayan
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ###c_PHI_calagan
 ####b_PHI_Surigao
@@ -763,15 +871,24 @@
 }
 ####b_PHI_Dinagat
 11065 = { #PHI_DINAGAT
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_calagan (barony became its own county)
+	culture = bisayan
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 }
 ####b_PHI_Siargao
 11066 = { #PHI_SIARGAO
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_calagan (barony became its own county)
+	culture = bisayan
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 }
 ####b_PHI_Tandag
 11068 = { #PHI_TANDAG
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_calagan (barony became its own county)
+	culture = bisayan
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 }
 ###c_PHI_mandaya
 ####b_PHI_Magugpo
@@ -851,11 +968,17 @@
 }
 ####b_PHI_Mati
 11071 = { #PHI_MATI
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_mandaya (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ####b_PHI_Kuambog
 11072 = { #PHI_KUAMBOG
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_mandaya (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ###c_PHI_sarangani
 ####b_PHI_Malita
@@ -913,9 +1036,15 @@
 }
 ####b_PHI_Glan
 11096 = { #PHI_GLAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_sarangani (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }
 ####b_PHI_Sarangani
 11097 = { #PHI_SARANGANI
-	holding = none
+	# culture/faith/rite copied from the capital of c_PHI_sarangani (barony became its own county)
+	culture = bisayan
+	rite = dayawism
+	holding = castle_holding # formerly empty
 }

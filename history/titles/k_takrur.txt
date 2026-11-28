@@ -76,6 +76,86 @@ c_takrur = {
 	}
 }
 
+# c_waram FORMERLY IN c_takrur (barony b_waram became its own county; history copied from c_takrur)
+c_waram = {
+	1178.1.1 = { change_prosperity_level = 27 }
+
+	860.1.1 = {
+		government = tribal_government
+		liege = d_takrur
+		holder = wolof0003
+	}
+	886.1.1 = {
+		holder = wolof0004
+	}
+	950.1.1 = {
+		holder = wolof0005
+	}
+	995.1.1 = {
+		holder = wolof0006
+	}
+	1025.1.1 = {
+		government = clan_government
+		holder = wolof0001
+	}
+	1040.1.1 = {
+		holder = wolof0002
+	}
+	1101.1.1 = {
+		holder = wolof0007
+	}
+	1118.1.1 = {
+		liege = 0
+		holder = wolof0008
+	}
+	1156.1.1 = {
+		holder = wolof0009
+	}
+	1186.1.1 = {
+		holder = wolof0010
+	}
+}
+
+# c_awlil FORMERLY IN c_takrur (barony b_awlil became its own county; history copied from c_takrur)
+c_awlil = {
+	1178.1.1 = { change_prosperity_level = 27 }
+
+	860.1.1 = {
+		government = tribal_government
+		liege = d_takrur
+		holder = wolof0003
+	}
+	886.1.1 = {
+		holder = wolof0004
+	}
+	950.1.1 = {
+		holder = wolof0005
+	}
+	995.1.1 = {
+		holder = wolof0006
+	}
+	1025.1.1 = {
+		government = clan_government
+		holder = wolof0001
+	}
+	1040.1.1 = {
+		holder = wolof0002
+	}
+	1101.1.1 = {
+		holder = wolof0007
+	}
+	1118.1.1 = {
+		liege = 0
+		holder = wolof0008
+	}
+	1156.1.1 = {
+		holder = wolof0009
+	}
+	1186.1.1 = {
+		holder = wolof0010
+	}
+}
+
 
 c_podor = {
 	860.1.1 = {
@@ -114,8 +194,88 @@ c_podor = {
 	}
 }
 
+# c_dagana FORMERLY IN c_podor (barony b_dagana became its own county; history copied from c_podor)
+c_dagana = {
+	860.1.1 = {
+		government = tribal_government
+		liege = d_takrur
+		holder = wolof0003
+	}
+	886.1.1 = {
+		holder = wolof0004
+	}
+	950.1.1 = {
+		holder = wolof0005
+	}
+	995.1.1 = {
+		holder = wolof0006
+	}
+	1025.1.1 = {
+		government = clan_government
+		holder = wolof0001
+	}
+	1040.1.1 = {
+		holder = wolof0002
+	}
+	1101.1.1 = {
+		holder = wolof0007
+	}
+	1118.1.1 = {
+		liege = 0
+		holder = wolof0008
+	}
+	1156.1.1 = {
+		holder = wolof0009
+	}
+	1186.1.1 = {
+		holder = wolof0010
+	}
+}
+
 
 c_dhraina = {
+	867.1.1 = {	change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	860.1.1 = {
+		government = tribal_government
+		liege = d_takrur
+		holder = wolof0003
+	}
+	886.1.1 = {
+		holder = wolof0004
+	}
+	950.1.1 = {
+		holder = wolof0005
+	}
+	995.1.1 = {
+		holder = wolof0006
+	}
+	1025.1.1 = {
+		government = clan_government
+		holder = wolof0001
+	}
+	1040.1.1 = {
+		holder = wolof0002
+	}
+	1101.1.1 = {
+		holder = wolof0007
+	}
+	1118.1.1 = {
+		liege = 0
+		holder = wolof0008
+	}
+	1156.1.1 = {
+		holder = wolof0009
+	}
+	1186.1.1 = {
+		holder = wolof0010
+	}
+}
+
+# c_anate FORMERLY IN c_dhraina (barony b_anate became its own county; history copied from c_dhraina)
+c_anate = {
 	867.1.1 = {	change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 6 }
@@ -195,6 +355,84 @@ c_silla = {
 	}
 }
 
+# c_ogo FORMERLY IN c_silla (barony b_ogo became its own county; history copied from c_silla)
+c_ogo = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	865.1.1 = {
+		government = tribal_government
+		holder = wolof0021
+	}
+	901.1.1 = {
+		holder = wolof0022
+	}
+	960.1.1 = {
+		holder = wolof0023
+	}
+	1012.1.1 = {
+		holder = wolof0024
+	}
+	1046.1.1 = {
+		holder = wolof0025
+	}
+	1063.1.1 = {
+		government = clan_government
+		liege = d_takrur
+		holder = wolof0026
+	}
+	1111.1.1 = {
+		liege = 0
+		holder = wolof0027
+	}
+	1138.1.1 = {
+		holder = wolof0028
+	}
+	1179.1.1 = {
+		holder = wolof0029
+	}
+}
+
+# c_cubalel FORMERLY IN c_silla (barony b_cubalel became its own county; history copied from c_silla)
+c_cubalel = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	865.1.1 = {
+		government = tribal_government
+		holder = wolof0021
+	}
+	901.1.1 = {
+		holder = wolof0022
+	}
+	960.1.1 = {
+		holder = wolof0023
+	}
+	1012.1.1 = {
+		holder = wolof0024
+	}
+	1046.1.1 = {
+		holder = wolof0025
+	}
+	1063.1.1 = {
+		government = clan_government
+		liege = d_takrur
+		holder = wolof0026
+	}
+	1111.1.1 = {
+		liege = 0
+		holder = wolof0027
+	}
+	1138.1.1 = {
+		holder = wolof0028
+	}
+	1179.1.1 = {
+		holder = wolof0029
+	}
+}
+
 
 c_jowol = {
 	867.1.1 = {	change_prosperity_level = 3 }
@@ -235,8 +473,180 @@ c_jowol = {
 	}
 }
 
+# c_wompu FORMERLY IN c_jowol (barony b_wompu became its own county; history copied from c_jowol)
+c_wompu = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	865.1.1 = {
+		government = tribal_government
+		holder = wolof0021
+	}
+	901.1.1 = {
+		holder = wolof0022
+	}
+	960.1.1 = {
+		holder = wolof0023
+	}
+	1012.1.1 = {
+		holder = wolof0024
+	}
+	1040.1.1 = {
+		liege = d_takrur
+	}
+	1046.1.1 = {
+		holder = wolof0025
+	}
+	1063.1.1 = {
+		holder = wolof0026
+	}
+	1111.1.1 = {
+		liege = 0
+		holder = wolof0027
+	}
+	1138.1.1 = {
+		holder = wolof0028
+	}
+	1179.1.1 = {
+		holder = wolof0029
+	}
+}
+
+# c_ngoppugu FORMERLY IN c_jowol (barony b_ngoppugu became its own county; history copied from c_jowol)
+c_ngoppugu = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	865.1.1 = {
+		government = tribal_government
+		holder = wolof0021
+	}
+	901.1.1 = {
+		holder = wolof0022
+	}
+	960.1.1 = {
+		holder = wolof0023
+	}
+	1012.1.1 = {
+		holder = wolof0024
+	}
+	1040.1.1 = {
+		liege = d_takrur
+	}
+	1046.1.1 = {
+		holder = wolof0025
+	}
+	1063.1.1 = {
+		holder = wolof0026
+	}
+	1111.1.1 = {
+		liege = 0
+		holder = wolof0027
+	}
+	1138.1.1 = {
+		holder = wolof0028
+	}
+	1179.1.1 = {
+		holder = wolof0029
+	}
+}
+
 
 c_galam = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	#fictional Soninke rulers
+	850.1.1 = {
+		government = tribal_government
+		holder = soninke0013
+	}
+	899.1.1 = {
+		holder = soninke0014
+	}
+	940.1.1 = {
+		holder = soninke0015
+	}
+	993.1.1 = {
+		holder = soninke0016
+	}
+	1037.1.1 = {
+		holder = soninke0017
+	}
+	1065.1.1 = {
+		holder = soninke0018
+	}
+	1097.1.1 = {
+		holder = soninke0019
+	}
+	1118.1.1 = {
+		holder = soninke0020
+	}
+	1153.1.1 = {
+		holder = soninke0021
+	}
+	1176.1.1 = {
+		holder = soninke0022
+	}
+	1209.1.1 = {
+		holder = soninke0023
+	}
+	1217.1.1 = {
+		holder = soninke0020
+	}
+}
+
+# c_arondo FORMERLY IN c_galam (barony b_arondo became its own county; history copied from c_galam)
+c_arondo = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	#fictional Soninke rulers
+	850.1.1 = {
+		government = tribal_government
+		holder = soninke0013
+	}
+	899.1.1 = {
+		holder = soninke0014
+	}
+	940.1.1 = {
+		holder = soninke0015
+	}
+	993.1.1 = {
+		holder = soninke0016
+	}
+	1037.1.1 = {
+		holder = soninke0017
+	}
+	1065.1.1 = {
+		holder = soninke0018
+	}
+	1097.1.1 = {
+		holder = soninke0019
+	}
+	1118.1.1 = {
+		holder = soninke0020
+	}
+	1153.1.1 = {
+		holder = soninke0021
+	}
+	1176.1.1 = {
+		holder = soninke0022
+	}
+	1209.1.1 = {
+		holder = soninke0023
+	}
+	1217.1.1 = {
+		holder = soninke0020
+	}
+}
+
+# c_galam_barony FORMERLY IN c_galam (barony b_galam became its own county; history copied from c_galam)
+c_galam_barony = {
 	867.1.1 = {	change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 7 }
 	1178.1.1 = { change_prosperity_level = 8 }
@@ -345,8 +755,156 @@ c_jolof = {
 	}
 }
 
+# c_danki FORMERLY IN c_jolof (barony b_danki became its own county; history copied from c_jolof)
+c_danki = {
+	860.1.1 = {
+		government = tribal_government
+		holder = wolof0011
+	}
+	920.1.1 = {
+		holder = wolof0012
+	}
+	970.1.1 = {
+		holder = wolof0013
+	}
+	1030.1.1 = {
+		holder = wolof0014
+	}
+	1063.1.1 = {
+		holder = wolof0015
+	}
+	1066.1.1 = {
+		liege = d_djolof
+	}
+	1098.1.1 = {
+		holder = wolof0016
+	}
+	1140.1.1 = {
+		holder = wolof0017
+	}
+	1170.1.1 = {
+		holder = wolof0018
+	}
+	1207.1.1 = {
+		holder = wolof0019
+	}
+	1230.1.1 = {
+		holder = wolof0020
+	}
+}
+
+# c_mboynane FORMERLY IN c_jolof (barony b_mboynane became its own county; history copied from c_jolof)
+c_mboynane = {
+	860.1.1 = {
+		government = tribal_government
+		holder = wolof0011
+	}
+	920.1.1 = {
+		holder = wolof0012
+	}
+	970.1.1 = {
+		holder = wolof0013
+	}
+	1030.1.1 = {
+		holder = wolof0014
+	}
+	1063.1.1 = {
+		holder = wolof0015
+	}
+	1066.1.1 = {
+		liege = d_djolof
+	}
+	1098.1.1 = {
+		holder = wolof0016
+	}
+	1140.1.1 = {
+		holder = wolof0017
+	}
+	1170.1.1 = {
+		holder = wolof0018
+	}
+	1207.1.1 = {
+		holder = wolof0019
+	}
+	1230.1.1 = {
+		holder = wolof0020
+	}
+}
+
 
 c_namandiru = {
+	860.1.1 = {
+		government = tribal_government
+		holder = wolof0011
+	}
+	920.1.1 = {
+		holder = wolof0012
+	}
+	970.1.1 = {
+		holder = wolof0013
+	}
+	1030.1.1 = {
+		holder = wolof0014
+	}
+	1063.1.1 = {
+		holder = wolof0015
+	}
+	1098.1.1 = {
+		holder = wolof0016
+	}
+	1140.1.1 = {
+		liege = 0
+		holder = wolof0017
+	}
+	1170.1.1 = {
+		holder = wolof0018
+	}
+	1207.1.1 = {
+		holder = wolof0019
+	}
+	1230.1.1 = {
+		holder = wolof0020
+	}
+}
+
+# c_mboune FORMERLY IN c_namandiru (barony b_mboune became its own county; history copied from c_namandiru)
+c_mboune = {
+	860.1.1 = {
+		government = tribal_government
+		holder = wolof0011
+	}
+	920.1.1 = {
+		holder = wolof0012
+	}
+	970.1.1 = {
+		holder = wolof0013
+	}
+	1030.1.1 = {
+		holder = wolof0014
+	}
+	1063.1.1 = {
+		holder = wolof0015
+	}
+	1098.1.1 = {
+		holder = wolof0016
+	}
+	1140.1.1 = {
+		liege = 0
+		holder = wolof0017
+	}
+	1170.1.1 = {
+		holder = wolof0018
+	}
+	1207.1.1 = {
+		holder = wolof0019
+	}
+	1230.1.1 = {
+		holder = wolof0020
+	}
+}
+
+# c_linguere FORMERLY IN c_namandiru (barony b_linguere became its own county; history copied from c_namandiru)
+c_linguere = {
 	860.1.1 = {
 		government = tribal_government
 		holder = wolof0011
@@ -430,8 +988,247 @@ c_kayor = {
 	}
 }
 
+# c_waalo FORMERLY IN c_kayor (barony b_waalo became its own county; history copied from c_kayor)
+c_waalo = {
+	# fictional or anachronistic rulers
+	865.1.1 = {
+		government = tribal_government
+		holder = wolof0054
+	}
+	896.1.1 = {
+		holder = wolof0055
+	}
+	932.1.1 = {
+		holder = wolof0056
+	}
+	998.1.1 = {
+		holder = wolof0057
+	}
+	1047.1.1 = {
+		holder = wolof0058
+	}
+	1066.1.1 = {
+		liege = d_djolof
+	}
+	1079.1.1 = {
+		holder = wolof0059
+	}
+	1109.1.1 = {
+		holder = wolof0060
+	}
+	1115.1.1 = {
+		holder = wolof0061
+	}
+	1156.1.1 = {
+		holder = wolof0062
+	}
+	1184.1.1 = {
+		holder = wolof0063
+	}
+	1206.1.1 = {
+		holder = wolof0064
+	}
+	1231.1.1 = {
+		holder = wolof0065
+	}
+	1254.1.1 = {
+		liege = 0
+		holder = wolof0066
+	}
+}
+
+# c_yoff FORMERLY IN c_kayor (barony b_yoff became its own county; history copied from c_kayor)
+c_yoff = {
+	# fictional or anachronistic rulers
+	865.1.1 = {
+		government = tribal_government
+		holder = wolof0054
+	}
+	896.1.1 = {
+		holder = wolof0055
+	}
+	932.1.1 = {
+		holder = wolof0056
+	}
+	998.1.1 = {
+		holder = wolof0057
+	}
+	1047.1.1 = {
+		holder = wolof0058
+	}
+	1066.1.1 = {
+		liege = d_djolof
+	}
+	1079.1.1 = {
+		holder = wolof0059
+	}
+	1109.1.1 = {
+		holder = wolof0060
+	}
+	1115.1.1 = {
+		holder = wolof0061
+	}
+	1156.1.1 = {
+		holder = wolof0062
+	}
+	1184.1.1 = {
+		holder = wolof0063
+	}
+	1206.1.1 = {
+		holder = wolof0064
+	}
+	1231.1.1 = {
+		holder = wolof0065
+	}
+	1254.1.1 = {
+		liege = 0
+		holder = wolof0066
+	}
+}
+
+# c_ouarak FORMERLY IN c_kayor (barony b_ouarak became its own county; history copied from c_kayor)
+c_ouarak = {
+	# fictional or anachronistic rulers
+	865.1.1 = {
+		government = tribal_government
+		holder = wolof0054
+	}
+	896.1.1 = {
+		holder = wolof0055
+	}
+	932.1.1 = {
+		holder = wolof0056
+	}
+	998.1.1 = {
+		holder = wolof0057
+	}
+	1047.1.1 = {
+		holder = wolof0058
+	}
+	1066.1.1 = {
+		liege = d_djolof
+	}
+	1079.1.1 = {
+		holder = wolof0059
+	}
+	1109.1.1 = {
+		holder = wolof0060
+	}
+	1115.1.1 = {
+		holder = wolof0061
+	}
+	1156.1.1 = {
+		holder = wolof0062
+	}
+	1184.1.1 = {
+		holder = wolof0063
+	}
+	1206.1.1 = {
+		holder = wolof0064
+	}
+	1231.1.1 = {
+		holder = wolof0065
+	}
+	1254.1.1 = {
+		liege = 0
+		holder = wolof0066
+	}
+}
+
 
 c_baol = {
+	#Fictional holders
+	866.1.1 = {
+		holder = wolof0067
+		government = tribal_government
+	}
+	899.1.1 = {
+		holder = wolof0068
+	}
+	915.1.1 = {
+		holder = wolof0069
+	}
+	949.1.1 = {
+		holder = wolof0070
+	}
+	960.1.1 = {
+		holder = wolof0071
+	}
+	1009.1.1 = {
+		holder = wolof0072
+	}
+	1043.1.1 = {
+		holder = wolof0073
+	}
+	1066.1.1 = {
+		liege = d_djolof
+		holder = wolof0074
+	}
+	1103.1.1 = {
+		holder = wolof0075
+	}
+	1117.1.1 = {
+		holder = wolof0076
+	}
+	1153.1.1 = {
+		holder = wolof0077
+	}
+	1187.1.1 = {
+		holder = wolof0078
+	}
+	1203.1.1 = {
+		holder = wolof0079
+	}
+}
+
+# c_laa_baol FORMERLY IN c_baol (barony b_laa_baol became its own county; history copied from c_baol)
+c_laa_baol = {
+	#Fictional holders
+	866.1.1 = {
+		holder = wolof0067
+		government = tribal_government
+	}
+	899.1.1 = {
+		holder = wolof0068
+	}
+	915.1.1 = {
+		holder = wolof0069
+	}
+	949.1.1 = {
+		holder = wolof0070
+	}
+	960.1.1 = {
+		holder = wolof0071
+	}
+	1009.1.1 = {
+		holder = wolof0072
+	}
+	1043.1.1 = {
+		holder = wolof0073
+	}
+	1066.1.1 = {
+		liege = d_djolof
+		holder = wolof0074
+	}
+	1103.1.1 = {
+		holder = wolof0075
+	}
+	1117.1.1 = {
+		holder = wolof0076
+	}
+	1153.1.1 = {
+		holder = wolof0077
+	}
+	1187.1.1 = {
+		holder = wolof0078
+	}
+	1203.1.1 = {
+		holder = wolof0079
+	}
+}
+
+# c_lambaye FORMERLY IN c_baol (barony b_lambaye became its own county; history copied from c_baol)
+c_lambaye = {
 	#Fictional holders
 	866.1.1 = {
 		holder = wolof0067

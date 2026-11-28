@@ -17,7 +17,91 @@ c_iskar = {
 	1066.1.1 = { holder = ainu_iskar_8 }
 	1178.1.1 = { holder = ainu_iskar_11 }
 }
+
+# c_rurmo_otpe FORMERLY IN c_iskar (barony b_rurmo_otpe became its own county; history copied from c_iskar)
+c_rurmo_otpe = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = ainu_iskar_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_iskar_8 }
+	1178.1.1 = { holder = ainu_iskar_11 }
+}
+
+# c_cup_pet FORMERLY IN c_iskar (barony b_cup_pet became its own county; history copied from c_iskar)
+c_cup_pet = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = ainu_iskar_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_iskar_8 }
+	1178.1.1 = { holder = ainu_iskar_11 }
+}
+
+# c_sorapci FORMERLY IN c_iskar (barony b_sorapci became its own county; history copied from c_iskar)
+c_sorapci = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = ainu_iskar_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_iskar_8 }
+	1178.1.1 = { holder = ainu_iskar_11 }
+}
 c_uskes = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = ainu_uskes_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_uskes_8 }
+	1178.1.1 = { holder = ainu_uskes_11 }
+}
+
+# c_uskes_barony FORMERLY IN c_uskes (barony b_uskes became its own county; history copied from c_uskes)
+c_uskes_barony = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = ainu_uskes_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_uskes_8 }
+	1178.1.1 = { holder = ainu_uskes_11 }
+}
+
+# c_kayaunpesh FORMERLY IN c_uskes (barony b_kayaunpesh became its own county; history copied from c_uskes)
+c_kayaunpesh = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = ainu_uskes_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_uskes_8 }
+	1178.1.1 = { holder = ainu_uskes_11 }
+}
+
+# c_kumausi FORMERLY IN c_uskes (barony b_kumausi became its own county; history copied from c_uskes)
+c_kumausi = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 3 }
 	1178.1.1 = { change_prosperity_level = 5 }
@@ -41,7 +125,91 @@ c_ioci = {
 	1066.1.1 = { holder = ainu_ioci_8 }
 	1178.1.1 = { holder = ainu_ioci_11 }
 }
+
+# c_setanay FORMERLY IN c_ioci (barony b_setanay became its own county; history copied from c_ioci)
+c_setanay = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = ainu_ioci_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_ioci_8 }
+	1178.1.1 = { holder = ainu_ioci_11 }
+}
+
+# c_otarunay FORMERLY IN c_ioci (barony b_otarunay became its own county; history copied from c_ioci)
+c_otarunay = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = ainu_ioci_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_ioci_8 }
+	1178.1.1 = { holder = ainu_ioci_11 }
+}
+
+# c_aptapet_ainu FORMERLY IN c_ioci (barony b_aptapet_ainu became its own county; history copied from c_ioci)
+c_aptapet_ainu = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = ainu_ioci_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_ioci_8 }
+	1178.1.1 = { holder = ainu_ioci_11 }
+}
 c_simenas = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = ainu_simenas_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_simenas_8 }
+	1178.1.1 = { holder = ainu_simenas_11 }
+}
+
+# c_cipasir FORMERLY IN c_simenas (barony b_cipasir became its own county; history copied from c_simenas)
+c_cipasir = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = ainu_simenas_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_simenas_8 }
+	1178.1.1 = { holder = ainu_simenas_11 }
+}
+
+# c_nimuoro FORMERLY IN c_simenas (barony b_nimuoro became its own county; history copied from c_simenas)
+c_nimuoro = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = ainu_simenas_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_simenas_8 }
+	1178.1.1 = { holder = ainu_simenas_11 }
+}
+
+# c_sir_etok FORMERLY IN c_simenas (barony b_sir_etok became its own county; history copied from c_simenas)
+c_sir_etok = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 3 }
 	1178.1.1 = { change_prosperity_level = 5 }
@@ -65,6 +233,34 @@ c_menas = {
 	1066.1.1 = { holder = ainu_menas_8 }
 	1178.1.1 = { holder = ainu_menas_12 }
 }
+
+# c_opereperkep FORMERLY IN c_menas (barony b_opereperkep became its own county; history copied from c_menas)
+c_opereperkep = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = ainu_menas_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_menas_8 }
+	1178.1.1 = { holder = ainu_menas_12 }
+}
+
+# c_tokapusi FORMERLY IN c_menas (barony b_tokapusi became its own county; history copied from c_menas)
+c_tokapusi = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = ainu_menas_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_menas_8 }
+	1178.1.1 = { holder = ainu_menas_12 }
+}
 c_soya = {
 	867.1.1 = { change_prosperity_level = 1 }
 	1066.1.1 = { change_prosperity_level = 2 }
@@ -73,7 +269,79 @@ c_soya = {
 	1066.1.1 = { holder = ainu_repunmosir_8 }
 	1178.1.1 = { holder = ainu_repunmosir_12 }
 }
+
+# c_soya_barony FORMERLY IN c_soya (barony b_soya became its own county; history copied from c_soya)
+c_soya_barony = {
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 3 }
+	867.1.1 = { holder = ainu_repunmosir_1 }
+	1066.1.1 = { holder = ainu_repunmosir_8 }
+	1178.1.1 = { holder = ainu_repunmosir_12 }
+}
+
+# c_nay_or FORMERLY IN c_soya (barony b_nay_or became its own county; history copied from c_soya)
+c_nay_or = {
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 3 }
+	867.1.1 = { holder = ainu_repunmosir_1 }
+	1066.1.1 = { holder = ainu_repunmosir_8 }
+	1178.1.1 = { holder = ainu_repunmosir_12 }
+}
+
+# c_tes_uni FORMERLY IN c_soya (barony b_tes_uni became its own county; history copied from c_soya)
+c_tes_uni = {
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 3 }
+	867.1.1 = { holder = ainu_repunmosir_1 }
+	1066.1.1 = { holder = ainu_repunmosir_8 }
+	1178.1.1 = { holder = ainu_repunmosir_12 }
+}
 c_sum = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = ainu_sum_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_sum_8 }
+	1178.1.1 = { holder = ainu_sum_11 }
+}
+
+# c_iput FORMERLY IN c_sum (barony b_iput became its own county; history copied from c_sum)
+c_iput = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = ainu_sum_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_sum_8 }
+	1178.1.1 = { holder = ainu_sum_11 }
+}
+
+# c_sipicar FORMERLY IN c_sum (barony b_sipicar became its own county; history copied from c_sum)
+c_sipicar = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = ainu_sum_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_sum_8 }
+	1178.1.1 = { holder = ainu_sum_11 }
+}
+
+# c_moruran FORMERLY IN c_sum (barony b_moruran became its own county; history copied from c_sum)
+c_moruran = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 3 }
 	1178.1.1 = { change_prosperity_level = 5 }
@@ -97,7 +365,41 @@ c_chupka = {
 	1066.1.1 = { holder = ainu_chupka_7 }
 	1178.1.1 = { holder = ainu_chupka_11 }
 }
+
+# c_etuworop_sir FORMERLY IN c_chupka (barony b_etuworop_sir became its own county; history copied from c_chupka)
+c_etuworop_sir = {
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 3 }
+
+	867.1.1 = {
+		holder = ainu_chupka_1
+		government = tribal_government
+	}
+	1066.1.1 = { holder = ainu_chupka_7 }
+	1178.1.1 = { holder = ainu_chupka_11 }
+}
 c_tarayka = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
+	867.1.1 = { holder = nivkh_tarayka_1 }
+	1066.1.1 = { holder = nivkh_tarayka_8 }
+	1178.1.1 = { holder = nivkh_tarayka_11 }
+}
+
+# c_eusutur FORMERLY IN c_tarayka (barony b_eusutur became its own county; history copied from c_tarayka)
+c_eusutur = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
+	867.1.1 = { holder = nivkh_tarayka_1 }
+	1066.1.1 = { holder = nivkh_tarayka_8 }
+	1178.1.1 = { holder = nivkh_tarayka_11 }
+}
+
+# c_ketuni FORMERLY IN c_tarayka (barony b_ketuni became its own county; history copied from c_tarayka)
+c_ketuni = {
 	867.1.1 = { change_prosperity_level = 0 }
 	1066.1.1 = { change_prosperity_level = 0 }
 	1178.1.1 = { change_prosperity_level = 0 }
@@ -113,7 +415,47 @@ c_pogibi = {
 	1066.1.1 = { holder = nivkh_pogibi_8 }
 	1178.1.1 = { holder = nivkh_pogibi_11 }
 }
+
+# c_tym_sakhalin FORMERLY IN c_pogibi (barony b_tym_sakhalin became its own county; history copied from c_pogibi)
+c_tym_sakhalin = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
+	867.1.1 = { holder = nivkh_pogibi_1 }
+	1066.1.1 = { holder = nivkh_pogibi_8 }
+	1178.1.1 = { holder = nivkh_pogibi_11 }
+}
+
+# c_idoi FORMERLY IN c_pogibi (barony b_idoi became its own county; history copied from c_pogibi)
+c_idoi = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
+	867.1.1 = { holder = nivkh_pogibi_1 }
+	1066.1.1 = { holder = nivkh_pogibi_8 }
+	1178.1.1 = { holder = nivkh_pogibi_11 }
+}
 c_kusunkotan = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+	867.1.1 = { holder = ainu_kusunkotan_1 }
+	1066.1.1 = { holder = ainu_kusunkotan_8 }
+	1178.1.1 = { holder = ainu_kusunkotan_12 }
+}
+
+# c_kusunnay FORMERLY IN c_kusunkotan (barony b_kusunnay became its own county; history copied from c_kusunkotan)
+c_kusunnay = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+	867.1.1 = { holder = ainu_kusunkotan_1 }
+	1066.1.1 = { holder = ainu_kusunkotan_8 }
+	1178.1.1 = { holder = ainu_kusunkotan_12 }
+}
+
+# c_pontukes FORMERLY IN c_kusunkotan (barony b_pontukes became its own county; history copied from c_kusunkotan)
+c_pontukes = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 3 }
 	1178.1.1 = { change_prosperity_level = 5 }

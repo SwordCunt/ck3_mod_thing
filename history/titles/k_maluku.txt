@@ -22,6 +22,42 @@ c_SuMa_ternate = {
 	}
 }
 
+# c_MAL_Jailolo FORMERLY IN c_SuMa_ternate (barony b_MAL_Jailolo became its own county; history copied from c_SuMa_ternate)
+c_MAL_Jailolo = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = maluku_ternate_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = maluku_ternate_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_ternate_11_fic	#fictional
+	}
+}
+
+# c_MAL_Golea FORMERLY IN c_SuMa_ternate (barony b_MAL_Golea became its own county; history copied from c_SuMa_ternate)
+c_MAL_Golea = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = maluku_ternate_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = maluku_ternate_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_ternate_11_fic	#fictional
+	}
+}
+
 c_SuMa_tidore = {
 	867.1.1 = { change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 8 }
@@ -39,7 +75,79 @@ c_SuMa_tidore = {
 	}
 }
 
+# c_MAL_Koye FORMERLY IN c_SuMa_tidore (barony b_MAL_Koye became its own county; history copied from c_SuMa_tidore)
+c_MAL_Koye = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 14 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = maluku_tidore_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = maluku_tidore_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_tidore_10_fic	#fictional
+	}
+}
+
+# c_MAL_Wasile FORMERLY IN c_SuMa_tidore (barony b_MAL_Wasile became its own county; history copied from c_SuMa_tidore)
+c_MAL_Wasile = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 14 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = maluku_tidore_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = maluku_tidore_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_tidore_10_fic	#fictional
+	}
+}
+
 c_SuMa_bacan = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = maluku_bacan_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = maluku_bacan_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_bacan_10_fic	#fictional
+	}
+}
+
+# c_MAL_Weda FORMERLY IN c_SuMa_bacan (barony b_MAL_Weda became its own county; history copied from c_SuMa_bacan)
+c_MAL_Weda = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = maluku_bacan_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = maluku_bacan_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_bacan_10_fic	#fictional
+	}
+}
+
+# c_MAL_Obi FORMERLY IN c_SuMa_bacan (barony b_MAL_Obi became its own county; history copied from c_SuMa_bacan)
+c_MAL_Obi = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 7 }
 	1178.1.1 = { change_prosperity_level = 11 }
@@ -74,6 +182,42 @@ c_IDO_nusa_nipa = {
 	}
 }
 
+# c_IDO_Endeh FORMERLY IN c_IDO_nusa_nipa (barony b_IDO_Endeh became its own county; history copied from c_IDO_nusa_nipa)
+c_IDO_Endeh = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = maluku_nusanipa_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = maluku_nusanipa_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_nusanipa_11_fic	#fictional
+	}
+}
+
+# c_IDO_Bajo FORMERLY IN c_IDO_nusa_nipa (barony b_IDO_Bajo became its own county; history copied from c_IDO_nusa_nipa)
+c_IDO_Bajo = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = maluku_nusanipa_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = maluku_nusanipa_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_nusanipa_11_fic	#fictional
+	}
+}
+
 c_IDO_humba = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 5 }
@@ -91,7 +235,79 @@ c_IDO_humba = {
 	}
 }
 
+# c_IDO_Melolo FORMERLY IN c_IDO_humba (barony b_IDO_Melolo became its own county; history copied from c_IDO_humba)
+c_IDO_Melolo = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = fictional_humba_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = fictional_humba_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = fictional_humba_10_fic	#fictional
+	}
+}
+
+# c_IDO_Sawu FORMERLY IN c_IDO_humba (barony b_IDO_Sawu became its own county; history copied from c_IDO_humba)
+c_IDO_Sawu = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = fictional_humba_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = fictional_humba_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = fictional_humba_10_fic	#fictional
+	}
+}
+
 c_IDO_galiyao = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = maluku_galiyao_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = maluku_galiyao_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_galiyao_11_fic	#fictional
+	}
+}
+
+# c_IDO_Lembata FORMERLY IN c_IDO_galiyao (barony b_IDO_Lembata became its own county; history copied from c_IDO_galiyao)
+c_IDO_Lembata = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = maluku_galiyao_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = maluku_galiyao_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_galiyao_11_fic	#fictional
+	}
+}
+
+# c_IDO_Alor FORMERLY IN c_IDO_galiyao (barony b_IDO_Alor became its own county; history copied from c_IDO_galiyao)
+c_IDO_Alor = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 6 }
 	1178.1.1 = { change_prosperity_level = 9 }
@@ -126,7 +342,61 @@ c_SuMa_seram = {
 	}
 }
 
+# c_MAL_Wahai FORMERLY IN c_SuMa_seram (barony b_MAL_Wahai became its own county; history copied from c_SuMa_seram)
+c_MAL_Wahai = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = maluku_seram_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = maluku_seram_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_seram_11_fic	#fictional
+	}
+}
+
+# c_MAL_Waru FORMERLY IN c_SuMa_seram (barony b_MAL_Waru became its own county; history copied from c_SuMa_seram)
+c_MAL_Waru = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = maluku_seram_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = maluku_seram_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_seram_11_fic	#fictional
+	}
+}
+
 c_SuMa_raja_ampat = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = maluku_rajaampat_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = maluku_rajaampat_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_rajaampat_10_fic	#fictional
+	}
+}
+
+# c_MAL_Misool FORMERLY IN c_SuMa_raja_ampat (barony b_MAL_Misool became its own county; history copied from c_SuMa_raja_ampat)
+c_MAL_Misool = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 4 }
 	1178.1.1 = { change_prosperity_level = 7 }
@@ -178,7 +448,61 @@ c_kepala_burung = {
 	}
 }
 
+# c_maybrat FORMERLY IN c_kepala_burung (barony b_maybrat became its own county; history copied from c_kepala_burung)
+c_maybrat = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = papuan_kepalaburung_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = papuan_kepalaburung_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = papuan_kepalaburung_20_fic	#fictional
+	}
+}
+
+# c_bintuni FORMERLY IN c_kepala_burung (barony b_bintuni became its own county; history copied from c_kepala_burung)
+c_bintuni = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = papuan_kepalaburung_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = papuan_kepalaburung_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = papuan_kepalaburung_20_fic	#fictional
+	}
+}
+
 c_aru = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = papuan_aru_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = papuan_aru_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = papuan_aru_20_fic	#fictional
+	}
+}
+
+# c_trangan FORMERLY IN c_aru (barony b_trangan became its own county; history copied from c_aru)
+c_trangan = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 4 }
 	1178.1.1 = { change_prosperity_level = 6 }
@@ -212,7 +536,97 @@ c_sran = {
 	}
 }
 
+# c_weri FORMERLY IN c_sran (barony b_weri became its own county; history copied from c_sran)
+c_weri = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = papuan_sran_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = papuan_sran_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = papuan_sran_20_fic	#fictional
+	}
+}
+
+# c_namatota FORMERLY IN c_sran (barony b_namatota became its own county; history copied from c_sran)
+c_namatota = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = papuan_sran_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = papuan_sran_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = papuan_sran_20_fic	#fictional
+	}
+}
+
+# c_timika FORMERLY IN c_sran (barony b_timika became its own county; history copied from c_sran)
+c_timika = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = papuan_sran_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = papuan_sran_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = papuan_sran_20_fic	#fictional
+	}
+}
+
 c_papua_selatan = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = papuan_papuaselatan_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = papuan_papuaselatan_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = papuan_papuaselatan_20_fic	#fictional
+	}
+}
+
+# c_mapi FORMERLY IN c_papua_selatan (barony b_mapi became its own county; history copied from c_papua_selatan)
+c_mapi = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = papuan_papuaselatan_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = papuan_papuaselatan_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = papuan_papuaselatan_20_fic	#fictional
+	}
+}
+
+# c_dolok FORMERLY IN c_papua_selatan (barony b_dolok became its own county; history copied from c_papua_selatan)
+c_dolok = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 3 }
 	1178.1.1 = { change_prosperity_level = 5 }
@@ -247,6 +661,42 @@ c_IDO_barat_daya = {
 	}
 }
 
+# c_IDO_Barat_Daya FORMERLY IN c_IDO_barat_daya (barony b_IDO_Barat_Daya became its own county; history copied from c_IDO_barat_daya)
+c_IDO_Barat_Daya = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+
+	867.1.1 = {
+		holder = maluku_baratdaya_01_fic	#fictional
+		government = wanua_government
+	}
+	1066.1.1 = {
+		holder = maluku_baratdaya_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_baratdaya_10_fic	#fictional
+	}
+}
+
+# c_IDO_Tanimbar FORMERLY IN c_IDO_barat_daya (barony b_IDO_Tanimbar became its own county; history copied from c_IDO_barat_daya)
+c_IDO_Tanimbar = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+
+	867.1.1 = {
+		holder = maluku_baratdaya_01_fic	#fictional
+		government = wanua_government
+	}
+	1066.1.1 = {
+		holder = maluku_baratdaya_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_baratdaya_10_fic	#fictional
+	}
+}
+
 c_IDO_sonba_i = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 6 }
@@ -264,7 +714,115 @@ c_IDO_sonba_i = {
 	}
 }
 
+# c_IDO_Sorbian FORMERLY IN c_IDO_sonba_i (barony b_IDO_Sorbian became its own county; history copied from c_IDO_sonba_i)
+c_IDO_Sorbian = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		holder = maluku_sonbai_01_fic	#fictional
+		government = wanua_government
+	}
+	1066.1.1 = {
+		holder = maluku_sonbai_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_sonbai_11_fic	#fictional
+	}
+}
+
+# c_IDO_Roti FORMERLY IN c_IDO_sonba_i (barony b_IDO_Roti became its own county; history copied from c_IDO_sonba_i)
+c_IDO_Roti = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		holder = maluku_sonbai_01_fic	#fictional
+		government = wanua_government
+	}
+	1066.1.1 = {
+		holder = maluku_sonbai_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_sonbai_11_fic	#fictional
+	}
+}
+
+# c_IDO_Oetune FORMERLY IN c_IDO_sonba_i (barony b_IDO_Oetune became its own county; history copied from c_IDO_sonba_i)
+c_IDO_Oetune = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		holder = maluku_sonbai_01_fic	#fictional
+		government = wanua_government
+	}
+	1066.1.1 = {
+		holder = maluku_sonbai_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_sonbai_11_fic	#fictional
+	}
+}
+
 c_IDO_wehale = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		holder = maluku_wehale_01_fic	#fictional
+		government = wanua_government
+	}
+	1066.1.1 = {
+		holder = maluku_wehale_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_wehale_10_fic	#fictional
+	}
+}
+
+# c_IDO_Insana FORMERLY IN c_IDO_wehale (barony b_IDO_Insana became its own county; history copied from c_IDO_wehale)
+c_IDO_Insana = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		holder = maluku_wehale_01_fic	#fictional
+		government = wanua_government
+	}
+	1066.1.1 = {
+		holder = maluku_wehale_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_wehale_10_fic	#fictional
+	}
+}
+
+# c_IDO_Noimuti FORMERLY IN c_IDO_wehale (barony b_IDO_Noimuti became its own county; history copied from c_IDO_wehale)
+c_IDO_Noimuti = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		holder = maluku_wehale_01_fic	#fictional
+		government = wanua_government
+	}
+	1066.1.1 = {
+		holder = maluku_wehale_07_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = maluku_wehale_10_fic	#fictional
+	}
+}
+
+# c_IDO_Lahoasupala FORMERLY IN c_IDO_wehale (barony b_IDO_Lahoasupala became its own county; history copied from c_IDO_wehale)
+c_IDO_Lahoasupala = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 8 }

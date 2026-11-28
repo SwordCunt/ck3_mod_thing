@@ -65,8 +65,128 @@ c_baguirmi = {
 	}
 }
 
+# c_baguirmi_barony FORMERLY IN c_baguirmi (barony b_baguirmi became its own county; history copied from c_baguirmi)
+c_baguirmi_barony = {
+	867.1.1 = {	change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	860.1.1 = {
+		holder = sao0001
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = sao0002
+	}
+	933.1.1 = {
+		holder = sao0003
+	}
+	990.1.1 = {
+		holder = sao0004
+	}
+	1050.1.1 = {
+		liege = d_baguirmi
+		holder = sao0005
+	}
+	1081.1.1 = {
+		holder = sao0006
+	}
+	1120.1.1 = {
+		holder = sao0007
+	}
+	1159.1.1 = {
+		holder = sao0008
+	}
+	1199.1.1 = {
+		holder = sao0009
+	}
+	1235.1.1 = {
+		holder = sao0010
+	}
+}
+
+# c_biddiri FORMERLY IN c_baguirmi (barony b_biddiri became its own county; history copied from c_baguirmi)
+c_biddiri = {
+	867.1.1 = {	change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	860.1.1 = {
+		holder = sao0001
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = sao0002
+	}
+	933.1.1 = {
+		holder = sao0003
+	}
+	990.1.1 = {
+		holder = sao0004
+	}
+	1050.1.1 = {
+		liege = d_baguirmi
+		holder = sao0005
+	}
+	1081.1.1 = {
+		holder = sao0006
+	}
+	1120.1.1 = {
+		holder = sao0007
+	}
+	1159.1.1 = {
+		holder = sao0008
+	}
+	1199.1.1 = {
+		holder = sao0009
+	}
+	1235.1.1 = {
+		holder = sao0010
+	}
+}
+
 
 c_banre = {
+	867.1.1 = {	change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	860.1.1 = {
+		holder = sao0001
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = sao0002
+	}
+	933.1.1 = {
+		holder = sao0003
+	}
+	990.1.1 = {
+		holder = sao0004
+	}
+	1050.1.1 = {
+		liege = d_baguirmi
+		holder = sao0005
+	}
+	1081.1.1 = {
+		holder = sao0006
+	}
+	1120.1.1 = {
+		holder = sao0007
+	}
+	1159.1.1 = {
+		holder = sao0008
+	}
+	1199.1.1 = {
+		holder = sao0009
+	}
+	1235.1.1 = {
+		holder = sao0010
+	}
+}
+
+# c_migri FORMERLY IN c_banre (barony b_migri became its own county; history copied from c_banre)
+c_migri = {
 	867.1.1 = {	change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 4 }
 	1178.1.1 = { change_prosperity_level = 6 }
@@ -140,8 +260,156 @@ c_barma = {
 	}
 }
 
+# c_dam_barma FORMERLY IN c_barma (barony b_dam_barma became its own county; history copied from c_barma)
+c_dam_barma = {
+	860.1.1 = {
+		holder = sao0011
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = sao0012
+	}
+	933.1.1 = {
+		holder = sao0013
+	}
+	990.1.1 = {
+		holder = sao0014
+	}
+	1050.1.1 = {
+		holder = sao0015
+	}
+	1081.1.1 = {
+		holder = sao0016
+	}
+	1120.1.1 = {
+		holder = sao0017
+	}
+	1159.1.1 = {
+		holder = sao0018
+	}
+	1199.1.1 = {
+		holder = sao0019
+	}
+	1235.1.1 = {
+		holder = sao0020
+	}
+}
+
+# c_sarwa FORMERLY IN c_barma (barony b_sarwa became its own county; history copied from c_barma)
+c_sarwa = {
+	860.1.1 = {
+		holder = sao0011
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = sao0012
+	}
+	933.1.1 = {
+		holder = sao0013
+	}
+	990.1.1 = {
+		holder = sao0014
+	}
+	1050.1.1 = {
+		holder = sao0015
+	}
+	1081.1.1 = {
+		holder = sao0016
+	}
+	1120.1.1 = {
+		holder = sao0017
+	}
+	1159.1.1 = {
+		holder = sao0018
+	}
+	1199.1.1 = {
+		holder = sao0019
+	}
+	1235.1.1 = {
+		holder = sao0020
+	}
+}
+
 
 c_masa = {
+	867.1.1 = {	change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	860.1.1 = {
+		holder = sao0061
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = sao0062
+	}
+	933.1.1 = {
+		holder = sao0063
+	}
+	990.1.1 = {
+		holder = sao0064
+	}
+	1050.1.1 = {
+		holder = sao0065
+	}
+	1081.1.1 = {
+		holder = sao0066
+	}
+	1120.1.1 = {
+		holder = sao0067
+	}
+	1159.1.1 = {
+		holder = sao0068
+	}
+	1199.1.1 = {
+		holder = sao0069
+	}
+	1235.1.1 = {
+		holder = sao0070
+	}
+}
+
+# c_mbara FORMERLY IN c_masa (barony b_mbara became its own county; history copied from c_masa)
+c_mbara = {
+	867.1.1 = {	change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	860.1.1 = {
+		holder = sao0061
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = sao0062
+	}
+	933.1.1 = {
+		holder = sao0063
+	}
+	990.1.1 = {
+		holder = sao0064
+	}
+	1050.1.1 = {
+		holder = sao0065
+	}
+	1081.1.1 = {
+		holder = sao0066
+	}
+	1120.1.1 = {
+		holder = sao0067
+	}
+	1159.1.1 = {
+		holder = sao0068
+	}
+	1199.1.1 = {
+		holder = sao0069
+	}
+	1235.1.1 = {
+		holder = sao0070
+	}
+}
+
+# c_lafana FORMERLY IN c_masa (barony b_lafana became its own county; history copied from c_masa)
+c_lafana = {
 	867.1.1 = {	change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 4 }
 	1178.1.1 = { change_prosperity_level = 6 }
@@ -214,6 +482,76 @@ c_kuku = {
 	}
 }
 
+# c_kim FORMERLY IN c_kuku (barony b_kim became its own county; history copied from c_kuku)
+c_kim = {
+	860.1.1 = {
+		holder = sao0061
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = sao0062
+	}
+	933.1.1 = {
+		holder = sao0063
+	}
+	990.1.1 = {
+		holder = sao0064
+	}
+	1050.1.1 = {
+		holder = sao0065
+	}
+	1081.1.1 = {
+		holder = sao0066
+	}
+	1120.1.1 = {
+		holder = sao0067
+	}
+	1159.1.1 = {
+		holder = sao0068
+	}
+	1199.1.1 = {
+		holder = sao0069
+	}
+	1235.1.1 = {
+		holder = sao0070
+	}
+}
+
+# c_bousso FORMERLY IN c_kuku (barony b_bousso became its own county; history copied from c_kuku)
+c_bousso = {
+	860.1.1 = {
+		holder = sao0061
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = sao0062
+	}
+	933.1.1 = {
+		holder = sao0063
+	}
+	990.1.1 = {
+		holder = sao0064
+	}
+	1050.1.1 = {
+		holder = sao0065
+	}
+	1081.1.1 = {
+		holder = sao0066
+	}
+	1120.1.1 = {
+		holder = sao0067
+	}
+	1159.1.1 = {
+		holder = sao0068
+	}
+	1199.1.1 = {
+		holder = sao0069
+	}
+	1235.1.1 = {
+		holder = sao0070
+	}
+}
+
 
 c_tumak = {
 	860.1.1 = {
@@ -249,8 +587,191 @@ c_tumak = {
 	}
 }
 
+# c_miltou FORMERLY IN c_tumak (barony b_miltou became its own county; history copied from c_tumak)
+c_miltou = {
+	860.1.1 = {
+		holder = sao0071
+		government = tribal_government
+	}
+	898.1.1 = {
+		holder = sao0072
+	}
+	950.1.1 = {
+		holder = sao0073
+	}
+	1000.1.1 = {
+		holder = sao0074
+	}
+	1035.1.1 = {
+		holder = sao0075
+	}
+	1070.1.1 = {
+		holder = sao0076
+	}
+	1098.1.1 = {
+		holder = sao0077
+	}
+	1133.1.1 = {
+		holder = sao0078
+	}
+	1163.1.1 = {
+		holder = sao0079
+	}
+	1195.1.1 = {
+		holder = sao0080
+	}
+}
+
+# c_sumray FORMERLY IN c_tumak (barony b_sumray became its own county; history copied from c_tumak)
+c_sumray = {
+	860.1.1 = {
+		holder = sao0071
+		government = tribal_government
+	}
+	898.1.1 = {
+		holder = sao0072
+	}
+	950.1.1 = {
+		holder = sao0073
+	}
+	1000.1.1 = {
+		holder = sao0074
+	}
+	1035.1.1 = {
+		holder = sao0075
+	}
+	1070.1.1 = {
+		holder = sao0076
+	}
+	1098.1.1 = {
+		holder = sao0077
+	}
+	1133.1.1 = {
+		holder = sao0078
+	}
+	1163.1.1 = {
+		holder = sao0079
+	}
+	1195.1.1 = {
+		holder = sao0080
+	}
+}
+
+# c_niellim FORMERLY IN c_tumak (barony b_niellim became its own county; history copied from c_tumak)
+c_niellim = {
+	860.1.1 = {
+		holder = sao0071
+		government = tribal_government
+	}
+	898.1.1 = {
+		holder = sao0072
+	}
+	950.1.1 = {
+		holder = sao0073
+	}
+	1000.1.1 = {
+		holder = sao0074
+	}
+	1035.1.1 = {
+		holder = sao0075
+	}
+	1070.1.1 = {
+		holder = sao0076
+	}
+	1098.1.1 = {
+		holder = sao0077
+	}
+	1133.1.1 = {
+		holder = sao0078
+	}
+	1163.1.1 = {
+		holder = sao0079
+	}
+	1195.1.1 = {
+		holder = sao0080
+	}
+}
+
 
 c_salamat = {
+	#Sao culture
+	750.1.1= {
+		liege=0
+		holder=248717
+		government = tribal_government
+	}
+	800.1.1= {
+		holder=248718
+	}
+	840.1.1= {
+		holder=248719
+	}
+	880.1.1= {
+		holder=248720
+	}
+	935.1.1= {
+		holder=248721
+	}
+	970.1.1= {
+		holder=248722
+	}
+	1010.1.1= {
+		holder=248723
+	}
+	1066.1.1= {
+		holder=248724
+	}
+	1083.1.1= {
+		holder=248725
+	}
+	1120.1.1= {
+		holder=248726
+	}
+	1160.1.1= {
+		holder=248727
+	}
+	1190.1.1= {
+		holder=248728
+	}
+	1220.1.1= {
+		holder=248729
+	}
+	1223.1.1= {
+		#liege=k_kanem
+		holder=248754
+	}
+	1242.1.1= {
+	  holder=248755
+	}
+	1270.1.1= {
+	  holder=248756
+	}
+	1290.1.1= {
+	  holder=248757
+	}
+	1310.1.1= {
+	  holder=248758
+	}
+	1328.1.1= {
+	  holder=248759
+	}
+	1332.1.1= {
+	  holder=248760
+	}
+	1333.1.1= {
+	  holder=248761
+	}
+	1334.1.1= {
+	  holder=248762
+	}
+	1335.1.1= {
+	  holder=248763
+	}
+
+}
+
+# c_iro FORMERLY IN c_salamat (barony b_iro became its own county; history copied from c_salamat)
+c_iro = {
 	#Sao culture
 	750.1.1= {
 		liege=0
@@ -365,8 +886,162 @@ c_dar_rashid = {
 	}
 }
 
+# c_boa FORMERLY IN c_dar_rashid (barony b_boa became its own county; history copied from c_dar_rashid)
+c_boa = {
+	860.1.1 = {
+		holder = sao0071
+		government = tribal_government
+	}
+	898.1.1 = {
+		holder = sao0072
+	}
+	950.1.1 = {
+		holder = sao0073
+	}
+	1000.1.1 = {
+		holder = sao0074
+	}
+	1035.1.1 = {
+		holder = sao0075
+	}
+	1065.1.1 = {
+		liege = d_kong
+	}
+	1070.1.1 = {
+		holder = sao0076
+	}
+	1098.1.1 = {
+		holder = sao0077
+	}
+	1133.1.1 = {
+		holder = sao0078
+	}
+	1163.1.1 = {
+		holder = sao0079
+	}
+	1195.1.1 = {
+		holder = sao0080
+	}
+}
+
+# c_melfi_sao FORMERLY IN c_dar_rashid (barony b_melfi_sao became its own county; history copied from c_dar_rashid)
+c_melfi_sao = {
+	860.1.1 = {
+		holder = sao0071
+		government = tribal_government
+	}
+	898.1.1 = {
+		holder = sao0072
+	}
+	950.1.1 = {
+		holder = sao0073
+	}
+	1000.1.1 = {
+		holder = sao0074
+	}
+	1035.1.1 = {
+		holder = sao0075
+	}
+	1065.1.1 = {
+		liege = d_kong
+	}
+	1070.1.1 = {
+		holder = sao0076
+	}
+	1098.1.1 = {
+		holder = sao0077
+	}
+	1133.1.1 = {
+		holder = sao0078
+	}
+	1163.1.1 = {
+		holder = sao0079
+	}
+	1195.1.1 = {
+		holder = sao0080
+	}
+}
+
 
 c_wandala = {
+	867.1.1 = {	change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
+	
+	860.1.1 = {
+		holder = sao0021
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = sao0022
+	}
+	933.1.1 = {
+		holder = sao0023
+	}
+	990.1.1 = {
+		holder = sao0024
+	}
+	1050.1.1 = {
+		holder = sao0025
+	}
+	1081.1.1 = {
+		holder = sao0026
+	}
+	1120.1.1 = {
+		holder = sao0027
+	}
+	1159.1.1 = {
+		holder = sao0028
+	}
+	1199.1.1 = {
+		holder = sao0029
+	}
+	1235.1.1 = {
+		holder = sao0030
+	}
+}
+
+# c_bama FORMERLY IN c_wandala (barony b_bama became its own county; history copied from c_wandala)
+c_bama = {
+	867.1.1 = {	change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
+	
+	860.1.1 = {
+		holder = sao0021
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = sao0022
+	}
+	933.1.1 = {
+		holder = sao0023
+	}
+	990.1.1 = {
+		holder = sao0024
+	}
+	1050.1.1 = {
+		holder = sao0025
+	}
+	1081.1.1 = {
+		holder = sao0026
+	}
+	1120.1.1 = {
+		holder = sao0027
+	}
+	1159.1.1 = {
+		holder = sao0028
+	}
+	1199.1.1 = {
+		holder = sao0029
+	}
+	1235.1.1 = {
+		holder = sao0030
+	}
+}
+
+# c_dagwamba FORMERLY IN c_wandala (barony b_dagwamba became its own county; history copied from c_wandala)
+c_dagwamba = {
 	867.1.1 = {	change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 4 }
 	1178.1.1 = { change_prosperity_level = 6 }
@@ -443,8 +1118,242 @@ c_kotoko = {
 	}
 }
 
+# c_ngala FORMERLY IN c_kotoko (barony b_ngala became its own county; history copied from c_kotoko)
+c_ngala = {
+	867.1.1 = {	change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 28 }
+
+	850.1.1 = {
+		government = tribal_government
+		holder = sao0051
+	}
+	880.1.1 = {
+		holder = sao0052
+	}
+	902.1.1 = {
+		holder = sao0053
+	}
+	953.1.1 = {
+		holder = sao0054
+	}
+	1008.1.1 = {
+		holder = sao0055
+	}
+	1050.1.1 = {
+		holder = sao0056
+	}
+	1094.1.1 = {
+		holder = sao0057
+	}
+	1140.1.1 = {
+		holder = sao0058
+	}
+	1181.1.1 = {
+		holder = sao0059
+	}
+	1216.1.1 = {
+		holder = sao0060
+	}
+}
+
+# c_kousseri FORMERLY IN c_kotoko (barony b_kousseri became its own county; history copied from c_kotoko)
+c_kousseri = {
+	867.1.1 = {	change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 28 }
+
+	850.1.1 = {
+		government = tribal_government
+		holder = sao0051
+	}
+	880.1.1 = {
+		holder = sao0052
+	}
+	902.1.1 = {
+		holder = sao0053
+	}
+	953.1.1 = {
+		holder = sao0054
+	}
+	1008.1.1 = {
+		holder = sao0055
+	}
+	1050.1.1 = {
+		holder = sao0056
+	}
+	1094.1.1 = {
+		holder = sao0057
+	}
+	1140.1.1 = {
+		holder = sao0058
+	}
+	1181.1.1 = {
+		holder = sao0059
+	}
+	1216.1.1 = {
+		holder = sao0060
+	}
+}
+
 
 c_diamare = {
+	867.1.1 = {	change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	860.1.1 = {
+		holder = sao0021
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = sao0022
+	}
+	933.1.1 = {
+		holder = sao0023
+	}
+	990.1.1 = {
+		holder = sao0024
+	}
+	1050.1.1 = {
+		holder = sao0025
+	}
+	1081.1.1 = {
+		holder = sao0026
+	}
+	1120.1.1 = {
+		holder = sao0027
+	}
+	1159.1.1 = {
+		holder = sao0028
+	}
+	1199.1.1 = {
+		holder = sao0029
+	}
+	1235.1.1 = {
+		holder = sao0030
+	}
+}
+
+# c_mindif FORMERLY IN c_diamare (barony b_mindif became its own county; history copied from c_diamare)
+c_mindif = {
+	867.1.1 = {	change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	860.1.1 = {
+		holder = sao0021
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = sao0022
+	}
+	933.1.1 = {
+		holder = sao0023
+	}
+	990.1.1 = {
+		holder = sao0024
+	}
+	1050.1.1 = {
+		holder = sao0025
+	}
+	1081.1.1 = {
+		holder = sao0026
+	}
+	1120.1.1 = {
+		holder = sao0027
+	}
+	1159.1.1 = {
+		holder = sao0028
+	}
+	1199.1.1 = {
+		holder = sao0029
+	}
+	1235.1.1 = {
+		holder = sao0030
+	}
+}
+
+# c_kalfou FORMERLY IN c_diamare (barony b_kalfou became its own county; history copied from c_diamare)
+c_kalfou = {
+	867.1.1 = {	change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	860.1.1 = {
+		holder = sao0021
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = sao0022
+	}
+	933.1.1 = {
+		holder = sao0023
+	}
+	990.1.1 = {
+		holder = sao0024
+	}
+	1050.1.1 = {
+		holder = sao0025
+	}
+	1081.1.1 = {
+		holder = sao0026
+	}
+	1120.1.1 = {
+		holder = sao0027
+	}
+	1159.1.1 = {
+		holder = sao0028
+	}
+	1199.1.1 = {
+		holder = sao0029
+	}
+	1235.1.1 = {
+		holder = sao0030
+	}
+}
+
+# c_bindir FORMERLY IN c_diamare (barony b_bindir became its own county; history copied from c_diamare)
+c_bindir = {
+	867.1.1 = {	change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	860.1.1 = {
+		holder = sao0021
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = sao0022
+	}
+	933.1.1 = {
+		holder = sao0023
+	}
+	990.1.1 = {
+		holder = sao0024
+	}
+	1050.1.1 = {
+		holder = sao0025
+	}
+	1081.1.1 = {
+		holder = sao0026
+	}
+	1120.1.1 = {
+		holder = sao0027
+	}
+	1159.1.1 = {
+		holder = sao0028
+	}
+	1199.1.1 = {
+		holder = sao0029
+	}
+	1235.1.1 = {
+		holder = sao0030
+	}
+}
+
+# c_gizey FORMERLY IN c_diamare (barony b_gizey became its own county; history copied from c_diamare)
+c_gizey = {
 	867.1.1 = {	change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 4 }
 	1178.1.1 = { change_prosperity_level = 6 }
@@ -517,8 +1426,156 @@ c_garoua = {
 	}
 }
 
+# c_bibemi FORMERLY IN c_garoua (barony b_bibemi became its own county; history copied from c_garoua)
+c_bibemi = {
+	850.1.1 = {
+		government = tribal_government
+		holder = sao0041
+	}
+	893.1.1 = {
+		holder = sao0042
+	}
+	918.1.1 = {
+		holder = sao0043
+	}
+	968.1.1 = {
+		holder = sao0044
+	}
+	1025.1.1 = {
+		holder = sao0045
+	}
+	1066.1.1 = {
+		holder = sao0046
+	}
+	1097.1.1 = {
+		holder = sao0047
+	}
+	1173.1.1 = {
+		holder = sao0048
+	}
+	1176.1.1 = {
+		holder = sao0049
+	}
+	1210.1.1 = {
+		holder = sao0050
+	}
+}
+
+# c_babur FORMERLY IN c_garoua (barony b_babur became its own county; history copied from c_garoua)
+c_babur = {
+	850.1.1 = {
+		government = tribal_government
+		holder = sao0041
+	}
+	893.1.1 = {
+		holder = sao0042
+	}
+	918.1.1 = {
+		holder = sao0043
+	}
+	968.1.1 = {
+		holder = sao0044
+	}
+	1025.1.1 = {
+		holder = sao0045
+	}
+	1066.1.1 = {
+		holder = sao0046
+	}
+	1097.1.1 = {
+		holder = sao0047
+	}
+	1173.1.1 = {
+		holder = sao0048
+	}
+	1176.1.1 = {
+		holder = sao0049
+	}
+	1210.1.1 = {
+		holder = sao0050
+	}
+}
+
 
 c_kera = {
+	867.1.1 = {	change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	860.1.1 = {
+		holder = sao0031
+		government = tribal_government
+	}
+	899.1.1 = {
+		holder = sao0032
+	}
+	950.1.1 = {
+		holder = sao0033
+	}
+	1005.1.1 = {
+		holder = sao0034
+	}
+	1058.1.1 = {
+		holder = sao0035
+	}
+	1102.1.1 = {
+		holder = sao0036
+	}
+	1136.1.1 = {
+		holder = sao0037
+	}
+	1178.1.1 = {
+		holder = sao0038
+	}
+	1221.1.1 = {
+		holder = sao0039
+	}
+	1263.1.1 = {
+		holder = sao0040
+	}
+}
+
+# c_marba FORMERLY IN c_kera (barony b_marba became its own county; history copied from c_kera)
+c_marba = {
+	867.1.1 = {	change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	860.1.1 = {
+		holder = sao0031
+		government = tribal_government
+	}
+	899.1.1 = {
+		holder = sao0032
+	}
+	950.1.1 = {
+		holder = sao0033
+	}
+	1005.1.1 = {
+		holder = sao0034
+	}
+	1058.1.1 = {
+		holder = sao0035
+	}
+	1102.1.1 = {
+		holder = sao0036
+	}
+	1136.1.1 = {
+		holder = sao0037
+	}
+	1178.1.1 = {
+		holder = sao0038
+	}
+	1221.1.1 = {
+		holder = sao0039
+	}
+	1263.1.1 = {
+		holder = sao0040
+	}
+}
+
+# c_ngambay FORMERLY IN c_kera (barony b_ngambay became its own county; history copied from c_kera)
+c_ngambay = {
 	867.1.1 = {	change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 4 }
 	1178.1.1 = { change_prosperity_level = 6 }

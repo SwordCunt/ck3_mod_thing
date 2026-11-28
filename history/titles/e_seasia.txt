@@ -141,6 +141,40 @@ c_shicheng = {
 	}
 }
 
+# c_yushi FORMERLY IN c_shicheng (barony b_yushi became its own county; history copied from c_shicheng)
+c_yushi = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 13 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		holder = bai_yang_3_1
+	}
+	1066.1.1 = {
+		holder = dali_gao_34 # Gao Zhisheng
+	}
+	1178.1.1 = {
+		holder = dali_gao_7
+	}
+}
+
+# c_shizong FORMERLY IN c_shicheng (barony b_shizong became its own county; history copied from c_shicheng)
+c_shizong = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 13 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		holder = bai_yang_3_1
+	}
+	1066.1.1 = {
+		holder = dali_gao_34 # Gao Zhisheng
+	}
+	1178.1.1 = {
+		holder = dali_gao_7
+	}
+}
+
 d_nghe_an = {
 	1066.1.1 = {
 		holder = viet_ngo_4 # Thuong Kiet
@@ -153,6 +187,66 @@ d_nghe_an = {
 }
 
 c_nghe_an = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	867.1.1 = {
+		government = celestial_government
+		liege = k_viet
+		holder = han_vn_1
+	}
+	1066.1.1 = {
+		holder = viet_ngo_4
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_tran_2
+	}
+}
+
+# c_dien_chau FORMERLY IN c_nghe_an (barony b_dien_chau became its own county; history copied from c_nghe_an)
+c_dien_chau = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	867.1.1 = {
+		government = celestial_government
+		liege = k_viet
+		holder = han_vn_1
+	}
+	1066.1.1 = {
+		holder = viet_ngo_4
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_tran_2
+	}
+}
+
+# c_nghe_an_2 FORMERLY IN c_nghe_an (barony b_nghe_an_2 became its own county; history copied from c_nghe_an)
+c_nghe_an_2 = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	867.1.1 = {
+		government = celestial_government
+		liege = k_viet
+		holder = han_vn_1
+	}
+	1066.1.1 = {
+		holder = viet_ngo_4
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_tran_2
+	}
+}
+
+# c_tra_lan FORMERLY IN c_nghe_an (barony b_tra_lan became its own county; history copied from c_nghe_an)
+c_tra_lan = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 8 }
 	1178.1.1 = { change_prosperity_level = 15 }
@@ -189,7 +283,110 @@ c_nam_dinh = {
 		liege = d_nghe_an
 	}
 }
+
+# c_thanh_hoa FORMERLY IN c_nam_dinh (barony b_thanh_hoa became its own county; history copied from c_nam_dinh)
+c_thanh_hoa = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	867.1.1 = {
+		government = celestial_government
+		liege = k_viet
+		holder = viet_dinh_11 # 
+	}
+	1066.1.1 = {
+		holder = viet_ngo_4 # Thuong_Kiet
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_tran_3 # Ly
+		liege = d_nghe_an
+	}
+}
+
+# c_lam_son FORMERLY IN c_nam_dinh (barony b_lam_son became its own county; history copied from c_nam_dinh)
+c_lam_son = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	867.1.1 = {
+		government = celestial_government
+		liege = k_viet
+		holder = viet_dinh_11 # 
+	}
+	1066.1.1 = {
+		holder = viet_ngo_4 # Thuong_Kiet
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_tran_3 # Ly
+		liege = d_nghe_an
+	}
+}
+
+# c_truong_yen FORMERLY IN c_nam_dinh (barony b_truong_yen became its own county; history copied from c_nam_dinh)
+c_truong_yen = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	867.1.1 = {
+		government = celestial_government
+		liege = k_viet
+		holder = viet_dinh_11 # 
+	}
+	1066.1.1 = {
+		holder = viet_ngo_4 # Thuong_Kiet
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_tran_3 # Ly
+		liege = d_nghe_an
+	}
+}
 c_long_hung = {
+	867.1.1 = { change_prosperity_level = 5 } 
+	1066.1.1 = { change_prosperity_level = 9 } 
+	1178.1.1 = { change_prosperity_level = 17 }
+
+	867.1.1 = {
+		government = celestial_government
+		liege = k_viet
+		holder = viet_khuc_1 # Thua_Du
+	}
+	1066.1.1 = {
+		holder = viet_ly_10
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_do_4 # An_Di
+	}
+}
+
+# c_kien_xuong FORMERLY IN c_long_hung (barony b_kien_xuong became its own county; history copied from c_long_hung)
+c_kien_xuong = {
+	867.1.1 = { change_prosperity_level = 5 } 
+	1066.1.1 = { change_prosperity_level = 9 } 
+	1178.1.1 = { change_prosperity_level = 17 }
+
+	867.1.1 = {
+		government = celestial_government
+		liege = k_viet
+		holder = viet_khuc_1 # Thua_Du
+	}
+	1066.1.1 = {
+		holder = viet_ly_10
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_do_4 # An_Di
+	}
+}
+
+# c_tan_hung FORMERLY IN c_long_hung (barony b_tan_hung became its own county; history copied from c_long_hung)
+c_tan_hung = {
 	867.1.1 = { change_prosperity_level = 5 } 
 	1066.1.1 = { change_prosperity_level = 9 } 
 	1178.1.1 = { change_prosperity_level = 17 }
@@ -238,7 +435,127 @@ c_hai_dong = {
 	}
 }
 
+# c_lan_song FORMERLY IN c_hai_dong (barony b_lan_song became its own county; history copied from c_hai_dong)
+c_lan_song = {
+	867.1.1 = { change_prosperity_level = 6 } 
+	1066.1.1 = { change_prosperity_level = 11 } 
+	1178.1.1 = { change_prosperity_level = 19 }
+
+	867.1.1 = {
+		government = celestial_government
+		liege = k_viet
+		holder = viet_khuc_1
+	}
+	1066.1.1 = {
+		holder = viet_than_1
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_to_1
+	}
+}
+
+# c_van_asia FORMERLY IN c_hai_dong (barony b_van_asia became its own county; history copied from c_hai_dong)
+c_van_asia = {
+	867.1.1 = { change_prosperity_level = 6 } 
+	1066.1.1 = { change_prosperity_level = 11 } 
+	1178.1.1 = { change_prosperity_level = 19 }
+
+	867.1.1 = {
+		government = celestial_government
+		liege = k_viet
+		holder = viet_khuc_1
+	}
+	1066.1.1 = {
+		holder = viet_than_1
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_to_1
+	}
+}
+
 c_binh_nguyen = {
+	867.1.1 = { change_prosperity_level = 4 } 
+	1066.1.1 = { change_prosperity_level = 7 } 
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		holder = tribal_siyuanguicheng_nong_1
+		government = tribal_government
+	}
+	1066.1.1 = {
+		holder = tribal_siyuanguicheng_nong_2
+		government = tribal_government
+	}
+	1178.1.1 = {
+		holder = tribal_siyuanguicheng_nong_3
+		government = tribal_government
+	}
+}
+
+# c_vi_long FORMERLY IN c_binh_nguyen (barony b_vi_long became its own county; history copied from c_binh_nguyen)
+c_vi_long = {
+	867.1.1 = { change_prosperity_level = 4 } 
+	1066.1.1 = { change_prosperity_level = 7 } 
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		holder = tribal_siyuanguicheng_nong_1
+		government = tribal_government
+	}
+	1066.1.1 = {
+		holder = tribal_siyuanguicheng_nong_2
+		government = tribal_government
+	}
+	1178.1.1 = {
+		holder = tribal_siyuanguicheng_nong_3
+		government = tribal_government
+	}
+}
+
+# c_thuong_nguyen FORMERLY IN c_binh_nguyen (barony b_thuong_nguyen became its own county; history copied from c_binh_nguyen)
+c_thuong_nguyen = {
+	867.1.1 = { change_prosperity_level = 4 } 
+	1066.1.1 = { change_prosperity_level = 7 } 
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		holder = tribal_siyuanguicheng_nong_1
+		government = tribal_government
+	}
+	1066.1.1 = {
+		holder = tribal_siyuanguicheng_nong_2
+		government = tribal_government
+	}
+	1178.1.1 = {
+		holder = tribal_siyuanguicheng_nong_3
+		government = tribal_government
+	}
+}
+
+# c_quang_nguyen FORMERLY IN c_binh_nguyen (barony b_quang_nguyen became its own county; history copied from c_binh_nguyen)
+c_quang_nguyen = {
+	867.1.1 = { change_prosperity_level = 4 } 
+	1066.1.1 = { change_prosperity_level = 7 } 
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		holder = tribal_siyuanguicheng_nong_1
+		government = tribal_government
+	}
+	1066.1.1 = {
+		holder = tribal_siyuanguicheng_nong_2
+		government = tribal_government
+	}
+	1178.1.1 = {
+		holder = tribal_siyuanguicheng_nong_3
+		government = tribal_government
+	}
+}
+
+# c_nung FORMERLY IN c_binh_nguyen (barony b_nung became its own county; history copied from c_binh_nguyen)
+c_nung = {
 	867.1.1 = { change_prosperity_level = 4 } 
 	1066.1.1 = { change_prosperity_level = 7 } 
 	1178.1.1 = { change_prosperity_level = 12 }
@@ -286,7 +603,127 @@ c_lam_tay = {
 		holder = viet_dam_1
 	}
 }
+
+# c_tam_giang FORMERLY IN c_lam_tay (barony b_tam_giang became its own county; history copied from c_lam_tay)
+c_tam_giang = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = celestial_government
+		liege = k_viet
+		holder = viet_ngo_14
+	}
+	1066.1.1 = {
+		holder = viet_ly_34
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_dam_1
+	}
+}
+
+# c_chau_phong FORMERLY IN c_lam_tay (barony b_chau_phong became its own county; history copied from c_lam_tay)
+c_chau_phong = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = celestial_government
+		liege = k_viet
+		holder = viet_ngo_14
+	}
+	1066.1.1 = {
+		holder = viet_ly_34
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_dam_1
+	}
+}
+
+# c_ha_giang FORMERLY IN c_lam_tay (barony b_ha_giang became its own county; history copied from c_lam_tay)
+c_ha_giang = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = celestial_government
+		liege = k_viet
+		holder = viet_ngo_14
+	}
+	1066.1.1 = {
+		holder = viet_ly_34
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_dam_1
+	}
+}
 c_quoc_oai = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 16 }
+
+	867.1.1 = {
+		government = celestial_government
+		holder = han_3310
+	}
+	1066.1.1 = {
+		liege = k_viet
+		holder = viet_ha_thuongoai_1 # Thien_Lam
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_dam_1
+	}
+}
+
+# c_hoang_giang FORMERLY IN c_quoc_oai (barony b_hoang_giang became its own county; history copied from c_quoc_oai)
+c_hoang_giang = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 16 }
+
+	867.1.1 = {
+		government = celestial_government
+		holder = han_3310
+	}
+	1066.1.1 = {
+		liege = k_viet
+		holder = viet_ha_thuongoai_1 # Thien_Lam
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_dam_1
+	}
+}
+
+# c_son_la FORMERLY IN c_quoc_oai (barony b_son_la became its own county; history copied from c_quoc_oai)
+c_son_la = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 16 }
+
+	867.1.1 = {
+		government = celestial_government
+		holder = han_3310
+	}
+	1066.1.1 = {
+		liege = k_viet
+		holder = viet_ha_thuongoai_1 # Thien_Lam
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_dam_1
+	}
+}
+
+# c_muong_lay FORMERLY IN c_quoc_oai (barony b_muong_lay became its own county; history copied from c_quoc_oai)
+c_muong_lay = {
 	867.1.1 = { change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 9 }
 	1178.1.1 = { change_prosperity_level = 16 }
@@ -321,7 +758,79 @@ c_thang_long = {
 		holder = viet_ly_25
 	}
 }
+
+# c_ha_bac FORMERLY IN c_thang_long (barony b_ha_bac became its own county; history copied from c_thang_long)
+c_ha_bac = {
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 20 }
+	1178.1.1 = { change_prosperity_level = 40 }
+
+	867.1.1 = {
+		government = celestial_government
+		holder = han_3310
+	}
+	1066.1.1 = {
+		holder = viet_ly_10
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_ly_25
+	}
+}
+
+# c_phu_luong FORMERLY IN c_thang_long (barony b_phu_luong became its own county; history copied from c_thang_long)
+c_phu_luong = {
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 20 }
+	1178.1.1 = { change_prosperity_level = 40 }
+
+	867.1.1 = {
+		government = celestial_government
+		holder = han_3310
+	}
+	1066.1.1 = {
+		holder = viet_ly_10
+		government = meritocratic_government
+	}
+	1178.1.1 = {
+		holder = viet_ly_25
+	}
+}
 c_dali = {
+	867.1.1 = { change_prosperity_level = 11 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 32 }
+
+	867.1.1 = {
+		holder = nanzhao_meng_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_12
+	}
+	1178.1.1 = {
+		holder = dali_duan_29
+	}
+}
+
+# c_ningbei FORMERLY IN c_dali (barony b_ningbei became its own county; history copied from c_dali)
+c_ningbei = {
+	867.1.1 = { change_prosperity_level = 11 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 32 }
+
+	867.1.1 = {
+		holder = nanzhao_meng_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_12
+	}
+	1178.1.1 = {
+		holder = dali_duan_29
+	}
+}
+
+# c_yunnan FORMERLY IN c_dali (barony b_yunnan became its own county; history copied from c_dali)
+c_yunnan = {
 	867.1.1 = { change_prosperity_level = 11 }
 	1066.1.1 = { change_prosperity_level = 18 }
 	1178.1.1 = { change_prosperity_level = 32 }
@@ -367,6 +876,40 @@ c_dongchuan = {
 	}
 }
 
+# c_lulu FORMERLY IN c_dongchuan (barony b_lulu became its own county; history copied from c_dongchuan)
+c_lulu = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		holder = bai_yang_3_1
+	}
+	1066.1.1 = {
+		holder = dali_gao_34 # Gao Zhisheng
+	}
+	1178.1.1 = {
+		holder = dali_gao_7
+	}
+}
+
+# c_yilong FORMERLY IN c_dongchuan (barony b_yilong became its own county; history copied from c_dongchuan)
+c_yilong = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		holder = bai_yang_3_1
+	}
+	1066.1.1 = {
+		holder = dali_gao_34 # Gao Zhisheng
+	}
+	1178.1.1 = {
+		holder = dali_gao_7
+	}
+}
+
 d_jianchuan = {
 	867.1.1 = {
 		holder = bai_du_1
@@ -382,6 +925,40 @@ d_jianchuan = {
 }
 
 c_chengji = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		holder = bai_du_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_9
+	}
+	1178.1.1 = {
+		holder = dali_gao_6
+	}
+}
+
+# c_luogong FORMERLY IN c_chengji (barony b_luogong became its own county; history copied from c_chengji)
+c_luogong = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		holder = bai_du_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_9
+	}
+	1178.1.1 = {
+		holder = dali_gao_6
+	}
+}
+
+# c_songwai FORMERLY IN c_chengji (barony b_songwai became its own county; history copied from c_chengji)
+c_songwai = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 9 }
@@ -426,7 +1003,58 @@ c_jianchang_1 = {
 		holder = dali_gao_2
 	}
 }
+
+# c_taideng FORMERLY IN c_jianchang_1 (barony b_taideng became its own county; history copied from c_jianchang_1)
+c_taideng = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 13 }
+
+	867.1.1 = {
+		holder = dali_duan_0
+	}
+	1066.1.1 = {
+		holder = bai_dong_11
+	}
+	1178.1.1 = {
+		holder = dali_gao_2
+	}
+}
 c_xiangcheng = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		holder = bai_du_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_9
+	}
+	1178.1.1 = {
+		holder = dali_gao_6
+	}
+}
+
+# c_lidou FORMERLY IN c_xiangcheng (barony b_lidou became its own county; history copied from c_xiangcheng)
+c_lidou = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		holder = bai_du_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_9
+	}
+	1178.1.1 = {
+		holder = dali_gao_6
+	}
+}
+
+# c_loutou FORMERLY IN c_xiangcheng (barony b_loutou became its own county; history copied from c_xiangcheng)
+c_loutou = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 8 }
@@ -473,6 +1101,42 @@ c_yongchang_jingmadian = {
 		holder = dali_gao_30
 	}
 }
+
+# c_gengma FORMERLY IN c_yongchang_jingmadian (barony b_gengma became its own county; history copied from c_yongchang_jingmadian)
+c_gengma = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 16 }
+
+	867.1.1 = {
+		holder = bai_yang_3_2
+	}
+	1066.1.1 = {
+		holder = dali_duan_3
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_30
+	}
+}
+
+# c_lincang FORMERLY IN c_yongchang_jingmadian (barony b_lincang became its own county; history copied from c_yongchang_jingmadian)
+c_lincang = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 16 }
+
+	867.1.1 = {
+		holder = bai_yang_3_2
+	}
+	1066.1.1 = {
+		holder = dali_duan_3
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_30
+	}
+}
 c_yongchang_yongchang = {
 	867.1.1 = { change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 14 }
@@ -489,7 +1153,79 @@ c_yongchang_yongchang = {
 		holder = dali_gao_30
 	}
 }
+
+# c_yongchang_shengxiang FORMERLY IN c_yongchang_yongchang (barony b_yongchang_shengxiang became its own county; history copied from c_yongchang_yongchang)
+c_yongchang_shengxiang = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	867.1.1 = {
+		holder = bai_yang_3_2
+	}
+	1066.1.1 = {
+		holder = dali_duan_3
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_30
+	}
+}
+
+# c_yongchang_qingdian FORMERLY IN c_yongchang_yongchang (barony b_yongchang_qingdian became its own county; history copied from c_yongchang_yongchang)
+c_yongchang_qingdian = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	867.1.1 = {
+		holder = bai_yang_3_2
+	}
+	1066.1.1 = {
+		holder = dali_duan_3
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_30
+	}
+}
 c_buri = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		holder = tai_moenglong_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = bai_yang_2
+	}
+	1178.1.1 = {
+		holder = dali_gao_29
+	}
+}
+
+# c_buteng FORMERLY IN c_buri (barony b_buteng became its own county; history copied from c_buri)
+c_buteng = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		holder = tai_moenglong_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = bai_yang_2
+	}
+	1178.1.1 = {
+		holder = dali_gao_29
+	}
+}
+
+# c_fengyi FORMERLY IN c_buri (barony b_fengyi became its own county; history copied from c_buri)
+c_fengyi = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 8 }
@@ -531,6 +1267,87 @@ c_nyaungshwe = {
 		}
 	}
 }
+
+# c_taunggyi_south FORMERLY IN c_nyaungshwe (barony b_taunggyi_south became its own county; history copied from c_nyaungshwe)
+c_taunggyi_south = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		#holder = haripunjaya_ruler_7
+		holder = tai_taunggyi_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = tai_taunggyi_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_pagan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = tai_taunggyi_20_fic	#fictional
+		tributary_of = {
+			suzerain = k_pagan
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_laikha FORMERLY IN c_nyaungshwe (barony b_laikha became its own county; history copied from c_nyaungshwe)
+c_laikha = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		#holder = haripunjaya_ruler_7
+		holder = tai_taunggyi_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = tai_taunggyi_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_pagan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = tai_taunggyi_20_fic	#fictional
+		tributary_of = {
+			suzerain = k_pagan
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_mongkung FORMERLY IN c_nyaungshwe (barony b_mongkung became its own county; history copied from c_nyaungshwe)
+c_mongkung = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		#holder = haripunjaya_ruler_7
+		holder = tai_taunggyi_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = tai_taunggyi_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_pagan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = tai_taunggyi_20_fic	#fictional
+		tributary_of = {
+			suzerain = k_pagan
+			contract_group = tributary_mandala
+		}
+	}
+}
 c_mongnai = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 7 }
@@ -548,7 +1365,186 @@ c_mongnai = {
 		holder = tai_mongnai_20_fic	#fictional
 	}
 }
+
+# c_mongnawn FORMERLY IN c_mongnai (barony b_mongnawn became its own county; history copied from c_mongnai)
+c_mongnawn = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		#holder = haripunjaya_ruler_7
+		holder = tai_mongnai_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = tai_mongnai_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = tai_mongnai_20_fic	#fictional
+	}
+}
+
+# c_mawkmai FORMERLY IN c_mongnai (barony b_mawkmai became its own county; history copied from c_mongnai)
+c_mawkmai = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		#holder = haripunjaya_ruler_7
+		holder = tai_mongnai_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = tai_mongnai_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = tai_mongnai_20_fic	#fictional
+	}
+}
 c_hsenwi = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	#867
+	825.1.1 = {
+		holder = tai_hsenwi_01	#possible
+		liege = 0
+	}
+	845.1.1 = {
+		holder = tai_hsenwi_02	#possible
+	}
+	915.1.1 = {
+		holder = tai_hsenwi_03	#possible
+	}
+	952.1.1 = {
+		holder = tai_hsenwi_04	#possible
+	}
+	975.1.1 = {
+		holder = tai_hsenwi_05	#possible
+	}
+	1019.1.1 = {
+		holder = tai_hsenwi_06	#possible
+	}
+	
+	#1066
+	1028.1.1 = {
+		holder = tai_hsenwi_07	#possible
+	}
+	1076.1.1 = {
+		holder = tai_hsenwi_08	#possible
+	}
+	1096.1.1 = {
+		holder = tai_hsenwi_09	#possible
+	}
+	1127.1.1 = {
+		holder = tai_hsenwi_10	#possible
+	}
+	
+	#1178
+	1152.1.1 = {
+		holder = tai_hsenwi_11	#possible
+	}
+}
+
+# c_monghsu FORMERLY IN c_hsenwi (barony b_monghsu became its own county; history copied from c_hsenwi)
+c_monghsu = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	#867
+	825.1.1 = {
+		holder = tai_hsenwi_01	#possible
+		liege = 0
+	}
+	845.1.1 = {
+		holder = tai_hsenwi_02	#possible
+	}
+	915.1.1 = {
+		holder = tai_hsenwi_03	#possible
+	}
+	952.1.1 = {
+		holder = tai_hsenwi_04	#possible
+	}
+	975.1.1 = {
+		holder = tai_hsenwi_05	#possible
+	}
+	1019.1.1 = {
+		holder = tai_hsenwi_06	#possible
+	}
+	
+	#1066
+	1028.1.1 = {
+		holder = tai_hsenwi_07	#possible
+	}
+	1076.1.1 = {
+		holder = tai_hsenwi_08	#possible
+	}
+	1096.1.1 = {
+		holder = tai_hsenwi_09	#possible
+	}
+	1127.1.1 = {
+		holder = tai_hsenwi_10	#possible
+	}
+	
+	#1178
+	1152.1.1 = {
+		holder = tai_hsenwi_11	#possible
+	}
+}
+
+# c_hsipaw FORMERLY IN c_hsenwi (barony b_hsipaw became its own county; history copied from c_hsenwi)
+c_hsipaw = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	#867
+	825.1.1 = {
+		holder = tai_hsenwi_01	#possible
+		liege = 0
+	}
+	845.1.1 = {
+		holder = tai_hsenwi_02	#possible
+	}
+	915.1.1 = {
+		holder = tai_hsenwi_03	#possible
+	}
+	952.1.1 = {
+		holder = tai_hsenwi_04	#possible
+	}
+	975.1.1 = {
+		holder = tai_hsenwi_05	#possible
+	}
+	1019.1.1 = {
+		holder = tai_hsenwi_06	#possible
+	}
+	
+	#1066
+	1028.1.1 = {
+		holder = tai_hsenwi_07	#possible
+	}
+	1076.1.1 = {
+		holder = tai_hsenwi_08	#possible
+	}
+	1096.1.1 = {
+		holder = tai_hsenwi_09	#possible
+	}
+	1127.1.1 = {
+		holder = tai_hsenwi_10	#possible
+	}
+	
+	#1178
+	1152.1.1 = {
+		holder = tai_hsenwi_11	#possible
+	}
+}
+
+# c_mongmit FORMERLY IN c_hsenwi (barony b_mongmit became its own county; history copied from c_hsenwi)
+c_mongmit = {
 	867.1.1 = { change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 9 }
 	1178.1.1 = { change_prosperity_level = 15 }
@@ -625,6 +1621,42 @@ c_putao = {
 		holder = dali_gao_32
 	}
 }
+
+# c_nongmun FORMERLY IN c_putao (barony b_nongmun became its own county; history copied from c_putao)
+c_nongmun = {
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 4 }
+
+	867.1.1 = {
+		holder = bai_li_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_8
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_32
+	}
+}
+
+# c_hkawlanghu FORMERLY IN c_putao (barony b_hkawlanghu became its own county; history copied from c_putao)
+c_hkawlanghu = {
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 4 }
+
+	867.1.1 = {
+		holder = bai_li_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_8
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_32
+	}
+}
 c_monyin = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 3 }
@@ -641,7 +1673,97 @@ c_monyin = {
 		holder = dali_gao_32
 	}
 }
+
+# c_hpakant FORMERLY IN c_monyin (barony b_hpakant became its own county; history copied from c_monyin)
+c_hpakant = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	867.1.1 = {
+		holder = bai_li_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_8
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_32
+	}
+}
+
+# c_mogaung FORMERLY IN c_monyin (barony b_mogaung became its own county; history copied from c_monyin)
+c_mogaung = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	867.1.1 = {
+		holder = bai_li_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_8
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_32
+	}
+}
+
+# c_shwegu FORMERLY IN c_monyin (barony b_shwegu became its own county; history copied from c_monyin)
+c_shwegu = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	867.1.1 = {
+		holder = bai_li_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_8
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_32
+	}
+}
 c_myitkyina = {
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = bai_li_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_8
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_32
+	}
+}
+
+# c_danai FORMERLY IN c_myitkyina (barony b_danai became its own county; history copied from c_myitkyina)
+c_danai = {
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		holder = bai_li_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_8
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_32
+	}
+}
+
+# c_sumpra_bum FORMERLY IN c_myitkyina (barony b_sumpra_bum became its own county; history copied from c_myitkyina)
+c_sumpra_bum = {
 	867.1.1 = { change_prosperity_level = 1 }
 	1066.1.1 = { change_prosperity_level = 2 }
 	1178.1.1 = { change_prosperity_level = 5 }
@@ -674,7 +1796,62 @@ c_momauk = {
 	}
 }
 
+# c_bumangdian FORMERLY IN c_momauk (barony b_bumangdian became its own county; history copied from c_momauk)
+c_bumangdian = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		holder = bai_li_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_8
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_32
+	}
+}
+
+# c_waingmaw FORMERLY IN c_momauk (barony b_waingmaw became its own county; history copied from c_momauk)
+c_waingmaw = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		holder = bai_li_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_8
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_32
+	}
+}
+
 c_sam_nuea = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		holder = tai_samnuea_01_fic	#fictional
+		government = tribal_government
+	}
+	1066.1.1 = {
+		government = mandala_government
+		holder = nguu_hong_ruler_1
+	}
+	1178.1.1 = {
+		holder = viet_tran_2
+	}
+}
+
+# c_hua_muong FORMERLY IN c_sam_nuea (barony b_hua_muong became its own county; history copied from c_sam_nuea)
+c_hua_muong = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 4 }
 	1178.1.1 = { change_prosperity_level = 8 }
@@ -721,7 +1898,81 @@ c_muze = {
 		holder = dali_gao_57
 	}
 }
+
+# c_ayue FORMERLY IN c_muze (barony b_ayue became its own county; history copied from c_muze)
+c_ayue = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		holder = dali_gao_36
+	}
+	1066.1.1 = {
+		holder = dali_gao_18
+	}
+	1178.1.1 = {
+		holder = dali_gao_57
+	}
+}
+
+# c_mengpeng FORMERLY IN c_muze (barony b_mengpeng became its own county; history copied from c_muze)
+c_mengpeng = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		holder = dali_gao_36
+	}
+	1066.1.1 = {
+		holder = dali_gao_18
+	}
+	1178.1.1 = {
+		holder = dali_gao_57
+	}
+}
 c_moeng_laem = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		#holder = haripunjaya_ruler_7
+		holder = tai_moenglaem_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = dali_duan_3
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_30
+	}
+}
+
+# c_keng_tung FORMERLY IN c_moeng_laem (barony b_keng_tung became its own county; history copied from c_moeng_laem)
+c_keng_tung = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		#holder = haripunjaya_ruler_7
+		holder = tai_moenglaem_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = dali_duan_3
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_30
+	}
+}
+
+# c_mong_yang FORMERLY IN c_moeng_laem (barony b_mong_yang became its own county; history copied from c_moeng_laem)
+c_mong_yang = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 7 }
 	1178.1.1 = { change_prosperity_level = 11 }
@@ -756,7 +2007,96 @@ c_nandian = {
 	}
 }
 
+# c_nujiang_lisu FORMERLY IN c_nandian (barony b_nujiang_lisu became its own county; history copied from c_nandian)
+c_nujiang_lisu = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 13 }
+
+	867.1.1 = {
+		holder = bai_li_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_8
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_32
+	}
+}
+
+# c_chihpwi FORMERLY IN c_nandian (barony b_chihpwi became its own county; history copied from c_nandian)
+c_chihpwi = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 13 }
+
+	867.1.1 = {
+		holder = bai_li_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_8
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_32
+	}
+}
+
+# c_sawlaw FORMERLY IN c_nandian (barony b_sawlaw became its own county; history copied from c_nandian)
+c_sawlaw = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 13 }
+
+	867.1.1 = {
+		holder = bai_li_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_8
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_32
+	}
+}
+
+# c_kokang FORMERLY IN c_nandian (barony b_kokang became its own county; history copied from c_nandian)
+c_kokang = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 13 }
+
+	867.1.1 = {
+		holder = bai_li_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_8
+		liege = k_dali
+	}
+	1178.1.1 = {
+		holder = dali_gao_32
+	}
+}
+
 c_weiyuan = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	867.1.1 = {
+		holder = bai_dong_4
+	}
+	1044.1.1 = {
+		holder = bai_yang_2
+	}
+	1178.1.1 = {
+		holder = dali_gao_29
+	}
+}
+
+# c_luotuo FORMERLY IN c_weiyuan (barony b_luotuo became its own county; history copied from c_weiyuan)
+c_luotuo = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 3 }
 	1178.1.1 = { change_prosperity_level = 6 }
@@ -869,7 +2209,33 @@ c_nongdong = {
 	}
 }
 
+# c_shenli FORMERLY IN c_nongdong (barony b_shenli became its own county; history copied from c_nongdong)
+c_shenli = {
+	867.1.1 = {
+		holder = nanzhao_meng_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_12
+	}
+	1178.1.1 = {
+		holder = dali_duan_29
+	}
+}
+
 c_weichu = {
+	867.1.1 = {
+		holder = nanzhao_meng_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_12
+	}
+	1178.1.1 = {
+		holder = dali_duan_29
+	}
+}
+
+# c_moyu FORMERLY IN c_weichu (barony b_moyu became its own county; history copied from c_weichu)
+c_moyu = {
 	867.1.1 = {
 		holder = nanzhao_meng_1
 	}
@@ -893,7 +2259,59 @@ c_jianchuan = {
 	}
 }
 
+# c_lanxi FORMERLY IN c_jianchuan (barony b_lanxi became its own county; history copied from c_jianchuan)
+c_lanxi = {
+	867.1.1 = {
+		holder = bai_du_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_9
+	}
+	1178.1.1 = {
+		holder = dali_gao_6
+	}
+}
+
+# c_yunlong FORMERLY IN c_jianchuan (barony b_yunlong became its own county; history copied from c_jianchuan)
+c_yunlong = {
+	867.1.1 = {
+		holder = bai_du_1
+	}
+	1066.1.1 = {
+		holder = dali_duan_9
+	}
+	1178.1.1 = {
+		holder = dali_gao_6
+	}
+}
+
 c_huichuan = {
+	867.1.1 = {
+		holder = dali_duan_0
+	}
+	1066.1.1 = {
+		holder = bai_dong_11
+	}
+	1178.1.1 = {
+		holder = dali_gao_2
+	}
+}
+
+# c_nuodan FORMERLY IN c_huichuan (barony b_nuodan became its own county; history copied from c_huichuan)
+c_nuodan = {
+	867.1.1 = {
+		holder = dali_duan_0
+	}
+	1066.1.1 = {
+		holder = bai_dong_11
+	}
+	1178.1.1 = {
+		holder = dali_gao_2
+	}
+}
+
+# c_xituo FORMERLY IN c_huichuan (barony b_xituo became its own county; history copied from c_huichuan)
+c_xituo = {
 	867.1.1 = {
 		holder = dali_duan_0
 	}
@@ -931,7 +2349,59 @@ c_yinsheng = {
 	}
 }
 
+# c_kainan FORMERLY IN c_yinsheng (barony b_kainan became its own county; history copied from c_yinsheng)
+c_kainan = {
+	867.1.1 = {
+		holder = bai_dong_4
+	}
+	1066.1.1 = {
+		holder = bai_yang_2
+	}
+	1178.1.1 = {
+		holder = dali_gao_29
+	}
+}
+
+# c_hepu FORMERLY IN c_yinsheng (barony b_hepu became its own county; history copied from c_yinsheng)
+c_hepu = {
+	867.1.1 = {
+		holder = bai_dong_4
+	}
+	1066.1.1 = {
+		holder = bai_yang_2
+	}
+	1178.1.1 = {
+		holder = dali_gao_29
+	}
+}
+
 c_shanchan = {
+	867.1.1 = {
+		holder = bai_yang_3_1
+	}
+	1066.1.1 = {
+		holder = dali_gao_34 # Gao Zhisheng
+	}
+	1178.1.1 = {
+		holder = dali_gao_7
+	}
+}
+
+# c_anning FORMERLY IN c_shanchan (barony b_anning became its own county; history copied from c_shanchan)
+c_anning = {
+	867.1.1 = {
+		holder = bai_yang_3_1
+	}
+	1066.1.1 = {
+		holder = dali_gao_34 # Gao Zhisheng
+	}
+	1178.1.1 = {
+		holder = dali_gao_7
+	}
+}
+
+# c_que FORMERLY IN c_shanchan (barony b_que became its own county; history copied from c_shanchan)
+c_que = {
 	867.1.1 = {
 		holder = bai_yang_3_1
 	}
@@ -955,7 +2425,72 @@ c_tonghai = {
 	}
 }
 
+# c_xie FORMERLY IN c_tonghai (barony b_xie became its own county; history copied from c_tonghai)
+c_xie = {
+	867.1.1 = {
+		holder = dali_gao_36
+	}
+	1066.1.1 = {
+		holder = dali_gao_18
+	}
+	1178.1.1 = {
+		holder = dali_gao_57
+	}
+}
+
+# c_qixi FORMERLY IN c_tonghai (barony b_qixi became its own county; history copied from c_tonghai)
+c_qixi = {
+	867.1.1 = {
+		holder = dali_gao_36
+	}
+	1066.1.1 = {
+		holder = dali_gao_18
+	}
+	1178.1.1 = {
+		holder = dali_gao_57
+	}
+}
+
+# c_jianshui FORMERLY IN c_tonghai (barony b_jianshui became its own county; history copied from c_tonghai)
+c_jianshui = {
+	867.1.1 = {
+		holder = dali_gao_36
+	}
+	1066.1.1 = {
+		holder = dali_gao_18
+	}
+	1178.1.1 = {
+		holder = dali_gao_57
+	}
+}
+
 c_zuining = {
+	867.1.1 = {
+		holder = dali_gao_36
+	}
+	1066.1.1 = {
+		holder = dali_gao_18
+	}
+	1178.1.1 = {
+		holder = dali_gao_57
+	}
+}
+
+# c_baogu FORMERLY IN c_zuining (barony b_baogu became its own county; history copied from c_zuining)
+c_baogu = {
+	867.1.1 = {
+		holder = dali_gao_36
+	}
+	1066.1.1 = {
+		holder = dali_gao_18
+	}
+	1178.1.1 = {
+		holder = dali_gao_57
+	}
+}
+
+# c_mile FORMERLY IN c_zuining (barony b_mile became its own county; history copied from c_zuining)
+c_mile = {
 	867.1.1 = {
 		holder = dali_gao_36
 	}

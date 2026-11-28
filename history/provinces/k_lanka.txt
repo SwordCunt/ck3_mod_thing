@@ -3,6 +3,9 @@
 ###c_dakhina_desa
 ####b_dambadeniya
 3274 = { #DAMBADENIYA
+	# culture/faith/rite copied from the capital of c_dakhina_desa (barony became its own county)
+	culture = sinhala
+	rite = theravada
 
 
 	holding = city_holding
@@ -342,6 +345,9 @@
 }
 ####b_vavuniya
 3285 = { #VAVUNIYA
+	# culture/faith/rite copied from the capital of c_phiti (barony became its own county)
+	culture = sinhala
+	rite = theravada
 
 
 	holding = church_holding
@@ -406,6 +412,9 @@
 ###c_kotte
 ####b_mannar
 3286 = { #MANNAR
+	# culture/faith/rite copied from the capital of c_kotte (barony became its own county)
+	culture = sinhala
+	rite = theravada
 
 
 	holding = church_holding
@@ -467,6 +476,9 @@
 ###c_jaffna
 ####b_mullaitivu
 3287 = { #MULLAITIVU
+	# culture/faith/rite copied from the capital of c_jaffna (barony became its own county)
+	culture = tamil
+	rite = theravada
 
 
 	holding = city_holding
@@ -681,6 +693,9 @@
 }
 ####b_katargama
 3267 = { #KATARGAMA
+	# culture/faith/rite copied from the capital of c_rohana (barony became its own county)
+	culture = sinhala
+	rite = theravada
 
 
 	holding = city_holding
@@ -744,6 +759,9 @@
 }
 ####b_godawaya
 3268 = { #GODAWAYA
+	# culture/faith/rite copied from the capital of c_rohana (barony became its own county)
+	culture = sinhala
+	rite = theravada
 
 
 	holding = church_holding
@@ -792,6 +810,9 @@
 ###c_batticaloa
 ####b_mahiyangana
 3269 = { #MAHIYANGANA
+	# culture/faith/rite copied from the capital of c_batticaloa (barony became its own county)
+	culture = sinhala
+	rite = theravada
 
 
 	holding = city_holding
@@ -848,6 +869,9 @@
 }
 ####b_dighavapi
 3270 = { #DIGHAVAPI
+	# culture/faith/rite copied from the capital of c_batticaloa (barony became its own county)
+	culture = sinhala
+	rite = theravada
 
 
 	holding = church_holding
@@ -968,6 +992,9 @@
 ###c_kotte
 ####b_kurunagala
 3272 = { #KURUNAGALA
+	# culture/faith/rite copied from the capital of c_kotte (barony became its own county)
+	culture = sinhala
+	rite = theravada
 
 
 	holding = city_holding
@@ -1140,12 +1167,18 @@
 ###c_dakhina_desa
 ####b_sitawaka
 3277 = { #SITAWAKA
+	# culture/faith/rite copied from the capital of c_dakhina_desa (barony became its own county)
+	culture = sinhala
+	rite = theravada
 
 
 }
 ###c_kandy
 ####b_senkadagalapura
 3278 = { #SENKADAGALAPURA
+	# culture/faith/rite copied from the capital of c_kandy (barony became its own county)
+	culture = sinhala
+	rite = theravada
 
 
 	holding = city_holding
@@ -1202,6 +1235,9 @@
 }
 ####b_matale
 3279 = { #MATALE
+	# culture/faith/rite copied from the capital of c_kandy (barony became its own county)
+	culture = sinhala
+	rite = theravada
 
 
 	holding = church_holding
@@ -1329,6 +1365,9 @@
 ###c_trincomalee
 ####b_trincomalee
 3281 = { #TRINCOMALEE
+	# culture/faith/rite copied from the capital of c_trincomalee (barony became its own county)
+	culture = sinhala
+	rite = theravada
 
 
 	holding = city_holding
@@ -1381,6 +1420,9 @@
 ###c_phiti
 ####b_dhamballai
 3282 = { #DHAMBALLAI
+	# culture/faith/rite copied from the capital of c_phiti (barony became its own county)
+	culture = sinhala
+	rite = theravada
 
 
 	holding = city_holding

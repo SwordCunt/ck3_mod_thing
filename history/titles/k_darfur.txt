@@ -44,6 +44,146 @@ c_el_fasher = {
 	}
 }
 
+# c_turra FORMERLY IN c_el_fasher (barony b_turra became its own county; history copied from c_el_fasher)
+c_turra = {
+	860.1.1 = {
+		holder = daju0001
+		government = tribal_government
+	}
+	901.1.1 = {
+		holder = daju0002
+	}
+	928.1.1 = {
+		holder = daju0009
+	}
+	996.1.1 = {
+		holder = daju0010
+	}
+	1040.1.1 = {
+		holder = daju0003
+	}
+	1080.1.1 = {
+		holder = daju0004
+	}
+	1104.1.1 = {
+		holder = daju0005
+	}
+	1139.1.1 = {
+		holder = daju0006
+	}
+	1172.1.1 = {
+		holder = daju0007
+	}
+	1196.1.1 = {
+		holder = daju0008
+	}
+}
+
+# c_masa_fasher FORMERLY IN c_el_fasher (barony b_masa_fasher became its own county; history copied from c_el_fasher)
+c_masa_fasher = {
+	860.1.1 = {
+		holder = daju0001
+		government = tribal_government
+	}
+	901.1.1 = {
+		holder = daju0002
+	}
+	928.1.1 = {
+		holder = daju0009
+	}
+	996.1.1 = {
+		holder = daju0010
+	}
+	1040.1.1 = {
+		holder = daju0003
+	}
+	1080.1.1 = {
+		holder = daju0004
+	}
+	1104.1.1 = {
+		holder = daju0005
+	}
+	1139.1.1 = {
+		holder = daju0006
+	}
+	1172.1.1 = {
+		holder = daju0007
+	}
+	1196.1.1 = {
+		holder = daju0008
+	}
+}
+
+# c_hileila FORMERLY IN c_el_fasher (barony b_hileila became its own county; history copied from c_el_fasher)
+c_hileila = {
+	860.1.1 = {
+		holder = daju0001
+		government = tribal_government
+	}
+	901.1.1 = {
+		holder = daju0002
+	}
+	928.1.1 = {
+		holder = daju0009
+	}
+	996.1.1 = {
+		holder = daju0010
+	}
+	1040.1.1 = {
+		holder = daju0003
+	}
+	1080.1.1 = {
+		holder = daju0004
+	}
+	1104.1.1 = {
+		holder = daju0005
+	}
+	1139.1.1 = {
+		holder = daju0006
+	}
+	1172.1.1 = {
+		holder = daju0007
+	}
+	1196.1.1 = {
+		holder = daju0008
+	}
+}
+
+# c_simiat FORMERLY IN c_el_fasher (barony b_simiat became its own county; history copied from c_el_fasher)
+c_simiat = {
+	860.1.1 = {
+		holder = daju0001
+		government = tribal_government
+	}
+	901.1.1 = {
+		holder = daju0002
+	}
+	928.1.1 = {
+		holder = daju0009
+	}
+	996.1.1 = {
+		holder = daju0010
+	}
+	1040.1.1 = {
+		holder = daju0003
+	}
+	1080.1.1 = {
+		holder = daju0004
+	}
+	1104.1.1 = {
+		holder = daju0005
+	}
+	1139.1.1 = {
+		holder = daju0006
+	}
+	1172.1.1 = {
+		holder = daju0007
+	}
+	1196.1.1 = {
+		holder = daju0008
+	}
+}
+
 
 c_dar_al-said = {
 	865.1.1 = {
@@ -150,8 +290,185 @@ c_east_darfur = {
 	}
 }
 
+# c_ghubaysh FORMERLY IN c_east_darfur (barony b_ghubaysh became its own county; history copied from c_east_darfur)
+c_ghubaysh = {
+	860.1.1 = {
+		holder = daju0011
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = daju0012
+	}
+	933.1.1 = {
+		holder = daju0013
+	}
+	990.1.1 = {
+		holder = daju0014
+	}
+	1050.1.1 = {
+		holder = daju0015
+	}
+	1081.1.1 = {
+		holder = daju0016
+	}
+	1120.1.1 = {
+		holder = daju0017
+	}
+	1159.1.1 = {
+		holder = daju0018
+	}
+	1199.1.1 = {
+		holder = daju0019
+	}
+	1235.1.1 = {
+		holder = daju0020
+	}
+}
+
+# c_umm_kedada FORMERLY IN c_east_darfur (barony b_umm_kedada became its own county; history copied from c_east_darfur)
+c_umm_kedada = {
+	860.1.1 = {
+		holder = daju0011
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = daju0012
+	}
+	933.1.1 = {
+		holder = daju0013
+	}
+	990.1.1 = {
+		holder = daju0014
+	}
+	1050.1.1 = {
+		holder = daju0015
+	}
+	1081.1.1 = {
+		holder = daju0016
+	}
+	1120.1.1 = {
+		holder = daju0017
+	}
+	1159.1.1 = {
+		holder = daju0018
+	}
+	1199.1.1 = {
+		holder = daju0019
+	}
+	1235.1.1 = {
+		holder = daju0020
+	}
+}
+
+# c_east_darfur_barony FORMERLY IN c_east_darfur (barony b_east_darfur became its own county; history copied from c_east_darfur)
+c_east_darfur_barony = {
+	860.1.1 = {
+		holder = daju0011
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = daju0012
+	}
+	933.1.1 = {
+		holder = daju0013
+	}
+	990.1.1 = {
+		holder = daju0014
+	}
+	1050.1.1 = {
+		holder = daju0015
+	}
+	1081.1.1 = {
+		holder = daju0016
+	}
+	1120.1.1 = {
+		holder = daju0017
+	}
+	1159.1.1 = {
+		holder = daju0018
+	}
+	1199.1.1 = {
+		holder = daju0019
+	}
+	1235.1.1 = {
+		holder = daju0020
+	}
+}
+
 
 c_ayn_farah = {
+	#Kreda dynasty zaghawadyn003
+	860.1.1 = {
+		holder = zaghawa0021
+		government = tribal_government
+	}
+	897.1.1 = {
+		holder = zaghawa0022
+	}
+	933.1.1 = {
+		holder = zaghawa0023
+	}
+	978.1.1 = {
+		holder = zaghawa0024
+	}
+	1030.1.1 = {
+		holder = zaghawa0025
+	}
+	1070.1.1 = {
+		holder = zaghawa0026
+	}
+	1116.1.1 = {
+		holder = zaghawa0027
+	}
+	1145.1.1 = {
+		holder = zaghawa0028
+	}
+	1183.1.1 = {
+		holder = zaghawa0029
+	}
+	1217.1.1 = {
+		holder = zaghawa0030
+	}
+}
+
+# c_kubayh FORMERLY IN c_ayn_farah (barony b_kubayh became its own county; history copied from c_ayn_farah)
+c_kubayh = {
+	#Kreda dynasty zaghawadyn003
+	860.1.1 = {
+		holder = zaghawa0021
+		government = tribal_government
+	}
+	897.1.1 = {
+		holder = zaghawa0022
+	}
+	933.1.1 = {
+		holder = zaghawa0023
+	}
+	978.1.1 = {
+		holder = zaghawa0024
+	}
+	1030.1.1 = {
+		holder = zaghawa0025
+	}
+	1070.1.1 = {
+		holder = zaghawa0026
+	}
+	1116.1.1 = {
+		holder = zaghawa0027
+	}
+	1145.1.1 = {
+		holder = zaghawa0028
+	}
+	1183.1.1 = {
+		holder = zaghawa0029
+	}
+	1217.1.1 = {
+		holder = zaghawa0030
+	}
+}
+
+# c_uri FORMERLY IN c_ayn_farah (barony b_uri became its own county; history copied from c_ayn_farah)
+c_uri = {
 	#Kreda dynasty zaghawadyn003
 	860.1.1 = {
 		holder = zaghawa0021
@@ -222,8 +539,152 @@ c_qimr = {
 	}
 }
 
+# c_qimr_barony FORMERLY IN c_qimr (barony b_qimr became its own county; history copied from c_qimr)
+c_qimr_barony = {
+	#Kreda dynasty zaghawadyn003
+	860.1.1 = {
+		holder = zaghawa0021
+		government = tribal_government
+	}
+	897.1.1 = {
+		holder = zaghawa0022
+	}
+	933.1.1 = {
+		holder = zaghawa0023
+	}
+	978.1.1 = {
+		holder = zaghawa0024
+	}
+	1030.1.1 = {
+		holder = zaghawa0025
+	}
+	1070.1.1 = {
+		holder = zaghawa0026
+	}
+	1116.1.1 = {
+		holder = zaghawa0027
+	}
+	1145.1.1 = {
+		holder = zaghawa0028
+	}
+	1183.1.1 = {
+		holder = zaghawa0029
+	}
+	1217.1.1 = {
+		holder = zaghawa0030
+	}
+}
+
+# c_tama FORMERLY IN c_qimr (barony b_tama became its own county; history copied from c_qimr)
+c_tama = {
+	#Kreda dynasty zaghawadyn003
+	860.1.1 = {
+		holder = zaghawa0021
+		government = tribal_government
+	}
+	897.1.1 = {
+		holder = zaghawa0022
+	}
+	933.1.1 = {
+		holder = zaghawa0023
+	}
+	978.1.1 = {
+		holder = zaghawa0024
+	}
+	1030.1.1 = {
+		holder = zaghawa0025
+	}
+	1070.1.1 = {
+		holder = zaghawa0026
+	}
+	1116.1.1 = {
+		holder = zaghawa0027
+	}
+	1145.1.1 = {
+		holder = zaghawa0028
+	}
+	1183.1.1 = {
+		holder = zaghawa0029
+	}
+	1217.1.1 = {
+		holder = zaghawa0030
+	}
+}
+
 
 c_masalit = {
+	#Kreda dynasty zaghawadyn003
+	860.1.1 = {
+		holder = zaghawa0021
+		government = tribal_government
+	}
+	897.1.1 = {
+		holder = zaghawa0022
+	}
+	933.1.1 = {
+		holder = zaghawa0023
+	}
+	978.1.1 = {
+		holder = zaghawa0024
+	}
+	1030.1.1 = {
+		holder = zaghawa0025
+	}
+	1070.1.1 = {
+		holder = zaghawa0026
+	}
+	1116.1.1 = {
+		holder = zaghawa0027
+	}
+	1145.1.1 = {
+		holder = zaghawa0028
+	}
+	1183.1.1 = {
+		holder = zaghawa0029
+	}
+	1217.1.1 = {
+		holder = zaghawa0030
+	}
+}
+
+# c_wadi_azwa FORMERLY IN c_masalit (barony b_wadi_azwa became its own county; history copied from c_masalit)
+c_wadi_azwa = {
+	#Kreda dynasty zaghawadyn003
+	860.1.1 = {
+		holder = zaghawa0021
+		government = tribal_government
+	}
+	897.1.1 = {
+		holder = zaghawa0022
+	}
+	933.1.1 = {
+		holder = zaghawa0023
+	}
+	978.1.1 = {
+		holder = zaghawa0024
+	}
+	1030.1.1 = {
+		holder = zaghawa0025
+	}
+	1070.1.1 = {
+		holder = zaghawa0026
+	}
+	1116.1.1 = {
+		holder = zaghawa0027
+	}
+	1145.1.1 = {
+		holder = zaghawa0028
+	}
+	1183.1.1 = {
+		holder = zaghawa0029
+	}
+	1217.1.1 = {
+		holder = zaghawa0030
+	}
+}
+
+# c_kabkabiya FORMERLY IN c_masalit (barony b_kabkabiya became its own county; history copied from c_masalit)
+c_kabkabiya = {
 	#Kreda dynasty zaghawadyn003
 	860.1.1 = {
 		holder = zaghawa0021
@@ -321,8 +782,288 @@ c_wadai = {
 	}
 }
 
+# c_abeche FORMERLY IN c_wadai (barony b_abeche became its own county; history copied from c_wadai)
+c_abeche = {
+	#Kayi dynasty 1059965
+	850.1.1 = {
+		government = tribal_government
+		holder = 248769
+	}
+	890.1.1 = {
+		holder = 248770
+	}
+	920.1.1 = {
+		holder = 248771
+	}
+	935.1.1 = {
+		holder = 248772
+	}
+	960.1.1 = {
+		holder = 248773
+	}
+	1000.1.1 = {
+		holder = 248774
+	}
+	1020.1.1 = {
+		holder = 248775
+	}
+	1060.1.1 = {
+		holder = 248776
+	}
+	1081.1.1 = {
+		holder = 248777
+	}
+	1110.1.1 = {
+		holder = 248778
+	}
+	1114.1.1 = {
+		holder = 248779
+	}
+	1150.1.1 = {
+		holder = 248780
+	}
+	1170.1.1 = {
+		holder = 248781
+	}
+	1200.1.1 = {
+		holder = 248782
+	}
+	1220.1.1 = {
+		holder = 248783
+	}
+	1250.1.1 = {
+		holder = 248784
+	}
+	1280.1.1 = {
+		holder = 248785
+	}
+	1310.1.1 = {
+		holder = 248786
+	}
+	1340.1.1 = {
+		holder = 248787
+	}
+}
+
+# c_wadai_barony FORMERLY IN c_wadai (barony b_wadai became its own county; history copied from c_wadai)
+c_wadai_barony = {
+	#Kayi dynasty 1059965
+	850.1.1 = {
+		government = tribal_government
+		holder = 248769
+	}
+	890.1.1 = {
+		holder = 248770
+	}
+	920.1.1 = {
+		holder = 248771
+	}
+	935.1.1 = {
+		holder = 248772
+	}
+	960.1.1 = {
+		holder = 248773
+	}
+	1000.1.1 = {
+		holder = 248774
+	}
+	1020.1.1 = {
+		holder = 248775
+	}
+	1060.1.1 = {
+		holder = 248776
+	}
+	1081.1.1 = {
+		holder = 248777
+	}
+	1110.1.1 = {
+		holder = 248778
+	}
+	1114.1.1 = {
+		holder = 248779
+	}
+	1150.1.1 = {
+		holder = 248780
+	}
+	1170.1.1 = {
+		holder = 248781
+	}
+	1200.1.1 = {
+		holder = 248782
+	}
+	1220.1.1 = {
+		holder = 248783
+	}
+	1250.1.1 = {
+		holder = 248784
+	}
+	1280.1.1 = {
+		holder = 248785
+	}
+	1310.1.1 = {
+		holder = 248786
+	}
+	1340.1.1 = {
+		holder = 248787
+	}
+}
+
 
 c_dar_sila = {
+	#Sao culture
+	750.1.1= {
+		liege=0
+		holder=248717
+		government = tribal_government
+	}
+	800.1.1= {
+		holder=248718
+	}
+	840.1.1= {
+		holder=248719
+	}
+	880.1.1= {
+		holder=248720
+	}
+	935.1.1= {
+		holder=248721
+	}
+	970.1.1= {
+		holder=248722
+	}
+	1010.1.1= {
+		holder=248723
+	}
+	1066.1.1= {
+		holder=248724
+	}
+	1083.1.1= {
+		holder=248725
+	}
+	1120.1.1= {
+		holder=248726
+	}
+	1160.1.1= {
+		holder=248727
+	}
+	1190.1.1= {
+		holder=248728
+	}
+	1220.1.1= {
+		holder=248729
+	}
+	1223.1.1= {
+		#liege=k_kanem
+		holder=248754
+	}
+	1242.1.1= {
+	  holder=248755
+	}
+	1270.1.1= {
+	  holder=248756
+	}
+	1290.1.1= {
+	  holder=248757
+	}
+	1310.1.1= {
+	  holder=248758
+	}
+	1328.1.1= {
+	  holder=248759
+	}
+	1332.1.1= {
+	  holder=248760
+	}
+	1333.1.1= {
+	  holder=248761
+	}
+	1334.1.1= {
+	  holder=248762
+	}
+	1335.1.1= {
+	  holder=248763
+	}
+}
+
+# c_dar_sila_barony FORMERLY IN c_dar_sila (barony b_dar_sila became its own county; history copied from c_dar_sila)
+c_dar_sila_barony = {
+	#Sao culture
+	750.1.1= {
+		liege=0
+		holder=248717
+		government = tribal_government
+	}
+	800.1.1= {
+		holder=248718
+	}
+	840.1.1= {
+		holder=248719
+	}
+	880.1.1= {
+		holder=248720
+	}
+	935.1.1= {
+		holder=248721
+	}
+	970.1.1= {
+		holder=248722
+	}
+	1010.1.1= {
+		holder=248723
+	}
+	1066.1.1= {
+		holder=248724
+	}
+	1083.1.1= {
+		holder=248725
+	}
+	1120.1.1= {
+		holder=248726
+	}
+	1160.1.1= {
+		holder=248727
+	}
+	1190.1.1= {
+		holder=248728
+	}
+	1220.1.1= {
+		holder=248729
+	}
+	1223.1.1= {
+		#liege=k_kanem
+		holder=248754
+	}
+	1242.1.1= {
+	  holder=248755
+	}
+	1270.1.1= {
+	  holder=248756
+	}
+	1290.1.1= {
+	  holder=248757
+	}
+	1310.1.1= {
+	  holder=248758
+	}
+	1328.1.1= {
+	  holder=248759
+	}
+	1332.1.1= {
+	  holder=248760
+	}
+	1333.1.1= {
+	  holder=248761
+	}
+	1334.1.1= {
+	  holder=248762
+	}
+	1335.1.1= {
+	  holder=248763
+	}
+}
+
+# c_east_sila FORMERLY IN c_dar_sila (barony b_east_sila became its own county; history copied from c_dar_sila)
+c_east_sila = {
 	#Sao culture
 	750.1.1= {
 		liege=0
@@ -524,6 +1265,132 @@ c_fitri = {
 	}
 }
 
+# c_kouki FORMERLY IN c_fitri (barony b_kouki became its own county; history copied from c_fitri)
+c_kouki = {
+	#Kayi dynasty 1059965
+	850.1.1 = {
+		government = tribal_government
+		holder = 248769
+	}
+	890.1.1 = {
+		holder = 248770
+	}
+	920.1.1 = {
+		holder = 248771
+	}
+	935.1.1 = {
+		holder = 248772
+	}
+	960.1.1 = {
+		holder = 248773
+	}
+	1000.1.1 = {
+		holder = 248774
+	}
+	1020.1.1 = {
+		holder = 248775
+	}
+	1060.1.1 = {
+		holder = 248776
+	}
+	1081.1.1 = {
+		holder = 248777
+	}
+	1110.1.1 = {
+		holder = 248778
+	}
+	1114.1.1 = {
+		holder = 248779
+	}
+	1150.1.1 = {
+		holder = 248780
+	}
+	1170.1.1 = {
+		holder = 248781
+	}
+	1200.1.1 = {
+		holder = 248782
+	}
+	1220.1.1 = {
+		holder = 248783
+	}
+	1250.1.1 = {
+		holder = 248784
+	}
+	1280.1.1 = {
+		holder = 248785
+	}
+	1310.1.1 = {
+		holder = 248786
+	}
+	1340.1.1 = {
+		holder = 248787
+	}
+}
+
+# c_gasga FORMERLY IN c_fitri (barony b_gasga became its own county; history copied from c_fitri)
+c_gasga = {
+	#Kayi dynasty 1059965
+	850.1.1 = {
+		government = tribal_government
+		holder = 248769
+	}
+	890.1.1 = {
+		holder = 248770
+	}
+	920.1.1 = {
+		holder = 248771
+	}
+	935.1.1 = {
+		holder = 248772
+	}
+	960.1.1 = {
+		holder = 248773
+	}
+	1000.1.1 = {
+		holder = 248774
+	}
+	1020.1.1 = {
+		holder = 248775
+	}
+	1060.1.1 = {
+		holder = 248776
+	}
+	1081.1.1 = {
+		holder = 248777
+	}
+	1110.1.1 = {
+		holder = 248778
+	}
+	1114.1.1 = {
+		holder = 248779
+	}
+	1150.1.1 = {
+		holder = 248780
+	}
+	1170.1.1 = {
+		holder = 248781
+	}
+	1200.1.1 = {
+		holder = 248782
+	}
+	1220.1.1 = {
+		holder = 248783
+	}
+	1250.1.1 = {
+		holder = 248784
+	}
+	1280.1.1 = {
+		holder = 248785
+	}
+	1310.1.1 = {
+		holder = 248786
+	}
+	1340.1.1 = {
+		holder = 248787
+	}
+}
+
 
 c_fellata = {
 	860.1.1 = {
@@ -559,8 +1426,150 @@ c_fellata = {
 	}
 }
 
+# c_ngama FORMERLY IN c_fellata (barony b_ngama became its own county; history copied from c_fellata)
+c_ngama = {
+	860.1.1 = {
+		holder = sao0011
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = sao0012
+	}
+	933.1.1 = {
+		holder = sao0013
+	}
+	990.1.1 = {
+		holder = sao0014
+	}
+	1050.1.1 = {
+		holder = sao0015
+	}
+	1081.1.1 = {
+		holder = sao0016
+	}
+	1120.1.1 = {
+		holder = sao0017
+	}
+	1159.1.1 = {
+		holder = sao0018
+	}
+	1199.1.1 = {
+		holder = sao0019
+	}
+	1235.1.1 = {
+		holder = sao0020
+	}
+}
+
+# c_lairi FORMERLY IN c_fellata (barony b_lairi became its own county; history copied from c_fellata)
+c_lairi = {
+	860.1.1 = {
+		holder = sao0011
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = sao0012
+	}
+	933.1.1 = {
+		holder = sao0013
+	}
+	990.1.1 = {
+		holder = sao0014
+	}
+	1050.1.1 = {
+		holder = sao0015
+	}
+	1081.1.1 = {
+		holder = sao0016
+	}
+	1120.1.1 = {
+		holder = sao0017
+	}
+	1159.1.1 = {
+		holder = sao0018
+	}
+	1199.1.1 = {
+		holder = sao0019
+	}
+	1235.1.1 = {
+		holder = sao0020
+	}
+}
+
 
 c_ghazzal = {
+	#Koeherda dynasty zaghawadyn002
+	860.1.1 = {
+		holder = zaghawa0011
+		government = tribal_government
+	}
+	912.1.1 = {
+		holder = zaghawa0012
+	}
+	970.1.1 = {
+		holder = zaghawa0013
+	}
+	1025.1.1 = {
+		holder = zaghawa0014
+	}
+	1060.1.1 = {
+		holder = zaghawa0015
+	}
+	1095.1.1 = {
+		holder = zaghawa0016
+	}
+	1127.1.1 = {
+		holder = zaghawa0017
+	}
+	1158.1.1 = {
+		holder = zaghawa0018
+	}
+	1189.1.1 = {
+		holder = zaghawa0019
+	}
+	1228.1.1 = {
+		holder = zaghawa0020
+	}
+}
+
+# c_wagna FORMERLY IN c_ghazzal (barony b_wagna became its own county; history copied from c_ghazzal)
+c_wagna = {
+	#Koeherda dynasty zaghawadyn002
+	860.1.1 = {
+		holder = zaghawa0011
+		government = tribal_government
+	}
+	912.1.1 = {
+		holder = zaghawa0012
+	}
+	970.1.1 = {
+		holder = zaghawa0013
+	}
+	1025.1.1 = {
+		holder = zaghawa0014
+	}
+	1060.1.1 = {
+		holder = zaghawa0015
+	}
+	1095.1.1 = {
+		holder = zaghawa0016
+	}
+	1127.1.1 = {
+		holder = zaghawa0017
+	}
+	1158.1.1 = {
+		holder = zaghawa0018
+	}
+	1189.1.1 = {
+		holder = zaghawa0019
+	}
+	1228.1.1 = {
+		holder = zaghawa0020
+	}
+}
+
+# c_manga FORMERLY IN c_ghazzal (barony b_manga became its own county; history copied from c_ghazzal)
+c_manga = {
 	#Koeherda dynasty zaghawadyn002
 	860.1.1 = {
 		holder = zaghawa0011
@@ -631,6 +1640,42 @@ c_kordofan = {
 	}
 }
 
+# c_sidrah FORMERLY IN c_kordofan (barony b_sidrah became its own county; history copied from c_kordofan)
+c_sidrah = {
+
+	860.1.1 = {
+		holder = daju0021
+		government = tribal_government
+	}
+	897.1.1 = {
+		holder = daju0022
+	}
+	933.1.1 = {
+		holder = daju0023
+	}
+	978.1.1 = {
+		holder = daju0024
+	}
+	1030.1.1 = {
+		holder = daju0025
+	}
+	1070.1.1 = {
+		holder = daju0026
+	}
+	1116.1.1 = {
+		holder = daju0027
+	}
+	1145.1.1 = {
+		holder = daju0028
+	}
+	1183.1.1 = {
+		holder = daju0029
+	}
+	1217.1.1 = {
+		holder = daju0030
+	}
+}
+
 
 c_west_kordofan = {
 
@@ -667,8 +1712,116 @@ c_west_kordofan = {
 	}
 }
 
+# c_lagowa FORMERLY IN c_west_kordofan (barony b_lagowa became its own county; history copied from c_west_kordofan)
+c_lagowa = {
+
+	860.1.1 = {
+		holder = daju0011
+		government = tribal_government
+	}
+	890.1.1 = {
+		holder = daju0012
+	}
+	933.1.1 = {
+		holder = daju0013
+	}
+	990.1.1 = {
+		holder = daju0014
+	}
+	1050.1.1 = {
+		holder = daju0015
+	}
+	1081.1.1 = {
+		holder = daju0016
+	}
+	1120.1.1 = {
+		holder = daju0017
+	}
+	1159.1.1 = {
+		holder = daju0018
+	}
+	1199.1.1 = {
+		holder = daju0019
+	}
+	1235.1.1 = {
+		holder = daju0020
+	}
+}
+
 
 c_south_kordofan = {
+
+	860.1.1 = {
+		holder = daju0021
+		government = tribal_government
+	}
+	897.1.1 = {
+		holder = daju0022
+	}
+	933.1.1 = {
+		holder = daju0023
+	}
+	978.1.1 = {
+		holder = daju0024
+	}
+	1030.1.1 = {
+		holder = daju0025
+	}
+	1070.1.1 = {
+		holder = daju0026
+	}
+	1116.1.1 = {
+		holder = daju0027
+	}
+	1145.1.1 = {
+		holder = daju0028
+	}
+	1183.1.1 = {
+		holder = daju0029
+	}
+	1217.1.1 = {
+		holder = daju0030
+	}
+}
+
+# c_liguri FORMERLY IN c_south_kordofan (barony b_liguri became its own county; history copied from c_south_kordofan)
+c_liguri = {
+
+	860.1.1 = {
+		holder = daju0021
+		government = tribal_government
+	}
+	897.1.1 = {
+		holder = daju0022
+	}
+	933.1.1 = {
+		holder = daju0023
+	}
+	978.1.1 = {
+		holder = daju0024
+	}
+	1030.1.1 = {
+		holder = daju0025
+	}
+	1070.1.1 = {
+		holder = daju0026
+	}
+	1116.1.1 = {
+		holder = daju0027
+	}
+	1145.1.1 = {
+		holder = daju0028
+	}
+	1183.1.1 = {
+		holder = daju0029
+	}
+	1217.1.1 = {
+		holder = daju0030
+	}
+}
+
+# c_central_kordofan FORMERLY IN c_south_kordofan (barony b_central_kordofan became its own county; history copied from c_south_kordofan)
+c_central_kordofan = {
 
 	860.1.1 = {
 		holder = daju0021

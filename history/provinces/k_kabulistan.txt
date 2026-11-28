@@ -127,6 +127,9 @@
 }
 ####b_panjhir
 4345 = {
+	# culture/faith/rite copied from the capital of c_bamian (barony became its own county)
+	culture = afghan
+	rite = mahayana
 	# Misc
 
 	holding = castle_holding
@@ -343,6 +346,9 @@
 ###c_kabul
 ####b_lamghan
 4508 = { #LAMGHAN
+	# culture/faith/rite copied from the capital of c_kabul (barony became its own county)
+	culture = afghan
+	rite = mahayana
 
 
 	holding = church_holding
@@ -355,6 +361,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -372,6 +381,7 @@
 	}
 
 	1178.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -462,6 +472,9 @@
 ###c_ghazna
 ####b_gardiz
 4501 = { #GARDIZ
+	# culture/faith/rite copied from the capital of c_ghazna (barony became its own county)
+	culture = afghan
+	rite = mahayana
 
 
 	holding = city_holding
@@ -476,6 +489,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -494,6 +510,7 @@
 	}
 
 	1178.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = city_holding_district
@@ -516,6 +533,9 @@
 }
 ####b_istakh
 4502 = { #ISTAKH
+	# culture/faith/rite copied from the capital of c_ghazna (barony became its own county)
+	culture = afghan
+	rite = mahayana
 
 
 	holding = church_holding
@@ -528,6 +548,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -545,6 +568,7 @@
 	}
 
 	1178.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -566,6 +590,9 @@
 ###c_kabul
 ####b_sukawand
 4503 = { #SUKAWAND
+	# culture/faith/rite copied from the capital of c_kabul (barony became its own county)
+	culture = afghan
+	rite = mahayana
 
 
 	holding = city_holding
@@ -584,6 +611,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -605,6 +635,7 @@
 	}
 
 	1178.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = city_holding_district
@@ -754,6 +785,15 @@
 }
 ####b_nagarahara
 4516 = { #NAGARAHARA
+	# culture/faith/rite copied from the capital of c_kabul (barony became its own county)
+	culture = afghan
+	rite = mahayana
 
 
+	1000.1.1 = {
+		rite = hanafi
+	}
+	1178.1.1 = {
+		rite = hanafi
+	}
 }

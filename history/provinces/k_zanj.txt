@@ -106,10 +106,22 @@
 }
 ####b_kismayo
 12771 = { #KISMAYO
-	holding = none
+	# culture/faith/rite copied from the capital of c_pate (barony became its own county)
+	culture = swahili
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = ismaili
+	}
+	1100.1.1 = {
+		rite = shafii
+	}
 }
 ####b_kiunga
 12774 = { #KIUNGA
+	# culture/faith/rite copied from the capital of c_pate (barony became its own county)
+	culture = swahili
+	rite = ibadi
 	holding = city_holding
 
 	867.1.1 = {
@@ -117,6 +129,9 @@
 		}
 	}
 
+	900.1.1 = {
+		rite = ismaili
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -126,6 +141,9 @@
 		}
 	}
 
+	1100.1.1 = {
+		rite = shafii
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -181,7 +199,10 @@
 }
 ####b_hoosingo
 12772 = { #HOOSINGO
-	holding = none
+	# culture/faith/rite copied from the capital of c_ewaso_ngiro (barony became its own county)
+	culture = somali
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_lamu
 ####b_lamu
@@ -276,10 +297,19 @@
 }
 ####b_kiangwe
 12775 = { #KIANGWE
-	holding = none
+	# culture/faith/rite copied from the capital of c_lamu (barony became its own county)
+	culture = swahili
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	1100.1.1 = {
+		rite = shafii
+	}
 }
 ####b_kipini
 12778 = { #KIPINI
+	# culture/faith/rite copied from the capital of c_lamu (barony became its own county)
+	culture = swahili
+	rite = ibadi
 	holding = city_holding
 
 	867.1.1 = {
@@ -299,6 +329,9 @@
 		}
 	}
 
+	1100.1.1 = {
+		rite = shafii
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -318,7 +351,13 @@
 }
 ####b_witu
 12797 = { #WITU
-	holding = none
+	# culture/faith/rite copied from the capital of c_lamu (barony became its own county)
+	culture = swahili
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	1100.1.1 = {
+		rite = shafii
+	}
 }
 ##d_mombasa
 ###c_mombasa
@@ -438,6 +477,9 @@
 }
 ####b_mtwapa
 12784 = { #MTWAPA
+	# culture/faith/rite copied from the capital of c_mombasa (barony became its own county)
+	culture = swahili
+	rite = ngaiism_pagan
 	holding = city_holding
 
 	867.1.1 = {
@@ -470,6 +512,9 @@
 		}
 	}
 
+	1200.1.1 = {
+		rite = shafii
+	}
 }
 ###c_malindi
 ####b_malindi
@@ -546,6 +591,9 @@
 }
 ####b_gede
 12795 = { #GEDE
+	# culture/faith/rite copied from the capital of c_malindi (barony became its own county)
+	culture = swahili
+	rite = ngaiism_pagan
 	holding = church_holding
 
 	867.1.1 = {
@@ -585,6 +633,9 @@
 }
 ####b_ungwana
 12780 = { #UNGWANA
+	# culture/faith/rite copied from the capital of c_malindi (barony became its own county)
+	culture = swahili
+	rite = ngaiism_pagan
 	holding = city_holding
 
 	867.1.1 = {
@@ -679,11 +730,17 @@
 }
 ####b_meru
 12804 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_kirinyaga (barony became its own county)
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_kambu
 12806 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_kirinyaga (barony became its own county)
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_kilimanjaro
 ####b_kilimanjaro
@@ -723,12 +780,18 @@
 }
 ####b_kwa_mgogo
 12787 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_kilimanjaro (barony became its own county)
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_taveta
 ####b_empusel
 12807 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_taveta (barony became its own county)
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_taveta
 12809 = { #TAVETA
@@ -784,7 +847,10 @@
 }
 ####b_saghasa
 12785 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_taveta (barony became its own county)
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_mto_galana
 ####b_mto_galana
@@ -841,11 +907,17 @@
 }
 ####b_mto_tsavo
 12783 = { #MTO_TSAVO
-	holding = none
+	# culture/faith/rite copied from the capital of c_mto_galana (barony became its own county)
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_mto_athi
 12782 = { #MTO_ATHI
-	holding = none
+	# culture/faith/rite copied from the capital of c_mto_galana (barony became its own county)
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_mto_tana
 ####b_garissa
@@ -885,7 +957,10 @@
 }
 ####b_mto_tana
 12779 = { #MTO_TANA
-	holding = none
+	# culture/faith/rite copied from the capital of c_mto_tana (barony became its own county)
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_zanzibar
 ###c_pemba
@@ -973,7 +1048,13 @@
 }
 ####b_pemba_island_ras_mkumbuu
 12798 = { #PEMBA_ISLAND_RAS_MKUMBUU
-	holding = none
+	# culture/faith/rite copied from the capital of c_pemba (barony became its own county)
+	culture = swahili
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = ismaili
+	}
 }
 ###c_tanga
 ####b_tanga
@@ -1025,7 +1106,10 @@
 }
 ####b_vumba_kuu
 12803 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_tanga (barony became its own county)
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_zanzibar
 ####b_unguja_ukuu
@@ -1138,6 +1222,9 @@
 }
 ####b_tumbatu
 12793 = { #TUMBATU
+	# culture/faith/rite copied from the capital of c_zanzibar (barony became its own county)
+	culture = swahili
+	rite = ibadi
 	holding = city_holding
 
 	867.1.1 = {
@@ -1145,6 +1232,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		rite = shafii
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1244,10 +1334,19 @@
 }
 ####b_mkwaja
 12789 = { #MKWAJA
-	holding = none
+	# culture/faith/rite copied from the capital of c_mrima (barony became its own county)
+	culture = swahili
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	1100.1.1 = {
+		rite = shafii
+	}
 }
 ####b_kaole
 12794 = { #KAOLE
+	# culture/faith/rite copied from the capital of c_mrima (barony became its own county)
+	culture = swahili
+	rite = ibadi
 	holding = city_holding
 
 	867.1.1 = {
@@ -1261,6 +1360,7 @@
 	}
 
 	1100.1.1 = {
+		rite = shafii
 		holding = church_holding
 	}
 	1178.1.1 = {

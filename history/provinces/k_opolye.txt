@@ -97,13 +97,25 @@
 }
 ####b_rostov
 574 = { #ROSTOV
-	holding = none
+	# culture/faith/rite copied from the capital of c_yaroslavl (barony became its own county)
+	culture = merya
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 
 	867.1.1 = {
 		province_size = 2
 	}
 	935.1.1 = {
 		holding = castle_holding
+	}
+	989.9.15 = {
+		rite = slavic_rite
+	}
+	1050.1.1 = {
+		culture = russian
+	}
+	1054.7.16 = {
+		rite = slavic_rite
 	}
 	1066.1.1 = {
 		province_size = 3
@@ -146,10 +158,22 @@
 }
 ####b_uglich
 571 = { #UGLICH
-	holding = none
+	# culture/faith/rite copied from the capital of c_yaroslavl (barony became its own county)
+	culture = merya
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 
 	937.1.1 = {
 		holding = city_holding
+	}
+	989.9.15 = {
+		rite = slavic_rite
+	}
+	1050.1.1 = {
+		culture = russian
+	}
+	1054.7.16 = {
+		rite = slavic_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -187,10 +211,20 @@
 }
 ####b_mologa
 5176 = { #MOLOGA
-	holding = none
+	# culture/faith/rite copied from the capital of c_yaroslavl (barony became its own county)
+	culture = merya
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 
+	989.9.15 = {
+		rite = slavic_rite
+	}
 	1050.1.1 = {
+		culture = russian
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = slavic_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -364,11 +398,35 @@
 }
 ####b_volochok
 5236 = { #VOLOCHOK
-	holding = none
+	# culture/faith/rite copied from the capital of c_vladimir (barony became its own county)
+	culture = meshchera
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	989.9.15 = {
+		rite = slavic_rite
+	}
+	1050.1.1 = {
+		culture = russian
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ####b_sudogda
 5237 = { #SUDOGDA
-	holding = none
+	# culture/faith/rite copied from the capital of c_vladimir (barony became its own county)
+	culture = meshchera
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	989.9.15 = {
+		rite = slavic_rite
+	}
+	1050.1.1 = {
+		culture = russian
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 	1158.1.1 = {
 		holding = church_holding	#Convents of the Nativity of the Theotokos
 	}
@@ -386,7 +444,19 @@
 }
 ####b_yegoryevsk
 5238 = { #YEGORYEVSK
-	holding = none
+	# culture/faith/rite copied from the capital of c_vladimir (barony became its own county)
+	culture = meshchera
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	989.9.15 = {
+		rite = slavic_rite
+	}
+	1050.1.1 = {
+		culture = russian
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ###c_suzdal
 ####b_suzdal
@@ -454,7 +524,10 @@
 }
 ####b_yuryev
 5240 = { #YURYEV
-	holding = none
+	# culture/faith/rite copied from the capital of c_suzdal (barony became its own county)
+	culture = merya
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
 		holding = church_holding
@@ -483,7 +556,10 @@
 }
 ####b_pereyaslavl_zalessky
 573 = { #PEREYASLAVL_ZALESSKY
-	holding = none
+	# culture/faith/rite copied from the capital of c_suzdal (barony became its own county)
+	culture = merya
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
 		holding = city_holding
@@ -514,11 +590,17 @@
 }
 ####b_ivanovo
 5241 = { #IVANOVO
-	holding = none
+	# culture/faith/rite copied from the capital of c_suzdal (barony became its own county)
+	culture = merya
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_gavrilovskoye
 5242 = { #GAVRILOVSKOYE
-	holding = none
+	# culture/faith/rite copied from the capital of c_suzdal (barony became its own county)
+	culture = merya
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_tver
 ####b_tver
@@ -589,10 +671,20 @@
 }
 ####b_volok_lamsky
 5174 = { #VOLOK_LAMSKY
-	holding = none
+	# culture/faith/rite copied from the capital of c_tver (barony became its own county)
+	culture = merya
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 
+	989.9.15 = {
+		rite = slavic_rite
+	}
 	1050.1.1 = {
+		culture = russian
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = slavic_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -626,11 +718,35 @@
 }
 ####b_klin
 5243 = { #KLIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_tver (barony became its own county)
+	culture = merya
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	989.9.15 = {
+		rite = slavic_rite
+	}
+	1050.1.1 = {
+		culture = russian
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ####b_kashin
 5175 = { #KASHIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_tver (barony became its own county)
+	culture = merya
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	989.9.15 = {
+		rite = slavic_rite
+	}
+	1050.1.1 = {
+		culture = russian
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ###c_moskva
 ####b_moskva
@@ -724,8 +840,20 @@
 }
 ####b_kolomna
 578 = { #KOLOMNA
-	holding = none
+	# culture/faith/rite copied from the capital of c_moskva (barony became its own county)
+	culture = meshchera
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 
+	989.9.15 = {
+		rite = slavic_rite
+	}
+	1050.1.1 = {
+		culture = russian
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -769,8 +897,20 @@
 }
 ####b_dmitrov
 570 = { #DMITROV
-	holding = none
+	# culture/faith/rite copied from the capital of c_moskva (barony became its own county)
+	culture = meshchera
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 
+	989.9.15 = {
+		rite = slavic_rite
+	}
+	1050.1.1 = {
+		culture = russian
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -811,7 +951,19 @@
 }
 ####b_serpukhov
 5245 = { #SERPUKHOV
-	holding = none
+	# culture/faith/rite copied from the capital of c_moskva (barony became its own county)
+	culture = meshchera
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	989.9.15 = {
+		rite = slavic_rite
+	}
+	1050.1.1 = {
+		culture = russian
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ##d_ryazan
 ###c_ryazan
@@ -891,12 +1043,17 @@
 }
 ####b_pereyaslavl_ryazanski
 5228 = { #PEREYASLAVL_RYAZANSKI
-	holding = none
+	# culture/faith/rite copied from the capital of c_ryazan (barony became its own county)
+	culture = meshchera
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 
 	1086.1.1 = {
 		holding = city_holding
 	}
 	1178.1.1 = {
+		culture = russian
+		rite = slavic_rite
 		districts = {
 			district = {
 				type = city_holding_district
@@ -912,12 +1069,17 @@
 }
 ####b_rostislavl
 5229 = { #ROSTISLAVL
-	holding = none
+	# culture/faith/rite copied from the capital of c_ryazan (barony became its own county)
+	culture = meshchera
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 
 	1153.1.1 = {
 		holding = church_holding
 	}
 	1178.1.1 = {
+		culture = russian
+		rite = slavic_rite
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -933,11 +1095,25 @@
 }
 ####b_vaskina_polyana
 5253 = { #VASKINA_POLYANA
-	holding = none
+	# culture/faith/rite copied from the capital of c_ryazan (barony became its own county)
+	culture = meshchera
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = russian
+		rite = slavic_rite
+	}
 }
 ####b_klepiki
 5230 = { #KLEPIKI
-	holding = none
+	# culture/faith/rite copied from the capital of c_ryazan (barony became its own county)
+	culture = meshchera
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = russian
+		rite = slavic_rite
+	}
 }
 ###c_tula
 ####b_tula
@@ -984,7 +1160,10 @@
 }
 ####b_yelets
 5232 = { #YELETS
-	holding = none
+	# culture/faith/rite copied from the capital of c_tula (barony became its own county)
+	culture = meshchera
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 
 	1146.1.1 = {
 		holding = church_holding
@@ -1007,7 +1186,10 @@
 }
 ####b_pronsk
 577 = { #PRONSK
-	holding = none
+	# culture/faith/rite copied from the capital of c_tula (barony became its own county)
+	culture = meshchera
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 
 	1129.1.1 = {
 		holding = castle_holding
@@ -1117,11 +1299,35 @@
 }
 ####b_vyksa
 5234 = { #VYKSA
-	holding = none
+	# culture/faith/rite copied from the capital of c_murom (barony became its own county)
+	culture = muroma
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	989.9.15 = {
+		rite = slavic_rite
+	}
+	1050.1.1 = {
+		culture = russian
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ####b_pavlovo
 5235 = { #PAVLOVO
-	holding = none
+	# culture/faith/rite copied from the capital of c_murom (barony became its own county)
+	culture = muroma
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
+	989.9.15 = {
+		rite = slavic_rite
+	}
+	1050.1.1 = {
+		culture = russian
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
 }
 ##d_nizhny_novgorod
 ###c_nizhny_novgorod
@@ -1163,7 +1369,10 @@
 }
 ####b_gorodets
 585 = { #GORODETS
-	holding = none
+	# culture/faith/rite copied from the capital of c_nizhny_novgorod (barony became its own county)
+	culture = mari
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 
 	1152.1.1 = {
 		holding = city_holding
@@ -1182,11 +1391,17 @@
 }
 ####b_kineshma
 5246 = { #KINESHMA
-	holding = none
+	# culture/faith/rite copied from the capital of c_nizhny_novgorod (barony became its own county)
+	culture = mari
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_makariev
 5256 = { #MAKARIEV
-	holding = none
+	# culture/faith/rite copied from the capital of c_nizhny_novgorod (barony became its own county)
+	culture = mari
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_plyos
 ####b_plyos
@@ -1233,11 +1448,17 @@
 }
 ####b_shuya
 5248 = { #SHUYA
-	holding = none
+	# culture/faith/rite copied from the capital of c_plyos (barony became its own county)
+	culture = merya
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_sol_vilikaya
 5249 = { #SOL_VILIKAYA
-	holding = none
+	# culture/faith/rite copied from the capital of c_plyos (barony became its own county)
+	culture = merya
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_manturovo
 ####b_manturovo
@@ -1278,13 +1499,22 @@
 }
 ####b_kostroma
 5251 = { #KOSTROMA
-	holding = none
+	# culture/faith/rite copied from the capital of c_manturovo (barony became its own county)
+	culture = merya
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_galich_mersky
 586 = { #GALICH_MERSKY
-	holding = none
+	# culture/faith/rite copied from the capital of c_manturovo (barony became its own county)
+	culture = merya
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_chukhloma
 5252 = { #CHUKHLOMA
-	holding = none
+	# culture/faith/rite copied from the capital of c_manturovo (barony became its own county)
+	culture = merya
+	rite = finnish_pagan
+	holding = castle_holding # formerly empty
 }

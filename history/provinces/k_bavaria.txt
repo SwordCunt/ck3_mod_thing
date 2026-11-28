@@ -193,12 +193,18 @@
 }
 ####b_abensberg
 2941 = { #ABENSBERG
-	holding = none
+	# culture/faith/rite copied from the capital of c_regensburg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	1000.1.1 = {
 		holding = castle_holding
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -241,9 +247,15 @@
 }
 ####b_leonsberg
 2963 = { #LEONSBERG (Straubing)
-	holding = none
+	# culture/faith/rite copied from the capital of c_regensburg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 	1029.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -352,10 +364,16 @@
 }
 ####b_aheim
 2946 = { #AHEIM (Wolfratshausen)
-	holding = none
+	# culture/faith/rite copied from the capital of c_andechs (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	1003.1.1 = {
 		holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -384,6 +402,9 @@
 }
 ####b_wolfratshausen
 2947 = { #WOLFRATSHAUSEN
+	# culture/faith/rite copied from the capital of c_falkenstein (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -394,6 +415,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -509,8 +533,14 @@
 }
 ####b_tolz
 2948 = { #TOLZ
-	holding = none
+	# culture/faith/rite copied from the capital of c_falkenstein (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1155.1.1 = {
 		holding = castle_holding
 	}
@@ -616,6 +646,9 @@
 }
 ####b_freising
 2943 = { #FREISING
+	# culture/faith/rite copied from the capital of c_munchen (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -626,6 +659,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -661,6 +697,9 @@
 }
 ####b_ilmunster
 2939 = { #ILMUNSTER
+	# culture/faith/rite copied from the capital of c_rothenburg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -673,6 +712,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -788,12 +830,18 @@
 }
 ####b_erding
 2958 = { #ERDING
-	holding = none
+	# culture/faith/rite copied from the capital of c_geisenhausen (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	1040.1.1 = {
 		holding = castle_holding
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -829,10 +877,16 @@
 }
 ####b_ebersberg
 13469 = { #EBERSBERG
-	holding = none
+	# culture/faith/rite copied from the capital of c_geisenhausen (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	934.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -943,6 +997,9 @@
 }
 ####b_dingolfing
 13471 = { #DINGOLFING
+	# culture/faith/rite copied from the capital of c_frontenhausen (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = castle_holding
 
 	867.1.1 = {
@@ -951,6 +1008,9 @@
 				type = villages_district
 			}
 		}
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -979,8 +1039,14 @@
 }
 ####b_dornberg
 2961 = { #DORNBERG
-	holding = none
+	# culture/faith/rite copied from the capital of c_frontenhausen (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1130.1.1 = {
 		holding = castle_holding
 	}
@@ -999,8 +1065,14 @@
 }
 ####b_ortenburg
 2962 = { #ORTENBURG
-	holding = none
+	# culture/faith/rite copied from the capital of c_passau (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1120.1.1 = {
 		holding = castle_holding
 	}
@@ -1019,6 +1091,9 @@
 }
 ####b_osterhofen
 13472 = { #OSTERHOFEN
+	# culture/faith/rite copied from the capital of c_passau (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = castle_holding
 
 	867.1.1 = {
@@ -1030,6 +1105,9 @@
 	}
 	1004.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -1197,6 +1275,9 @@
 }
 ####b_aibling
 13470 = { #AIBLING
+	# culture/faith/rite copied from the capital of c_falkenstein (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = castle_holding
 
 	867.1.1 = {
@@ -1209,6 +1290,9 @@
 				level = 1
 			}
 		}
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -1245,8 +1329,14 @@
 }
 ####b_marquardstein
 2984 = { #MARQUARDSTEIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_burghausen (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1075.1.1 = {
 		holding = castle_holding
 	}
@@ -1274,6 +1364,9 @@
 }
 ####b_chiemsee
 13473 = { #CHIEMSEE
+	# culture/faith/rite copied from the capital of c_burghausen (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -1287,6 +1380,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1400,6 +1496,9 @@
 }
 ####b_munchsmunster
 2940 = { #MUNCHSMUNSTER
+	# culture/faith/rite copied from the capital of c_regensburg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -1410,6 +1509,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1445,6 +1547,9 @@
 }
 ####b_niederschonenfeld
 2938 = { #NIEDERSCHONENFELD (Neuburg)
+	# culture/faith/rite copied from the capital of c_rothenburg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = castle_holding
 
 	867.1.1 = {
@@ -1456,6 +1561,9 @@
 				}
 			}
 		}
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -1567,10 +1675,19 @@
 }
 ####b_waldkirchen
 2969 = { #WALDKIRCHEN
-	holding = none
+	# culture/faith/rite copied from the capital of c_bogen (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_scharding
 2970 = { #SCHARDING
+	# culture/faith/rite copied from the capital of c_schaumberg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -1581,6 +1698,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1616,6 +1736,9 @@
 }
 ####b_deggendorf
 2968 = { #DEGGENDORF
+	# culture/faith/rite copied from the capital of c_bogen (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -1629,6 +1752,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1742,10 +1868,16 @@
 }
 ####b_hirschberg
 2879 = { #HIRSCHBERG
-	holding = none
+	# culture/faith/rite copied from the capital of c_eichstadt (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	1050.1.1 = {
 		holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -1774,10 +1906,16 @@
 }
 ####b_neue_weissenburg
 2882 = { #NEUE_WEISSENBURG (Monheim)
-	holding = none
+	# culture/faith/rite copied from the capital of c_ingolstadt (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	870.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -1878,10 +2016,19 @@
 }
 ####b_kulmbach
 2994 = { #KULMBACH
-	holding = none
+	# culture/faith/rite copied from the capital of c_leuchtenburg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_bayreuth
 2993 = { #BAYREUTH
+	# culture/faith/rite copied from the capital of c_leuchtenburg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -1894,6 +2041,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1936,7 +2086,7 @@
 2987 = { #PARSBERG
 	culture = bavarian
 	rite = carolingian_christianity
-	holding = none
+	holding = castle_holding # formerly empty
 
 	1000.1.1 = {
 		holding = castle_holding
@@ -1971,10 +2121,16 @@
 }
 ####b_lengenfeld
 2986 = { #LENGENFELD
-	holding = none
+	# culture/faith/rite copied from the capital of c_parsberg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	1050.1.1 = {
 		holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -2074,10 +2230,16 @@
 }
 ####b_kastl
 13474 = { #KASTL
-	holding = none
+	# culture/faith/rite copied from the capital of c_parsberg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	1050.1.1 = {
 		holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -2117,8 +2279,14 @@
 }
 ####b_neumarkt
 2991 = { #NEUMARKT
-	holding = none
+	# culture/faith/rite copied from the capital of c_eichstadt (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1160.1.1 = {
 		holding = city_holding
 	}
@@ -2145,7 +2313,7 @@
 2989 = { #HOHENBURG
 	culture = bavarian
 	rite = carolingian_christianity
-	holding = none
+	holding = castle_holding # formerly empty
 
 	929.1.1 = {
 		holding = castle_holding
@@ -2253,12 +2421,18 @@
 }
 ####b_wenzenbach
 2966 = { #WENZENBACH
-	holding = none
+	# culture/faith/rite copied from the capital of c_hohenburg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	996.1.1 = {
 		holding = castle_holding
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2374,8 +2548,14 @@
 }
 ####b_braunau
 2973 = { #BRAUNAU
-	holding = none
+	# culture/faith/rite copied from the capital of c_salzburg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1120.1.1 = {
 		holding = city_holding
 	}
@@ -2402,6 +2582,9 @@
 }
 ####b_traunstein
 2983 = { #TRAUNSTEIN
+	# culture/faith/rite copied from the capital of c_salzburg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -2414,6 +2597,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2450,6 +2636,9 @@
 }
 ####b_hallein
 2978 = { #HALLEIN
+	# culture/faith/rite copied from the capital of c_salzburg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -2457,6 +2646,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2489,6 +2681,9 @@
 }
 ####b_laufen
 2982 = { #LAUFEN
+	# culture/faith/rite copied from the capital of c_salzburg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -2501,6 +2696,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2620,10 +2818,19 @@
 }
 ####b_laukental
 2985 = { #LAUKENTAL
-	holding = none
+	# culture/faith/rite copied from the capital of c_berchtesgaden (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_kitzbuhel
 2976 = { #KITZBUHEL
+	# culture/faith/rite copied from the capital of c_berchtesgaden (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -2631,6 +2838,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2731,6 +2941,9 @@
 }
 ####b_liezen
 3130 = { #LIEZEN
+	# culture/faith/rite copied from the capital of c_hallstatt (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -2738,6 +2951,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2776,6 +2992,9 @@
 }
 ####b_wels
 3133 = { #WELS
+	# culture/faith/rite copied from the capital of c_hallstatt (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -2786,6 +3005,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2895,6 +3117,9 @@
 }
 ####b_steyr
 3132 = { #STEYR
+	# culture/faith/rite copied from the capital of c_linz (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = castle_holding
 
 	867.1.1 = {
@@ -2905,6 +3130,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2944,6 +3172,9 @@
 }
 ####b_leonfelden
 3072 = { #LEONFELDEN
+	# culture/faith/rite copied from the capital of c_linz (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -2957,6 +3188,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3064,12 +3298,24 @@
 }
 ####b_strasswalchen
 2979 = { #STRASSWALCHEN
-	holding = none
+	# culture/faith/rite copied from the capital of c_schaumberg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_ried
 2972 = { #RIED
+	# culture/faith/rite copied from the capital of c_schaumberg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = city_holding
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3212,10 +3458,16 @@
 }
 ####b_friedberg
 2779 = { #FRIEDBERG (Wittelsbach)
-	holding = none
+	# culture/faith/rite copied from the capital of c_rothenburg (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	1040.1.1 = {
 		holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -3244,10 +3496,16 @@
 }
 ####b_dachau
 13467 = { #DACHAU
-	holding = none
+	# culture/faith/rite copied from the capital of c_munchen (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	1050.1.1 = {
 		holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -3368,6 +3626,9 @@
 }
 ####b_polling
 13468 = { #POLLING
+	# culture/faith/rite copied from the capital of c_andechs (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -3376,6 +3637,9 @@
 				type = villages_district
 			}
 		}
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -3404,7 +3668,13 @@
 }
 ####b_kaufbeuren
 2784 = { #KAUFBEUREN
-	holding = none
+	# culture/faith/rite copied from the capital of c_alpsee (barony became its own county)
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1116.1.1 = {
 		holding = castle_holding
 	}
@@ -3426,10 +3696,16 @@
 }
 ####b_schwabegg
 13462 = { #SCHWABEGG
-	holding = none
+	# culture/faith/rite copied from the capital of c_augsburg (barony became its own county)
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	980.1.1 = {
 		holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -3535,6 +3811,9 @@
 }
 ####b_fussen
 13464 = { #FUSSEN
+	# culture/faith/rite copied from the capital of c_alpsee (barony became its own county)
+	culture = swabian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -3543,6 +3822,9 @@
 				type = villages_district
 			}
 		}
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -3571,12 +3853,18 @@
 }
 ####b_peiting
 2781 = { #PEITING
-	holding = none
+	# culture/faith/rite copied from the capital of c_eschenlohe (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	1050.1.1 = {
 		holding = castle_holding
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3614,8 +3902,14 @@
 }
 ####b_hohenschwangau
 2790 = { #HOHENSCHWANGAU (Schwangau)
-	holding = none
+	# culture/faith/rite copied from the capital of c_eschenlohe (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1090.1.1 = {
 		holding = castle_holding
 	}
@@ -3711,8 +4005,14 @@
 }
 ####b_marsetten
 2776 = { #MARSETTEN
+	# culture/faith/rite copied from the capital of c_kempten (barony became its own county)
+	culture = swabian
+	rite = carolingian_christianity
 	holding = church_holding
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3745,8 +4045,14 @@
 }
 ####b_mindelheim
 13463 = { #MINDELHEIM
-	holding = none
+	# culture/faith/rite copied from the capital of c_augsburg (barony became its own county)
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1160.1.1 = {
 		holding = castle_holding
 	}
@@ -3769,8 +4075,14 @@
 }
 ####b_memmingen
 2785 = { #MEMMINGEN
-	holding = none
+	# culture/faith/rite copied from the capital of c_ravensburg (barony became its own county)
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1160.1.1 = {
 		holding = city_holding
 	}
@@ -3866,6 +4178,9 @@
 }
 ####b_bregenz
 2787 = { #BREGENZ
+	# culture/faith/rite copied from the capital of c_ravensburg (barony became its own county)
+	culture = swabian
+	rite = carolingian_christianity
 	holding = castle_holding
 
 	867.1.1 = {
@@ -3874,6 +4189,9 @@
 				type = villages_district
 			}
 		}
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -3902,8 +4220,14 @@
 }
 ####b_sonthofen
 13465 = { #SONTHOFEN
-	holding = none
+	# culture/faith/rite copied from the capital of c_kempten (barony became its own county)
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1150.1.1 = {
 		holding = castle_holding
 	}
@@ -3998,10 +4322,16 @@
 }
 ####b_kirchberg
 2775 = { #KIRCHBERG
-	holding = none
+	# culture/faith/rite copied from the capital of c_burgau (barony became its own county)
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	1050.1.1 = {
 		holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -4034,10 +4364,16 @@
 }
 ####b_gunzburg
 13466 = { #GUNZBURG
-	holding = none
+	# culture/faith/rite copied from the capital of c_burgau (barony became its own county)
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	1050.1.1 = {
 		holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -4159,6 +4495,9 @@
 }
 ####b_koflach
 3111 = { #KOFLACH
+	# culture/faith/rite copied from the capital of c_graz (barony became its own county)
+	culture = carantanian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -4166,6 +4505,12 @@
 		}
 	}
 
+	950.1.1 = {
+		culture = bavarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -4204,10 +4549,19 @@
 }
 ####b_kapfenberg
 3118 = { #KAPFENBERG
-	holding = none
+	# culture/faith/rite copied from the capital of c_graz (barony became its own county)
+	culture = carantanian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
+	950.1.1 = {
+		culture = bavarian
+	}
 	1050.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -4241,6 +4595,9 @@
 }
 ####b_leoben
 3110 = { #LEOBEN
+	# culture/faith/rite copied from the capital of c_graz (barony became its own county)
+	culture = carantanian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -4248,6 +4605,12 @@
 		}
 	}
 
+	950.1.1 = {
+		culture = bavarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -4284,8 +4647,17 @@
 }
 ####b_feldbach
 3116 = { #FELDBACH
-	holding = none
+	# culture/faith/rite copied from the capital of c_graz (barony became its own county)
+	culture = carantanian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 	#1188
+	950.1.1 = {
+		culture = bavarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_pitten
 ####b_pitten
@@ -4362,6 +4734,9 @@
 }
 ####b_oberwart
 3120 = { #OBERWART
+	# culture/faith/rite copied from the capital of c_pitten (barony became its own county)
+	culture = carantanian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -4369,6 +4744,12 @@
 		}
 	}
 
+	950.1.1 = {
+		culture = bavarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -4479,6 +4860,9 @@
 }
 ####b_maribor
 3103 = { #MARIBOR
+	# culture/faith/rite copied from the capital of c_liebnitz (barony became its own county)
+	culture = carantanian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -4486,6 +4870,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -4526,7 +4913,13 @@
 }
 ####b_windische_buhel
 3106 = { #WINDISCHE_BUHEL
-	holding = none
+	# culture/faith/rite copied from the capital of c_liebnitz (barony became its own county)
+	culture = carantanian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_murzzuschlag
 ####b_murzzuschlag
@@ -4614,7 +5007,16 @@
 }
 ####b_ostfurstenfeld
 3119 = { #OSTFURSTENFELD
-	holding = none
+	# culture/faith/rite copied from the capital of c_murzzuschlag (barony became its own county)
+	culture = carantanian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	950.1.1 = {
+		culture = bavarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_osterreich
 ###c_vienna
@@ -4718,6 +5120,9 @@
 }
 ####b_ernstbrunn
 3085 = { #ERNSTBRUNN
+	# culture/faith/rite copied from the capital of c_vienna (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -4732,6 +5137,9 @@
 
 	1045.1.1 = {
 		holding = city_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -4774,6 +5182,9 @@
 }
 ####b_floridsdorf
 3084 = { #FLORIDSDORF
+	# culture/faith/rite copied from the capital of c_vienna (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -4790,6 +5201,9 @@
 
 	1014.1.1 = {
 		holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -4839,14 +5253,26 @@
 }
 ####b_padun
 3091 = { #PADUN
-	holding = none
+	# culture/faith/rite copied from the capital of c_vienna (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_bruck
 3087 = { #BRUCK
-	holding = none
+	# culture/faith/rite copied from the capital of c_vienna (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	1000.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -4958,6 +5384,9 @@
 }
 ####b_laa
 3079 = { #LAA
+	# culture/faith/rite copied from the capital of c_hohenau (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -4968,6 +5397,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -5000,8 +5432,14 @@
 }
 ####b_mistelbach
 3082 = { #MISTELBACH
-	holding = none
+	# culture/faith/rite copied from the capital of c_hohenau (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 	#1130
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_sankt_polten
 ####b_sankt_polten
@@ -5079,10 +5517,19 @@
 }
 ####b_mariazell
 3122 = { #MARIAZELL
-	holding = none
+	# culture/faith/rite copied from the capital of c_sankt_polten (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_wieselburg
 3094 = { #WIESELBURG
+	# culture/faith/rite copied from the capital of c_sankt_polten (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = castle_holding
 
 	867.1.1 = {
@@ -5092,6 +5539,9 @@
 
 	976.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -5192,6 +5642,9 @@
 }
 ####b_spitz
 3090 = { #SPITZ
+	# culture/faith/rite copied from the capital of c_freistadt (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -5199,6 +5652,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -5231,6 +5687,9 @@
 }
 ####b_zwettl
 3076 = { #ZWETTL
+	# culture/faith/rite copied from the capital of c_freistadt (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -5238,6 +5697,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -5276,8 +5738,14 @@
 }
 ####b_gmund
 3074 = { #GMUND
-	holding = none
+	# culture/faith/rite copied from the capital of c_freistadt (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 	#1208
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_amstetten
 ####b_amstetten
@@ -5345,7 +5813,13 @@
 }
 ####b_waidhofen
 3124 = { #WAIDHOFEN
-	holding = none
+	# culture/faith/rite copied from the capital of c_amstetten (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_krems
 ####b_krems
@@ -5415,10 +5889,19 @@
 }
 ####b_wild
 3075 = { #WILD
-	holding = none
+	# culture/faith/rite copied from the capital of c_krems (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_horn
 3077 = { #HORN
+	# culture/faith/rite copied from the capital of c_krems (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -5428,6 +5911,9 @@
 
 	1050.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -5461,6 +5947,9 @@
 }
 ####b_haugsdorf
 3078 = { #HAUGSDORF
+	# culture/faith/rite copied from the capital of c_krems (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -5470,6 +5959,9 @@
 
 	1050.1.1 = {
 		holding = city_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -5597,6 +6089,9 @@
 }
 ####b_bozen
 2954 = { #BOZEN
+	# culture/faith/rite copied from the capital of c_innsbruck (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -5607,6 +6102,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -5642,6 +6140,9 @@
 }
 ####b_kufstein
 2953 = { #KUFSTEIN
+	# culture/faith/rite copied from the capital of c_innsbruck (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -5652,6 +6153,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -5755,8 +6259,14 @@
 }
 ####b_bruneck
 2952 = { #BRUNECK
-	holding = none
+	# culture/faith/rite copied from the capital of c_brixen (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 	#1250
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_lienz
 ####b_lienz
@@ -5823,6 +6333,9 @@
 }
 ####b_obervallach
 3137 = { #OBERVALLACH
+	# culture/faith/rite copied from the capital of c_lienz (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -5830,6 +6343,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -5862,6 +6378,9 @@
 }
 ####b_matrei
 2951 = { #MATREI
+	# culture/faith/rite copied from the capital of c_lienz (barony became its own county)
+	culture = bavarian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -5869,6 +6388,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -6001,6 +6523,9 @@
 }
 ####b_sankt_veit
 3113 = { #SANKT_VEIT
+	# culture/faith/rite copied from the capital of c_karnten (barony became its own county)
+	culture = carantanian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -6015,6 +6540,9 @@
 			}
 		}
 
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		province_size = 1
@@ -6061,6 +6589,9 @@
 }
 ####b_wolfsberg
 3108 = { #WOLFSBERG
+	# culture/faith/rite copied from the capital of c_karnten (barony became its own county)
+	culture = carantanian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -6071,6 +6602,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -6180,11 +6714,23 @@
 }
 ####b_murau
 3114 = { #MURAU
-	holding = none
+	# culture/faith/rite copied from the capital of c_kammersberg (barony became its own county)
+	culture = carantanian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 	#1250
+	950.1.1 = {
+		culture = bavarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_irdning
 3129 = { #IRDNING
+	# culture/faith/rite copied from the capital of c_kammersberg (barony became its own county)
+	culture = carantanian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -6192,6 +6738,12 @@
 		}
 	}
 
+	950.1.1 = {
+		culture = bavarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -6233,6 +6785,9 @@
 }
 ####b_tamsweg
 3115 = { #TAMSWEG
+	# culture/faith/rite copied from the capital of c_kammersberg (barony became its own county)
+	culture = carantanian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -6240,6 +6795,12 @@
 		}
 	}
 
+	950.1.1 = {
+		culture = bavarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -6357,6 +6918,9 @@
 }
 ####b_judenburg
 3112 = { #JUDENBURG
+	# culture/faith/rite copied from the capital of c_knittelfeld (barony became its own county)
+	culture = carantanian
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -6364,6 +6928,12 @@
 		}
 	}
 
+	950.1.1 = {
+		culture = bavarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		#1st mention in 1074
 		districts = {
@@ -6397,6 +6967,9 @@
 }
 ####b_admont
 3126 = { #ADMONT
+	# culture/faith/rite copied from the capital of c_knittelfeld (barony became its own county)
+	culture = carantanian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -6404,6 +6977,12 @@
 		}
 	}
 
+	950.1.1 = {
+		culture = bavarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		#founded in 1074
 		districts = {
@@ -6514,6 +7093,9 @@
 }
 ####b_feldkirchen
 3127 = { #FELDKIRCHEN
+	# culture/faith/rite copied from the capital of c_villach (barony became its own county)
+	culture = carantanian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -6524,6 +7106,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -6559,8 +7144,14 @@
 }
 ####b_spittal
 3083 = { #SPITTAL
-	holding = none
+	# culture/faith/rite copied from the capital of c_villach (barony became its own county)
+	culture = carantanian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 	#1191
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_krain
 ###c_kranj
@@ -6630,8 +7221,14 @@
 }
 ####b_krsko
 3102 = { #KRSKO
-	holding = none
+	# culture/faith/rite copied from the capital of c_kranj (barony became its own county)
+	culture = carantanian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#Žiče Charterhouse, important for Cistercians
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1155.1.1 = {
 		holding = church_holding
 	}
@@ -6654,6 +7251,9 @@
 }
 ####b_kamnik
 3101 = { #KAMNIK
+	# culture/faith/rite copied from the capital of c_kranj (barony became its own county)
+	culture = carantanian
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -6661,6 +7261,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -6774,15 +7377,33 @@
 }
 ####b_dobovec
 3097 = { #DOBOVEC
-	holding = none
+	# culture/faith/rite copied from the capital of c_ljubljana (barony became its own county)
+	culture = carantanian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_rudolfswerde
 3098 = { #RUDOLFSWERDE
-	holding = none
+	# culture/faith/rite copied from the capital of c_ljubljana (barony became its own county)
+	culture = carantanian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_ribnica
 3095 = { #RIBNICA
-	holding = none
+	# culture/faith/rite copied from the capital of c_ljubljana (barony became its own county)
+	culture = carantanian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 #k_italy
 ##d_istria
@@ -6854,6 +7475,9 @@
 }
 ####b_piran
 2519 = { #PIRAN
+	# culture/faith/rite copied from the capital of c_pula (barony became its own county)
+	culture = croatian
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -6866,6 +7490,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -6898,6 +7525,9 @@
 }
 ####b_pazin
 2520 = { #PAZIN
+	# culture/faith/rite copied from the capital of c_pula (barony became its own county)
+	culture = croatian
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -6907,6 +7537,9 @@
 
 	980.1.1 = {
 		holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -6952,5 +7585,11 @@
 }
 ####b_labin
 2522 = { #LABIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_pula (barony became its own county)
+	culture = croatian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }

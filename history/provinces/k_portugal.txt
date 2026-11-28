@@ -88,8 +88,14 @@
 }
 ####b_braga
 1761 = { #BRAGA
+	# culture/faith/rite copied from the capital of c_porto (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = city_holding
 
+	800.1.1 = {
+		culture = galician
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -100,6 +106,12 @@
 		}
 	}
 
+	950.1.1 = {
+		rite = mozarabic_church
+	}
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -113,7 +125,11 @@
 		}
 	}
 
+	1139.7.26 = {
+		culture = portuguese
+	}
 	1178.1.1 = {
+		rite = roman_rite
 		province_size = 2
 		districts = {
 			district = {
@@ -133,13 +149,25 @@
 }
 ####b_chavez
 1762 = { #CHAVEZ
+	# culture/faith/rite copied from the capital of c_porto (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = church_holding
 
+	800.1.1 = {
+		culture = galician
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	950.1.1 = {
+		rite = mozarabic_church
+	}
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -160,7 +188,11 @@
 		}
 	}
 
+	1139.7.26 = {
+		culture = portuguese
+	}
 	1178.1.1 = {
+		rite = roman_rite
 		districts = {
 			district = {
 				type = villages_district
@@ -180,8 +212,14 @@
 }
 ####b_guimaraes
 1766 = { #GUIMARAES
+	# culture/faith/rite copied from the capital of c_porto (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = castle_holding
 
+	800.1.1 = {
+		culture = galician
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -193,6 +231,12 @@
 		}
 	}
 
+	950.1.1 = {
+		rite = mozarabic_church
+	}
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -206,7 +250,11 @@
 		}
 	}
 
+	1139.7.26 = {
+		culture = portuguese
+	}
 	1178.1.1 = {
+		rite = roman_rite
 		districts = {
 			district = {
 				type = villages_district
@@ -304,13 +352,25 @@
 }
 ####b_miranda_do_duoro
 1764 = { #MIRANDA_DO_DUORO
+	# culture/faith/rite copied from the capital of c_braganza (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = city_holding
 
+	800.1.1 = {
+		culture = galician
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	950.1.1 = {
+		rite = mozarabic_church
+	}
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -324,7 +384,11 @@
 		}
 	}
 
+	1139.7.26 = {
+		culture = portuguese
+	}
 	1178.1.1 = {
+		rite = roman_rite
 		districts = {
 			district = {
 				type = villages_district
@@ -336,13 +400,25 @@
 }
 ####b_villa_real
 1765 = { #VILLA_REAL
+	# culture/faith/rite copied from the capital of c_braganza (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = church_holding
 
+	800.1.1 = {
+		culture = galician
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	950.1.1 = {
+		rite = mozarabic_church
+	}
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -356,7 +432,11 @@
 		}
 	}
 
+	1139.7.26 = {
+		culture = portuguese
+	}
 	1178.1.1 = {
+		rite = roman_rite
 		districts = {
 			district = {
 				type = villages_district
@@ -368,7 +448,25 @@
 }
 ####b_mogadouro
 1767 = { #MOGADOURO
-	holding = none
+	# culture/faith/rite copied from the capital of c_braganza (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
+	holding = castle_holding # formerly empty
+	800.1.1 = {
+		culture = galician
+	}
+	950.1.1 = {
+		rite = mozarabic_church
+	}
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
+	1139.7.26 = {
+		culture = portuguese
+	}
+	1178.1.1 = {
+		rite = roman_rite
+	}
 }
 ##d_coimbra
 ###c_coimbra
@@ -460,13 +558,22 @@
 }
 ####b_leiria
 1757 = { #LEIRIA
+	# culture/faith/rite copied from the capital of c_coimbra (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = church_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	931.1.1 = {
+		culture = galician
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -480,6 +587,10 @@
 		}
 	}
 
+	1139.7.26 = {
+		culture = portuguese
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -492,13 +603,22 @@
 }
 ####b_obidos
 1756 = { #OBIDOS
+	# culture/faith/rite copied from the capital of c_coimbra (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = city_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	931.1.1 = {
+		culture = galician
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -516,6 +636,10 @@
 		}
 	}
 
+	1139.7.26 = {
+		culture = portuguese
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -623,13 +747,22 @@
 }
 ####b_trancoso
 1770 = { #TRANCOSO
+	# culture/faith/rite copied from the capital of c_viseu (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = city_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	926.1.1 = {
+		culture = galician
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -643,6 +776,10 @@
 		}
 	}
 
+	1139.7.26 = {
+		culture = portuguese
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -731,17 +868,53 @@
 }
 ####b_gralheira
 2003 = { #GRALHEIRA
-	holding = none
+	# culture/faith/rite copied from the capital of c_aveiro (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
+	holding = castle_holding # formerly empty
+	800.1.1 = {
+		culture = andalusian
+	}
+	931.1.1 = {
+		culture = galician
+	}
+	950.1.1 = {
+		rite = mozarabic_church
+	}
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
+	1139.7.26 = {
+		culture = portuguese
+	}
+	1178.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_lamego
 1768 = { #LAMEGO
+	# culture/faith/rite copied from the capital of c_aveiro (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = church_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	931.1.1 = {
+		culture = galician
+	}
+	950.1.1 = {
+		rite = mozarabic_church
+	}
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -755,7 +928,11 @@
 		}
 	}
 
+	1139.7.26 = {
+		culture = portuguese
+	}
 	1178.1.1 = {
+		rite = roman_rite
 		districts = {
 			district = {
 				type = villages_district
@@ -847,13 +1024,22 @@
 }
 ####b_idanha
 1771 = { #IDANHA
+	# culture/faith/rite copied from the capital of c_castelo_branco (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = city_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	926.1.1 = {
+		culture = asturleonese
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -872,6 +1058,8 @@
 	}
 
 	1178.1.1 = {
+		culture = portuguese
+		rite = roman_rite
 		districts = {
 			district = {
 				type = villages_district
@@ -891,13 +1079,22 @@
 }
 ####b_abrantes
 1772 = { #ABRANTES
+	# culture/faith/rite copied from the capital of c_castelo_branco (barony became its own county)
+	culture = visigothic
+	rite = mozarabic_church
 	holding = church_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	926.1.1 = {
+		culture = asturleonese
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -912,6 +1109,8 @@
 	}
 
 	1178.1.1 = {
+		culture = portuguese
+		rite = roman_rite
 		districts = {
 			district = {
 				type = villages_district

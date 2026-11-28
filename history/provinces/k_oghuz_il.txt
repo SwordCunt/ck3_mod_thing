@@ -21,11 +21,23 @@
 }
 ####b_karasye
 7080 = { #KARASYE
-	holding = none
+	# culture/faith/rite copied from the capital of c_mangyshlak (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_fort_aleksandrovkiy
 7081 = { #FORT_ALEKSANDROVKIY
-	holding = none
+	# culture/faith/rite copied from the capital of c_mangyshlak (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_porsu-burun
 7083 = { #PORSU-BURUN
@@ -51,7 +63,13 @@
 }
 ####b_koizak
 7079 = { #KOIZAK
-	holding = none
+	# culture/faith/rite copied from the capital of c_buzachi (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_qaraustyurt
 ####b_fort_novoaleksandrovkiy
@@ -67,7 +85,13 @@
 }
 ####b_busaga
 7082 = { #BUSAGA
-	holding = none
+	# culture/faith/rite copied from the capital of c_qaraustyurt (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_qyzylustyurt
 ####b_bailjar
@@ -122,7 +146,13 @@
 }
 ####b_sumbe
 7086 = { #SUMBE
-	holding = none
+	# culture/faith/rite copied from the capital of c_bekdas (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_oglamych
 ####b_oglamych
@@ -159,11 +189,23 @@
 }
 ####b_azgyl
 7066 = { #AZGYL
-	holding = none
+	# culture/faith/rite copied from the capital of c_qoshagyl (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_kumstan
 7072 = { #KUMSTAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_qoshagyl (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_tengiz
 ####b_tengiz
@@ -184,8 +226,14 @@
 }
 ####b_beyneu
 7074 = { #BEYNEU
+	# culture/faith/rite copied from the capital of c_tengiz (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
 	#small settlement
-	holding = none
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_akkityk
 ####b_akkityk
@@ -200,7 +248,10 @@
 }
 ####b_issenjau
 7067 = { #ISSENJAU
-	holding = none
+	# culture/faith/rite copied from the capital of c_akkityk (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_namastau
 ####b_namastau
@@ -212,7 +263,10 @@
 }
 ####b_kashkarata
 7093 = { #KASHKARATA
-	holding = none
+	# culture/faith/rite copied from the capital of c_namastau (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_asheh-atrik
 7069 = { #ASHEH-ATRIK
@@ -248,7 +302,13 @@
 }
 ####b_sam
 7075 = { #SAM
-	holding = none
+	# culture/faith/rite copied from the capital of c_churuk (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = hanafi
+	}
 }
 ##d_aral_il
 ###c_yangikent
@@ -271,15 +331,51 @@
 }
 ####b_kazalinsk
 7110 = { #KAZALINSK
-	holding = none
+	# culture/faith/rite copied from the capital of c_yangikent (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = hanafi
+	}
+	1100.1.1 = {
+		culture = kipchak
+	}
+	1170.1.1 = {
+		culture = turkish
+	}
 }
 ####b_buzai
 7114 = { #BUZAI (Found as "Bousa�" south-east quadrant of Aral Sea on map of Turkestan by Vivien of Saint-Martin & Fr.Schrader)
-	holding = none
+	# culture/faith/rite copied from the capital of c_yangikent (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = hanafi
+	}
+	1100.1.1 = {
+		culture = kipchak
+	}
+	1170.1.1 = {
+		culture = turkish
+	}
 }
 ####b_koskul
 7115 = { #KOSKUL (Found as "Kos Koul" south of Kazalinsk on map of Turkestan by Vivien of Saint-Martin & Fr.Schrader)
-	holding = none
+	# culture/faith/rite copied from the capital of c_yangikent (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = hanafi
+	}
+	1100.1.1 = {
+		culture = kipchak
+	}
+	1170.1.1 = {
+		culture = turkish
+	}
 }
 ###c_raimskoe
 ####b_raimskoe
@@ -295,7 +391,13 @@
 }
 ####b_dzangent
 7109 = { #DZANGENT
-	holding = none
+	# culture/faith/rite copied from the capital of c_raimskoe (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_kara-mugai
 ####b_kara-mugai
@@ -347,11 +449,23 @@
 }
 ####b_kulandy
 7091 = { #KULANDY (Found as "Koulandy" on map of Turkestan by Vivien of Saint-Martin & Fr.Schrader)
-	holding = none
+	# culture/faith/rite copied from the capital of c_aralkizil (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_kugaral
 7092 = { #KUGARAL (Found as "Koug-Aral" on map of Turkestan by Vivien of Saint-Martin & Fr.Schrader)
-	holding = none
+	# culture/faith/rite copied from the capital of c_aralkizil (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_davlet-girei
 7090 = { #DAVLET-GIREI
@@ -374,7 +488,13 @@
 }
 ####b_irgis
 7100 = { #IRGIS (Fictional based on Irgiz river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_terekli (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = kipchak
+	}
 }
 ##d_barsuki
 ###c_airyuk
@@ -393,7 +513,13 @@
 }
 ####b_jelavi
 7101 = { #JELAVI
-	holding = none
+	# culture/faith/rite copied from the capital of c_airyuk (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = kipchak
+	}
 }
 ###c_barsuki
 ####b_barsuki
@@ -427,7 +553,13 @@
 }
 ####b_emba
 7095 = { #EMBA (Based on Emba river, there's also a settlement of that name)
-	holding = none
+	# culture/faith/rite copied from the capital of c_jamantau (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = kipchak
+	}
 }
 ##d_aral_karakum
 ###c_aral_karakum
@@ -458,5 +590,11 @@
 }
 ####b_chubar
 7106 = { #CHUBAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_chalkar (barony became its own county)
+	culture = turkish
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = kipchak
+	}
 }

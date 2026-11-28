@@ -32,26 +32,51 @@ e_suvarnabhumi = {
 
 					color = { 90 74 107 }
 				}
+			}
+
+			c_popa = { # formerly barony of c_pagan
+				color = { 114 66 126 }
+
 				b_popa = {
 					province = 9551
 
 					color = { 107 73 121 }
 				}
+			}
+
+			c_myitche = { # formerly barony of c_pagan; barony was formerly empty, castle holding added
+				color = { 140 127 156 }
+
 				b_myitche = {
 					province = 9554
 
 					color = { 146 122 154 }
 				}
+			}
+
+			c_tantkyitaung = { # formerly barony of c_pagan; barony was formerly empty, castle holding added
+				color = { 131 104 158 }
+
 				b_tantkyitaung = {
 					province = 9553
 
 					color = { 126 109 149 }
 				}
+			}
+
+			c_nyaung_u = { # formerly barony of c_pagan
+				color = { 126 103 135 }
+
 				b_nyaung_u = {
 					province = 9552
 
 					color = { 116 98 129 }
 				}
+			}
+
+			c_powundaung = { # formerly barony of c_pagan; barony was formerly empty, castle holding added
+				color = { 80 58 87 }
+
 				b_powundaung = {
 					province = 9555
 
@@ -66,11 +91,21 @@ e_suvarnabhumi = {
 
 					color = { 70 60 74 }
 				}
+			}
+
+			c_pinya = { # formerly barony of c_ava; barony was formerly empty, castle holding added
+				color = { 129 82 119 }
+
 				b_pinya = {
 					province = 9557
 
 					color = { 121 73 121 }
 				}
+			}
+
+			c_taungbyon = { # formerly barony of c_ava
+				color = { 145 123 158 }
+
 				b_taungbyon = {
 					province = 9558
 
@@ -85,16 +120,31 @@ e_suvarnabhumi = {
 
 					color = { 92 65 105 }
 				}
+			}
+
+			c_maingmaw = { # formerly barony of c_kyaukse; barony was formerly empty, castle holding added
+				color = { 108 66 123 }
+
 				b_maingmaw = {
 					province = 9560
 
 					color = { 113 63 119 }
 				}
+			}
+
+			c_mekkhaya = { # formerly barony of c_kyaukse; barony was formerly empty, castle holding added
+				color = { 160 47 159 }
+
 				b_mekkhaya = {
 					province = 9561
 
 					color = { 150 52 166 }
 				}
+			}
+
+			c_yawnghwe = { # formerly barony of c_kyaukse; barony was formerly empty, castle holding added
+				color = { 154 43 147 }
+
 				b_yawnghwe = {
 					province = 9570
 
@@ -109,16 +159,31 @@ e_suvarnabhumi = {
 
 					color = { 109 98 121 }
 				}
+			}
+
+			c_salin = { # formerly barony of c_minbu
+				color = { 194 163 208 }
+
 				b_salin = {
 					province = 9563
 
 					color = { 195 162 202 }
 				}
+			}
+
+			c_ngape = { # formerly barony of c_minbu; barony was formerly empty, castle holding added
+				color = { 134 94 146 }
+
 				b_ngape = {
 					province = 9564
 
 					color = { 125 93 149 }
 				}
+			}
+
+			c_shwesettaw = { # formerly barony of c_minbu; barony was formerly empty, castle holding added
+				color = { 142 88 156 }
+
 				b_shwesettaw = {
 					province = 9565
 
@@ -133,11 +198,21 @@ e_suvarnabhumi = {
 
 					color = { 92 80 99 }
 				}
+			}
+
+			c_halin = { # formerly barony of c_sagaing
+				color = { 104 75 111 }
+
 				b_halin = {
 					province = 9569
 
 					color = { 109 81 113 }
 				}
+			}
+
+			c_myinmu = { # formerly barony of c_sagaing; barony was formerly empty, castle holding added
+				color = { 141 73 168 }
+
 				b_myinmu = {
 					province = 9639
 
@@ -152,11 +227,21 @@ e_suvarnabhumi = {
 
 					color = { 94 57 107 }
 				}
+			}
+
+			c_peikthanomyo = { # formerly barony of c_yamethin; barony was formerly empty, castle holding added
+				color = { 110 56 118 }
+
 				b_peikthanomyo = {
 					province = 9574
 
 					color = { 118 53 121 }
 				}
+			}
+
+			c_binnaka = { # formerly barony of c_yamethin
+				color = { 157 101 154 }
+
 				b_binnaka = {
 					province = 9573
 
@@ -178,16 +263,31 @@ e_suvarnabhumi = {
 
 					color = { 73 65 80 }
 				}
+			}
+
+			c_wuntho = { # formerly barony of c_takon
+				color = { 95 59 99 }
+
 				b_wuntho = {
 					province = 9644
 
 					color = { 88 67 94 }
 				}
+			}
+
+			c_htigyaing = { # formerly barony of c_takon; barony was formerly empty, castle holding added
+				color = { 130 72 136 }
+
 				b_htigyaing = {
 					province = 9645
 
 					color = { 123 72 141 }
 				}
+			}
+
+			c_myedu = { # formerly barony of c_takon; barony was formerly empty, castle holding added
+				color = { 122 62 129 }
+
 				b_myedu = {
 					province = 9646
 
@@ -202,11 +302,21 @@ e_suvarnabhumi = {
 
 					color = { 93 78 96 }
 				}
+			}
+
+			c_momeik = { # formerly barony of c_madaya
+				color = { 110 74 107 }
+
 				b_momeik = {
 					province = 9642
 
 					color = { 110 79 108 }
 				}
+			}
+
+			c_singu = { # formerly barony of c_madaya; barony was formerly empty, castle holding added
+				color = { 164 85 164 }
+
 				b_singu = {
 					province = 9641
 
@@ -221,11 +331,21 @@ e_suvarnabhumi = {
 
 					color = { 136 93 149 }
 				}
+			}
+
+			c_maukkadaw = { # formerly barony of c_hanlan; barony was formerly empty, castle holding added
+				color = { 159 88 155 }
+
 				b_maukkadaw = {
 					province = 9622
 
 					color = { 163 86 163 }
 				}
+			}
+
+			c_mingiu = { # formerly barony of c_hanlan; barony was formerly empty, castle holding added
+				color = { 210 60 212 }
+
 				b_mingiu = {
 					province = 9623
 
@@ -240,11 +360,21 @@ e_suvarnabhumi = {
 
 					color = { 126 82 127 }
 				}
+			}
+
+			c_chin = { # formerly barony of c_kale; barony was formerly empty, castle holding added
+				color = { 208 133 191 }
+
 				b_chin = {
 					province = 9625
 
 					color = { 208 133 183 }
 				}
+			}
+
+			c_hsawnghsup = { # formerly barony of c_kale; barony was formerly empty, castle holding added
+				color = { 188 61 168 }
+
 				b_hsawnghsup = {
 					province = 9658
 
@@ -266,16 +396,31 @@ e_suvarnabhumi = {
 
 					color = { 105 65 107 }
 				}
+			}
+
+			c_myede = { # formerly barony of c_sriksetra
+				color = { 82 56 76 }
+
 				b_myede = {
 					province = 9589
 
 					color = { 88 56 85 }
 				}
+			}
+
+			c_thayetmyo = { # formerly barony of c_sriksetra; barony was formerly empty, castle holding added
+				color = { 133 66 127 }
+
 				b_thayetmyo = {
 					province = 9590
 
 					color = { 135 57 131 }
 				}
+			}
+
+			c_taungdwingyi = { # formerly barony of c_sriksetra
+				color = { 145 95 158 }
+
 				b_taungdwingyi = {
 					province = 9634
 
@@ -290,6 +435,11 @@ e_suvarnabhumi = {
 
 					color = { 81 40 73 }
 				}
+			}
+
+			c_shwemyo = { # formerly barony of c_magwe; barony was formerly empty, castle holding added
+				color = { 156 86 108 }
+
 				b_shwemyo = {
 					province = 9572
 
@@ -304,6 +454,11 @@ e_suvarnabhumi = {
 
 					color = { 97 37 92 }
 				}
+			}
+
+			c_myanaung = { # formerly barony of c_hinthada; barony was formerly empty, castle holding added
+				color = { 169 70 128 }
+
 				b_myanaung = {
 					province = 9592
 
@@ -318,11 +473,21 @@ e_suvarnabhumi = {
 
 					color = { 107 71 112 }
 				}
+			}
+
+			c_mong_pai = { # formerly barony of c_toungoo; barony was formerly empty, castle holding added
+				color = { 122 61 129 }
+
 				b_mong_pai = {
 					province = 9594
 
 					color = { 126 69 121 }
 				}
+			}
+
+			c_swa = { # formerly barony of c_toungoo
+				color = { 180 68 165 }
+
 				b_swa = {
 					province = 9595
 
@@ -352,21 +517,41 @@ e_suvarnabhumi = {
 						name_list_burmese = cn_waithali
 					}
 				}
+			}
+
+			c_launggyet = { # formerly barony of c_vaisali
+				color = { 182 114 151 }
+
 				b_launggyet = {
 					province = 9577
 
 					color = { 173 116 149 }
 				}
+			}
+
+			c_mrauk_u = { # formerly barony of c_vaisali
+				color = { 159 49 127 }
+
 				b_mrauk_u = {
 					province = 9578
 
 					color = { 153 57 130 }
 				}
+			}
+
+			c_mahamuni = { # formerly barony of c_vaisali; barony was formerly empty, castle holding added
+				color = { 141 51 94 }
+
 				b_mahamuni = {
 					province = 9579
 
 					color = { 134 54 102 }
 				}
+			}
+
+			c_akyab = { # formerly barony of c_vaisali; barony was formerly empty, castle holding added
+				color = { 138 101 128 }
+
 				b_akyab = {
 					province = 9580
 
@@ -381,6 +566,11 @@ e_suvarnabhumi = {
 
 					color = { 108 62 93 }
 				}
+			}
+
+			c_dianga = { # formerly barony of c_ramu
+				color = { 194 109 126 }
+
 				b_dianga = {
 					province = 9582
 
@@ -395,6 +585,11 @@ e_suvarnabhumi = {
 
 					color = { 161 55 130 }
 				}
+			}
+
+			c_matamuhuri = { # formerly barony of c_thabeik_taung; barony was formerly empty, castle holding added
+				color = { 184 52 110 }
+
 				b_matamuhuri = {
 					province = 9584
 
@@ -409,11 +604,21 @@ e_suvarnabhumi = {
 
 					color = { 139 51 98 }
 				}
+			}
+
+			c_ramree = { # formerly barony of c_sandoway; barony was formerly empty, castle holding added
+				color = { 151 49 70 }
+
 				b_ramree = {
 					province = 9586
 
 					color = { 153 42 75 }
 				}
+			}
+
+			c_an = { # formerly barony of c_sandoway
+				color = { 196 2 78 }
+
 				b_an = {
 					province = 9587
 
@@ -436,16 +641,31 @@ e_suvarnabhumi = {
 
 					color = { 62 51 77 }
 				}
+			}
+
+			c_muttina = { # formerly barony of c_thaton
+				color = { 71 59 98 }
+
 				b_muttina = {
 					province = 9628
 
 					color = { 77 52 91 }
 				}
+			}
+
+			c_mawlamyine = { # formerly barony of c_thaton
+				color = { 103 50 134 }
+
 				b_mawlamyine = {
 					province = 9629
 
 					color = { 103 49 138 }
 				}
+			}
+
+			c_taikkala = { # formerly barony of c_thaton; barony was formerly empty, castle holding added
+				color = { 110 90 161 }
+
 				b_taikkala = {
 					province = 9630
 
@@ -460,6 +680,11 @@ e_suvarnabhumi = {
 
 					color = { 79 52 93 }
 				}
+			}
+
+			c_shwegyin = { # formerly barony of c_sittaung; barony was formerly empty, castle holding added
+				color = { 92 49 117 }
+
 				b_shwegyin = {
 					province = 9638
 
@@ -474,11 +699,21 @@ e_suvarnabhumi = {
 
 					color = { 109 47 146 }
 				}
+			}
+
+			c_tharrawaddy = { # formerly barony of c_pegu
+				color = { 141 28 165 }
+
 				b_tharrawaddy = {
 					province = 9635
 
 					color = { 142 36 160 }
 				}
+			}
+
+			c_phyu = { # formerly barony of c_pegu; barony was formerly empty, castle holding added
+				color = { 129 27 176 }
+
 				b_phyu = {
 					province = 9636
 
@@ -493,16 +728,31 @@ e_suvarnabhumi = {
 
 					color = { 109 43 124 }
 				}
+			}
+
+			c_syriam = { # formerly barony of c_dagon
+				color = { 134 34 141 }
+
 				b_syriam = {
 					province = 9597
 
 					color = { 138 35 134 }
 				}
+			}
+
+			c_krapan = { # formerly barony of c_dagon; barony was formerly empty, castle holding added
+				color = { 149 29 157 }
+
 				b_krapan = {
 					province = 9599
 
 					color = { 144 25 152 }
 				}
+			}
+
+			c_bogale = { # formerly barony of c_dagon; barony was formerly empty, castle holding added
+				color = { 170 13 144 }
+
 				b_bogale = {
 					province = 9626
 
@@ -517,11 +767,21 @@ e_suvarnabhumi = {
 
 					color = { 118 84 140 }
 				}
+			}
+
+			c_myaungmya = { # formerly barony of c_kusumi; barony was formerly empty, castle holding added
+				color = { 142 81 149 }
+
 				b_myaungmya = {
 					province = 9633
 
 					color = { 141 78 154 }
 				}
+			}
+
+			c_negrais = { # formerly barony of c_kusumi; barony was formerly empty, castle holding added
+				color = { 177 68 201 }
+
 				b_negrais = {
 					province = 9631
 
@@ -540,10 +800,20 @@ e_suvarnabhumi = {
 					province = 10970
 					color = { 99 88 108 }
 				}
+			}
+
+			c_mongnawn = { # formerly barony of c_mongnai; barony was formerly empty, castle holding added
+				color = { 105 83 129 }
+
 				b_mongnawn = {
 					province = 10972
 					color = { 115 88 122 }
 				}
+			}
+
+			c_mawkmai = { # formerly barony of c_mongnai; barony was formerly empty, castle holding added
+				color = { 153 82 173 }
+
 				b_mawkmai = {
 					province = 10973
 					color = { 149 86 169 }
@@ -556,14 +826,29 @@ e_suvarnabhumi = {
 					province = 10976
 					color = { 121 101 124 }
 				}
+			}
+
+			c_monghsu = { # formerly barony of c_hsenwi; barony was formerly empty, castle holding added
+				color = { 215 156 192 }
+
 				b_monghsu = {
 					province = 11486
 					color = { 205 164 195 }
 				}
+			}
+
+			c_hsipaw = { # formerly barony of c_hsenwi; barony was formerly empty, castle holding added
+				color = { 157 92 154 }
+
 				b_hsipaw = {
 					province = 10975
 					color = { 151 95 152 }
 				}
+			}
+
+			c_mongmit = { # formerly barony of c_hsenwi; barony was formerly empty, castle holding added
+				color = { 187 148 200 }
+
 				b_mongmit = {
 					province = 11452
 					color = { 193 146 199 }
@@ -576,14 +861,29 @@ e_suvarnabhumi = {
 					province = 10965
 					color = { 131 109 139 }
 				}
+			}
+
+			c_taunggyi_south = { # formerly barony of c_nyaungshwe; barony was formerly empty, castle holding added
+				color = { 141 105 162 }
+
 				b_taunggyi_south = {
 					province = 11493
 					color = { 151 106 153 }
 				}
+			}
+
+			c_laikha = { # formerly barony of c_nyaungshwe; barony was formerly empty, castle holding added
+				color = { 192 97 203 }
+
 				b_laikha = {
 					province = 10971
 					color = { 192 96 200 }
 				}
+			}
+
+			c_mongkung = { # formerly barony of c_nyaungshwe; barony was formerly empty, castle holding added
+				color = { 186 96 169 }
+
 				b_mongkung = {
 					province = 10974
 					color = { 181 91 174 }
@@ -601,10 +901,20 @@ e_suvarnabhumi = {
 					province = 10901
 					color = { 90 71 108 }
 				}
+			}
+
+			c_yongchang_shengxiang = { # formerly barony of c_yongchang_yongchang
+				color = { 118 77 120 }
+
 				b_yongchang_shengxiang = {
 					province = 10899
 					color = { 109 69 122 }
 				}
+			}
+
+			c_yongchang_qingdian = { # formerly barony of c_yongchang_yongchang
+				color = { 135 58 170 }
+
 				b_yongchang_qingdian = {
 					province = 10900
 					color = { 138 60 169 }
@@ -617,10 +927,20 @@ e_suvarnabhumi = {
 					province = 10897
 					color = { 113 69 124 }
 				}
+			}
+
+			c_gengma = { # formerly barony of c_yongchang_jingmadian
+				color = { 131 66 142 }
+
 				b_gengma = {
 					province = 11470
 					color = { 138 64 137 }
 				}
+			}
+
+			c_lincang = { # formerly barony of c_yongchang_jingmadian
+				color = { 190 48 180 }
+
 				b_lincang = {
 					province = 12544
 					color = { 183 46 185 }
@@ -633,10 +953,23 @@ e_suvarnabhumi = {
 					province = 11472
 					color = { 147 56 177 }
 				}
+			}
+
+			c_keng_tung = { # formerly barony of c_moeng_laem; barony was formerly empty, castle holding added
+				color = { 196 33 191 }
+
 				b_keng_tung = {
 					province = 11479
 					color = { 188 43 191 }
 				}
+			}
+
+			c_mong_yang = { # formerly barony of c_moeng_laem; barony was formerly empty, castle holding added
+				color = { 177 18 202 }
+				cultural_names = {
+					name_list_han = cn_mengyang
+				}
+
 				b_mong_yang = {
 					province = 11329
 					color = { 182 27 205 }
@@ -657,10 +990,20 @@ e_suvarnabhumi = {
 					province = 10987
 					color = { 96 55 107 }
 				}
+			}
+
+			c_bumangdian = { # formerly barony of c_momauk; barony was formerly empty, castle holding added
+				color = { 130 55 112 }
+
 				b_bumangdian = {
 					province = 11480
 					color = { 121 51 121 }
 				}
+			}
+
+			c_waingmaw = { # formerly barony of c_momauk; barony was formerly empty, castle holding added
+				color = { 152 89 151 }
+
 				b_waingmaw = {
 					province = 10988
 					color = { 154 95 151 }
@@ -673,10 +1016,20 @@ e_suvarnabhumi = {
 					province = 10989
 					color = { 73 39 74 }
 				}
+			}
+
+			c_danai = { # formerly barony of c_myitkyina; barony was formerly empty, castle holding added
+				color = { 118 37 100 }
+
 				b_danai = {
 					province = 10984
 					color = { 121 38 99 }
 				}
+			}
+
+			c_sumpra_bum = { # formerly barony of c_myitkyina; barony was formerly empty, castle holding added
+				color = { 135 36 112 }
+
 				b_sumpra_bum = {
 					province = 10981
 					color = { 135 30 119 }
@@ -689,14 +1042,29 @@ e_suvarnabhumi = {
 					province = 10982
 					color = { 102 32 108 }
 				}
+			}
+
+			c_hpakant = { # formerly barony of c_monyin; barony was formerly empty, castle holding added
+				color = { 130 16 114 }
+
 				b_hpakant = {
 					province = 10983
 					color = { 122 25 107 }
 				}
+			}
+
+			c_mogaung = { # formerly barony of c_monyin; barony was formerly empty, castle holding added
+				color = { 174 10 143 }
+
 				b_mogaung = {
 					province = 10985
 					color = { 169 0 150 }
 				}
+			}
+
+			c_shwegu = { # formerly barony of c_monyin; barony was formerly empty, castle holding added
+				color = { 146 0 101 }
+
 				b_shwegu = {
 					province = 10986
 					color = { 150 2 110 }
@@ -709,10 +1077,20 @@ e_suvarnabhumi = {
 					province = 10979
 					color = { 86 27 80 }
 				}
+			}
+
+			c_nongmun = { # formerly barony of c_putao; barony was formerly empty, castle holding added
+				color = { 164 49 107 }
+
 				b_nongmun = {
 					province = 10977
 					color = { 167 51 111 }
 				}
+			}
+
+			c_hkawlanghu = { # formerly barony of c_putao; barony was formerly empty, castle holding added
+				color = { 139 0 112 }
+
 				b_hkawlanghu = {
 					province = 10978
 					color = { 147 2 104 }
@@ -725,18 +1103,38 @@ e_suvarnabhumi = {
 					province = 11481
 					color = { 98 59 102 }
 				}
+			}
+
+			c_nujiang_lisu = { # formerly barony of c_nandian; barony was formerly empty, castle holding added
+				color = { 193 99 159 }
+
 				b_nujiang_lisu = {
 					province = 10991
 					color = { 183 103 161 }
 				}
+			}
+
+			c_chihpwi = { # formerly barony of c_nandian; barony was formerly empty, castle holding added
+				color = { 171 46 154 }
+
 				b_chihpwi = {
 					province = 10990
 					color = { 163 44 151 }
 				}
+			}
+
+			c_sawlaw = { # formerly barony of c_nandian; barony was formerly empty, castle holding added
+				color = { 152 40 109 }
+
 				b_sawlaw = {
 					province = 10980
 					color = { 144 42 118 }
 				}
+			}
+
+			c_kokang = { # formerly barony of c_nandian; barony was formerly empty, castle holding added
+				color = { 153 84 160 }
+
 				b_kokang = {
 					province = 11473
 					color = { 158 82 152 }
@@ -761,10 +1159,20 @@ e_suvarnabhumi = {
 					province = 10822
 					color = { 172 96 5 }
 				}
+			}
+
+			c_chan_sen = { # formerly barony of c_lop_buri
+				color = { 255 118 4 }
+
 				b_chan_sen = {
 					province = 10968
 					color = { 255 108 6 }
 				}
+			}
+
+			c_sri_thep = { # formerly barony of c_lop_buri
+				color = { 250 64 7 }
+
 				b_sri_thep = {
 					province = 10910
 					color = { 255 62 6 }
@@ -777,10 +1185,20 @@ e_suvarnabhumi = {
 					province = 10821
 					color = { 189 63 5 }
 				}
+			}
+
+			c_uthai_thani = { # formerly barony of c_khu_bua
+				color = { 254 52 12 }
+
 				b_uthai_thani = {
 					province = 10969
 					color = { 245 48 6 }
 				}
+			}
+
+			c_mueang_sing = { # formerly barony of c_khu_bua
+				color = { 237 95 5 }
+
 				b_mueang_sing = {
 					province = 12505
 					color = { 228 86 4 }
@@ -793,19 +1211,34 @@ e_suvarnabhumi = {
 					province = 10911
 					color = { 135 107 9 }
 				}
+				
+			}
+
+			c_bangkok = { # formerly barony of c_nakhon_pathom
+				color = { 207 94 8 }
+
 				b_bangkok = {
 					province = 10950
 					color = { 215 92 7 }
 				}
+			}
+
+			c_ayuthia = { # formerly barony of c_nakhon_pathom
+				color = { 228 128 0 }
+
 				b_ayuthia = {
 					province = 10994
 					color = { 234 135 5 }
 				}
+			}
+
+			c_u_thong = { # formerly barony of c_nakhon_pathom
+				color = { 178 114 3 }
+
 				b_u_thong = {
 					province = 12852
 					color = { 183 120 6 }
 				}
-				
 			}
 		}
 		d_muang_sua = {
@@ -820,14 +1253,29 @@ e_suvarnabhumi = {
 					province = 10893
 					color = { 181 113 3 }
 				}
+			}
+
+			c_sainyabuli = { # formerly barony of c_luang_prabang; barony was formerly empty, castle holding added
+				color = { 255 135 11 }
+
 				b_sainyabuli = {
 					province = 12503
 					color = { 255 141 3 }
 				}
+			}
+
+			c_muang_ngoi = { # formerly barony of c_luang_prabang; barony was formerly empty, castle holding added
+				color = { 246 82 14 }
+
 				b_muang_ngoi = {
 					province = 11467
 					color = { 248 86 4 }
 				}
+			}
+
+			c_muang_souy = { # formerly barony of c_luang_prabang
+				color = { 247 95 0 }
+
 				b_muang_souy = {
 					province = 10967
 					color = { 255 89 3 }
@@ -839,6 +1287,14 @@ e_suvarnabhumi = {
 					province = 11485
 					color = { 106 60 6 }
 				}
+			}
+
+			c_moeng_phong = { # formerly barony of c_chiang_khaeng; barony was formerly empty, castle holding added
+				color = { 162 80 6 }
+				cultural_names = {
+					name_list_han = cn_mengpeng
+				}
+
 				b_moeng_phong = {
 					province = 12879
 					color = { 156 89 7 }
@@ -846,6 +1302,11 @@ e_suvarnabhumi = {
 						name_list_han = cn_mengpeng
 					}
 				}
+			}
+
+			c_pak_beng = { # formerly barony of c_chiang_khaeng
+				color = { 109 108 4 }
+
 				b_pak_beng = {
 					province = 11451
 					color = { 103 114 6 }
@@ -858,10 +1319,20 @@ e_suvarnabhumi = {
 					province = 12502
 					color = { 244 64 4 }
 				}
+			}
+
+			c_muang_thong = { # formerly barony of c_nan_asia; barony was formerly empty, castle holding added
+				color = { 203 63 13 }
+
 				b_muang_thong = {
 					province = 10945
 					color = { 203 65 3 }
 				}
+			}
+
+			c_chiang_klang = { # formerly barony of c_nan_asia
+				color = { 154 75 0 }
+
 				b_chiang_klang = {
 					province = 10962
 					color = { 156 80 4 }
@@ -874,10 +1345,20 @@ e_suvarnabhumi = {
 					province = 10898
 					color = { 255 66 5 }
 				}
+			}
+
+			c_mong_hang = { # formerly barony of c_ngoenyang
+				color = { 211 60 15 }
+
 				b_mong_hang = {
 					province = 10896
 					color = { 215 52 8 }
 				}
+			}
+
+			c_chiang_rai = { # formerly barony of c_ngoenyang; barony was formerly empty, castle holding added
+				color = { 179 86 14 }
+
 				b_chiang_rai = {
 					province = 12501
 					color = { 180 79 7 }
@@ -896,10 +1377,20 @@ e_suvarnabhumi = {
 					province = 12504
 					color = { 113 125 3 }
 				}
+			}
+
+			c_kamphaeng_phet = { # formerly barony of c_chakangrao
+				color = { 130 184 0 }
+
 				b_kamphaeng_phet = {
 					province = 10955
 					color = { 135 187 2 }
 				}
+			}
+
+			c_thap_chumphon = { # formerly barony of c_chakangrao; barony was formerly empty, castle holding added
+				color = { 163 159 0 }
+
 				b_thap_chumphon = {
 					province = 12851
 					color = { 167 149 3 }
@@ -912,14 +1403,29 @@ e_suvarnabhumi = {
 					province = 10956
 					color = { 148 255 3 }
 				}
+			}
+
+			c_phitsanulok = { # formerly barony of c_phetchabun
+				color = { 115 178 9 }
+
 				b_phitsanulok = {
 					province = 10953
 					color = { 116 168 3 }
 				}
+			}
+
+			c_phichit = { # formerly barony of c_phetchabun; barony was formerly empty, castle holding added
+				color = { 89 238 8 }
+
 				b_phichit = {
 					province = 10954
 					color = { 95 233 3 }
 				}
+			}
+
+			c_srideb = { # formerly barony of c_phetchabun; barony was formerly empty, castle holding added
+				color = { 164 152 0 }
+
 				b_srideb = {
 					province = 10818
 					color = { 167 145 4 }
@@ -932,14 +1438,29 @@ e_suvarnabhumi = {
 					province = 10961
 					color = { 168 112 6 }
 				}
+			}
+
+			c_si_satchanalai = { # formerly barony of c_sukhothai; barony was formerly empty, castle holding added
+				color = { 201 178 4 }
+
 				b_si_satchanalai = { # Phichai / Sawangkaburi
 					province = 12854
 					color = { 211 187 6 }
 				}
+			}
+
+			c_sawangkaburi = { # formerly barony of c_sukhothai
+				color = { 222 116 15 }
+
 				b_sawangkaburi = { # Phichai / Sawangkaburi
 					province = 10963
 					color = { 231 121 5 }
 				}
+			}
+
+			c_ban_lan = { # formerly barony of c_sukhothai; barony was formerly empty, castle holding added
+				color = { 151 184 9 }
+
 				b_ban_lan = {
 					province = 12857
 					color = { 159 174 6 }
@@ -955,10 +1476,20 @@ e_suvarnabhumi = {
 					province = 10952
 					color = { 254 246 2 }
 				}
+			}
+
+			c_phayao = { # formerly barony of c_lampang; barony was formerly empty, castle holding added
+				color = { 255 180 8 }
+
 				b_phayao = { # Phichai / Sawangkaburi
 					province = 12855
 					color = { 255 172 3 }
 				}
+			}
+
+			c_phrae = { # formerly barony of c_lampang
+				color = { 155 213 0 }
+
 				b_phrae = {
 					province = 11448
 					color = { 159 212 4 }
@@ -978,16 +1509,31 @@ e_suvarnabhumi = {
 
 					color = { 213 128 5 }
 				}
+			}
+
+			c_THAI_Chumpon = { # formerly barony of c_THAI_phetchaburi
+				color = { 255 83 4 }
+
 				b_THAI_Chumpon = {
 					province = 11434
 
 					color = { 255 87 5 }
 				}
+			}
+
+			c_THAI_Singkhon = { # formerly barony of c_THAI_phetchaburi; barony was formerly empty, castle holding added
+				color = { 245 137 8 }
+
 				b_THAI_Singkhon = {
 					province = 11435
 
 					color = { 255 132 5 }
 				}
+			}
+
+			c_THAI_Na_Rang = { # formerly barony of c_THAI_phetchaburi; barony was formerly empty, castle holding added
+				color = { 173 124 0 }
+
 				b_THAI_Na_Rang = {
 					province = 11436
 
@@ -1003,11 +1549,21 @@ e_suvarnabhumi = {
 
 					color = { 239 155 3 }
 				}
+			}
+
+			c_THAI_Mergui = { # formerly barony of c_THAI_tenasserim
+				color = { 255 212 10 }
+
 				b_THAI_Mergui = {
 					province = 11433
 
 					color = { 255 204 3 }
 				}
+			}
+
+			c_THAI_Kra_Buri = { # formerly barony of c_THAI_tenasserim
+				color = { 182 147 0 }
+
 				b_THAI_Kra_Buri = {
 					province = 11431
 
@@ -1021,10 +1577,20 @@ e_suvarnabhumi = {
 					province = 10995
 					color = { 147 116 6 }
 				}
+			}
+
+			c_dawei = { # formerly barony of c_thanbyuzayat
+				color = { 206 100 1 }
+
 				b_dawei = {
 					province = 10996
 					color = { 202 94 8 }
 				}
+			}
+
+			c_ye = { # formerly barony of c_thanbyuzayat; barony was formerly empty, castle holding added
+				color = { 213 176 0 }
+
 				b_ye = {
 					province = 10997
 					color = { 207 182 6 }
@@ -1042,14 +1608,29 @@ e_suvarnabhumi = {
 					province = 11449
 					color = { 90 174 3 }
 				}
+			}
+
+			c_mueang_tak = { # formerly barony of c_hlaingbwe
+				color = { 132 123 0 }
+
 				b_mueang_tak = {
 					province = 11447
 					color = { 132 120 3 }
 				}
+			}
+
+			c_mae_sot = { # formerly barony of c_hlaingbwe; barony was formerly empty, castle holding added
+				color = { 171 137 7 }
+
 				b_mae_sot = {
 					province = 10964
 					color = { 162 147 3 }
 				}
+			}
+
+			c_hot = { # formerly barony of c_hlaingbwe; barony was formerly empty, castle holding added
+				color = { 129 186 4 }
+
 				b_hot = {
 					province = 11497
 					color = { 134 178 5 }
@@ -1062,14 +1643,29 @@ e_suvarnabhumi = {
 					province = 11441
 					color = { 67 64 5 }
 				}
+			}
+
+			c_chiang_mai = { # formerly barony of c_haripunjaya
+				color = { 103 100 11 }
+
 				b_chiang_mai = {
 					province = 11450
 					color = { 103 105 4 }
 				}
+			}
+
+			c_chom_thong = { # formerly barony of c_haripunjaya; barony was formerly empty, castle holding added
+				color = { 126 61 11 }
+
 				b_chom_thong = {
 					province = 11495
 					color = { 128 60 4 }
 				}
+			}
+
+			c_phrao = { # formerly barony of c_haripunjaya; barony was formerly empty, castle holding added
+				color = { 124 57 7 }
+
 				b_phrao = {
 					province = 12856
 					color = { 118 61 6 }
@@ -1082,10 +1678,20 @@ e_suvarnabhumi = {
 					province = 10960
 					color = { 139 84 5 }
 				}
+			}
+
+			c_pai = { # formerly barony of c_mae_hong_son; barony was formerly empty, castle holding added
+				color = { 202 94 0 }
+
 				b_pai = {
 					province = 11494
 					color = { 196 97 5 }
 				}
+			}
+
+			c_karen = { # formerly barony of c_mae_hong_son
+				color = { 155 129 8 }
+
 				b_karen = {
 					province = 11496
 					color = { 163 136 3 }
@@ -1114,6 +1720,14 @@ e_suvarnabhumi = {
 						name_list_han = cn_jinglong
 					}
 				}
+			}
+
+			c_mong_la = { # formerly barony of c_chiang_rung
+				color = { 165 144 5 }
+				cultural_names = {
+					name_list_han = cn_mengla
+				}
+
 				b_mong_la = {
 					province = 10895
 					color = { 157 151 4 }
@@ -1121,10 +1735,23 @@ e_suvarnabhumi = {
 						name_list_han = cn_mengla
 					}
 				}
+			}
+
+			c_chiang_coeng = { # formerly barony of c_chiang_rung; barony was formerly empty, castle holding added
+				color = { 255 214 4 }
+
 				b_chiang_coeng = { 
 					province = 12540
 					color = { 255 215 6 }
 				}
+			}
+
+			c_moeng_hing = { # formerly barony of c_chiang_rung; barony was formerly empty, castle holding added
+				color = { 178 101 5 }
+				cultural_names = {
+					name_list_han = cn_mengling
+				}
+
 				b_moeng_hing = { #Moeng Hing / Puteng / Mengling
 					province = 10892
 					color = { 181 108 5 }
@@ -1132,6 +1759,11 @@ e_suvarnabhumi = {
 						name_list_han = cn_mengling
 					}
 				}
+			}
+
+			c_moeng_cae = { # formerly barony of c_chiang_rung
+				color = { 206 205 0 }
+
 				b_moeng_cae = { 
 					province = 11471
 					color = { 205 213 4 }
@@ -1150,14 +1782,29 @@ e_suvarnabhumi = {
 						name_list_han = cn_menglong
 					}
 				}
+			}
+
+			c_muang_u = { # formerly barony of c_moeng_long
+				color = { 183 95 10 }
+
 				b_muang_u = {
 					province = 11484
 					color = { 191 96 2 }
 				}
+			}
+
+			c_muang_sing = { # formerly barony of c_moeng_long; barony was formerly empty, castle holding added
+				color = { 133 106 0 }
+
 				b_muang_sing = {
 					province = 12541
 					color = { 143 110 3 }
 				}
+			}
+
+			c_chiang_tong = { # formerly barony of c_moeng_long; barony was formerly empty, castle holding added
+				color = { 154 52 0 }
+
 				b_chiang_tong = { #AKA later Zhengdong
 					province = 11483
 					color = { 156 58 2 }
@@ -1284,10 +1931,20 @@ e_kambuja = {
 					province = 10912
 					color = { 0 42 185 }
 				}
+			}
+
+			c_soc_trang = { # formerly barony of c_ca_mau
+				color = { 3 36 120 }
+
 				b_soc_trang = {
 					province = 10913
 					color = { 0 37 122 }
 				}
+			}
+
+			c_oc_eo = { # formerly barony of c_ca_mau
+				color = { 0 59 218 }
+
 				b_oc_eo = {
 					province = 10813
 					color = { 0 66 223 }
@@ -1300,10 +1957,20 @@ e_kambuja = {
 					province = 10914
 					color = { 0 73 255 }
 				}
+			}
+
+			c_ba_tri = { # formerly barony of c_binh_dai
+				color = { 0 93 224 }
+
 				b_ba_tri = {
 					province = 10915
 					color = { 0 101 219 }
 				}
+			}
+
+			c_thanh_phu = { # formerly barony of c_binh_dai
+				color = { 2 66 194 }
+
 				b_thanh_phu = {
 					province = 10916
 					color = { 0 56 188 }
@@ -1316,14 +1983,29 @@ e_kambuja = {
 					province = 10835
 					color = { 0 104 171 }
 				}
+			}
+
+			c_go_cong = { # formerly barony of c_baigaur
+				color = { 0 76 101 }
+
 				b_go_cong = {
 					province = 10917
 					color = { 0 82 92 }
 				}
+			}
+
+			c_phuoc_tuy = { # formerly barony of c_baigaur
+				color = { 0 101 137 }
+
 				b_phuoc_tuy = {
 					province = 10920
 					color = { 0 108 130 }
 				}
+			}
+
+			c_dinh_tuong = { # formerly barony of c_baigaur; barony was formerly empty, castle holding added
+				color = { 0 59 142 }
+
 				b_dinh_tuong = {
 					province = 10923
 					color = { 0 56 135 }
@@ -1341,10 +2023,20 @@ e_kambuja = {
 					province = 10924
 					color = { 0 58 141 }
 				}
+			}
+
+			c_binh_long_2 = { # formerly barony of c_binh_long
+				color = { 0 32 184 }
+
 				b_binh_long_2 = {
 					province = 12506
 					color = { 0 42 186 }
 				}
+			}
+
+			c_xuan_loc = { # formerly barony of c_binh_long
+				color = { 10 88 184 }
+
 				b_xuan_loc = {
 					province = 10918
 					color = { 0 82 177 }
@@ -1357,14 +2049,29 @@ e_kambuja = {
 					province = 10809
 					color = { 0 37 88 }
 				}
+			}
+
+			c_indrapura_khmer = { # formerly barony of c_vyadhapura
+				color = { 6 62 64 }
+
 				b_indrapura_khmer = { #Later Banteay Prei Nokor
 					province = 10808
 					color = { 0 66 57 }
 				}
+			}
+
+			c_svay_rieng = { # formerly barony of c_vyadhapura
+				color = { 0 42 113 }
+
 				b_svay_rieng = {
 					province = 10930
 					color = { 0 44 105 }
 				}
+			}
+
+			c_kien_phong = { # formerly barony of c_vyadhapura
+				color = { 0 39 78 }
+
 				b_kien_phong = {
 					province = 10922
 					color = { 0 39 73 }
@@ -1377,10 +2084,20 @@ e_kambuja = {
 					province = 10807
 					color = { 0 71 58 }
 				}
+			}
+
+			c_tay_ninh = { # formerly barony of c_kracheh_nokor
+				color = { 1 44 102 }
+
 				b_tay_ninh = {
 					province = 10919
 					color = { 0 38 96 }
 				}
+			}
+
+			c_binh_long_3 = { # formerly barony of c_kracheh_nokor; barony was formerly empty, castle holding added
+				color = { 4 61 63 }
+
 				b_binh_long_3 = {
 					province = 12507
 					color = { 0 55 68 }
@@ -1397,10 +2114,20 @@ e_kambuja = {
 					province = 10816
 					color = { 0 40 158 }
 				}
+			}
+
+			c_krung_poi_pet = { # formerly barony of c_angkor
+				color = { 4 49 248 }
+
 				b_krung_poi_pet = {
 					province = 11438
 					color = { 0 52 252 }
 				}
+			}
+
+			c_tribhuvanamaheshvara = { # formerly barony of c_angkor
+				color = { 0 22 219 }
+
 				b_tribhuvanamaheshvara = { #Banteay Srei
 					province = 10819
 					color = { 0 28 220 }
@@ -1413,10 +2140,20 @@ e_kambuja = {
 					province = 12511
 					color = { 0 42 131 }
 				}
+			}
+
+			c_surin = { # formerly barony of c_dong_si_mahosot
+				color = { 0 32 233 }
+
 				b_surin = {
 					province = 10943
 					color = { 0 41 225 }
 				}
+			}
+
+			c_khorat = { # formerly barony of c_dong_si_mahosot
+				color = { 0 61 191 }
+
 				b_khorat = { #AKA later Nakhon Ratschasima
 					province = 10937
 					color = { 0 65 187 }
@@ -1430,10 +2167,20 @@ e_kambuja = {
 					province = 10804
 					color = { 0 29 114 }
 				}
+			}
+
+			c_hanchei = { # formerly barony of c_sambhupura
+				color = { 0 17 164 }
+
 				b_hanchei = {
 					province = 10814
 					color = { 0 25 155 }
 				}
+			}
+
+			c_preah_khan = { # formerly barony of c_sambhupura; barony was formerly empty, castle holding added
+				color = { 4 38 156 }
+
 				b_preah_khan = {
 					province = 10803
 					color = { 0 36 155 }
@@ -1446,14 +2193,29 @@ e_kambuja = {
 					province = 10802
 					color = { 0 23 147 }
 				}
+			}
+
+			c_lingapura = { # formerly barony of c_prea_vihear
+				color = { 3 28 216 }
+
 				b_lingapura = { #Lingapura & Shrestrapura
 					province = 10817
 					color = { 0 26 226 }
 				}
+			}
+
+			c_choam_khsant = { # formerly barony of c_prea_vihear
+				color = { 0 34 184 }
+
 				b_choam_khsant = {
 					province = 10936
 					color = { 0 40 184 }
 				}
+			}
+
+			c_si_sa_ket = { # formerly barony of c_prea_vihear; barony was formerly empty, castle holding added
+				color = { 0 22 255 }
+
 				b_si_sa_ket = {
 					province = 10942
 					color = { 0 29 254 }
@@ -1466,6 +2228,11 @@ e_kambuja = {
 					province = 10908
 					color = { 0 34 129 }
 				}
+			}
+
+			c_phnom_dek = { # formerly barony of c_koh_ker
+				color = { 7 55 100 }
+
 				b_phnom_dek = {
 					province = 10933
 					color = { 0 56 90 }
@@ -1482,10 +2249,20 @@ e_kambuja = {
 					province = 10931
 					color = { 0 25 169 }
 				}
+			}
+
+			c_ea_sup = { # formerly barony of c_ratanakiri
+				color = { 0 36 121 }
+
 				b_ea_sup = {
 					province = 11000
 					color = { 0 46 128 }
 				}
+			}
+
+			c_mondulkiri = { # formerly barony of c_ratanakiri; barony was formerly empty, castle holding added
+				color = { 7 43 226 }
+
 				b_mondulkiri = {
 					province = 10929
 					color = { 0 48 222 }
@@ -1498,10 +2275,20 @@ e_kambuja = {
 					province = 10805
 					color = { 0 46 83 }
 				}
+			}
+
+			c_sambor = { # formerly barony of c_stung_treng
+				color = { 9 35 148 }
+
 				b_sambor = {
 					province = 10806
 					color = { 0 37 147 }
 				}
+			}
+
+			c_pakse = { # formerly barony of c_stung_treng; barony was formerly empty, castle holding added
+				color = { 1 47 111 }
+
 				b_pakse = {
 					province = 10949
 					color = { 0 48 113 }
@@ -1514,10 +2301,20 @@ e_kambuja = {
 					province = 10925
 					color = { 0 96 76 }
 				}
+			}
+
+			c_phu_bon = { # formerly barony of c_pleiku
+				color = { 0 61 108 }
+
 				b_phu_bon = {
 					province = 10926
 					color = { 0 70 109 }
 				}
+			}
+
+			c_plei_doch = { # formerly barony of c_pleiku; barony was formerly empty, castle holding added
+				color = { 0 53 72 }
+
 				b_plei_doch = {
 					province = 10999
 					color = { 0 53 65 }
@@ -1534,14 +2331,29 @@ e_kambuja = {
 					province = 10811
 					color = { 0 37 148 }
 				}
+			}
+
+			c_maha_rosei = { # formerly barony of c_angkor_borey
+				color = { 0 39 91 }
+
 				b_maha_rosei = {
 					province = 10810
 					color = { 0 48 94 }
 				}
+			}
+
+			c_bayang = { # formerly barony of c_angkor_borey
+				color = { 2 58 141 }
+
 				b_bayang = {
 					province = 10812
 					color = { 0 50 139 }
 				}
+			}
+
+			c_phnom_penh = { # formerly barony of c_angkor_borey; barony was formerly empty, castle holding added
+				color = { 0 20 150 }
+
 				b_phnom_penh = {
 					province = 10815
 					color = { 0 28 153 }
@@ -1554,10 +2366,20 @@ e_kambuja = {
 					province = 10823
 					color = { 0 37 173 }
 				}
+			}
+
+			c_kompong_saom = { # formerly barony of c_botum_sakor
+				color = { 4 47 131 }
+
 				b_kompong_saom = {
 					province = 10824
 					color = { 0 38 126 }
 				}
+			}
+
+			c_kum_pak_khlang = { # formerly barony of c_botum_sakor
+				color = { 7 38 208 }
+
 				b_kum_pak_khlang = {
 					province = 11461
 					color = { 0 41 217 }
@@ -1570,14 +2392,29 @@ e_kambuja = {
 					province = 10927
 					color = { 0 32 187 }
 				}
+			}
+
+			c_kampong_chhnang = { # formerly barony of c_pursat
+				color = { 4 44 122 }
+
 				b_kampong_chhnang = {
 					province = 10928
 					color = { 0 51 125 }
 				}
+			}
+
+			c_sa_kaeo = { # formerly barony of c_pursat; barony was formerly empty, castle holding added
+				color = { 2 45 231 }
+
 				b_sa_kaeo = {
 					province = 10993
 					color = { 0 42 230 }
 				}
+			}
+
+			c_battambang = { # formerly barony of c_pursat
+				color = { 0 39 162 }
+
 				b_battambang = {
 					province = 10932
 					color = { 0 31 157 }
@@ -1590,14 +2427,29 @@ e_kambuja = {
 					province = 10935
 					color = { 0 34 182 }
 				}
+			}
+
+			c_rayong = { # formerly barony of c_mueang_phra_rot
+				color = { 0 18 121 }
+
 				b_rayong = {
 					province = 10934
 					color = { 0 26 118 }
 				}
+			}
+
+			c_chachoengsoo = { # formerly barony of c_mueang_phra_rot
+				color = { 2 36 232 }
+
 				b_chachoengsoo = {
 					province = 10992
 					color = { 0 33 225 }
 				}
+			}
+
+			c_trat = { # formerly barony of c_mueang_phra_rot; barony was formerly empty, castle holding added
+				color = { 0 32 227 }
+
 				b_trat = {
 					province = 10951
 					color = { 0 25 220 }
@@ -1618,14 +2470,29 @@ e_kambuja = {
 					province = 11440
 					color = { 17 50 52 }
 				}
+			}
+
+			c_attapeu = { # formerly barony of c_sanasomboon
+				color = { 23 95 41 }
+
 				b_attapeu = {
 					province = 11459
 					color = { 17 92 32 }
 				}
+			}
+
+			c_salavan = { # formerly barony of c_sanasomboon; barony was formerly empty, castle holding added
+				color = { 18 60 45 }
+
 				b_salavan = {
 					province = 11460
 					color = { 20 51 46 }
 				}
+			}
+
+			c_mouang_camphon = { # formerly barony of c_sanasomboon; barony was formerly empty, castle holding added
+				color = { 16 46 35 }
+
 				b_mouang_camphon = {
 					province = 10948
 					color = { 25 53 31 }
@@ -1638,18 +2505,38 @@ e_kambuja = {
 					province = 10820
 					color = { 37 62 69 }
 				}
+			}
+
+			c_ban_pang = { # formerly barony of c_vien_chan
+				color = { 36 100 53 }
+
 				b_ban_pang = {
 					province = 10946
 					color = { 29 104 56 }
 				}
+			}
+
+			c_vang_vieng = { # formerly barony of c_vien_chan; barony was formerly empty, castle holding added
+				color = { 32 84 72 }
+
 				b_vang_vieng = {
 					province = 10966
 					color = { 34 89 68 }
 				}
+			}
+
+			c_muang_fuang = { # formerly barony of c_vien_chan; barony was formerly empty, castle holding added
+				color = { 41 91 56 }
+
 				b_muang_fuang = {
 					province = 12542
 					color = { 40 100 64 }
 				}
+			}
+
+			c_muang_khoun = { # formerly barony of c_vien_chan; barony was formerly empty, castle holding added
+				color = { 23 64 70 }
+
 				b_muang_khoun = {
 					province = 12543
 					color = { 29 74 60 }
@@ -1662,14 +2549,29 @@ e_kambuja = {
 					province = 11465
 					color = { 32 68 30 }
 				}
+			}
+
+			c_ban_nathan = { # formerly barony of c_salo_tai
+				color = { 22 74 33 }
+
 				b_ban_nathan = {
 					province = 11466
 					color = { 31 74 31 }
 				}
+			}
+
+			c_hinboun = { # formerly barony of c_salo_tai; barony was formerly empty, castle holding added
+				color = { 22 42 31 }
+
 				b_hinboun = {
 					province = 11462
 					color = { 22 49 32 }
 				}
+			}
+
+			c_borikham = { # formerly barony of c_salo_tai; barony was formerly empty, castle holding added
+				color = { 31 87 32 }
+
 				b_borikham = {
 					province = 11463
 					color = { 33 84 23 }
@@ -1686,10 +2588,20 @@ e_kambuja = {
 					province = 12512
 					color = { 26 59 62 }
 				}
+			}
+
+			c_phimai = { # formerly barony of c_canasha
+				color = { 24 101 46 }
+
 				b_phimai = { #Bhimapura
 					province = 11442
 					color = { 16 102 44 }
 				}
+			}
+
+			c_chaiyaphum = { # formerly barony of c_canasha
+				color = { 30 77 45 }
+
 				b_chaiyaphum = {
 					province = 10998
 					color = { 24 67 45 }
@@ -1702,18 +2614,38 @@ e_kambuja = {
 					province = 11443
 					color = { 24 87 95 }
 				}
+			}
+
+			c_nong_bua = { # formerly barony of c_ku_kaeo
+				color = { 27 57 119 }
+
 				b_nong_bua = {
 					province = 11444
 					color = { 32 49 127 }
 				}
+			}
+
+			c_nong_bua_lam_phu = { # formerly barony of c_ku_kaeo
+				color = { 26 48 86 }
+
 				b_nong_bua_lam_phu = {
 					province = 10959
 					color = { 21 46 81 }
 				}
+			}
+
+			c_nong_khai = { # formerly barony of c_ku_kaeo
+				color = { 24 76 111 }
+
 				b_nong_khai = {
 					province = 10947
 					color = { 25 71 118 }
 				}
+			}
+
+			c_loei = { # formerly barony of c_ku_kaeo; barony was formerly empty, castle holding added
+				color = { 37 56 93 }
+
 				b_loei = {
 					province = 10944
 					color = { 29 59 85 }
@@ -1726,10 +2658,20 @@ e_kambuja = {
 					province = 10941
 					color = { 36 112 58 }
 				}
+			}
+
+			c_sakhon_nakhon = { # formerly barony of c_mukdahan
+				color = { 13 140 87 }
+
 				b_sakhon_nakhon = {
 					province = 10938
 					color = { 23 145 89 }
 				}
+			}
+
+			c_bueng_kan = { # formerly barony of c_mukdahan; barony was formerly empty, castle holding added
+				color = { 19 79 74 }
+
 				b_bueng_kan = {
 					province = 10939
 					color = { 29 75 74 }
@@ -1742,10 +2684,20 @@ e_kambuja = {
 					province = 10940
 					color = { 31 94 73 }
 				}
+			}
+
+			c_ubon_ratchathani_northwest = { # formerly barony of c_ubon_ratchathani
+				color = { 32 45 100 }
+
 				b_ubon_ratchathani_northwest = {
 					province = 11498
 					color = { 29 49 98 }
 				}
+			}
+
+			c_phon_sai = { # formerly barony of c_ubon_ratchathani; barony was formerly empty, castle holding added
+				color = { 31 59 49 }
+
 				b_phon_sai = {
 					province = 11439
 					color = { 24 50 58 }
@@ -1758,10 +2710,20 @@ e_kambuja = {
 					province = 10909
 					color = { 31 101 82 }
 				}
+			}
+
+			c_maha_sarakham = { # formerly barony of c_muang_fa_daet
+				color = { 40 63 67 }
+
 				b_maha_sarakham = {
 					province = 10957
 					color = { 30 57 60 }
 				}
+			}
+
+			c_khon_kaen = { # formerly barony of c_muang_fa_daet; barony was formerly empty, castle holding added
+				color = { 16 82 97 }
+
 				b_khon_kaen = {
 					province = 10958
 					color = { 26 75 87 }
@@ -1797,6 +2759,17 @@ e_kambuja = {
 						name_list_mon = cn_champa_indrapura
 					}
 				}
+			}
+
+			c_my_son = { # formerly barony of c_indrapura
+				color = { 63 46 134 }
+				cultural_names = {
+					name_list_cham = cn_champa_mahaparvata
+					name_list_khmer = cn_champa_mahaparvata
+					name_list_mon = cn_champa_mahaparvata
+					#unsure it's the original cham name
+				}
+
 				b_my_son = {
 					province = 10831
 					color = { 60 48 124 }
@@ -1808,6 +2781,16 @@ e_kambuja = {
 						#unsure it's the original cham name
 					}
 				}
+			}
+
+			c_quang_ngai = { # formerly barony of c_indrapura; barony was formerly empty, castle holding added
+				color = { 42 54 156 }
+				cultural_names = {
+					name_list_cham = cn_champa_bingi
+					name_list_khmer = cn_champa_bingi
+					name_list_mon = cn_champa_bingi
+				}
+
 				b_quang_ngai = {
 					province = 10829
 					color = { 41 53 163 }
@@ -1826,10 +2809,25 @@ e_kambuja = {
 					province = 10828
 					color = { 95 58 171 }
 				}
+			}
+
+			c_tan_xuyen = { # formerly barony of c_simhapura
+				color = { 76 83 136 }
+
 				b_tan_xuyen = {
 					province = 11464
 					color = { 82 91 138 }
 				}
+			}
+
+			c_hve = { # formerly barony of c_simhapura
+				color = { 84 47 125 }
+				cultural_names = {
+					name_list_cham = cn_champa_kandarapura
+					name_list_khmer = cn_champa_kandarapura
+					name_list_mon = cn_champa_kandarapura
+				}
+
 				b_hve = {
 					province = 10833
 					color = { 76 49 132 }
@@ -1852,10 +2850,20 @@ e_kambuja = {
 					province = 10836
 					color = { 79 97 98 }
 				}
+			}
+
+			c_dia_ly = { # formerly barony of c_ma_linh
+				color = { 46 62 120 }
+
 				b_dia_ly = {
 					province = 10837
 					color = { 44 53 128 }
 				}
+			}
+
+			c_bo_chinh = { # formerly barony of c_ma_linh
+				color = { 78 99 149 }
+
 				b_bo_chinh = {
 					province = 10838
 					color = { 77 103 151 }
@@ -1884,10 +2892,26 @@ e_kambuja = {
 						name_list_vietnamese = cn_do_ban
 					}
 				}
+			}
+
+			c_tay_son = { # formerly barony of c_vijaya; barony was formerly empty, castle holding added
+				color = { 150 40 177 }
+
 				b_tay_son = {
 					province = 12880
 					color = { 142 38 185 }
 				}
+			}
+
+			c_banh_it = { # formerly barony of c_vijaya
+				color = { 175 50 243 }
+				cultural_names = {
+					name_list_cham = cn_champa_rajatagopurani
+					name_list_khmer = cn_champa_rajatagopurani
+					name_list_mon = cn_champa_rajatagopurani
+					#made up name, unsure of original name so we translate to sanskrit one of their current names "Silver Towers"
+				}
+
 				b_banh_it = {
 					province = 12510
 					color = { 181 51 241 }
@@ -1907,10 +2931,20 @@ e_kambuja = {
 					province = 10826
 					color = { 98 52 182 }
 				}
+			}
+
+			c_aya_ru = { # formerly barony of c_kauthara; barony was formerly empty, castle holding added
+				color = { 86 77 129 }
+
 				b_aya_ru = {
 					province = 10832
 					color = { 83 67 139 }
 				}
+			}
+
+			c_nhan = { # formerly barony of c_kauthara
+				color = { 93 53 226 }
+
 				b_nhan = {
 					province = 11093
 					color = { 97 52 227 }
@@ -1923,10 +2957,20 @@ e_kambuja = {
 					province = 10825
 					color = { 155 75 150 }
 				}
+			}
+
+			c_malithit = { # formerly barony of c_panduranga
+				color = { 92 68 179 }
+
 				b_malithit = {
 					province = 10834
 					color = { 96 66 182 }
 				}
+			}
+
+			c_binh_tuy = { # formerly barony of c_panduranga; barony was formerly empty, castle holding added
+				color = { 167 89 103 }
+
 				b_binh_tuy = {
 					province = 10921
 					color = { 158 82 98 }
@@ -1935,3 +2979,208 @@ e_kambuja = {
 		}
 	}
 }
+
+
+# ===== Barony -> county conversion record =====
+# c_popa FORMERLY IN c_pagan
+# c_myitche FORMERLY IN c_pagan
+# c_tantkyitaung FORMERLY IN c_pagan
+# c_nyaung_u FORMERLY IN c_pagan
+# c_powundaung FORMERLY IN c_pagan
+# c_pinya FORMERLY IN c_ava
+# c_taungbyon FORMERLY IN c_ava
+# c_maingmaw FORMERLY IN c_kyaukse
+# c_mekkhaya FORMERLY IN c_kyaukse
+# c_yawnghwe FORMERLY IN c_kyaukse
+# c_salin FORMERLY IN c_minbu
+# c_ngape FORMERLY IN c_minbu
+# c_shwesettaw FORMERLY IN c_minbu
+# c_halin FORMERLY IN c_sagaing
+# c_myinmu FORMERLY IN c_sagaing
+# c_peikthanomyo FORMERLY IN c_yamethin
+# c_binnaka FORMERLY IN c_yamethin
+# c_wuntho FORMERLY IN c_takon
+# c_htigyaing FORMERLY IN c_takon
+# c_myedu FORMERLY IN c_takon
+# c_momeik FORMERLY IN c_madaya
+# c_singu FORMERLY IN c_madaya
+# c_maukkadaw FORMERLY IN c_hanlan
+# c_mingiu FORMERLY IN c_hanlan
+# c_chin FORMERLY IN c_kale
+# c_hsawnghsup FORMERLY IN c_kale
+# c_myede FORMERLY IN c_sriksetra
+# c_thayetmyo FORMERLY IN c_sriksetra
+# c_taungdwingyi FORMERLY IN c_sriksetra
+# c_shwemyo FORMERLY IN c_magwe
+# c_myanaung FORMERLY IN c_hinthada
+# c_mong_pai FORMERLY IN c_toungoo
+# c_swa FORMERLY IN c_toungoo
+# c_launggyet FORMERLY IN c_vaisali
+# c_mrauk_u FORMERLY IN c_vaisali
+# c_mahamuni FORMERLY IN c_vaisali
+# c_akyab FORMERLY IN c_vaisali
+# c_dianga FORMERLY IN c_ramu
+# c_matamuhuri FORMERLY IN c_thabeik_taung
+# c_ramree FORMERLY IN c_sandoway
+# c_an FORMERLY IN c_sandoway
+# c_muttina FORMERLY IN c_thaton
+# c_mawlamyine FORMERLY IN c_thaton
+# c_taikkala FORMERLY IN c_thaton
+# c_shwegyin FORMERLY IN c_sittaung
+# c_tharrawaddy FORMERLY IN c_pegu
+# c_phyu FORMERLY IN c_pegu
+# c_syriam FORMERLY IN c_dagon
+# c_krapan FORMERLY IN c_dagon
+# c_bogale FORMERLY IN c_dagon
+# c_myaungmya FORMERLY IN c_kusumi
+# c_negrais FORMERLY IN c_kusumi
+# c_mongnawn FORMERLY IN c_mongnai
+# c_mawkmai FORMERLY IN c_mongnai
+# c_monghsu FORMERLY IN c_hsenwi
+# c_hsipaw FORMERLY IN c_hsenwi
+# c_mongmit FORMERLY IN c_hsenwi
+# c_taunggyi_south FORMERLY IN c_nyaungshwe
+# c_laikha FORMERLY IN c_nyaungshwe
+# c_mongkung FORMERLY IN c_nyaungshwe
+# c_yongchang_shengxiang FORMERLY IN c_yongchang_yongchang
+# c_yongchang_qingdian FORMERLY IN c_yongchang_yongchang
+# c_gengma FORMERLY IN c_yongchang_jingmadian
+# c_lincang FORMERLY IN c_yongchang_jingmadian
+# c_keng_tung FORMERLY IN c_moeng_laem
+# c_mong_yang FORMERLY IN c_moeng_laem
+# c_bumangdian FORMERLY IN c_momauk
+# c_waingmaw FORMERLY IN c_momauk
+# c_danai FORMERLY IN c_myitkyina
+# c_sumpra_bum FORMERLY IN c_myitkyina
+# c_hpakant FORMERLY IN c_monyin
+# c_mogaung FORMERLY IN c_monyin
+# c_shwegu FORMERLY IN c_monyin
+# c_nongmun FORMERLY IN c_putao
+# c_hkawlanghu FORMERLY IN c_putao
+# c_nujiang_lisu FORMERLY IN c_nandian
+# c_chihpwi FORMERLY IN c_nandian
+# c_sawlaw FORMERLY IN c_nandian
+# c_kokang FORMERLY IN c_nandian
+# c_chan_sen FORMERLY IN c_lop_buri
+# c_sri_thep FORMERLY IN c_lop_buri
+# c_uthai_thani FORMERLY IN c_khu_bua
+# c_mueang_sing FORMERLY IN c_khu_bua
+# c_bangkok FORMERLY IN c_nakhon_pathom
+# c_ayuthia FORMERLY IN c_nakhon_pathom
+# c_u_thong FORMERLY IN c_nakhon_pathom
+# c_sainyabuli FORMERLY IN c_luang_prabang
+# c_muang_ngoi FORMERLY IN c_luang_prabang
+# c_muang_souy FORMERLY IN c_luang_prabang
+# c_moeng_phong FORMERLY IN c_chiang_khaeng
+# c_pak_beng FORMERLY IN c_chiang_khaeng
+# c_muang_thong FORMERLY IN c_nan_asia
+# c_chiang_klang FORMERLY IN c_nan_asia
+# c_mong_hang FORMERLY IN c_ngoenyang
+# c_chiang_rai FORMERLY IN c_ngoenyang
+# c_kamphaeng_phet FORMERLY IN c_chakangrao
+# c_thap_chumphon FORMERLY IN c_chakangrao
+# c_phitsanulok FORMERLY IN c_phetchabun
+# c_phichit FORMERLY IN c_phetchabun
+# c_srideb FORMERLY IN c_phetchabun
+# c_si_satchanalai FORMERLY IN c_sukhothai
+# c_sawangkaburi FORMERLY IN c_sukhothai
+# c_ban_lan FORMERLY IN c_sukhothai
+# c_phayao FORMERLY IN c_lampang
+# c_phrae FORMERLY IN c_lampang
+# c_THAI_Chumpon FORMERLY IN c_THAI_phetchaburi
+# c_THAI_Singkhon FORMERLY IN c_THAI_phetchaburi
+# c_THAI_Na_Rang FORMERLY IN c_THAI_phetchaburi
+# c_THAI_Mergui FORMERLY IN c_THAI_tenasserim
+# c_THAI_Kra_Buri FORMERLY IN c_THAI_tenasserim
+# c_dawei FORMERLY IN c_thanbyuzayat
+# c_ye FORMERLY IN c_thanbyuzayat
+# c_mueang_tak FORMERLY IN c_hlaingbwe
+# c_mae_sot FORMERLY IN c_hlaingbwe
+# c_hot FORMERLY IN c_hlaingbwe
+# c_chiang_mai FORMERLY IN c_haripunjaya
+# c_chom_thong FORMERLY IN c_haripunjaya
+# c_phrao FORMERLY IN c_haripunjaya
+# c_pai FORMERLY IN c_mae_hong_son
+# c_karen FORMERLY IN c_mae_hong_son
+# c_mong_la FORMERLY IN c_chiang_rung
+# c_chiang_coeng FORMERLY IN c_chiang_rung
+# c_moeng_hing FORMERLY IN c_chiang_rung
+# c_moeng_cae FORMERLY IN c_chiang_rung
+# c_muang_u FORMERLY IN c_moeng_long
+# c_muang_sing FORMERLY IN c_moeng_long
+# c_chiang_tong FORMERLY IN c_moeng_long
+# c_soc_trang FORMERLY IN c_ca_mau
+# c_oc_eo FORMERLY IN c_ca_mau
+# c_ba_tri FORMERLY IN c_binh_dai
+# c_thanh_phu FORMERLY IN c_binh_dai
+# c_go_cong FORMERLY IN c_baigaur
+# c_phuoc_tuy FORMERLY IN c_baigaur
+# c_dinh_tuong FORMERLY IN c_baigaur
+# c_binh_long_2 FORMERLY IN c_binh_long
+# c_xuan_loc FORMERLY IN c_binh_long
+# c_indrapura_khmer FORMERLY IN c_vyadhapura
+# c_svay_rieng FORMERLY IN c_vyadhapura
+# c_kien_phong FORMERLY IN c_vyadhapura
+# c_tay_ninh FORMERLY IN c_kracheh_nokor
+# c_binh_long_3 FORMERLY IN c_kracheh_nokor
+# c_krung_poi_pet FORMERLY IN c_angkor
+# c_tribhuvanamaheshvara FORMERLY IN c_angkor
+# c_surin FORMERLY IN c_dong_si_mahosot
+# c_khorat FORMERLY IN c_dong_si_mahosot
+# c_hanchei FORMERLY IN c_sambhupura
+# c_preah_khan FORMERLY IN c_sambhupura
+# c_lingapura FORMERLY IN c_prea_vihear
+# c_choam_khsant FORMERLY IN c_prea_vihear
+# c_si_sa_ket FORMERLY IN c_prea_vihear
+# c_phnom_dek FORMERLY IN c_koh_ker
+# c_ea_sup FORMERLY IN c_ratanakiri
+# c_mondulkiri FORMERLY IN c_ratanakiri
+# c_sambor FORMERLY IN c_stung_treng
+# c_pakse FORMERLY IN c_stung_treng
+# c_phu_bon FORMERLY IN c_pleiku
+# c_plei_doch FORMERLY IN c_pleiku
+# c_maha_rosei FORMERLY IN c_angkor_borey
+# c_bayang FORMERLY IN c_angkor_borey
+# c_phnom_penh FORMERLY IN c_angkor_borey
+# c_kompong_saom FORMERLY IN c_botum_sakor
+# c_kum_pak_khlang FORMERLY IN c_botum_sakor
+# c_kampong_chhnang FORMERLY IN c_pursat
+# c_sa_kaeo FORMERLY IN c_pursat
+# c_battambang FORMERLY IN c_pursat
+# c_rayong FORMERLY IN c_mueang_phra_rot
+# c_chachoengsoo FORMERLY IN c_mueang_phra_rot
+# c_trat FORMERLY IN c_mueang_phra_rot
+# c_attapeu FORMERLY IN c_sanasomboon
+# c_salavan FORMERLY IN c_sanasomboon
+# c_mouang_camphon FORMERLY IN c_sanasomboon
+# c_ban_pang FORMERLY IN c_vien_chan
+# c_vang_vieng FORMERLY IN c_vien_chan
+# c_muang_fuang FORMERLY IN c_vien_chan
+# c_muang_khoun FORMERLY IN c_vien_chan
+# c_ban_nathan FORMERLY IN c_salo_tai
+# c_hinboun FORMERLY IN c_salo_tai
+# c_borikham FORMERLY IN c_salo_tai
+# c_phimai FORMERLY IN c_canasha
+# c_chaiyaphum FORMERLY IN c_canasha
+# c_nong_bua FORMERLY IN c_ku_kaeo
+# c_nong_bua_lam_phu FORMERLY IN c_ku_kaeo
+# c_nong_khai FORMERLY IN c_ku_kaeo
+# c_loei FORMERLY IN c_ku_kaeo
+# c_sakhon_nakhon FORMERLY IN c_mukdahan
+# c_bueng_kan FORMERLY IN c_mukdahan
+# c_ubon_ratchathani_northwest FORMERLY IN c_ubon_ratchathani
+# c_phon_sai FORMERLY IN c_ubon_ratchathani
+# c_maha_sarakham FORMERLY IN c_muang_fa_daet
+# c_khon_kaen FORMERLY IN c_muang_fa_daet
+# c_my_son FORMERLY IN c_indrapura
+# c_quang_ngai FORMERLY IN c_indrapura
+# c_tan_xuyen FORMERLY IN c_simhapura
+# c_hve FORMERLY IN c_simhapura
+# c_dia_ly FORMERLY IN c_ma_linh
+# c_bo_chinh FORMERLY IN c_ma_linh
+# c_tay_son FORMERLY IN c_vijaya
+# c_banh_it FORMERLY IN c_vijaya
+# c_aya_ru FORMERLY IN c_kauthara
+# c_nhan FORMERLY IN c_kauthara
+# c_malithit FORMERLY IN c_panduranga
+# c_binh_tuy FORMERLY IN c_panduranga

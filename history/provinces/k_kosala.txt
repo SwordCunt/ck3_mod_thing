@@ -3,11 +3,13 @@
 ###c_sravasti
 ####b_amorha
 904 = { #AMORHA
+	# culture/faith/rite copied from the capital of c_sravasti (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -15,6 +17,8 @@
 ###c_prayaga
 ####b_kara
 1113 = { #KARA
+	# culture/faith/rite copied from the capital of c_prayaga (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
@@ -77,6 +81,8 @@
 ###c_asni
 ####b_musanagar
 1139 = { #MUSANAGAR
+	# culture/faith/rite copied from the capital of c_asni (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
@@ -402,6 +408,8 @@
 ###c_kanyakubja
 ####b_etawah
 1215 = { #ETAWAH
+	# culture/faith/rite copied from the capital of c_kanyakubja (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
@@ -656,6 +664,8 @@
 ###c_kanyakubja
 ####b_jajmau
 1275 = { #JAJMAU
+	# culture/faith/rite copied from the capital of c_kanyakubja (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
@@ -786,6 +796,8 @@
 ###c_lakhnau
 ####b_hardoi
 1279 = { #HARDOI
+	# culture/faith/rite copied from the capital of c_lakhnau (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
@@ -847,11 +859,13 @@
 ###c_manikpur
 ####b_lalganj
 1282 = { #LALGANJ
+	# culture/faith/rite copied from the capital of c_manikpur (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -1399,6 +1413,8 @@
 ###c_lakhnau
 ####b_jasnaul
 1377 = { #JASNAUL
+	# culture/faith/rite copied from the capital of c_lakhnau (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
@@ -1469,6 +1485,8 @@
 ###c_asni
 ####b_kora
 1414 = { #KORA
+	# culture/faith/rite copied from the capital of c_asni (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
@@ -1679,6 +1697,8 @@
 ###c_ayodhya
 ####b_faizabad
 3953 = { #FAIZABAD
+	# culture/faith/rite copied from the capital of c_ayodhya (barony became its own county)
+	culture = hindustani
 	rite = vaishnavism
 
 	# Misc
@@ -1732,6 +1752,9 @@
 }
 ####b_gonda
 3954 = { #GONDA
+	# culture/faith/rite copied from the capital of c_ayodhya (barony became its own county)
+	culture = hindustani
+	rite = vaishnavism
 
 	# Misc
 
@@ -1783,6 +1806,8 @@
 ###c_naimisa
 ####b_bahraich
 3955 = { #BAHRAICH
+	# culture/faith/rite copied from the capital of c_naimisa (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
@@ -1837,6 +1862,9 @@
 }
 ####b_lakhimpur
 3956 = { #LAKHIMPUR
+	# culture/faith/rite copied from the capital of c_naimisa (barony became its own county)
+	culture = hindustani
+	rite = vajrayana
 
 	# Misc
 
@@ -1900,6 +1928,8 @@
 ###c_sravasti
 ####b_gorakhpur
 3958 = { #GORAKHPUR
+	# culture/faith/rite copied from the capital of c_sravasti (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
@@ -1959,6 +1989,8 @@
 ###c_mahoba
 ####b_ajaigarh
 3959 = { #AJAIGARH
+	# culture/faith/rite copied from the capital of c_mahoba (barony became its own county)
+	culture = hindustani
 	rite = svetambara
 
 	# Misc
@@ -2011,6 +2043,9 @@
 }
 ####b_chitrakuta
 3960 = { #CHITRAKUTA
+	# culture/faith/rite copied from the capital of c_mahoba (barony became its own county)
+	culture = hindustani
+	rite = digambara
 
 	# Misc
 
@@ -2030,6 +2065,7 @@
 	}
 
 	1066.1.1 = {
+		rite = mahayana
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -2078,15 +2114,23 @@
 }
 ####b_rath
 3961 = { #RATH
+	# culture/faith/rite copied from the capital of c_mahoba (barony became its own county)
+	culture = hindustani
+	rite = digambara
 
 	# Misc
 
 	# History
 
+	1066.1.1 = {
+		rite = mahayana
+	}
 }
 ###c_kalanjara
 ####b_khajuraho
 3962 = { #KHAJURAHO
+	# culture/faith/rite copied from the capital of c_kalanjara (barony became its own county)
+	culture = hindustani
 	rite = mahayana
 
 	# Misc
@@ -2172,6 +2216,9 @@
 }
 ####b_bhatta
 3963 = { #BHATTA
+	# culture/faith/rite copied from the capital of c_kalanjara (barony became its own county)
+	culture = hindustani
+	rite = mahayana
 
 	# Misc
 
@@ -2222,6 +2269,9 @@
 }
 ####b_umri
 3964 = { #UMRI
+	# culture/faith/rite copied from the capital of c_kalanjara (barony became its own county)
+	culture = hindustani
+	rite = mahayana
 
 	# Misc
 
@@ -2231,6 +2281,8 @@
 ###c_damoh
 ####b_dhamoni
 3965 = { #DHAMONI
+	# culture/faith/rite copied from the capital of c_damoh (barony became its own county)
+	culture = malvi
 	rite = smartism
 
 	# Misc
@@ -2284,6 +2336,9 @@
 }
 ####b_nohta
 3966 = { #NOHTA
+	# culture/faith/rite copied from the capital of c_damoh (barony became its own county)
+	culture = malvi
+	rite = smartism
 
 	# Misc
 
@@ -2335,6 +2390,8 @@
 ###c_gurgi
 ####b_chandrehi
 3967 = { #CHANDREHI
+	# culture/faith/rite copied from the capital of c_gurgi (barony became its own county)
+	culture = hindustani
 	rite = mahayana
 
 	# Misc
@@ -2394,6 +2451,8 @@
 ###c_kalpi
 ####b_jalaun
 3972 = { #JALAUN
+	# culture/faith/rite copied from the capital of c_kalpi (barony became its own county)
+	culture = hindustani
 	rite = vaishnavism
 
 	# Misc

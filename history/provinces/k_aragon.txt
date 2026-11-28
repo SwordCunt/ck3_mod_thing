@@ -109,8 +109,14 @@
 }
 ####b_sitges
 1861 = { #SITGES
+	# culture/faith/rite copied from the capital of c_barcelona (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = church_holding
 
+	800.1.1 = {
+		culture = catalan
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -119,6 +125,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -151,8 +160,14 @@
 }
 ####b_manresa
 1877 = { #MANRESA
+	# culture/faith/rite copied from the capital of c_barcelona (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = city_holding
 
+	800.1.1 = {
+		culture = catalan
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -161,6 +176,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -199,11 +217,29 @@
 }
 ####b_vic
 1875 = { #VIC
-	holding = none
+	# culture/faith/rite copied from the capital of c_barcelona (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	800.1.1 = {
+		culture = catalan
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_berga
 1876 = { #BERGA
-	holding = none
+	# culture/faith/rite copied from the capital of c_barcelona (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	800.1.1 = {
+		culture = catalan
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -319,8 +355,14 @@
 }
 ####b_seu_d_urgell
 8801 = { #SEU_D_URGELL
+	# culture/faith/rite copied from the capital of c_urgell (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = church_holding
 
+	800.1.1 = {
+		culture = catalan
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -329,6 +371,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -361,8 +406,14 @@
 }
 ####b_andorra
 1869 = { #ANDORRA
+	# culture/faith/rite copied from the capital of c_urgell (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = city_holding
 
+	800.1.1 = {
+		culture = catalan
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -371,6 +422,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -407,7 +461,16 @@
 }
 ####b_balaguer
 1884 = { #BALAGUER
-	holding = none
+	# culture/faith/rite copied from the capital of c_urgell (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	800.1.1 = {
+		culture = catalan
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_pallas
 ####b_pallars_jussa
@@ -494,8 +557,14 @@
 }
 ####b_pallars_sobira
 8800 = { #PALLARS_SOBIRA
+	# culture/faith/rite copied from the capital of c_pallas (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = city_holding
 
+	800.1.1 = {
+		culture = catalan
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -506,6 +575,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -546,8 +618,14 @@
 }
 ####b_vielha
 1870 = { #VIELHA
+	# culture/faith/rite copied from the capital of c_pallas (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = castle_holding
 
+	800.1.1 = {
+		culture = catalan
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -556,6 +634,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -671,8 +752,14 @@
 }
 ####b_llivia
 8797 = { #LLIVIA
+	# culture/faith/rite copied from the capital of c_puigcerda (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = city_holding
 
+	800.1.1 = {
+		culture = catalan
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -681,6 +768,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -813,8 +903,14 @@
 }
 ####b_loredo
 1863 = { #LOREDO
+	# culture/faith/rite copied from the capital of c_girona (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = church_holding
 
+	800.1.1 = {
+		culture = catalan
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -827,6 +923,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -867,8 +966,14 @@
 }
 ####b_olot
 1867 = { #OLOT
+	# culture/faith/rite copied from the capital of c_girona (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = city_holding
 
+	800.1.1 = {
+		culture = catalan
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -877,6 +982,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1003,8 +1111,14 @@
 }
 ####b_prades_rossello
 8798 = { #PRADES_ROSSELLO
+	# culture/faith/rite copied from the capital of c_rossello (barony became its own county)
+	culture = visigothic
+	rite = carolingian_christianity
 	holding = church_holding
 
+	800.1.1 = {
+		culture = catalan
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -1013,6 +1127,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1045,8 +1162,14 @@
 }
 ####b_roses
 1865 = { #ROSES
+	# culture/faith/rite copied from the capital of c_rossello (barony became its own county)
+	culture = visigothic
+	rite = carolingian_christianity
 	holding = city_holding
 
+	800.1.1 = {
+		culture = catalan
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -1057,6 +1180,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1176,8 +1302,14 @@
 }
 ####b_agramunt
 8796 = { #AGRAMUNT
+	# culture/faith/rite copied from the capital of c_lleida (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = church_holding
 
+	800.1.1 = {
+		culture = catalan
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -1199,6 +1331,9 @@
 		}
 	}
 
+	1149.10.24 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1218,8 +1353,14 @@
 }
 ####b_prades
 1879 = { #PRADES
+	# culture/faith/rite copied from the capital of c_lleida (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = city_holding
 
+	800.1.1 = {
+		culture = catalan
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -1244,6 +1385,9 @@
 		}
 	}
 
+	1149.10.24 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1357,8 +1501,14 @@
 }
 ####b_tortosa
 1859 = { #TORTOSA
+	# culture/faith/rite copied from the capital of c_tarragona (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = church_holding
 
+	800.1.1 = {
+		culture = catalan
+	}
 	867.1.1 = {
 		province_size = 3
 		districts = {
@@ -1403,6 +1553,9 @@
 		}
 
 	}
+	1118.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		province_size = 2
 		districts = {
@@ -1427,8 +1580,14 @@
 }
 ####b_maials
 1880 = { #MAIALS
+	# culture/faith/rite copied from the capital of c_tarragona (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = city_holding
 
+	800.1.1 = {
+		culture = catalan
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -1455,6 +1614,9 @@
 		}
 	}
 
+	1118.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1636,8 +1798,14 @@
 }
 ####b_ejea
 1888 = { #EJEA
+	# culture/faith/rite copied from the capital of c_zaragoza (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = city_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -1657,7 +1825,11 @@
 		}
 	}
 
+	1118.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
+		culture = aragonese
 		districts = {
 			district = {
 				type = city_holding_district
@@ -1676,8 +1848,14 @@
 }
 ####b_zuera
 1886 = { #ZUERA
+	# culture/faith/rite copied from the capital of c_zaragoza (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = church_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -1699,7 +1877,11 @@
 		}
 	}
 
+	1118.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
+		culture = aragonese
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -1718,7 +1900,19 @@
 }
 ####b_sarinena
 1885 = { #SARINENA
-	holding = none
+	# culture/faith/rite copied from the capital of c_zaragoza (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	800.1.1 = {
+		culture = andalusian
+	}
+	1118.1.1 = {
+		rite = roman_rite
+	}
+	1178.1.1 = {
+		culture = aragonese
+	}
 }
 ###c_albarracin
 ####b_albarracin
@@ -1813,8 +2007,14 @@
 }
 ####b_sierradesanjust
 1943 = { #SIERRADESANJUST
+	# culture/faith/rite copied from the capital of c_albarracin (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = city_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -1823,6 +2023,9 @@
 		}
 	}
 
+	939.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1849,11 +2052,21 @@
 		}
 	}
 
+	1235.1.1 = {
+		culture = castilian
+		rite = roman_rite
+	}
 }
 ####b_belchite
 1891 = { #BELCHITE
+	# culture/faith/rite copied from the capital of c_albarracin (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = church_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -1868,6 +2081,9 @@
 		}
 	}
 
+	939.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1912,6 +2128,10 @@
 		}
 	}
 
+	1235.1.1 = {
+		culture = castilian
+		rite = roman_rite
+	}
 }
 ###c_alto_aragon
 ####b_jaca
@@ -1988,6 +2208,9 @@
 }
 ####b_alto_aragon
 3221 = { #ALTO_ARAGON
+	# culture/faith/rite copied from the capital of c_alto_aragon (barony became its own county)
+	culture = basque
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -2001,6 +2224,12 @@
 		}
 	}
 
+	1035.10.18 = {
+		culture = aragonese
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2039,6 +2268,9 @@
 }
 ####b_uncastillo
 8793 = { #UNCASTILLO
+	# culture/faith/rite copied from the capital of c_alto_aragon (barony became its own county)
+	culture = basque
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -2049,6 +2281,12 @@
 		}
 	}
 
+	1035.10.18 = {
+		culture = aragonese
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2164,6 +2402,9 @@
 }
 ####b_ribagorza
 1871 = { #RIBAGORZA
+	# culture/faith/rite copied from the capital of c_sobrarbe (barony became its own county)
+	culture = basque
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -2174,6 +2415,12 @@
 		}
 	}
 
+	1035.10.18 = {
+		culture = aragonese
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2212,6 +2459,9 @@
 }
 ####b_biescas
 8794 = { #BIESCAS
+	# culture/faith/rite copied from the capital of c_sobrarbe (barony became its own county)
+	culture = basque
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -2224,6 +2474,12 @@
 		}
 	}
 
+	1035.10.18 = {
+		culture = aragonese
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2358,6 +2614,9 @@
 }
 ####b_barbastro
 1874 = { #BARBASTRO
+	# culture/faith/rite copied from the capital of c_huesca (barony became its own county)
+	culture = basque
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -2375,6 +2634,12 @@
 			}
 		}
 
+	}
+	1035.10.18 = {
+		culture = aragonese
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		province_size = 4
@@ -2523,8 +2788,14 @@
 }
 ####b_daroca
 1934 = { #DAROCA
+	# culture/faith/rite copied from the capital of c_calatayud (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = city_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -2542,7 +2813,11 @@
 		}
 	}
 
+	1120.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
+		culture = aragonese
 		districts = {
 			district = {
 				type = city_holding_district
@@ -2647,6 +2922,9 @@
 }
 ####b_fraga
 1882 = { #FRAGA
+	# culture/faith/rite copied from the capital of c_fraga (barony became its own county)
+	culture = basque
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -2657,6 +2935,9 @@
 		}
 	}
 
+	1035.10.18 = {
+		culture = aragonese
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2670,6 +2951,9 @@
 		}
 	}
 
+	1149.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2777,8 +3061,14 @@
 }
 ####b_caspe
 1883 = { #CASPE
+	# culture/faith/rite copied from the capital of c_alcaniz (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = city_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -2789,6 +3079,9 @@
 		}
 	}
 
+	939.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2815,11 +3108,21 @@
 		}
 	}
 
+	1259.1.1 = {
+		culture = catalan
+		rite = roman_rite
+	}
 }
 ####b_calaceite
 1893 = { #CALACEITE
+	# culture/faith/rite copied from the capital of c_alcaniz (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = church_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -2830,6 +3133,9 @@
 		}
 	}
 
+	939.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2866,4 +3172,8 @@
 		}
 	}
 
+	1259.1.1 = {
+		culture = catalan
+		rite = roman_rite
+	}
 }

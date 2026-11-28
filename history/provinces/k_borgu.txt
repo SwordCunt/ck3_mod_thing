@@ -3,6 +3,8 @@
 ###c_ilo
 ####b_madekali
 6717 = { #MADEKALI
+	# culture/faith/rite copied from the capital of c_ilo (barony became its own county)
+	culture = sorko
 
 	# Misc
 
@@ -75,6 +77,8 @@
 ###c_ilo
 ####b_kaoje
 6915 = { #KAOJE
+	# culture/faith/rite copied from the capital of c_ilo (barony became its own county)
+	culture = sorko
 
 	# Misc
 
@@ -129,6 +133,9 @@
 ###c_ewe
 ####b_amezdofe
 8032 = { #AMEZDOFE
+	# culture/faith/rite copied from the capital of c_ewe (barony became its own county)
+	culture = guan
+	rite = akom_pagan
 
 
 }
@@ -137,6 +144,9 @@
 ###c_todo
 ####b_notse
 8033 = { #NOTSE
+	# culture/faith/rite copied from the capital of c_todo (barony became its own county)
+	culture = ewe
+	rite = west_african_orisha_pagan
 
 
 }
@@ -183,6 +193,9 @@
 ###c_ifonyin
 ####b_badagry
 8052 = { #BADAGRY
+	# culture/faith/rite copied from the capital of c_ifonyin (barony became its own county)
+	culture = ewe
+	rite = west_african_orisha_pagan
 
 
 }
@@ -191,11 +204,17 @@
 ###c_ewe
 ####b_lome
 8035 = { #LOME
+	# culture/faith/rite copied from the capital of c_ewe (barony became its own county)
+	culture = guan
+	rite = akom_pagan
 
 
 }
 ####b_keta
 8036 = { #KETA
+	# culture/faith/rite copied from the capital of c_ewe (barony became its own county)
+	culture = guan
+	rite = akom_pagan
 
 
 }
@@ -204,6 +223,9 @@
 ###c_todo
 ####b_atakpame
 8039 = { #ATAKPAME
+	# culture/faith/rite copied from the capital of c_todo (barony became its own county)
+	culture = ewe
+	rite = west_african_orisha_pagan
 
 
 }
@@ -249,6 +271,9 @@
 }
 ####b_whyidah
 8041 = { #WHYIDAH
+	# culture/faith/rite copied from the capital of c_abomey (barony became its own county)
+	culture = ewe
+	rite = west_african_orisha_pagan
 
 
 }
@@ -294,16 +319,25 @@
 }
 ####b_kotokol
 8043 = { #KOTOKOL
-	holding = none
+	# culture/faith/rite copied from the capital of c_sokode (barony became its own county)
+	culture = ewe
+	rite = west_african_orisha_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_upper_mono
 8044 = { #UPPER_MONO
+	# culture/faith/rite copied from the capital of c_sokode (barony became its own county)
+	culture = ewe
+	rite = west_african_orisha_pagan
 
 
 }
 ###c_savalu
 ####b_kpessi
 8045 = { #KPESSI
+	# culture/faith/rite copied from the capital of c_savalu (barony became its own county)
+	culture = ewe
+	rite = west_african_orisha_pagan
 
 
 }
@@ -346,6 +380,9 @@
 }
 ####b_weme
 8047 = { #WEME
+	# culture/faith/rite copied from the capital of c_savalu (barony became its own county)
+	culture = ewe
+	rite = west_african_orisha_pagan
 
 
 }

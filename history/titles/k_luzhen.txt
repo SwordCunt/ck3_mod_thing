@@ -38,6 +38,54 @@ c_BAL_delizhen = {
 	}
 }
 
+# c_FIC_Liao_Xitielian FORMERLY IN c_BAL_delizhen (barony b_FIC_Liao_Xitielian became its own county; history copied from c_BAL_delizhen)
+c_FIC_Liao_Xitielian = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	#867
+	867.1.1 = {
+		government = tribal_government
+		holder = jurchen_tieli_1
+		liege = 0	#Balhae trib
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_yueliji_10_fic	#fictional, 5 Nations Tribe
+		liege = d_BAL_moe_su	#Wanyan Wugunai
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_yueliji_20_fic	#fictional
+		liege = d_BAL_moe_su
+	}
+}
+
+# c_FIC_EMan_Zhongtieli FORMERLY IN c_BAL_delizhen (barony b_FIC_EMan_Zhongtieli became its own county; history copied from c_BAL_delizhen)
+c_FIC_EMan_Zhongtieli = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	#867
+	867.1.1 = {
+		government = tribal_government
+		holder = jurchen_tieli_1
+		liege = 0	#Balhae trib
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_yueliji_10_fic	#fictional, 5 Nations Tribe
+		liege = d_BAL_moe_su	#Wanyan Wugunai
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_yueliji_20_fic	#fictional
+		liege = d_BAL_moe_su
+	}
+}
+
 c_BAL_huligai = {
 	#867
 	867.1.1 = {
@@ -57,7 +105,71 @@ c_BAL_huligai = {
 	}
 }
 
+# c_FIC_EMan_Hulilusean FORMERLY IN c_BAL_huligai (barony b_FIC_EMan_Hulilusean became its own county; history copied from c_BAL_huligai)
+c_FIC_EMan_Hulilusean = {
+	#867
+	867.1.1 = {
+		government = tribal_government
+		holder = jurchen_tieli_1
+		liege = 0	#Balhae trib
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_yuelidu_10_fic	#fictional, 5 Nations Tribe
+		liege = d_BAL_moe_su	#Wanyan Wugunai
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_yuelidu_20_fic	#fictional
+		liege = d_BAL_moe_su
+	}
+}
+
+# c_FIC_EMan_Qiligashan FORMERLY IN c_BAL_huligai (barony b_FIC_EMan_Qiligashan became its own county; history copied from c_BAL_huligai)
+c_FIC_EMan_Qiligashan = {
+	#867
+	867.1.1 = {
+		government = tribal_government
+		holder = jurchen_tieli_1
+		liege = 0	#Balhae trib
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_yuelidu_10_fic	#fictional, 5 Nations Tribe
+		liege = d_BAL_moe_su	#Wanyan Wugunai
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_yuelidu_20_fic	#fictional
+		liege = d_BAL_moe_su
+	}
+}
+
 c_BAL_west_cheolli = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
+
+	#867
+	867.1.1 = {
+		government = tribal_government
+		holder = jurchen_tieli_1
+		liege = 0	#Balhae trib
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_penuli_10_fic	#fictional, 5 Nations Tribe
+		liege = d_BAL_moe_su	#Wanyan Wugunai
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_penuli_20_fic	#fictional
+		liege = d_BAL_moe_su
+	}
+}
+
+# c_FIC_Amur_Henghetieli FORMERLY IN c_BAL_west_cheolli (barony b_FIC_Amur_Henghetieli became its own county; history copied from c_BAL_west_cheolli)
+c_FIC_Amur_Henghetieli = {
 	867.1.1 = { change_prosperity_level = 0 }
 	1066.1.1 = { change_prosperity_level = 0 }
 	1178.1.1 = { change_prosperity_level = 0 }
@@ -112,7 +224,67 @@ c_BAL_dazhou = {
 	}
 }
 
+# c_FIC_Amur_Haixidu FORMERLY IN c_BAL_dazhou (barony b_FIC_Amur_Haixidu became its own county; history copied from c_BAL_dazhou)
+c_FIC_Amur_Haixidu = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	867.1.1 = {
+		government = tribal_government
+		holder = jurchen_tuowen_01_fic
+		liege = d_BAL_hoewon
+	}
+	1066.1.1 = {
+		holder = jurchen_aolimi_10_fic	#fictional, 5 Nations Tribe
+		liege = d_BAL_moe_su	#Wanyan Wugunai
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_aolimi_20_fic	#fictional
+		liege = d_BAL_moe_su
+	}
+}
+
+# c_FIC_Amur_Helincun FORMERLY IN c_BAL_dazhou (barony b_FIC_Amur_Helincun became its own county; history copied from c_BAL_dazhou)
+c_FIC_Amur_Helincun = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	867.1.1 = {
+		government = tribal_government
+		holder = jurchen_tuowen_01_fic
+		liege = d_BAL_hoewon
+	}
+	1066.1.1 = {
+		holder = jurchen_aolimi_10_fic	#fictional, 5 Nations Tribe
+		liege = d_BAL_moe_su	#Wanyan Wugunai
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_aolimi_20_fic	#fictional
+		liege = d_BAL_moe_su
+	}
+}
+
 c_BAL_ilanshan = {
+	867.1.1 = {
+		government = tribal_government
+		holder = jurchen_tuowen_01_fic
+		liege = d_BAL_hoewon
+	}
+	1066.1.1 = {
+		holder = jurchen_aolimi_10_fic	#fictional, 5 Nations Tribe
+		liege = d_BAL_moe_su	#Wanyan Wugunai
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_aolimi_20_fic	#fictional
+		liege = d_BAL_moe_su
+	}
+}
+
+# c_FIC_Amur_Senlincun FORMERLY IN c_BAL_ilanshan (barony b_FIC_Amur_Senlincun became its own county; history copied from c_BAL_ilanshan)
+c_FIC_Amur_Senlincun = {
 	867.1.1 = {
 		government = tribal_government
 		holder = jurchen_tuowen_01_fic
@@ -146,6 +318,42 @@ c_BAL_south_hoewon = {
 	}
 }
 
+# c_FIC_EMan_Songhuajiang FORMERLY IN c_BAL_south_hoewon (barony b_FIC_EMan_Songhuajiang became its own county; history copied from c_BAL_south_hoewon)
+c_FIC_EMan_Songhuajiang = {
+	867.1.1 = {
+		government = tribal_government
+		holder = jurchen_tuowen_01_fic
+		liege = d_BAL_hoewon
+	}
+	1066.1.1 = {
+		holder = jurchen_yuelidu_10_fic	#fictional, 5 Nations Tribe
+		liege = d_BAL_moe_su	#Wanyan Wugunai
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_yuelidu_20_fic	#fictional
+		liege = d_BAL_moe_su
+	}
+}
+
+# c_FIC_EMan_Huaicao FORMERLY IN c_BAL_south_hoewon (barony b_FIC_EMan_Huaicao became its own county; history copied from c_BAL_south_hoewon)
+c_FIC_EMan_Huaicao = {
+	867.1.1 = {
+		government = tribal_government
+		holder = jurchen_tuowen_01_fic
+		liege = d_BAL_hoewon
+	}
+	1066.1.1 = {
+		holder = jurchen_yuelidu_10_fic	#fictional, 5 Nations Tribe
+		liege = d_BAL_moe_su	#Wanyan Wugunai
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_yuelidu_20_fic	#fictional
+		liege = d_BAL_moe_su
+	}
+}
+
 c_BAL_central_hoewon = {
 	867.1.1 = {
 		government = tribal_government
@@ -163,7 +371,64 @@ c_BAL_central_hoewon = {
 	}
 }
 
+# c_FIC_EMan_Huanghuai FORMERLY IN c_BAL_central_hoewon (barony b_FIC_EMan_Huanghuai became its own county; history copied from c_BAL_central_hoewon)
+c_FIC_EMan_Huanghuai = {
+	867.1.1 = {
+		government = tribal_government
+		holder = mohe_suhemo_1
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_poali_10_fic	#fictional, 5 Nations Tribe
+		liege = d_BAL_moe_su	#Wanyan Wugunai
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_poali_20_fic	#fictional
+		liege = d_BAL_moe_su
+	}
+}
+
+# c_FIC_EMan_Beihuaicun FORMERLY IN c_BAL_central_hoewon (barony b_FIC_EMan_Beihuaicun became its own county; history copied from c_BAL_central_hoewon)
+c_FIC_EMan_Beihuaicun = {
+	867.1.1 = {
+		government = tribal_government
+		holder = mohe_suhemo_1
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_poali_10_fic	#fictional, 5 Nations Tribe
+		liege = d_BAL_moe_su	#Wanyan Wugunai
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_poali_20_fic	#fictional
+		liege = d_BAL_moe_su
+	}
+}
+
 c_BAL_east_hoewon = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
+	867.1.1 = {
+		government = tribal_government
+		holder = mohe_suhemo_1
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_hesheli_10_fic	#fictional
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_hesheli_20_fic	#fictional
+		liege = e_jin
+	}
+}
+
+# c_FIC_EMan_Bixinjiang FORMERLY IN c_BAL_east_hoewon (barony b_FIC_EMan_Bixinjiang became its own county; history copied from c_BAL_east_hoewon)
+c_FIC_EMan_Bixinjiang = {
 	867.1.1 = { change_prosperity_level = 0 }
 	1066.1.1 = { change_prosperity_level = 0 }
 	1178.1.1 = { change_prosperity_level = 0 }
@@ -221,7 +486,91 @@ c_BAL_dongpyeong_yizhou = {
 	}
 }
 
+# c_FIC_EMan_Beidongan FORMERLY IN c_BAL_dongpyeong_yizhou (barony b_FIC_EMan_Beidongan became its own county; history copied from c_BAL_dongpyeong_yizhou)
+c_FIC_EMan_Beidongan = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		government = tribal_government
+		holder = mohe_funie_1
+		liege = k_balhae
+	}	
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_poali_10_fic	#fictional, 5 Nations Tribe
+		liege = d_BAL_moe_su	#Wanyan Wugunai
+	}	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_poali_20_fic	#fictional
+		liege = d_BAL_moe_su
+	}
+}
+
+# c_FIC_EMan_Heihubo FORMERLY IN c_BAL_dongpyeong_yizhou (barony b_FIC_EMan_Heihubo became its own county; history copied from c_BAL_dongpyeong_yizhou)
+c_FIC_EMan_Heihubo = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		government = tribal_government
+		holder = mohe_funie_1
+		liege = k_balhae
+	}	
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_poali_10_fic	#fictional, 5 Nations Tribe
+		liege = d_BAL_moe_su	#Wanyan Wugunai
+	}	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_poali_20_fic	#fictional
+		liege = d_BAL_moe_su
+	}
+}
+
 c_BAL_jixi = {
+	867.1.1 = {
+		government = tribal_government
+		holder = mohe_funie_1
+		liege = k_balhae
+	}	
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_tudan_10_fic	#fictional
+		liege = 0
+	}	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_tudan_20_fic	#fictional
+		liege = d_BAL_dongpyeong
+	}
+}
+
+# c_FIC_EMan_Dongxian FORMERLY IN c_BAL_jixi (barony b_FIC_EMan_Dongxian became its own county; history copied from c_BAL_jixi)
+c_FIC_EMan_Dongxian = {
+	867.1.1 = {
+		government = tribal_government
+		holder = mohe_funie_1
+		liege = k_balhae
+	}	
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_tudan_10_fic	#fictional
+		liege = 0
+	}	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_tudan_20_fic	#fictional
+		liege = d_BAL_dongpyeong
+	}
+}
+
+# c_FIC_EMan_Dongying FORMERLY IN c_BAL_jixi (barony b_FIC_EMan_Dongying became its own county; history copied from c_BAL_jixi)
+c_FIC_EMan_Dongying = {
 	867.1.1 = {
 		government = tribal_government
 		holder = mohe_funie_1
@@ -272,7 +621,133 @@ c_BAL_solbin = {
 	}
 }
 
+# c_Liao_Jianzhou2 FORMERLY IN c_BAL_solbin (barony b_Liao_Jianzhou2 became its own county; history copied from c_BAL_solbin)
+c_Liao_Jianzhou2 = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		liege = k_balhae
+		government = meritocratic_government
+		holder = balhae_seop_1 # Ri_gye
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_tudan_10_fic	#fictional
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_tudan_20_fic	#fictional
+		liege = d_BAL_dongpyeong
+	}
+}
+
+# c_FIC_EMan_Shuaibinan FORMERLY IN c_BAL_solbin (barony b_FIC_EMan_Shuaibinan became its own county; history copied from c_BAL_solbin)
+c_FIC_EMan_Shuaibinan = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		liege = k_balhae
+		government = meritocratic_government
+		holder = balhae_seop_1 # Ri_gye
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_tudan_10_fic	#fictional
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_tudan_20_fic	#fictional
+		liege = d_BAL_dongpyeong
+	}
+}
+
+# c_FIC_EMan_Nanxingkai FORMERLY IN c_BAL_solbin (barony b_FIC_EMan_Nanxingkai became its own county; history copied from c_BAL_solbin)
+c_FIC_EMan_Nanxingkai = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		liege = k_balhae
+		government = meritocratic_government
+		holder = balhae_seop_1 # Ri_gye
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_tudan_10_fic	#fictional
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_tudan_20_fic	#fictional
+		liege = d_BAL_dongpyeong
+	}
+}
+
 c_BAL_jeongni = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	867.1.1 = {
+		holder = mohe_yulou_1
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_yulou_8	#fictional
+		liege = 0
+	}
+	1178.1.1 = {
+		holder = jurchen_yulou_12
+		liege = e_jin
+	}
+}
+
+# c_EMan_Yongmingcheng FORMERLY IN c_BAL_jeongni (barony b_EMan_Yongmingcheng became its own county; history copied from c_BAL_jeongni)
+c_EMan_Yongmingcheng = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	867.1.1 = {
+		holder = mohe_yulou_1
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_yulou_8	#fictional
+		liege = 0
+	}
+	1178.1.1 = {
+		holder = jurchen_yulou_12
+		liege = e_jin
+	}
+}
+
+# c_FIC_EMan_Dinglian FORMERLY IN c_BAL_jeongni (barony b_FIC_EMan_Dinglian became its own county; history copied from c_BAL_jeongni)
+c_FIC_EMan_Dinglian = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	867.1.1 = {
+		holder = mohe_yulou_1
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_yulou_8	#fictional
+		liege = 0
+	}
+	1178.1.1 = {
+		holder = jurchen_yulou_12
+		liege = e_jin
+	}
+}
+
+# c_FIC_EMan_Shanganjugu FORMERLY IN c_BAL_jeongni (barony b_FIC_EMan_Shanganjugu became its own county; history copied from c_BAL_jeongni)
+c_FIC_EMan_Shanganjugu = {
 	867.1.1 = { change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 8 }
@@ -308,7 +783,85 @@ c_BAL_anbyeon = {
 	}
 }
 
+# c_FIC_EMan_Silata_an FORMERLY IN c_BAL_anbyeon (barony b_FIC_EMan_Silata_an became its own county; history copied from c_BAL_anbyeon)
+c_FIC_EMan_Silata_an = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	867.1.1 = {
+		holder = mohe_yulou_1
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_yulou_8	#fictional
+		liege = 0
+	}
+	1178.1.1 = {
+		holder = jurchen_yulou_12
+		liege = e_jin
+	}
+}
+
+# c_FIC_EMan_Luseqiu FORMERLY IN c_BAL_anbyeon (barony b_FIC_EMan_Luseqiu became its own county; history copied from c_BAL_anbyeon)
+c_FIC_EMan_Luseqiu = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	867.1.1 = {
+		holder = mohe_yulou_1
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_yulou_8	#fictional
+		liege = 0
+	}
+	1178.1.1 = {
+		holder = jurchen_yulou_12
+		liege = e_jin
+	}
+}
+
 c_BAL_north_anbyeon = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
+	867.1.1 = {
+		holder = mohe_yulou_1
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_wendihen_10_fic	#fictional
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_wendihen_20_fic	#fictional
+		liege = e_jin
+	}
+}
+
+# c_FIC_EMan_Zhenzhuhai FORMERLY IN c_BAL_north_anbyeon (barony b_FIC_EMan_Zhenzhuhai became its own county; history copied from c_BAL_north_anbyeon)
+c_FIC_EMan_Zhenzhuhai = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
+	867.1.1 = {
+		holder = mohe_yulou_1
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_wendihen_10_fic	#fictional
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_wendihen_20_fic	#fictional
+		liege = e_jin
+	}
+}
+
+# c_FIC_EMan_Heizhuhai FORMERLY IN c_BAL_north_anbyeon (barony b_FIC_EMan_Heizhuhai became its own county; history copied from c_BAL_north_anbyeon)
+c_FIC_EMan_Heizhuhai = {
 	867.1.1 = { change_prosperity_level = 0 }
 	1066.1.1 = { change_prosperity_level = 0 }
 	1178.1.1 = { change_prosperity_level = 0 }
@@ -363,7 +916,110 @@ c_BAL_ningzhou = {
 	}
 }
 
+# c_FIC_EMan_Qingshancun FORMERLY IN c_BAL_ningzhou (barony b_FIC_EMan_Qingshancun became its own county; history copied from c_BAL_ningzhou)
+c_FIC_EMan_Qingshancun = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	#867
+	867.1.1 = {
+		holder = mohe_yuexi_1
+	}
+	
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_yuexi_8	#fictional
+		liege = 0
+	}
+	
+	1178.1.1 = {
+		holder = jurchen_yuexi_11
+		liege = e_jin
+	}
+}
+
+# c_FIC_EMan_Huangyuan FORMERLY IN c_BAL_ningzhou (barony b_FIC_EMan_Huangyuan became its own county; history copied from c_BAL_ningzhou)
+c_FIC_EMan_Huangyuan = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	#867
+	867.1.1 = {
+		holder = mohe_yuexi_1
+	}
+	
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_yuexi_8	#fictional
+		liege = 0
+	}
+	
+	1178.1.1 = {
+		holder = jurchen_yuexi_11
+		liege = e_jin
+	}
+}
+
 c_BAL_supin = {
+	#867
+	867.1.1 = {
+		holder = mohe_yuexi_1
+	}
+	
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_yuexi_8	#fictional
+		liege = 0
+	}
+	
+	1178.1.1 = {
+		holder = jurchen_yuexi_11
+		liege = e_jin
+	}
+}
+
+# c_FIC_EMan_Xuduohe FORMERLY IN c_BAL_supin (barony b_FIC_EMan_Xuduohe became its own county; history copied from c_BAL_supin)
+c_FIC_EMan_Xuduohe = {
+	#867
+	867.1.1 = {
+		holder = mohe_yuexi_1
+	}
+	
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_yuexi_8	#fictional
+		liege = 0
+	}
+	
+	1178.1.1 = {
+		holder = jurchen_yuexi_11
+		liege = e_jin
+	}
+}
+
+# c_FIC_EMan_Dongxingkai FORMERLY IN c_BAL_supin (barony b_FIC_EMan_Dongxingkai became its own county; history copied from c_BAL_supin)
+c_FIC_EMan_Dongxingkai = {
+	#867
+	867.1.1 = {
+		holder = mohe_yuexi_1
+	}
+	
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_yuexi_8	#fictional
+		liege = 0
+	}
+	
+	1178.1.1 = {
+		holder = jurchen_yuexi_11
+		liege = e_jin
+	}
+}
+
+# c_FIC_EMan_Sanhean FORMERLY IN c_BAL_supin (barony b_FIC_EMan_Sanhean became its own county; history copied from c_BAL_supin)
+c_FIC_EMan_Sanhean = {
 	#867
 	867.1.1 = {
 		holder = mohe_yuexi_1
@@ -402,7 +1058,73 @@ c_BAL_north_anwon = {
 	}
 }
 
+# c_FIC_EMan_Zhonganyuan FORMERLY IN c_BAL_north_anwon (barony b_FIC_EMan_Zhonganyuan became its own county; history copied from c_BAL_north_anwon)
+c_FIC_EMan_Zhonganyuan = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
+	
+	867.1.1 = {
+		holder = mohe_yuexi_0
+		liege = d_BAL_anwon
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_hesheli_10_fic	#fictional
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_hesheli_20_fic	#fictional
+		liege = e_jin
+	}
+}
+
+# c_FIC_EMan_Dongning FORMERLY IN c_BAL_north_anwon (barony b_FIC_EMan_Dongning became its own county; history copied from c_BAL_north_anwon)
+c_FIC_EMan_Dongning = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
+	
+	867.1.1 = {
+		holder = mohe_yuexi_0
+		liege = d_BAL_anwon
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_hesheli_10_fic	#fictional
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_hesheli_20_fic	#fictional
+		liege = e_jin
+	}
+}
+
 c_BAL_heuksu_anwon = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
+	
+	867.1.1 = {
+		holder = mohe_yuexi_0
+		liege = d_BAL_anwon
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_wendihen_10_fic	#fictional
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_wendihen_20_fic	#fictional
+		liege = e_jin
+	}
+}
+
+# c_FIC_EMan_Shuilinhai FORMERLY IN c_BAL_heuksu_anwon (barony b_FIC_EMan_Shuilinhai became its own county; history copied from c_BAL_heuksu_anwon)
+c_FIC_EMan_Shuilinhai = {
 	867.1.1 = { change_prosperity_level = 0 }
 	1066.1.1 = { change_prosperity_level = 0 }
 	1178.1.1 = { change_prosperity_level = 0 }

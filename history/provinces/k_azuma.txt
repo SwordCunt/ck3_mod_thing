@@ -79,6 +79,9 @@
 }
 ####b_katori
 10769 = { #KATORI
+	# culture/faith/rite copied from the capital of c_shimosa (barony became its own county)
+	culture = japanese
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -135,6 +138,9 @@
 }
 ####b_chiba
 10768 = { #CHIBA
+	# culture/faith/rite copied from the capital of c_shimosa (barony became its own county)
+	culture = japanese
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -181,7 +187,10 @@
 }
 ####b_inba
 10721 = { #INBA
-	holding = none
+	# culture/faith/rite copied from the capital of c_shimosa (barony became its own county)
+	culture = japanese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 }
 ###c_hitachi
 ####b_ibaraki
@@ -263,6 +272,9 @@
 }
 ####b_kashima_hitachi
 10772 = { #KASHIMA_HITACHI
+	# culture/faith/rite copied from the capital of c_hitachi (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = church_holding
 
 	867.1.1 = {
@@ -309,6 +321,9 @@
 }
 ####b_naka_hitachi
 10724 = { #NAKA_HITACHI
+	# culture/faith/rite copied from the capital of c_hitachi (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = city_holding
 
 	867.1.1 = {
@@ -355,11 +370,17 @@
 }
 ####b_taga_hitachi
 10725 = { #TAGA_HITACHI
-	holding = none
+	# culture/faith/rite copied from the capital of c_hitachi (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 }
 ####b_tsukuba
 10726 = { #TSUKUBA
-	holding = none
+	# culture/faith/rite copied from the capital of c_hitachi (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 }
 ###c_kazusa
 ####b_ichihara
@@ -438,6 +459,9 @@
 }
 ####b_awa
 10760 = { #AWA
+	# culture/faith/rite copied from the capital of c_kazusa (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = city_holding
 
 	867.1.1 = {
@@ -492,6 +516,9 @@
 }
 ####b_ichinomiya
 10762 = { #ICHINOMIYA
+	# culture/faith/rite copied from the capital of c_kazusa (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = church_holding
 
 	867.1.1 = {
@@ -627,6 +654,9 @@
 }
 ####b_futara
 10668 = { #FUTARA
+	# culture/faith/rite copied from the capital of c_shimotsuke (barony became its own county)
+	culture = japanese
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -678,10 +708,16 @@
 }
 ####b_nasu
 10665 = { #NASU
-	holding = none
+	# culture/faith/rite copied from the capital of c_shimotsuke (barony became its own county)
+	culture = japanese
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_utsunomiya
 10666 = { #UTSUNOMIYA
+	# culture/faith/rite copied from the capital of c_shimotsuke (barony became its own county)
+	culture = japanese
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -748,7 +784,10 @@
 }
 ####b_shioya
 10669 = { #SHIOYA
-	holding = none
+	# culture/faith/rite copied from the capital of c_shimotsuke (barony became its own county)
+	culture = japanese
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ##d_west_bando
 ###c_musashi
@@ -821,6 +860,9 @@
 }
 ####b_adachi_musashi
 10731 = { #ADACHI_MUSASHI
+	# culture/faith/rite copied from the capital of c_musashi (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = church_holding
 
 	867.1.1 = {
@@ -867,6 +909,9 @@
 }
 ####b_toshima
 10730 = { #TOSHIMA
+	# culture/faith/rite copied from the capital of c_musashi (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = city_holding
 
 	867.1.1 = {
@@ -916,11 +961,17 @@
 }
 ####b_iruma
 10727 = { #IRUMA
-	holding = none
+	# culture/faith/rite copied from the capital of c_musashi (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 }
 ####b_chichibu
 10729 = { #CHICHIBU
-	holding = none
+	# culture/faith/rite copied from the capital of c_musashi (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 
 	1178.1.1 = {
 		holding = castle_holding
@@ -1047,6 +1098,9 @@
 }
 ####b_hakone
 10766 = { #HAKONE
+	# culture/faith/rite copied from the capital of c_sagami (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = church_holding
 
 	867.1.1 = {
@@ -1093,7 +1147,10 @@
 }
 ####b_osumi
 10684 = { #OSUMI
-	holding = none
+	# culture/faith/rite copied from the capital of c_sagami (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 }
 ###c_izu
 ####b_tagata
@@ -1171,7 +1228,10 @@
 }
 ####b_kamo_izu
 10763 = { #KAMO_IZU
-	holding = none
+	# culture/faith/rite copied from the capital of c_izu (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 }
 ###c_kozuke
 ####b_gunma
@@ -1250,10 +1310,16 @@
 }
 ####b_tone
 10670 = { #TONE
-	holding = none
+	# culture/faith/rite copied from the capital of c_kozuke (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 }
 ####b_nitta
 10671 = { #NITTA
+	# culture/faith/rite copied from the capital of c_kozuke (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = city_holding
 
 	867.1.1 = {
@@ -1304,7 +1370,10 @@
 }
 ####b_agatsuma
 10673 = { #AGATSUMA
-	holding = none
+	# culture/faith/rite copied from the capital of c_kozuke (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 }
 ##d_tokaido
 ###c_ise
@@ -1388,6 +1457,9 @@
 }
 ####b_ise_jingu
 10757 = { #ISE_JINGU
+	# culture/faith/rite copied from the capital of c_ise (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = church_holding
 	special_district_slot = ise_jingu_01_district
 
@@ -1466,6 +1538,9 @@
 }
 ####b_iga
 10738 = { #IGA
+	# culture/faith/rite copied from the capital of c_ise (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = castle_holding
 
 	867.1.1 = {
@@ -1512,10 +1587,16 @@
 }
 ####b_mie
 10755 = { #MIE
-	holding = none
+	# culture/faith/rite copied from the capital of c_ise (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 }
 ####b_shima
 10758 = { #SHIMA
+	# culture/faith/rite copied from the capital of c_ise (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = city_holding
 
 	867.1.1 = {
@@ -1651,6 +1732,9 @@
 }
 ####b_atsuta
 10752 = { #ATSUTA
+	# culture/faith/rite copied from the capital of c_owari (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = church_holding
 
 	867.1.1 = {
@@ -1697,7 +1781,10 @@
 }
 ####b_kasugai
 10753 = { #KASUGAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_owari (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 }
 ###c_mikawa
 ####b_atsumi
@@ -1772,15 +1859,24 @@
 }
 ####b_nukata
 10750 = { #NUKATA
-	holding = none
+	# culture/faith/rite copied from the capital of c_mikawa (barony became its own county)
+	culture = japanese
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_shitara
 10749 = { #SHITARA
-	holding = none
+	# culture/faith/rite copied from the capital of c_mikawa (barony became its own county)
+	culture = japanese
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_kamo_mikawa
 10751 = { #KAMO_MIKAWA
-	holding = none
+	# culture/faith/rite copied from the capital of c_mikawa (barony became its own county)
+	culture = japanese
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_suruga
 ####b_abe
@@ -1862,6 +1958,9 @@
 }
 ####b_fuji
 10685 = { #FUJI
+	# culture/faith/rite copied from the capital of c_suruga (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = church_holding
 	special_district_slot = mount_fuji_01_district
 	districts = {
@@ -1935,7 +2034,10 @@
 }
 ####b_shida
 10687 = { #SHIDA
-	holding = none
+	# culture/faith/rite copied from the capital of c_suruga (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 }
 ###c_totomi
 ####b_toyoda
@@ -2013,6 +2115,9 @@
 }
 ####b_suchi
 10688 = { #SUCHI
+	# culture/faith/rite copied from the capital of c_totomi (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = church_holding
 
 	867.1.1 = {
@@ -2058,7 +2163,10 @@
 }
 ####b_fuchi
 10691 = { #FUCHI
-	holding = none
+	# culture/faith/rite copied from the capital of c_totomi (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 }
 ##d_tosando
 ###c_omi
@@ -2149,6 +2257,9 @@
 }
 ####b_enryaku_ji
 10739 = { #ENRYAKU_JI
+	# culture/faith/rite copied from the capital of c_omi (barony became its own county)
+	culture = japanese
+	rite = mahayana
 	holding = church_holding
 	special_district_slot = enryaku_ji_01_district
 
@@ -2231,6 +2342,9 @@
 }
 ####b_inukami
 10741 = { #INUKAMI
+	# culture/faith/rite copied from the capital of c_omi (barony became its own county)
+	culture = japanese
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -2280,7 +2394,10 @@
 }
 ####b_azai
 10740 = { #AZAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_omi (barony became its own county)
+	culture = japanese
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_mino
 ####b_fuwa
@@ -2376,10 +2493,16 @@
 }
 ####b_gujo
 10743 = { #GUJO
-	holding = none
+	# culture/faith/rite copied from the capital of c_mino (barony became its own county)
+	culture = japanese
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_kani
 10744 = { #KANI
+	# culture/faith/rite copied from the capital of c_mino (barony became its own county)
+	culture = japanese
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -2427,11 +2550,17 @@
 }
 ####b_motosu
 10746 = { #MOTOSU
-	holding = none
+	# culture/faith/rite copied from the capital of c_mino (barony became its own county)
+	culture = japanese
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_mugi
 10771 = { #MUGI
-	holding = none
+	# culture/faith/rite copied from the capital of c_mino (barony became its own county)
+	culture = japanese
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_hida
 ####b_ono_hida
@@ -2510,11 +2639,17 @@
 }
 ####b_yoshiki_hida
 10654 = { #YOSHIKI_HIDA
-	holding = none
+	# culture/faith/rite copied from the capital of c_hida (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 }
 ####b_mashita
 10656 = { #MASHITA
-	holding = none
+	# culture/faith/rite copied from the capital of c_hida (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 }
 ###c_shinano
 ####b_tsukama
@@ -2595,6 +2730,9 @@
 }
 ####b_zenko_ji
 10662 = { #ZENKO_JI
+	# culture/faith/rite copied from the capital of c_shinano (barony became its own county)
+	culture = japanese
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -2661,6 +2799,9 @@
 }
 ####b_saku
 10663 = { #SAKU
+	# culture/faith/rite copied from the capital of c_shinano (barony became its own county)
+	culture = japanese
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -2709,7 +2850,10 @@
 }
 ####b_azumi
 10664 = { #AZUMI
-	holding = none
+	# culture/faith/rite copied from the capital of c_shinano (barony became its own county)
+	culture = japanese
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_kai
 ####b_yatsushiro
@@ -2783,10 +2927,16 @@
 }
 ####b_tsuru
 10680 = { #TSURU
-	holding = none
+	# culture/faith/rite copied from the capital of c_kai (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 }
 ####b_koma
 10683 = { #KOMA
+	# culture/faith/rite copied from the capital of c_kai (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = city_holding
 
 	867.1.1 = {
@@ -2944,6 +3094,9 @@
 }
 ####b_ono_echizen
 10733 = { #ONO_ECHIZEN
+	# culture/faith/rite copied from the capital of c_echizen (barony became its own county)
+	culture = japanese
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -3002,6 +3155,9 @@
 }
 ####b_tsuruga
 10736 = { #TSURUGA
+	# culture/faith/rite copied from the capital of c_echizen (barony became its own county)
+	culture = japanese
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -3056,6 +3212,9 @@
 }
 ####b_wakasa
 10737 = { #WAKASA
+	# culture/faith/rite copied from the capital of c_echizen (barony became its own county)
+	culture = japanese
+	rite = mahayana
 	holding = castle_holding
 
 	867.1.1 = {
@@ -3107,7 +3266,10 @@
 }
 ####b_sakai
 10734 = { #SAKAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_echizen (barony became its own county)
+	culture = japanese
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_echigo
 ####b_kubiki
@@ -3198,6 +3360,9 @@
 }
 ####b_yahiko
 10696 = { #YAHIKO
+	# culture/faith/rite copied from the capital of c_echigo (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = church_holding
 
 	867.1.1 = {
@@ -3243,6 +3408,9 @@
 }
 ####b_kambara
 10651 = { #KAMBARA
+	# culture/faith/rite copied from the capital of c_echigo (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = city_holding
 
 	867.1.1 = {
@@ -3295,16 +3463,25 @@
 }
 ####b_iwafune
 10650 = { #IWAFUNE
-	holding = none
+	# culture/faith/rite copied from the capital of c_echigo (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 }
 ####b_sado
 10649 = { #SADO
-	holding = none
+	# culture/faith/rite copied from the capital of c_echigo (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 	special_district_slot = sado_mines_01_district
 }
 ####b_uonuma
 10653 = { #UONUMA
-	holding = none
+	# culture/faith/rite copied from the capital of c_echigo (barony became its own county)
+	culture = japanese
+	rite = shinto
+	holding = castle_holding # formerly empty
 }
 ###c_etchu
 ####b_imizu
@@ -3383,6 +3560,9 @@
 }
 ####b_tateyama
 10677 = { #TATEYAMA
+	# culture/faith/rite copied from the capital of c_etchu (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = church_holding
 
 	867.1.1 = {
@@ -3495,6 +3675,9 @@
 }
 ####b_fugeshi
 10674 = { #FUGESHI
+	# culture/faith/rite copied from the capital of c_noto (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = city_holding
 
 	867.1.1 = {
@@ -3632,6 +3815,9 @@
 }
 ####b_haku
 10678 = { #HAKU
+	# culture/faith/rite copied from the capital of c_kaga (barony became its own county)
+	culture = japanese
+	rite = shinto
 	holding = church_holding
 
 	867.1.1 = {

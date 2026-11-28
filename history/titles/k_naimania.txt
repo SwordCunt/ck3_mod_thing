@@ -97,8 +97,198 @@ c_tovkhon = {
 	}
 }
 
+# c_guchin_us FORMERLY IN c_tovkhon (barony b_guchin_us became its own county; history copied from c_tovkhon)
+c_guchin_us = {
+	#867
+	848.1.2 = {
+		liege = d_ovorkhangai
+		holder = 303220		#fictional Jakha Khereid
+		government = nomad_government
+	}
+	867.6.23 = {
+		holder = 303222		#fictional Yula_Mangus Khereid
+	}
+	
+	#1066
+	1057.1.2 = {
+		holder = 303226		#fictional Inanch Khereid
+	}
+	
+	#Start of somewhat Historical records
+	1083.1.2 = {
+		holder = 303208		#Margus Buyuruk
+	}
+	1100.1.2 = {
+		holder = 303209		#Kurchakus
+	}
+	1155.1.2 = {
+		holder = 303207		#Elijai
+	}
+	1165.1.2 = {
+		holder = 303211		#Togrul "Wang Khan"
+	}
+	
+	#Keraits defeated by the mongols
+	1203.1.2 = {
+		liege = d_orkhon
+		holder = 125501		#Genghis Khan
+	}
+}
+
+# c_avraikheer FORMERLY IN c_tovkhon (barony b_avraikheer became its own county; history copied from c_tovkhon)
+c_avraikheer = {
+	#867
+	848.1.2 = {
+		liege = d_ovorkhangai
+		holder = 303220		#fictional Jakha Khereid
+		government = nomad_government
+	}
+	867.6.23 = {
+		holder = 303222		#fictional Yula_Mangus Khereid
+	}
+	
+	#1066
+	1057.1.2 = {
+		holder = 303226		#fictional Inanch Khereid
+	}
+	
+	#Start of somewhat Historical records
+	1083.1.2 = {
+		holder = 303208		#Margus Buyuruk
+	}
+	1100.1.2 = {
+		holder = 303209		#Kurchakus
+	}
+	1155.1.2 = {
+		holder = 303207		#Elijai
+	}
+	1165.1.2 = {
+		holder = 303211		#Togrul "Wang Khan"
+	}
+	
+	#Keraits defeated by the mongols
+	1203.1.2 = {
+		liege = d_orkhon
+		holder = 125501		#Genghis Khan
+	}
+}
+
+# c_khuisiin_naiman_nuur FORMERLY IN c_tovkhon (barony b_khuisiin_naiman_nuur became its own county; history copied from c_tovkhon)
+c_khuisiin_naiman_nuur = {
+	#867
+	848.1.2 = {
+		liege = d_ovorkhangai
+		holder = 303220		#fictional Jakha Khereid
+		government = nomad_government
+	}
+	867.6.23 = {
+		holder = 303222		#fictional Yula_Mangus Khereid
+	}
+	
+	#1066
+	1057.1.2 = {
+		holder = 303226		#fictional Inanch Khereid
+	}
+	
+	#Start of somewhat Historical records
+	1083.1.2 = {
+		holder = 303208		#Margus Buyuruk
+	}
+	1100.1.2 = {
+		holder = 303209		#Kurchakus
+	}
+	1155.1.2 = {
+		holder = 303207		#Elijai
+	}
+	1165.1.2 = {
+		holder = 303211		#Togrul "Wang Khan"
+	}
+	
+	#Keraits defeated by the mongols
+	1203.1.2 = {
+		liege = d_orkhon
+		holder = 125501		#Genghis Khan
+	}
+}
+
 
 c_ongi = {
+	#867
+	848.1.2 = {
+		liege = d_ovorkhangai
+		holder = 303220		#fictional Jakha Khereid
+		government = nomad_government
+	}
+	867.6.23 = {
+		holder = 303222		#fictional Yula_Mangus Khereid
+	}
+	
+	#1066
+	1057.1.2 = {
+		holder = 303226		#fictional Inanch Khereid
+	}
+	
+	#Start of somewhat Historical records
+	1083.1.2 = {
+		holder = 303208		#Margus Buyuruk
+	}
+	1100.1.2 = {
+		holder = 303209		#Kurchakus
+	}
+	1155.1.2 = {
+		holder = 303207		#Elijai
+	}
+	1165.1.2 = {
+		holder = 303211		#Togrul "Wang Khan"
+	}
+	
+	#Keraits defeated by the mongols
+	1203.1.2 = {
+		liege = d_orkhon
+		holder = 125501		#Genghis Khan
+	}
+}
+
+# c_taatsiin_tsagaan FORMERLY IN c_ongi (barony b_taatsiin_tsagaan became its own county; history copied from c_ongi)
+c_taatsiin_tsagaan = {
+	#867
+	848.1.2 = {
+		liege = d_ovorkhangai
+		holder = 303220		#fictional Jakha Khereid
+		government = nomad_government
+	}
+	867.6.23 = {
+		holder = 303222		#fictional Yula_Mangus Khereid
+	}
+	
+	#1066
+	1057.1.2 = {
+		holder = 303226		#fictional Inanch Khereid
+	}
+	
+	#Start of somewhat Historical records
+	1083.1.2 = {
+		holder = 303208		#Margus Buyuruk
+	}
+	1100.1.2 = {
+		holder = 303209		#Kurchakus
+	}
+	1155.1.2 = {
+		holder = 303207		#Elijai
+	}
+	1165.1.2 = {
+		holder = 303211		#Togrul "Wang Khan"
+	}
+	
+	#Keraits defeated by the mongols
+	1203.1.2 = {
+		liege = d_orkhon
+		holder = 125501		#Genghis Khan
+	}
+}
+
+# c_myangan_yamaat FORMERLY IN c_ongi (barony b_myangan_yamaat became its own county; history copied from c_ongi)
+c_myangan_yamaat = {
 	#867
 	848.1.2 = {
 		liege = d_ovorkhangai
@@ -171,8 +361,146 @@ c_ikh_bogd = {
 	}
 }
 
+# c_tuin FORMERLY IN c_ikh_bogd (barony b_tuin became its own county; history copied from c_ikh_bogd)
+c_tuin = {
+	#867
+	864.5.16 = {
+		liege = d_ovorkhangai
+		holder = fictional_keraits_5		#fictional herder
+		government = herder_government
+	}
+	885.6.13 = {
+		holder = 303228	#fictional herder
+		government = nomad_government
+	}
+	
+	#1066
+	1065.2.22 = {
+		holder = fictional_keraits_3		#fictional herder
+		government = nomad_government
+	}
+	1101.2.13 = {
+		holder = 303230		#fictional Tooril Jirkin
+		government = nomad_government
+	}
+	1132.8.10 = {
+		holder = 303231		#fictional Oghuul Jirkin
+	}
+	1150.1.9 = {
+		holder = 303232		#fictional Tayan Jirkin
+	}
+	1180.1.6 = {
+		holder = 303233		#fictional Taibuka Jirkin
+	}
+	1193.6.10 = {
+		holder = 303234		#fictional Qatarqa Jirkin
+	}
+}
+
+# c_orog FORMERLY IN c_ikh_bogd (barony b_orog became its own county; history copied from c_ikh_bogd)
+c_orog = {
+	#867
+	864.5.16 = {
+		liege = d_ovorkhangai
+		holder = fictional_keraits_5		#fictional herder
+		government = herder_government
+	}
+	885.6.13 = {
+		holder = 303228	#fictional herder
+		government = nomad_government
+	}
+	
+	#1066
+	1065.2.22 = {
+		holder = fictional_keraits_3		#fictional herder
+		government = nomad_government
+	}
+	1101.2.13 = {
+		holder = 303230		#fictional Tooril Jirkin
+		government = nomad_government
+	}
+	1132.8.10 = {
+		holder = 303231		#fictional Oghuul Jirkin
+	}
+	1150.1.9 = {
+		holder = 303232		#fictional Tayan Jirkin
+	}
+	1180.1.6 = {
+		holder = 303233		#fictional Taibuka Jirkin
+	}
+	1193.6.10 = {
+		holder = 303234		#fictional Qatarqa Jirkin
+	}
+}
+
 
 c_bombogor = {
+	#867
+	864.5.16 = {
+		liege = d_ovorkhangai
+		holder = 303227		#fictional Kereyidei Jirkin
+		government = nomad_government
+	}
+	885.6.13 = {
+		holder = 303228		#fictional Quchar Jirkin
+	}
+	
+	#1066
+	1065.2.22 = {
+		holder = 303229		#fictional Ciriac Jirkin
+	}
+	1101.2.13 = {
+		holder = 303230		#fictional Tooril Jirkin
+	}
+	1132.8.10 = {
+		holder = 303231		#fictional Oghuul Jirkin
+	}
+	1150.1.9 = {
+		holder = 303232		#fictional Tayan Jirkin
+	}
+	1180.1.6 = {
+		holder = 303233		#fictional Taibuka Jirkin
+	}
+	1193.6.10 = {
+		holder = 303234		#fictional Qatarqa Jirkin
+	}
+}
+
+# c_boon_tsagaan FORMERLY IN c_bombogor (barony b_boon_tsagaan became its own county; history copied from c_bombogor)
+c_boon_tsagaan = {
+	#867
+	864.5.16 = {
+		liege = d_ovorkhangai
+		holder = 303227		#fictional Kereyidei Jirkin
+		government = nomad_government
+	}
+	885.6.13 = {
+		holder = 303228		#fictional Quchar Jirkin
+	}
+	
+	#1066
+	1065.2.22 = {
+		holder = 303229		#fictional Ciriac Jirkin
+	}
+	1101.2.13 = {
+		holder = 303230		#fictional Tooril Jirkin
+	}
+	1132.8.10 = {
+		holder = 303231		#fictional Oghuul Jirkin
+	}
+	1150.1.9 = {
+		holder = 303232		#fictional Tayan Jirkin
+	}
+	1180.1.6 = {
+		holder = 303233		#fictional Taibuka Jirkin
+	}
+	1193.6.10 = {
+		holder = 303234		#fictional Qatarqa Jirkin
+	}
+}
+
+# c_khutag FORMERLY IN c_bombogor (barony b_khutag became its own county; history copied from c_bombogor)
+c_khutag = {
 	#867
 	864.5.16 = {
 		liege = d_ovorkhangai
@@ -244,7 +572,153 @@ c_khasagt_khairkhan = {
 	}
 }
 
+# c_gegeen FORMERLY IN c_khasagt_khairkhan (barony b_gegeen became its own county; history copied from c_khasagt_khairkhan)
+c_gegeen = {
+	#867
+	864.5.16 = {
+		liege = d_ovorkhangai
+		holder = 303227		#fictional Kereyidei Jirkin
+		government = nomad_government
+	}
+	885.6.13 = {
+		holder = 303228		#fictional Quchar Jirkin
+	}
+	
+	#1066
+	1065.2.22 = {
+		liege = d_gobi_altai
+		holder = fictional_keraits_4
+	}
+	1101.2.13 = {
+		holder = 303230		#fictional Tooril Jirkin
+		government = nomad_government
+	}
+	1132.8.10 = {
+		holder = 303231		#fictional Oghuul Jirkin
+	}
+	1150.1.9 = {
+		holder = 303232		#fictional Tayan Jirkin
+	}
+	1171.10.12 = {
+		holder = fictional_keraits_2 #fictional herder Elkutur
+		government = herder_government
+	}
+	1180.1.6 = {
+		holder = 303233		#fictional Taibuka Jirkin
+		government = nomad_government
+	}
+	1193.6.10 = {
+		holder = 303234		#fictional Qatarqa Jirkin
+	}
+}
+
+# c_taigan FORMERLY IN c_khasagt_khairkhan (barony b_taigan became its own county; history copied from c_khasagt_khairkhan)
+c_taigan = {
+	#867
+	864.5.16 = {
+		liege = d_ovorkhangai
+		holder = 303227		#fictional Kereyidei Jirkin
+		government = nomad_government
+	}
+	885.6.13 = {
+		holder = 303228		#fictional Quchar Jirkin
+	}
+	
+	#1066
+	1065.2.22 = {
+		liege = d_gobi_altai
+		holder = fictional_keraits_4
+	}
+	1101.2.13 = {
+		holder = 303230		#fictional Tooril Jirkin
+		government = nomad_government
+	}
+	1132.8.10 = {
+		holder = 303231		#fictional Oghuul Jirkin
+	}
+	1150.1.9 = {
+		holder = 303232		#fictional Tayan Jirkin
+	}
+	1171.10.12 = {
+		holder = fictional_keraits_2 #fictional herder Elkutur
+		government = herder_government
+	}
+	1180.1.6 = {
+		holder = 303233		#fictional Taibuka Jirkin
+		government = nomad_government
+	}
+	1193.6.10 = {
+		holder = 303234		#fictional Qatarqa Jirkin
+	}
+}
+
 c_gobi_gurvan_saikhan = {
+	#867
+	864.5.16 = {
+		liege = d_ovorkhangai
+		holder = 303227		#fictional Kereyidei Jirkin
+		government = tribal_government
+	}
+	885.6.13 = {
+		holder = 303228		#fictional Quchar Jirkin
+	}
+	
+	#1066
+	1065.2.22 = {
+		holder = 303229		#fictional Ciriac Jirkin
+	}
+	1101.2.13 = {
+		holder = 303230		#fictional Tooril Jirkin
+	}
+	1132.8.10 = {
+		holder = 303231		#fictional Oghuul Jirkin
+	}
+	1150.1.9 = {
+		holder = 303232		#fictional Tayan Jirkin
+	}
+	1180.1.6 = {
+		holder = 303233		#fictional Taibuka Jirkin
+	}
+	1193.6.10 = {
+		holder = 303234		#fictional Qatarqa Jirkin
+	}
+}
+
+# c_gobi_gurvan_saikhan_barony FORMERLY IN c_gobi_gurvan_saikhan (barony b_gobi_gurvan_saikhan became its own county; history copied from c_gobi_gurvan_saikhan)
+c_gobi_gurvan_saikhan_barony = {
+	#867
+	864.5.16 = {
+		liege = d_ovorkhangai
+		holder = 303227		#fictional Kereyidei Jirkin
+		government = tribal_government
+	}
+	885.6.13 = {
+		holder = 303228		#fictional Quchar Jirkin
+	}
+	
+	#1066
+	1065.2.22 = {
+		holder = 303229		#fictional Ciriac Jirkin
+	}
+	1101.2.13 = {
+		holder = 303230		#fictional Tooril Jirkin
+	}
+	1132.8.10 = {
+		holder = 303231		#fictional Oghuul Jirkin
+	}
+	1150.1.9 = {
+		holder = 303232		#fictional Tayan Jirkin
+	}
+	1180.1.6 = {
+		holder = 303233		#fictional Taibuka Jirkin
+	}
+	1193.6.10 = {
+		holder = 303234		#fictional Qatarqa Jirkin
+	}
+}
+
+# c_gobi_khatan_suudal FORMERLY IN c_gobi_gurvan_saikhan (barony b_gobi_khatan_suudal became its own county; history copied from c_gobi_gurvan_saikhan)
+c_gobi_khatan_suudal = {
 	#867
 	864.5.16 = {
 		liege = d_ovorkhangai
@@ -278,6 +752,90 @@ c_gobi_gurvan_saikhan = {
 
 
 c_tarvagatai = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	861.8.27 = {
+		holder = 303288		#Jebe Ganbold
+		government = nomad_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	#1066
+	1060.5.17 = {
+		holder = 303289		#Oljaitu Ganbold
+	}
+	1096.8.2 = {
+		holder = 303290		#Guchu Ganbold
+	}
+	1112.10.13 = {
+		holder = 303291		#Kadan Ganbold
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1160.9.10 = {
+		holder = 303292		#Usun Ganbold
+	}
+	1168.2.22 = {
+		holder = 303293		#Megetu Ganbold
+	}
+}
+
+# c_galt FORMERLY IN c_tarvagatai (barony b_galt became its own county; history copied from c_tarvagatai)
+c_galt = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	861.8.27 = {
+		holder = 303288		#Jebe Ganbold
+		government = nomad_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	#1066
+	1060.5.17 = {
+		holder = 303289		#Oljaitu Ganbold
+	}
+	1096.8.2 = {
+		holder = 303290		#Guchu Ganbold
+	}
+	1112.10.13 = {
+		holder = 303291		#Kadan Ganbold
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1160.9.10 = {
+		holder = 303292		#Usun Ganbold
+	}
+	1168.2.22 = {
+		holder = 303293		#Megetu Ganbold
+	}
+}
+
+# c_tariat FORMERLY IN c_tarvagatai (barony b_tariat became its own county; history copied from c_tarvagatai)
+c_tariat = {
 	#Kirghiz khanate
 	840.1.2 = {
 		liege = e_kirghiz_khanate
@@ -365,7 +923,97 @@ c_oigon = {
 	}
 }
 
+# c_tsetsen_khairkhan FORMERLY IN c_oigon (barony b_tsetsen_khairkhan became its own county; history copied from c_oigon)
+c_tsetsen_khairkhan = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	861.8.27 = {
+		holder = 303288		#Jebe Ganbold
+		government = nomad_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	
+	#1066
+	1060.5.17 = {
+		holder = 303289		#Oljaitu Ganbold
+	}
+	1096.8.2 = {
+		holder = 303290		#Guchu Ganbold
+	}
+	1112.10.13 = {
+		holder = 303291		#Kadan Ganbold
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1160.9.10 = {
+		holder = 303292		#Usun Ganbold
+	}
+	1168.2.22 = {
+		holder = 303293		#Megetu Ganbold
+	}
+}
+
 c_telmen = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	861.8.27 = {
+		holder = 303288		#Jebe Ganbold
+		government = nomad_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	#1066
+	1060.5.17 = {
+		holder = 303289		#Oljaitu Ganbold
+	}
+	1096.8.2 = {
+		holder = 303290		#Guchu Ganbold
+	}
+	1112.10.13 = {
+		holder = 303291		#Kadan Ganbold
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1160.9.10 = {
+		holder = 303292		#Usun Ganbold
+	}
+	1168.2.22 = {
+		holder = fictional_mongols_6	#fictional herder named Duua
+		government = herder_government
+	}
+}
+
+# c_ikh_uul FORMERLY IN c_telmen (barony b_ikh_uul became its own county; history copied from c_telmen)
+c_ikh_uul = {
 	#Kirghiz khanate
 	840.1.2 = {
 		liege = e_kirghiz_khanate
@@ -409,6 +1057,114 @@ c_telmen = {
 
 
 c_uliastai = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	861.8.27 = {
+		holder = 303288		#Jebe Ganbold
+		government = nomad_government
+	}
+	867.1.1 = {
+		holder = fictional_mongols_1	#fic holder to avoid domain overlimit
+		government = herder_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+		government = nomad_government
+	}
+	
+	#1066
+	1060.5.17 = {
+		holder = 303289		#Oljaitu Ganbold
+		government = nomad_government
+	}
+	1096.8.2 = {
+		holder = 303290		#Guchu Ganbold
+	}
+	1112.10.13 = {
+		holder = 303291		#Kadan Ganbold
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1160.9.10 = {
+		holder = 303292		#Usun Ganbold
+	}
+	1168.2.22 = {
+		holder = 303293		#Megetu Ganbold
+		government = nomad_government
+	}
+}
+
+# c_ulaagchiin_khar FORMERLY IN c_uliastai (barony b_ulaagchiin_khar became its own county; history copied from c_uliastai)
+c_ulaagchiin_khar = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	861.8.27 = {
+		holder = 303288		#Jebe Ganbold
+		government = nomad_government
+	}
+	867.1.1 = {
+		holder = fictional_mongols_1	#fic holder to avoid domain overlimit
+		government = herder_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+		government = nomad_government
+	}
+	
+	#1066
+	1060.5.17 = {
+		holder = 303289		#Oljaitu Ganbold
+		government = nomad_government
+	}
+	1096.8.2 = {
+		holder = 303290		#Guchu Ganbold
+	}
+	1112.10.13 = {
+		holder = 303291		#Kadan Ganbold
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1160.9.10 = {
+		holder = 303292		#Usun Ganbold
+	}
+	1168.2.22 = {
+		holder = 303293		#Megetu Ganbold
+		government = nomad_government
+	}
+}
+
+# c_otgontenger FORMERLY IN c_uliastai (barony b_otgontenger became its own county; history copied from c_uliastai)
+c_otgontenger = {
 	#Kirghiz khanate
 	840.1.2 = {
 		liege = e_kirghiz_khanate
@@ -545,6 +1301,72 @@ c_darkhad_valley = {
 	}
 }
 
+# c_khoridol_saridag FORMERLY IN c_darkhad_valley (barony b_khoridol_saridag became its own county; history copied from c_darkhad_valley)
+c_khoridol_saridag = {
+	#867
+	843.3.22 = {
+		liege = d_khovsgol
+		holder = 303009	#fictional Batula Oirat
+		government = nomad_government
+	}
+	877.9.9 = {
+		holder = 303011	#fictional Shukhur Oirat
+	}
+	
+	#1066
+	1060.2.25 = {
+		holder = 303013	#fictional Toghon Oirat
+	}
+	1094.8.15 = {
+		holder = 303016	#fictional Chon Oirat
+	}
+	1123.12.21 = {
+		holder = 303017	#fictional Saran Oirat
+	}
+	1133.8.25 = {
+		holder = 303018	#fictional GU_shi Oirat
+	}
+	1168.1.18 = {
+		holder = 303019	#fictional Gulichi Oirat
+	}
+	1195.7.28 = {
+		holder = 303020	#fictional O_rU_g Oirat
+	}
+}
+
+# c_tsagaanuur FORMERLY IN c_darkhad_valley (barony b_tsagaanuur became its own county; history copied from c_darkhad_valley)
+c_tsagaanuur = {
+	#867
+	843.3.22 = {
+		liege = d_khovsgol
+		holder = 303009	#fictional Batula Oirat
+		government = nomad_government
+	}
+	877.9.9 = {
+		holder = 303011	#fictional Shukhur Oirat
+	}
+	
+	#1066
+	1060.2.25 = {
+		holder = 303013	#fictional Toghon Oirat
+	}
+	1094.8.15 = {
+		holder = 303016	#fictional Chon Oirat
+	}
+	1123.12.21 = {
+		holder = 303017	#fictional Saran Oirat
+	}
+	1133.8.25 = {
+		holder = 303018	#fictional GU_shi Oirat
+	}
+	1168.1.18 = {
+		holder = 303019	#fictional Gulichi Oirat
+	}
+	1195.7.28 = {
+		holder = 303020	#fictional O_rU_g Oirat
+	}
+}
+
 
 c_tomorbulag = {
 	#867
@@ -581,8 +1403,113 @@ c_tomorbulag = {
 	}
 }
 
+# c_karates FORMERLY IN c_tomorbulag (barony b_karates became its own county; history copied from c_tomorbulag)
+c_karates = {
+	#867
+	843.3.22 = {
+		liege = d_khovsgol
+		holder = 303009	#fictional Batula Oirat
+		government = nomad_government
+	}
+	877.9.9 = {
+		holder = 303011	#fictional Shukhur Oirat
+	}
+	
+	#1066
+	1060.2.25 = {
+		holder = fictional_oirats_2	#fictional herder
+		government = herder_government
+	}
+	1094.8.15 = {
+		holder = 303016	#fictional Chon Oirat
+		government = nomad_government
+	}
+	1123.12.21 = {
+		holder = 303017	#fictional Saran Oirat
+	}
+	1133.8.25 = {
+		holder = 303018	#fictional GU_shi Oirat
+	}
+	1168.1.18 = {
+		holder = 303019	#fictional Gulichi Oirat
+	}
+	1177.1.1 = {
+		holder = 303020	#fictional O_rU_g Oirat
+		government = nomad_government
+	}
+}
+
+# c_sangiin_dalai FORMERLY IN c_tomorbulag (barony b_sangiin_dalai became its own county; history copied from c_tomorbulag)
+c_sangiin_dalai = {
+	#867
+	843.3.22 = {
+		liege = d_khovsgol
+		holder = 303009	#fictional Batula Oirat
+		government = nomad_government
+	}
+	877.9.9 = {
+		holder = 303011	#fictional Shukhur Oirat
+	}
+	
+	#1066
+	1060.2.25 = {
+		holder = fictional_oirats_2	#fictional herder
+		government = herder_government
+	}
+	1094.8.15 = {
+		holder = 303016	#fictional Chon Oirat
+		government = nomad_government
+	}
+	1123.12.21 = {
+		holder = 303017	#fictional Saran Oirat
+	}
+	1133.8.25 = {
+		holder = 303018	#fictional GU_shi Oirat
+	}
+	1168.1.18 = {
+		holder = 303019	#fictional Gulichi Oirat
+	}
+	1177.1.1 = {
+		holder = 303020	#fictional O_rU_g Oirat
+		government = nomad_government
+	}
+}
+
 
 c_ulantaiga = {
+	#867
+	843.3.22 = {
+		liege = d_khovsgol
+		holder = 303009	#fictional Batula Oirat
+		government = nomad_government
+	}
+	877.9.9 = {
+		holder = 303011	#fictional Shukhur Oirat
+	}
+	
+	#1066
+	1060.2.25 = {
+		holder = 303013	#fictional Toghon Oirat
+	}
+	1094.8.15 = {
+		holder = 303016	#fictional Chon Oirat
+	}
+	1123.12.21 = {
+		holder = 303017	#fictional Saran Oirat
+	}
+	1133.8.25 = {
+		holder = 303018	#fictional GU_shi Oirat
+	}
+	1168.1.18 = {
+		holder = 303019	#fictional Gulichi Oirat
+	}
+	1195.7.28 = {
+		holder = 303020	#fictional O_rU_g Oirat
+	}
+}
+
+# c_ulaantaiga FORMERLY IN c_ulantaiga (barony b_ulaantaiga became its own county; history copied from c_ulantaiga)
+c_ulaantaiga = {
 	#867
 	843.3.22 = {
 		liege = d_khovsgol
@@ -687,6 +1614,62 @@ c_tseel = {
 	}
 }
 
+# c_alag_khairkhan FORMERLY IN c_tseel (barony b_alag_khairkhan became its own county; history copied from c_tseel)
+c_alag_khairkhan = {
+	#867
+	850.1.15 = {
+		liege = d_gobi_altai
+		holder = 303301		#Qatarqa G�ch�g�d
+		government = nomad_government
+	}
+	884.5.12 = {
+		holder = 303302		#Qorisu_Dayir G�ch�g�d
+	}
+	
+	#1066
+	1060.3.5 = {
+		holder = 303303		#Kurchakus G�ch�g�d
+	}
+	1090.6.2 = {
+		holder = 303304		#Tayan G�ch�g�d
+	}
+	1123.11.24 = {
+		holder = naiman_guchugud_5 #Naershi Tayang
+		liege = k_naiman
+	}
+	1138.1.1 = {
+		holder = naiman_guchugud_1	#Inanch Bilge
+	}
+}
+
+# c_aj_bogd FORMERLY IN c_tseel (barony b_aj_bogd became its own county; history copied from c_tseel)
+c_aj_bogd = {
+	#867
+	850.1.15 = {
+		liege = d_gobi_altai
+		holder = 303301		#Qatarqa G�ch�g�d
+		government = nomad_government
+	}
+	884.5.12 = {
+		holder = 303302		#Qorisu_Dayir G�ch�g�d
+	}
+	
+	#1066
+	1060.3.5 = {
+		holder = 303303		#Kurchakus G�ch�g�d
+	}
+	1090.6.2 = {
+		holder = 303304		#Tayan G�ch�g�d
+	}
+	1123.11.24 = {
+		holder = naiman_guchugud_5 #Naershi Tayang
+		liege = k_naiman
+	}
+	1138.1.1 = {
+		holder = naiman_guchugud_1	#Inanch Bilge
+	}
+}
+
 
 c_sharga = {
 	#867
@@ -717,8 +1700,94 @@ c_sharga = {
 	}
 }
 
+# c_bumbag_hayrhan_uul FORMERLY IN c_sharga (barony b_bumbag_hayrhan_uul became its own county; history copied from c_sharga)
+c_bumbag_hayrhan_uul = {
+	#867
+	863.1.1 = {
+		liege = d_gobi_altai
+		holder = fictional_naimans_12
+		government = herder_government
+	}
+	884.5.12 = {
+		holder = 303302		#Qorisu_Dayir G�ch�g�d
+		government = nomad_government
+	}
+	
+	#1066
+	1060.3.5 = {
+		holder = 303303		#Kurchakus G�ch�g�d
+	}
+	1090.6.2 = {
+		holder = 303304		#Tayan G�ch�g�d
+	}
+	1123.11.24 = {
+		holder = naiman_guchugud_5 #Naershi Tayang
+		liege = k_naiman
+	}
+	1138.1.1 = {
+		holder = naiman_guchugud_1	#Inanch Bilge
+		government = nomad_government
+	}
+}
+
 
 c_zarman = {
+	#867
+	850.1.15 = {
+		liege = d_gobi_altai
+		holder = 303301		#Qatarqa G�ch�g�d
+		government = nomad_government
+	}
+	884.5.12 = {
+		holder = 303302		#Qorisu_Dayir G�ch�g�d
+	}
+	
+	#1066
+	1060.3.5 = {
+		holder = 303303		#Kurchakus G�ch�g�d
+	}
+	1090.6.2 = {
+		holder = 303304		#Tayan G�ch�g�d
+	}
+	1123.11.24 = {
+		holder = naiman_guchugud_5 #Naershi Tayang
+		liege = k_naiman
+	}
+	1138.1.1 = {
+		holder = naiman_guchugud_1	#Inanch Bilge
+	}
+}
+
+# c_eej_khairkhan FORMERLY IN c_zarman (barony b_eej_khairkhan became its own county; history copied from c_zarman)
+c_eej_khairkhan = {
+	#867
+	850.1.15 = {
+		liege = d_gobi_altai
+		holder = 303301		#Qatarqa G�ch�g�d
+		government = nomad_government
+	}
+	884.5.12 = {
+		holder = 303302		#Qorisu_Dayir G�ch�g�d
+	}
+	
+	#1066
+	1060.3.5 = {
+		holder = 303303		#Kurchakus G�ch�g�d
+	}
+	1090.6.2 = {
+		holder = 303304		#Tayan G�ch�g�d
+	}
+	1123.11.24 = {
+		holder = naiman_guchugud_5 #Naershi Tayang
+		liege = k_naiman
+	}
+	1138.1.1 = {
+		holder = naiman_guchugud_1	#Inanch Bilge
+	}
+}
+
+# c_zarman_barony FORMERLY IN c_zarman (barony b_zarman became its own county; history copied from c_zarman)
+c_zarman_barony = {
 	#867
 	850.1.15 = {
 		liege = d_gobi_altai
@@ -793,8 +1862,206 @@ c_uvs_nuur = {
 	}
 }
 
+# c_khan_khokhii FORMERLY IN c_uvs_nuur (barony b_khan_khokhii became its own county; history copied from c_uvs_nuur)
+c_khan_khokhii = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = 303295		#fictional Khudu Bolormaa
+		government = nomad_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	
+	#1066
+	1066.1.2 = {
+		holder = 303296		#fictional Arkhai Bolormaa
+	}
+	1092.7.18 = {
+		holder = 303297		#fictional Chilagun Bolormaa
+	}
+	1121.2.17 = {
+		holder = 303298		#fictional Yedi Bolormaa
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1142.6.11 = {
+		holder = 303299		#fictional Yeke Bolormaa
+	}
+	1172.4.4 = {
+		holder = 303300		#fictional Kokochu Bolormaa
+		government = herder_government
+	}
+}
+
+# c_khan_huhiin FORMERLY IN c_uvs_nuur (barony b_khan_huhiin became its own county; history copied from c_uvs_nuur)
+c_khan_huhiin = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = 303295		#fictional Khudu Bolormaa
+		government = nomad_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	
+	#1066
+	1066.1.2 = {
+		holder = 303296		#fictional Arkhai Bolormaa
+	}
+	1092.7.18 = {
+		holder = 303297		#fictional Chilagun Bolormaa
+	}
+	1121.2.17 = {
+		holder = 303298		#fictional Yedi Bolormaa
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1142.6.11 = {
+		holder = 303299		#fictional Yeke Bolormaa
+	}
+	1172.4.4 = {
+		holder = 303300		#fictional Kokochu Bolormaa
+		government = herder_government
+	}
+}
+
 
 c_ulaangom = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = 303308		#Kitbuqa Betegin
+		government = nomad_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	
+	#1066
+	1065.1.21 = {
+		holder = 303309		#Arin_Taiz Betegin
+	}
+	1110.4.11 = {
+		holder = 303310		#Marguz Betegin
+	}
+	1117.2.13 = {
+		holder = 303311		#Yula_Mangus Betegin
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+
+	1130.1.1 = {
+		liege = k_naiman
+	}
+	
+	1150.3.14 = {
+		holder = 303312		#Quchar Betegin
+	}
+	1165.7.23 = {
+		holder = 303313		#Kitbuqa Betegin
+	}
+}
+
+# c_turgen FORMERLY IN c_ulaangom (barony b_turgen became its own county; history copied from c_ulaangom)
+c_turgen = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = 303308		#Kitbuqa Betegin
+		government = nomad_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	
+	#1066
+	1065.1.21 = {
+		holder = 303309		#Arin_Taiz Betegin
+	}
+	1110.4.11 = {
+		holder = 303310		#Marguz Betegin
+	}
+	1117.2.13 = {
+		holder = 303311		#Yula_Mangus Betegin
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+
+	1130.1.1 = {
+		liege = k_naiman
+	}
+	
+	1150.3.14 = {
+		holder = 303312		#Quchar Betegin
+	}
+	1165.7.23 = {
+		holder = 303313		#Kitbuqa Betegin
+	}
+}
+
+# c_khyarhgas FORMERLY IN c_ulaangom (barony b_khyarhgas became its own county; history copied from c_ulaangom)
+c_khyarhgas = {
 	#Kirghiz khanate
 	840.1.2 = {
 		liege = e_kirghiz_khanate
@@ -894,8 +2161,206 @@ c_tesiin_gol = {
 	}
 }
 
+# c_bayan_UVS FORMERLY IN c_tesiin_gol (barony b_bayan_UVS became its own county; history copied from c_tesiin_gol)
+c_bayan_UVS = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = 303295		#fictional Khudu Bolormaa
+		government = nomad_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	
+	#1066
+	1066.1.2 = {
+		holder = fictional_mongols_9	#fictional herders
+		government = herder_government
+	}
+	1092.7.18 = {
+		holder = 303297		#fictional Chilagun Bolormaa
+		government = nomad_government
+	}
+	1121.2.17 = {
+		holder = 303298		#fictional Yedi Bolormaa
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1142.6.11 = {
+		holder = 303299		#fictional Yeke Bolormaa
+	}
+	1172.4.4 = {
+		holder = fictional_mongols_3	#fictional Munglig
+		government = herder_government
+	}
+}
+
+# c_altan_els FORMERLY IN c_tesiin_gol (barony b_altan_els became its own county; history copied from c_tesiin_gol)
+c_altan_els = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = 303295		#fictional Khudu Bolormaa
+		government = nomad_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	
+	#1066
+	1066.1.2 = {
+		holder = fictional_mongols_9	#fictional herders
+		government = herder_government
+	}
+	1092.7.18 = {
+		holder = 303297		#fictional Chilagun Bolormaa
+		government = nomad_government
+	}
+	1121.2.17 = {
+		holder = 303298		#fictional Yedi Bolormaa
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1142.6.11 = {
+		holder = 303299		#fictional Yeke Bolormaa
+	}
+	1172.4.4 = {
+		holder = fictional_mongols_3	#fictional Munglig
+		government = herder_government
+	}
+}
+
 
 c_urgamal = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = fictional_mongols_12	#fictional herder
+		government = herder_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.2 = {
+		holder = 303296		#fictional Arkhai Bolormaa
+	}
+	1092.7.18 = {
+		holder = 303297		#fictional Chilagun Bolormaa
+	}
+	1121.2.17 = {
+		holder = 303298		#fictional Yedi Bolormaa
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1142.6.11 = {
+		holder = 303299		#fictional Yeke Bolormaa
+	}
+	1172.4.4 = {
+		holder = fictional_mongols_4	#fictional Alan Gua
+		government = herder_government
+	}
+}
+
+# c_urgamal_barony FORMERLY IN c_urgamal (barony b_urgamal became its own county; history copied from c_urgamal)
+c_urgamal_barony = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = fictional_mongols_12	#fictional herder
+		government = herder_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.2 = {
+		holder = 303296		#fictional Arkhai Bolormaa
+	}
+	1092.7.18 = {
+		holder = 303297		#fictional Chilagun Bolormaa
+	}
+	1121.2.17 = {
+		holder = 303298		#fictional Yedi Bolormaa
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1142.6.11 = {
+		holder = 303299		#fictional Yeke Bolormaa
+	}
+	1172.4.4 = {
+		holder = fictional_mongols_4	#fictional Alan Gua
+		government = herder_government
+	}
+}
+
+# c_setsen_sart FORMERLY IN c_urgamal (barony b_setsen_sart became its own county; history copied from c_urgamal)
+c_setsen_sart = {
 	#Kirghiz khanate
 	840.1.2 = {
 		liege = e_kirghiz_khanate
@@ -980,6 +2445,80 @@ c_khar_us = {
 	}
 }
 
+# c_durgun FORMERLY IN c_khar_us (barony b_durgun became its own county; history copied from c_khar_us)
+c_durgun = {
+	#867
+	863.1.1 = {
+		liege = d_gobi_altai
+		holder = fictional_naimans_2
+		government = nomad_government
+	}
+	884.5.12 = {
+		holder = 303302		#Qorisu_Dayir G�ch�g�d
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	
+	#1066
+	1065.1.21 = {
+		holder = 303309		#Arin_Taiz Betegin
+	}
+	1110.4.11 = {
+		holder = 303310		#Marguz Betegin
+	}
+	1117.2.13 = {
+		holder = 303311		#Yula_Mangus Betegin
+	}
+	
+	1123.11.24 = {
+		holder = naiman_guchugud_5 #Naershi Tayang
+		liege = k_naiman	
+	}
+	1138.1.1 = {
+		holder = naiman_guchugud_1	#Inanch Bilge
+	}
+}
+
+# c_elsen_tasarkhai FORMERLY IN c_khar_us (barony b_elsen_tasarkhai became its own county; history copied from c_khar_us)
+c_elsen_tasarkhai = {
+	#867
+	863.1.1 = {
+		liege = d_gobi_altai
+		holder = fictional_naimans_2
+		government = nomad_government
+	}
+	884.5.12 = {
+		holder = 303302		#Qorisu_Dayir G�ch�g�d
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	
+	#1066
+	1065.1.21 = {
+		holder = 303309		#Arin_Taiz Betegin
+	}
+	1110.4.11 = {
+		holder = 303310		#Marguz Betegin
+	}
+	1117.2.13 = {
+		holder = 303311		#Yula_Mangus Betegin
+	}
+	
+	1123.11.24 = {
+		holder = naiman_guchugud_5 #Naershi Tayang
+		liege = k_naiman	
+	}
+	1138.1.1 = {
+		holder = naiman_guchugud_1	#Inanch Bilge
+	}
+}
+
 
 c_harhiraa = {
 	#Kirghiz khanate
@@ -1028,8 +2567,174 @@ c_harhiraa = {
 	}
 }
 
+# c_tsagan_shibetu FORMERLY IN c_harhiraa (barony b_tsagan_shibetu became its own county; history copied from c_harhiraa)
+c_tsagan_shibetu = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = 303308		#Kitbuqa Betegin
+		government = nomad_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	
+	#1066
+	1065.1.21 = {
+		holder = 303309		#Arin_Taiz Betegin
+		government = nomad_government
+	}
+	1110.4.11 = {
+		holder = 303310		#Marguz Betegin
+	}
+	1117.2.13 = {
+		holder = 303311		#Yula_Mangus Betegin
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1150.3.14 = {
+		holder = 303312		#Quchar Betegin
+	}
+	1165.7.23 = {
+		holder = 303313		#Kitbuqa Betegin
+	}
+}
+
+# c_turgen_uul FORMERLY IN c_harhiraa (barony b_turgen_uul became its own county; history copied from c_harhiraa)
+c_turgen_uul = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = 303308		#Kitbuqa Betegin
+		government = nomad_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	
+	#1066
+	1065.1.21 = {
+		holder = 303309		#Arin_Taiz Betegin
+		government = nomad_government
+	}
+	1110.4.11 = {
+		holder = 303310		#Marguz Betegin
+	}
+	1117.2.13 = {
+		holder = 303311		#Yula_Mangus Betegin
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1150.3.14 = {
+		holder = 303312		#Quchar Betegin
+	}
+	1165.7.23 = {
+		holder = 303313		#Kitbuqa Betegin
+	}
+}
+
 
 c_tsambagarau = {
+	#867
+	852.1.15 = {
+		liege = d_gobi_altai
+		holder = fictional_naimans_1
+		government = herder_government
+	}
+	884.5.12 = {
+		holder = 303302		#Qorisu_Dayir G�ch�g�d
+		government = nomad_government
+	}
+	
+	#1066
+	1060.3.5 = {
+		holder = 303303		#Kurchakus G�ch�g�d
+		government = nomad_government
+	}
+	1090.6.2 = {
+		holder = 303304		#Tayan G�ch�g�d
+	}
+	1123.11.24 = {
+		holder = naiman_guchugud_5 #Naershi Tayang
+		liege = k_naiman
+	}
+	1138.1.1 = {
+		holder = naiman_guchugud_1	#Inanch Bilge
+	}
+	1176.1.1 = {
+		holder = fictional_naimans_8	#fictional herder
+		government = herder_government
+		liege = k_naiman
+	}
+}
+
+# c_tal_tugal FORMERLY IN c_tsambagarau (barony b_tal_tugal became its own county; history copied from c_tsambagarau)
+c_tal_tugal = {
+	#867
+	852.1.15 = {
+		liege = d_gobi_altai
+		holder = fictional_naimans_1
+		government = herder_government
+	}
+	884.5.12 = {
+		holder = 303302		#Qorisu_Dayir G�ch�g�d
+		government = nomad_government
+	}
+	
+	#1066
+	1060.3.5 = {
+		holder = 303303		#Kurchakus G�ch�g�d
+		government = nomad_government
+	}
+	1090.6.2 = {
+		holder = 303304		#Tayan G�ch�g�d
+	}
+	1123.11.24 = {
+		holder = naiman_guchugud_5 #Naershi Tayang
+		liege = k_naiman
+	}
+	1138.1.1 = {
+		holder = naiman_guchugud_1	#Inanch Bilge
+	}
+	1176.1.1 = {
+		holder = fictional_naimans_8	#fictional herder
+		government = herder_government
+		liege = k_naiman
+	}
+}
+
+# c_munkh_khairkhan FORMERLY IN c_tsambagarau (barony b_munkh_khairkhan became its own county; history copied from c_tsambagarau)
+c_munkh_khairkhan = {
 	#867
 	852.1.15 = {
 		liege = d_gobi_altai

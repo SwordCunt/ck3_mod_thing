@@ -3,6 +3,9 @@
 ###c_bono
 ####b_kintampo
 6971 = { #KINTAMPO
+	# culture/faith/rite copied from the capital of c_bono (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
@@ -52,6 +55,9 @@
 ###c_bono
 ####b_prang
 8007 = { #PRANG
+	# culture/faith/rite copied from the capital of c_bono (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
@@ -59,6 +65,9 @@
 ###c_kumasi
 ####b_asante_manso
 8008 = { #ASANTE_MANSO
+	# culture/faith/rite copied from the capital of c_kumasi (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
@@ -127,6 +136,9 @@
 ###c_mamprusi
 ####b_sakogu
 6941 = { #SAKOGU
+	# culture/faith/rite copied from the capital of c_mamprusi (barony became its own county)
+	culture = gur
+	rite = west_african_pagan
 
 
 }
@@ -172,18 +184,27 @@
 }
 ####b_salaga
 6943 = { #SALAGA
+	# culture/faith/rite copied from the capital of c_dagomba (barony became its own county)
+	culture = guan
+	rite = akom_pagan
 
 
 }
 ###c_gonja
 ####b_mole_south
 6944 = { #MOLE_SOUTH
+	# culture/faith/rite copied from the capital of c_gonja (barony became its own county)
+	culture = guan
+	rite = akom_pagan
 
 
 }
 ###c_dagomba
 ####b_mawli
 6945 = { #MAWLI
+	# culture/faith/rite copied from the capital of c_dagomba (barony became its own county)
+	culture = guan
+	rite = akom_pagan
 
 
 }
@@ -228,12 +249,18 @@
 }
 ####b_upper_mole
 6957 = { #UPPER_MOLE
+	# culture/faith/rite copied from the capital of c_daboya (barony became its own county)
+	culture = guan
+	rite = akom_pagan
 
 
 }
 ###c_gonja
 ####b_bole2
 6958 = { #BOLE2
+	# culture/faith/rite copied from the capital of c_gonja (barony became its own county)
+	culture = guan
+	rite = akom_pagan
 
 
 }
@@ -242,6 +269,9 @@
 ###c_begho
 ####b_banda
 6961 = { #BANDA
+	# culture/faith/rite copied from the capital of c_begho (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
@@ -289,6 +319,9 @@
 ###c_begho
 ####b_sampa
 6963 = { #SAMPA
+	# culture/faith/rite copied from the capital of c_begho (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
@@ -336,6 +369,9 @@
 }
 ####b_wenchi
 6965 = { #WENCHI
+	# culture/faith/rite copied from the capital of c_begho (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
@@ -444,11 +480,17 @@
 }
 ####b_upper_tano
 6968 = { #UPPER_TANO
+	# culture/faith/rite copied from the capital of c_bonoso (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
 ####b_tekyiman
 6969 = { #TEKYIMAN
+	# culture/faith/rite copied from the capital of c_bonoso (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
@@ -535,11 +577,17 @@
 }
 ####b_donkoro_nkwanta
 8002 = { #DONKORO_NKWANTA
+	# culture/faith/rite copied from the capital of c_upper_bono (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
 ####b_mampon
 8003 = { #MAMPON
+	# culture/faith/rite copied from the capital of c_upper_bono (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
@@ -552,6 +600,9 @@
 }
 ####b_afram
 8005 = { #AFRAM
+	# culture/faith/rite copied from the capital of c_afram (barony became its own county)
+	culture = guan
+	rite = akom_pagan
 
 
 }
@@ -597,17 +648,26 @@
 ###c_kumasi
 ####b_bekwai
 8010 = { #BEKWAI
+	# culture/faith/rite copied from the capital of c_kumasi (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
 ####b_manso_nkwanta
 8011 = { #MANSO_NKWANTA
+	# culture/faith/rite copied from the capital of c_kumasi (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
 ###c_adanse
 ####b_adaboye
 8012 = { #ADABOYE
+	# culture/faith/rite copied from the capital of c_adanse (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
@@ -669,6 +729,9 @@
 ###c_fante
 ####b_mankessim
 8017 = { #MANKESSIM
+	# culture/faith/rite copied from the capital of c_fante (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
@@ -728,17 +791,26 @@
 }
 ####b_shama
 8019 = { #SHAMA
+	# culture/faith/rite copied from the capital of c_fante (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
 ###c_wassa
 ####b_beyin
 8020 = { #BEYIN
+	# culture/faith/rite copied from the capital of c_wassa (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
 ####b_wassa
 8021 = { #WASSA
+	# culture/faith/rite copied from the capital of c_wassa (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
@@ -782,6 +854,9 @@
 ###c_adanse
 ####b_assin
 8023 = { #ASSIN
+	# culture/faith/rite copied from the capital of c_adanse (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
@@ -789,6 +864,9 @@
 ###c_aowin
 ####b_sanwi
 8024 = { #SANWI
+	# culture/faith/rite copied from the capital of c_aowin (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
@@ -848,6 +926,9 @@
 }
 ####b_sehwi
 8026 = { #SEHWI
+	# culture/faith/rite copied from the capital of c_aowin (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
@@ -911,6 +992,9 @@
 ###c_bonoso
 ####b_middle_tano
 8028 = { #MIDDLE_TANO
+	# culture/faith/rite copied from the capital of c_bonoso (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
@@ -918,6 +1002,9 @@
 ###c_ndenye
 ####b_diabe
 8029 = { #DIABE
+	# culture/faith/rite copied from the capital of c_ndenye (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
@@ -1018,6 +1105,9 @@
 ###c_nanumba
 ####b_nanumba
 8037 = { #NANUMBA
+	# culture/faith/rite copied from the capital of c_nanumba (barony became its own county)
+	culture = guan
+	rite = akom_pagan
 
 
 }
@@ -1030,11 +1120,17 @@
 ###c_bonduku
 ####b_bohi
 8123 = { #BOHI
+	# culture/faith/rite copied from the capital of c_bonduku (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }
 ####b_zanzan
 8124 = { #ZANZAN
+	# culture/faith/rite copied from the capital of c_bonduku (barony became its own county)
+	culture = akan
+	rite = akom_pagan
 
 
 }

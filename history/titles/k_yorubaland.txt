@@ -49,8 +49,146 @@ c_ibadan = {
 	}
 }
 
+# c_ijaye FORMERLY IN c_ibadan (barony b_ijaye became its own county; history copied from c_ibadan)
+c_ijaye = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	760.1.1 = {
+		holder = yoruba0001
+		government = tribal_government
+	}
+	830.1.1 = {
+		holder = yoruba0003
+	}
+	865.1.1 = {
+		liege = d_ife
+		holder = yoruba0005
+	}
+	905.1.1 = {
+		holder = yoruba0020
+	}
+
+	#fictional rulers
+	960.1.1 = {
+		holder = yoruba0021
+	}
+	1005.1.1 = {
+		holder = yoruba0022
+	}
+	1055.1.1 = {
+		liege = 0
+		holder = yoruba0023
+	}
+	1100.1.1 = {
+		holder = yoruba0024
+	}
+	1130.1.1 = {
+		holder = yoruba0025
+	}
+	1167.1.1 = {
+		holder = yoruba0026
+	}
+	1198.1.1 = {
+		holder = yoruba0027
+	}
+}
+
+# c_abeokuta FORMERLY IN c_ibadan (barony b_abeokuta became its own county; history copied from c_ibadan)
+c_abeokuta = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	760.1.1 = {
+		holder = yoruba0001
+		government = tribal_government
+	}
+	830.1.1 = {
+		holder = yoruba0003
+	}
+	865.1.1 = {
+		liege = d_ife
+		holder = yoruba0005
+	}
+	905.1.1 = {
+		holder = yoruba0020
+	}
+
+	#fictional rulers
+	960.1.1 = {
+		holder = yoruba0021
+	}
+	1005.1.1 = {
+		holder = yoruba0022
+	}
+	1055.1.1 = {
+		liege = 0
+		holder = yoruba0023
+	}
+	1100.1.1 = {
+		holder = yoruba0024
+	}
+	1130.1.1 = {
+		holder = yoruba0025
+	}
+	1167.1.1 = {
+		holder = yoruba0026
+	}
+	1198.1.1 = {
+		holder = yoruba0027
+	}
+}
+
 
 c_abomey = {
+	#mythical rulers
+	760.1.1 = {
+		holder = yoruba0001
+		government = tribal_government
+	}
+	830.1.1 = {
+		holder = yoruba0003
+	}
+	865.1.1 = {
+		liege = d_ife #should be tributary, not vasal of
+		holder = yoruba0006
+	}
+
+	#fictional rulers
+	895.1.1 = {
+		holder = yoruba0045
+	}
+	930.1.1 = {
+		holder = yoruba0037
+	}
+	985.1.1 = {
+		holder = yoruba0038
+	}
+	1040.1.1 = {
+		liege = 0
+		holder = yoruba0039
+	}
+	1083.1.1 = {
+		holder = yoruba0040
+	}
+	1106.1.1 = {
+		holder = yoruba0041
+	}
+	1144.1.1 = {
+		holder = yoruba0042
+	}
+	1179.1.1 = {
+		holder = yoruba0043
+	}
+	1216.1.1 = {
+		holder = yoruba0044
+	}
+}
+
+# c_whyidah FORMERLY IN c_abomey (barony b_whyidah became its own county; history copied from c_abomey)
+c_whyidah = {
 	#mythical rulers
 	760.1.1 = {
 		holder = yoruba0001
@@ -141,8 +279,146 @@ c_ifonyin = {
 	}
 }
 
+# c_badagry FORMERLY IN c_ifonyin (barony b_badagry became its own county; history copied from c_ifonyin)
+c_badagry = {
+	#mythical rulers
+	760.1.1 = {
+		holder = yoruba0001
+		government = tribal_government
+	}
+	830.1.1 = {
+		holder = yoruba0003
+	}
+	865.1.1 = {
+		liege = d_ife #should be tributary, not vasal of
+		holder = yoruba0006
+	}
+
+	#fictional rulers
+	895.1.1 = {
+		holder = yoruba0045
+	}
+	930.1.1 = {
+		holder = yoruba0037
+	}
+	985.1.1 = {
+		holder = yoruba0038
+	}
+	1040.1.1 = {
+		liege = 0
+		holder = yoruba0039
+	}
+	1083.1.1 = {
+		holder = yoruba0040
+	}
+	1106.1.1 = {
+		holder = yoruba0041
+	}
+	1144.1.1 = {
+		holder = yoruba0042
+	}
+	1179.1.1 = {
+		holder = yoruba0043
+	}
+	1216.1.1 = {
+		holder = yoruba0044
+	}
+}
+
+# c_ilaro FORMERLY IN c_ifonyin (barony b_ilaro became its own county; history copied from c_ifonyin)
+c_ilaro = {
+	#mythical rulers
+	760.1.1 = {
+		holder = yoruba0001
+		government = tribal_government
+	}
+	830.1.1 = {
+		holder = yoruba0003
+	}
+	865.1.1 = {
+		liege = d_ife #should be tributary, not vasal of
+		holder = yoruba0006
+	}
+
+	#fictional rulers
+	895.1.1 = {
+		holder = yoruba0045
+	}
+	930.1.1 = {
+		holder = yoruba0037
+	}
+	985.1.1 = {
+		holder = yoruba0038
+	}
+	1040.1.1 = {
+		liege = 0
+		holder = yoruba0039
+	}
+	1083.1.1 = {
+		holder = yoruba0040
+	}
+	1106.1.1 = {
+		holder = yoruba0041
+	}
+	1144.1.1 = {
+		holder = yoruba0042
+	}
+	1179.1.1 = {
+		holder = yoruba0043
+	}
+	1216.1.1 = {
+		holder = yoruba0044
+	}
+}
+
 
 c_ketu = {
+	#mythical rulers
+	760.1.1 = {
+		holder = yoruba0001
+		government = tribal_government
+	}
+	830.1.1 = {
+		holder = yoruba0003
+	}
+	865.1.1 = {
+		liege = d_ife #should be tributary, not vasal of
+		holder = yoruba0006
+	}
+
+	#fictional rulers
+	895.1.1 = {
+		holder = yoruba0045
+	}
+	930.1.1 = {
+		holder = yoruba0037
+	}
+	985.1.1 = {
+		holder = yoruba0038
+	}
+	1040.1.1 = {
+		liege = 0
+		holder = yoruba0039
+	}
+	1083.1.1 = {
+		holder = yoruba0040
+	}
+	1106.1.1 = {
+		holder = yoruba0041
+	}
+	1144.1.1 = {
+		holder = yoruba0042
+	}
+	1179.1.1 = {
+		holder = yoruba0043
+	}
+	1216.1.1 = {
+		holder = yoruba0044
+	}
+}
+
+# c_ibarapa FORMERLY IN c_ketu (barony b_ibarapa became its own county; history copied from c_ketu)
+c_ibarapa = {
 	#mythical rulers
 	760.1.1 = {
 		holder = yoruba0001
@@ -254,6 +530,138 @@ c_oyo = {
 	}
 }
 
+# c_ogbomoso FORMERLY IN c_oyo (barony b_ogbomoso became its own county; history copied from c_oyo)
+c_ogbomoso = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	864.1.1 = {
+		government = tribal_government
+		liege = d_ife
+		holder = yoruba0009
+	}
+	904.1.1 = {
+		holder = yoruba0028
+	}
+	935.1.1 = {
+		holder = yoruba0036
+	}
+	942.1.1 = {
+		holder = yoruba0028
+	}
+	963.1.1 = {
+		holder = yoruba0029
+	}
+	1020.1.1 = {
+		holder = yoruba0030
+	}
+	1064.1.1 = {
+		liege = d_oyo
+		holder = yoruba0031
+	}
+	1105.1.1 = {
+		holder = yoruba0032
+	}
+	1138.1.1 = {
+		holder = yoruba0033
+	}
+	1174.1.1 = {
+		holder = yoruba0034
+	}
+	1209.1.1 = {
+		holder = yoruba0035
+	}
+}
+
+# c_oyo_barony FORMERLY IN c_oyo (barony b_oyo became its own county; history copied from c_oyo)
+c_oyo_barony = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	864.1.1 = {
+		government = tribal_government
+		liege = d_ife
+		holder = yoruba0009
+	}
+	904.1.1 = {
+		holder = yoruba0028
+	}
+	935.1.1 = {
+		holder = yoruba0036
+	}
+	942.1.1 = {
+		holder = yoruba0028
+	}
+	963.1.1 = {
+		holder = yoruba0029
+	}
+	1020.1.1 = {
+		holder = yoruba0030
+	}
+	1064.1.1 = {
+		liege = d_oyo
+		holder = yoruba0031
+	}
+	1105.1.1 = {
+		holder = yoruba0032
+	}
+	1138.1.1 = {
+		holder = yoruba0033
+	}
+	1174.1.1 = {
+		holder = yoruba0034
+	}
+	1209.1.1 = {
+		holder = yoruba0035
+	}
+}
+
+# c_igboho FORMERLY IN c_oyo (barony b_igboho became its own county; history copied from c_oyo)
+c_igboho = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	864.1.1 = {
+		government = tribal_government
+		liege = d_ife
+		holder = yoruba0009
+	}
+	904.1.1 = {
+		holder = yoruba0028
+	}
+	935.1.1 = {
+		holder = yoruba0036
+	}
+	942.1.1 = {
+		holder = yoruba0028
+	}
+	963.1.1 = {
+		holder = yoruba0029
+	}
+	1020.1.1 = {
+		holder = yoruba0030
+	}
+	1064.1.1 = {
+		liege = d_oyo
+		holder = yoruba0031
+	}
+	1105.1.1 = {
+		holder = yoruba0032
+	}
+	1138.1.1 = {
+		holder = yoruba0033
+	}
+	1174.1.1 = {
+		holder = yoruba0034
+	}
+	1209.1.1 = {
+		holder = yoruba0035
+	}
+}
+
 
 c_igana = {
 	864.1.1 = {
@@ -294,8 +702,128 @@ c_igana = {
 	}
 }
 
+# c_iseyin FORMERLY IN c_igana (barony b_iseyin became its own county; history copied from c_igana)
+c_iseyin = {
+	864.1.1 = {
+		government = tribal_government
+		liege = d_ife
+		holder = yoruba0009
+	}
+	904.1.1 = {
+		holder = yoruba0028
+	}
+	935.1.1 = {
+		holder = yoruba0036
+	}
+	942.1.1 = {
+		holder = yoruba0028
+	}
+	963.1.1 = {
+		holder = yoruba0029
+	}
+	1020.1.1 = {
+		holder = yoruba0030
+	}
+	1064.1.1 = {
+		liege = d_oyo
+		holder = yoruba0031
+	}
+	1105.1.1 = {
+		holder = yoruba0032
+	}
+	1138.1.1 = {
+		holder = yoruba0033
+	}
+	1174.1.1 = {
+		holder = yoruba0034
+	}
+	1209.1.1 = {
+		holder = yoruba0035
+	}
+}
+
 
 c_ilorin = {
+	864.1.1 = {
+		government = tribal_government
+		liege = d_ife
+		holder = yoruba0009
+	}
+	904.1.1 = {
+		holder = yoruba0028
+	}
+	935.1.1 = {
+		holder = yoruba0036
+	}
+	942.1.1 = {
+		holder = yoruba0028
+	}
+	963.1.1 = {
+		holder = yoruba0029
+	}
+	1020.1.1 = {
+		holder = yoruba0030
+	}
+	1064.1.1 = {
+		liege = d_oyo
+		holder = yoruba0031
+	}
+	1105.1.1 = {
+		holder = yoruba0032
+	}
+	1138.1.1 = {
+		holder = yoruba0033
+	}
+	1174.1.1 = {
+		holder = yoruba0034
+	}
+	1209.1.1 = {
+		holder = yoruba0035
+	}
+}
+
+# c_tada FORMERLY IN c_ilorin (barony b_tada became its own county; history copied from c_ilorin)
+c_tada = {
+	864.1.1 = {
+		government = tribal_government
+		liege = d_ife
+		holder = yoruba0009
+	}
+	904.1.1 = {
+		holder = yoruba0028
+	}
+	935.1.1 = {
+		holder = yoruba0036
+	}
+	942.1.1 = {
+		holder = yoruba0028
+	}
+	963.1.1 = {
+		holder = yoruba0029
+	}
+	1020.1.1 = {
+		holder = yoruba0030
+	}
+	1064.1.1 = {
+		liege = d_oyo
+		holder = yoruba0031
+	}
+	1105.1.1 = {
+		holder = yoruba0032
+	}
+	1138.1.1 = {
+		holder = yoruba0033
+	}
+	1174.1.1 = {
+		holder = yoruba0034
+	}
+	1209.1.1 = {
+		holder = yoruba0035
+	}
+}
+
+# c_jebba FORMERLY IN c_ilorin (barony b_jebba became its own county; history copied from c_ilorin)
+c_jebba = {
 	864.1.1 = {
 		government = tribal_government
 		liege = d_ife
@@ -377,8 +905,180 @@ c_igbomina = {
 	}
 }
 
+# c_idofian FORMERLY IN c_igbomina (barony b_idofian became its own county; history copied from c_igbomina)
+c_idofian = {
+	760.1.1 = {
+		holder = yoruba0001
+		government = tribal_government
+	}
+	830.1.1 = {
+		holder = yoruba0003
+	}
+	865.1.1 = {
+		holder = yoruba0004
+	}
+	900.1.1 = {
+		holder = yoruba0011
+	}
+
+	1055.1.1 = {
+		holder = yoruba0012
+		#government = feudal_government
+	}
+	1097.1.1 = {
+		holder = yoruba0013
+	}
+	1119.1.1 = {
+		holder = yoruba0014
+	}
+	1148.1.1 = {
+		holder = yoruba0015
+	}
+	1172.1.1 = {
+		holder = yoruba0016
+	}
+	1183.1.1 = {
+		holder = yoruba0017
+	}
+	1210.1.1 = {
+		holder = yoruba0018
+	}
+	1241.1.1 = {
+		holder = yoruba0019
+	}
+}
+
+# c_giragi FORMERLY IN c_igbomina (barony b_giragi became its own county; history copied from c_igbomina)
+c_giragi = {
+	760.1.1 = {
+		holder = yoruba0001
+		government = tribal_government
+	}
+	830.1.1 = {
+		holder = yoruba0003
+	}
+	865.1.1 = {
+		holder = yoruba0004
+	}
+	900.1.1 = {
+		holder = yoruba0011
+	}
+
+	1055.1.1 = {
+		holder = yoruba0012
+		#government = feudal_government
+	}
+	1097.1.1 = {
+		holder = yoruba0013
+	}
+	1119.1.1 = {
+		holder = yoruba0014
+	}
+	1148.1.1 = {
+		holder = yoruba0015
+	}
+	1172.1.1 = {
+		holder = yoruba0016
+	}
+	1183.1.1 = {
+		holder = yoruba0017
+	}
+	1210.1.1 = {
+		holder = yoruba0018
+	}
+	1241.1.1 = {
+		holder = yoruba0019
+	}
+}
+
 
 c_yagba = {
+	760.1.1 = {
+		holder = yoruba0001
+		government = tribal_government
+	}
+	830.1.1 = {
+		holder = yoruba0003
+	}
+	865.1.1 = {
+		holder = yoruba0004
+	}
+	900.1.1 = {
+		holder = yoruba0011
+	}
+
+	1055.1.1 = {
+		holder = yoruba0012
+		government = feudal_government
+	}
+	1097.1.1 = {
+		holder = yoruba0013
+	}
+	1119.1.1 = {
+		holder = yoruba0014
+	}
+	1148.1.1 = {
+		holder = yoruba0015
+	}
+	1172.1.1 = {
+		holder = yoruba0016
+	}
+	1183.1.1 = {
+		holder = yoruba0017
+	}
+	1210.1.1 = {
+		holder = yoruba0018
+	}
+	1241.1.1 = {
+		holder = yoruba0019
+	}
+}
+
+# c_ekiti FORMERLY IN c_yagba (barony b_ekiti became its own county; history copied from c_yagba)
+c_ekiti = {
+	760.1.1 = {
+		holder = yoruba0001
+		government = tribal_government
+	}
+	830.1.1 = {
+		holder = yoruba0003
+	}
+	865.1.1 = {
+		holder = yoruba0004
+	}
+	900.1.1 = {
+		holder = yoruba0011
+	}
+
+	1055.1.1 = {
+		holder = yoruba0012
+		government = feudal_government
+	}
+	1097.1.1 = {
+		holder = yoruba0013
+	}
+	1119.1.1 = {
+		holder = yoruba0014
+	}
+	1148.1.1 = {
+		holder = yoruba0015
+	}
+	1172.1.1 = {
+		holder = yoruba0016
+	}
+	1183.1.1 = {
+		holder = yoruba0017
+	}
+	1210.1.1 = {
+		holder = yoruba0018
+	}
+	1241.1.1 = {
+		holder = yoruba0019
+	}
+}
+
+# c_yagba_barony FORMERLY IN c_yagba (barony b_yagba became its own county; history copied from c_yagba)
+c_yagba_barony = {
 	760.1.1 = {
 		holder = yoruba0001
 		government = tribal_government
@@ -507,6 +1207,100 @@ c_ife = {
 	}
 }
 
+# c_owo FORMERLY IN c_ife (barony b_owo became its own county; history copied from c_ife)
+c_owo = {
+	867.1.1 = {	change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+
+	760.1.1 = {
+		holder = yoruba0001
+		government = tribal_government
+	}
+	830.1.1 = {
+		holder = yoruba0003
+	}
+	865.1.1 = {
+		holder = yoruba0004
+	}
+	900.1.1 = {
+		holder = yoruba0011
+	}
+
+	1055.1.1 = {
+		holder = yoruba0012
+		government = feudal_government
+	}
+	1097.1.1 = {
+		holder = yoruba0013
+	}
+	1119.1.1 = {
+		holder = yoruba0014
+	}
+	1148.1.1 = {
+		holder = yoruba0015
+	}
+	1172.1.1 = {
+		holder = yoruba0016
+	}
+	1183.1.1 = {
+		holder = yoruba0017
+	}
+	1210.1.1 = {
+		holder = yoruba0018
+	}
+	1241.1.1 = {
+		holder = yoruba0019
+	}
+}
+
+# c_ondo FORMERLY IN c_ife (barony b_ondo became its own county; history copied from c_ife)
+c_ondo = {
+	867.1.1 = {	change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+
+	760.1.1 = {
+		holder = yoruba0001
+		government = tribal_government
+	}
+	830.1.1 = {
+		holder = yoruba0003
+	}
+	865.1.1 = {
+		holder = yoruba0004
+	}
+	900.1.1 = {
+		holder = yoruba0011
+	}
+
+	1055.1.1 = {
+		holder = yoruba0012
+		government = feudal_government
+	}
+	1097.1.1 = {
+		holder = yoruba0013
+	}
+	1119.1.1 = {
+		holder = yoruba0014
+	}
+	1148.1.1 = {
+		holder = yoruba0015
+	}
+	1172.1.1 = {
+		holder = yoruba0016
+	}
+	1183.1.1 = {
+		holder = yoruba0017
+	}
+	1210.1.1 = {
+		holder = yoruba0018
+	}
+	1241.1.1 = {
+		holder = yoruba0019
+	}
+}
+
 
 c_ijebu = {
 	760.1.1 = {
@@ -549,8 +1343,142 @@ c_ijebu = {
 	}
 }
 
+# c_ikorodu FORMERLY IN c_ijebu (barony b_ikorodu became its own county; history copied from c_ijebu)
+c_ikorodu = {
+	760.1.1 = {
+		holder = yoruba0001
+		government = tribal_government
+	}
+	830.1.1 = {
+		holder = yoruba0003
+	}
+	865.1.1 = {
+		liege = d_ife
+		holder = yoruba0005
+	}
+	905.1.1 = {
+		holder = yoruba0020
+	}
+
+	#fictional rulers
+	960.1.1 = {
+		holder = yoruba0021
+	}
+	1005.1.1 = {
+		holder = yoruba0022
+	}
+	1055.1.1 = {
+		liege = 0
+		holder = yoruba0023
+	}
+	1100.1.1 = {
+		holder = yoruba0024
+	}
+	1130.1.1 = {
+		holder = yoruba0025
+	}
+	1167.1.1 = {
+		holder = yoruba0026
+	}
+	1198.1.1 = {
+		holder = yoruba0027
+	}
+}
+
 
 c_owu = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	760.1.1 = {
+		holder = yoruba0001
+		government = tribal_government
+	}
+	830.1.1 = {
+		holder = yoruba0003
+	}
+	865.1.1 = {
+		liege = d_ife
+		holder = yoruba0005
+	}
+	905.1.1 = {
+		holder = yoruba0020
+	}
+
+	#fictional rulers
+	960.1.1 = {
+		holder = yoruba0021
+	}
+	1005.1.1 = {
+		holder = yoruba0022
+	}
+	1055.1.1 = {
+		liege = 0
+		holder = yoruba0023
+	}
+	1100.1.1 = {
+		holder = yoruba0024
+	}
+	1130.1.1 = {
+		holder = yoruba0025
+	}
+	1167.1.1 = {
+		holder = yoruba0026
+	}
+	1198.1.1 = {
+		holder = yoruba0027
+	}
+}
+
+# c_oshun FORMERLY IN c_owu (barony b_oshun became its own county; history copied from c_owu)
+c_oshun = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	760.1.1 = {
+		holder = yoruba0001
+		government = tribal_government
+	}
+	830.1.1 = {
+		holder = yoruba0003
+	}
+	865.1.1 = {
+		liege = d_ife
+		holder = yoruba0005
+	}
+	905.1.1 = {
+		holder = yoruba0020
+	}
+
+	#fictional rulers
+	960.1.1 = {
+		holder = yoruba0021
+	}
+	1005.1.1 = {
+		holder = yoruba0022
+	}
+	1055.1.1 = {
+		liege = 0
+		holder = yoruba0023
+	}
+	1100.1.1 = {
+		holder = yoruba0024
+	}
+	1130.1.1 = {
+		holder = yoruba0025
+	}
+	1167.1.1 = {
+		holder = yoruba0026
+	}
+	1198.1.1 = {
+		holder = yoruba0027
+	}
+}
+
+# c_siluko FORMERLY IN c_owu (barony b_siluko became its own county; history copied from c_owu)
+c_siluko = {
 	867.1.1 = {	change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 8 }
 	1178.1.1 = { change_prosperity_level = 20 }
@@ -658,8 +1586,117 @@ c_benin = {
 	}
 }
 
+# c_benin_marshes FORMERLY IN c_benin (barony b_benin_marshes became its own county; history copied from c_benin)
+c_benin_marshes = {
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	865.1.1 = {
+		liege = d_ife
+		holder = edo0000
+		government = tribal_government
+	}
+	889.1.1 = {
+		holder = edo0002
+	}
+	920.1.1 = {
+		holder = edo0003
+	}
+	980.1.1 = {
+		holder = edo0004
+	}
+	1020.1.1 = {
+		holder = edo0005
+		government = feudal_government
+	}
+	1068.1.1 = {
+		holder = edo0006
+	}
+	1093.1.1 = {
+		holder = edo0007
+	}
+	1112.1.1 = {
+		holder = edo0008
+	}
+	1153.1.1 = {
+		holder = edo0009
+	}
+	1183.1.1 = {
+		holder = edo0011
+	}
+}
+
 
 c_edo = {
+	867.1.1 = {	change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	865.1.1 = {
+		liege = d_ife
+		holder = edo0011
+		government = tribal_government
+	}
+	876.1.1 = {
+		holder = edo0012
+	}
+
+	1054.1.1 = {
+		liege = d_benin
+		holder = edo0013
+	}
+	1086.1.1 = {
+		holder = edo0014
+	}
+	1117.1.1 = {
+		holder = edo0015
+	}
+	1137.1.1 = {
+		government = feudal_government
+		holder = edo0016
+	}
+	1178.1.1 = {
+		holder = edo0017
+	}
+}
+
+# c_osse FORMERLY IN c_edo (barony b_osse became its own county; history copied from c_edo)
+c_osse = {
+	867.1.1 = {	change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	865.1.1 = {
+		liege = d_ife
+		holder = edo0011
+		government = tribal_government
+	}
+	876.1.1 = {
+		holder = edo0012
+	}
+
+	1054.1.1 = {
+		liege = d_benin
+		holder = edo0013
+	}
+	1086.1.1 = {
+		holder = edo0014
+	}
+	1117.1.1 = {
+		holder = edo0015
+	}
+	1137.1.1 = {
+		government = feudal_government
+		holder = edo0016
+	}
+	1178.1.1 = {
+		holder = edo0017
+	}
+}
+
+# c_ode_itseriki FORMERLY IN c_edo (barony b_ode_itseriki became its own county; history copied from c_edo)
+c_ode_itseriki = {
 	867.1.1 = {	change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 6 }

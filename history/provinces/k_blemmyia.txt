@@ -78,7 +78,13 @@
 }
 ####b_lower_odib
 6388 = { #LOWER_ODIB
-	holding = none
+	# culture/faith/rite copied from the capital of c_aydhab (barony became its own county)
+	culture = beja
+	rite = hanafi
+	holding = castle_holding # formerly empty
+	930.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_allaqi
 ####b_allaqi
@@ -136,24 +142,36 @@
 }
 ####b_derahib
 6111 = { #DERAHIB
+	# culture/faith/rite copied from the capital of c_allaqi (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	867.1.1 = {
 	}
 
+	930.1.1 = {
+		rite = hanafi
+	}
 	1178.1.1 = {
 	}
 
 }
 ####b_haimur
 6112 = { #HAIMUR
+	# culture/faith/rite copied from the capital of c_allaqi (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	867.1.1 = {
 	}
 
+	930.1.1 = {
+		rite = hanafi
+	}
 	1178.1.1 = {
 	}
 
@@ -201,7 +219,13 @@
 }
 ####b_wadi_odib
 6372 = { #WADI_ODIB
-	holding = none
+	# culture/faith/rite copied from the capital of c_naqis (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
+	holding = castle_holding # formerly empty
+	1090.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_naqis-north
 6374 = { #NAQIS-NORTH
@@ -254,11 +278,23 @@
 }
 ####b_wadi_amur
 6382 = { #WADI_AMUR
-	holding = none
+	# culture/faith/rite copied from the capital of c_wadi_amur (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
+	holding = castle_holding # formerly empty
+	1090.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_upper_amur
 6383 = { #UPPER_AMUR
-	holding = none
+	# culture/faith/rite copied from the capital of c_wadi_amur (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
+	holding = castle_holding # formerly empty
+	1090.1.1 = {
+		rite = hanafi
+	}
 }
 ##d_bazin
 ###c_bazin
@@ -321,11 +357,23 @@
 }
 ####b_akik
 6379 = { #AKIK
-	holding = none
+	# culture/faith/rite copied from the capital of c_bazin (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
+	holding = castle_holding # formerly empty
+	1090.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_bazin
 6381 = { #BAZIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_bazin (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
+	holding = castle_holding # formerly empty
+	1090.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_suakin
 ####b_suakin
@@ -396,7 +444,10 @@
 }
 ####b_dungunab
 6371 = { #DUNGUNAB
-	holding = none
+	# culture/faith/rite copied from the capital of c_suakin (barony became its own county)
+	culture = bedouin
+	rite = hanafi
+	holding = castle_holding # formerly empty
 }
 ###c_badi
 ####b_badi
@@ -447,7 +498,13 @@
 }
 ####b_ka'abir
 6441 = { #KA'ABIR
-	holding = none
+	# culture/faith/rite copied from the capital of c_badi (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
+	holding = castle_holding # formerly empty
+	1030.1.1 = {
+		rite = hanafi
+	}
 }
 ##d_baqlin
 ###c_baqlin
@@ -547,11 +604,17 @@
 }
 ####b_djarin
 6414 = { #DJARIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_djarin (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_khawr_baraka
 6413 = { #KHAWR_BARAKA
-	holding = none
+	# culture/faith/rite copied from the capital of c_djarin (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_qataa
 ####b_qataa
@@ -613,7 +676,13 @@
 }
 ####b_marya
 6439 = { #MARYA
-	holding = none
+	# culture/faith/rite copied from the capital of c_qataa (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
+	holding = castle_holding # formerly empty
+	1080.1.1 = {
+		rite = coptic_rite
+	}
 }
 ###c_kassala
 ####b_kassala
@@ -658,11 +727,23 @@
 }
 ####b_middle_atbara
 6411 = { #MIDDLE_ATBARA
-	holding = none
+	# culture/faith/rite copied from the capital of c_kassala (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
+	holding = castle_holding # formerly empty
+	1080.1.1 = {
+		rite = coptic_rite
+	}
 }
 ####b_to_lus
 6442 = { #TO_LUS
-	holding = none
+	# culture/faith/rite copied from the capital of c_kassala (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
+	holding = castle_holding # formerly empty
+	1080.1.1 = {
+		rite = coptic_rite
+	}
 }
 ###c_showak
 ####b_showak
@@ -707,11 +788,23 @@
 }
 ####b_gash
 6443 = { #GASH
-	holding = none
+	# culture/faith/rite copied from the capital of c_showak (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
+	holding = castle_holding # formerly empty
+	1080.1.1 = {
+		rite = coptic_rite
+	}
 }
 ####b_showak_south
 6444 = { #SHOWAK_SOUTH
-	holding = none
+	# culture/faith/rite copied from the capital of c_showak (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
+	holding = castle_holding # formerly empty
+	1080.1.1 = {
+		rite = coptic_rite
+	}
 }
 ###c_wolqayt
 ####b_wolqayt
@@ -762,9 +855,21 @@
 }
 ####b_wad_abu_nahl
 6445 = { #WAD_ABU_NAHL
-	holding = none
+	# culture/faith/rite copied from the capital of c_wolqayt (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
+	holding = castle_holding # formerly empty
+	1080.1.1 = {
+		rite = coptic_rite
+	}
 }
 ####b_wegera
 8302 = { #WEGERA
-	holding = none
+	# culture/faith/rite copied from the capital of c_wolqayt (barony became its own county)
+	culture = beja
+	rite = kushitism_pagan
+	holding = castle_holding # formerly empty
+	1080.1.1 = {
+		rite = coptic_rite
+	}
 }

@@ -56,13 +56,19 @@
 }
 ####b_mustahil
 8498 = { #MUSTAHIL
-	holding = none
+	# culture/faith/rite copied from the capital of c_gode (barony became its own county)
+	culture = somali
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 	#holding = city_holding
 	#One of the oldest cities of the region
 }
 ####b_hanan
 8501 = { #HANAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_gode (barony became its own county)
+	culture = somali
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_ganale
 ####b_ganale
@@ -103,15 +109,24 @@
 }
 ####b_gestro
 8490 = { #GESTRO
-	holding = none
+	# culture/faith/rite copied from the capital of c_ganale (barony became its own county)
+	culture = somali
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_audo
 8493 = { #AUDO
-	holding = none
+	# culture/faith/rite copied from the capital of c_ganale (barony became its own county)
+	culture = somali
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_middle_shebelle
 8494 = { #MIDDLE_SHEBELLE
-	holding = none
+	# culture/faith/rite copied from the capital of c_ganale (barony became its own county)
+	culture = somali
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_gidaya
 ####b_gidaya
@@ -166,7 +181,10 @@
 }
 ####b_shabelle
 8417 = { #SHABELLE
-	holding = none
+	# culture/faith/rite copied from the capital of c_gidaya (barony became its own county)
+	culture = somali
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_gidaya-north
 8422 = { #GIDAYA-NORTH
@@ -233,11 +251,17 @@
 }
 ####b_east_sidamo
 8453 = { #EAST_SIDAMO
-	holding = none
+	# culture/faith/rite copied from the capital of c_sidamo (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_lower_dawa
 8454 = { #LOWER_DAWA
-	holding = none
+	# culture/faith/rite copied from the capital of c_sidamo (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_sidamo-south
 8456 = { #SIDAMO-SOUTH
@@ -293,13 +317,22 @@
 }
 ####b_bali
 8419 = { #BALI
-	holding = none
+	# culture/faith/rite copied from the capital of c_bali (barony became its own county)
+	culture = somali
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
+	1030.1.1 = {
+		rite = shafii
+	}
 }
 ##d_samalo
 ###c_marsabit
 ####b_lagh_bogal
 8488 = { #LAGH_BOGAL
-	holding = none
+	# culture/faith/rite copied from the capital of c_marsabit (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_marsabit
 8489 = { #MARSABIT
@@ -391,11 +424,17 @@
 }
 ####b_upper_kutulo
 8484 = { #UPPER_KUTULO
-	holding = none
+	# culture/faith/rite copied from the capital of c_fudalhi (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_lak_bor
 8487 = { #LAK_BOR
-	holding = none
+	# culture/faith/rite copied from the capital of c_fudalhi (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_el_waak
 ####b_el_waak
@@ -441,11 +480,17 @@
 }
 ####b_dawa_south
 8483 = { #DAWA_SOUTH
-	holding = none
+	# culture/faith/rite copied from the capital of c_el_waak (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_kutulo
 8485 = { #KUTULO
-	holding = none
+	# culture/faith/rite copied from the capital of c_el_waak (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_lag_dera
 ####b_lag_dera
@@ -485,9 +530,15 @@
 }
 ####b_lower_jubba
 8482 = { #LOWER_JUBBA
-	holding = none
+	# culture/faith/rite copied from the capital of c_lag_dera (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_lower_kutulo
 8486 = { #LOWER_KUTULO
-	holding = none
+	# culture/faith/rite copied from the capital of c_lag_dera (barony became its own county)
+	culture = welayta
+	rite = waaqism_pagan
+	holding = castle_holding # formerly empty
 }

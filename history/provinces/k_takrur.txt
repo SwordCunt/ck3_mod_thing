@@ -3,6 +3,8 @@
 ###c_galam
 ####b_arondo
 6746 = { #ARONDO
+	# culture/faith/rite copied from the capital of c_galam (barony became its own county)
+	culture = soninke
 	rite = west_african_pagan
 
 	# Misc
@@ -17,12 +19,14 @@
 ###c_jowol
 ####b_wompu
 6775 = { #WOMPU
+	# culture/faith/rite copied from the capital of c_jowol (barony became its own county)
+	culture = soninke
 	rite = west_african_pagan
 
 	# Misc
 	#religion = west_african_bida_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -112,14 +116,20 @@
 }
 ####b_ngoppugu
 6777 = { #NGOPPUGU
+	# culture/faith/rite copied from the capital of c_jowol (barony became its own county)
+	culture = soninke
+	rite = west_african_bidu_pagan
 
 	# Misc
 	#religion = west_african_bida_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1046.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -275,12 +285,14 @@
 ###c_silla
 ####b_ogo
 6780 = { #OGO
+	# culture/faith/rite copied from the capital of c_silla (barony became its own county)
+	culture = soninke
 	rite = west_african_pagan
 
 	# Misc
 	#religion = west_african_bida_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -453,6 +465,8 @@
 ###c_kayor
 ####b_waalo
 6783 = { #WAALO
+	# culture/faith/rite copied from the capital of c_kayor (barony became its own county)
+	culture = wolof
 	rite = west_african_roog_pagan
 
 	# Misc
@@ -467,11 +481,13 @@
 ###c_takrur
 ####b_waram
 6784 = { #WARAM
+	# culture/faith/rite copied from the capital of c_takrur (barony became its own county)
+	culture = pulaar
 	rite = west_african_roog_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -510,13 +526,19 @@
 }
 ####b_awlil
 6785 = { #AWLIL
+	# culture/faith/rite copied from the capital of c_takrur (barony became its own county)
+	culture = pulaar
+	rite = west_african_roog_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1035.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -541,12 +563,14 @@
 ###c_silla
 ####b_cubalel
 6786 = { #CUBALEL
+	# culture/faith/rite copied from the capital of c_silla (barony became its own county)
+	culture = soninke
 	rite = west_african_pagan
 
 	# Misc
 	#religion = west_african_bida_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -577,11 +601,13 @@
 ###c_podor
 ####b_dagana
 6787 = { #DAGANA
+	# culture/faith/rite copied from the capital of c_podor (barony became its own county)
+	culture = pulaar
 	rite = west_african_roog_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -667,13 +693,19 @@
 }
 ####b_anate
 6798 = { #ANATE
+	# culture/faith/rite copied from the capital of c_dhraina (barony became its own county)
+	culture = pulaar
+	rite = west_african_roog_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1035.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -700,6 +732,8 @@
 ###c_galam
 ####b_galam
 6800 = { #GALAM
+	# culture/faith/rite copied from the capital of c_galam (barony became its own county)
+	culture = soninke
 	rite = west_african_pagan
 
 	# Misc
@@ -715,12 +749,18 @@
 ###c_jolof
 ####b_danki
 8249 = { #DANKI
+	# culture/faith/rite copied from the capital of c_jolof (barony became its own county)
+	culture = wolof
+	rite = west_african_roog_pagan
 
 
 }
 ###c_namandiru
 ####b_linguere
 8250 = { #LINGUERE
+	# culture/faith/rite copied from the capital of c_namandiru (barony became its own county)
+	culture = wolof
+	rite = west_african_roog_pagan
 
 
 }
@@ -775,11 +815,17 @@
 ###c_wuli
 ####b_kantor
 8239 = { #KANTOR
+	# culture/faith/rite copied from the capital of c_wuli (barony became its own county)
+	culture = wolof
+	rite = west_african_roog_pagan
 
 
 }
 ####b_naani
 8240 = { #NAANI
+	# culture/faith/rite copied from the capital of c_wuli (barony became its own county)
+	culture = wolof
+	rite = west_african_roog_pagan
 
 
 }
@@ -788,6 +834,9 @@
 ###c_namandiru
 ####b_mboune
 8241 = { #MBOUNE
+	# culture/faith/rite copied from the capital of c_namandiru (barony became its own county)
+	culture = wolof
+	rite = west_african_roog_pagan
 
 
 }
@@ -806,6 +855,9 @@
 ###c_niomi
 ####b_badibu
 8243 = { #BADIBU
+	# culture/faith/rite copied from the capital of c_niomi (barony became its own county)
+	culture = wolof
+	rite = west_african_roog_pagan
 
 
 }
@@ -878,6 +930,9 @@
 ###c_saalum
 ####b_kahone
 8247 = { #KAHONE
+	# culture/faith/rite copied from the capital of c_saalum (barony became its own county)
+	culture = wolof
+	rite = west_african_roog_pagan
 
 
 }
@@ -929,17 +984,26 @@
 ###c_baol
 ####b_laa_baol
 8252 = { #LAA_BAOL
+	# culture/faith/rite copied from the capital of c_baol (barony became its own county)
+	culture = wolof
+	rite = west_african_roog_pagan
 
 
 }
 ####b_lambaye
 8253 = { #LAMBAYE
+	# culture/faith/rite copied from the capital of c_baol (barony became its own county)
+	culture = wolof
+	rite = west_african_roog_pagan
 
 
 }
 ###c_kayor
 ####b_yoff
 8254 = { #YOFF
+	# culture/faith/rite copied from the capital of c_kayor (barony became its own county)
+	culture = wolof
+	rite = west_african_roog_pagan
 
 
 }
@@ -1006,6 +1070,9 @@
 ###c_saalum
 ####b_pakala
 8256 = { #PAKALA
+	# culture/faith/rite copied from the capital of c_saalum (barony became its own county)
+	culture = wolof
+	rite = west_african_roog_pagan
 
 
 }
@@ -1014,12 +1081,18 @@
 ###c_kayor
 ####b_ouarak
 8257 = { #OUARAK
+	# culture/faith/rite copied from the capital of c_kayor (barony became its own county)
+	culture = wolof
+	rite = west_african_roog_pagan
 
 
 }
 ###c_jolof
 ####b_mboynane
 8258 = { #MBOYNANE
+	# culture/faith/rite copied from the capital of c_jolof (barony became its own county)
+	culture = wolof
+	rite = west_african_roog_pagan
 
 
 }
@@ -1037,11 +1110,17 @@
 }
 ####b_fogny
 8260 = { #FOGNY
+	# culture/faith/rite copied from the capital of c_jame (barony became its own county)
+	culture = wolof
+	rite = west_african_roog_pagan
 
 
 }
 ####b_bainuk
 8261 = { #BAINUK
+	# culture/faith/rite copied from the capital of c_jame (barony became its own county)
+	culture = wolof
+	rite = west_african_roog_pagan
 
 
 }
@@ -1049,6 +1128,9 @@
 ###c_jara
 ####b_kiang
 8262 = { #KIANG
+	# culture/faith/rite copied from the capital of c_jara (barony became its own county)
+	culture = wolof
+	rite = west_african_roog_pagan
 
 
 }
@@ -1063,6 +1145,9 @@
 }
 ####b_pakao
 8266 = { #PAKAO
+	# culture/faith/rite copied from the capital of c_jara (barony became its own county)
+	culture = wolof
+	rite = west_african_roog_pagan
 
 
 }

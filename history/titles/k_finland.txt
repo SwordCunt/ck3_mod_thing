@@ -149,6 +149,158 @@ c_finland = {
 	}
 }
 
+# c_rikala FORMERLY IN c_finland (barony b_rikala became its own county; history copied from c_finland)
+c_rikala = {
+	768.1.1 = {
+		holder = 170309
+		liege = "d_finland"
+		government = tribal_government
+	}
+	798.1.1 = {
+		holder = 170310
+	}
+	818.1.1 = {
+		holder = 170311
+	}
+	843.1.1 = {
+		holder = 170312
+	}
+	866.1.1 = {
+		holder = 170136
+	}
+	893.1.1 = {
+		holder = 170137
+	}
+	955.1.1 = {
+		holder = 170138
+	}
+	982.1.1 = {
+		holder = 170139
+	}
+	1019.1.1 = {
+		holder = 170140
+	}
+	1066.1.1 = {
+		holder = 20612
+	}
+	1120.1.1 = {
+		holder = 144635
+	}
+	## Horn ancestors
+	1158.1.1 = {
+		liege = "k_sweden" # Erik the Holy's crusade
+		holder = 194229
+	}
+	1210.1.1 = {
+		holder = 194230
+	}
+	1250.1.1 = {
+		holder = 194231
+	}
+	1284.1.1 = {
+		liege = "d_finland"
+	}
+	1290.1.1 = {
+		holder = 194232
+	}
+	##
+	
+	1291.5.25 = {
+		liege = "k_sweden"
+		holder = 450504 # Birger Magnusson
+	}
+	
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1319.7.8 = {
+		holder = 450500 # Magnus Eriksson
+	}
+	1337.1.1 = {
+		holder = 450760
+	}
+}
+
+# c_rauma FORMERLY IN c_finland (barony b_rauma became its own county; history copied from c_finland)
+c_rauma = {
+	768.1.1 = {
+		holder = 170309
+		liege = "d_finland"
+		government = tribal_government
+	}
+	798.1.1 = {
+		holder = 170310
+	}
+	818.1.1 = {
+		holder = 170311
+	}
+	843.1.1 = {
+		holder = 170312
+	}
+	866.1.1 = {
+		holder = 170136
+	}
+	893.1.1 = {
+		holder = 170137
+	}
+	955.1.1 = {
+		holder = 170138
+	}
+	982.1.1 = {
+		holder = 170139
+	}
+	1019.1.1 = {
+		holder = 170140
+	}
+	1066.1.1 = {
+		holder = 20612
+	}
+	1120.1.1 = {
+		holder = 144635
+	}
+	## Horn ancestors
+	1158.1.1 = {
+		liege = "k_sweden" # Erik the Holy's crusade
+		holder = 194229
+	}
+	1210.1.1 = {
+		holder = 194230
+	}
+	1250.1.1 = {
+		holder = 194231
+	}
+	1284.1.1 = {
+		liege = "d_finland"
+	}
+	1290.1.1 = {
+		holder = 194232
+	}
+	##
+	
+	1291.5.25 = {
+		liege = "k_sweden"
+		holder = 450504 # Birger Magnusson
+	}
+	
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1319.7.8 = {
+		holder = 450500 # Magnus Eriksson
+	}
+	1337.1.1 = {
+		holder = 450760
+	}
+}
+
 
 c_nyland = {
 	767.1.1 = {
@@ -203,8 +355,377 @@ c_nyland = {
 	}
 }
 
+# c_espoo FORMERLY IN c_nyland (barony b_espoo became its own county; history copied from c_nyland)
+c_espoo = {
+	767.1.1 = {
+		holder = 170313
+		government = tribal_government
+	}
+	792.1.1 = {
+		holder = 170314
+	}
+	834.1.1 = {
+		holder = 170315
+	}
+	865.1.1 = {
+		holder = 170126
+	}
+	910.1.1 = {
+		holder = 170127
+	}
+	926.1.1 = {
+		holder = 170128
+	}
+	970.1.1 = {
+		holder = 170129
+	}
+	1013.1.1 = {
+		holder = 170130
+	}
+	1066.1.1 = {
+		holder = 28003
+	}
+	1120.1.1 = {
+		holder = 144626
+	}
+	1170.1.1 = {
+		holder = 228003
+	}
+	1187.1.1 = {
+		holder = 228002
+	}
+	1250.1.1 = {
+		liege = "k_sweden"
+		holder = 450506 # Valdemar Birgersson
+	}
+	1302.12.26 = {
+		holder = 450504 # Birger Magnusson
+	}
+	1320.1.1 = {
+		holder = 450841
+	}
+	1334.1.2 = {
+		holder = 450840
+	}
+}
+
+# c_raseborg FORMERLY IN c_nyland (barony b_raseborg became its own county; history copied from c_nyland)
+c_raseborg = {
+	767.1.1 = {
+		holder = 170313
+		government = tribal_government
+	}
+	792.1.1 = {
+		holder = 170314
+	}
+	834.1.1 = {
+		holder = 170315
+	}
+	865.1.1 = {
+		holder = 170126
+	}
+	910.1.1 = {
+		holder = 170127
+	}
+	926.1.1 = {
+		holder = 170128
+	}
+	970.1.1 = {
+		holder = 170129
+	}
+	1013.1.1 = {
+		holder = 170130
+	}
+	1066.1.1 = {
+		holder = 28003
+	}
+	1120.1.1 = {
+		holder = 144626
+	}
+	1170.1.1 = {
+		holder = 228003
+	}
+	1187.1.1 = {
+		holder = 228002
+	}
+	1250.1.1 = {
+		liege = "k_sweden"
+		holder = 450506 # Valdemar Birgersson
+	}
+	1302.12.26 = {
+		holder = 450504 # Birger Magnusson
+	}
+	1320.1.1 = {
+		holder = 450841
+	}
+	1334.1.2 = {
+		holder = 450840
+	}
+}
+
+# c_vehkalahti FORMERLY IN c_nyland (barony b_vehkalahti became its own county; history copied from c_nyland)
+c_vehkalahti = {
+	767.1.1 = {
+		holder = 170313
+		government = tribal_government
+	}
+	792.1.1 = {
+		holder = 170314
+	}
+	834.1.1 = {
+		holder = 170315
+	}
+	865.1.1 = {
+		holder = 170126
+	}
+	910.1.1 = {
+		holder = 170127
+	}
+	926.1.1 = {
+		holder = 170128
+	}
+	970.1.1 = {
+		holder = 170129
+	}
+	1013.1.1 = {
+		holder = 170130
+	}
+	1066.1.1 = {
+		holder = 28003
+	}
+	1120.1.1 = {
+		holder = 144626
+	}
+	1170.1.1 = {
+		holder = 228003
+	}
+	1187.1.1 = {
+		holder = 228002
+	}
+	1250.1.1 = {
+		liege = "k_sweden"
+		holder = 450506 # Valdemar Birgersson
+	}
+	1302.12.26 = {
+		holder = 450504 # Birger Magnusson
+	}
+	1320.1.1 = {
+		holder = 450841
+	}
+	1334.1.2 = {
+		holder = 450840
+	}
+}
+
 
 c_satakunta = {
+	755.1.1 = {
+		holder = 170306
+		liege = "d_finland"
+		government = tribal_government
+	}
+	800.1.1 = {
+		holder = 170307
+	}
+	835.1.1 = {
+		holder = 170308
+	}
+	867.1.1 = {
+		holder = 170131
+	}
+	901.1.1 = {
+		holder = 170132
+	}
+	957.1.1 = {
+		holder = 170133
+	}
+	978.1.1 = {
+		holder = 170134
+	}
+	1020.1.1 = {
+		holder = 170135
+	}
+	1066.1.1 = {
+		holder = 28011
+	}
+	1120.1.1 = {
+		holder = 144641
+	}
+	## Horn ancestors
+	1158.1.1 = {
+		liege = "k_sweden" # Erik the Holy's crusade
+		holder = 194229
+	}
+	1210.1.1 = {
+		holder = 194230
+	}
+	1250.1.1 = {
+		holder = 194231
+	}
+	##
+	
+	
+	1284.1.1 = {
+		liege = "d_finland"
+		holder = 33338 # Bengt Duke of Finland
+	}
+	1291.5.25 = {
+		liege = "k_sweden"
+		holder = 450504 # Birger Magnusson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450760
+	}
+
+}
+
+# c_liinmaa FORMERLY IN c_satakunta (barony b_liinmaa became its own county; history copied from c_satakunta)
+c_liinmaa = {
+	755.1.1 = {
+		holder = 170306
+		liege = "d_finland"
+		government = tribal_government
+	}
+	800.1.1 = {
+		holder = 170307
+	}
+	835.1.1 = {
+		holder = 170308
+	}
+	867.1.1 = {
+		holder = 170131
+	}
+	901.1.1 = {
+		holder = 170132
+	}
+	957.1.1 = {
+		holder = 170133
+	}
+	978.1.1 = {
+		holder = 170134
+	}
+	1020.1.1 = {
+		holder = 170135
+	}
+	1066.1.1 = {
+		holder = 28011
+	}
+	1120.1.1 = {
+		holder = 144641
+	}
+	## Horn ancestors
+	1158.1.1 = {
+		liege = "k_sweden" # Erik the Holy's crusade
+		holder = 194229
+	}
+	1210.1.1 = {
+		holder = 194230
+	}
+	1250.1.1 = {
+		holder = 194231
+	}
+	##
+	
+	
+	1284.1.1 = {
+		liege = "d_finland"
+		holder = 33338 # Bengt Duke of Finland
+	}
+	1291.5.25 = {
+		liege = "k_sweden"
+		holder = 450504 # Birger Magnusson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450760
+	}
+
+}
+
+# c_telja FORMERLY IN c_satakunta (barony b_telja became its own county; history copied from c_satakunta)
+c_telja = {
+	755.1.1 = {
+		holder = 170306
+		liege = "d_finland"
+		government = tribal_government
+	}
+	800.1.1 = {
+		holder = 170307
+	}
+	835.1.1 = {
+		holder = 170308
+	}
+	867.1.1 = {
+		holder = 170131
+	}
+	901.1.1 = {
+		holder = 170132
+	}
+	957.1.1 = {
+		holder = 170133
+	}
+	978.1.1 = {
+		holder = 170134
+	}
+	1020.1.1 = {
+		holder = 170135
+	}
+	1066.1.1 = {
+		holder = 28011
+	}
+	1120.1.1 = {
+		holder = 144641
+	}
+	## Horn ancestors
+	1158.1.1 = {
+		liege = "k_sweden" # Erik the Holy's crusade
+		holder = 194229
+	}
+	1210.1.1 = {
+		holder = 194230
+	}
+	1250.1.1 = {
+		holder = 194231
+	}
+	##
+	
+	
+	1284.1.1 = {
+		liege = "d_finland"
+		holder = 33338 # Bengt Duke of Finland
+	}
+	1291.5.25 = {
+		liege = "k_sweden"
+		holder = 450504 # Birger Magnusson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450760
+	}
+
+}
+
+# c_pirkkala FORMERLY IN c_satakunta (barony b_pirkkala became its own county; history copied from c_satakunta)
+c_pirkkala = {
 	755.1.1 = {
 		holder = 170306
 		liege = "d_finland"
@@ -347,8 +868,152 @@ c_aland = {
 
 }
 
+# c_jomala FORMERLY IN c_aland (barony b_jomala became its own county; history copied from c_aland)
+c_jomala = {
+	761.1.1 = {
+		holder = 194060
+		liege = d_svealand
+		government = tribal_government
+	}
+	860.1.1 = {
+		holder = 6840
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		holder = 20006
+	}
+	1067.12.20 = {
+		liege = 0
+	}
+	1089.1.1 = {
+		holder = 143136
+	}
+	1139.1.1 = {
+		holder = 143137
+	}
+	1158.1.1 = {
+		liege = "k_sweden" # Erik the Holy's crusade
+		holder = 200017
+	}
+	1200.1.1 = {
+		holder = 200604 # Sverker den Yngre, son of 200602 - Karl Sverkersson
+	}
+	1208.1.31 = {
+		holder = 200504 # Erik Knutsson, son of 200500, Knut Eriksson
+	}
+	1216.4.10 = {
+		holder = 200609 # Johan, son of Sverker (200604)
+	}
+	1222.3.10 = {
+		holder = 200507 # Erik 'den Läspe och Halte'
+	}
+	
+	1229.11.29 = {
+		holder = 200508 # Knut Holmgersson 'den Långe'
+	}
+	
+	1234.6.6 = {
+		holder = 200507 # Erik 'den Läspe och Halte', reinstated
+	}
+	
+	1250.2.2 = {
+		holder = 450506 # Valdemar Birgersson
+	}
+	
+	1275.7.22 = {
+		holder = 450502 # Magnus 'Ladulås'
+	}
+	
+	1290.12.18 = {
+		holder = 450504 # Birger Magnusson
+	}
+	
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1321.1.1 = {
+		holder = 450710
+	}
+
+}
+
 
 c_messukyla = {
+	755.1.1 = {
+		holder = 170306
+		liege = "d_finland"
+		government = tribal_government
+	}
+	800.1.1 = {
+		holder = 170307
+	}
+	835.1.1 = {
+		holder = 170308
+	}
+	867.1.1 = {
+		holder = 170131
+	}
+	901.1.1 = {
+		holder = 170132
+	}
+	957.1.1 = {
+		holder = 170133
+	}
+	978.1.1 = {
+		holder = 170134
+	}
+	1020.1.1 = {
+		holder = 170135
+	}
+	1066.1.1 = {
+		holder = 28011
+	}
+	1120.1.1 = {
+		holder = 144641
+	}
+	## Horn ancestors
+	1158.1.1 = {
+		liege = "k_sweden" # Erik the Holy's crusade
+		holder = 194229
+	}
+	1210.1.1 = {
+		holder = 194230
+	}
+	1250.1.1 = {
+		holder = 194231
+	}
+	##
+	
+	
+	1284.1.1 = {
+		liege = "d_finland"
+		holder = 33338 # Bengt Duke of Finland
+	}
+	1291.5.25 = {
+		liege = "k_sweden"
+		holder = 450504 # Birger Magnusson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450760
+	}
+
+}
+
+# c_ruovesi FORMERLY IN c_messukyla (barony b_ruovesi became its own county; history copied from c_messukyla)
+c_ruovesi = {
 	755.1.1 = {
 		holder = 170306
 		liege = "d_finland"
@@ -474,8 +1139,360 @@ c_tavasts = {
 	}
 }
 
+# c_somero FORMERLY IN c_tavasts (barony b_somero became its own county; history copied from c_tavasts)
+c_somero = {
+	767.1.1 = {
+		holder = 170313
+		government = tribal_government
+	}
+	792.1.1 = {
+		holder = 170314
+	}
+	834.1.1 = {
+		holder = 170315
+	}
+	865.1.1 = {
+		holder = 170126
+	}
+	910.1.1 = {
+		holder = 170127
+	}
+	926.1.1 = {
+		holder = 170128
+	}
+	970.1.1 = {
+		holder = 170129
+	}
+	1013.1.1 = {
+		holder = 170130
+	}
+	1066.1.1 = {
+		holder = 28003
+	}
+	1120.1.1 = {
+		holder = 144626
+	}
+	1170.1.1 = {
+		holder = 228003
+	}
+	1200.1.1 = {
+		holder = 144627
+	}
+	1250.1.1 = {
+		liege = "k_sweden"
+		holder = 450506 # Valdemar Birgersson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450841
+	}
+	1334.1.2 = {
+		holder = 450840
+	}
+}
+
+# c_lahti FORMERLY IN c_tavasts (barony b_lahti became its own county; history copied from c_tavasts)
+c_lahti = {
+	767.1.1 = {
+		holder = 170313
+		government = tribal_government
+	}
+	792.1.1 = {
+		holder = 170314
+	}
+	834.1.1 = {
+		holder = 170315
+	}
+	865.1.1 = {
+		holder = 170126
+	}
+	910.1.1 = {
+		holder = 170127
+	}
+	926.1.1 = {
+		holder = 170128
+	}
+	970.1.1 = {
+		holder = 170129
+	}
+	1013.1.1 = {
+		holder = 170130
+	}
+	1066.1.1 = {
+		holder = 28003
+	}
+	1120.1.1 = {
+		holder = 144626
+	}
+	1170.1.1 = {
+		holder = 228003
+	}
+	1200.1.1 = {
+		holder = 144627
+	}
+	1250.1.1 = {
+		liege = "k_sweden"
+		holder = 450506 # Valdemar Birgersson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450841
+	}
+	1334.1.2 = {
+		holder = 450840
+	}
+}
+
 
 c_olavinlinna = {
+	762.1.1 = {
+		holder = 170320
+		#liege = "d_kexholm"
+		government = tribal_government
+	}
+	781.1.1 = {
+		holder = 170321
+	}
+	812.1.1 = {
+		holder = 170322
+	}
+	837.1.1 = {
+		holder = 170323
+	}
+	866.1.1 = {
+		holder = 170121
+	}
+	895.1.1 = {
+		holder = 170122
+	}
+	952.1.1 = {
+		holder = 170123
+	}
+	970.1.1 = {
+		holder = 170124
+	}
+	1022.1.1 = {
+		holder = 170125
+	}
+	1066.1.1 = {
+		holder = 28005
+	}
+	1120.1.1 = {
+		holder = 144636
+	}
+	1170.1.1 = {
+		holder = 228005
+	}
+	1210.1.1 = {
+		holder = 144637
+	}
+	1250.1.1 = {
+		liege = "k_sweden"
+		holder = 450506 # Valdemar Birgersson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450760
+	}
+}
+
+# c_sulkava FORMERLY IN c_olavinlinna (barony b_sulkava became its own county; history copied from c_olavinlinna)
+c_sulkava = {
+	762.1.1 = {
+		holder = 170320
+		#liege = "d_kexholm"
+		government = tribal_government
+	}
+	781.1.1 = {
+		holder = 170321
+	}
+	812.1.1 = {
+		holder = 170322
+	}
+	837.1.1 = {
+		holder = 170323
+	}
+	866.1.1 = {
+		holder = 170121
+	}
+	895.1.1 = {
+		holder = 170122
+	}
+	952.1.1 = {
+		holder = 170123
+	}
+	970.1.1 = {
+		holder = 170124
+	}
+	1022.1.1 = {
+		holder = 170125
+	}
+	1066.1.1 = {
+		holder = 28005
+	}
+	1120.1.1 = {
+		holder = 144636
+	}
+	1170.1.1 = {
+		holder = 228005
+	}
+	1210.1.1 = {
+		holder = 144637
+	}
+	1250.1.1 = {
+		liege = "k_sweden"
+		holder = 450506 # Valdemar Birgersson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450760
+	}
+}
+
+# c_suoparsaari FORMERLY IN c_olavinlinna (barony b_suoparsaari became its own county; history copied from c_olavinlinna)
+c_suoparsaari = {
+	762.1.1 = {
+		holder = 170320
+		#liege = "d_kexholm"
+		government = tribal_government
+	}
+	781.1.1 = {
+		holder = 170321
+	}
+	812.1.1 = {
+		holder = 170322
+	}
+	837.1.1 = {
+		holder = 170323
+	}
+	866.1.1 = {
+		holder = 170121
+	}
+	895.1.1 = {
+		holder = 170122
+	}
+	952.1.1 = {
+		holder = 170123
+	}
+	970.1.1 = {
+		holder = 170124
+	}
+	1022.1.1 = {
+		holder = 170125
+	}
+	1066.1.1 = {
+		holder = 28005
+	}
+	1120.1.1 = {
+		holder = 144636
+	}
+	1170.1.1 = {
+		holder = 228005
+	}
+	1210.1.1 = {
+		holder = 144637
+	}
+	1250.1.1 = {
+		liege = "k_sweden"
+		holder = 450506 # Valdemar Birgersson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450760
+	}
+}
+
+# c_mikkeli FORMERLY IN c_olavinlinna (barony b_mikkeli became its own county; history copied from c_olavinlinna)
+c_mikkeli = {
+	762.1.1 = {
+		holder = 170320
+		#liege = "d_kexholm"
+		government = tribal_government
+	}
+	781.1.1 = {
+		holder = 170321
+	}
+	812.1.1 = {
+		holder = 170322
+	}
+	837.1.1 = {
+		holder = 170323
+	}
+	866.1.1 = {
+		holder = 170121
+	}
+	895.1.1 = {
+		holder = 170122
+	}
+	952.1.1 = {
+		holder = 170123
+	}
+	970.1.1 = {
+		holder = 170124
+	}
+	1022.1.1 = {
+		holder = 170125
+	}
+	1066.1.1 = {
+		holder = 28005
+	}
+	1120.1.1 = {
+		holder = 144636
+	}
+	1170.1.1 = {
+		holder = 228005
+	}
+	1210.1.1 = {
+		holder = 144637
+	}
+	1250.1.1 = {
+		liege = "k_sweden"
+		holder = 450506 # Valdemar Birgersson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450760
+	}
+}
+
+# c_tohmajarvi FORMERLY IN c_olavinlinna (barony b_tohmajarvi became its own county; history copied from c_olavinlinna)
+c_tohmajarvi = {
 	762.1.1 = {
 		holder = 170320
 		#liege = "d_kexholm"
@@ -591,6 +1608,122 @@ c_sysma = {
 	}
 }
 
+# c_paijala FORMERLY IN c_sysma (barony b_paijala became its own county; history copied from c_sysma)
+c_paijala = {
+	767.1.1 = {
+		holder = 170313
+		government = tribal_government
+	}
+	792.1.1 = {
+		holder = 170314
+	}
+	834.1.1 = {
+		holder = 170315
+	}
+	865.1.1 = {
+		holder = 170126
+	}
+	910.1.1 = {
+		holder = 170127
+	}
+	926.1.1 = {
+		holder = 170128
+	}
+	970.1.1 = {
+		holder = 170129
+	}
+	1013.1.1 = {
+		holder = 170130
+	}
+	1066.1.1 = {
+		holder = 28003
+	}
+	1120.1.1 = {
+		holder = 144626
+	}
+	1170.1.1 = {
+		holder = 228003
+	}
+	1200.1.1 = {
+		holder = 144627
+	}
+	1250.1.1 = {
+		liege = "k_sweden"
+		holder = 450506 # Valdemar Birgersson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450841
+	}
+	1334.1.2 = {
+		holder = 450840
+	}
+}
+
+# c_konnevesi FORMERLY IN c_sysma (barony b_konnevesi became its own county; history copied from c_sysma)
+c_konnevesi = {
+	767.1.1 = {
+		holder = 170313
+		government = tribal_government
+	}
+	792.1.1 = {
+		holder = 170314
+	}
+	834.1.1 = {
+		holder = 170315
+	}
+	865.1.1 = {
+		holder = 170126
+	}
+	910.1.1 = {
+		holder = 170127
+	}
+	926.1.1 = {
+		holder = 170128
+	}
+	970.1.1 = {
+		holder = 170129
+	}
+	1013.1.1 = {
+		holder = 170130
+	}
+	1066.1.1 = {
+		holder = 28003
+	}
+	1120.1.1 = {
+		holder = 144626
+	}
+	1170.1.1 = {
+		holder = 228003
+	}
+	1200.1.1 = {
+		holder = 144627
+	}
+	1250.1.1 = {
+		liege = "k_sweden"
+		holder = 450506 # Valdemar Birgersson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450841
+	}
+	1334.1.2 = {
+		holder = 450840
+	}
+}
+
 
 c_pielinen = {
 	762.1.1 = {
@@ -650,8 +1783,355 @@ c_pielinen = {
 	}
 }
 
+# c_keitele FORMERLY IN c_pielinen (barony b_keitele became its own county; history copied from c_pielinen)
+c_keitele = {
+	762.1.1 = {
+		holder = 170320
+		#liege = "d_kexholm"
+		government = tribal_government
+	}
+	781.1.1 = {
+		holder = 170321
+	}
+	812.1.1 = {
+		holder = 170322
+	}
+	837.1.1 = {
+		holder = 170323
+	}
+	866.1.1 = {
+		holder = 170121
+	}
+	895.1.1 = {
+		holder = 170122
+	}
+	952.1.1 = {
+		holder = 170123
+	}
+	970.1.1 = {
+		holder = 170124
+	}
+	1022.1.1 = {
+		holder = 170125
+	}
+	1066.1.1 = {
+		holder = 28005
+	}
+	1120.1.1 = {
+		holder = 144636
+	}
+	1170.1.1 = {
+		holder = 228005
+	}
+	1210.1.1 = {
+		holder = 144637
+	}
+	1250.1.1 = {
+		liege = "k_sweden"
+		holder = 450506 # Valdemar Birgersson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450760
+	}
+}
+
 
 c_oulu = {
+	761.1.1 = {
+		holder = 170329
+		government = tribal_government
+	}
+	790.1.1 = {
+		holder = 170330
+	}
+	807.1.1 = {
+		holder = 170331
+	}
+	838.1.1 = {
+		holder = 170332
+	}
+	862.1.1 = {
+		holder = 170141
+	}
+	907.1.1 = {
+		holder = 170142
+	}
+	953.1.1 = {
+		holder = 170143
+	}
+	993.1.1 = {
+		holder = 170144
+	}
+	1012.1.1 = {
+		holder = 170145
+	}
+	1066.1.1 = {
+		holder = 20618
+	}
+	1089.1.1 = {
+		holder = 143126
+	}
+	1158.1.1 = {
+		liege = "k_sweden" # Erik the Holy's crusade
+		holder = 200490 # Erik the Holy
+	}
+	1160.6.6 = {
+		holder = 100553 # Magnus Henriksson, son of Danish prince Henrik 'Skadelår'
+	}
+	1161.6.6 = {
+		holder = 200602 # Karl Sverkersson, son of Sverker the Older
+	}
+	1167.4.12 = {
+		holder = 200608 # Kol Sverkersson, son of Sverker the Older
+	}
+	1173.1.1 = {
+		holder = 200500 # Knut Eriksson
+	}
+	1195.1.1 = {
+		holder = 200604 # Sverker den Yngre, son of 200602 - Karl Sverkersson
+	}
+	1208.1.31 = {
+		holder = 200504 # Erik Knutsson, son of 200500, Knut Eriksson
+	}
+	1216.4.10 = {
+		holder = 200609 # Johan, son of Sverker (200604)
+	}
+	1222.3.10 = {
+		holder = 200507 # Erik 'den Läspe och Halte'
+	}
+	1229.11.29 = {
+		holder = 200508 # Knut Holmgersson 'den Långe'
+	}
+	1234.6.6 = {
+		holder = 200507 # Erik 'den Läspe och Halte', reinstated
+	}
+	1250.2.2 = {
+		holder = 450506 # Valdemar Birgersson
+	}
+	1275.7.22 = {
+		holder = 450502 # Magnus 'Ladulås'
+	}
+	1284.1.1 = {
+		liege = "d_finland"
+		holder = 33338 # Bengt Duke of Finland
+	}
+	1291.5.25 = {
+		liege = "k_sweden"
+		holder = 450504 # Birger Magnusson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450760
+	}
+}
+
+# c_liminka FORMERLY IN c_oulu (barony b_liminka became its own county; history copied from c_oulu)
+c_liminka = {
+	761.1.1 = {
+		holder = 170329
+		government = tribal_government
+	}
+	790.1.1 = {
+		holder = 170330
+	}
+	807.1.1 = {
+		holder = 170331
+	}
+	838.1.1 = {
+		holder = 170332
+	}
+	862.1.1 = {
+		holder = 170141
+	}
+	907.1.1 = {
+		holder = 170142
+	}
+	953.1.1 = {
+		holder = 170143
+	}
+	993.1.1 = {
+		holder = 170144
+	}
+	1012.1.1 = {
+		holder = 170145
+	}
+	1066.1.1 = {
+		holder = 20618
+	}
+	1089.1.1 = {
+		holder = 143126
+	}
+	1158.1.1 = {
+		liege = "k_sweden" # Erik the Holy's crusade
+		holder = 200490 # Erik the Holy
+	}
+	1160.6.6 = {
+		holder = 100553 # Magnus Henriksson, son of Danish prince Henrik 'Skadelår'
+	}
+	1161.6.6 = {
+		holder = 200602 # Karl Sverkersson, son of Sverker the Older
+	}
+	1167.4.12 = {
+		holder = 200608 # Kol Sverkersson, son of Sverker the Older
+	}
+	1173.1.1 = {
+		holder = 200500 # Knut Eriksson
+	}
+	1195.1.1 = {
+		holder = 200604 # Sverker den Yngre, son of 200602 - Karl Sverkersson
+	}
+	1208.1.31 = {
+		holder = 200504 # Erik Knutsson, son of 200500, Knut Eriksson
+	}
+	1216.4.10 = {
+		holder = 200609 # Johan, son of Sverker (200604)
+	}
+	1222.3.10 = {
+		holder = 200507 # Erik 'den Läspe och Halte'
+	}
+	1229.11.29 = {
+		holder = 200508 # Knut Holmgersson 'den Långe'
+	}
+	1234.6.6 = {
+		holder = 200507 # Erik 'den Läspe och Halte', reinstated
+	}
+	1250.2.2 = {
+		holder = 450506 # Valdemar Birgersson
+	}
+	1275.7.22 = {
+		holder = 450502 # Magnus 'Ladulås'
+	}
+	1284.1.1 = {
+		liege = "d_finland"
+		holder = 33338 # Bengt Duke of Finland
+	}
+	1291.5.25 = {
+		liege = "k_sweden"
+		holder = 450504 # Birger Magnusson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450760
+	}
+}
+
+# c_puolanka FORMERLY IN c_oulu (barony b_puolanka became its own county; history copied from c_oulu)
+c_puolanka = {
+	761.1.1 = {
+		holder = 170329
+		government = tribal_government
+	}
+	790.1.1 = {
+		holder = 170330
+	}
+	807.1.1 = {
+		holder = 170331
+	}
+	838.1.1 = {
+		holder = 170332
+	}
+	862.1.1 = {
+		holder = 170141
+	}
+	907.1.1 = {
+		holder = 170142
+	}
+	953.1.1 = {
+		holder = 170143
+	}
+	993.1.1 = {
+		holder = 170144
+	}
+	1012.1.1 = {
+		holder = 170145
+	}
+	1066.1.1 = {
+		holder = 20618
+	}
+	1089.1.1 = {
+		holder = 143126
+	}
+	1158.1.1 = {
+		liege = "k_sweden" # Erik the Holy's crusade
+		holder = 200490 # Erik the Holy
+	}
+	1160.6.6 = {
+		holder = 100553 # Magnus Henriksson, son of Danish prince Henrik 'Skadelår'
+	}
+	1161.6.6 = {
+		holder = 200602 # Karl Sverkersson, son of Sverker the Older
+	}
+	1167.4.12 = {
+		holder = 200608 # Kol Sverkersson, son of Sverker the Older
+	}
+	1173.1.1 = {
+		holder = 200500 # Knut Eriksson
+	}
+	1195.1.1 = {
+		holder = 200604 # Sverker den Yngre, son of 200602 - Karl Sverkersson
+	}
+	1208.1.31 = {
+		holder = 200504 # Erik Knutsson, son of 200500, Knut Eriksson
+	}
+	1216.4.10 = {
+		holder = 200609 # Johan, son of Sverker (200604)
+	}
+	1222.3.10 = {
+		holder = 200507 # Erik 'den Läspe och Halte'
+	}
+	1229.11.29 = {
+		holder = 200508 # Knut Holmgersson 'den Långe'
+	}
+	1234.6.6 = {
+		holder = 200507 # Erik 'den Läspe och Halte', reinstated
+	}
+	1250.2.2 = {
+		holder = 450506 # Valdemar Birgersson
+	}
+	1275.7.22 = {
+		holder = 450502 # Magnus 'Ladulås'
+	}
+	1284.1.1 = {
+		liege = "d_finland"
+		holder = 33338 # Bengt Duke of Finland
+	}
+	1291.5.25 = {
+		liege = "k_sweden"
+		holder = 450504 # Birger Magnusson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450760
+	}
+}
+
+# c_veteli FORMERLY IN c_oulu (barony b_veteli became its own county; history copied from c_oulu)
+c_veteli = {
 	761.1.1 = {
 		holder = 170329
 		government = tribal_government
@@ -842,6 +2322,102 @@ c_pedersore = {
 	}
 }
 
+# c_vuohijarvi FORMERLY IN c_pedersore (barony b_vuohijarvi became its own county; history copied from c_pedersore)
+c_vuohijarvi = {
+	761.1.1 = {
+		holder = 170329
+		government = tribal_government
+	}
+	790.1.1 = {
+		holder = 170330
+	}
+	807.1.1 = {
+		holder = 170331
+	}
+	838.1.1 = {
+		holder = 170332
+	}
+	862.1.1 = {
+		holder = 170141
+	}
+	907.1.1 = {
+		holder = 170142
+	}
+	953.1.1 = {
+		holder = 170143
+	}
+	993.1.1 = {
+		holder = 170144
+	}
+	1012.1.1 = {
+		holder = 170145
+	}
+	1066.1.1 = {
+		holder = 28010
+	}
+	1089.1.1 = {
+		holder = 143126
+	}
+	1158.1.1 = {
+		liege = "k_sweden" # Erik the Holy's crusade
+		holder = 200490 # Erik the Holy
+	}
+	1160.6.6 = {
+		holder = 100553 # Magnus Henriksson, son of Danish prince Henrik 'Skadelår'
+	}
+	1161.6.6 = {
+		holder = 200602 # Karl Sverkersson, son of Sverker the Older
+	}
+	1167.4.12 = {
+		holder = 200608 # Kol Sverkersson, son of Sverker the Older
+	}
+	1173.1.1 = {
+		holder = 200500 # Knut Eriksson
+	}
+	1195.1.1 = {
+		holder = 200604 # Sverker den Yngre, son of 200602 - Karl Sverkersson
+	}
+	1208.1.31 = {
+		holder = 200504 # Erik Knutsson, son of 200500, Knut Eriksson
+	}
+	1216.4.10 = {
+		holder = 200609 # Johan, son of Sverker (200604)
+	}
+	1222.3.10 = {
+		holder = 200507 # Erik 'den Läspe och Halte'
+	}
+	1229.11.29 = {
+		holder = 200508 # Knut Holmgersson 'den Långe'
+	}
+	1234.6.6 = {
+		holder = 200507 # Erik 'den Läspe och Halte', reinstated
+	}
+	1250.2.2 = {
+		holder = 450506 # Valdemar Birgersson
+	}
+	1275.7.22 = {
+		holder = 450502 # Magnus 'Ladulås'
+	}
+	1284.1.1 = {
+		liege = "d_finland"
+		holder = 33338 # Bengt Duke of Finland
+	}
+	1291.5.25 = {
+		liege = "k_sweden"
+		holder = 450504 # Birger Magnusson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450760
+	}
+}
+
 
 c_mustasaari = {
 	761.1.1 = {
@@ -938,8 +2514,296 @@ c_mustasaari = {
 	}
 }
 
+# c_merikarvia FORMERLY IN c_mustasaari (barony b_merikarvia became its own county; history copied from c_mustasaari)
+c_merikarvia = {
+	761.1.1 = {
+		holder = 170329
+		government = tribal_government
+	}
+	790.1.1 = {
+		holder = 170330
+	}
+	807.1.1 = {
+		holder = 170331
+	}
+	838.1.1 = {
+		holder = 170332
+	}
+	862.1.1 = {
+		holder = 170141
+	}
+	907.1.1 = {
+		holder = 170142
+	}
+	953.1.1 = {
+		holder = 170143
+	}
+	993.1.1 = {
+		holder = 170144
+	}
+	1012.1.1 = {
+		holder = 170145
+	}
+	1066.1.1 = {
+		holder = 28010
+	}
+	1089.1.1 = {
+		holder = 143126
+	}
+	1158.1.1 = {
+		liege = "k_sweden" # Erik the Holy's crusade
+		holder = 200490 # Erik the Holy
+	}
+	1160.6.6 = {
+		holder = 100553 # Magnus Henriksson, son of Danish prince Henrik 'Skadelår'
+	}
+	1161.6.6 = {
+		holder = 200602 # Karl Sverkersson, son of Sverker the Older
+	}
+	1167.4.12 = {
+		holder = 200608 # Kol Sverkersson, son of Sverker the Older
+	}
+	1173.1.1 = {
+		holder = 200500 # Knut Eriksson
+	}
+	1195.1.1 = {
+		holder = 200604 # Sverker den Yngre, son of 200602 - Karl Sverkersson
+	}
+	1208.1.31 = {
+		holder = 200504 # Erik Knutsson, son of 200500, Knut Eriksson
+	}
+	1216.4.10 = {
+		holder = 200609 # Johan, son of Sverker (200604)
+	}
+	1222.3.10 = {
+		holder = 200507 # Erik 'den Läspe och Halte'
+	}
+	1229.11.29 = {
+		holder = 200508 # Knut Holmgersson 'den Långe'
+	}
+	1234.6.6 = {
+		holder = 200507 # Erik 'den Läspe och Halte', reinstated
+	}
+	1250.2.2 = {
+		holder = 450506 # Valdemar Birgersson
+	}
+	1275.7.22 = {
+		holder = 450502 # Magnus 'Ladulås'
+	}
+	1284.1.1 = {
+		liege = "d_finland"
+		holder = 33338 # Bengt Duke of Finland
+	}
+	1291.5.25 = {
+		liege = "k_sweden"
+		holder = 450504 # Birger Magnusson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450760
+	}
+}
+
+# c_levanluhta FORMERLY IN c_mustasaari (barony b_levanluhta became its own county; history copied from c_mustasaari)
+c_levanluhta = {
+	761.1.1 = {
+		holder = 170329
+		government = tribal_government
+	}
+	790.1.1 = {
+		holder = 170330
+	}
+	807.1.1 = {
+		holder = 170331
+	}
+	838.1.1 = {
+		holder = 170332
+	}
+	862.1.1 = {
+		holder = 170141
+	}
+	907.1.1 = {
+		holder = 170142
+	}
+	953.1.1 = {
+		holder = 170143
+	}
+	993.1.1 = {
+		holder = 170144
+	}
+	1012.1.1 = {
+		holder = 170145
+	}
+	1066.1.1 = {
+		holder = 28010
+	}
+	1089.1.1 = {
+		holder = 143126
+	}
+	1158.1.1 = {
+		liege = "k_sweden" # Erik the Holy's crusade
+		holder = 200490 # Erik the Holy
+	}
+	1160.6.6 = {
+		holder = 100553 # Magnus Henriksson, son of Danish prince Henrik 'Skadelår'
+	}
+	1161.6.6 = {
+		holder = 200602 # Karl Sverkersson, son of Sverker the Older
+	}
+	1167.4.12 = {
+		holder = 200608 # Kol Sverkersson, son of Sverker the Older
+	}
+	1173.1.1 = {
+		holder = 200500 # Knut Eriksson
+	}
+	1195.1.1 = {
+		holder = 200604 # Sverker den Yngre, son of 200602 - Karl Sverkersson
+	}
+	1208.1.31 = {
+		holder = 200504 # Erik Knutsson, son of 200500, Knut Eriksson
+	}
+	1216.4.10 = {
+		holder = 200609 # Johan, son of Sverker (200604)
+	}
+	1222.3.10 = {
+		holder = 200507 # Erik 'den Läspe och Halte'
+	}
+	1229.11.29 = {
+		holder = 200508 # Knut Holmgersson 'den Långe'
+	}
+	1234.6.6 = {
+		holder = 200507 # Erik 'den Läspe och Halte', reinstated
+	}
+	1250.2.2 = {
+		holder = 450506 # Valdemar Birgersson
+	}
+	1275.7.22 = {
+		holder = 450502 # Magnus 'Ladulås'
+	}
+	1284.1.1 = {
+		liege = "d_finland"
+		holder = 33338 # Bengt Duke of Finland
+	}
+	1291.5.25 = {
+		liege = "k_sweden"
+		holder = 450504 # Birger Magnusson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450760
+	}
+}
+
 
 c_kainuu = {
+	761.1.1 = {
+		holder = 170329
+		government = tribal_government
+	}
+	790.1.1 = {
+		holder = 170330
+	}
+	807.1.1 = {
+		holder = 170331
+	}
+	838.1.1 = {
+		holder = 170332
+	}
+	862.1.1 = {
+		holder = 170141
+	}
+	907.1.1 = {
+		holder = 170142
+	}
+	953.1.1 = {
+		holder = 170143
+	}
+	993.1.1 = {
+		holder = 170144
+	}
+	1012.1.1 = {
+		holder = 170145
+	}
+	1066.1.1 = {
+		holder = 20618
+	}
+	1089.1.1 = {
+		holder = 143126
+	}
+	1158.1.1 = {
+		liege = "k_sweden" # Erik the Holy's crusade
+		holder = 200490 # Erik the Holy
+	}
+	1160.6.6 = {
+		holder = 100553 # Magnus Henriksson, son of Danish prince Henrik 'Skadelår'
+	}
+	1161.6.6 = {
+		holder = 200602 # Karl Sverkersson, son of Sverker the Older
+	}
+	1167.4.12 = {
+		holder = 200608 # Kol Sverkersson, son of Sverker the Older
+	}
+	1173.1.1 = {
+		holder = 200500 # Knut Eriksson
+	}
+	1195.1.1 = {
+		holder = 200604 # Sverker den Yngre, son of 200602 - Karl Sverkersson
+	}
+	1208.1.31 = {
+		holder = 200504 # Erik Knutsson, son of 200500, Knut Eriksson
+	}
+	1216.4.10 = {
+		holder = 200609 # Johan, son of Sverker (200604)
+	}
+	1222.3.10 = {
+		holder = 200507 # Erik 'den Läspe och Halte'
+	}
+	1229.11.29 = {
+		holder = 200508 # Knut Holmgersson 'den Långe'
+	}
+	1234.6.6 = {
+		holder = 200507 # Erik 'den Läspe och Halte', reinstated
+	}
+	1250.2.2 = {
+		holder = 450506 # Valdemar Birgersson
+	}
+	1275.7.22 = {
+		holder = 450502 # Magnus 'Ladulås'
+	}
+	1284.1.1 = {
+		liege = "d_finland"
+		holder = 33338 # Bengt Duke of Finland
+	}
+	1291.5.25 = {
+		liege = "k_sweden"
+		holder = 450504 # Birger Magnusson
+	}
+	1302.1.1 = {
+		liege = "d_finland"
+		holder = 450607 # Valdemar Magnusson
+	}
+	1318.2.16 = {
+		holder = 450504 # King Birger
+	}
+	1320.1.1 = {
+		holder = 450760
+	}
+}
+
+# c_nuokkijarvi FORMERLY IN c_kainuu (barony b_nuokkijarvi became its own county; history copied from c_kainuu)
+c_nuokkijarvi = {
 	761.1.1 = {
 		holder = 170329
 		government = tribal_government
@@ -1335,8 +3199,468 @@ c_kakisalmi = {
 
 }
 
+# c_koivisto FORMERLY IN c_kakisalmi (barony b_koivisto became its own county; history copied from c_kakisalmi)
+c_koivisto = {
+	768.1.1 = {
+		holder = 170316
+		#liege = "d_kexholm"
+		government = tribal_government
+	}
+	787.1.1 = {
+		holder = 170317
+	}
+	821.1.1 = {
+		holder = 170318
+	}
+	838.1.1 = {
+		holder = 170319
+	}
+	864.1.1 = {
+		holder = 170116
+	}
+	899.1.1 = {
+		holder = 170117
+	}
+	955.1.1 = {
+		holder = 170118
+	}
+	974.1.1 = {
+		holder = 170119
+	}
+	1025.1.1 = {
+		holder = 170120
+	}
+	1066.1.1 = {
+		holder = 28035
+	}
+	1120.1.1 = {
+		holder = 144642
+	}
+	1170.1.1 = {
+		holder = 228035
+	}
+	1210.1.1 = {
+		holder = 144643
+	}
+	1249.1.1 = {
+		liege = "d_novgorod"
+	}
+	1249.1.1 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+
+}
+
+# c_rautu FORMERLY IN c_kakisalmi (barony b_rautu became its own county; history copied from c_kakisalmi)
+c_rautu = {
+	768.1.1 = {
+		holder = 170316
+		#liege = "d_kexholm"
+		government = tribal_government
+	}
+	787.1.1 = {
+		holder = 170317
+	}
+	821.1.1 = {
+		holder = 170318
+	}
+	838.1.1 = {
+		holder = 170319
+	}
+	864.1.1 = {
+		holder = 170116
+	}
+	899.1.1 = {
+		holder = 170117
+	}
+	955.1.1 = {
+		holder = 170118
+	}
+	974.1.1 = {
+		holder = 170119
+	}
+	1025.1.1 = {
+		holder = 170120
+	}
+	1066.1.1 = {
+		holder = 28035
+	}
+	1120.1.1 = {
+		holder = 144642
+	}
+	1170.1.1 = {
+		holder = 228035
+	}
+	1210.1.1 = {
+		holder = 144643
+	}
+	1249.1.1 = {
+		liege = "d_novgorod"
+	}
+	1249.1.1 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+
+}
+
 
 c_viipuri = {
+	768.1.1 = {
+		holder = 170316
+		#liege = "d_kexholm"
+		government = tribal_government
+	}
+	787.1.1 = {
+		holder = 170317
+	}
+	821.1.1 = {
+		holder = 170318
+	}
+	838.1.1 = {
+		holder = 170319
+	}
+	864.1.1 = {
+		holder = 170116
+	}
+	899.1.1 = {
+		holder = 170117
+	}
+	955.1.1 = {
+		holder = 170118
+	}
+	974.1.1 = {
+		holder = 170119
+	}
+	1025.1.1 = {
+		holder = 170120
+	}
+	1066.1.1 = {
+		holder = 28035
+	}
+	1120.1.1 = {
+		holder = 144642
+	}
+	1170.1.1 = {
+		holder = 228035
+	}
+	1210.1.1 = {
+		holder = 144643
+	}
+	1249.1.1 = {
+		liege = "d_novgorod"
+	}
+	1249.1.1 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+
+}
+
+# c_parikkala FORMERLY IN c_viipuri (barony b_parikkala became its own county; history copied from c_viipuri)
+c_parikkala = {
+	768.1.1 = {
+		holder = 170316
+		#liege = "d_kexholm"
+		government = tribal_government
+	}
+	787.1.1 = {
+		holder = 170317
+	}
+	821.1.1 = {
+		holder = 170318
+	}
+	838.1.1 = {
+		holder = 170319
+	}
+	864.1.1 = {
+		holder = 170116
+	}
+	899.1.1 = {
+		holder = 170117
+	}
+	955.1.1 = {
+		holder = 170118
+	}
+	974.1.1 = {
+		holder = 170119
+	}
+	1025.1.1 = {
+		holder = 170120
+	}
+	1066.1.1 = {
+		holder = 28035
+	}
+	1120.1.1 = {
+		holder = 144642
+	}
+	1170.1.1 = {
+		holder = 228035
+	}
+	1210.1.1 = {
+		holder = 144643
+	}
+	1249.1.1 = {
+		liege = "d_novgorod"
+	}
+	1249.1.1 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+
+}
+
+# c_savitaipale FORMERLY IN c_viipuri (barony b_savitaipale became its own county; history copied from c_viipuri)
+c_savitaipale = {
 	768.1.1 = {
 		holder = 170316
 		#liege = "d_kexholm"
@@ -1565,8 +3889,428 @@ c_sortavala = {
 
 }
 
+# c_kidila FORMERLY IN c_sortavala (barony b_kidila became its own county; history copied from c_sortavala)
+c_kidila = {
+	768.1.1 = {
+		holder = 170316
+		#liege = "d_kexholm"
+		government = tribal_government
+	}
+	787.1.1 = {
+		holder = 170317
+	}
+	821.1.1 = {
+		holder = 170318
+	}
+	838.1.1 = {
+		holder = 170319
+	}
+	864.1.1 = {
+		holder = 170116
+	}
+	899.1.1 = {
+		holder = 170117
+	}
+	955.1.1 = {
+		holder = 170118
+	}
+	974.1.1 = {
+		holder = 170119
+	}
+	1025.1.1 = {
+		holder = 170120
+	}
+	1066.1.1 = {
+		holder = 28035
+	}
+	1120.1.1 = {
+		holder = 144642
+	}
+	1170.1.1 = {
+		holder = 228035
+	}
+	1210.1.1 = {
+		holder = 144643
+	}
+	1249.1.1 = {
+		liege = "d_novgorod"
+	}
+	1249.1.1 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+
+}
+
+# c_tovajarvi FORMERLY IN c_sortavala (barony b_tovajarvi became its own county; history copied from c_sortavala)
+c_tovajarvi = {
+	768.1.1 = {
+		holder = 170316
+		#liege = "d_kexholm"
+		government = tribal_government
+	}
+	787.1.1 = {
+		holder = 170317
+	}
+	821.1.1 = {
+		holder = 170318
+	}
+	838.1.1 = {
+		holder = 170319
+	}
+	864.1.1 = {
+		holder = 170116
+	}
+	899.1.1 = {
+		holder = 170117
+	}
+	955.1.1 = {
+		holder = 170118
+	}
+	974.1.1 = {
+		holder = 170119
+	}
+	1025.1.1 = {
+		holder = 170120
+	}
+	1066.1.1 = {
+		holder = 28035
+	}
+	1120.1.1 = {
+		holder = 144642
+	}
+	1170.1.1 = {
+		holder = 228035
+	}
+	1210.1.1 = {
+		holder = 144643
+	}
+	1249.1.1 = {
+		liege = "d_novgorod"
+	}
+	1249.1.1 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+
+}
+
 
 c_salinis = {
+	747.1.1 = {
+		holder = 170324
+		liege = "d_karelia"
+		government = tribal_government
+	}
+	780.1.1 = {
+		holder = 170325
+	}
+	795.1.1 = {
+		holder = 170326
+	}
+	820.1.1 = {
+		holder = 170327
+	}
+	846.1.1 = {
+		holder = 170328
+	}
+	864.1.1 = {
+		holder = 170111
+	}
+	907.1.1 = {
+		holder = 170112
+	}
+	944.1.1 = {
+		holder = 170113
+	}
+	976.1.1 = {
+		holder = 170114
+	}
+	1031.1.1 = {
+		holder = 170115
+	}
+	1066.1.1 = {
+		holder = 28004
+	}
+	1100.1.1 = {
+		holder = 144634
+	}
+	1150.1.1 = {
+		holder = 228004 # Aimo
+		liege = d_novgorod
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+	1204.1.2 = {
+		holder = 125233
+	}
+	1205.1.2 = {
+		holder = 125235
+	}
+	1208.1.2 = {
+		holder = 125236
+	}
+	1210.1.2 = {
+		holder = 125237
+	}
+	1212.1.2 = {
+		holder = 125236
+	}
+	1215.1.2 = {
+		holder = 125238
+	}
+	1216.1.2 = {
+		holder = 125236
+	}
+	1219.1.2 = {
+		holder = 125239
+	}
+	1219.7.2 = {
+		liege = d_novgorod
+	holder = 194186
+	}
+	1220.1.2 = {
+		holder = 125240
+	}
+	1221.1.2 = {
+		holder = 125241
+	}
+	1225.1.2 = {
+		holder = 125242
+	}
+	1226.1.2 = {
+		holder = 125240
+	}
+	1229.1.2 = {
+		holder = 125243
+	}
+	1230.1.2 = {
+		holder = 194177
+		liege = d_novgorod
+	}
+	1243.1.2 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+	1328.1.2 = {
+		holder = 125258
+	}
+	1330.1.2 = {
+		holder = 125256
+	}
+	1332.1.2 = {
+		holder = 125258
+	}
+	1333.1.2 = {
+		holder = 125259
+	}
+	1334.1.2 = {
+		holder = 125258
+	}
+	1335.1.2 = {
+		holder = 125260
+	}
+
+}
+
+# c_suojarvi FORMERLY IN c_salinis (barony b_suojarvi became its own county; history copied from c_salinis)
+c_suojarvi = {
 	747.1.1 = {
 		holder = 170324
 		liege = "d_karelia"
@@ -1944,6 +4688,384 @@ c_onega = {
 
 }
 
+# c_soutjarvi FORMERLY IN c_onega (barony b_soutjarvi became its own county; history copied from c_onega)
+c_soutjarvi = {
+	747.1.1 = {
+		holder = 170324
+		liege = "d_karelia"
+		government = tribal_government
+	}
+	780.1.1 = {
+		holder = 170325
+	}
+	795.1.1 = {
+		holder = 170326
+	}
+	820.1.1 = {
+		holder = 170327
+	}
+	846.1.1 = {
+		holder = 170328
+	}
+	864.1.1 = {
+		holder = 170111
+	}
+	907.1.1 = {
+		holder = 170112
+	}
+	944.1.1 = {
+		holder = 170113
+	}
+	976.1.1 = {
+		holder = 170114
+	}
+	1031.1.1 = {
+		holder = 170115
+	}
+	1066.1.1 = {
+		holder = 28004
+	}
+	1100.1.1 = {
+		holder = 144634
+	}
+	1150.1.1 = {
+		holder = 228004 # Aimo
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+	1204.1.2 = {
+		holder = 125233
+	}
+	1205.1.2 = {
+		holder = 125235
+	}
+	1208.1.2 = {
+		holder = 125236
+	}
+	1210.1.2 = {
+		holder = 125237
+	}
+	1212.1.2 = {
+		holder = 125236
+	}
+	1215.1.2 = {
+		holder = 125238
+	}
+	1216.1.2 = {
+		holder = 125236
+	}
+	1219.1.2 = {
+		holder = 125239
+	}
+	1219.7.2 = {
+		liege = d_novgorod
+	holder = 194186
+	}
+	1220.1.2 = {
+		holder = 125240
+	}
+	1221.1.2 = {
+		holder = 125241
+	}
+	1225.1.2 = {
+		holder = 125242
+	}
+	1226.1.2 = {
+		holder = 125240
+	}
+	1229.1.2 = {
+		holder = 125243
+	}
+	1230.1.2 = {
+		holder = 194177
+		liege = d_novgorod
+	}
+	1243.1.2 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+	1328.1.2 = {
+		holder = 125258
+	}
+	1330.1.2 = {
+		holder = 125256
+	}
+	1332.1.2 = {
+		holder = 125258
+	}
+	1333.1.2 = {
+		holder = 125259
+	}
+	1334.1.2 = {
+		holder = 125258
+	}
+	1335.1.2 = {
+		holder = 125260
+	}
+
+}
+
+# c_aunus FORMERLY IN c_onega (barony b_aunus became its own county; history copied from c_onega)
+c_aunus = {
+	747.1.1 = {
+		holder = 170324
+		liege = "d_karelia"
+		government = tribal_government
+	}
+	780.1.1 = {
+		holder = 170325
+	}
+	795.1.1 = {
+		holder = 170326
+	}
+	820.1.1 = {
+		holder = 170327
+	}
+	846.1.1 = {
+		holder = 170328
+	}
+	864.1.1 = {
+		holder = 170111
+	}
+	907.1.1 = {
+		holder = 170112
+	}
+	944.1.1 = {
+		holder = 170113
+	}
+	976.1.1 = {
+		holder = 170114
+	}
+	1031.1.1 = {
+		holder = 170115
+	}
+	1066.1.1 = {
+		holder = 28004
+	}
+	1100.1.1 = {
+		holder = 144634
+	}
+	1150.1.1 = {
+		holder = 228004 # Aimo
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+	1204.1.2 = {
+		holder = 125233
+	}
+	1205.1.2 = {
+		holder = 125235
+	}
+	1208.1.2 = {
+		holder = 125236
+	}
+	1210.1.2 = {
+		holder = 125237
+	}
+	1212.1.2 = {
+		holder = 125236
+	}
+	1215.1.2 = {
+		holder = 125238
+	}
+	1216.1.2 = {
+		holder = 125236
+	}
+	1219.1.2 = {
+		holder = 125239
+	}
+	1219.7.2 = {
+		liege = d_novgorod
+	holder = 194186
+	}
+	1220.1.2 = {
+		holder = 125240
+	}
+	1221.1.2 = {
+		holder = 125241
+	}
+	1225.1.2 = {
+		holder = 125242
+	}
+	1226.1.2 = {
+		holder = 125240
+	}
+	1229.1.2 = {
+		holder = 125243
+	}
+	1230.1.2 = {
+		holder = 194177
+		liege = d_novgorod
+	}
+	1243.1.2 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+	1328.1.2 = {
+		holder = 125258
+	}
+	1330.1.2 = {
+		holder = 125256
+	}
+	1332.1.2 = {
+		holder = 125258
+	}
+	1333.1.2 = {
+		holder = 125259
+	}
+	1334.1.2 = {
+		holder = 125258
+	}
+	1335.1.2 = {
+		holder = 125260
+	}
+
+}
+
 
 c_viena = {
 	747.1.1 = {
@@ -2133,8 +5255,1142 @@ c_viena = {
 
 }
 
+# c_soma FORMERLY IN c_viena (barony b_soma became its own county; history copied from c_viena)
+c_soma = {
+	747.1.1 = {
+		holder = 170324
+		liege = "d_karelia"
+		government = tribal_government
+	}
+	780.1.1 = {
+		holder = 170325
+	}
+	795.1.1 = {
+		holder = 170326
+	}
+	820.1.1 = {
+		holder = 170327
+	}
+	846.1.1 = {
+		holder = 170328
+	}
+	864.1.1 = {
+		holder = 170111
+	}
+	907.1.1 = {
+		holder = 170112
+	}
+	944.1.1 = {
+		holder = 170113
+	}
+	976.1.1 = {
+		holder = 170114
+	}
+	1031.1.1 = {
+		holder = 170115
+	}
+	1066.1.1 = {
+		holder = 28004
+	}
+	1100.1.1 = {
+		holder = 144634
+	}
+	1150.1.1 = {
+		holder = 228004 # Aimo
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+	1204.1.2 = {
+		holder = 125233
+	}
+	1205.1.2 = {
+		holder = 125235
+	}
+	1208.1.2 = {
+		holder = 125236
+	}
+	1210.1.2 = {
+		holder = 125237
+	}
+	1212.1.2 = {
+		holder = 125236
+	}
+	1215.1.2 = {
+		holder = 125238
+	}
+	1216.1.2 = {
+		holder = 125236
+	}
+	1219.1.2 = {
+		holder = 125239
+	}
+	1219.7.2 = {
+		liege = d_novgorod
+	holder = 194186
+	}
+	1220.1.2 = {
+		holder = 125240
+	}
+	1221.1.2 = {
+		holder = 125241
+	}
+	1225.1.2 = {
+		holder = 125242
+	}
+	1226.1.2 = {
+		holder = 125240
+	}
+	1229.1.2 = {
+		holder = 125243
+	}
+	1230.1.2 = {
+		holder = 194177
+		liege = d_novgorod
+	}
+	1243.1.2 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+	1328.1.2 = {
+		holder = 125258
+	}
+	1330.1.2 = {
+		holder = 125256
+	}
+	1332.1.2 = {
+		holder = 125258
+	}
+	1333.1.2 = {
+		holder = 125259
+	}
+	1334.1.2 = {
+		holder = 125258
+	}
+	1335.1.2 = {
+		holder = 125260
+	}
+
+}
+
+# c_tungut FORMERLY IN c_viena (barony b_tungut became its own county; history copied from c_viena)
+c_tungut = {
+	747.1.1 = {
+		holder = 170324
+		liege = "d_karelia"
+		government = tribal_government
+	}
+	780.1.1 = {
+		holder = 170325
+	}
+	795.1.1 = {
+		holder = 170326
+	}
+	820.1.1 = {
+		holder = 170327
+	}
+	846.1.1 = {
+		holder = 170328
+	}
+	864.1.1 = {
+		holder = 170111
+	}
+	907.1.1 = {
+		holder = 170112
+	}
+	944.1.1 = {
+		holder = 170113
+	}
+	976.1.1 = {
+		holder = 170114
+	}
+	1031.1.1 = {
+		holder = 170115
+	}
+	1066.1.1 = {
+		holder = 28004
+	}
+	1100.1.1 = {
+		holder = 144634
+	}
+	1150.1.1 = {
+		holder = 228004 # Aimo
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+	1204.1.2 = {
+		holder = 125233
+	}
+	1205.1.2 = {
+		holder = 125235
+	}
+	1208.1.2 = {
+		holder = 125236
+	}
+	1210.1.2 = {
+		holder = 125237
+	}
+	1212.1.2 = {
+		holder = 125236
+	}
+	1215.1.2 = {
+		holder = 125238
+	}
+	1216.1.2 = {
+		holder = 125236
+	}
+	1219.1.2 = {
+		holder = 125239
+	}
+	1219.7.2 = {
+		liege = d_novgorod
+	holder = 194186
+	}
+	1220.1.2 = {
+		holder = 125240
+	}
+	1221.1.2 = {
+		holder = 125241
+	}
+	1225.1.2 = {
+		holder = 125242
+	}
+	1226.1.2 = {
+		holder = 125240
+	}
+	1229.1.2 = {
+		holder = 125243
+	}
+	1230.1.2 = {
+		holder = 194177
+		liege = d_novgorod
+	}
+	1243.1.2 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+	1328.1.2 = {
+		holder = 125258
+	}
+	1330.1.2 = {
+		holder = 125256
+	}
+	1332.1.2 = {
+		holder = 125258
+	}
+	1333.1.2 = {
+		holder = 125259
+	}
+	1334.1.2 = {
+		holder = 125258
+	}
+	1335.1.2 = {
+		holder = 125260
+	}
+
+}
+
+# c_kuusema FORMERLY IN c_viena (barony b_kuusema became its own county; history copied from c_viena)
+c_kuusema = {
+	747.1.1 = {
+		holder = 170324
+		liege = "d_karelia"
+		government = tribal_government
+	}
+	780.1.1 = {
+		holder = 170325
+	}
+	795.1.1 = {
+		holder = 170326
+	}
+	820.1.1 = {
+		holder = 170327
+	}
+	846.1.1 = {
+		holder = 170328
+	}
+	864.1.1 = {
+		holder = 170111
+	}
+	907.1.1 = {
+		holder = 170112
+	}
+	944.1.1 = {
+		holder = 170113
+	}
+	976.1.1 = {
+		holder = 170114
+	}
+	1031.1.1 = {
+		holder = 170115
+	}
+	1066.1.1 = {
+		holder = 28004
+	}
+	1100.1.1 = {
+		holder = 144634
+	}
+	1150.1.1 = {
+		holder = 228004 # Aimo
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+	1204.1.2 = {
+		holder = 125233
+	}
+	1205.1.2 = {
+		holder = 125235
+	}
+	1208.1.2 = {
+		holder = 125236
+	}
+	1210.1.2 = {
+		holder = 125237
+	}
+	1212.1.2 = {
+		holder = 125236
+	}
+	1215.1.2 = {
+		holder = 125238
+	}
+	1216.1.2 = {
+		holder = 125236
+	}
+	1219.1.2 = {
+		holder = 125239
+	}
+	1219.7.2 = {
+		liege = d_novgorod
+	holder = 194186
+	}
+	1220.1.2 = {
+		holder = 125240
+	}
+	1221.1.2 = {
+		holder = 125241
+	}
+	1225.1.2 = {
+		holder = 125242
+	}
+	1226.1.2 = {
+		holder = 125240
+	}
+	1229.1.2 = {
+		holder = 125243
+	}
+	1230.1.2 = {
+		holder = 194177
+		liege = d_novgorod
+	}
+	1243.1.2 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+	1328.1.2 = {
+		holder = 125258
+	}
+	1330.1.2 = {
+		holder = 125256
+	}
+	1332.1.2 = {
+		holder = 125258
+	}
+	1333.1.2 = {
+		holder = 125259
+	}
+	1334.1.2 = {
+		holder = 125258
+	}
+	1335.1.2 = {
+		holder = 125260
+	}
+
+}
+
 
 c_kontupohja = {
+	747.1.1 = {
+		holder = 170324
+		liege = "d_karelia"
+		government = tribal_government
+	}
+	780.1.1 = {
+		holder = 170325
+	}
+	795.1.1 = {
+		holder = 170326
+	}
+	820.1.1 = {
+		holder = 170327
+	}
+	846.1.1 = {
+		holder = 170328
+	}
+	864.1.1 = {
+		holder = 170111
+	}
+	907.1.1 = {
+		holder = 170112
+	}
+	944.1.1 = {
+		holder = 170113
+	}
+	976.1.1 = {
+		holder = 170114
+	}
+	1031.1.1 = {
+		holder = 170115
+	}
+	1066.1.1 = {
+		holder = 28004
+	}
+	1100.1.1 = {
+		holder = 144634
+	}
+	1150.1.1 = {
+		holder = 228004 # Aimo
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+	1204.1.2 = {
+		holder = 125233
+	}
+	1205.1.2 = {
+		holder = 125235
+	}
+	1208.1.2 = {
+		holder = 125236
+	}
+	1210.1.2 = {
+		holder = 125237
+	}
+	1212.1.2 = {
+		holder = 125236
+	}
+	1215.1.2 = {
+		holder = 125238
+	}
+	1216.1.2 = {
+		holder = 125236
+	}
+	1219.1.2 = {
+		holder = 125239
+	}
+	1219.7.2 = {
+		liege = d_novgorod
+	holder = 194186
+	}
+	1220.1.2 = {
+		holder = 125240
+	}
+	1221.1.2 = {
+		holder = 125241
+	}
+	1225.1.2 = {
+		holder = 125242
+	}
+	1226.1.2 = {
+		holder = 125240
+	}
+	1229.1.2 = {
+		holder = 125243
+	}
+	1230.1.2 = {
+		holder = 194177
+		liege = d_novgorod
+	}
+	1243.1.2 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+	1328.1.2 = {
+		holder = 125258
+	}
+	1330.1.2 = {
+		holder = 125256
+	}
+	1332.1.2 = {
+		holder = 125258
+	}
+	1333.1.2 = {
+		holder = 125259
+	}
+	1334.1.2 = {
+		holder = 125258
+	}
+	1335.1.2 = {
+		holder = 125260
+	}
+
+}
+
+# c_lizmajarvi FORMERLY IN c_kontupohja (barony b_lizmajarvi became its own county; history copied from c_kontupohja)
+c_lizmajarvi = {
+	747.1.1 = {
+		holder = 170324
+		liege = "d_karelia"
+		government = tribal_government
+	}
+	780.1.1 = {
+		holder = 170325
+	}
+	795.1.1 = {
+		holder = 170326
+	}
+	820.1.1 = {
+		holder = 170327
+	}
+	846.1.1 = {
+		holder = 170328
+	}
+	864.1.1 = {
+		holder = 170111
+	}
+	907.1.1 = {
+		holder = 170112
+	}
+	944.1.1 = {
+		holder = 170113
+	}
+	976.1.1 = {
+		holder = 170114
+	}
+	1031.1.1 = {
+		holder = 170115
+	}
+	1066.1.1 = {
+		holder = 28004
+	}
+	1100.1.1 = {
+		holder = 144634
+	}
+	1150.1.1 = {
+		holder = 228004 # Aimo
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+	1204.1.2 = {
+		holder = 125233
+	}
+	1205.1.2 = {
+		holder = 125235
+	}
+	1208.1.2 = {
+		holder = 125236
+	}
+	1210.1.2 = {
+		holder = 125237
+	}
+	1212.1.2 = {
+		holder = 125236
+	}
+	1215.1.2 = {
+		holder = 125238
+	}
+	1216.1.2 = {
+		holder = 125236
+	}
+	1219.1.2 = {
+		holder = 125239
+	}
+	1219.7.2 = {
+		liege = d_novgorod
+	holder = 194186
+	}
+	1220.1.2 = {
+		holder = 125240
+	}
+	1221.1.2 = {
+		holder = 125241
+	}
+	1225.1.2 = {
+		holder = 125242
+	}
+	1226.1.2 = {
+		holder = 125240
+	}
+	1229.1.2 = {
+		holder = 125243
+	}
+	1230.1.2 = {
+		holder = 194177
+		liege = d_novgorod
+	}
+	1243.1.2 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+	1328.1.2 = {
+		holder = 125258
+	}
+	1330.1.2 = {
+		holder = 125256
+	}
+	1332.1.2 = {
+		holder = 125258
+	}
+	1333.1.2 = {
+		holder = 125259
+	}
+	1334.1.2 = {
+		holder = 125258
+	}
+	1335.1.2 = {
+		holder = 125260
+	}
+
+}
+
+# c_vatselanjarvi FORMERLY IN c_kontupohja (barony b_vatselanjarvi became its own county; history copied from c_kontupohja)
+c_vatselanjarvi = {
+	747.1.1 = {
+		holder = 170324
+		liege = "d_karelia"
+		government = tribal_government
+	}
+	780.1.1 = {
+		holder = 170325
+	}
+	795.1.1 = {
+		holder = 170326
+	}
+	820.1.1 = {
+		holder = 170327
+	}
+	846.1.1 = {
+		holder = 170328
+	}
+	864.1.1 = {
+		holder = 170111
+	}
+	907.1.1 = {
+		holder = 170112
+	}
+	944.1.1 = {
+		holder = 170113
+	}
+	976.1.1 = {
+		holder = 170114
+	}
+	1031.1.1 = {
+		holder = 170115
+	}
+	1066.1.1 = {
+		holder = 28004
+	}
+	1100.1.1 = {
+		holder = 144634
+	}
+	1150.1.1 = {
+		holder = 228004 # Aimo
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+	1204.1.2 = {
+		holder = 125233
+	}
+	1205.1.2 = {
+		holder = 125235
+	}
+	1208.1.2 = {
+		holder = 125236
+	}
+	1210.1.2 = {
+		holder = 125237
+	}
+	1212.1.2 = {
+		holder = 125236
+	}
+	1215.1.2 = {
+		holder = 125238
+	}
+	1216.1.2 = {
+		holder = 125236
+	}
+	1219.1.2 = {
+		holder = 125239
+	}
+	1219.7.2 = {
+		liege = d_novgorod
+	holder = 194186
+	}
+	1220.1.2 = {
+		holder = 125240
+	}
+	1221.1.2 = {
+		holder = 125241
+	}
+	1225.1.2 = {
+		holder = 125242
+	}
+	1226.1.2 = {
+		holder = 125240
+	}
+	1229.1.2 = {
+		holder = 125243
+	}
+	1230.1.2 = {
+		holder = 194177
+		liege = d_novgorod
+	}
+	1243.1.2 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+	1328.1.2 = {
+		holder = 125258
+	}
+	1330.1.2 = {
+		holder = 125256
+	}
+	1332.1.2 = {
+		holder = 125258
+	}
+	1333.1.2 = {
+		holder = 125259
+	}
+	1334.1.2 = {
+		holder = 125258
+	}
+	1335.1.2 = {
+		holder = 125260
+	}
+
+}
+
+# c_seesjarvi FORMERLY IN c_kontupohja (barony b_seesjarvi became its own county; history copied from c_kontupohja)
+c_seesjarvi = {
 	747.1.1 = {
 		holder = 170324
 		liege = "d_karelia"

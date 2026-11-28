@@ -189,6 +189,44 @@ c_ca_mau = {
 		holder = khmer_aninditapura_20_fic	#fictional
 	}
 }
+
+# c_soc_trang FORMERLY IN c_ca_mau (barony b_soc_trang became its own county; history copied from c_ca_mau)
+c_soc_trang = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_aninditapura_01_fic	#fictional
+		liege = d_angkor_borey
+	}
+	1066.1.1 = {
+		holder = khmer_aninditapura_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = khmer_aninditapura_20_fic	#fictional
+	}
+}
+
+# c_oc_eo FORMERLY IN c_ca_mau (barony b_oc_eo became its own county; history copied from c_ca_mau)
+c_oc_eo = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_aninditapura_01_fic	#fictional
+		liege = d_angkor_borey
+	}
+	1066.1.1 = {
+		holder = khmer_aninditapura_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = khmer_aninditapura_20_fic	#fictional
+	}
+}
 c_binh_dai = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 5 }
@@ -214,7 +252,151 @@ c_binh_dai = {
 		}
 	}
 }
+
+# c_ba_tri FORMERLY IN c_binh_dai (barony b_ba_tri became its own county; history copied from c_binh_dai)
+c_ba_tri = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_aninditapura_01_fic	#fictional
+		liege = d_angkor_borey
+	}
+	1066.1.1 = {
+		holder = khmer_binhdai_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_binhdai_10_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_thanh_phu FORMERLY IN c_binh_dai (barony b_thanh_phu became its own county; history copied from c_binh_dai)
+c_thanh_phu = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_aninditapura_01_fic	#fictional
+		liege = d_angkor_borey
+	}
+	1066.1.1 = {
+		holder = khmer_binhdai_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_binhdai_10_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
 c_baigaur = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 13 }
+	1178.1.1 = { change_prosperity_level = 22 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_baigaur_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_baigaur_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_baigaur_20_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_go_cong FORMERLY IN c_baigaur (barony b_go_cong became its own county; history copied from c_baigaur)
+c_go_cong = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 13 }
+	1178.1.1 = { change_prosperity_level = 22 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_baigaur_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_baigaur_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_baigaur_20_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_phuoc_tuy FORMERLY IN c_baigaur (barony b_phuoc_tuy became its own county; history copied from c_baigaur)
+c_phuoc_tuy = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 13 }
+	1178.1.1 = { change_prosperity_level = 22 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_baigaur_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_baigaur_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_baigaur_20_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_dinh_tuong FORMERLY IN c_baigaur (barony b_dinh_tuong became its own county; history copied from c_baigaur)
+c_dinh_tuong = {
 	867.1.1 = { change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 13 }
 	1178.1.1 = { change_prosperity_level = 22 }
@@ -296,6 +478,66 @@ c_binh_long = {
 		}
 	}
 }
+
+# c_binh_long_2 FORMERLY IN c_binh_long (barony b_binh_long_2 became its own county; history copied from c_binh_long)
+c_binh_long_2 = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_baigaur_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_binhlong_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_binhlong_10_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_xuan_loc FORMERLY IN c_binh_long (barony b_xuan_loc became its own county; history copied from c_binh_long)
+c_xuan_loc = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_baigaur_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_binhlong_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_binhlong_10_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
 c_vyadhapura = {
 	867.1.1 = { change_prosperity_level = 6 }
 	1066.1.1 = { change_prosperity_level = 9 }
@@ -313,7 +555,102 @@ c_vyadhapura = {
 		holder = khmer_vyadhapura_20_fic	#fictional
 	}
 }
+
+# c_indrapura_khmer FORMERLY IN c_vyadhapura (barony b_indrapura_khmer became its own county; history copied from c_vyadhapura)
+c_indrapura_khmer = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_vyadhapura_01_fic	#fictional
+		liege = d_vyadhapura
+	}
+	1066.1.1 = {
+		holder = khmer_vyadhapura_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = khmer_vyadhapura_20_fic	#fictional
+	}
+}
+
+# c_svay_rieng FORMERLY IN c_vyadhapura (barony b_svay_rieng became its own county; history copied from c_vyadhapura)
+c_svay_rieng = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_vyadhapura_01_fic	#fictional
+		liege = d_vyadhapura
+	}
+	1066.1.1 = {
+		holder = khmer_vyadhapura_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = khmer_vyadhapura_20_fic	#fictional
+	}
+}
+
+# c_kien_phong FORMERLY IN c_vyadhapura (barony b_kien_phong became its own county; history copied from c_vyadhapura)
+c_kien_phong = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_vyadhapura_01_fic	#fictional
+		liege = d_vyadhapura
+	}
+	1066.1.1 = {
+		holder = khmer_vyadhapura_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = khmer_vyadhapura_20_fic	#fictional
+	}
+}
 c_kracheh_nokor = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_vyadhapura_01_fic	#fictional
+		liege = d_vyadhapura
+	}
+	1066.1.1 = {
+		holder = khmer_vyadhapura_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = khmer_vyadhapura_20_fic	#fictional
+	}
+}
+
+# c_tay_ninh FORMERLY IN c_kracheh_nokor (barony b_tay_ninh became its own county; history copied from c_kracheh_nokor)
+c_tay_ninh = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_vyadhapura_01_fic	#fictional
+		liege = d_vyadhapura
+	}
+	1066.1.1 = {
+		holder = khmer_vyadhapura_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = khmer_vyadhapura_20_fic	#fictional
+	}
+}
+
+# c_binh_long_3 FORMERLY IN c_kracheh_nokor (barony b_binh_long_3 became its own county; history copied from c_kracheh_nokor)
+c_binh_long_3 = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 6 }
 	1178.1.1 = { change_prosperity_level = 10 }
@@ -441,7 +778,107 @@ c_angkor = {
 		holder = khmer_mahidharapura_17 # Jayavarman VII
 	}
 }
+
+# c_krung_poi_pet FORMERLY IN c_angkor (barony b_krung_poi_pet became its own county; history copied from c_angkor)
+c_krung_poi_pet = {
+	867.1.1 = { change_prosperity_level = 13 }
+	1066.1.1 = { change_prosperity_level = 27 }
+	1178.1.1 = { change_prosperity_level = 54 }
+	
+	802.1.1 = {
+		holder = khmer_varman_10
+	}
+	850.1.1 = {
+		holder = khmer_varman_9
+		liege = d_angkor
+	}
+	1066.1.1 = {
+		holder = khmer_kaundinya_3
+	}
+	1167.1.1 = {
+		holder = khmer_tribhuvanaditya_01	# Tribhuvanaditya, the usurper
+	}
+	1177.1.1 = {
+		holder = khmer_mahidharapura_17 # Jayavarman VII
+	}
+}
+
+# c_tribhuvanamaheshvara FORMERLY IN c_angkor (barony b_tribhuvanamaheshvara became its own county; history copied from c_angkor)
+c_tribhuvanamaheshvara = {
+	867.1.1 = { change_prosperity_level = 13 }
+	1066.1.1 = { change_prosperity_level = 27 }
+	1178.1.1 = { change_prosperity_level = 54 }
+	
+	802.1.1 = {
+		holder = khmer_varman_10
+	}
+	850.1.1 = {
+		holder = khmer_varman_9
+		liege = d_angkor
+	}
+	1066.1.1 = {
+		holder = khmer_kaundinya_3
+	}
+	1167.1.1 = {
+		holder = khmer_tribhuvanaditya_01	# Tribhuvanaditya, the usurper
+	}
+	1177.1.1 = {
+		holder = khmer_mahidharapura_17 # Jayavarman VII
+	}
+}
 c_dong_si_mahosot = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 12 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_canasha_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_kaundinya_3
+	}
+	1177.1.1 = {
+		holder = khmer_dongsimaho_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_surin FORMERLY IN c_dong_si_mahosot (barony b_surin became its own county; history copied from c_dong_si_mahosot)
+c_surin = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 12 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_canasha_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_kaundinya_3
+	}
+	1177.1.1 = {
+		holder = khmer_dongsimaho_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_khorat FORMERLY IN c_dong_si_mahosot (barony b_khorat became its own county; history copied from c_dong_si_mahosot)
+c_khorat = {
 	867.1.1 = { change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 8 }
 	1178.1.1 = { change_prosperity_level = 12 }
@@ -487,6 +924,54 @@ c_sambhupura = {	#Bhavapura
 		}
 	}
 }
+
+# c_hanchei FORMERLY IN c_sambhupura (barony b_hanchei became its own county; history copied from c_sambhupura)
+c_hanchei = {	#Bhavapura
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 16 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_bhavapura_01_fic	#fictional
+		liege = d_angkor
+	}
+	1066.1.1 = {
+		holder = khmer_kaundinya_3
+	}
+	1177.1.1 = {
+		liege = 0
+		holder = khmer_bhavapura_10_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_preah_khan FORMERLY IN c_sambhupura (barony b_preah_khan became its own county; history copied from c_sambhupura)
+c_preah_khan = {	#Bhavapura
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 16 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_bhavapura_01_fic	#fictional
+		liege = d_angkor
+	}
+	1066.1.1 = {
+		holder = khmer_kaundinya_3
+	}
+	1177.1.1 = {
+		liege = 0
+		holder = khmer_bhavapura_10_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
 c_prea_vihear = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 7 }
@@ -509,7 +994,103 @@ c_prea_vihear = {
 		}
 	}
 }
+
+# c_lingapura FORMERLY IN c_prea_vihear (barony b_lingapura became its own county; history copied from c_prea_vihear)
+c_lingapura = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_bhavapura_01_fic	#fictional
+		liege = d_angkor
+	}
+	1066.1.1 = {
+		holder = khmer_kaundinya_3
+	}
+	1177.1.1 = {
+		liege = 0
+		holder = khmer_preavihear_01_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_choam_khsant FORMERLY IN c_prea_vihear (barony b_choam_khsant became its own county; history copied from c_prea_vihear)
+c_choam_khsant = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_bhavapura_01_fic	#fictional
+		liege = d_angkor
+	}
+	1066.1.1 = {
+		holder = khmer_kaundinya_3
+	}
+	1177.1.1 = {
+		liege = 0
+		holder = khmer_preavihear_01_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_si_sa_ket FORMERLY IN c_prea_vihear (barony b_si_sa_ket became its own county; history copied from c_prea_vihear)
+c_si_sa_ket = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_bhavapura_01_fic	#fictional
+		liege = d_angkor
+	}
+	1066.1.1 = {
+		holder = khmer_kaundinya_3
+	}
+	1177.1.1 = {
+		liege = 0
+		holder = khmer_preavihear_01_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
 c_koh_ker = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 9 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_bhavapura_01_fic	#fictional
+		liege = d_angkor
+	}
+	1066.1.1 = {
+		holder = khmer_kaundinya_3
+	}
+	1177.1.1 = {
+		liege = 0
+		holder = khmer_kohker_01_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_phnom_dek FORMERLY IN c_koh_ker (barony b_phnom_dek became its own county; history copied from c_koh_ker)
+c_phnom_dek = {
 	867.1.1 = { change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 10 }
 	1178.1.1 = { change_prosperity_level = 9 }
@@ -564,6 +1145,58 @@ c_ratanakiri = { #fictional tributary split-out
 		}
 	}
 }
+
+# c_ea_sup FORMERLY IN c_ratanakiri (barony b_ea_sup became its own county; history copied from c_ratanakiri)
+c_ea_sup = { #fictional tributary split-out
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_tributary_01 #fictional Sangrama
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_tributary_02
+	}
+	1178.1.1 = {
+		holder = khmer_tributary_03
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_mondulkiri FORMERLY IN c_ratanakiri (barony b_mondulkiri became its own county; history copied from c_ratanakiri)
+c_mondulkiri = { #fictional tributary split-out
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_tributary_01 #fictional Sangrama
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_tributary_02
+	}
+	1178.1.1 = {
+		holder = khmer_tributary_03
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
 c_stung_treng = {	#Sambhupura
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 5 }
@@ -590,7 +1223,143 @@ c_stung_treng = {	#Sambhupura
 		}
 	}
 }
+
+# c_sambor FORMERLY IN c_stung_treng (barony b_sambor became its own county; history copied from c_stung_treng)
+c_sambor = {	#Sambhupura
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_sambhupura_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_sambhupura_10_fic	#fictional
+		liege = k_funan
+	}
+	1178.1.1 = {
+		holder = khmer_sambhupura_20_fic
+		liege = 0
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_pakse FORMERLY IN c_stung_treng (barony b_pakse became its own county; history copied from c_stung_treng)
+c_pakse = {	#Sambhupura
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_sambhupura_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_sambhupura_10_fic	#fictional
+		liege = k_funan
+	}
+	1178.1.1 = {
+		holder = khmer_sambhupura_20_fic
+		liege = 0
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
 c_pleiku = { #fictional tributary split-out
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_tributary_01 #fictional Sangrama
+		#if = {
+		#	limit = {
+		#		exists = holder
+		#		NOT = { has_dlc_feature = tgp }
+		#	}
+		#	holder = {
+		#		change_government = feudal_government
+		#		add_realm_law_skip_effects = single_heir_succession_law
+		#	}
+		#}
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_tributary_02 #fictional Yasovarman
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_tributary_03 #fictional Vyapara
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_phu_bon FORMERLY IN c_pleiku (barony b_phu_bon became its own county; history copied from c_pleiku)
+c_phu_bon = { #fictional tributary split-out
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_tributary_01 #fictional Sangrama
+		#if = {
+		#	limit = {
+		#		exists = holder
+		#		NOT = { has_dlc_feature = tgp }
+		#	}
+		#	holder = {
+		#		change_government = feudal_government
+		#		add_realm_law_skip_effects = single_heir_succession_law
+		#	}
+		#}
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_tributary_02 #fictional Yasovarman
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_tributary_03 #fictional Vyapara
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_plei_doch FORMERLY IN c_pleiku (barony b_plei_doch became its own county; history copied from c_pleiku)
+c_plei_doch = { #fictional tributary split-out
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 4 }
 	1178.1.1 = { change_prosperity_level = 7 }
@@ -672,7 +1441,124 @@ c_angkor_borey = {
 		holder = khmer_aninditapura_20_fic	#fictional
 	}
 }
+
+# c_maha_rosei FORMERLY IN c_angkor_borey (barony b_maha_rosei became its own county; history copied from c_angkor_borey)
+c_maha_rosei = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 18 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_aninditapura_01_fic	#fictional
+		liege = d_angkor_borey
+	}
+	1066.1.1 = {
+		holder = khmer_aninditapura_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = khmer_aninditapura_20_fic	#fictional
+	}
+}
+
+# c_bayang FORMERLY IN c_angkor_borey (barony b_bayang became its own county; history copied from c_angkor_borey)
+c_bayang = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 18 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_aninditapura_01_fic	#fictional
+		liege = d_angkor_borey
+	}
+	1066.1.1 = {
+		holder = khmer_aninditapura_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = khmer_aninditapura_20_fic	#fictional
+	}
+}
+
+# c_phnom_penh FORMERLY IN c_angkor_borey (barony b_phnom_penh became its own county; history copied from c_angkor_borey)
+c_phnom_penh = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 18 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_aninditapura_01_fic	#fictional
+		liege = d_angkor_borey
+	}
+	1066.1.1 = {
+		holder = khmer_aninditapura_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = khmer_aninditapura_20_fic	#fictional
+	}
+}
 c_botum_sakor = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_botumsakor_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_botumsakor_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_botumsakor_20_fic
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_kompong_saom FORMERLY IN c_botum_sakor (barony b_kompong_saom became its own county; history copied from c_botum_sakor)
+c_kompong_saom = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_botumsakor_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_botumsakor_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_botumsakor_20_fic
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_kum_pak_khlang FORMERLY IN c_botum_sakor (barony b_kum_pak_khlang became its own county; history copied from c_botum_sakor)
+c_kum_pak_khlang = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 9 }
@@ -728,7 +1614,187 @@ c_pursat = {
 		}
 	}
 }
+
+# c_kampong_chhnang FORMERLY IN c_pursat (barony b_kampong_chhnang became its own county; history copied from c_pursat)
+c_kampong_chhnang = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_malyang_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_malyang_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_malyang_20_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_sa_kaeo FORMERLY IN c_pursat (barony b_sa_kaeo became its own county; history copied from c_pursat)
+c_sa_kaeo = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_malyang_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_malyang_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_malyang_20_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_battambang FORMERLY IN c_pursat (barony b_battambang became its own county; history copied from c_pursat)
+c_battambang = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_malyang_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_malyang_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_malyang_20_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
 c_mueang_phra_rot = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = mon_mueangphrarot_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_dvaravati
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = mon_mueangphrarot_10_fic
+		tributary_of = {
+			suzerain = d_lop_buri
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = mon_mueangphrarot_20_fic
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_rayong FORMERLY IN c_mueang_phra_rot (barony b_rayong became its own county; history copied from c_mueang_phra_rot)
+c_rayong = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = mon_mueangphrarot_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_dvaravati
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = mon_mueangphrarot_10_fic
+		tributary_of = {
+			suzerain = d_lop_buri
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = mon_mueangphrarot_20_fic
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_chachoengsoo FORMERLY IN c_mueang_phra_rot (barony b_chachoengsoo became its own county; history copied from c_mueang_phra_rot)
+c_chachoengsoo = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = mon_mueangphrarot_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_dvaravati
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = mon_mueangphrarot_10_fic
+		tributary_of = {
+			suzerain = d_lop_buri
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = mon_mueangphrarot_20_fic
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_trat FORMERLY IN c_mueang_phra_rot (barony b_trat became its own county; history copied from c_mueang_phra_rot)
+c_trat = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 7 }
 	1178.1.1 = { change_prosperity_level = 12 }
@@ -802,6 +1868,84 @@ c_sanasomboon = {
 		}
 	}
 }
+
+# c_attapeu FORMERLY IN c_sanasomboon (barony b_attapeu became its own county; history copied from c_sanasomboon)
+c_attapeu = {
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+	
+	867.1.1 = {
+		holder = khmer_sanasomboon_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = khmer_sanasomboon_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_sanasomboon_20_fic
+		tributary_of = {
+			suzerain = k_champa	#Khmer weakened by Champa in 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_salavan FORMERLY IN c_sanasomboon (barony b_salavan became its own county; history copied from c_sanasomboon)
+c_salavan = {
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+	
+	867.1.1 = {
+		holder = khmer_sanasomboon_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = khmer_sanasomboon_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_sanasomboon_20_fic
+		tributary_of = {
+			suzerain = k_champa	#Khmer weakened by Champa in 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_mouang_camphon FORMERLY IN c_sanasomboon (barony b_mouang_camphon became its own county; history copied from c_sanasomboon)
+c_mouang_camphon = {
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+	
+	867.1.1 = {
+		holder = khmer_sanasomboon_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = khmer_sanasomboon_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_sanasomboon_20_fic
+		tributary_of = {
+			suzerain = k_champa	#Khmer weakened by Champa in 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
 c_vien_chan = {
 	867.1.1 = { change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 8 }
@@ -829,7 +1973,201 @@ c_vien_chan = {
 		}
 	}
 }
+
+# c_ban_pang FORMERLY IN c_vien_chan (barony b_ban_pang became its own county; history copied from c_vien_chan)
+c_ban_pang = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	867.1.1 = {
+		holder = mon_vienchan_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_dvaravati
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_vienchan_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_vienchan_10_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_vang_vieng FORMERLY IN c_vien_chan (barony b_vang_vieng became its own county; history copied from c_vien_chan)
+c_vang_vieng = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	867.1.1 = {
+		holder = mon_vienchan_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_dvaravati
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_vienchan_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_vienchan_10_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_muang_fuang FORMERLY IN c_vien_chan (barony b_muang_fuang became its own county; history copied from c_vien_chan)
+c_muang_fuang = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	867.1.1 = {
+		holder = mon_vienchan_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_dvaravati
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_vienchan_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_vienchan_10_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_muang_khoun FORMERLY IN c_vien_chan (barony b_muang_khoun became its own county; history copied from c_vien_chan)
+c_muang_khoun = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	867.1.1 = {
+		holder = mon_vienchan_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_dvaravati
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_vienchan_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_vienchan_10_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor	#Khmer empire in shambles from 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
 c_salo_tai = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+	
+	867.1.1 = {
+		holder = khmer_salotai_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = khmer_salotai_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_salotai_20_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa	#Khmer weakened by Champa in 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_ban_nathan FORMERLY IN c_salo_tai (barony b_ban_nathan became its own county; history copied from c_salo_tai)
+c_ban_nathan = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+	
+	867.1.1 = {
+		holder = khmer_salotai_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = khmer_salotai_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_salotai_20_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa	#Khmer weakened by Champa in 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_hinboun FORMERLY IN c_salo_tai (barony b_hinboun became its own county; history copied from c_salo_tai)
+c_hinboun = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+	
+	867.1.1 = {
+		holder = khmer_salotai_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = khmer_salotai_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_salotai_20_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa	#Khmer weakened by Champa in 1177-1181
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_borikham FORMERLY IN c_salo_tai (barony b_borikham became its own county; history copied from c_salo_tai)
+c_borikham = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 4 }
 	1178.1.1 = { change_prosperity_level = 7 }
@@ -888,7 +2226,183 @@ c_canasha = {
 		}
 	}
 }
+
+# c_phimai FORMERLY IN c_canasha (barony b_phimai became its own county; history copied from c_canasha)
+c_phimai = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_canasha_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = mahidharapura_1
+		liege = k_funan
+	}
+	1178.1.1 = {
+		holder = khmer_canasha_10_fic	#fictional
+		liege = 0
+		tributary_of = {
+			suzerain = c_angkor
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_chaiyaphum FORMERLY IN c_canasha (barony b_chaiyaphum became its own county; history copied from c_canasha)
+c_chaiyaphum = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_canasha_01_fic	#fictional
+		tributary_of = {
+			suzerain = d_angkor
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = mahidharapura_1
+		liege = k_funan
+	}
+	1178.1.1 = {
+		holder = khmer_canasha_10_fic	#fictional
+		liege = 0
+		tributary_of = {
+			suzerain = c_angkor
+			contract_group = tributary_mandala
+		}
+	}
+}
 c_ku_kaeo = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = mon_kukaeo_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_dvaravati
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_kukaeo_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_kukaeo_10_fic
+		tributary_of = {
+			suzerain = c_angkor
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_nong_bua FORMERLY IN c_ku_kaeo (barony b_nong_bua became its own county; history copied from c_ku_kaeo)
+c_nong_bua = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = mon_kukaeo_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_dvaravati
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_kukaeo_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_kukaeo_10_fic
+		tributary_of = {
+			suzerain = c_angkor
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_nong_bua_lam_phu FORMERLY IN c_ku_kaeo (barony b_nong_bua_lam_phu became its own county; history copied from c_ku_kaeo)
+c_nong_bua_lam_phu = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = mon_kukaeo_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_dvaravati
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_kukaeo_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_kukaeo_10_fic
+		tributary_of = {
+			suzerain = c_angkor
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_nong_khai FORMERLY IN c_ku_kaeo (barony b_nong_khai became its own county; history copied from c_ku_kaeo)
+c_nong_khai = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = mon_kukaeo_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_dvaravati
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_kukaeo_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_kukaeo_10_fic
+		tributary_of = {
+			suzerain = c_angkor
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_loei FORMERLY IN c_ku_kaeo (barony b_loei became its own county; history copied from c_ku_kaeo)
+c_loei = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 9 }
@@ -940,6 +2454,58 @@ c_mukdahan = {
 		}
 	}
 }
+
+# c_sakhon_nakhon FORMERLY IN c_mukdahan (barony b_sakhon_nakhon became its own county; history copied from c_mukdahan)
+c_sakhon_nakhon = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+	
+	867.1.1 = {
+		holder = khmer_mukdahan_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = khmer_mukdahan_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_mukdahan_20_fic
+		tributary_of = {
+			suzerain = c_angkor
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_bueng_kan FORMERLY IN c_mukdahan (barony b_bueng_kan became its own county; history copied from c_mukdahan)
+c_bueng_kan = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+	
+	867.1.1 = {
+		holder = khmer_mukdahan_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = khmer_mukdahan_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_mukdahan_20_fic
+		tributary_of = {
+			suzerain = c_angkor
+			contract_group = tributary_mandala
+		}
+	}
+}
 c_ubon_ratchathani = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 6 }
@@ -965,7 +2531,121 @@ c_ubon_ratchathani = {
 		}
 	}
 }
+
+# c_ubon_ratchathani_northwest FORMERLY IN c_ubon_ratchathani (barony b_ubon_ratchathani_northwest became its own county; history copied from c_ubon_ratchathani)
+c_ubon_ratchathani_northwest = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_ubonratcha_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = khmer_ubonratcha_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_ubonratcha_20_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_phon_sai FORMERLY IN c_ubon_ratchathani (barony b_phon_sai became its own county; history copied from c_ubon_ratchathani)
+c_phon_sai = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = khmer_ubonratcha_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = khmer_ubonratcha_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_ubonratcha_20_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor
+			contract_group = tributary_mandala
+		}
+	}
+}
 c_muang_fa_daet = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = mon_muangfadaet_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_dvaravati
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_muangfadaet_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_muangfadaet_10_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_maha_sarakham FORMERLY IN c_muang_fa_daet (barony b_maha_sarakham became its own county; history copied from c_muang_fa_daet)
+c_maha_sarakham = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+	
+	867.1.1 = {
+		government = mandala_government
+		holder = mon_muangfadaet_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_dvaravati
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = khmer_muangfadaet_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_funan
+			contract_group = tributary_mandala
+		}
+	}
+	1178.1.1 = {
+		holder = khmer_muangfadaet_10_fic	#fictional
+		tributary_of = {
+			suzerain = c_angkor
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_khon_kaen FORMERLY IN c_muang_fa_daet (barony b_khon_kaen became its own county; history copied from c_muang_fa_daet)
+c_khon_kaen = {
 	867.1.1 = { change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 9 }
 	1178.1.1 = { change_prosperity_level = 15 }
@@ -1266,7 +2946,237 @@ c_indrapura = {
 	}
 }
 
+# c_my_son FORMERLY IN c_indrapura (barony b_my_son became its own county; history copied from c_indrapura)
+c_my_son = {
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 18 }
+	
+	#867
+	830.1.1 = {
+		government = mandala_government
+		holder = cham_bhrgu_00	#Bhadravarman II
+		liege = k_champa
+	}
+	854.1.1 = {
+		holder = cham_bhrgu_01	#Indravarman II
+	}
+	898.1.1 = {
+		holder = cham_bhrgu_02	#Jaya Simhavarman I
+	}
+	904.1.1 = {
+		holder = cham_bhrgu_03	#Saktivarman
+	}
+	905.1.1 = {
+		holder = cham_bhrgu_04	#Bhadravarman III
+	}
+	918.1.1 = {
+		holder = cham_bhrgu_05	#Indravarman III
+	}
+	959.1.1 = {
+		holder = cham_bhrgu_06	#Jaya Indravarman I
+	}
+	965.1.1 = {
+		holder = cham_bhrgu_07	#Paramesvaravarman I
+	}
+	982.1.1 = {
+		holder = cham_bhrgu_08	#Indravarman IV
+	}
+	986.1.1 = {
+		liege = 0
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = cham_indrapura_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = cham_indrapura_20_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_quang_ngai FORMERLY IN c_indrapura (barony b_quang_ngai became its own county; history copied from c_indrapura)
+c_quang_ngai = {
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 18 }
+	
+	#867
+	830.1.1 = {
+		government = mandala_government
+		holder = cham_bhrgu_00	#Bhadravarman II
+		liege = k_champa
+	}
+	854.1.1 = {
+		holder = cham_bhrgu_01	#Indravarman II
+	}
+	898.1.1 = {
+		holder = cham_bhrgu_02	#Jaya Simhavarman I
+	}
+	904.1.1 = {
+		holder = cham_bhrgu_03	#Saktivarman
+	}
+	905.1.1 = {
+		holder = cham_bhrgu_04	#Bhadravarman III
+	}
+	918.1.1 = {
+		holder = cham_bhrgu_05	#Indravarman III
+	}
+	959.1.1 = {
+		holder = cham_bhrgu_06	#Jaya Indravarman I
+	}
+	965.1.1 = {
+		holder = cham_bhrgu_07	#Paramesvaravarman I
+	}
+	982.1.1 = {
+		holder = cham_bhrgu_08	#Indravarman IV
+	}
+	986.1.1 = {
+		liege = 0
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = cham_indrapura_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = cham_indrapura_20_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+}
+
 c_simhapura = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	#867
+	854.1.1 = {
+		government = mandala_government
+		holder = cham_bhrgu_01	#Indravarman II
+		liege = k_champa
+	}
+	898.1.1 = {
+		holder = cham_bhrgu_02	#Jaya Simhavarman I
+	}
+	904.1.1 = {
+		holder = cham_bhrgu_03	#Saktivarman
+	}
+	905.1.1 = {
+		holder = cham_bhrgu_04	#Bhadravarman III
+	}
+	918.1.1 = {
+		holder = cham_bhrgu_05	#Indravarman III
+	}
+	959.1.1 = {
+		holder = cham_bhrgu_06	#Jaya Indravarman I
+	}
+	965.1.1 = {
+		holder = cham_bhrgu_07	#Paramesvaravarman I
+	}
+	982.1.1 = {
+		holder = cham_bhrgu_08	#Indravarman IV
+	}
+	986.1.1 = {
+		liege = 0
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = cham_simhapura_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = cham_simhapura_20_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_tan_xuyen FORMERLY IN c_simhapura (barony b_tan_xuyen became its own county; history copied from c_simhapura)
+c_tan_xuyen = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	#867
+	854.1.1 = {
+		government = mandala_government
+		holder = cham_bhrgu_01	#Indravarman II
+		liege = k_champa
+	}
+	898.1.1 = {
+		holder = cham_bhrgu_02	#Jaya Simhavarman I
+	}
+	904.1.1 = {
+		holder = cham_bhrgu_03	#Saktivarman
+	}
+	905.1.1 = {
+		holder = cham_bhrgu_04	#Bhadravarman III
+	}
+	918.1.1 = {
+		holder = cham_bhrgu_05	#Indravarman III
+	}
+	959.1.1 = {
+		holder = cham_bhrgu_06	#Jaya Indravarman I
+	}
+	965.1.1 = {
+		holder = cham_bhrgu_07	#Paramesvaravarman I
+	}
+	982.1.1 = {
+		holder = cham_bhrgu_08	#Indravarman IV
+	}
+	986.1.1 = {
+		liege = 0
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = cham_simhapura_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = cham_simhapura_20_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_hve FORMERLY IN c_simhapura (barony b_hve became its own county; history copied from c_simhapura)
+c_hve = {
 	867.1.1 = { change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 7 }
 	1178.1.1 = { change_prosperity_level = 13 }
@@ -1352,6 +3262,72 @@ c_ma_linh = {
 	}
 }
 
+# c_dia_ly FORMERLY IN c_ma_linh (barony b_dia_ly became its own county; history copied from c_ma_linh)
+c_dia_ly = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	
+	#Champa
+	867.1.1 = {
+		government = mandala_government
+		holder = cham_malinh_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = cham_malinh_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+	
+	#Viet
+	1069.4.1 = {
+		holder = viet_ly_10
+		liege = k_viet
+	}
+	1178.1.1 = {
+		holder = viet_ly_25
+	}
+}
+
+# c_bo_chinh FORMERLY IN c_ma_linh (barony b_bo_chinh became its own county; history copied from c_ma_linh)
+c_bo_chinh = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	
+	#Champa
+	867.1.1 = {
+		government = mandala_government
+		holder = cham_malinh_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+	1066.1.1 = {
+		holder = cham_malinh_10_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+	
+	#Viet
+	1069.4.1 = {
+		holder = viet_ly_10
+		liege = k_viet
+	}
+	1178.1.1 = {
+		holder = viet_ly_25
+	}
+}
+
 ######## d_vijaya
 d_vijaya = {
 	867.1.1 = {
@@ -1361,6 +3337,154 @@ d_vijaya = {
 }
 
 c_vijaya = {
+	867.1.1 = { change_prosperity_level = 9 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 28 }
+	
+	#867
+	867.1.1 = {
+		government = mandala_government
+		holder = cham_vijaya_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+	
+	#Champa capital at Vijaya ~980-1000
+	989.1.1 = {
+		holder = cham_champakingother_01	#Harivarman II
+		liege = k_champa
+	}
+	1007.1.1 = {
+		holder = cham_champakingother_03	#Harivarman III
+	}
+	1030.1.1 = {
+		holder = cham_champakingother_05	#Vikrantavarman IV
+	}
+	1041.1.1 = {
+		holder = cham_champakingother_06	#Jaya Simhavarman II
+	}
+	1044.1.1 = {
+		holder = cham_uroja_01	#Jaya Paramesvaravarman I
+	}
+	1060.1.1 = {
+		holder = cham_uroja_02	#Bhadravarman IV
+	}
+	
+	#1066
+	1061.1.1 = {
+		holder = cham_uroja_03	#Rudravarman III
+	}
+	1074.1.1 = {
+		holder = cham_pralayeshvara_01	#Harivarman IV
+	}
+	1080.1.1 = {
+		holder = cham_pralayeshvara_02	#Jaya Indravarman II
+	}
+	1081.1.1 = {
+		holder = cham_pralayeshvara_03	#Paramabhodhisatva
+	}
+	1086.1.1 = {
+		holder = cham_pralayeshvara_02	#Jaya Indravarman II
+	}
+	1114.1.1 = {
+		holder = cham_pralayeshvara_04	#Harivarman V
+	}
+	1139.1.1 = {
+		holder = cham_pralayeshvara_05	#Jaya Indravarman III
+	}
+	1145.1.1 = {
+		holder = cham_panduranga_01	#Rudravarman IV
+	}
+	1147.1.1 = {
+		holder = cham_panduranga_02	#Jaya Harivarman I
+	}
+	1166.1.1 = {
+		holder = cham_panduranga_03	#Jaya Harivarman II
+	}
+	#1178
+	1167.1.1 = {
+		holder = cham_panduranga_04	#Jaya Indravarman IV
+	}
+}
+
+# c_tay_son FORMERLY IN c_vijaya (barony b_tay_son became its own county; history copied from c_vijaya)
+c_tay_son = {
+	867.1.1 = { change_prosperity_level = 9 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 28 }
+	
+	#867
+	867.1.1 = {
+		government = mandala_government
+		holder = cham_vijaya_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+	
+	#Champa capital at Vijaya ~980-1000
+	989.1.1 = {
+		holder = cham_champakingother_01	#Harivarman II
+		liege = k_champa
+	}
+	1007.1.1 = {
+		holder = cham_champakingother_03	#Harivarman III
+	}
+	1030.1.1 = {
+		holder = cham_champakingother_05	#Vikrantavarman IV
+	}
+	1041.1.1 = {
+		holder = cham_champakingother_06	#Jaya Simhavarman II
+	}
+	1044.1.1 = {
+		holder = cham_uroja_01	#Jaya Paramesvaravarman I
+	}
+	1060.1.1 = {
+		holder = cham_uroja_02	#Bhadravarman IV
+	}
+	
+	#1066
+	1061.1.1 = {
+		holder = cham_uroja_03	#Rudravarman III
+	}
+	1074.1.1 = {
+		holder = cham_pralayeshvara_01	#Harivarman IV
+	}
+	1080.1.1 = {
+		holder = cham_pralayeshvara_02	#Jaya Indravarman II
+	}
+	1081.1.1 = {
+		holder = cham_pralayeshvara_03	#Paramabhodhisatva
+	}
+	1086.1.1 = {
+		holder = cham_pralayeshvara_02	#Jaya Indravarman II
+	}
+	1114.1.1 = {
+		holder = cham_pralayeshvara_04	#Harivarman V
+	}
+	1139.1.1 = {
+		holder = cham_pralayeshvara_05	#Jaya Indravarman III
+	}
+	1145.1.1 = {
+		holder = cham_panduranga_01	#Rudravarman IV
+	}
+	1147.1.1 = {
+		holder = cham_panduranga_02	#Jaya Harivarman I
+	}
+	1166.1.1 = {
+		holder = cham_panduranga_03	#Jaya Harivarman II
+	}
+	#1178
+	1167.1.1 = {
+		holder = cham_panduranga_04	#Jaya Indravarman IV
+	}
+}
+
+# c_banh_it FORMERLY IN c_vijaya (barony b_banh_it became its own county; history copied from c_vijaya)
+c_banh_it = {
 	867.1.1 = { change_prosperity_level = 9 }
 	1066.1.1 = { change_prosperity_level = 14 }
 	1178.1.1 = { change_prosperity_level = 28 }
@@ -1478,7 +3602,251 @@ c_kauthara = {
 		}
 	}
 }
+
+# c_aya_ru FORMERLY IN c_kauthara (barony b_aya_ru became its own county; history copied from c_kauthara)
+c_aya_ru = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+	
+	#867
+	867.1.1 = {
+		government = mandala_government
+		holder = cham_kauthara_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+	
+	#
+	1007.1.1 = {
+		holder = cham_champakingother_03	#Harivarman III
+	}
+	1030.1.1 = {
+		holder = cham_champakingother_05	#Vikrantavarman IV
+	}
+	1041.1.1 = {
+		holder = cham_champakingother_06	#Jaya Simhavarman II
+	}
+	1044.1.1 = {
+		holder = cham_uroja_01	#Jaya Paramesvaravarman I
+	}
+	1060.1.1 = {
+		holder = cham_uroja_02	#Bhadravarman IV
+	}
+	
+	#1066
+	1061.1.1 = {
+		holder = cham_uroja_03	#Rudravarman III
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = cham_kauthara_20_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+}
+
+# c_nhan FORMERLY IN c_kauthara (barony b_nhan became its own county; history copied from c_kauthara)
+c_nhan = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+	
+	#867
+	867.1.1 = {
+		government = mandala_government
+		holder = cham_kauthara_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+	
+	#
+	1007.1.1 = {
+		holder = cham_champakingother_03	#Harivarman III
+	}
+	1030.1.1 = {
+		holder = cham_champakingother_05	#Vikrantavarman IV
+	}
+	1041.1.1 = {
+		holder = cham_champakingother_06	#Jaya Simhavarman II
+	}
+	1044.1.1 = {
+		holder = cham_uroja_01	#Jaya Paramesvaravarman I
+	}
+	1060.1.1 = {
+		holder = cham_uroja_02	#Bhadravarman IV
+	}
+	
+	#1066
+	1061.1.1 = {
+		holder = cham_uroja_03	#Rudravarman III
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = cham_kauthara_20_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+}
 c_panduranga = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+	
+	#867
+	867.1.1 = {
+		government = mandala_government
+		holder = cham_panduranga_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+	
+	#Champa capital at Vijaya ~980-1000
+	989.1.1 = {
+		holder = cham_champakingother_01	#Harivarman II
+		liege = k_champa
+	}
+	1007.1.1 = {
+		holder = cham_champakingother_03	#Harivarman III
+	}
+	1030.1.1 = {
+		holder = cham_champakingother_05	#Vikrantavarman IV
+	}
+	1041.1.1 = {
+		holder = cham_champakingother_06	#Jaya Simhavarman II
+	}
+	1044.1.1 = {
+		holder = cham_uroja_01	#Jaya Paramesvaravarman I
+	}
+	1060.1.1 = {
+		holder = cham_uroja_02	#Bhadravarman IV
+	}
+	
+	#1066
+	1061.1.1 = {
+		holder = cham_uroja_03	#Rudravarman III
+	}
+	1074.1.1 = {
+		holder = cham_pralayeshvara_01	#Harivarman IV
+	}
+	1080.1.1 = {
+		holder = cham_pralayeshvara_02	#Jaya Indravarman II
+	}
+	1081.1.1 = {
+		holder = cham_pralayeshvara_03	#Paramabhodhisatva
+	}
+	1086.1.1 = {
+		holder = cham_pralayeshvara_02	#Jaya Indravarman II
+	}
+	1114.1.1 = {
+		holder = cham_pralayeshvara_04	#Harivarman V
+	}
+	1139.1.1 = {
+		holder = cham_pralayeshvara_05	#Jaya Indravarman III
+	}
+	1145.1.1 = {
+		holder = cham_panduranga_01	#Rudravarman IV
+	}
+	1147.1.1 = {
+		holder = cham_panduranga_02	#Jaya Harivarman I
+	}
+	1166.1.1 = {
+		holder = cham_panduranga_03	#Jaya Harivarman II
+	}
+	#1178
+	1167.1.1 = {
+		holder = cham_panduranga_04	#Jaya Indravarman IV
+	}
+}
+
+# c_malithit FORMERLY IN c_panduranga (barony b_malithit became its own county; history copied from c_panduranga)
+c_malithit = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+	
+	#867
+	867.1.1 = {
+		government = mandala_government
+		holder = cham_panduranga_01_fic	#fictional
+		tributary_of = {
+			suzerain = k_champa
+			contract_group = tributary_mandala
+		}
+	}
+	
+	#Champa capital at Vijaya ~980-1000
+	989.1.1 = {
+		holder = cham_champakingother_01	#Harivarman II
+		liege = k_champa
+	}
+	1007.1.1 = {
+		holder = cham_champakingother_03	#Harivarman III
+	}
+	1030.1.1 = {
+		holder = cham_champakingother_05	#Vikrantavarman IV
+	}
+	1041.1.1 = {
+		holder = cham_champakingother_06	#Jaya Simhavarman II
+	}
+	1044.1.1 = {
+		holder = cham_uroja_01	#Jaya Paramesvaravarman I
+	}
+	1060.1.1 = {
+		holder = cham_uroja_02	#Bhadravarman IV
+	}
+	
+	#1066
+	1061.1.1 = {
+		holder = cham_uroja_03	#Rudravarman III
+	}
+	1074.1.1 = {
+		holder = cham_pralayeshvara_01	#Harivarman IV
+	}
+	1080.1.1 = {
+		holder = cham_pralayeshvara_02	#Jaya Indravarman II
+	}
+	1081.1.1 = {
+		holder = cham_pralayeshvara_03	#Paramabhodhisatva
+	}
+	1086.1.1 = {
+		holder = cham_pralayeshvara_02	#Jaya Indravarman II
+	}
+	1114.1.1 = {
+		holder = cham_pralayeshvara_04	#Harivarman V
+	}
+	1139.1.1 = {
+		holder = cham_pralayeshvara_05	#Jaya Indravarman III
+	}
+	1145.1.1 = {
+		holder = cham_panduranga_01	#Rudravarman IV
+	}
+	1147.1.1 = {
+		holder = cham_panduranga_02	#Jaya Harivarman I
+	}
+	1166.1.1 = {
+		holder = cham_panduranga_03	#Jaya Harivarman II
+	}
+	#1178
+	1167.1.1 = {
+		holder = cham_panduranga_04	#Jaya Indravarman IV
+	}
+}
+
+# c_binh_tuy FORMERLY IN c_panduranga (barony b_binh_tuy became its own county; history copied from c_panduranga)
+c_binh_tuy = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 6 }
 	1178.1.1 = { change_prosperity_level = 10 }

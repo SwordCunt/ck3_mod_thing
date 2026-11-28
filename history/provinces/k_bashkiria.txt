@@ -23,8 +23,17 @@
 }
 ####b_sim
 5476 = { #SIM
+	# culture/faith/rite copied from the capital of c_ufa (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
 	#fictional, based on river of the same name
-	holding = none
+	holding = castle_holding # formerly empty
+	915.1.2 = {
+		rite = hanafi
+	}
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ###c_birsk
 ####b_birsk
@@ -49,8 +58,17 @@
 }
 ####b_yeldiatzkaya
 5477 = { #YELDIATZKAYA
+	# culture/faith/rite copied from the capital of c_birsk (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
 	#Appears on XIXth century Russian Empire atlas, as Ieldiatzkaia, north of "Ouffa" & east of Birsk
-	holding = none
+	holding = castle_holding # formerly empty
+	915.1.2 = {
+		rite = hanafi
+	}
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ###c_prigoro_tabynsk
 ####b_prigoro_tabynsk
@@ -75,8 +93,17 @@
 }
 ####b_bielaya
 5480 = { #BIELAYA
+	# culture/faith/rite copied from the capital of c_prigoro_tabynsk (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
 	#fictional, based on river of the same name
-	holding = none
+	holding = castle_holding # formerly empty
+	915.1.2 = {
+		rite = hanafi
+	}
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ##d_sakmara
 ###c_sakmara
@@ -100,17 +127,44 @@
 }
 ####b_kaginskoi
 5482 = { #KAGINSKOI
+	# culture/faith/rite copied from the capital of c_sakmara (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
 	#Appears on XIXth century Russian Empire atlas, east of "Sterlitamak"
-	holding = none
+	holding = castle_holding # formerly empty
+	915.1.2 = {
+		rite = hanafi
+	}
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ####b_verkouralsk
 5485 = { #VERKOURALSK
+	# culture/faith/rite copied from the capital of c_sakmara (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
 	#Appears on XIXth century Russian Empire atlas, as Werkhoouralsk, eastern border of Orenburg province
-	holding = none
+	holding = castle_holding # formerly empty
+	915.1.2 = {
+		rite = hanafi
+	}
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ####b_yuldybayevo
 5484 = { #YULDYBAYEVO
-	holding = none
+	# culture/faith/rite copied from the capital of c_sakmara (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	915.1.2 = {
+		rite = hanafi
+	}
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ###c_yanokul
 ####b_yanokul
@@ -130,8 +184,17 @@
 }
 ####b_inzer
 5478 = { #INZER
+	# culture/faith/rite copied from the capital of c_yanokul (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
 	#fictional, based on river of the same name
-	holding = none
+	holding = castle_holding # formerly empty
+	915.1.2 = {
+		rite = hanafi
+	}
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ##d_uraltau
 ###c_uraltau
@@ -155,12 +218,30 @@
 }
 ####b_arti
 5496 = { #ARTI
-	holding = none
+	# culture/faith/rite copied from the capital of c_uraltau (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	915.1.2 = {
+		rite = hanafi
+	}
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ####b_yamantau
 5495 = { #YAMANTAU
+	# culture/faith/rite copied from the capital of c_uraltau (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
 	#fictional, based on river of the same name
-	holding = none
+	holding = castle_holding # formerly empty
+	915.1.2 = {
+		rite = hanafi
+	}
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ###c_duvan
 ####b_duvan
@@ -182,7 +263,16 @@
 }
 ####b_parizh
 5493 = { #PARIZH
-	holding = none
+	# culture/faith/rite copied from the capital of c_duvan (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	915.1.2 = {
+		rite = hanafi
+	}
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ###c_karabash
 ####b_karabash
@@ -204,11 +294,29 @@
 }
 ####b_revda
 5491 = { #REVDA
-	holding = none
+	# culture/faith/rite copied from the capital of c_karabash (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	915.1.2 = {
+		rite = hanafi
+	}
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ####b_zlatoust
 5492 = { #ZLATOUST
-	holding = none
+	# culture/faith/rite copied from the capital of c_karabash (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	915.1.2 = {
+		rite = hanafi
+	}
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ###c_uiska
 ####b_uiska
@@ -237,12 +345,30 @@
 }
 ####b_yumanova
 5486 = { #YUMANOVA
+	# culture/faith/rite copied from the capital of c_uiska (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
 	#Appears on XIXth century Russian Empire atlas, as Ioumanowa, north-west of "Werkhoouralsk"
-	holding = none
+	holding = castle_holding # formerly empty
+	915.1.2 = {
+		rite = hanafi
+	}
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ####b_satka
 5488 = { #SATKA
-	holding = none
+	# culture/faith/rite copied from the capital of c_uiska (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	915.1.2 = {
+		rite = hanafi
+	}
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ####b_ust-katav
 5489 = { #UST-KATAV
@@ -262,15 +388,33 @@
 }
 ####b_alapaevsk
 5520 = { #ALAPAEVSK
-	holding = none
+	# culture/faith/rite copied from the capital of c_yekaterinburg (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ####b_irbit
 5521 = { #IRBIT
-	holding = none
+	# culture/faith/rite copied from the capital of c_yekaterinburg (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ####b_kamychlov
 5522 = { #KAMYCHLOV
-	holding = none
+	# culture/faith/rite copied from the capital of c_yekaterinburg (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ###c_chadrinsk
 ####b_chadrinsk
@@ -288,13 +432,25 @@
 }
 ####b_iset
 5523 = { #ISET
+	# culture/faith/rite copied from the capital of c_chadrinsk (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
 	#Fictional, based on river passing through Chadrinsk
-	holding = none
+	holding = castle_holding # formerly empty
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ####b_baklanska
 5528 = { #BAKLANSKA
+	# culture/faith/rite copied from the capital of c_chadrinsk (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
 	#Appears on XIXth century Russian Empire atlas, south-east of Chadrinsk
-	holding = none
+	holding = castle_holding # formerly empty
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ###c_chelabinsk
 ####b_chelabinsk
@@ -312,10 +468,22 @@
 }
 ####b_troizk
 5527 = { #TROIZK
-	holding = none
+	# culture/faith/rite copied from the capital of c_chelabinsk (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1240.1.2 = {
+		culture = mongol
+	}
 }
 ####b_silach
 5524 = { #SILACH
+	# culture/faith/rite copied from the capital of c_chelabinsk (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
 	#Small settlement , mostly placeholder
-	holding = none
+	holding = castle_holding # formerly empty
+	1240.1.2 = {
+		culture = mongol
+	}
 }

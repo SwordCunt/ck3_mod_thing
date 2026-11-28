@@ -30,8 +30,12 @@
 }
 ####b_Liao_Enzhou
 11720 = { #LIAO_ENZHOU
-	holding = none
+	# culture/faith/rite copied from the capital of c_LIAO_dading (barony became its own county)
+	culture = khitan
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
+		rite = dhyana
 		holding = city_holding
 	}
 	1178.1.1 = {
@@ -48,8 +52,12 @@
 }
 ####b_Liao_Songshanzhou
 11719 = { #LIAO_SONGSHANZHOU
-	holding = none
+	# culture/faith/rite copied from the capital of c_LIAO_dading (barony became its own county)
+	culture = khitan
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
+		rite = dhyana
 		holding = church_holding
 		districts = {
 			district = {
@@ -75,7 +83,13 @@
 }
 ####b_cirlzj_jianting
 12427 = { #CIRLZJ_JIANTING
-	holding = none
+	# culture/faith/rite copied from the capital of c_LIAO_dading (barony became its own county)
+	culture = khitan
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = dhyana
+	}
 }
 ###c_lzj_chengdexi
 ####b_cirlzj_liuheting
@@ -90,21 +104,30 @@
 }
 ####b_cirlzj_beian
 12429 = { #CIRLZJ_BEIAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_lzj_chengdexi (barony became its own county)
+	culture = khitan
+	rite = mahayana
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
 		holding = city_holding
 	}
 }
 ####b_cirlzj_chaolijiang
 12415 = { #CIRLZJ_CHAOLIJIANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_lzj_chengdexi (barony became its own county)
+	culture = khitan
+	rite = mahayana
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
 		holding = church_holding
 	}
 }
 ####b_cirlzj_xuefang
 12416 = { #CIRLZJ_XUEFANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_lzj_chengdexi (barony became its own county)
+	culture = khitan
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_lzj_chengde
 ####b_cirlzj_luexiating
@@ -119,18 +142,27 @@
 }
 ####b_cirlzj_chengde
 12426 = { #CIRLZJ_CHENGDE
-	holding = none
+	# culture/faith/rite copied from the capital of c_lzj_chengde (barony became its own county)
+	culture = han
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_cirlzj_xinghua
 12418 = { #CIRLZJ_XINGHUA
-	holding = none
+	# culture/faith/rite copied from the capital of c_lzj_chengde (barony became its own county)
+	culture = han
+	rite = mahayana
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
 		holding = city_holding
 	}
 }
 ####b_cirlzj_qinglonghe
 12420 = { #CIRLZJ_QINGLONGHE
-	holding = none
+	# culture/faith/rite copied from the capital of c_lzj_chengde (barony became its own county)
+	culture = han
+	rite = mahayana
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
 		holding = church_holding
 	}
@@ -148,7 +180,10 @@
 }
 ####b_cirlzj_yudaokou
 12430 = { #CIRLZJ_YUDAOKOU
-	holding = none
+	# culture/faith/rite copied from the capital of c_lxj_yuyidong (barony became its own county)
+	culture = khitan
+	rite = mahayana
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
 		holding = city_holding
 	}
@@ -167,11 +202,15 @@
 }
 ####b_Liao_Jianzhou
 11753 = { #LIAO_JIANZHOU
-	holding = none
+	# culture/faith/rite copied from the capital of c_woye (barony became its own county)
+	culture = khitan
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	867.1.1 = {
 		province_size = 4
 	}
 	1066.1.1 = {
+		rite = dhyana
 		holding = city_holding
 		province_size = 4
 	}
@@ -181,8 +220,12 @@
 }
 ####b_Liao_Gaozhou
 11718 = { #LIAO_GAOZHOU
-	holding = none
+	# culture/faith/rite copied from the capital of c_woye (barony became its own county)
+	culture = khitan
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
+		rite = dhyana
 		holding = church_holding
 	}
 }
@@ -211,8 +254,12 @@
 }
 ####b_Liao_Yikunzhou
 11715 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_liao_fengzhou (barony became its own county)
+	culture = khitan
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
+		rite = dhyana
 		holding = city_holding
 	}
 	1178.1.1 = {
@@ -252,8 +299,12 @@
 }
 ####b_Liao_Chuanzhou
 11761 = { #LIAO_CHUANZHOU
-	holding = none
+	# culture/faith/rite copied from the capital of c_LIAO_chaoyang (barony became its own county)
+	culture = khitan
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
+		rite = dhyana
 		holding = church_holding
 		districts = {
 			district = {
@@ -279,8 +330,12 @@
 }
 ####b_Liao_Qianzhou2
 11772 = { #LIAO_QIANZHOU2
-	holding = none
+	# culture/faith/rite copied from the capital of c_LIAO_chaoyang (barony became its own county)
+	culture = khitan
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
+		rite = dhyana
 		holding = city_holding
 	}
 	1178.1.1 = {
@@ -297,7 +352,13 @@
 }
 ####b_Liao_Chengzhou
 11758 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_LIAO_chaoyang (barony became its own county)
+	culture = khitan
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = dhyana
+	}
 }
 ###c_lnj_liaoxi
 ####b_cirlzj_qinhuangdao
@@ -312,14 +373,20 @@
 }
 ####b_pingzhou
 9694 = { #PINGZHOU
-	holding = none
+	# culture/faith/rite copied from the capital of c_lnj_liaoxi (barony became its own county)
+	culture = khitan
+	rite = mahayana
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
 		holding = city_holding
 	}
 }
 ####b_cirlzj_longtan
 12421 = { #CIRLZJ_LONGTAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_lnj_liaoxi (barony became its own county)
+	culture = khitan
+	rite = mahayana
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
 		holding = church_holding
 	}
@@ -337,21 +404,30 @@
 }
 ####b_Liao_Liping
 11760 = { #LIAO_LIPING
-	holding = none
+	# culture/faith/rite copied from the capital of c_lnj_liaoxibei (barony became its own county)
+	culture = khitan
+	rite = mahayana
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
 		holding = church_holding
 	}
 }
 ####b_cirlzj_fusu
 12423 = { #CIRLZJ_FUSU
-	holding = none
+	# culture/faith/rite copied from the capital of c_lnj_liaoxibei (barony became its own county)
+	culture = khitan
+	rite = mahayana
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
 		holding = city_holding
 	}
 }
 ####b_Liao_Andefu
 11775 = { #LIAO_ANDEFU
-	holding = none
+	# culture/faith/rite copied from the capital of c_lnj_liaoxibei (barony became its own county)
+	culture = khitan
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_LIAO_jinzhou
 ####b_Liao_Yizhou3
@@ -378,8 +454,12 @@
 }
 ####b_Liao_Xizhou
 11776 = { #LIAO_XIZHOU
-	holding = none
+	# culture/faith/rite copied from the capital of c_LIAO_jinzhou (barony became its own county)
+	culture = khitan
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
+		rite = dhyana
 		holding = city_holding
 	}
 	1178.1.1 = {
@@ -396,8 +476,12 @@
 }
 ####b_Liao_Jinzhou
 11774 = { #LIAO_JINZHOU
-	holding = none
+	# culture/faith/rite copied from the capital of c_LIAO_jinzhou (barony became its own county)
+	culture = khitan
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
+		rite = dhyana
 		holding = church_holding
 		districts = {
 			district = {
@@ -445,8 +529,12 @@
 }
 ####b_Liao_Suizhou
 11766 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_LIAO_liaozhou (barony became its own county)
+	culture = khitan
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
+		rite = dhyana
 		holding = city_holding
 	}
 	1178.1.1 = {
@@ -463,8 +551,12 @@
 }
 ####b_Liao_Shuangzhou
 11771 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_LIAO_liaozhou (barony became its own county)
+	culture = khitan
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
+		rite = dhyana
 		holding = church_holding
 		districts = {
 			district = {
@@ -513,8 +605,12 @@
 }
 ####b_Liao_Haibeizhou
 11763 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_LIAO_xianzhou (barony became its own county)
+	culture = khitan
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
+		rite = dhyana
 		holding = church_holding
 		districts = {
 			district = {
@@ -540,8 +636,12 @@
 }
 ####b_Liao_Qianzhou
 11764 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_LIAO_xianzhou (barony became its own county)
+	culture = khitan
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
+		rite = dhyana
 		holding = city_holding
 	}
 	1178.1.1 = {
@@ -570,14 +670,20 @@
 }
 ####b_cirlxj_dongting
 12409 = { #CIRLXJ_DONGTING
-	holding = none
+	# culture/faith/rite copied from the capital of c_lxj_huanzhou (barony became its own county)
+	culture = khitan
+	rite = mahayana
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
 		holding = city_holding
 	}
 }
 ####b_cirlxj_nanpo
 12410 = { #CIRLXJ_NANPO
-	holding = none
+	# culture/faith/rite copied from the capital of c_lxj_huanzhou (barony became its own county)
+	culture = khitan
+	rite = mahayana
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
 		holding = church_holding
 	}
@@ -595,14 +701,20 @@
 }
 ####b_cirlxj_yunyudi
 12407 = { #CIRLXJ_YUNYUDI
-	holding = none
+	# culture/faith/rite copied from the capital of c_lxj_yangchengzhou (barony became its own county)
+	culture = khitan
+	rite = mahayana
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
 		holding = city_holding
 	}
 }
 ####b_cirlxj_lilingtaiyi
 12408 = { #CIRLXJ_LILINGTAIYI
-	holding = none
+	# culture/faith/rite copied from the capital of c_lxj_yangchengzhou (barony became its own county)
+	culture = khitan
+	rite = mahayana
+	holding = castle_holding # formerly empty
 	1066.1.1 = {
 		holding = church_holding
 	}

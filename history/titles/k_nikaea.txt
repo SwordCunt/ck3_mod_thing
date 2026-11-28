@@ -125,8 +125,398 @@ c_nikaea = {
 
 }
 
+# c_apemea FORMERLY IN c_nikaea (barony b_apemea became its own county; history copied from c_nikaea)
+c_apemea = {
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 15 }
+	1178.1.1 = { change_prosperity_level = 18 }
+	
+	330.1.1 = {
+		liege = "d_opsikion"
+	}
+	758.1.1 = {
+		holder = 145826
+	}
+	855.1.1 = {
+		holder = 145111
+	}
+	1060.1.1 = {
+		holder = 20527
+	}
+	1178.1.1 = {
+		holder = doukas_3 # John Doukas, the megas hetaireiarches
+	}
+	1180.9.24 = {
+		holder = 215531
+	}
+	1183.9.24 = {
+		holder = 215529
+	}
+	1185.9.12 = {
+		holder = 215500
+	}
+	1195.6.1 = {
+		holder = 215503
+	}
+	1203.7.18 = {
+		holder = 215507
+	}
+	1204.1.28 = {
+		holder = 125710
+	}
+	1204.5.16 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+
+}
+
+# c_kyzikos FORMERLY IN c_nikaea (barony b_kyzikos became its own county; history copied from c_nikaea)
+c_kyzikos = {
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 15 }
+	1178.1.1 = { change_prosperity_level = 18 }
+	
+	330.1.1 = {
+		liege = "d_opsikion"
+	}
+	758.1.1 = {
+		holder = 145826
+	}
+	855.1.1 = {
+		holder = 145111
+	}
+	1060.1.1 = {
+		holder = 20527
+	}
+	1178.1.1 = {
+		holder = doukas_3 # John Doukas, the megas hetaireiarches
+	}
+	1180.9.24 = {
+		holder = 215531
+	}
+	1183.9.24 = {
+		holder = 215529
+	}
+	1185.9.12 = {
+		holder = 215500
+	}
+	1195.6.1 = {
+		holder = 215503
+	}
+	1203.7.18 = {
+		holder = 215507
+	}
+	1204.1.28 = {
+		holder = 125710
+	}
+	1204.5.16 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+
+}
+
+# c_lopadion FORMERLY IN c_nikaea (barony b_lopadion became its own county; history copied from c_nikaea)
+c_lopadion = {
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 15 }
+	1178.1.1 = { change_prosperity_level = 18 }
+	
+	330.1.1 = {
+		liege = "d_opsikion"
+	}
+	758.1.1 = {
+		holder = 145826
+	}
+	855.1.1 = {
+		holder = 145111
+	}
+	1060.1.1 = {
+		holder = 20527
+	}
+	1178.1.1 = {
+		holder = doukas_3 # John Doukas, the megas hetaireiarches
+	}
+	1180.9.24 = {
+		holder = 215531
+	}
+	1183.9.24 = {
+		holder = 215529
+	}
+	1185.9.12 = {
+		holder = 215500
+	}
+	1195.6.1 = {
+		holder = 215503
+	}
+	1203.7.18 = {
+		holder = 215507
+	}
+	1204.1.28 = {
+		holder = 125710
+	}
+	1204.5.16 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+
+}
+
 
 c_mysia = {
+	330.1.1 = {
+		liege = "d_opsikion"
+	}
+	758.1.1 = {
+		holder = 145826
+	}
+	855.1.1 = {
+		holder = 145111
+	}
+	1060.1.1 = {
+		holder = 20527
+	}
+	1178.1.1 = {
+		holder = doukas_3 # John Doukas, the megas hetaireiarches
+	}
+	1180.9.24 = {
+		holder = 215531
+	}
+	1183.9.24 = {
+		holder = 215529
+	}
+	1185.9.12 = {
+		holder = 215500
+	}
+	1195.6.1 = {
+		holder = 215503
+	}
+	1203.7.18 = {
+		holder = 215507
+	}
+	1204.1.28 = {
+		holder = 125710
+	}
+	1204.5.16 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+
+}
+
+# c_poimanenon FORMERLY IN c_mysia (barony b_poimanenon became its own county; history copied from c_mysia)
+c_poimanenon = {
+	330.1.1 = {
+		liege = "d_opsikion"
+	}
+	758.1.1 = {
+		holder = 145826
+	}
+	855.1.1 = {
+		holder = 145111
+	}
+	1060.1.1 = {
+		holder = 20527
+	}
+	1178.1.1 = {
+		holder = doukas_3 # John Doukas, the megas hetaireiarches
+	}
+	1180.9.24 = {
+		holder = 215531
+	}
+	1183.9.24 = {
+		holder = 215529
+	}
+	1185.9.12 = {
+		holder = 215500
+	}
+	1195.6.1 = {
+		holder = 215503
+	}
+	1203.7.18 = {
+		holder = 215507
+	}
+	1204.1.28 = {
+		holder = 125710
+	}
+	1204.5.16 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+
+}
+
+# c_appollonia FORMERLY IN c_mysia (barony b_appollonia became its own county; history copied from c_mysia)
+c_appollonia = {
+	330.1.1 = {
+		liege = "d_opsikion"
+	}
+	758.1.1 = {
+		holder = 145826
+	}
+	855.1.1 = {
+		holder = 145111
+	}
+	1060.1.1 = {
+		holder = 20527
+	}
+	1178.1.1 = {
+		holder = doukas_3 # John Doukas, the megas hetaireiarches
+	}
+	1180.9.24 = {
+		holder = 215531
+	}
+	1183.9.24 = {
+		holder = 215529
+	}
+	1185.9.12 = {
+		holder = 215500
+	}
+	1195.6.1 = {
+		holder = 215503
+	}
+	1203.7.18 = {
+		holder = 215507
+	}
+	1204.1.28 = {
+		holder = 125710
+	}
+	1204.5.16 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+
+}
+
+# c_hadrianoi FORMERLY IN c_mysia (barony b_hadrianoi became its own county; history copied from c_mysia)
+c_hadrianoi = {
 	330.1.1 = {
 		liege = "d_opsikion"
 	}
@@ -264,8 +654,622 @@ c_prusa = {
 
 }
 
+# c_helge FORMERLY IN c_prusa (barony b_helge became its own county; history copied from c_prusa)
+c_helge = {
+	330.1.1 = {
+		liege = "d_opsikion"
+		government = administrative_government
+		effect = {
+			if = {
+				limit = {
+					exists = holder
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
+					change_government = feudal_government
+				}
+			}
+		}
+	}
+	754.1.1 = {
+		holder = 145828
+	}
+	855.1.1 = {
+		holder = 145192
+	}
+	1060.1.1 = {
+		holder = 2052701
+	}
+	1178.1.1 = {
+		holder = doukas_3 # John Doukas, the megas hetaireiarches
+	}
+	1180.9.24 = {
+		holder = 215531
+	}
+	1183.9.24 = {
+		holder = 215529
+	}
+	1185.9.12 = {
+		holder = 215500
+	}
+	1195.6.1 = {
+		holder = 215503
+	}
+	1203.7.18 = {
+		holder = 215507
+	}
+	1204.1.28 = {
+		holder = 125710
+	}
+	1204.5.16 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+
+}
+
+# c_catyaeum FORMERLY IN c_prusa (barony b_catyaeum became its own county; history copied from c_prusa)
+c_catyaeum = {
+	330.1.1 = {
+		liege = "d_opsikion"
+		government = administrative_government
+		effect = {
+			if = {
+				limit = {
+					exists = holder
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
+					change_government = feudal_government
+				}
+			}
+		}
+	}
+	754.1.1 = {
+		holder = 145828
+	}
+	855.1.1 = {
+		holder = 145192
+	}
+	1060.1.1 = {
+		holder = 2052701
+	}
+	1178.1.1 = {
+		holder = doukas_3 # John Doukas, the megas hetaireiarches
+	}
+	1180.9.24 = {
+		holder = 215531
+	}
+	1183.9.24 = {
+		holder = 215529
+	}
+	1185.9.12 = {
+		holder = 215500
+	}
+	1195.6.1 = {
+		holder = 215503
+	}
+	1203.7.18 = {
+		holder = 215507
+	}
+	1204.1.28 = {
+		holder = 125710
+	}
+	1204.5.16 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+
+}
+
+# c_katyaion FORMERLY IN c_prusa (barony b_katyaion became its own county; history copied from c_prusa)
+c_katyaion = {
+	330.1.1 = {
+		liege = "d_opsikion"
+		government = administrative_government
+		effect = {
+			if = {
+				limit = {
+					exists = holder
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
+					change_government = feudal_government
+				}
+			}
+		}
+	}
+	754.1.1 = {
+		holder = 145828
+	}
+	855.1.1 = {
+		holder = 145192
+	}
+	1060.1.1 = {
+		holder = 2052701
+	}
+	1178.1.1 = {
+		holder = doukas_3 # John Doukas, the megas hetaireiarches
+	}
+	1180.9.24 = {
+		holder = 215531
+	}
+	1183.9.24 = {
+		holder = 215529
+	}
+	1185.9.12 = {
+		holder = 215500
+	}
+	1195.6.1 = {
+		holder = 215503
+	}
+	1203.7.18 = {
+		holder = 215507
+	}
+	1204.1.28 = {
+		holder = 125710
+	}
+	1204.5.16 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+
+}
+
+# c_dabla FORMERLY IN c_prusa (barony b_dabla became its own county; history copied from c_prusa)
+c_dabla = {
+	330.1.1 = {
+		liege = "d_opsikion"
+		government = administrative_government
+		effect = {
+			if = {
+				limit = {
+					exists = holder
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
+					change_government = feudal_government
+				}
+			}
+		}
+	}
+	754.1.1 = {
+		holder = 145828
+	}
+	855.1.1 = {
+		holder = 145192
+	}
+	1060.1.1 = {
+		holder = 2052701
+	}
+	1178.1.1 = {
+		holder = doukas_3 # John Doukas, the megas hetaireiarches
+	}
+	1180.9.24 = {
+		holder = 215531
+	}
+	1183.9.24 = {
+		holder = 215529
+	}
+	1185.9.12 = {
+		holder = 215500
+	}
+	1195.6.1 = {
+		holder = 215503
+	}
+	1203.7.18 = {
+		holder = 215507
+	}
+	1204.1.28 = {
+		holder = 125710
+	}
+	1204.5.16 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+
+}
+
 
 c_phrygia = {
+	330.1.1 = {
+		liege = "d_opsikion"
+	}
+	754.1.1 = {
+		holder = 145828
+	}
+	855.1.1 = {
+		holder = 145192
+	}
+	1060.1.1 = {
+		holder = 2052701
+	}
+	1178.1.1 = {
+		holder = doukas_3 # John Doukas, the megas hetaireiarches
+	}
+	1180.9.24 = {
+		holder = 215531
+	}
+	1183.9.24 = {
+		holder = 215529
+	}
+	1185.9.12 = {
+		holder = 215500
+	}
+	1195.6.1 = {
+		holder = 215503
+	}
+	1203.7.18 = {
+		holder = 215507
+	}
+	1204.1.28 = {
+		holder = 125710
+	}
+	1204.5.16 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+}
+
+# c_oka FORMERLY IN c_phrygia (barony b_oka became its own county; history copied from c_phrygia)
+c_oka = {
+	330.1.1 = {
+		liege = "d_opsikion"
+	}
+	754.1.1 = {
+		holder = 145828
+	}
+	855.1.1 = {
+		holder = 145192
+	}
+	1060.1.1 = {
+		holder = 2052701
+	}
+	1178.1.1 = {
+		holder = doukas_3 # John Doukas, the megas hetaireiarches
+	}
+	1180.9.24 = {
+		holder = 215531
+	}
+	1183.9.24 = {
+		holder = 215529
+	}
+	1185.9.12 = {
+		holder = 215500
+	}
+	1195.6.1 = {
+		holder = 215503
+	}
+	1203.7.18 = {
+		holder = 215507
+	}
+	1204.1.28 = {
+		holder = 125710
+	}
+	1204.5.16 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+}
+
+# c_soegud FORMERLY IN c_phrygia (barony b_soegud became its own county; history copied from c_phrygia)
+c_soegud = {
+	330.1.1 = {
+		liege = "d_opsikion"
+	}
+	754.1.1 = {
+		holder = 145828
+	}
+	855.1.1 = {
+		holder = 145192
+	}
+	1060.1.1 = {
+		holder = 2052701
+	}
+	1178.1.1 = {
+		holder = doukas_3 # John Doukas, the megas hetaireiarches
+	}
+	1180.9.24 = {
+		holder = 215531
+	}
+	1183.9.24 = {
+		holder = 215529
+	}
+	1185.9.12 = {
+		holder = 215500
+	}
+	1195.6.1 = {
+		holder = 215503
+	}
+	1203.7.18 = {
+		holder = 215507
+	}
+	1204.1.28 = {
+		holder = 125710
+	}
+	1204.5.16 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+}
+
+# c_dorylaion FORMERLY IN c_phrygia (barony b_dorylaion became its own county; history copied from c_phrygia)
+c_dorylaion = {
+	330.1.1 = {
+		liege = "d_opsikion"
+	}
+	754.1.1 = {
+		holder = 145828
+	}
+	855.1.1 = {
+		holder = 145192
+	}
+	1060.1.1 = {
+		holder = 2052701
+	}
+	1178.1.1 = {
+		holder = doukas_3 # John Doukas, the megas hetaireiarches
+	}
+	1180.9.24 = {
+		holder = 215531
+	}
+	1183.9.24 = {
+		holder = 215529
+	}
+	1185.9.12 = {
+		holder = 215500
+	}
+	1195.6.1 = {
+		holder = 215503
+	}
+	1203.7.18 = {
+		holder = 215507
+	}
+	1204.1.28 = {
+		holder = 125710
+	}
+	1204.5.16 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+}
+
+# c_midaeum_OPSI FORMERLY IN c_phrygia (barony b_midaeum_OPSI became its own county; history copied from c_phrygia)
+c_midaeum_OPSI = {
+	330.1.1 = {
+		liege = "d_opsikion"
+	}
+	754.1.1 = {
+		holder = 145828
+	}
+	855.1.1 = {
+		holder = 145192
+	}
+	1060.1.1 = {
+		holder = 2052701
+	}
+	1178.1.1 = {
+		holder = doukas_3 # John Doukas, the megas hetaireiarches
+	}
+	1180.9.24 = {
+		holder = 215531
+	}
+	1183.9.24 = {
+		holder = 215529
+	}
+	1185.9.12 = {
+		holder = 215500
+	}
+	1195.6.1 = {
+		holder = 215503
+	}
+	1203.7.18 = {
+		holder = 215507
+	}
+	1204.1.28 = {
+		holder = 125710
+	}
+	1204.5.16 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+}
+
+# c_pessinus FORMERLY IN c_phrygia (barony b_pessinus became its own county; history copied from c_phrygia)
+c_pessinus = {
 	330.1.1 = {
 		liege = "d_opsikion"
 	}
@@ -453,6 +1457,141 @@ c_ionia = {
 
 }
 
+# c_ephesos FORMERLY IN c_ionia (barony b_ephesos became its own county; history copied from c_ionia)
+c_ephesos = {
+	330.1.1={
+		liege="d_ephese"
+	}
+	750.1.1={
+		holder=145830
+	}
+	792.1.1={
+		holder=145831
+	}
+	847.1.1={
+		holder=145194
+	}
+	1060.1.1={
+		holder=42003
+	}
+	1168.1.1 = {
+		holder = 125753 # Ioannes Batatzes
+	}
+	1180.1.2={
+		holder=34276
+	}
+	1199.1.1={
+		holder=34277
+	}
+	1202.1.1={
+		holder=215000
+	}
+	1261.1.1={
+		holder=34283
+	}
+	1279.1.1={
+		holder=34286
+	}
+	1308.1.1={
+		liege="k_aydin"
+		holder=71889
+	}
+	1334.1.1={
+		holder=476200
+	}
+
+}
+
+# c_lebedos FORMERLY IN c_ionia (barony b_lebedos became its own county; history copied from c_ionia)
+c_lebedos = {
+	330.1.1={
+		liege="d_ephese"
+	}
+	750.1.1={
+		holder=145830
+	}
+	792.1.1={
+		holder=145831
+	}
+	847.1.1={
+		holder=145194
+	}
+	1060.1.1={
+		holder=42003
+	}
+	1168.1.1 = {
+		holder = 125753 # Ioannes Batatzes
+	}
+	1180.1.2={
+		holder=34276
+	}
+	1199.1.1={
+		holder=34277
+	}
+	1202.1.1={
+		holder=215000
+	}
+	1261.1.1={
+		holder=34283
+	}
+	1279.1.1={
+		holder=34286
+	}
+	1308.1.1={
+		liege="k_aydin"
+		holder=71889
+	}
+	1334.1.1={
+		holder=476200
+	}
+
+}
+
+# c_kysos FORMERLY IN c_ionia (barony b_kysos became its own county; history copied from c_ionia)
+c_kysos = {
+	330.1.1={
+		liege="d_ephese"
+	}
+	750.1.1={
+		holder=145830
+	}
+	792.1.1={
+		holder=145831
+	}
+	847.1.1={
+		holder=145194
+	}
+	1060.1.1={
+		holder=42003
+	}
+	1168.1.1 = {
+		holder = 125753 # Ioannes Batatzes
+	}
+	1180.1.2={
+		holder=34276
+	}
+	1199.1.1={
+		holder=34277
+	}
+	1202.1.1={
+		holder=215000
+	}
+	1261.1.1={
+		holder=34283
+	}
+	1279.1.1={
+		holder=34286
+	}
+	1308.1.1={
+		liege="k_aydin"
+		holder=71889
+	}
+	1334.1.1={
+		holder=476200
+	}
+
+}
+
 c_halikarnassos = {
 	330.1.1={
 		liege="d_ephese"
@@ -497,7 +1636,207 @@ c_halikarnassos = {
 
 }
 
+# c_iassus FORMERLY IN c_halikarnassos (barony b_iassus became its own county; history copied from c_halikarnassos)
+c_iassus = {
+	330.1.1={
+		liege="d_ephese"
+	}
+	750.1.1={
+		holder=145830
+	}
+	792.1.1={
+		holder=145831
+	}
+	847.1.1={
+		holder=145194
+	}
+	1060.1.1={
+		holder=42003
+	}
+	1168.1.1 = {
+		holder = 125753 # Ioannes Batatzes
+	}
+	1180.1.2={
+		holder=34276
+	}
+	1199.1.1={
+		holder=34277
+	}
+	1202.1.1={
+		holder=215000
+	}
+	1261.1.1={
+		holder=34283
+	}
+	1279.1.1={
+		holder=34286
+	}
+	1308.1.1={
+		liege="k_aydin"
+		holder=71889
+	}
+	1334.1.1={
+		holder=476200
+	}
+
+}
+
+# c_miletus FORMERLY IN c_halikarnassos (barony b_miletus became its own county; history copied from c_halikarnassos)
+c_miletus = {
+	330.1.1={
+		liege="d_ephese"
+	}
+	750.1.1={
+		holder=145830
+	}
+	792.1.1={
+		holder=145831
+	}
+	847.1.1={
+		holder=145194
+	}
+	1060.1.1={
+		holder=42003
+	}
+	1168.1.1 = {
+		holder = 125753 # Ioannes Batatzes
+	}
+	1180.1.2={
+		holder=34276
+	}
+	1199.1.1={
+		holder=34277
+	}
+	1202.1.1={
+		holder=215000
+	}
+	1261.1.1={
+		holder=34283
+	}
+	1279.1.1={
+		holder=34286
+	}
+	1308.1.1={
+		liege="k_aydin"
+		holder=71889
+	}
+	1334.1.1={
+		holder=476200
+	}
+
+}
+
 c_aeolis = {
+	330.1.1={
+		liege="d_ephese"
+		government = administrative_government
+		effect = {
+			if = {
+				limit = {
+					exists = holder
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
+					change_government = feudal_government
+				}
+			}
+		}
+	}
+	762.1.1={
+		holder=145832
+	}
+	855.1.1={
+		holder=145195
+	}
+	1060.1.1={
+		holder=42003
+	}
+	1168.1.1 = {
+		holder = 125753 # Ioannes Batatzes
+	}
+	1180.1.2={
+		holder=34276
+	}
+	1199.1.1={
+		holder=34277
+	}
+	1202.1.1={
+		holder=215000
+	}
+	1261.1.1={
+		holder=34283
+	}
+	1279.1.1={
+		holder=34286
+	}
+	#To Saruhan
+	1308.1.1={
+		holder=71871
+	}
+	1310.1.1={
+		holder=71870
+	}
+
+}
+
+# c_pergamon FORMERLY IN c_aeolis (barony b_pergamon became its own county; history copied from c_aeolis)
+c_pergamon = {
+	330.1.1={
+		liege="d_ephese"
+		government = administrative_government
+		effect = {
+			if = {
+				limit = {
+					exists = holder
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
+					change_government = feudal_government
+				}
+			}
+		}
+	}
+	762.1.1={
+		holder=145832
+	}
+	855.1.1={
+		holder=145195
+	}
+	1060.1.1={
+		holder=42003
+	}
+	1168.1.1 = {
+		holder = 125753 # Ioannes Batatzes
+	}
+	1180.1.2={
+		holder=34276
+	}
+	1199.1.1={
+		holder=34277
+	}
+	1202.1.1={
+		holder=215000
+	}
+	1261.1.1={
+		holder=34283
+	}
+	1279.1.1={
+		holder=34286
+	}
+	#To Saruhan
+	1308.1.1={
+		holder=71871
+	}
+	1310.1.1={
+		holder=71870
+	}
+
+}
+
+# c_adramyttium FORMERLY IN c_aeolis (barony b_adramyttium became its own county; history copied from c_aeolis)
+c_adramyttium = {
 	330.1.1={
 		liege="d_ephese"
 		government = administrative_government
@@ -717,8 +2056,579 @@ c_lydia = {
 
 }
 
+# c_sardes FORMERLY IN c_lydia (barony b_sardes became its own county; history copied from c_lydia)
+c_sardes = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	330.1.1={
+		liege="d_thracesia"
+	}
+	755.1.1={
+		holder=145841
+	}
+	792.7.20={
+		holder=145842
+	}
+	847.1.1={
+		holder=145116
+	}
+	1066.1.1={
+		holder=20526
+	}
+	1168.1.1 = {
+		holder = 125753 # Ioannes Batatzes
+	}
+	1177.1.1 = {
+		holder = 215001 # Basileios, serving under his father
+		government = administrative_government
+		effect = {
+			if = {
+				limit = {
+					exists = holder
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
+					change_government = feudal_government
+				}
+			}
+		}
+		liege = d_ephese
+	}
+	1192.1.1={
+		holder=225002
+	}
+	1196.1.1={
+		holder=225004
+	}
+	1204.5.16={
+		liege="e_byzantium"
+		holder=215674
+	}
+	1220.1.1 = {
+		holder = 215672
+	}
+	1222.8.2={
+		holder=125741
+	}
+	1254.11.3={
+		holder=125742
+	}
+	1258.8.18={
+		holder=125743
+	}
+	1261.7.25={
+		holder=465527
+	}
+	1282.12.11={
+		holder=465521
+	}
+	1314.1.1={
+		liege=0
+		holder=93530
+	}
+	1334.1.1={
+		holder=93531
+	}
+	
+
+}
+
+# c_akrainos FORMERLY IN c_lydia (barony b_akrainos became its own county; history copied from c_lydia)
+c_akrainos = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	330.1.1={
+		liege="d_thracesia"
+	}
+	755.1.1={
+		holder=145841
+	}
+	792.7.20={
+		holder=145842
+	}
+	847.1.1={
+		holder=145116
+	}
+	1066.1.1={
+		holder=20526
+	}
+	1168.1.1 = {
+		holder = 125753 # Ioannes Batatzes
+	}
+	1177.1.1 = {
+		holder = 215001 # Basileios, serving under his father
+		government = administrative_government
+		effect = {
+			if = {
+				limit = {
+					exists = holder
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
+					change_government = feudal_government
+				}
+			}
+		}
+		liege = d_ephese
+	}
+	1192.1.1={
+		holder=225002
+	}
+	1196.1.1={
+		holder=225004
+	}
+	1204.5.16={
+		liege="e_byzantium"
+		holder=215674
+	}
+	1220.1.1 = {
+		holder = 215672
+	}
+	1222.8.2={
+		holder=125741
+	}
+	1254.11.3={
+		holder=125742
+	}
+	1258.8.18={
+		holder=125743
+	}
+	1261.7.25={
+		holder=465527
+	}
+	1282.12.11={
+		holder=465521
+	}
+	1314.1.1={
+		liege=0
+		holder=93530
+	}
+	1334.1.1={
+		holder=93531
+	}
+	
+
+}
+
+# c_bagis FORMERLY IN c_lydia (barony b_bagis became its own county; history copied from c_lydia)
+c_bagis = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	330.1.1={
+		liege="d_thracesia"
+	}
+	755.1.1={
+		holder=145841
+	}
+	792.7.20={
+		holder=145842
+	}
+	847.1.1={
+		holder=145116
+	}
+	1066.1.1={
+		holder=20526
+	}
+	1168.1.1 = {
+		holder = 125753 # Ioannes Batatzes
+	}
+	1177.1.1 = {
+		holder = 215001 # Basileios, serving under his father
+		government = administrative_government
+		effect = {
+			if = {
+				limit = {
+					exists = holder
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
+					change_government = feudal_government
+				}
+			}
+		}
+		liege = d_ephese
+	}
+	1192.1.1={
+		holder=225002
+	}
+	1196.1.1={
+		holder=225004
+	}
+	1204.5.16={
+		liege="e_byzantium"
+		holder=215674
+	}
+	1220.1.1 = {
+		holder = 215672
+	}
+	1222.8.2={
+		holder=125741
+	}
+	1254.11.3={
+		holder=125742
+	}
+	1258.8.18={
+		holder=125743
+	}
+	1261.7.25={
+		holder=465527
+	}
+	1282.12.11={
+		holder=465521
+	}
+	1314.1.1={
+		liege=0
+		holder=93530
+	}
+	1334.1.1={
+		holder=93531
+	}
+	
+
+}
+
+# c_silandos FORMERLY IN c_lydia (barony b_silandos became its own county; history copied from c_lydia)
+c_silandos = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	330.1.1={
+		liege="d_thracesia"
+	}
+	755.1.1={
+		holder=145841
+	}
+	792.7.20={
+		holder=145842
+	}
+	847.1.1={
+		holder=145116
+	}
+	1066.1.1={
+		holder=20526
+	}
+	1168.1.1 = {
+		holder = 125753 # Ioannes Batatzes
+	}
+	1177.1.1 = {
+		holder = 215001 # Basileios, serving under his father
+		government = administrative_government
+		effect = {
+			if = {
+				limit = {
+					exists = holder
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
+					change_government = feudal_government
+				}
+			}
+		}
+		liege = d_ephese
+	}
+	1192.1.1={
+		holder=225002
+	}
+	1196.1.1={
+		holder=225004
+	}
+	1204.5.16={
+		liege="e_byzantium"
+		holder=215674
+	}
+	1220.1.1 = {
+		holder = 215672
+	}
+	1222.8.2={
+		holder=125741
+	}
+	1254.11.3={
+		holder=125742
+	}
+	1258.8.18={
+		holder=125743
+	}
+	1261.7.25={
+		holder=465527
+	}
+	1282.12.11={
+		holder=465521
+	}
+	1314.1.1={
+		liege=0
+		holder=93530
+	}
+	1334.1.1={
+		holder=93531
+	}
+	
+
+}
+
+# c_sebaste FORMERLY IN c_lydia (barony b_sebaste became its own county; history copied from c_lydia)
+c_sebaste = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	330.1.1={
+		liege="d_thracesia"
+	}
+	755.1.1={
+		holder=145841
+	}
+	792.7.20={
+		holder=145842
+	}
+	847.1.1={
+		holder=145116
+	}
+	1066.1.1={
+		holder=20526
+	}
+	1168.1.1 = {
+		holder = 125753 # Ioannes Batatzes
+	}
+	1177.1.1 = {
+		holder = 215001 # Basileios, serving under his father
+		government = administrative_government
+		effect = {
+			if = {
+				limit = {
+					exists = holder
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
+					change_government = feudal_government
+				}
+			}
+		}
+		liege = d_ephese
+	}
+	1192.1.1={
+		holder=225002
+	}
+	1196.1.1={
+		holder=225004
+	}
+	1204.5.16={
+		liege="e_byzantium"
+		holder=215674
+	}
+	1220.1.1 = {
+		holder = 215672
+	}
+	1222.8.2={
+		holder=125741
+	}
+	1254.11.3={
+		holder=125742
+	}
+	1258.8.18={
+		holder=125743
+	}
+	1261.7.25={
+		holder=465527
+	}
+	1282.12.11={
+		holder=465521
+	}
+	1314.1.1={
+		liege=0
+		holder=93530
+	}
+	1334.1.1={
+		holder=93531
+	}
+	
+
+}
+
 
 c_thyatira = {
+	330.1.1={
+		liege="d_thracesia"
+	}
+	755.1.1={
+		holder=145841
+	}
+	792.7.20={
+		holder=145842
+	}
+	847.1.1={
+		holder=145116
+	}
+	1066.1.1={
+		holder=20526
+	}
+	1177.1.1 = {
+		holder = 215001 # Basileios, serving under his father
+	}
+	1192.1.1={
+		holder=225002
+	}
+	1196.1.1={
+		holder=225004
+	}
+	1204.5.16={
+		liege="e_byzantium"
+		holder=215674
+	}
+	1220.1.1 = {
+		holder = 215672
+	}
+	1222.8.2={
+		holder=125741
+	}
+	1254.11.3={
+		holder=125742
+	}
+	1258.8.18={
+		holder=125743
+	}
+	1261.7.25={
+		holder=465527
+	}
+	1282.12.11={
+		holder=465521
+	}
+	1314.1.1={
+		liege=0
+		holder=93530
+	}
+	1334.1.1={
+		holder=93531
+	}
+}
+
+# c_attalia FORMERLY IN c_thyatira (barony b_attalia became its own county; history copied from c_thyatira)
+c_attalia = {
+	330.1.1={
+		liege="d_thracesia"
+	}
+	755.1.1={
+		holder=145841
+	}
+	792.7.20={
+		holder=145842
+	}
+	847.1.1={
+		holder=145116
+	}
+	1066.1.1={
+		holder=20526
+	}
+	1177.1.1 = {
+		holder = 215001 # Basileios, serving under his father
+	}
+	1192.1.1={
+		holder=225002
+	}
+	1196.1.1={
+		holder=225004
+	}
+	1204.5.16={
+		liege="e_byzantium"
+		holder=215674
+	}
+	1220.1.1 = {
+		holder = 215672
+	}
+	1222.8.2={
+		holder=125741
+	}
+	1254.11.3={
+		holder=125742
+	}
+	1258.8.18={
+		holder=125743
+	}
+	1261.7.25={
+		holder=465527
+	}
+	1282.12.11={
+		holder=465521
+	}
+	1314.1.1={
+		liege=0
+		holder=93530
+	}
+	1334.1.1={
+		holder=93531
+	}
+}
+
+# c_synaos FORMERLY IN c_thyatira (barony b_synaos became its own county; history copied from c_thyatira)
+c_synaos = {
+	330.1.1={
+		liege="d_thracesia"
+	}
+	755.1.1={
+		holder=145841
+	}
+	792.7.20={
+		holder=145842
+	}
+	847.1.1={
+		holder=145116
+	}
+	1066.1.1={
+		holder=20526
+	}
+	1177.1.1 = {
+		holder = 215001 # Basileios, serving under his father
+	}
+	1192.1.1={
+		holder=225002
+	}
+	1196.1.1={
+		holder=225004
+	}
+	1204.5.16={
+		liege="e_byzantium"
+		holder=215674
+	}
+	1220.1.1 = {
+		holder = 215672
+	}
+	1222.8.2={
+		holder=125741
+	}
+	1254.11.3={
+		holder=125742
+	}
+	1258.8.18={
+		holder=125743
+	}
+	1261.7.25={
+		holder=465527
+	}
+	1282.12.11={
+		holder=465521
+	}
+	1314.1.1={
+		liege=0
+		holder=93530
+	}
+	1334.1.1={
+		holder=93531
+	}
+}
+
+# c_tabala FORMERLY IN c_thyatira (barony b_tabala became its own county; history copied from c_thyatira)
+c_tabala = {
 	330.1.1={
 		liege="d_thracesia"
 	}
@@ -833,7 +2743,349 @@ c_hadrianeia = {
 	}
 }
 
+# c_cybele FORMERLY IN c_hadrianeia (barony b_cybele became its own county; history copied from c_hadrianeia)
+c_cybele = {
+	330.1.1={
+		liege="d_thracesia"
+	}
+	755.1.1={
+		holder=145841
+	}
+	792.7.20={
+		holder=145842
+	}
+	847.1.1={
+		holder=145116
+	}
+	1066.1.1={
+		holder=20526
+	}
+	1168.1.1 = {
+		holder = 125753 # Ioannes Batatzes
+	}
+	1177.1.1 = {
+		holder = 215001 # Basileios, serving under his father
+	}
+	1192.1.1={
+		holder=225002
+	}
+	1196.1.1={
+		holder=225004
+	}
+	1204.5.16={
+		liege="e_byzantium"
+		holder=215674
+	}
+	1220.1.1 = {
+		holder = 215672
+	}
+	1222.8.2={
+		holder=125741
+	}
+	1254.11.3={
+		holder=125742
+	}
+	1258.8.18={
+		holder=125743
+	}
+	1261.7.25={
+		holder=465527
+	}
+	1282.12.11={
+		holder=465521
+	}
+	1314.1.1={
+		liege=0
+		holder=93530
+	}
+	1334.1.1={
+		holder=93531
+	}
+}
+
+# c_cadi FORMERLY IN c_hadrianeia (barony b_cadi became its own county; history copied from c_hadrianeia)
+c_cadi = {
+	330.1.1={
+		liege="d_thracesia"
+	}
+	755.1.1={
+		holder=145841
+	}
+	792.7.20={
+		holder=145842
+	}
+	847.1.1={
+		holder=145116
+	}
+	1066.1.1={
+		holder=20526
+	}
+	1168.1.1 = {
+		holder = 125753 # Ioannes Batatzes
+	}
+	1177.1.1 = {
+		holder = 215001 # Basileios, serving under his father
+	}
+	1192.1.1={
+		holder=225002
+	}
+	1196.1.1={
+		holder=225004
+	}
+	1204.5.16={
+		liege="e_byzantium"
+		holder=215674
+	}
+	1220.1.1 = {
+		holder = 215672
+	}
+	1222.8.2={
+		holder=125741
+	}
+	1254.11.3={
+		holder=125742
+	}
+	1258.8.18={
+		holder=125743
+	}
+	1261.7.25={
+		holder=465527
+	}
+	1282.12.11={
+		holder=465521
+	}
+	1314.1.1={
+		liege=0
+		holder=93530
+	}
+	1334.1.1={
+		holder=93531
+	}
+}
+
 c_chonae = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	330.1.1 = {
+		liege = "d_thracesia"
+		government = administrative_government
+		effect = {
+			if = {
+				limit = {
+					exists = holder
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
+					change_government = feudal_government
+				}
+			}
+		}
+	}
+	755.1.1 = {
+		holder = 145841
+	}
+	792.7.20 = {
+		holder = 145842
+	}
+	847.1.1 = {
+		holder = 145116
+	}
+	1066.1.1 = {
+		holder = 20489
+	}
+	1177.1.1 = {
+		holder = 215001 # Basileios, serving under his father
+	}
+	1192.1.1 = {
+		holder = 225002
+	}
+	1196.1.1 = {
+		holder = 225004
+	}
+	1204.5.16 = {
+		liege = "e_byzantium"
+		holder = 215674
+	}
+	1220.1.1 = {
+		holder = 215672
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	1314.1.1 = {
+		liege = 0
+		holder = 93530
+	}
+	1334.1.1 = {
+		holder = 93531
+	}
+}
+
+# c_laodikeia FORMERLY IN c_chonae (barony b_laodikeia became its own county; history copied from c_chonae)
+c_laodikeia = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	330.1.1 = {
+		liege = "d_thracesia"
+		government = administrative_government
+		effect = {
+			if = {
+				limit = {
+					exists = holder
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
+					change_government = feudal_government
+				}
+			}
+		}
+	}
+	755.1.1 = {
+		holder = 145841
+	}
+	792.7.20 = {
+		holder = 145842
+	}
+	847.1.1 = {
+		holder = 145116
+	}
+	1066.1.1 = {
+		holder = 20489
+	}
+	1177.1.1 = {
+		holder = 215001 # Basileios, serving under his father
+	}
+	1192.1.1 = {
+		holder = 225002
+	}
+	1196.1.1 = {
+		holder = 225004
+	}
+	1204.5.16 = {
+		liege = "e_byzantium"
+		holder = 215674
+	}
+	1220.1.1 = {
+		holder = 215672
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	1314.1.1 = {
+		liege = 0
+		holder = 93530
+	}
+	1334.1.1 = {
+		holder = 93531
+	}
+}
+
+# c_mylasa FORMERLY IN c_chonae (barony b_mylasa became its own county; history copied from c_chonae)
+c_mylasa = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	330.1.1 = {
+		liege = "d_thracesia"
+		government = administrative_government
+		effect = {
+			if = {
+				limit = {
+					exists = holder
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
+					change_government = feudal_government
+				}
+			}
+		}
+	}
+	755.1.1 = {
+		holder = 145841
+	}
+	792.7.20 = {
+		holder = 145842
+	}
+	847.1.1 = {
+		holder = 145116
+	}
+	1066.1.1 = {
+		holder = 20489
+	}
+	1177.1.1 = {
+		holder = 215001 # Basileios, serving under his father
+	}
+	1192.1.1 = {
+		holder = 225002
+	}
+	1196.1.1 = {
+		holder = 225004
+	}
+	1204.5.16 = {
+		liege = "e_byzantium"
+		holder = 215674
+	}
+	1220.1.1 = {
+		holder = 215672
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	1314.1.1 = {
+		liege = 0
+		holder = 93530
+	}
+	1334.1.1 = {
+		holder = 93531
+	}
+}
+
+# c_apamea FORMERLY IN c_chonae (barony b_apamea became its own county; history copied from c_chonae)
+c_apamea = {
 	867.1.1 = {	change_prosperity_level = 7 }
 	1066.1.1 = { change_prosperity_level = 10 }
 	1178.1.1 = { change_prosperity_level = 24 }
@@ -1015,8 +3267,243 @@ c_bithynia = {
 
 }
 
+# c_chelai FORMERLY IN c_bithynia (barony b_chelai became its own county; history copied from c_bithynia)
+c_chelai = {
+	330.1.1 = {
+		liege = "d_optimatoi"
+	}
+	752.1.1 = {
+		holder = 145827
+	}
+	855.1.1 = {
+		holder = 145191
+	}
+	1060.1.1 = {
+		holder = 1746
+	}
+	1178.1.1 = {
+		holder = 180997 # Konstantinos Macrodoukas
+	}
+	1190.1.2 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans arrive
+	
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+	
+
+}
+
+# c_nikomedia FORMERLY IN c_bithynia (barony b_nikomedia became its own county; history copied from c_bithynia)
+c_nikomedia = {
+	330.1.1 = {
+		liege = "d_optimatoi"
+	}
+	752.1.1 = {
+		holder = 145827
+	}
+	855.1.1 = {
+		holder = 145191
+	}
+	1060.1.1 = {
+		holder = 1746
+	}
+	1178.1.1 = {
+		holder = 180997 # Konstantinos Macrodoukas
+	}
+	1190.1.2 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans arrive
+	
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+	
+
+}
+
+# c_crius FORMERLY IN c_bithynia (barony b_crius became its own county; history copied from c_bithynia)
+c_crius = {
+	330.1.1 = {
+		liege = "d_optimatoi"
+	}
+	752.1.1 = {
+		holder = 145827
+	}
+	855.1.1 = {
+		holder = 145191
+	}
+	1060.1.1 = {
+		holder = 1746
+	}
+	1178.1.1 = {
+		holder = 180997 # Konstantinos Macrodoukas
+	}
+	1190.1.2 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans arrive
+	
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+	
+
+}
+
 
 c_tarsos = {
+	330.1.1 = {
+		liege = "d_optimatoi"
+	}
+	752.1.1 = {
+		holder = 145827
+	}
+	855.1.1 = {
+		holder = 145191
+	}
+	1060.1.1 = {
+		holder = 1746
+	}
+	1178.1.1 = {
+		holder = 180997 # Konstantinos Macrodoukas
+	}
+	1190.1.2 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans arrive
+	
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+	
+
+}
+
+# c_prusias_ad_hypium FORMERLY IN c_tarsos (barony b_prusias_ad_hypium became its own county; history copied from c_tarsos)
+c_prusias_ad_hypium = {
+	330.1.1 = {
+		liege = "d_optimatoi"
+	}
+	752.1.1 = {
+		holder = 145827
+	}
+	855.1.1 = {
+		holder = 145191
+	}
+	1060.1.1 = {
+		holder = 1746
+	}
+	1178.1.1 = {
+		holder = 180997 # Konstantinos Macrodoukas
+	}
+	1190.1.2 = {
+		holder = 215674
+	}
+	1222.8.2 = {
+		holder = 125741
+	}
+	1254.11.3 = {
+		holder = 125742
+	}
+	1258.8.18 = {
+		holder = 125743
+	}
+	1261.7.25 = {
+		holder = 465527
+	}
+	1282.12.11 = {
+		holder = 465521
+	}
+	#The Ottomans arrive
+	
+	1310.1.1 = {
+		holder = 71841
+	}
+	1332.1.1 = {
+		holder = 476500
+	}
+	
+
+}
+
+# c_modra FORMERLY IN c_tarsos (barony b_modra became its own county; history copied from c_tarsos)
+c_modra = {
 	330.1.1 = {
 		liege = "d_optimatoi"
 	}
@@ -1094,6 +3581,258 @@ d_bucellaria = {
 }
 
 c_honorias = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	330.1.1={
+		liege="d_bucellaria"
+	}
+	753.1.1={
+		holder=145839
+	}
+	855.1.1={
+		holder=145115
+	}
+	1060.1.1= {
+		holder=1742
+	}
+	#Seljuks
+	1077.1.1 = {
+		holder = 3046
+	}
+	1178.1.1 = {
+		holder = 34182 # Masud
+		liege = k_rum
+	}
+	1192.1.1= {
+		holder = 225002
+	}
+	1196.1.1= {
+		holder = 225004
+	}
+	1204.1.1= {
+		holder = 34187
+	}
+	1205.1.1= {
+		holder=225002
+	}
+	1211.1.1= {
+		holder=34188
+	}
+	1220.1.1 = {
+		holder = 71861
+	}
+	1221.1.1= {
+		holder=34189
+	}
+	1237.1.1= {
+		holder=34190
+	}
+	1246.1.1= {
+		holder=34191
+	}
+	1248.1.1= {
+		holder=34192
+	}
+	1249.1.1= {
+		holder=34193
+	}
+	1257.1.1= {
+		holder=34192
+	}
+	1266.1.1= {
+		holder=71840
+	}
+	#Ottomans
+	1281.1.1= {
+		holder=476501
+	}
+	1299.1.1= {
+		liege="k_ottoman"
+	}
+	1321.1.1= {
+		liege="d_paphlagonia"
+	}
+	1324.1.1= {
+		holder=476500
+	}
+	1336.12.01={
+		holder=71846
+	}
+
+}
+
+# c_claudiopolis FORMERLY IN c_honorias (barony b_claudiopolis became its own county; history copied from c_honorias)
+c_claudiopolis = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	330.1.1={
+		liege="d_bucellaria"
+	}
+	753.1.1={
+		holder=145839
+	}
+	855.1.1={
+		holder=145115
+	}
+	1060.1.1= {
+		holder=1742
+	}
+	#Seljuks
+	1077.1.1 = {
+		holder = 3046
+	}
+	1178.1.1 = {
+		holder = 34182 # Masud
+		liege = k_rum
+	}
+	1192.1.1= {
+		holder = 225002
+	}
+	1196.1.1= {
+		holder = 225004
+	}
+	1204.1.1= {
+		holder = 34187
+	}
+	1205.1.1= {
+		holder=225002
+	}
+	1211.1.1= {
+		holder=34188
+	}
+	1220.1.1 = {
+		holder = 71861
+	}
+	1221.1.1= {
+		holder=34189
+	}
+	1237.1.1= {
+		holder=34190
+	}
+	1246.1.1= {
+		holder=34191
+	}
+	1248.1.1= {
+		holder=34192
+	}
+	1249.1.1= {
+		holder=34193
+	}
+	1257.1.1= {
+		holder=34192
+	}
+	1266.1.1= {
+		holder=71840
+	}
+	#Ottomans
+	1281.1.1= {
+		holder=476501
+	}
+	1299.1.1= {
+		liege="k_ottoman"
+	}
+	1321.1.1= {
+		liege="d_paphlagonia"
+	}
+	1324.1.1= {
+		holder=476500
+	}
+	1336.12.01={
+		holder=71846
+	}
+
+}
+
+# c_boli FORMERLY IN c_honorias (barony b_boli became its own county; history copied from c_honorias)
+c_boli = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	330.1.1={
+		liege="d_bucellaria"
+	}
+	753.1.1={
+		holder=145839
+	}
+	855.1.1={
+		holder=145115
+	}
+	1060.1.1= {
+		holder=1742
+	}
+	#Seljuks
+	1077.1.1 = {
+		holder = 3046
+	}
+	1178.1.1 = {
+		holder = 34182 # Masud
+		liege = k_rum
+	}
+	1192.1.1= {
+		holder = 225002
+	}
+	1196.1.1= {
+		holder = 225004
+	}
+	1204.1.1= {
+		holder = 34187
+	}
+	1205.1.1= {
+		holder=225002
+	}
+	1211.1.1= {
+		holder=34188
+	}
+	1220.1.1 = {
+		holder = 71861
+	}
+	1221.1.1= {
+		holder=34189
+	}
+	1237.1.1= {
+		holder=34190
+	}
+	1246.1.1= {
+		holder=34191
+	}
+	1248.1.1= {
+		holder=34192
+	}
+	1249.1.1= {
+		holder=34193
+	}
+	1257.1.1= {
+		holder=34192
+	}
+	1266.1.1= {
+		holder=71840
+	}
+	#Ottomans
+	1281.1.1= {
+		holder=476501
+	}
+	1299.1.1= {
+		liege="k_ottoman"
+	}
+	1321.1.1= {
+		liege="d_paphlagonia"
+	}
+	1324.1.1= {
+		holder=476500
+	}
+	1336.12.01={
+		holder=71846
+	}
+
+}
+
+# c_cratea FORMERLY IN c_honorias (barony b_cratea became its own county; history copied from c_honorias)
+c_cratea = {
 	867.1.1 = {	change_prosperity_level = 7 }
 	1066.1.1 = { change_prosperity_level = 10 }
 	1178.1.1 = { change_prosperity_level = 24 }
@@ -1260,8 +3999,668 @@ c_galatia = {
 
 }
 
+# c_vindia FORMERLY IN c_galatia (barony b_vindia became its own county; history copied from c_galatia)
+c_vindia = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	330.1.1 = {
+		liege = "d_paphlagonia"
+	}
+	753.1.1 = {
+		holder = 145839
+	}
+	855.1.1 = {
+		holder = 145115
+	}
+	1060.1.1 = {
+		holder = 1742
+	}
+	#Seljuks
+	1077.1.1 = {
+		holder = 3046
+	}
+	1155.4.1 = {
+		holder = 34212 # Shahanshah
+		liege = k_rum
+	}
+	1174.1.1 = {
+		holder = 34182 # Masud
+	}
+	1192.1.1 = {
+		holder = 225002
+	}
+	1196.1.1 = {
+		holder = 225004
+	}
+	1204.1.1 = {
+		holder = 34187
+	}
+	1205.1.1 = {
+		holder = 225002
+	}
+	1211.1.1 = {
+		holder = 34188
+	}
+	1220.1.1 = {
+		holder = 71861
+	}
+	1221.1.1 = {
+		holder = 34189
+	}
+	1237.1.1 = {
+		holder = 34190
+	}
+	1246.1.1 = {
+		holder = 34191
+	}
+	1248.1.1 = {
+		holder = 34192
+	}
+	1249.1.1 = {
+		holder = 34193
+	}
+	1257.1.1 = {
+		holder = 34192
+	}
+	1266.1.1 = {
+		holder = 71840
+	}
+	#Ottomans
+	1281.1.1 = {
+		holder = 476501
+	}
+	1299.1.1 = {
+		liege = "k_ottoman"
+	}
+	1321.1.1 = {
+		liege = "d_paphlagonia"
+	}
+	1324.1.1 = {
+		holder = 476500
+	}
+
+}
+
+# c_papira FORMERLY IN c_galatia (barony b_papira became its own county; history copied from c_galatia)
+c_papira = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	330.1.1 = {
+		liege = "d_paphlagonia"
+	}
+	753.1.1 = {
+		holder = 145839
+	}
+	855.1.1 = {
+		holder = 145115
+	}
+	1060.1.1 = {
+		holder = 1742
+	}
+	#Seljuks
+	1077.1.1 = {
+		holder = 3046
+	}
+	1155.4.1 = {
+		holder = 34212 # Shahanshah
+		liege = k_rum
+	}
+	1174.1.1 = {
+		holder = 34182 # Masud
+	}
+	1192.1.1 = {
+		holder = 225002
+	}
+	1196.1.1 = {
+		holder = 225004
+	}
+	1204.1.1 = {
+		holder = 34187
+	}
+	1205.1.1 = {
+		holder = 225002
+	}
+	1211.1.1 = {
+		holder = 34188
+	}
+	1220.1.1 = {
+		holder = 71861
+	}
+	1221.1.1 = {
+		holder = 34189
+	}
+	1237.1.1 = {
+		holder = 34190
+	}
+	1246.1.1 = {
+		holder = 34191
+	}
+	1248.1.1 = {
+		holder = 34192
+	}
+	1249.1.1 = {
+		holder = 34193
+	}
+	1257.1.1 = {
+		holder = 34192
+	}
+	1266.1.1 = {
+		holder = 71840
+	}
+	#Ottomans
+	1281.1.1 = {
+		holder = 476501
+	}
+	1299.1.1 = {
+		liege = "k_ottoman"
+	}
+	1321.1.1 = {
+		liege = "d_paphlagonia"
+	}
+	1324.1.1 = {
+		holder = 476500
+	}
+
+}
+
+# c_gangra FORMERLY IN c_galatia (barony b_gangra became its own county; history copied from c_galatia)
+c_gangra = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	330.1.1 = {
+		liege = "d_paphlagonia"
+	}
+	753.1.1 = {
+		holder = 145839
+	}
+	855.1.1 = {
+		holder = 145115
+	}
+	1060.1.1 = {
+		holder = 1742
+	}
+	#Seljuks
+	1077.1.1 = {
+		holder = 3046
+	}
+	1155.4.1 = {
+		holder = 34212 # Shahanshah
+		liege = k_rum
+	}
+	1174.1.1 = {
+		holder = 34182 # Masud
+	}
+	1192.1.1 = {
+		holder = 225002
+	}
+	1196.1.1 = {
+		holder = 225004
+	}
+	1204.1.1 = {
+		holder = 34187
+	}
+	1205.1.1 = {
+		holder = 225002
+	}
+	1211.1.1 = {
+		holder = 34188
+	}
+	1220.1.1 = {
+		holder = 71861
+	}
+	1221.1.1 = {
+		holder = 34189
+	}
+	1237.1.1 = {
+		holder = 34190
+	}
+	1246.1.1 = {
+		holder = 34191
+	}
+	1248.1.1 = {
+		holder = 34192
+	}
+	1249.1.1 = {
+		holder = 34193
+	}
+	1257.1.1 = {
+		holder = 34192
+	}
+	1266.1.1 = {
+		holder = 71840
+	}
+	#Ottomans
+	1281.1.1 = {
+		holder = 476501
+	}
+	1299.1.1 = {
+		liege = "k_ottoman"
+	}
+	1321.1.1 = {
+		liege = "d_paphlagonia"
+	}
+	1324.1.1 = {
+		holder = 476500
+	}
+
+}
+
+# c_ecobrogis FORMERLY IN c_galatia (barony b_ecobrogis became its own county; history copied from c_galatia)
+c_ecobrogis = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	330.1.1 = {
+		liege = "d_paphlagonia"
+	}
+	753.1.1 = {
+		holder = 145839
+	}
+	855.1.1 = {
+		holder = 145115
+	}
+	1060.1.1 = {
+		holder = 1742
+	}
+	#Seljuks
+	1077.1.1 = {
+		holder = 3046
+	}
+	1155.4.1 = {
+		holder = 34212 # Shahanshah
+		liege = k_rum
+	}
+	1174.1.1 = {
+		holder = 34182 # Masud
+	}
+	1192.1.1 = {
+		holder = 225002
+	}
+	1196.1.1 = {
+		holder = 225004
+	}
+	1204.1.1 = {
+		holder = 34187
+	}
+	1205.1.1 = {
+		holder = 225002
+	}
+	1211.1.1 = {
+		holder = 34188
+	}
+	1220.1.1 = {
+		holder = 71861
+	}
+	1221.1.1 = {
+		holder = 34189
+	}
+	1237.1.1 = {
+		holder = 34190
+	}
+	1246.1.1 = {
+		holder = 34191
+	}
+	1248.1.1 = {
+		holder = 34192
+	}
+	1249.1.1 = {
+		holder = 34193
+	}
+	1257.1.1 = {
+		holder = 34192
+	}
+	1266.1.1 = {
+		holder = 71840
+	}
+	#Ottomans
+	1281.1.1 = {
+		holder = 476501
+	}
+	1299.1.1 = {
+		liege = "k_ottoman"
+	}
+	1321.1.1 = {
+		liege = "d_paphlagonia"
+	}
+	1324.1.1 = {
+		holder = 476500
+	}
+
+}
+
+# c_tabia FORMERLY IN c_galatia (barony b_tabia became its own county; history copied from c_galatia)
+c_tabia = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	330.1.1 = {
+		liege = "d_paphlagonia"
+	}
+	753.1.1 = {
+		holder = 145839
+	}
+	855.1.1 = {
+		holder = 145115
+	}
+	1060.1.1 = {
+		holder = 1742
+	}
+	#Seljuks
+	1077.1.1 = {
+		holder = 3046
+	}
+	1155.4.1 = {
+		holder = 34212 # Shahanshah
+		liege = k_rum
+	}
+	1174.1.1 = {
+		holder = 34182 # Masud
+	}
+	1192.1.1 = {
+		holder = 225002
+	}
+	1196.1.1 = {
+		holder = 225004
+	}
+	1204.1.1 = {
+		holder = 34187
+	}
+	1205.1.1 = {
+		holder = 225002
+	}
+	1211.1.1 = {
+		holder = 34188
+	}
+	1220.1.1 = {
+		holder = 71861
+	}
+	1221.1.1 = {
+		holder = 34189
+	}
+	1237.1.1 = {
+		holder = 34190
+	}
+	1246.1.1 = {
+		holder = 34191
+	}
+	1248.1.1 = {
+		holder = 34192
+	}
+	1249.1.1 = {
+		holder = 34193
+	}
+	1257.1.1 = {
+		holder = 34192
+	}
+	1266.1.1 = {
+		holder = 71840
+	}
+	#Ottomans
+	1281.1.1 = {
+		holder = 476501
+	}
+	1299.1.1 = {
+		liege = "k_ottoman"
+	}
+	1321.1.1 = {
+		liege = "d_paphlagonia"
+	}
+	1324.1.1 = {
+		holder = 476500
+	}
+
+}
+
 
 c_hadrianopolis = {
+	330.1.1={
+		liege="d_bucellaria"
+	}
+	753.1.1={
+		holder=145839
+	}
+	855.1.1={
+		holder=145115
+	}
+	1060.1.1= {
+		holder=1742
+	}
+	#Seljuks
+	1077.1.1= {
+		holder = 3046
+	}
+	1178.1.1 = {
+		holder = 34182 # Masud
+		liege = k_rum
+	}
+	1192.1.1= {
+		holder=225002
+	}
+	1196.1.1= {
+		holder=225004
+	}
+	1204.1.1= {
+		holder=34187
+	}
+	1205.1.1= {
+		holder=225002
+	}
+	1211.1.1= {
+		holder=34188
+	}
+	1220.1.1 = {
+		holder = 71861
+	}
+	1221.1.1= {
+		holder=34189
+	}
+	1237.1.1= {
+		holder=34190
+	}
+	1246.1.1= {
+		holder=34191
+	}
+	1248.1.1= {
+		holder=34192
+	}
+	1249.1.1= {
+		holder=34193
+	}
+	1257.1.1= {
+		holder=34192
+	}
+	1266.1.1= {
+		holder=71840
+	}
+	#Ottomans
+	1281.1.1= {
+		holder=476501
+	}
+	1299.1.1= {
+		liege="k_ottoman"
+	}
+	1321.1.1= {
+		liege="d_paphlagonia"
+	}
+	1324.1.1= {
+		holder=476500
+	}
+	1336.12.01={
+		holder=71846
+	}
+
+}
+
+# c_krateia FORMERLY IN c_hadrianopolis (barony b_krateia became its own county; history copied from c_hadrianopolis)
+c_krateia = {
+	330.1.1={
+		liege="d_bucellaria"
+	}
+	753.1.1={
+		holder=145839
+	}
+	855.1.1={
+		holder=145115
+	}
+	1060.1.1= {
+		holder=1742
+	}
+	#Seljuks
+	1077.1.1= {
+		holder = 3046
+	}
+	1178.1.1 = {
+		holder = 34182 # Masud
+		liege = k_rum
+	}
+	1192.1.1= {
+		holder=225002
+	}
+	1196.1.1= {
+		holder=225004
+	}
+	1204.1.1= {
+		holder=34187
+	}
+	1205.1.1= {
+		holder=225002
+	}
+	1211.1.1= {
+		holder=34188
+	}
+	1220.1.1 = {
+		holder = 71861
+	}
+	1221.1.1= {
+		holder=34189
+	}
+	1237.1.1= {
+		holder=34190
+	}
+	1246.1.1= {
+		holder=34191
+	}
+	1248.1.1= {
+		holder=34192
+	}
+	1249.1.1= {
+		holder=34193
+	}
+	1257.1.1= {
+		holder=34192
+	}
+	1266.1.1= {
+		holder=71840
+	}
+	#Ottomans
+	1281.1.1= {
+		holder=476501
+	}
+	1299.1.1= {
+		liege="k_ottoman"
+	}
+	1321.1.1= {
+		liege="d_paphlagonia"
+	}
+	1324.1.1= {
+		holder=476500
+	}
+	1336.12.01={
+		holder=71846
+	}
+
+}
+
+# c_iuliopolis FORMERLY IN c_hadrianopolis (barony b_iuliopolis became its own county; history copied from c_hadrianopolis)
+c_iuliopolis = {
+	330.1.1={
+		liege="d_bucellaria"
+	}
+	753.1.1={
+		holder=145839
+	}
+	855.1.1={
+		holder=145115
+	}
+	1060.1.1= {
+		holder=1742
+	}
+	#Seljuks
+	1077.1.1= {
+		holder = 3046
+	}
+	1178.1.1 = {
+		holder = 34182 # Masud
+		liege = k_rum
+	}
+	1192.1.1= {
+		holder=225002
+	}
+	1196.1.1= {
+		holder=225004
+	}
+	1204.1.1= {
+		holder=34187
+	}
+	1205.1.1= {
+		holder=225002
+	}
+	1211.1.1= {
+		holder=34188
+	}
+	1220.1.1 = {
+		holder = 71861
+	}
+	1221.1.1= {
+		holder=34189
+	}
+	1237.1.1= {
+		holder=34190
+	}
+	1246.1.1= {
+		holder=34191
+	}
+	1248.1.1= {
+		holder=34192
+	}
+	1249.1.1= {
+		holder=34193
+	}
+	1257.1.1= {
+		holder=34192
+	}
+	1266.1.1= {
+		holder=71840
+	}
+	#Ottomans
+	1281.1.1= {
+		holder=476501
+	}
+	1299.1.1= {
+		liege="k_ottoman"
+	}
+	1321.1.1= {
+		liege="d_paphlagonia"
+	}
+	1324.1.1= {
+		holder=476500
+	}
+	1336.12.01={
+		holder=71846
+	}
+
+}
+
+# c_lagania FORMERLY IN c_hadrianopolis (barony b_lagania became its own county; history copied from c_hadrianopolis)
+c_lagania = {
 	330.1.1={
 		liege="d_bucellaria"
 	}

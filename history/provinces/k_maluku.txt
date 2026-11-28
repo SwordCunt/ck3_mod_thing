@@ -43,11 +43,17 @@
 }
 ####b_MAL_Jailolo
 11230 = { #MAL_JAILOLO
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_ternate (barony became its own county)
+	culture = maluku
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ####b_MAL_Golea
 11231 = { #MAL_GOLEA
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_ternate (barony became its own county)
+	culture = maluku
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ###c_SuMa_tidore
 ####b_MAL_Tidore
@@ -108,11 +114,17 @@
 }
 ####b_MAL_Koye
 11227 = { #MAL_KOYE
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_tidore (barony became its own county)
+	culture = maluku
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ####b_MAL_Wasile
 11228 = { #MAL_WASILE
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_tidore (barony became its own county)
+	culture = maluku
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ###c_SuMa_bacan
 ####b_MAL_Bacan
@@ -154,11 +166,17 @@
 }
 ####b_MAL_Weda
 11225 = { #MAL_WEDA
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_bacan (barony became its own county)
+	culture = maluku
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ####b_MAL_Obi
 11223 = { #MAL_OBI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_bacan (barony became its own county)
+	culture = maluku
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ##d_SuMa_maluku
 ###c_SuMa_seram
@@ -200,11 +218,17 @@
 }
 ####b_MAL_Wahai
 11219 = { #MAL_WAHAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_seram (barony became its own county)
+	culture = maluku
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ####b_MAL_Waru
 11220 = { #MAL_WARU
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_seram (barony became its own county)
+	culture = maluku
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ###c_SuMa_raja_ampat
 ####b_MAL_Waisai
@@ -261,7 +285,10 @@
 }
 ####b_MAL_Misool
 11221 = { #MAL_MISOOL
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_raja_ampat (barony became its own county)
+	culture = maluku
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ###c_SuMa_buru-sula
 ####b_MAL_Buru
@@ -360,11 +387,17 @@
 }
 ####b_maybrat
 12836 = { #MAYBRAT
-	holding = none
+	# culture/faith/rite copied from the capital of c_kepala_burung (barony became its own county)
+	culture = papuan
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ####b_bintuni
 12837 = { #BINTUNI
-	holding = none
+	# culture/faith/rite copied from the capital of c_kepala_burung (barony became its own county)
+	culture = papuan
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ###c_sran
 ####b_kaimana
@@ -420,15 +453,24 @@
 }
 ####b_weri
 12839 = { #WERI
-	holding = none
+	# culture/faith/rite copied from the capital of c_sran (barony became its own county)
+	culture = papuan
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ####b_namatota
 12840 = { #NAMATOTA
-	holding = none
+	# culture/faith/rite copied from the capital of c_sran (barony became its own county)
+	culture = papuan
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ####b_timika
 12844 = { #TIMIKA
-	holding = none
+	# culture/faith/rite copied from the capital of c_sran (barony became its own county)
+	culture = papuan
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ###c_papua_selatan
 ####b_asmat
@@ -484,11 +526,17 @@
 }
 ####b_mapi
 12843 = { #MAPI
-	holding = none
+	# culture/faith/rite copied from the capital of c_papua_selatan (barony became its own county)
+	culture = papuan
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ####b_dolok
 12845 = { #DOLOK
-	holding = none
+	# culture/faith/rite copied from the capital of c_papua_selatan (barony became its own county)
+	culture = papuan
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ###c_aru
 ####b_wokam
@@ -529,7 +577,10 @@
 }
 ####b_trangan
 12847 = { #TRANGAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_aru (barony became its own county)
+	culture = papuan
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ##d_IDO_lesser_sunda
 ###c_IDO_nusa_nipa
@@ -572,11 +623,17 @@
 }
 ####b_IDO_Endeh
 11371 = { #IDO_ENDEH
-	holding = none
+	# culture/faith/rite copied from the capital of c_IDO_nusa_nipa (barony became its own county)
+	culture = maluku
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ####b_IDO_Bajo
 11370 = { #IDO_BAJO
-	holding = none
+	# culture/faith/rite copied from the capital of c_IDO_nusa_nipa (barony became its own county)
+	culture = maluku
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ###c_IDO_galiyao
 ####b_IDO_Galiyao
@@ -634,11 +691,17 @@
 }
 ####b_IDO_Lembata
 11373 = { #IDO_LEMBATA
-	holding = none
+	# culture/faith/rite copied from the capital of c_IDO_galiyao (barony became its own county)
+	culture = maluku
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ####b_IDO_Alor
 11375 = { #IDO_ALOR
-	holding = none
+	# culture/faith/rite copied from the capital of c_IDO_galiyao (barony became its own county)
+	culture = maluku
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ##d_IDO_timor
 ###c_IDO_sonba_i
@@ -681,15 +744,24 @@
 }
 ####b_IDO_Sorbian
 11384 = { #IDO_SORBIAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_IDO_sonba_i (barony became its own county)
+	culture = maluku
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ####b_IDO_Roti
 11382 = { #IDO_ROTI
-	holding = none
+	# culture/faith/rite copied from the capital of c_IDO_sonba_i (barony became its own county)
+	culture = maluku
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ####b_IDO_Oetune
 11385 = { #IDO_OETUNE
-	holding = none
+	# culture/faith/rite copied from the capital of c_IDO_sonba_i (barony became its own county)
+	culture = maluku
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ###c_IDO_wehale
 ####b_IDO_Dili
@@ -746,15 +818,24 @@
 }
 ####b_IDO_Insana
 11387 = { #IDO_INSANA
-	holding = none
+	# culture/faith/rite copied from the capital of c_IDO_wehale (barony became its own county)
+	culture = maluku
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ####b_IDO_Noimuti
 11386 = { #IDO_NOIMUTI
-	holding = none
+	# culture/faith/rite copied from the capital of c_IDO_wehale (barony became its own county)
+	culture = maluku
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ####b_IDO_Lahoasupala
 11389 = { #IDO_LAHOASUPALA
-	holding = none
+	# culture/faith/rite copied from the capital of c_IDO_wehale (barony became its own county)
+	culture = maluku
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ##d_IDO_lesser_sunda
 ###c_IDO_humba
@@ -796,11 +877,17 @@
 }
 ####b_IDO_Melolo
 11380 = { #IDO_MELOLO
-	holding = none
+	# culture/faith/rite copied from the capital of c_IDO_humba (barony became its own county)
+	culture = maluku
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ####b_IDO_Sawu
 11381 = { #IDO_SAWU
-	holding = none
+	# culture/faith/rite copied from the capital of c_IDO_humba (barony became its own county)
+	culture = maluku
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ##d_IDO_timor
 ###c_IDO_barat_daya
@@ -858,9 +945,15 @@
 }
 ####b_IDO_Barat_Daya
 11377 = { #IDO_BARAT_DAYA
-	holding = none
+	# culture/faith/rite copied from the capital of c_IDO_barat_daya (barony became its own county)
+	culture = maluku
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ####b_IDO_Tanimbar
 11378 = { #IDO_TANIMBAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_IDO_barat_daya (barony became its own county)
+	culture = maluku
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }

@@ -26,23 +26,78 @@
 }
 ####b_bayan_nuur
 7519 = { #BAYAN_NUUR (Named after local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_karakorum (barony became its own county)
+	culture = kerait
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = khitan
+		rite = mahayana
+	}
+	1178.1.1 = {
+		culture = kerait
+		rite = nestorian
+	}
 }
 ####b_longcheng
 7520 = { #LONGCHENG (Historical capital of the Xiongnu)
-	holding = none
+	# culture/faith/rite copied from the capital of c_karakorum (barony became its own county)
+	culture = kerait
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = khitan
+		rite = mahayana
+	}
+	1178.1.1 = {
+		culture = kerait
+		rite = nestorian
+	}
 }
 ####b_khogno_khan
 7521 = { #KHOGNO_KHAN (local region & mountain)
-	holding = none
+	# culture/faith/rite copied from the capital of c_karakorum (barony became its own county)
+	culture = kerait
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = khitan
+		rite = mahayana
+	}
+	1178.1.1 = {
+		culture = kerait
+		rite = nestorian
+	}
 }
 ####b_batkhaan
 7522 = { #BATKHAAN (Named after local mountain)
-	holding = none
+	# culture/faith/rite copied from the capital of c_karakorum (barony became its own county)
+	culture = kerait
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = khitan
+		rite = mahayana
+	}
+	1178.1.1 = {
+		culture = kerait
+		rite = nestorian
+	}
 }
 ####b_shankh
 7523 = { #SHANKH (XVIIth monastery)
-	holding = none
+	# culture/faith/rite copied from the capital of c_karakorum (barony became its own county)
+	culture = kerait
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = khitan
+		rite = mahayana
+	}
+	1178.1.1 = {
+		culture = kerait
+		rite = nestorian
+	}
 }
 ###c_karabalgasun
 ####b_karabalgasun
@@ -58,19 +113,47 @@
 }
 ####b_otuken_city
 1461 = { #OTUKEN_CITY (Legendary turko-mongol city around this area)
-	holding = none
+	# culture/faith/rite copied from the capital of c_karabalgasun (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = kerait
+		rite = nestorian
+	}
 }
 ####b_hanhai
 7524 = { #HANHAI (City of the northern protectorate, AKA Anbei (not to be confused with Zhongshouxiang/Anbei))
-	holding = none
+	# culture/faith/rite copied from the capital of c_karabalgasun (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = kerait
+		rite = nestorian
+	}
 }
 ####b_sharga_OTU
 7530 = { #SHARGA_OTU (Named after local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_karabalgasun (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = kerait
+		rite = nestorian
+	}
 }
 ####b_bulgan_uul
 7531 = { #BULGAN_UUL (Province & city)
-	holding = none
+	# culture/faith/rite copied from the capital of c_karabalgasun (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = kerait
+		rite = nestorian
+	}
 }
 ###c_mumo
 ####b_mumo
@@ -86,15 +169,36 @@
 }
 ####b_khoyorgol
 7518 = { #KHOYORGOL (Entirely fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_mumo (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = kerait
+		rite = nestorian
+	}
 }
 ####b_erdenet
 7528 = { #ERDENET (Modern city)
-	holding = none
+	# culture/faith/rite copied from the capital of c_mumo (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = kerait
+		rite = nestorian
+	}
 }
 ####b_ishgent
 7529 = { #ISHGENT (Named after local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_mumo (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = kerait
+		rite = nestorian
+	}
 }
 ###c_khanjargalant
 ####b_khanjargalant
@@ -110,7 +214,13 @@
 }
 ####b_ogiy
 7526 = { #OGIY (Named after local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_khanjargalant (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = kerait
+	}
 }
 ##d_ogrash (Ögräsh is a region somewhat east of the Ötüken)
 ###c_ulaanbaatar
@@ -132,15 +242,48 @@
 }
 ####b_moltsog_els
 7533 = { #MOLTSOG_ELS (Named after local desert)
-	holding = none
+	# culture/faith/rite copied from the capital of c_ulaanbaatar (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = khitan
+		rite = mahayana
+	}
+	1178.1.1 = {
+		culture = mongol
+		rite = tengri_pagan
+	}
 }
 ####b_hustai
 7534 = { #HUSTAI (Local region)
-	holding = none
+	# culture/faith/rite copied from the capital of c_ulaanbaatar (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = khitan
+		rite = mahayana
+	}
+	1178.1.1 = {
+		culture = mongol
+		rite = tengri_pagan
+	}
 }
 ####b_orkhontuul
 7535 = { #ORKHONTUUL (Provincial district)
-	holding = none
+	# culture/faith/rite copied from the capital of c_ulaanbaatar (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = khitan
+		rite = mahayana
+	}
+	1178.1.1 = {
+		culture = mongol
+		rite = tengri_pagan
+	}
 }
 ###c_khentii
 ####b_khentii
@@ -170,15 +313,24 @@
 }
 ####b_tuul_khentii
 7537 = { #TUUL_KHENTII (Entirely fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_khentii (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_gorkhii_terelj
 7538 = { #GORKHII_TERELJ (Local region)
-	holding = none
+	# culture/faith/rite copied from the capital of c_khentii (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_burkal
 7540 = { #BURKAL (Named after local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_khentii (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_naushki
 ####b_naushki
@@ -197,13 +349,19 @@
 }
 ####b_chikoy_OGR
 7541 = { #CHIKOY_OGR
+	# culture/faith/rite copied from the capital of c_naushki (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local river
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_oarkhan_uul
 7536 = { #OARKHAN_UUL
+	# culture/faith/rite copied from the capital of c_naushki (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Local settlement
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_EM_khaldun
 ####b_FIC_Mong_Khaldun
@@ -215,18 +373,27 @@
 }
 ####b_FIC_Mong_Ononekh
 11547 = { #FIC_MONG_ONONEKH
+	# culture/faith/rite copied from the capital of c_EM_khaldun (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local river
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Mong_Ulaondor
 11537 = { #FIC_MONG_ULAONDOR
+	# culture/faith/rite copied from the capital of c_EM_khaldun (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local river
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Mong_Olongoluud
 11538 = { #FIC_MONG_OLONGOLUUD
+	# culture/faith/rite copied from the capital of c_EM_khaldun (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local river
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ##d_selenga_valley
 ###c_selenga
@@ -239,15 +406,24 @@
 }
 ####b_buteeliin_nuruu
 7552 = { #BUTEELIIN_NURUU (Named after local region)
-	holding = none
+	# culture/faith/rite copied from the capital of c_selenga (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_khamar_daban
 7553 = { #KHAMAR_DABAN (Named after local mountain)
-	holding = none
+	# culture/faith/rite copied from the capital of c_selenga (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_galuut_nuur
 7554 = { #GALUUT_NUUR (Named after local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_selenga (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_baibalik
 ####b_baibalik
@@ -262,11 +438,17 @@
 }
 ####b_namnan_uul
 7544 = { #NAMNAN_UUL (Named after local mountain)
-	holding = none
+	# culture/faith/rite copied from the capital of c_baibalik (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_airkhan
 7545 = { #AIRKHAN (Named after local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_baibalik (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_khokhoo
 ####b_khokhoo
@@ -284,11 +466,17 @@
 }
 ####b_erkhel
 7546 = { #ERKHEL (Named after local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_khokhoo (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_dayan_deerkhiin
 7548 = { #DAYAN_DEERKHIIN (Named after local cavern in the mountains)
-	holding = none
+	# culture/faith/rite copied from the capital of c_khokhoo (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_karatsagaan
 ####b_karatsagaan
@@ -303,11 +491,17 @@
 }
 ####b_khargal
 7549 = { #KHARGAL (Named after local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_karatsagaan (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_jida
 7551 = { #JIDA (Named after local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_karatsagaan (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_tunka
 ####b_arshan
@@ -319,11 +513,17 @@
 }
 ####b_kyngarga
 7557 = { #KYNGARGA (Named after local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tunka (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_dachi_gama
 7558 = { #DACHI_GAMA (Named after local buddhist monument)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tunka (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_EM_onon
 ###c_EM_jiangbian
@@ -336,19 +536,31 @@
 }
 ####b_FIC_Mong_Khanazuun
 11585 = { #FIC_MONG_KHANAZUUN
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_jiangbian (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Mong_Kurumnuur
 11579 = { #FIC_MONG_KURUMNUUR
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_jiangbian (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Mong_Khanabaruun
 11580 = { #FIC_MONG_KHANABARUUN
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_jiangbian (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Mong_Kyursugol
 11546 = { #FIC_MONG_KYURSUGOL
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_jiangbian (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_EM_ononum
 ####b_FIC_Mong_Ononum
@@ -360,11 +572,17 @@
 }
 ####b_FIC_Mong_Orgilalkham
 11550 = { #FIC_MONG_ORGILALKHAM
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_ononum (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Mong_Ulajagol
 11586 = { #FIC_MONG_ULAJAGOL
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_ononum (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_EM_kizilkhentii
 ####b_FIC_Mong_Paljigol
@@ -376,11 +594,17 @@
 }
 ####b_FIC_Mong_Ingedei
 11552 = { #FIC_MONG_INGEDEI
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_kizilkhentii (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Mong_Chulereg
 11553 = { #FIC_MONG_CHULEREG
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_kizilkhentii (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_EM_doodonon
 ####b_FIC_Mong_Doodonon
@@ -392,11 +616,17 @@
 }
 ####b_FIC_Mong_Kharbelcheer
 11555 = { #FIC_MONG_KHARBELCHEER
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_doodonon (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Mong_Shitagol
 11554 = { #FIC_MONG_SHITAGOL
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_doodonon (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 #k_naimania
 ##d_arkhangai
@@ -413,13 +643,19 @@
 }
 ####b_galt
 7581 = { #GALT
+	# culture/faith/rite copied from the capital of c_tarvagatai (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Provincial district
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_tariat
 7582 = { #TARIAT
+	# culture/faith/rite copied from the capital of c_tarvagatai (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_oigon
 ####b_oigon
@@ -432,8 +668,11 @@
 }
 ####b_tsetsen_khairkhan
 7577 = { #TSETSEN_KHAIRKHAN
+	# culture/faith/rite copied from the capital of c_oigon (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_telmen
 ####b_telmen
@@ -449,8 +688,11 @@
 }
 ####b_ikh_uul
 7576 = { #IKH_UUL
+	# culture/faith/rite copied from the capital of c_telmen (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Provincial district
-	holding = none
+	holding = castle_holding # formerly empty
 }
 #k_otuken
 ##d_EM_yujuelu
@@ -466,15 +708,24 @@
 }
 ####b_FIC_Mong_Tazimurekh
 11598 = { #FIC_MONG_TAZIMUREKH
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_yujuelu (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Mong_Shaqiu
 11592 = { #FIC_MONG_SHAQIU
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_yujuelu (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Mong_Nuurkhoid
 11596 = { #FIC_MONG_NUURKHOID
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_yujuelu (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_EM_tsetsen
 ####b_FIC_Mong_Shargazar
@@ -486,11 +737,17 @@
 }
 ####b_FIC_Mong_Toostoigol
 11593 = { #FIC_MONG_TOOSTOIGOL
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_tsetsen (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Mong_Elsenurud
 11591 = { #FIC_MONG_ELSENURUD
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_tsetsen (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_EM_urtolgod
 ####b_FIC_Mong_Urtolgod
@@ -502,11 +759,17 @@
 }
 ####b_FIC_Mong_Gantsaardal
 11589 = { #FIC_MONG_GANTSAARDAL
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_urtolgod (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Mong_Nogoontoos
 11587 = { #FIC_MONG_NOGOONTOOS
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_urtolgod (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_EM_wajiezi
 ###c_EM_shilka
@@ -519,11 +782,17 @@
 }
 ####b_FIC_Mong_Shilkagol
 11604 = { #FIC_MONG_SHILKAGOL
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_shilka (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Mong_Gasunur
 11603 = { #FIC_MONG_GASUNUR
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_shilka (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_SW_talbai
 ####b_FIC_Mong_Mongotalbai
@@ -535,11 +804,17 @@
 }
 ####b_FIC_Mong_Tomorels
 11600 = { #FIC_MONG_TOMORELS
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_talbai (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Mong_Gasimur
 11601 = { #FIC_MONG_GASIMUR
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_talbai (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_EM_khiltsaiz
 ####b_FIC_Mong_Khiltsaiz
@@ -551,7 +826,10 @@
 }
 ####b_FIC_Mong_Shankortsol
 11602 = { #FIC_MONG_SHANKORTSOL
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_khiltsaiz (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 #k_naimania
 ##d_zavkhan
@@ -573,13 +851,19 @@
 }
 ####b_ulaagchiin_khar
 7578 = { #ULAAGCHIIN_KHAR
+	# culture/faith/rite copied from the capital of c_uliastai (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_otgontenger
 7580 = { #OTGONTENGER
+	# culture/faith/rite copied from the capital of c_uliastai (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
 }
 #k_otuken
 ##d_EM_wajiezi
@@ -593,11 +877,17 @@
 }
 ####b_FIC_Mong_Zatalbar
 11557 = { #FIC_MONG_ZATALBAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_khoyorgol (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Mong_Khurtskhandii
 11594 = { #FIC_MONG_KHURTSKHANDII
-	holding = none
+	# culture/faith/rite copied from the capital of c_EM_khoyorgol (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 #k_naimania
 ##d_zavkhan
@@ -622,13 +912,19 @@
 }
 ####b_urgamal
 7606 = { #URGAMAL
+	# culture/faith/rite copied from the capital of c_urgamal (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Provincial district
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_setsen_sart
 7607 = { #SETSEN_SART
+	# culture/faith/rite copied from the capital of c_urgamal (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_khar_us
 ####b_khar_us
@@ -644,11 +940,23 @@
 }
 ####b_durgun
 7608 = { #DURGUN
+	# culture/faith/rite copied from the capital of c_khar_us (barony became its own county)
+	culture = naiman
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }
 ####b_elsen_tasarkhai
 7609 = { #ELSEN_TASARKHAI
+	# culture/faith/rite copied from the capital of c_khar_us (barony became its own county)
+	culture = naiman
+	rite = tengri_pagan
 	#Named after local desert
-	holding = none
+	holding = castle_holding # formerly empty
+	1020.1.2 = {
+		rite = nestorian
+	}
 }

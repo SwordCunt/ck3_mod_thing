@@ -46,7 +46,179 @@ c_suceava = {
 	}
 }
 
+# c_baia FORMERLY IN c_suceava (barony b_baia became its own county; history copied from c_suceava)
+c_baia = {
+	860.1.1 = {
+		holder = 256043 #Fictional mstislav
+		liege = 0
+		government = tribal_government
+	}
+	#Magyar rule
+	870.1.1 = {
+		holder = 302134
+		liege = k_magyar
+	}
+	900.5.17 = {
+		holder = 302130
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#Kievan Rus rule
+	1066.1.1 = {
+		holder = 302133		#Litovoi Bolohoveni
+		liege = d_kiev
+	}
+	1178.1.1 = {
+		holder = moldavian_count_1 # Fictional placeholder
+		liege = 0
+	}
+}
+
+# c_vatra_dornei FORMERLY IN c_suceava (barony b_vatra_dornei became its own county; history copied from c_suceava)
+c_vatra_dornei = {
+	860.1.1 = {
+		holder = 256043 #Fictional mstislav
+		liege = 0
+		government = tribal_government
+	}
+	#Magyar rule
+	870.1.1 = {
+		holder = 302134
+		liege = k_magyar
+	}
+	900.5.17 = {
+		holder = 302130
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#Kievan Rus rule
+	1066.1.1 = {
+		holder = 302133		#Litovoi Bolohoveni
+		liege = d_kiev
+	}
+	1178.1.1 = {
+		holder = moldavian_count_1 # Fictional placeholder
+		liege = 0
+	}
+}
+
+# c_campulung_moldovenesc FORMERLY IN c_suceava (barony b_campulung_moldovenesc became its own county; history copied from c_suceava)
+c_campulung_moldovenesc = {
+	860.1.1 = {
+		holder = 256043 #Fictional mstislav
+		liege = 0
+		government = tribal_government
+	}
+	#Magyar rule
+	870.1.1 = {
+		holder = 302134
+		liege = k_magyar
+	}
+	900.5.17 = {
+		holder = 302130
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#Kievan Rus rule
+	1066.1.1 = {
+		holder = 302133		#Litovoi Bolohoveni
+		liege = d_kiev
+	}
+	1178.1.1 = {
+		holder = moldavian_count_1 # Fictional placeholder
+		liege = 0
+	}
+}
+
+# c_siret FORMERLY IN c_suceava (barony b_siret became its own county; history copied from c_suceava)
+c_siret = {
+	860.1.1 = {
+		holder = 256043 #Fictional mstislav
+		liege = 0
+		government = tribal_government
+	}
+	#Magyar rule
+	870.1.1 = {
+		holder = 302134
+		liege = k_magyar
+	}
+	900.5.17 = {
+		holder = 302130
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#Kievan Rus rule
+	1066.1.1 = {
+		holder = 302133		#Litovoi Bolohoveni
+		liege = d_kiev
+	}
+	1178.1.1 = {
+		holder = moldavian_count_1 # Fictional placeholder
+		liege = 0
+	}
+}
+
 c_neamnt = {
+	860.1.1 = {
+		holder = 256043 #Fictional mstislav
+		liege = 0
+		government = tribal_government
+	}
+	#Magyar rule
+	870.1.1 = {
+		holder = 302134
+		liege = k_magyar
+	}
+	900.5.17 = {
+		holder = 302130
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#Kievan Rus rule
+	1066.1.1 = {
+		holder = 302133		#Litovoi Bolohoveni
+		liege = d_kiev
+	}
+	1178.1.1 = {
+		holder = moldavian_count_1 # Fictional placeholder
+	}
+}
+
+# c_targu_neamnt FORMERLY IN c_neamnt (barony b_targu_neamnt became its own county; history copied from c_neamnt)
+c_targu_neamnt = {
+	860.1.1 = {
+		holder = 256043 #Fictional mstislav
+		liege = 0
+		government = tribal_government
+	}
+	#Magyar rule
+	870.1.1 = {
+		holder = 302134
+		liege = k_magyar
+	}
+	900.5.17 = {
+		holder = 302130
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#Kievan Rus rule
+	1066.1.1 = {
+		holder = 302133		#Litovoi Bolohoveni
+		liege = d_kiev
+	}
+	1178.1.1 = {
+		holder = moldavian_count_1 # Fictional placeholder
+	}
+}
+
+# c_roman FORMERLY IN c_neamnt (barony b_roman became its own county; history copied from c_neamnt)
+c_roman = {
 	860.1.1 = {
 		holder = 256043 #Fictional mstislav
 		liege = 0
@@ -98,7 +270,83 @@ c_dorohoi = {
 	}
 }
 
+# c_harlau FORMERLY IN c_dorohoi (barony b_harlau became its own county; history copied from c_dorohoi)
+c_harlau = {
+	860.1.1 = {
+		holder = 256043 #Fictional mstislav
+		liege = 0
+		government = tribal_government
+	}
+	#Magyar rule
+	870.1.1 = {
+		holder = 302134
+		liege = k_magyar
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#Kievan Rus rule
+	1066.1.1 = {
+		holder = 302140
+		liege = d_kiev
+	}
+	1178.1.1 = {
+		holder = moldavian_count_3 # Fictional placeholder
+		liege = 0
+	}
+}
+
 c_hotin = {
+	860.1.1 = {
+		holder = 256043 #Fictional mstislav
+		liege = 0
+		government = tribal_government
+	}
+	#Magyar rule
+	870.1.1 = {
+		holder = 302134
+		liege = k_magyar
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#Kievan Rus rule
+	1066.1.1 = {
+		holder = 302140
+		liege = d_kiev
+	}
+	1153.1.1 = {
+		holder = 222500 # was fortified by Yaroslav Osmomysl
+	}
+}
+
+# c_tetina FORMERLY IN c_hotin (barony b_tetina became its own county; history copied from c_hotin)
+c_tetina = {
+	860.1.1 = {
+		holder = 256043 #Fictional mstislav
+		liege = 0
+		government = tribal_government
+	}
+	#Magyar rule
+	870.1.1 = {
+		holder = 302134
+		liege = k_magyar
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#Kievan Rus rule
+	1066.1.1 = {
+		holder = 302140
+		liege = d_kiev
+	}
+	1153.1.1 = {
+		holder = 222500 # was fortified by Yaroslav Osmomysl
+	}
+}
+
+# c_cernauti FORMERLY IN c_hotin (barony b_cernauti became its own county; history copied from c_hotin)
+c_cernauti = {
 	860.1.1 = {
 		holder = 256043 #Fictional mstislav
 		liege = 0
@@ -160,7 +408,87 @@ c_iasi = {
 	}
 }
 
+# c_ungheni FORMERLY IN c_iasi (barony b_ungheni became its own county; history copied from c_iasi)
+c_ungheni = {
+	#Dridu tribe under Magyar rule
+	867.1.1 = {
+		holder = 302124	#Bajan Dridusi
+		liege = d_moldova
+		government = tribal_government
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	#Pecheneg rule
+	1066.1.1 = {
+		holder = 302127	#Adrian Dridusi
+		liege = k_pechenegs
+	}
+	1091.1.1 = {
+		liege = 0
+	}
+	1178.1.1 = {
+		holder = moldavian_count_3 # Fictional placeholder
+	}
+}
+
+# c_falesti FORMERLY IN c_iasi (barony b_falesti became its own county; history copied from c_iasi)
+c_falesti = {
+	#Dridu tribe under Magyar rule
+	867.1.1 = {
+		holder = 302124	#Bajan Dridusi
+		liege = d_moldova
+		government = tribal_government
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	#Pecheneg rule
+	1066.1.1 = {
+		holder = 302127	#Adrian Dridusi
+		liege = k_pechenegs
+	}
+	1091.1.1 = {
+		liege = 0
+	}
+	1178.1.1 = {
+		holder = moldavian_count_3 # Fictional placeholder
+	}
+}
+
 c_orhei = {
+	860.1.1 = {
+		holder = 256043 #Fictional mstislav
+		liege = 0
+		government = tribal_government
+	}
+	#Magyar rule
+	870.1.1 = {
+		holder = 302134
+		liege = k_magyar
+	}
+	897.10.16 = {
+		holder = 302135
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#Pecheneg rule
+	1066.1.1 = {
+		holder = 20637
+		liege = "k_pechenegs"
+		government = nomad_government
+	}
+	1178.1.1 = {
+		holder = moldavian_count_6 # Fictional placeholder
+		government = feudal_government
+	}
+}
+
+# c_tuzara FORMERLY IN c_orhei (barony b_tuzara became its own county; history copied from c_orhei)
+c_tuzara = {
 	860.1.1 = {
 		holder = 256043 #Fictional mstislav
 		liege = 0
@@ -217,7 +545,86 @@ c_soroca = {
 	}
 }
 
+# c_balti FORMERLY IN c_soroca (barony b_balti became its own county; history copied from c_soroca)
+c_balti = {
+	860.1.1 = {
+		holder = 256043 #Fictional mstislav
+		liege = 0
+		government = tribal_government
+	}
+	#Magyar rule
+	870.1.1 = {
+		holder = 302134
+		liege = k_magyar
+	}
+	897.10.16 = {
+		holder = 302135
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#Pecheneg rule
+	1066.1.1 = {
+		holder = 20637
+		liege = "k_pechenegs"
+	}
+	1178.1.1 = {
+		holder = moldavian_count_6 # Fictional placeholder
+		liege = 0
+	}
+}
+
 c_barlad = {
+	#Dridu tribe
+	867.1.1 = {
+		holder = 302124	#Bajan Dridusi
+		liege = d_moldova
+		government = tribal_government
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#Pecheneg rule
+	1066.1.1 = {
+		holder = 302127	#Adrian Dridusi
+		liege = k_pechenegs
+	}
+	1091.1.1 = {
+		liege = 0
+	}
+	1178.1.1 = {
+		holder = moldavian_count_7 # Fictional placeholder
+		liege = 0
+	}
+}
+
+# c_vaslui FORMERLY IN c_barlad (barony b_vaslui became its own county; history copied from c_barlad)
+c_vaslui = {
+	#Dridu tribe
+	867.1.1 = {
+		holder = 302124	#Bajan Dridusi
+		liege = d_moldova
+		government = tribal_government
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#Pecheneg rule
+	1066.1.1 = {
+		holder = 302127	#Adrian Dridusi
+		liege = k_pechenegs
+	}
+	1091.1.1 = {
+		liege = 0
+	}
+	1178.1.1 = {
+		holder = moldavian_count_7 # Fictional placeholder
+		liege = 0
+	}
+}
+
+# c_husi FORMERLY IN c_barlad (barony b_husi became its own county; history copied from c_barlad)
+c_husi = {
 	#Dridu tribe
 	867.1.1 = {
 		holder = 302124	#Bajan Dridusi
@@ -270,7 +677,97 @@ c_galati = {
 	}
 }
 
+# c_tecuci FORMERLY IN c_galati (barony b_tecuci became its own county; history copied from c_galati)
+c_tecuci = {
+	#Under Bulgarian Empire
+	867.1.1 = {
+		holder = 302119	#Mihai Brodnici
+		liege = k_bulgaria
+		government = tribal_government
+	}
+	885.2.19 = {
+		holder = 302120
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#Under Pecheneg rule
+	1050.1.1 = {
+		holder = 302121	#Simion Brodnici
+		liege = k_pechenegs
+	}
+	1085.12.21 = {
+		holder = 302122
+	}
+	1091.1.1 = {
+		liege = 0
+	}
+	1178.1.1 = {
+		holder = moldavian_count_8 # Fictional placeholder
+	}
+}
+
+# c_focsani FORMERLY IN c_galati (barony b_focsani became its own county; history copied from c_galati)
+c_focsani = {
+	#Under Bulgarian Empire
+	867.1.1 = {
+		holder = 302119	#Mihai Brodnici
+		liege = k_bulgaria
+		government = tribal_government
+	}
+	885.2.19 = {
+		holder = 302120
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#Under Pecheneg rule
+	1050.1.1 = {
+		holder = 302121	#Simion Brodnici
+		liege = k_pechenegs
+	}
+	1085.12.21 = {
+		holder = 302122
+	}
+	1091.1.1 = {
+		liege = 0
+	}
+	1178.1.1 = {
+		holder = moldavian_count_8 # Fictional placeholder
+	}
+}
+
 c_stoenesti = {
+	#Under Bulgarian Empire
+	867.1.1 = {
+		holder = 302119	#Mihai Brodnici
+		liege = k_bulgaria
+		government = tribal_government
+	}
+	885.2.19 = {
+		holder = 302120
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#Under Pecheneg rule
+	1050.1.1 = {
+		holder = 302121	#Simion Brodnici
+		liege = k_pechenegs
+	}
+	1085.12.21 = {
+		holder = 302122
+	}
+	1091.1.1 = {
+		liege = 0
+	}
+	1178.1.1 = {
+		holder = moldavian_count_8 # Fictional placeholder
+	}
+}
+
+# c_bacau FORMERLY IN c_stoenesti (barony b_bacau became its own county; history copied from c_stoenesti)
+c_bacau = {
 	#Under Bulgarian Empire
 	867.1.1 = {
 		holder = 302119	#Mihai Brodnici
@@ -332,7 +829,50 @@ c_tigheci = {
 	}
 }
 
+# c_cahul FORMERLY IN c_tigheci (barony b_cahul became its own county; history copied from c_tigheci)
+c_cahul = {
+	#Tigheci Republic
+	867.1.1 = {
+		holder = 302117
+		liege = k_bulgaria
+		government = tribal_government
+	}
+	#Pecheneg rule
+	1066.1.1 = {
+		holder = 20642
+		liege = "k_pechenegs"
+	}
+	1178.1.1 = {
+		holder = moldavian_count_10 # Fictional placeholder
+		liege = 0
+	}
+}
+
 c_cetatea_alba = {
+	#Tigheci Republic
+	867.1.1 = {
+		holder = 302117
+		liege = k_bulgaria
+		government = tribal_government
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	#Pecheneg rule
+	1066.1.1 = {
+		holder = 20641
+		liege = 0
+		government = nomad_government
+	}
+	1178.1.1 = {
+		holder = moldavian_count_10 # Fictional placeholder
+		government = feudal_government
+	}
+}
+
+# c_tighina FORMERLY IN c_cetatea_alba (barony b_tighina became its own county; history copied from c_cetatea_alba)
+c_tighina = {
 	#Tigheci Republic
 	867.1.1 = {
 		holder = 302117
@@ -372,7 +912,69 @@ c_chilia = {
 	}
 }
 
+# c_oblucita FORMERLY IN c_chilia (barony b_oblucita became its own county; history copied from c_chilia)
+c_oblucita = {
+	#Tigheci Republic
+	867.1.1 = {
+		holder = 302117
+		liege = k_bulgaria
+		government = tribal_government
+	}
+	#Pecheneg rule
+	1066.1.1 = {
+		holder = 20635
+		liege = "k_pechenegs"
+	}
+	1178.1.1 = {
+		holder = moldavian_count_10 # Fictional placeholder
+	}
+}
+
+# c_artsyz FORMERLY IN c_chilia (barony b_artsyz became its own county; history copied from c_chilia)
+c_artsyz = {
+	#Tigheci Republic
+	867.1.1 = {
+		holder = 302117
+		liege = k_bulgaria
+		government = tribal_government
+	}
+	#Pecheneg rule
+	1066.1.1 = {
+		holder = 20635
+		liege = "k_pechenegs"
+	}
+	1178.1.1 = {
+		holder = moldavian_count_10 # Fictional placeholder
+	}
+}
+
 c_lapusna = {
+	860.1.1 = {
+		holder = 256043 #Fictional mstislav
+		liege = 0
+		government = tribal_government
+	}
+	#Magyar rule
+	870.1.1 = {
+		holder = 302134
+		liege = k_magyar
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	#Pecheneg rule
+	1066.1.1 = {
+		holder = 20642
+		liege = "k_pechenegs"
+	}
+	1178.1.1 = {
+		holder = moldavian_count_7 # Fictional placeholder
+	}
+}
+
+# c_chisinau FORMERLY IN c_lapusna (barony b_chisinau became its own county; history copied from c_lapusna)
+c_chisinau = {
 	860.1.1 = {
 		holder = 256043 #Fictional mstislav
 		liege = 0

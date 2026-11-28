@@ -234,6 +234,196 @@ c_raniriki = {
 
 }
 
+# c_ranariki FORMERLY IN c_raniriki (barony b_ranariki became its own county; history copied from c_raniriki)
+c_ranariki = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	760.1.1 = {
+		holder = 194009
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	863.1.1 = {
+		liege = d_sjaelland
+		holder = 6846
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 102534
+	}
+	1093.1.1 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	#1136.1.1 = {
+	#	liege = "d_ostlandet"
+	#}
+	1136.1.1 = {
+		holder = 202020
+	}
+	1161.1.1 = {
+		holder = kongsbror_1 # Orm Ivarsson
+	}
+	1184.1.1 = {
+		holder = 202021
+	}
+	1247.1.1 = {
+		holder = 144250
+	}
+	1274.1.1 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1312.1.1 = {
+		liege = "d_ostergotland"
+		holder = 450501 # Duke Erik gains the county through marriage to princess Ingeborg
+	}
+	1318.2.16 = {
+		liege = "k_sweden"
+		holder = 450504 # King Birger
+	}
+	1319.7.8 = {
+		holder = 450500 # Magnus Eriksson
+	}
+	
+	1337.1.1 = {
+		holder = 450660
+	}
+
+}
+
+# c_uddevalla FORMERLY IN c_raniriki (barony b_uddevalla became its own county; history copied from c_raniriki)
+c_uddevalla = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	760.1.1 = {
+		holder = 194009
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	863.1.1 = {
+		liege = d_sjaelland
+		holder = 6846
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 102534
+	}
+	1093.1.1 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	#1136.1.1 = {
+	#	liege = "d_ostlandet"
+	#}
+	1136.1.1 = {
+		holder = 202020
+	}
+	1161.1.1 = {
+		holder = kongsbror_1 # Orm Ivarsson
+	}
+	1184.1.1 = {
+		holder = 202021
+	}
+	1247.1.1 = {
+		holder = 144250
+	}
+	1274.1.1 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1312.1.1 = {
+		liege = "d_ostergotland"
+		holder = 450501 # Duke Erik gains the county through marriage to princess Ingeborg
+	}
+	1318.2.16 = {
+		liege = "k_sweden"
+		holder = 450504 # King Birger
+	}
+	1319.7.8 = {
+		holder = 450500 # Magnus Eriksson
+	}
+	
+	1337.1.1 = {
+		holder = 450660
+	}
+
+}
+
 
 c_vingulmork = {
 	867.1.1 = {	change_prosperity_level = 3 }
@@ -314,8 +504,589 @@ c_vingulmork = {
 
 }
 
+# c_austfold FORMERLY IN c_vingulmork (barony b_austfold became its own county; history copied from c_vingulmork)
+c_austfold = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	730.1.1 = {
+		holder = 194009
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 144000
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1047.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 102553
+	}
+	1090.1.2 = {
+		holder = 102558
+	}
+	1114.1.2 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.1.1 = {
+		holder = 202512
+		liege = "d_viken"
+	}
+	1155.6.10 = {
+		holder = 202005
+	}
+	1161.1.1 = {
+		holder = kongsbror_1 # Orm Ivarsson
+	}
+	1200.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+
+}
+
+# c_borgarsyslar FORMERLY IN c_vingulmork (barony b_borgarsyslar became its own county; history copied from c_vingulmork)
+c_borgarsyslar = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	730.1.1 = {
+		holder = 194009
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 144000
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1047.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 102553
+	}
+	1090.1.2 = {
+		holder = 102558
+	}
+	1114.1.2 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.1.1 = {
+		holder = 202512
+		liege = "d_viken"
+	}
+	1155.6.10 = {
+		holder = 202005
+	}
+	1161.1.1 = {
+		holder = kongsbror_1 # Orm Ivarsson
+	}
+	1200.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+
+}
+
+# c_romerriki FORMERLY IN c_vingulmork (barony b_romerriki became its own county; history copied from c_vingulmork)
+c_romerriki = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	730.1.1 = {
+		holder = 194009
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 144000
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1047.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 102553
+	}
+	1090.1.2 = {
+		holder = 102558
+	}
+	1114.1.2 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.1.1 = {
+		holder = 202512
+		liege = "d_viken"
+	}
+	1155.6.10 = {
+		holder = 202005
+	}
+	1161.1.1 = {
+		holder = kongsbror_1 # Orm Ivarsson
+	}
+	1200.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+
+}
+
+# c_ski FORMERLY IN c_vingulmork (barony b_ski became its own county; history copied from c_vingulmork)
+c_ski = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	730.1.1 = {
+		holder = 194009
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 144000
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1047.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 102553
+	}
+	1090.1.2 = {
+		holder = 102558
+	}
+	1114.1.2 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.1.1 = {
+		holder = 202512
+		liege = "d_viken"
+	}
+	1155.6.10 = {
+		holder = 202005
+	}
+	1161.1.1 = {
+		holder = kongsbror_1 # Orm Ivarsson
+	}
+	1200.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+
+}
+
 
 c_vestfold = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	750.1.1 = {
+		holder = 194016
+		liege = d_sjaelland
+		government = tribal_government
+	}
+	860.1.1 = {
+		holder = 144000
+		liege = 0
+	}
+	872.1.1 = {
+		liege = "k_norway"
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		holder = 102534
+	}
+	1093.1.1 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.1.1 = {
+		liege = "d_viken"
+	}
+	1136.1.1 = {
+		holder = 202020
+	}
+	1161.1.1 = {
+		holder = kongsbror_1 # Orm Ivarsson
+	}
+	1184.1.1 = {
+		holder = 202021
+	}
+	1187.1.1 = {
+		holder = 202004
+	}
+	1200.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+
+}
+
+# c_skiringssal FORMERLY IN c_vestfold (barony b_skiringssal became its own county; history copied from c_vestfold)
+c_skiringssal = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	750.1.1 = {
+		holder = 194016
+		liege = d_sjaelland
+		government = tribal_government
+	}
+	860.1.1 = {
+		holder = 144000
+		liege = 0
+	}
+	872.1.1 = {
+		liege = "k_norway"
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		holder = 102534
+	}
+	1093.1.1 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.1.1 = {
+		liege = "d_viken"
+	}
+	1136.1.1 = {
+		holder = 202020
+	}
+	1161.1.1 = {
+		holder = kongsbror_1 # Orm Ivarsson
+	}
+	1184.1.1 = {
+		holder = 202021
+	}
+	1187.1.1 = {
+		holder = 202004
+	}
+	1200.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+
+}
+
+# c_drafn FORMERLY IN c_vestfold (barony b_drafn became its own county; history copied from c_vestfold)
+c_drafn = {
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	750.1.1 = {
+		holder = 194016
+		liege = d_sjaelland
+		government = tribal_government
+	}
+	860.1.1 = {
+		holder = 144000
+		liege = 0
+	}
+	872.1.1 = {
+		liege = "k_norway"
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		holder = 102534
+	}
+	1093.1.1 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.1.1 = {
+		liege = "d_viken"
+	}
+	1136.1.1 = {
+		holder = 202020
+	}
+	1161.1.1 = {
+		holder = kongsbror_1 # Orm Ivarsson
+	}
+	1184.1.1 = {
+		holder = 202021
+	}
+	1187.1.1 = {
+		holder = 202004
+	}
+	1200.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+
+}
+
+# c_ringariki FORMERLY IN c_vestfold (barony b_ringariki became its own county; history copied from c_vestfold)
+c_ringariki = {
 	867.1.1 = {	change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 9 }
 	1178.1.1 = { change_prosperity_level = 20 }
@@ -511,8 +1282,454 @@ c_telemark = {
 
 }
 
+# c_heddall FORMERLY IN c_telemark (barony b_heddall became its own county; history copied from c_telemark)
+c_heddall = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	755.1.1 = {
+		holder = 194023
+		#liege = d_sjaelland
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 186017
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 20017
+	}
+	1089.1.1 = {
+		holder = 102534 # Olof Haraldson
+	}
+	1093.1.1 = {
+		holder = 102577 # Håkon Magnuson
+	}
+	1094.6.6 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.1 = {
+		holder = kongsbror_1 # Orm Ivarsson
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		holder = 202003
+	}
+	1200.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1220.1.1 = {
+		holder = 194315
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450740
+	}
+
+}
+
+# c_numedall FORMERLY IN c_telemark (barony b_numedall became its own county; history copied from c_telemark)
+c_numedall = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	755.1.1 = {
+		holder = 194023
+		#liege = d_sjaelland
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 186017
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 20017
+	}
+	1089.1.1 = {
+		holder = 102534 # Olof Haraldson
+	}
+	1093.1.1 = {
+		holder = 102577 # Håkon Magnuson
+	}
+	1094.6.6 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.1 = {
+		holder = kongsbror_1 # Orm Ivarsson
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		holder = 202003
+	}
+	1200.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1220.1.1 = {
+		holder = 194315
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450740
+	}
+
+}
+
 
 c_nedenes = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	760.1.1 = {
+		holder = 194023
+		#liege = d_sjaelland
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 186011
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 20016
+	}
+	1089.1.1 = {
+		holder = 102534 # Olof Haraldson
+	}
+	1093.1.1 = {
+		holder = 102577 # Håkon Magnuson
+	}
+	1094.6.6 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.5 = {
+		holder = 202507 # Håkon Herdebrei, son of Sigurd Munn
+	}
+	1162.7.7 = {
+		holder = 202051 # Magnus Erlingsson
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		holder = 202001
+	}
+	1200.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1220.1.1 = {
+		holder = 194315
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+
+}
+
+# c_raaboigde FORMERLY IN c_nedenes (barony b_raaboigde became its own county; history copied from c_nedenes)
+c_raaboigde = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	760.1.1 = {
+		holder = 194023
+		#liege = d_sjaelland
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 186011
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 20016
+	}
+	1089.1.1 = {
+		holder = 102534 # Olof Haraldson
+	}
+	1093.1.1 = {
+		holder = 102577 # Håkon Magnuson
+	}
+	1094.6.6 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.5 = {
+		holder = 202507 # Håkon Herdebrei, son of Sigurd Munn
+	}
+	1162.7.7 = {
+		holder = 202051 # Magnus Erlingsson
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		holder = 202001
+	}
+	1200.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1220.1.1 = {
+		holder = 194315
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+
+}
+
+# c_aarak FORMERLY IN c_nedenes (barony b_aarak became its own county; history copied from c_nedenes)
+c_aarak = {
 	21.1.1 = {
 		change_prosperity_level = 2
 	}
@@ -739,6 +1956,236 @@ c_agdeside = {
 	}
 }
 
+# c_norwegian_lister FORMERLY IN c_agdeside (barony b_norwegian_lister became its own county; history copied from c_agdeside)
+c_norwegian_lister = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	760.1.1 = {
+		holder = 194023
+		#liege = d_sjaelland
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 186011
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 20016
+	}
+	1089.1.1 = {
+		holder = 102534 # Olof Haraldson
+	}
+	1093.1.1 = {
+		holder = 102577 # Håkon Magnuson
+	}
+	1094.6.6 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.5 = {
+		holder = 202507 # Håkon Herdebrei, son of Sigurd Munn
+	}
+	1162.7.7 = {
+		holder = 202051 # Magnus Erlingsson
+	}
+	1178.1.1 = {
+		holder = 202020 # Asborn Drotning
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		holder = 202001
+	}
+	1200.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1220.1.1 = {
+		holder = 194315
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+}
+
+# c_heiane FORMERLY IN c_agdeside (barony b_heiane became its own county; history copied from c_agdeside)
+c_heiane = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	760.1.1 = {
+		holder = 194023
+		#liege = d_sjaelland
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 186011
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 20016
+	}
+	1089.1.1 = {
+		holder = 102534 # Olof Haraldson
+	}
+	1093.1.1 = {
+		holder = 102577 # Håkon Magnuson
+	}
+	1094.6.6 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.5 = {
+		holder = 202507 # Håkon Herdebrei, son of Sigurd Munn
+	}
+	1162.7.7 = {
+		holder = 202051 # Magnus Erlingsson
+	}
+	1178.1.1 = {
+		holder = 202020 # Asborn Drotning
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		holder = 202001
+	}
+	1200.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1220.1.1 = {
+		holder = 194315
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+}
+
 d_vestlandi = {
 	1162.7.7 = {
 		holder = 202050 # Erling Skakke
@@ -814,8 +2261,434 @@ c_rogalandi = {
 
 }
 
+# c_ryfylki FORMERLY IN c_rogalandi (barony b_ryfylki became its own county; history copied from c_rogalandi)
+c_ryfylki = {
+	760.1.1 = {
+		holder = 194008
+		government = tribal_government
+	}
+	#810.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 186014
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1020.1.1 = {
+		liege = "k_norway"
+	}
+	1020.1.1 = {
+		holder = 102567
+	}
+	1034.1.1 = {
+		holder = 102568
+	}
+	1162.7.7 = {
+		holder = 202050 # Erling Skakke
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		holder = 202002
+	}
+	1200.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1220.1.1 = {
+		holder = 194314
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450730
+	}
+
+}
+
+# c_haugelandi FORMERLY IN c_rogalandi (barony b_haugelandi became its own county; history copied from c_rogalandi)
+c_haugelandi = {
+	760.1.1 = {
+		holder = 194008
+		government = tribal_government
+	}
+	#810.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 186014
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1020.1.1 = {
+		liege = "k_norway"
+	}
+	1020.1.1 = {
+		holder = 102567
+	}
+	1034.1.1 = {
+		holder = 102568
+	}
+	1162.7.7 = {
+		holder = 202050 # Erling Skakke
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		holder = 202002
+	}
+	1200.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1220.1.1 = {
+		holder = 194314
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450730
+	}
+
+}
+
 
 c_hordalandi = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	764.1.1 = {
+		holder = 194012
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 166329 # Eirikr Horðalandi, from the Sagas
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 102563
+	}
+	1162.7.7 = {
+		holder = 202050 # Erling Skakke
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1220.1.1 = {
+		holder = 194314
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		liege = "d_trandalog"
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+}
+
+# c_northrihordalandi FORMERLY IN c_hordalandi (barony b_northrihordalandi became its own county; history copied from c_hordalandi)
+c_northrihordalandi = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	764.1.1 = {
+		holder = 194012
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 166329 # Eirikr Horðalandi, from the Sagas
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 102563
+	}
+	1162.7.7 = {
+		holder = 202050 # Erling Skakke
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1220.1.1 = {
+		holder = 194314
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		liege = "d_trandalog"
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+}
+
+# c_sunnhordalandi FORMERLY IN c_hordalandi (barony b_sunnhordalandi became its own county; history copied from c_hordalandi)
+c_sunnhordalandi = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	764.1.1 = {
+		holder = 194012
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 166329 # Eirikr Horðalandi, from the Sagas
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 102563
+	}
+	1162.7.7 = {
+		holder = 202050 # Erling Skakke
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1220.1.1 = {
+		holder = 194314
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		liege = "d_trandalog"
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+}
+
+# c_hardanger FORMERLY IN c_hordalandi (barony b_hardanger became its own county; history copied from c_hordalandi)
+c_hardanger = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	764.1.1 = {
+		holder = 194012
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 166329 # Eirikr Horðalandi, from the Sagas
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 102563
+	}
+	1162.7.7 = {
+		holder = 202050 # Erling Skakke
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1220.1.1 = {
+		holder = 194314
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		liege = "d_trandalog"
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+}
+
+# c_voss FORMERLY IN c_hordalandi (barony b_voss became its own county; history copied from c_hordalandi)
+c_voss = {
 	21.1.1 = {
 		change_prosperity_level = 2
 	}
@@ -958,6 +2831,298 @@ c_sogn = {
 
 }
 
+# c_stolsheimen FORMERLY IN c_sogn (barony b_stolsheimen became its own county; history copied from c_sogn)
+c_stolsheimen = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	764.1.1 = {
+		holder = 194012
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 280023
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 102563
+	}
+	1162.7.7 = {
+		holder = 202050 # Erling Skakke
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1220.1.1 = {
+		holder = 194314
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		liege = "d_trandalog"
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+
+}
+
+# c_bremanger FORMERLY IN c_sogn (barony b_bremanger became its own county; history copied from c_sogn)
+c_bremanger = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	764.1.1 = {
+		holder = 194012
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 280023
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 102563
+	}
+	1162.7.7 = {
+		holder = 202050 # Erling Skakke
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1220.1.1 = {
+		holder = 194314
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		liege = "d_trandalog"
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+
+}
+
+# c_dale FORMERLY IN c_sogn (barony b_dale became its own county; history copied from c_sogn)
+c_dale = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	764.1.1 = {
+		holder = 194012
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 280023
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 102563
+	}
+	1162.7.7 = {
+		holder = 202050 # Erling Skakke
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1220.1.1 = {
+		holder = 194314
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		liege = "d_trandalog"
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+
+}
+
+# c_fjarlandi FORMERLY IN c_sogn (barony b_fjarlandi became its own county; history copied from c_sogn)
+c_fjarlandi = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	764.1.1 = {
+		holder = 194012
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 280023
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 102563
+	}
+	1162.7.7 = {
+		holder = 202050 # Erling Skakke
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1220.1.1 = {
+		holder = 194314
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		liege = "d_trandalog"
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+
+}
+
 b_stolsheimen = {	#Fictional, to allow character placement.
 	1055.1.1 = { holder = norwegian.1002 }
 	1157.8.21 = {
@@ -973,6 +3138,228 @@ b_stolsheimen = {	#Fictional, to allow character placement.
 
 
 c_trandheim = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	760.1.1 = {
+		holder = 194013
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 186004
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1047.1.1 = {
+		liege = k_norway
+		holder = 102531 # Harald Hardråde
+	}
+	1066.9.26 = {
+		holder = 102532 # Magnus Haraldson
+	}
+	1161.1.1 = {
+		holder = nidaros_bishop_1 # Eysteinn Erlendsson, archbishop of Nidaros
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202034
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450790
+	}
+
+}
+
+# c_eynafylki FORMERLY IN c_trandheim (barony b_eynafylki became its own county; history copied from c_trandheim)
+c_eynafylki = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	760.1.1 = {
+		holder = 194013
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 186004
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1047.1.1 = {
+		liege = k_norway
+		holder = 102531 # Harald Hardråde
+	}
+	1066.9.26 = {
+		holder = 102532 # Magnus Haraldson
+	}
+	1161.1.1 = {
+		holder = nidaros_bishop_1 # Eysteinn Erlendsson, archbishop of Nidaros
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202034
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450790
+	}
+
+}
+
+# c_verdala FORMERLY IN c_trandheim (barony b_verdala became its own county; history copied from c_trandheim)
+c_verdala = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	760.1.1 = {
+		holder = 194013
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 186004
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1047.1.1 = {
+		liege = k_norway
+		holder = 102531 # Harald Hardråde
+	}
+	1066.9.26 = {
+		holder = 102532 # Magnus Haraldson
+	}
+	1161.1.1 = {
+		holder = nidaros_bishop_1 # Eysteinn Erlendsson, archbishop of Nidaros
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202034
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450790
+	}
+
+}
+
+# c_hitrar FORMERLY IN c_trandheim (barony b_hitrar became its own county; history copied from c_trandheim)
+c_hitrar = {
 	21.1.1 = {
 		change_prosperity_level = 2
 	}
@@ -1136,8 +3523,231 @@ c_norwegian_more = {
 
 }
 
+# c_northri_more FORMERLY IN c_norwegian_more (barony b_northri_more became its own county; history copied from c_norwegian_more)
+c_northri_more = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	760.1.1 = {
+		holder = 194013
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		#holder = 186004
+		holder = 280021
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1047.1.1 = {
+		liege = k_norway
+		holder = 102531 # Harald Hardråde
+	}
+	1066.9.26 = {
+		holder = 102532 # Magnus Haraldson
+	}
+	1162.7.7 = {
+		holder = 202051 # Magnus Erlingsson
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202034
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450790
+	}
+
+}
+
+# c_sunnmore FORMERLY IN c_norwegian_more (barony b_sunnmore became its own county; history copied from c_norwegian_more)
+c_sunnmore = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	760.1.1 = {
+		holder = 194013
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		#holder = 186004
+		holder = 280021
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1047.1.1 = {
+		liege = k_norway
+		holder = 102531 # Harald Hardråde
+	}
+	1066.9.26 = {
+		holder = 102532 # Magnus Haraldson
+	}
+	1162.7.7 = {
+		holder = 202051 # Magnus Erlingsson
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202034
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450790
+	}
+
+}
+
 
 c_firdafylki = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	764.1.1 = {
+		holder = 194012
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 280025
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "k_norway"
+	}
+	1066.1.1 = {
+		holder = 102563
+	}
+	1162.7.7 = {
+		holder = 202050 # Erling Skakke
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1220.1.1 = {
+		holder = 194314
+	}
+	1263.12.15 = {
+		holder = 6905 # Magnus Lagaböter
+	}
+	1280.5.9 = {
+		holder = 6906 # Erik 'Prästhatare' Magnusson
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		liege = "d_trandalog"
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+
+}
+
+# c_jolster FORMERLY IN c_firdafylki (barony b_jolster became its own county; history copied from c_firdafylki)
+c_jolster = {
 	21.1.1 = {
 		change_prosperity_level = 2
 	}
@@ -1401,8 +4011,488 @@ c_hedmork = {
 
 }
 
+# c_valdres FORMERLY IN c_hedmork (barony b_valdres became its own county; history copied from c_hedmork)
+c_valdres = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	760.1.1 = {
+		holder = 194014
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		liege = d_dalir
+		holder = 6844
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1040.1.1 = {
+		holder = 102547
+	}
+	1055.1.1 = {
+		holder = 144248
+	}
+	1120.1.1 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.5 = {
+		holder = 202507 # Håkon Herdebrei, son of Sigurd Munn
+	}
+	1162.7.7 = {
+		holder = 202051 # Magnus Erlingsson
+	}
+	1175.1.1 = {
+		holder = smattauga_1 # Pal Smattauga, to give Norway some historical chieftains as vassals
+		liege = k_norway
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		liege = "k_norway"
+	}
+	1187.1.1 = {
+		holder = 202008
+	}
+	1200.1.1 = {
+		holder = 202034
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450670
+	}
+
+}
+
+# c_stange FORMERLY IN c_hedmork (barony b_stange became its own county; history copied from c_hedmork)
+c_stange = {
+	21.1.1 = {
+		change_prosperity_level = 2
+	}
+	
+	1001.1.1 = {
+		change_prosperity_level = 7
+	}
+	
+	1101.1.1 = {
+		change_prosperity_level = 12
+	}
+	1178.1.1 = { change_prosperity_level = 13 }
+	
+	760.1.1 = {
+		holder = 194014
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		liege = d_dalir
+		holder = 6844
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1040.1.1 = {
+		holder = 102547
+	}
+	1055.1.1 = {
+		holder = 144248
+	}
+	1120.1.1 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.5 = {
+		holder = 202507 # Håkon Herdebrei, son of Sigurd Munn
+	}
+	1162.7.7 = {
+		holder = 202051 # Magnus Erlingsson
+	}
+	1175.1.1 = {
+		holder = smattauga_1 # Pal Smattauga, to give Norway some historical chieftains as vassals
+		liege = k_norway
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		liege = "k_norway"
+	}
+	1187.1.1 = {
+		holder = 202008
+	}
+	1200.1.1 = {
+		holder = 202034
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450670
+	}
+
+}
+
 
 c_gudbrandsdalir = {
+	760.1.1 = {
+		holder = 194014
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		liege = d_dalir
+		holder = 6844
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1040.1.1 = {
+		holder = 102547
+	}
+	1050.1.1 = {
+		
+	}
+	1055.1.1 = {
+		holder = 144248
+	}
+	1120.1.1 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.5 = {
+		holder = 202507 # Håkon Herdebrei, son of Sigurd Munn
+	}
+	1162.7.7 = {
+		holder = 202051 # Magnus Erlingsson
+	}
+	1175.1.1 = {
+		holder = kula_1 # Olafr Kula, to give Norway some historical chieftains as vassals
+		liege = k_norway
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		liege = "k_norway"
+	}
+	1187.1.1 = {
+		holder = 202008
+	}
+	1200.1.1 = {
+		holder = 202034
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450670
+	}
+
+}
+
+# c_northri_gudbrandsdali FORMERLY IN c_gudbrandsdalir (barony b_northri_gudbrandsdali became its own county; history copied from c_gudbrandsdalir)
+c_northri_gudbrandsdali = {
+	760.1.1 = {
+		holder = 194014
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		liege = d_dalir
+		holder = 6844
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1040.1.1 = {
+		holder = 102547
+	}
+	1050.1.1 = {
+		
+	}
+	1055.1.1 = {
+		holder = 144248
+	}
+	1120.1.1 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.5 = {
+		holder = 202507 # Håkon Herdebrei, son of Sigurd Munn
+	}
+	1162.7.7 = {
+		holder = 202051 # Magnus Erlingsson
+	}
+	1175.1.1 = {
+		holder = kula_1 # Olafr Kula, to give Norway some historical chieftains as vassals
+		liege = k_norway
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		liege = "k_norway"
+	}
+	1187.1.1 = {
+		holder = 202008
+	}
+	1200.1.1 = {
+		holder = 202034
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450670
+	}
+
+}
+
+# c_dovre FORMERLY IN c_gudbrandsdalir (barony b_dovre became its own county; history copied from c_gudbrandsdalir)
+c_dovre = {
+	760.1.1 = {
+		holder = 194014
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		liege = d_dalir
+		holder = 6844
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1040.1.1 = {
+		holder = 102547
+	}
+	1050.1.1 = {
+		
+	}
+	1055.1.1 = {
+		holder = 144248
+	}
+	1120.1.1 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.5 = {
+		holder = 202507 # Håkon Herdebrei, son of Sigurd Munn
+	}
+	1162.7.7 = {
+		holder = 202051 # Magnus Erlingsson
+	}
+	1175.1.1 = {
+		holder = kula_1 # Olafr Kula, to give Norway some historical chieftains as vassals
+		liege = k_norway
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		liege = "k_norway"
+	}
+	1187.1.1 = {
+		holder = 202008
+	}
+	1200.1.1 = {
+		holder = 202034
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450670
+	}
+
+}
+
+# c_orkdala FORMERLY IN c_gudbrandsdalir (barony b_orkdala became its own county; history copied from c_gudbrandsdalir)
+c_orkdala = {
 	760.1.1 = {
 		holder = 194014
 		government = tribal_government
@@ -1585,8 +4675,202 @@ c_eystridalir = {
 
 }
 
+# c_suthri_eystridali FORMERLY IN c_eystridalir (barony b_suthri_eystridali became its own county; history copied from c_eystridalir)
+c_suthri_eystridali = {
+	760.1.1 = {
+		holder = 194014
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		liege = d_viken
+		holder = 6844
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1040.1.1 = {
+		liege = "d_trandalog"
+	}
+	1040.1.1 = {
+		holder = 102547
+	}
+	1055.1.1 = {
+		holder = 144248
+	}
+	1120.1.1 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.5 = {
+		holder = 202507 # Håkon Herdebrei, son of Sigurd Munn
+	}
+	1162.7.7 = {
+		holder = 202051 # Magnus Erlingsson
+	}
+	1175.1.1 = {
+		holder = snak_1 # Hallstein Snak, to give Norway some historical chieftains as vassals
+		liege = k_norway
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		liege = "k_norway"
+	}
+	1187.1.1 = {
+		holder = 202008
+	}
+	1200.1.1 = {
+		holder = 202034
+	}
+	1217.4.23 = {
+		holder = 202509 # Håkon Håkonsson
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450670
+	}
+
+}
+
 
 c_gauldala = {
+	760.1.1 = {
+		holder = 194013
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		#holder = 186004
+		holder = 280026
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1047.1.1 = {
+		liege = k_norway
+		holder = 102531 # Harald Hardråde
+	}
+	1066.9.26 = {
+		holder = 102532 # Magnus Haraldson
+	}
+	1069.4.28 = {
+		holder = 102534 # Olof Haraldson
+	}
+	1093.1.1 = {
+		holder = 102577 # Håkon Magnuson
+	}
+	1094.6.6 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.5 = {
+		holder = 202507 # Håkon Herdebrei, son of Sigurd Munn
+	}
+	1162.7.7 = {
+		holder = 202051 # Magnus Erlingsson
+	}
+	1175.1.1 = {
+		holder = fluga_1 # Kettil Fluga, to give Norway some historical chieftains as vassals
+		liege = k_norway
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202034
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450790
+	}
+
+}
+
+# c_stjordala FORMERLY IN c_gauldala (barony b_stjordala became its own county; history copied from c_gauldala)
+c_stjordala = {
 	760.1.1 = {
 		holder = 194013
 		government = tribal_government
@@ -1847,6 +5131,180 @@ c_vastvag = {
 
 }
 
+# c_bjarkoy FORMERLY IN c_vastvag (barony b_bjarkoy became its own county; history copied from c_vastvag)
+c_bjarkoy = {
+	760.1.1 = {
+		holder = 194018
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 168365
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "d_trandalog"
+	}
+	1066.1.1 = {
+		holder = 102532
+	}
+	1069.4.2 = {
+		holder = 102577
+	}
+	1094.6.6 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.1 = {
+		holder = nidaros_bishop_1 # Eysteinn Erlendsson, archbishop of Nidaros
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		holder = 202010
+	}
+	1200.1.1 = {
+		holder = 202034
+	}
+	1220.1.1 = {
+		holder = 194317
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+
+}
+
+# c_vagan FORMERLY IN c_vastvag (barony b_vagan became its own county; history copied from c_vastvag)
+c_vagan = {
+	760.1.1 = {
+		holder = 194018
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 168365
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "d_trandalog"
+	}
+	1066.1.1 = {
+		holder = 102532
+	}
+	1069.4.2 = {
+		holder = 102577
+	}
+	1094.6.6 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.1 = {
+		holder = nidaros_bishop_1 # Eysteinn Erlendsson, archbishop of Nidaros
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		holder = 202010
+	}
+	1200.1.1 = {
+		holder = 202034
+	}
+	1220.1.1 = {
+		holder = 194317
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+
+}
+
 
 c_bothin = {
 	760.1.1 = {
@@ -1934,8 +5392,566 @@ c_bothin = {
 
 }
 
+# c_rodoy FORMERLY IN c_bothin (barony b_rodoy became its own county; history copied from c_bothin)
+c_rodoy = {
+	760.1.1 = {
+		holder = 194018
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 168365
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "d_halogaland"
+	}
+	1066.1.1 = {
+		holder = 102532
+	}
+	1069.4.2 = {
+		holder = 102577
+	}
+	1094.6.6 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.1 = {
+		holder = nidaros_bishop_1 # Eysteinn Erlendsson, archbishop of Nidaros
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		holder = 202010
+	}
+	1200.1.1 = {
+		holder = 202034
+	}
+	1220.1.1 = {
+		holder = 194317
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+
+}
+
+# c_aarborte FORMERLY IN c_bothin (barony b_aarborte became its own county; history copied from c_bothin)
+c_aarborte = {
+	760.1.1 = {
+		holder = 194018
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 168365
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "d_halogaland"
+	}
+	1066.1.1 = {
+		holder = 102532
+	}
+	1069.4.2 = {
+		holder = 102577
+	}
+	1094.6.6 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.1 = {
+		holder = nidaros_bishop_1 # Eysteinn Erlendsson, archbishop of Nidaros
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		holder = 202010
+	}
+	1200.1.1 = {
+		holder = 202034
+	}
+	1220.1.1 = {
+		holder = 194317
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+
+}
+
+# c_sandnes FORMERLY IN c_bothin (barony b_sandnes became its own county; history copied from c_bothin)
+c_sandnes = {
+	760.1.1 = {
+		holder = 194018
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 168365
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		liege = "d_halogaland"
+	}
+	1066.1.1 = {
+		holder = 102532
+	}
+	1069.4.2 = {
+		holder = 102577
+	}
+	1094.6.6 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.1 = {
+		holder = nidaros_bishop_1 # Eysteinn Erlendsson, archbishop of Nidaros
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1187.1.1 = {
+		holder = 202010
+	}
+	1200.1.1 = {
+		holder = 202034
+	}
+	1220.1.1 = {
+		holder = 194317
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450780
+	}
+
+}
+
 
 c_namdalfylki = {
+	760.1.1 = {
+		holder = 194013
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		#holder = 186004
+		holder = 186002
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1047.1.1 = {
+		liege = k_norway
+		holder = 102531 # Harald Hardråde
+	}
+	1066.9.26 = {
+		holder = 102532 # Magnus Haraldson
+	}
+	1069.4.28 = {
+		holder = 102534 # Olof Haraldson
+	}
+	1093.1.1 = {
+		holder = 102577 # Håkon Magnuson
+	}
+	1094.6.6 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.1 = {
+		holder = nidaros_bishop_1 # Eysteinn Erlendsson, archbishop of Nidaros
+	}
+	1163.1.1 = {
+		holder = 202030 # Bard Guttormsson
+		liege = d_halogaland
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202034
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450790
+	}
+
+}
+
+# c_innan_namdal FORMERLY IN c_namdalfylki (barony b_innan_namdal became its own county; history copied from c_namdalfylki)
+c_innan_namdal = {
+	760.1.1 = {
+		holder = 194013
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		#holder = 186004
+		holder = 186002
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1047.1.1 = {
+		liege = k_norway
+		holder = 102531 # Harald Hardråde
+	}
+	1066.9.26 = {
+		holder = 102532 # Magnus Haraldson
+	}
+	1069.4.28 = {
+		holder = 102534 # Olof Haraldson
+	}
+	1093.1.1 = {
+		holder = 102577 # Håkon Magnuson
+	}
+	1094.6.6 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.1 = {
+		holder = nidaros_bishop_1 # Eysteinn Erlendsson, archbishop of Nidaros
+	}
+	1163.1.1 = {
+		holder = 202030 # Bard Guttormsson
+		liege = d_halogaland
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202034
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450790
+	}
+
+}
+
+# c_torgar FORMERLY IN c_namdalfylki (barony b_torgar became its own county; history copied from c_namdalfylki)
+c_torgar = {
+	760.1.1 = {
+		holder = 194013
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		#holder = 186004
+		holder = 186002
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1047.1.1 = {
+		liege = k_norway
+		holder = 102531 # Harald Hardråde
+	}
+	1066.9.26 = {
+		holder = 102532 # Magnus Haraldson
+	}
+	1069.4.28 = {
+		holder = 102534 # Olof Haraldson
+	}
+	1093.1.1 = {
+		holder = 102577 # Håkon Magnuson
+	}
+	1094.6.6 = {
+		holder = 202511 # Magnus Barfot
+	}
+	1103.1.25 = {
+		holder = 222598 # Olaf Magnusson
+	}
+	1115.12.22 = {
+		holder = 222597 # Øystein Magnusson
+	}
+	1123.8.29 = {
+		holder = 222595 # Sigurd Magnusson
+	}
+	1130.3.26 = {
+		holder = 222599 # Magnus Sigurdsson - The Blind
+	}
+	1135.1.7 = {
+		holder = 202510 # Harald Gille
+	}
+	1136.12.14 = {
+		holder = 202501 # Sigurd Munn, son of Harald Gille, actually co-regent with 202514 and 202512
+	}
+	1155.6.10 = {
+		holder = 202514 # Øystein, son of Harald Gille
+	}
+	1157.8.21 = {
+		holder = 202512 # Inge Krokrygg, son of Harald Gille
+	}
+	1161.1.1 = {
+		holder = nidaros_bishop_1 # Eysteinn Erlendsson, archbishop of Nidaros
+	}
+	1163.1.1 = {
+		holder = 202030 # Bard Guttormsson
+		liege = d_halogaland
+	}
+	1184.6.15 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1202.3.9 = {
+		holder = 202502 # Håkon Sverreson
+	}
+	1204.1.1 = {
+		holder = 202508 # Guttorm Sigurdsson
+	}
+	1204.8.11 = {
+		holder = 202032 # Inge Bårdsson
+	}
+	1217.4.23 = {
+		holder = 202034
+	}
+	1240.5.24 = {
+		holder = 202035
+	}
+	1270.1.1 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510 # Håkon Magnusson
+	}
+	1319.5.8 = {
+		holder = 450500 # Magnus Eriksson (Bjälbo)
+	}
+	1337.1.1 = {
+		holder = 450790
+	}
+
+}
+
+# c_grong FORMERLY IN c_namdalfylki (barony b_grong became its own county; history copied from c_namdalfylki)
+c_grong = {
 	760.1.1 = {
 		holder = 194013
 		government = tribal_government
@@ -2132,7 +6148,161 @@ c_vestisland = {
 	}
 }
 
+# c_vestfirdir FORMERLY IN c_vestisland (barony b_vestfirdir became its own county; history copied from c_vestisland)
+c_vestfirdir = {
+	767.1.1 = {
+		holder = 194044
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 168609 #Aud the Deep-minded, early Icelandic settler and credited as the one who brought Christianity to Iceland
+	}
+	#935.1.1 = {
+	#	government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	#}
+	1066.1.1 = {
+		liege = "d_iceland"
+	}
+	1066.1.1 = {
+		holder = 20580
+	}
+	1088.1.1 = {
+		holder = 20581
+	}
+	1120.1.1 = {
+		holder = 202026
+	}
+	1133.1.1 = {
+		holder = 202024
+	}
+	1197.1.1 = {
+		holder = 202028
+	}
+	1222.11.7 = {
+		holder = 202012
+	}
+	1235.9.1 = {
+		holder = 144647
+	}
+	1268.1.12 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510
+	}
+	1319.5.8 = {
+		holder = 450500
+	}
+}
+
+# c_olafsvik FORMERLY IN c_vestisland (barony b_olafsvik became its own county; history copied from c_vestisland)
+c_olafsvik = {
+	767.1.1 = {
+		holder = 194044
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 168609 #Aud the Deep-minded, early Icelandic settler and credited as the one who brought Christianity to Iceland
+	}
+	#935.1.1 = {
+	#	government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	#}
+	1066.1.1 = {
+		liege = "d_iceland"
+	}
+	1066.1.1 = {
+		holder = 20580
+	}
+	1088.1.1 = {
+		holder = 20581
+	}
+	1120.1.1 = {
+		holder = 202026
+	}
+	1133.1.1 = {
+		holder = 202024
+	}
+	1197.1.1 = {
+		holder = 202028
+	}
+	1222.11.7 = {
+		holder = 202012
+	}
+	1235.9.1 = {
+		holder = 144647
+	}
+	1268.1.12 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510
+	}
+	1319.5.8 = {
+		holder = 450500
+	}
+}
+
 c_sudurland = {
+	767.1.1 = {
+		holder = 194044
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 168609 #Aud the Deep-minded, early Icelandic settler and credited as the one who brought Christianity to Iceland
+	}
+	#935.1.1 = {
+	#	government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	#}
+	1066.1.1 = {
+		liege = "d_iceland"
+	}
+	1066.1.1 = {
+		holder = 20580
+	}
+	1088.1.1 = {
+		holder = 20581
+	}
+	1120.1.1 = {
+		holder = 202026
+	}
+	1133.1.1 = {
+		holder = 202024
+	}
+	1178.1.1 = {
+		holder = 202018 # Thorlakur, bishop of Skalholt
+		government = ecclesiastical_government
+	}
+	1197.1.1 = {
+		holder = 202028
+	}
+	1222.11.7 = {
+		holder = 202012
+	}
+	1235.9.1 = {
+		holder = 144647
+	}
+	1268.1.12 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510
+	}
+	1319.5.8 = {
+		holder = 450500
+	}
+}
+
+# c_klaustur FORMERLY IN c_sudurland (barony b_klaustur became its own county; history copied from c_sudurland)
+c_klaustur = {
 	767.1.1 = {
 		holder = 194044
 		government = tribal_government
@@ -2232,7 +6402,101 @@ c_austisland = {
 	}
 }
 
+# c_hofn FORMERLY IN c_austisland (barony b_hofn became its own county; history copied from c_austisland)
+c_hofn = {
+	768.1.1 = {
+		holder = 194045
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 180257
+	}
+	#935.1.1 = {
+	#	government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	#}
+	1066.1.1 = {
+		liege = "d_iceland"
+	}
+	1066.1.1 = {
+		holder = 20579
+	}
+	1080.6.5 = {
+		holder = 144632
+	}
+	1111.1.1 = {
+		holder = 144633
+	}
+	1150.1.1 = {
+		holder = 202011
+	}
+	1206.6.27 = {
+		holder = 202012
+	}
+	1235.9.1 = {
+		holder = 144647
+	}
+	1268.1.12 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510
+	}
+	1319.5.8 = {
+		holder = 450500
+	}
+}
+
 c_nordrland = {
+	768.1.1 = {
+		holder = 194045
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 180257
+	}
+	#935.1.1 = {
+	#	government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	#}
+	1066.1.1 = {
+		liege = "d_iceland"
+	}
+	1066.1.1 = {
+		holder = 20579
+	}
+	1080.6.5 = {
+		holder = 144632
+	}
+	1111.1.1 = {
+		holder = 144633
+	}
+	1150.1.1 = {
+		holder = 202011
+	}
+	1206.6.27 = {
+		holder = 202012
+	}
+	1235.9.1 = {
+		holder = 144647
+	}
+	1268.1.12 = {
+		holder = 6905
+	}
+	1280.5.9 = {
+		holder = 6906
+	}
+	1299.7.15 = {
+		holder = 452510
+	}
+	1319.5.8 = {
+		holder = 450500
+	}
+}
+
+# c_vopnafjordur FORMERLY IN c_nordrland (barony b_vopnafjordur became its own county; history copied from c_nordrland)
+c_vopnafjordur = {
 	768.1.1 = {
 		holder = 194045
 		government = tribal_government
@@ -2723,8 +6987,332 @@ c_jamtfir = {
 
 }
 
+# c_graftavallen FORMERLY IN c_jamtfir (barony b_graftavallen became its own county; history copied from c_jamtfir)
+c_graftavallen = {
+	760.1.1 = {
+		holder = 194021
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 186015
+	}
+	1020.1.1 = {
+		government = feudal_government
+	}
+	1066.1.1 = {
+		holder = 102575
+	}
+	1070.1.2 = {
+		holder = 143129
+	}
+	1130.1.1 = {
+		holder = 143130
+	}
+	1178.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1184.6.15 = {
+		holder = 202500
+	}
+	1202.3.9 = {
+		holder = 202502
+	}
+	1204.1.1 = {
+		holder = 202508
+	}
+	1204.8.11 = {
+		holder = 202032
+	}
+	1217.4.23 = {
+		holder = 202509
+	}
+	1220.1.1 = {
+		holder = 194313
+	}
+	1250.1.1 = {
+		holder = 450801
+	}
+	1290.1.1 = {
+		holder = 450800
+	}
+
+}
+
+# c_skalstugan FORMERLY IN c_jamtfir (barony b_skalstugan became its own county; history copied from c_jamtfir)
+c_skalstugan = {
+	760.1.1 = {
+		holder = 194021
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 186015
+	}
+	1020.1.1 = {
+		government = feudal_government
+	}
+	1066.1.1 = {
+		holder = 102575
+	}
+	1070.1.2 = {
+		holder = 143129
+	}
+	1130.1.1 = {
+		holder = 143130
+	}
+	1178.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1184.6.15 = {
+		holder = 202500
+	}
+	1202.3.9 = {
+		holder = 202502
+	}
+	1204.1.1 = {
+		holder = 202508
+	}
+	1204.8.11 = {
+		holder = 202032
+	}
+	1217.4.23 = {
+		holder = 202509
+	}
+	1220.1.1 = {
+		holder = 194313
+	}
+	1250.1.1 = {
+		holder = 450801
+	}
+	1290.1.1 = {
+		holder = 450800
+	}
+
+}
+
+# c_ardda FORMERLY IN c_jamtfir (barony b_ardda became its own county; history copied from c_jamtfir)
+c_ardda = {
+	760.1.1 = {
+		holder = 194021
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 186015
+	}
+	1020.1.1 = {
+		government = feudal_government
+	}
+	1066.1.1 = {
+		holder = 102575
+	}
+	1070.1.2 = {
+		holder = 143129
+	}
+	1130.1.1 = {
+		holder = 143130
+	}
+	1178.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1184.6.15 = {
+		holder = 202500
+	}
+	1202.3.9 = {
+		holder = 202502
+	}
+	1204.1.1 = {
+		holder = 202508
+	}
+	1204.8.11 = {
+		holder = 202032
+	}
+	1217.4.23 = {
+		holder = 202509
+	}
+	1220.1.1 = {
+		holder = 194313
+	}
+	1250.1.1 = {
+		holder = 450801
+	}
+	1290.1.1 = {
+		holder = 450800
+	}
+
+}
+
+# c_krokar FORMERLY IN c_jamtfir (barony b_krokar became its own county; history copied from c_jamtfir)
+c_krokar = {
+	760.1.1 = {
+		holder = 194021
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 186015
+	}
+	1020.1.1 = {
+		government = feudal_government
+	}
+	1066.1.1 = {
+		holder = 102575
+	}
+	1070.1.2 = {
+		holder = 143129
+	}
+	1130.1.1 = {
+		holder = 143130
+	}
+	1178.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1184.6.15 = {
+		holder = 202500
+	}
+	1202.3.9 = {
+		holder = 202502
+	}
+	1204.1.1 = {
+		holder = 202508
+	}
+	1204.8.11 = {
+		holder = 202032
+	}
+	1217.4.23 = {
+		holder = 202509
+	}
+	1220.1.1 = {
+		holder = 194313
+	}
+	1250.1.1 = {
+		holder = 450801
+	}
+	1290.1.1 = {
+		holder = 450800
+	}
+
+}
+
 
 c_morarna = {
+	760.1.1 = {
+		holder = 194021
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 186015
+	}
+	1020.1.1 = {
+		government = feudal_government
+	}
+	1066.1.1 = {
+		holder = 102575
+	}
+	1070.1.2 = {
+		holder = 143129
+	}
+	1130.1.1 = {
+		holder = 143130
+	}
+	1178.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1184.6.15 = {
+		holder = 202500
+	}
+	1202.3.9 = {
+		holder = 202502
+	}
+	1204.1.1 = {
+		holder = 202508
+	}
+	1204.8.11 = {
+		holder = 202032
+	}
+	1217.4.23 = {
+		holder = 202509
+	}
+	1220.1.1 = {
+		holder = 194313
+	}
+	1250.1.1 = {
+		holder = 450801
+	}
+	1290.1.1 = {
+		holder = 450800
+	}
+
+}
+
+# c_ostavall FORMERLY IN c_morarna (barony b_ostavall became its own county; history copied from c_morarna)
+c_ostavall = {
+	760.1.1 = {
+		holder = 194021
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 186015
+	}
+	1020.1.1 = {
+		government = feudal_government
+	}
+	1066.1.1 = {
+		holder = 102575
+	}
+	1070.1.2 = {
+		holder = 143129
+	}
+	1130.1.1 = {
+		holder = 143130
+	}
+	1178.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1184.6.15 = {
+		holder = 202500
+	}
+	1202.3.9 = {
+		holder = 202502
+	}
+	1204.1.1 = {
+		holder = 202508
+	}
+	1204.8.11 = {
+		holder = 202032
+	}
+	1217.4.23 = {
+		holder = 202509
+	}
+	1220.1.1 = {
+		holder = 194313
+	}
+	1250.1.1 = {
+		holder = 450801
+	}
+	1290.1.1 = {
+		holder = 450800
+	}
+
+}
+
+# c_ragunda FORMERLY IN c_morarna (barony b_ragunda became its own county; history copied from c_morarna)
+c_ragunda = {
 	760.1.1 = {
 		holder = 194021
 		government = tribal_government
@@ -2831,8 +7419,278 @@ c_helgum = {
 
 }
 
+# c_indal FORMERLY IN c_helgum (barony b_indal became its own county; history copied from c_helgum)
+c_indal = {
+	760.1.1 = {
+		holder = 194021
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 186015
+	}
+	1020.1.1 = {
+		government = feudal_government
+	}
+	1066.1.1 = {
+		holder = 20019
+	}
+	1070.1.2 = {
+		holder = 143129
+	}
+	1130.1.1 = {
+		holder = 143130
+	}
+	1178.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1184.6.15 = {
+		holder = 202500
+	}
+	1202.3.9 = {
+		holder = 202502
+	}
+	1204.1.1 = {
+		holder = 202508
+	}
+	1204.8.11 = {
+		holder = 202032
+	}
+	1217.4.23 = {
+		holder = 202509
+	}
+	1220.1.1 = {
+		holder = 194313
+	}
+	1250.1.1 = {
+		holder = 450801
+	}
+	1290.1.1 = {
+		holder = 450800
+	}
+
+}
+
+# c_finnforsar FORMERLY IN c_helgum (barony b_finnforsar became its own county; history copied from c_helgum)
+c_finnforsar = {
+	760.1.1 = {
+		holder = 194021
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 186015
+	}
+	1020.1.1 = {
+		government = feudal_government
+	}
+	1066.1.1 = {
+		holder = 20019
+	}
+	1070.1.2 = {
+		holder = 143129
+	}
+	1130.1.1 = {
+		holder = 143130
+	}
+	1178.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1184.6.15 = {
+		holder = 202500
+	}
+	1202.3.9 = {
+		holder = 202502
+	}
+	1204.1.1 = {
+		holder = 202508
+	}
+	1204.8.11 = {
+		holder = 202032
+	}
+	1217.4.23 = {
+		holder = 202509
+	}
+	1220.1.1 = {
+		holder = 194313
+	}
+	1250.1.1 = {
+		holder = 450801
+	}
+	1290.1.1 = {
+		holder = 450800
+	}
+
+}
+
+# c_follinge FORMERLY IN c_helgum (barony b_follinge became its own county; history copied from c_helgum)
+c_follinge = {
+	760.1.1 = {
+		holder = 194021
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 186015
+	}
+	1020.1.1 = {
+		government = feudal_government
+	}
+	1066.1.1 = {
+		holder = 20019
+	}
+	1070.1.2 = {
+		holder = 143129
+	}
+	1130.1.1 = {
+		holder = 143130
+	}
+	1178.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1184.6.15 = {
+		holder = 202500
+	}
+	1202.3.9 = {
+		holder = 202502
+	}
+	1204.1.1 = {
+		holder = 202508
+	}
+	1204.8.11 = {
+		holder = 202032
+	}
+	1217.4.23 = {
+		holder = 202509
+	}
+	1220.1.1 = {
+		holder = 194313
+	}
+	1250.1.1 = {
+		holder = 450801
+	}
+	1290.1.1 = {
+		holder = 450800
+	}
+
+}
+
 
 c_harjadalen = {
+	760.1.1 = {
+		holder = 194021
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 186015
+	}
+	1020.1.1 = {
+		government = feudal_government
+	}
+	1066.1.1 = {
+		holder = 102575
+	}
+	1070.1.2 = {
+		holder = 143129
+	}
+	1130.1.1 = {
+		holder = 143130
+	}
+	1178.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1184.6.15 = {
+		holder = 202500
+	}
+	1202.3.9 = {
+		holder = 202502
+	}
+	1204.1.1 = {
+		holder = 202508
+	}
+	1204.8.11 = {
+		holder = 202032
+	}
+	1217.4.23 = {
+		holder = 202509
+	}
+	1220.1.1 = {
+		holder = 194313
+	}
+	1250.1.1 = {
+		holder = 450801
+	}
+	1290.1.1 = {
+		holder = 450800
+	}
+
+}
+
+# c_storsjo FORMERLY IN c_harjadalen (barony b_storsjo became its own county; history copied from c_harjadalen)
+c_storsjo = {
+	760.1.1 = {
+		holder = 194021
+		government = tribal_government
+	}
+	#770.1.1 = {
+	#	holder = 0
+	#}
+	867.1.1 = {
+		holder = 186015
+	}
+	1020.1.1 = {
+		government = feudal_government
+	}
+	1066.1.1 = {
+		holder = 102575
+	}
+	1070.1.2 = {
+		holder = 143129
+	}
+	1130.1.1 = {
+		holder = 143130
+	}
+	1178.1.1 = {
+		holder = 202500 # Sverre Sigurdsson
+	}
+	1184.6.15 = {
+		holder = 202500
+	}
+	1202.3.9 = {
+		holder = 202502
+	}
+	1204.1.1 = {
+		holder = 202508
+	}
+	1204.8.11 = {
+		holder = 202032
+	}
+	1217.4.23 = {
+		holder = 202509
+	}
+	1220.1.1 = {
+		holder = 194313
+	}
+	1250.1.1 = {
+		holder = 450801
+	}
+	1290.1.1 = {
+		holder = 450800
+	}
+
+}
+
+# c_sveg FORMERLY IN c_harjadalen (barony b_sveg became its own county; history copied from c_harjadalen)
+c_sveg = {
 	760.1.1 = {
 		holder = 194021
 		government = tribal_government

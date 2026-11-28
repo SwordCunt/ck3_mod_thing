@@ -100,6 +100,9 @@
 }
 ####b_tafalla
 1889 = { #TAFALLA
+	# culture/faith/rite copied from the capital of c_navarra (barony became its own county)
+	culture = basque
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -110,6 +113,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -129,6 +135,9 @@
 		}
 	}
 
+	1074.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -148,6 +157,9 @@
 }
 ####b_lizarra
 1809 = { #LIZARRA
+	# culture/faith/rite copied from the capital of c_navarra (barony became its own county)
+	culture = basque
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -158,6 +170,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -177,6 +192,9 @@
 		}
 	}
 
+	1074.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -294,6 +312,9 @@
 }
 ####b_logrono
 1810 = { #LOGRONO
+	# culture/faith/rite copied from the capital of c_najera (barony became its own county)
+	culture = basque
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -304,6 +325,12 @@
 		}
 	}
 
+	950.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -320,6 +347,9 @@
 		}
 	}
 
+	1074.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -342,6 +372,9 @@
 }
 ####b_arnedo
 1903 = { #ARNEDO
+	# culture/faith/rite copied from the capital of c_najera (barony became its own county)
+	culture = basque
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -352,6 +385,12 @@
 		}
 	}
 
+	950.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -368,6 +407,9 @@
 		}
 	}
 
+	1074.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -482,8 +524,14 @@
 }
 ####b_tarazona
 1890 = { #TARAZONA
+	# culture/faith/rite copied from the capital of c_tudela (barony became its own county)
+	culture = visigothic
+	rite = roman_rite
 	holding = city_holding
 
+	800.1.1 = {
+		culture = andalusian
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -492,6 +540,13 @@
 		}
 	}
 
+	950.1.1 = {
+		culture = castilian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -508,6 +563,9 @@
 		}
 	}
 
+	1119.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -611,6 +669,9 @@
 }
 ####b_alava
 1808 = { #ALAVA
+	# culture/faith/rite copied from the capital of c_viscaya (barony became its own county)
+	culture = basque
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -627,6 +688,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -644,6 +708,9 @@
 		}
 	}
 
+	1074.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -749,6 +816,9 @@
 }
 ####b_izurum
 1804 = { #IZURUM
+	# culture/faith/rite copied from the capital of c_ipuskoa (barony became its own county)
+	culture = basque
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -759,6 +829,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -772,6 +845,9 @@
 		}
 	}
 
+	1074.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {

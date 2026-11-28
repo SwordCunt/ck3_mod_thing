@@ -39,8 +39,188 @@ c_tyumen = {
 	}
 }
 
+# c_terom FORMERLY IN c_tyumen (barony b_terom became its own county; history copied from c_tyumen)
+c_terom = {
+	#867
+	838.4.16 = {
+		liege = 0
+		holder = 302521	#ficitonal Arnaz Tyumeni
+		government = tribal_government
+	}
+	858.11.15 = {
+		holder = 302522	#ficitonal Osh Tyumeni
+	}
+	908.8.12 = {
+		holder = 302523	#ficitonal Oshmar Tyumeni
+	}
+	
+	#1066
+	1065.9.1 = {
+		holder = 302524	#ficitonal Onika Tyumeni
+	}
+	1084.11.23 = {
+		holder = 302525	#ficitonal Aymort Tyumeni
+	}
+	1131.10.2 = {
+		holder = 302526	#ficitonal Malyy Tyumeni
+	}
+	1145.12.29 = {
+		holder = 302527	#ficitonal Virdyan Tyumeni
+	}
+	1174.8.16 = {
+		holder = 302528	#ficitonal Vokan Tyumeni
+	}
+	1204.5.4 = {
+		holder = 302529	#ficitonal Uchva Tyumeni
+	}
+}
+
+# c_turinsk FORMERLY IN c_tyumen (barony b_turinsk became its own county; history copied from c_tyumen)
+c_turinsk = {
+	#867
+	838.4.16 = {
+		liege = 0
+		holder = 302521	#ficitonal Arnaz Tyumeni
+		government = tribal_government
+	}
+	858.11.15 = {
+		holder = 302522	#ficitonal Osh Tyumeni
+	}
+	908.8.12 = {
+		holder = 302523	#ficitonal Oshmar Tyumeni
+	}
+	
+	#1066
+	1065.9.1 = {
+		holder = 302524	#ficitonal Onika Tyumeni
+	}
+	1084.11.23 = {
+		holder = 302525	#ficitonal Aymort Tyumeni
+	}
+	1131.10.2 = {
+		holder = 302526	#ficitonal Malyy Tyumeni
+	}
+	1145.12.29 = {
+		holder = 302527	#ficitonal Virdyan Tyumeni
+	}
+	1174.8.16 = {
+		holder = 302528	#ficitonal Vokan Tyumeni
+	}
+	1204.5.4 = {
+		holder = 302529	#ficitonal Uchva Tyumeni
+	}
+}
+
+# c_shantoskoye FORMERLY IN c_tyumen (barony b_shantoskoye became its own county; history copied from c_tyumen)
+c_shantoskoye = {
+	#867
+	838.4.16 = {
+		liege = 0
+		holder = 302521	#ficitonal Arnaz Tyumeni
+		government = tribal_government
+	}
+	858.11.15 = {
+		holder = 302522	#ficitonal Osh Tyumeni
+	}
+	908.8.12 = {
+		holder = 302523	#ficitonal Oshmar Tyumeni
+	}
+	
+	#1066
+	1065.9.1 = {
+		holder = 302524	#ficitonal Onika Tyumeni
+	}
+	1084.11.23 = {
+		holder = 302525	#ficitonal Aymort Tyumeni
+	}
+	1131.10.2 = {
+		holder = 302526	#ficitonal Malyy Tyumeni
+	}
+	1145.12.29 = {
+		holder = 302527	#ficitonal Virdyan Tyumeni
+	}
+	1174.8.16 = {
+		holder = 302528	#ficitonal Vokan Tyumeni
+	}
+	1204.5.4 = {
+		holder = 302529	#ficitonal Uchva Tyumeni
+	}
+}
+
 
 c_laia = {
+	#867
+	838.4.16 = {
+		liege = 0
+		holder = 302521	#ficitonal Arnaz Tyumeni
+		government = tribal_government
+	}
+	858.11.15 = {
+		holder = 302522	#ficitonal Osh Tyumeni
+	}
+	908.8.12 = {
+		holder = 302523	#ficitonal Oshmar Tyumeni
+	}
+	
+	#1066
+	1065.9.1 = {
+		holder = 302524	#ficitonal Onika Tyumeni
+	}
+	1084.11.23 = {
+		holder = 302525	#ficitonal Aymort Tyumeni
+	}
+	1131.10.2 = {
+		holder = 302526	#ficitonal Malyy Tyumeni
+	}
+	1145.12.29 = {
+		holder = 302527	#ficitonal Virdyan Tyumeni
+	}
+	1174.8.16 = {
+		holder = 302528	#ficitonal Vokan Tyumeni
+	}
+	1204.5.4 = {
+		holder = 302529	#ficitonal Uchva Tyumeni
+	}
+}
+
+# c_tagil FORMERLY IN c_laia (barony b_tagil became its own county; history copied from c_laia)
+c_tagil = {
+	#867
+	838.4.16 = {
+		liege = 0
+		holder = 302521	#ficitonal Arnaz Tyumeni
+		government = tribal_government
+	}
+	858.11.15 = {
+		holder = 302522	#ficitonal Osh Tyumeni
+	}
+	908.8.12 = {
+		holder = 302523	#ficitonal Oshmar Tyumeni
+	}
+	
+	#1066
+	1065.9.1 = {
+		holder = 302524	#ficitonal Onika Tyumeni
+	}
+	1084.11.23 = {
+		holder = 302525	#ficitonal Aymort Tyumeni
+	}
+	1131.10.2 = {
+		holder = 302526	#ficitonal Malyy Tyumeni
+	}
+	1145.12.29 = {
+		holder = 302527	#ficitonal Virdyan Tyumeni
+	}
+	1174.8.16 = {
+		holder = 302528	#ficitonal Vokan Tyumeni
+	}
+	1204.5.4 = {
+		holder = 302529	#ficitonal Uchva Tyumeni
+	}
+}
+
+# c_deriabinskoye FORMERLY IN c_laia (barony b_deriabinskoye became its own county; history copied from c_laia)
+c_deriabinskoye = {
 	#867
 	838.4.16 = {
 		liege = 0
@@ -111,8 +291,116 @@ c_tabary = {
 	}
 }
 
+# c_tura_kala FORMERLY IN c_tabary (barony b_tura_kala became its own county; history copied from c_tabary)
+c_tura_kala = {
+	#867
+	840.6.11 = {
+		liege = 0
+		holder = 302509	#fictional Arti Tabaryan
+		government = tribal_government
+	}
+	845.9.13 = {
+		holder = 302510	#fictional Yalgava Tabaryan
+	}
+	869.6.16 = {
+		holder = 302511	#fictional Vergava Tabaryan
+	}
+	
+	#1066
+	1065.5.21 = {
+		holder = 302514	#fictional Sarin Tabaryan
+	}
+	1101.8.15 = {
+		holder = 302516	#fictional Nalka Tabaryan
+	}
+	1123.9.5 = {
+		holder = 302517	#fictional Sarin Tabaryan
+	}
+	1131.12.18 = {
+		holder = 302518	#fictional Nalka Tabaryan
+	}
+	1163.6.30 = {
+		holder = 302519	#fictional Chuga Tabaryan
+	}
+	1196.7.19 = {
+		holder = 302520	#fictional Nalka Tabaryan
+	}
+}
+
+# c_oblacas FORMERLY IN c_tabary (barony b_oblacas became its own county; history copied from c_tabary)
+c_oblacas = {
+	#867
+	840.6.11 = {
+		liege = 0
+		holder = 302509	#fictional Arti Tabaryan
+		government = tribal_government
+	}
+	845.9.13 = {
+		holder = 302510	#fictional Yalgava Tabaryan
+	}
+	869.6.16 = {
+		holder = 302511	#fictional Vergava Tabaryan
+	}
+	
+	#1066
+	1065.5.21 = {
+		holder = 302514	#fictional Sarin Tabaryan
+	}
+	1101.8.15 = {
+		holder = 302516	#fictional Nalka Tabaryan
+	}
+	1123.9.5 = {
+		holder = 302517	#fictional Sarin Tabaryan
+	}
+	1131.12.18 = {
+		holder = 302518	#fictional Nalka Tabaryan
+	}
+	1163.6.30 = {
+		holder = 302519	#fictional Chuga Tabaryan
+	}
+	1196.7.19 = {
+		holder = 302520	#fictional Nalka Tabaryan
+	}
+}
+
 
 c_neramkary = {
+	#867
+	840.6.11 = {
+		liege = 0
+		holder = 302509	#fictional Arti Tabaryan
+		government = tribal_government
+	}
+	845.9.13 = {
+		holder = 302510	#fictional Yalgava Tabaryan
+	}
+	869.6.16 = {
+		holder = 302511	#fictional Vergava Tabaryan
+	}
+	
+	#1066
+	1065.5.21 = {
+		holder = 302514	#fictional Sarin Tabaryan
+	}
+	1101.8.15 = {
+		holder = 302516	#fictional Nalka Tabaryan
+	}
+	1123.9.5 = {
+		holder = 302517	#fictional Sarin Tabaryan
+	}
+	1131.12.18 = {
+		holder = 302518	#fictional Nalka Tabaryan
+	}
+	1163.6.30 = {
+		holder = 302519	#fictional Chuga Tabaryan
+	}
+	1196.7.19 = {
+		holder = 302520	#fictional Nalka Tabaryan
+	}
+}
+
+# c_verkhoturye FORMERLY IN c_neramkary (barony b_verkhoturye became its own county; history copied from c_neramkary)
+c_verkhoturye = {
 	#867
 	840.6.11 = {
 		liege = 0
@@ -213,6 +501,72 @@ c_tselym_dalyn = {
 	}
 }
 
+# c_chukas_vosh FORMERLY IN c_tselym_dalyn (barony b_chukas_vosh became its own county; history copied from c_tselym_dalyn)
+c_chukas_vosh = {
+	#867
+	839.7.15 = {
+		liege = d_konda
+		holder = 302483	#fictional Syrka Kondair
+		government = tribal_government
+	}
+	869.8.20 = {
+		holder = 302486	#fictional Viryay Kondair
+	}
+	
+	#1066
+	1041.10.20 = {
+		holder = 302488	#fictional Uchva Kondair
+	}
+	1064.4.21 = {
+		holder = 302491	#fictional Koksha Kondair
+	}
+	1095.5.10 = {
+		holder = 302494	#fictional Spira Kondair
+	}
+	1122.8.11 = {
+		holder = 302495	#fictional Koksha Kondair
+	}
+	1155.7.21 = {
+		holder = 302496	#fictional Spira Kondair
+	}
+	1165.5.13 = {
+		holder = 302497	#fictional Oshypel Kondair
+	}
+}
+
+# c_topar_vosh FORMERLY IN c_tselym_dalyn (barony b_topar_vosh became its own county; history copied from c_tselym_dalyn)
+c_topar_vosh = {
+	#867
+	839.7.15 = {
+		liege = d_konda
+		holder = 302483	#fictional Syrka Kondair
+		government = tribal_government
+	}
+	869.8.20 = {
+		holder = 302486	#fictional Viryay Kondair
+	}
+	
+	#1066
+	1041.10.20 = {
+		holder = 302488	#fictional Uchva Kondair
+	}
+	1064.4.21 = {
+		holder = 302491	#fictional Koksha Kondair
+	}
+	1095.5.10 = {
+		holder = 302494	#fictional Spira Kondair
+	}
+	1122.8.11 = {
+		holder = 302495	#fictional Koksha Kondair
+	}
+	1155.7.21 = {
+		holder = 302496	#fictional Spira Kondair
+	}
+	1165.5.13 = {
+		holder = 302497	#fictional Oshypel Kondair
+	}
+}
+
 
 c_kharam-vosh = {
 	#867
@@ -279,8 +633,143 @@ c_kartauzh = {
 	}
 }
 
+# c_kandiskaya FORMERLY IN c_kartauzh (barony b_kandiskaya became its own county; history copied from c_kartauzh)
+c_kandiskaya = {
+	#867
+	839.7.15 = {
+		liege = d_konda
+		holder = 302483	#fictional Syrka Kondair
+		government = tribal_government
+	}
+	869.8.20 = {
+		holder = 302486	#fictional Viryay Kondair
+	}
+	
+	#1066
+	1041.10.20 = {
+		holder = 302488	#fictional Uchva Kondair
+	}
+	1064.4.21 = {
+		holder = 302491	#fictional Koksha Kondair
+	}
+	1095.5.10 = {
+		holder = 302494	#fictional Spira Kondair
+	}
+	1122.8.11 = {
+		holder = 302495	#fictional Koksha Kondair
+	}
+	1155.7.21 = {
+		holder = 302496	#fictional Spira Kondair
+	}
+	1165.5.13 = {
+		holder = 302497	#fictional Oshypel Kondair
+	}
+}
+
 
 c_pelym = {
+	#867
+	850.3.16 = {
+		liege = 0
+		holder = 302498	#fictional Odeg Pelymis
+		government = tribal_government
+	}
+	870.8.14 = {
+		holder = 302499	#fictional Kezhapa Pelymis
+	}
+	882.4.30 = {
+		holder = 302500	#fictional Shypicha Pelymis
+	}
+	
+	#1066
+	1047.5.25 = {
+		holder = 302501	#fictional Kuoz Pelymis
+	}
+	1064.7.18 = {
+		holder = 302502	#fictional Zyryan Pelymis
+	}
+	1069.4.4 = {
+		holder = 302503	#fictional Zhebeg Pelymis
+	}
+	1079.5.19 = {
+		holder = 302502	#fictional Zyryan Pelymis
+	}
+	1083.9.24 = {
+		holder = 302503	#fictional Zhebeg Pelymis
+	}
+	1086.2.15 = {
+		holder = 302504	#fictional Rateg Pelymis
+	}
+	1086.7.23 = {
+		holder = 302503	#fictional Zhebeg Pelymis
+	}
+	1090.8.17 = {
+		holder = 302504	#fictional Rateg Pelymis
+	}
+	1127.4.9 = {
+		holder = 302505	#fictional Vokan Pelymis
+	}
+	1146.10.15 = {
+		holder = 302506	#fictional Meltsayka Pelymis
+	}
+	1166.11.3 = {
+		holder = 302507	#fictional Chuga Pelymis
+	}
+}
+
+# c_sosva_barony FORMERLY IN c_pelym (barony b_sosva became its own county; history copied from c_pelym)
+c_sosva_barony = {
+	#867
+	850.3.16 = {
+		liege = 0
+		holder = 302498	#fictional Odeg Pelymis
+		government = tribal_government
+	}
+	870.8.14 = {
+		holder = 302499	#fictional Kezhapa Pelymis
+	}
+	882.4.30 = {
+		holder = 302500	#fictional Shypicha Pelymis
+	}
+	
+	#1066
+	1047.5.25 = {
+		holder = 302501	#fictional Kuoz Pelymis
+	}
+	1064.7.18 = {
+		holder = 302502	#fictional Zyryan Pelymis
+	}
+	1069.4.4 = {
+		holder = 302503	#fictional Zhebeg Pelymis
+	}
+	1079.5.19 = {
+		holder = 302502	#fictional Zyryan Pelymis
+	}
+	1083.9.24 = {
+		holder = 302503	#fictional Zhebeg Pelymis
+	}
+	1086.2.15 = {
+		holder = 302504	#fictional Rateg Pelymis
+	}
+	1086.7.23 = {
+		holder = 302503	#fictional Zhebeg Pelymis
+	}
+	1090.8.17 = {
+		holder = 302504	#fictional Rateg Pelymis
+	}
+	1127.4.9 = {
+		holder = 302505	#fictional Vokan Pelymis
+	}
+	1146.10.15 = {
+		holder = 302506	#fictional Meltsayka Pelymis
+	}
+	1166.11.3 = {
+		holder = 302507	#fictional Chuga Pelymis
+	}
+}
+
+# c_totkarak FORMERLY IN c_pelym (barony b_totkarak became its own county; history copied from c_pelym)
+c_totkarak = {
 	#867
 	850.3.16 = {
 		liege = 0
@@ -381,8 +870,143 @@ c_koshuki = {
 	}
 }
 
+# c_alymka FORMERLY IN c_koshuki (barony b_alymka became its own county; history copied from c_koshuki)
+c_alymka = {
+	#867
+	850.3.16 = {
+		liege = 0
+		holder = 302498	#fictional Odeg Pelymis
+		government = tribal_government
+	}
+	870.8.14 = {
+		holder = 302499	#fictional Kezhapa Pelymis
+	}
+	882.4.30 = {
+		holder = 302500	#fictional Shypicha Pelymis
+	}
+	
+	#1066
+	1047.5.25 = {
+		holder = 302501	#fictional Kuoz Pelymis
+	}
+	1064.7.18 = {
+		holder = 302502	#fictional Zyryan Pelymis
+	}
+	1069.4.4 = {
+		holder = 302503	#fictional Zhebeg Pelymis
+	}
+	1079.5.19 = {
+		holder = 302502	#fictional Zyryan Pelymis
+	}
+	1083.9.24 = {
+		holder = 302503	#fictional Zhebeg Pelymis
+	}
+	1086.2.15 = {
+		holder = 302504	#fictional Rateg Pelymis
+	}
+	1086.7.23 = {
+		holder = 302503	#fictional Zhebeg Pelymis
+	}
+	1090.8.17 = {
+		holder = 302504	#fictional Rateg Pelymis
+	}
+	1127.4.9 = {
+		holder = 302505	#fictional Vokan Pelymis
+	}
+	1146.10.15 = {
+		holder = 302506	#fictional Meltsayka Pelymis
+	}
+	1166.11.3 = {
+		holder = 302507	#fictional Chuga Pelymis
+	}
+}
+
+# c_chalbych FORMERLY IN c_koshuki (barony b_chalbych became its own county; history copied from c_koshuki)
+c_chalbych = {
+	#867
+	850.3.16 = {
+		liege = 0
+		holder = 302498	#fictional Odeg Pelymis
+		government = tribal_government
+	}
+	870.8.14 = {
+		holder = 302499	#fictional Kezhapa Pelymis
+	}
+	882.4.30 = {
+		holder = 302500	#fictional Shypicha Pelymis
+	}
+	
+	#1066
+	1047.5.25 = {
+		holder = 302501	#fictional Kuoz Pelymis
+	}
+	1064.7.18 = {
+		holder = 302502	#fictional Zyryan Pelymis
+	}
+	1069.4.4 = {
+		holder = 302503	#fictional Zhebeg Pelymis
+	}
+	1079.5.19 = {
+		holder = 302502	#fictional Zyryan Pelymis
+	}
+	1083.9.24 = {
+		holder = 302503	#fictional Zhebeg Pelymis
+	}
+	1086.2.15 = {
+		holder = 302504	#fictional Rateg Pelymis
+	}
+	1086.7.23 = {
+		holder = 302503	#fictional Zhebeg Pelymis
+	}
+	1090.8.17 = {
+		holder = 302504	#fictional Rateg Pelymis
+	}
+	1127.4.9 = {
+		holder = 302505	#fictional Vokan Pelymis
+	}
+	1146.10.15 = {
+		holder = 302506	#fictional Meltsayka Pelymis
+	}
+	1166.11.3 = {
+		holder = 302507	#fictional Chuga Pelymis
+	}
+}
+
 
 c_kazym = {
+	#867
+	848.1.2 = {
+		liege = 0
+		holder = 302451	#fictional Azeg Kazymid
+		government = tribal_government
+	}
+	880.1.1 = {
+		holder = 302452	#fictional Sektev Kazymid
+	}
+	
+	#1066
+	1055.1.2 = {
+		holder = 302453	#fictional Virdyan Kazymid
+	}
+	1082.7.16 = {
+		holder = 302454	#fictional Pyera Kazymid
+	}
+	1114.1.18 = {
+		holder = 302455	#fictional Rayda Kazymid
+	}
+	1131.1.14 = {
+		holder = 302456	#fictional Vechkas Kazymid
+	}
+	1168.5.24 = {
+		holder = 302457	#fictional Pyera Kazymid
+	}
+	1189.3.22 = {
+		holder = 302458	#fictional Kezhay Kazymid
+	}
+}
+
+# c_yugan FORMERLY IN c_kazym (barony b_yugan became its own county; history copied from c_kazym)
+c_yugan = {
 	#867
 	848.1.2 = {
 		liege = 0
@@ -447,8 +1071,107 @@ c_sosva = {
 	}
 }
 
+# c_belogorye FORMERLY IN c_sosva (barony b_belogorye became its own county; history copied from c_sosva)
+c_belogorye = {
+	#867
+	863.1.2 = {
+		liege = 0
+		holder = 302443	#fictional Hulyen Sosva
+		government = tribal_government
+	}
+	895.5.15 = {
+		holder = 302444	#fictional Rateg Sosva
+	}
+	
+	#1066
+	1062.1.2 = {
+		holder = 302445	#fictional Mosheg Sosva
+	}
+	1090.4.7 = {
+		holder = 302446	#fictional Viryas Sosva
+	}
+	1119.11.20 = {
+		holder = 302447	#fictional Mosheg Sosva
+	}
+	1142.5.7 = {
+		holder = 302448	#fictional Ozhmeg Sosva
+	}
+	1175.4.9 = {
+		holder = 302449	#fictional Malyy Sosva
+	}
+	1207.7.29 = {
+		holder = 302450	#fictional Ozhmeg Sosva
+	}
+}
+
 
 c_koda = {
+	#867
+	866.1.2 = {
+		liege = 0
+		holder = 302459	#fictional Deryab Kodaar
+		government = tribal_government
+	}
+	885.11.28 = {
+		holder = 302460	#fictional Biur Kodaar
+	}
+	
+	#1066
+	1065.1.2 = {
+		holder = 302461	#fictional Ylvan Kodaar
+	}
+	1104.8.25 = {
+		holder = 302462	#fictional Lysko Kodaar
+	}
+	1122.9.15 = {
+		holder = 302463	#fictional Nuyat Kodaar
+	}
+	1159.4.30 = {
+		holder = 302464	#fictional Onika Kodaar
+	}
+	1175.1.11 = {
+		holder = 302465	#fictional Nuyanza Kodaar
+	}
+	1207.2.22 = {
+		holder = 302466	#fictional Irter Kodaar
+	}
+}
+
+# c_atlym FORMERLY IN c_koda (barony b_atlym became its own county; history copied from c_koda)
+c_atlym = {
+	#867
+	866.1.2 = {
+		liege = 0
+		holder = 302459	#fictional Deryab Kodaar
+		government = tribal_government
+	}
+	885.11.28 = {
+		holder = 302460	#fictional Biur Kodaar
+	}
+	
+	#1066
+	1065.1.2 = {
+		holder = 302461	#fictional Ylvan Kodaar
+	}
+	1104.8.25 = {
+		holder = 302462	#fictional Lysko Kodaar
+	}
+	1122.9.15 = {
+		holder = 302463	#fictional Nuyat Kodaar
+	}
+	1159.4.30 = {
+		holder = 302464	#fictional Onika Kodaar
+	}
+	1175.1.11 = {
+		holder = 302465	#fictional Nuyanza Kodaar
+	}
+	1207.2.22 = {
+		holder = 302466	#fictional Irter Kodaar
+	}
+}
+
+# c_karymkary FORMERLY IN c_koda (barony b_karymkary became its own county; history copied from c_koda)
+c_karymkary = {
 	#867
 	866.1.2 = {
 		liege = 0

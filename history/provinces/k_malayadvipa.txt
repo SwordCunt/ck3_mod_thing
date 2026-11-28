@@ -164,6 +164,9 @@
 }
 ####b_SUM_Minanga_Tamwan
 11302 = { #SUM_MINANGA_TAMWAN
+	# culture/faith/rite copied from the capital of c_SUM_palembang (barony became its own county)
+	culture = malay
+	rite = mahayana
 	holding = church_holding
 
 	660.1.1 = {
@@ -240,6 +243,9 @@
 }
 ####b_SUM_Baros
 11303 = { #SUM_BAROS
+	# culture/faith/rite copied from the capital of c_SUM_palembang (barony became its own county)
+	culture = malay
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -288,11 +294,17 @@
 }
 ####b_SUM_Salekar
 11297 = { #SUM_SALEKAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_palembang (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_SUM_Musi
 11298 = { #SUM_MUSI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_palembang (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_SUM_lampung
 ####b_SUM_Tulangbawang
@@ -366,6 +378,9 @@
 }
 ####b_SUM_Menggala
 11307 = { #SUM_MENGGALA
+	# culture/faith/rite copied from the capital of c_SUM_lampung (barony became its own county)
+	culture = malay
+	rite = shaivism
 	holding = church_holding
 
 	867.1.1 = {
@@ -405,6 +420,9 @@
 }
 ####b_SUM_Palas_Pasemah
 11308 = { #SUM_PALAS_PASEMAH
+	# culture/faith/rite copied from the capital of c_SUM_lampung (barony became its own county)
+	culture = malay
+	rite = shaivism
 	holding = city_holding
 	districts = {
 		district = {
@@ -466,11 +484,17 @@
 }
 ####b_SUM_Batu_Betil
 11309 = { #SUM_BATU_BETIL
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_lampung (barony became its own county)
+	culture = malay
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ####b_SUM_Pugong
 11310 = { #SUM_PUGONG
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_lampung (barony became its own county)
+	culture = malay
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ###c_SUM_bangka-belitung
 ####b_SUM_Kota_Kapur
@@ -610,11 +634,17 @@
 }
 ####b_SUM_Tanah_Abang
 11299 = { #SUM_TANAH_ABANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_pasemah (barony became its own county)
+	culture = malay
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ####b_SUM_Pedamaran
 11301 = { #SUM_PEDAMARAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_pasemah (barony became its own county)
+	culture = malay
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ###c_SUM_east_sumatra
 ####b_SUM_Mesuji
@@ -663,7 +693,10 @@
 }
 ####b_SUM_FIC_Rawatimur
 11304 = { #SUM_FIC_RAWATIMUR
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_east_sumatra (barony became its own county)
+	culture = malay
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ##d_SUM_jambi
 ###c_SUM_jambi
@@ -813,6 +846,9 @@
 }
 ####b_SUM_Votabura
 11295 = { #SUM_VOTABURA
+	# culture/faith/rite copied from the capital of c_SUM_jambi (barony became its own county)
+	culture = malay
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -858,15 +894,24 @@
 }
 ####b_SUM_Tungkal
 11288 = { #SUM_TUNGKAL
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_jambi (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_SUM_Tumbesi
 11293 = { #SUM_TUMBESI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_jambi (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_SUM_Jamongas
 11289 = { #SUM_JAMONGAS
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_jambi (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_SUM_dharmasraya
 ####b_SUM_Dharmasraya
@@ -933,11 +978,17 @@
 }
 ####b_SUM_Gudahiri
 11286 = { #SUM_GUDAHIRI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_dharmasraya (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_SUM_Kuala_Kuantan
 11287 = { #SUM_KUALA_KUANTAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_dharmasraya (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_SUM_indragiri
 ####b_SUM_Indragiri
@@ -999,11 +1050,17 @@
 }
 ####b_SUM_Karitang
 11280 = { #SUM_KARITANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_indragiri (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_SUM_Rengat
 11281 = { #SUM_RENGAT
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_indragiri (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_SUM_lingga
 ####b_SUM_Lingga
@@ -1065,6 +1122,9 @@
 }
 ####b_SUM_Kampe
 11279 = { #SUM_KAMPE
+	# culture/faith/rite copied from the capital of c_SUM_lingga (barony became its own county)
+	culture = malay
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1112,7 +1172,10 @@
 }
 ####b_SUM_Tanjungpinang
 11277 = { #SUM_TANJUNGPINANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_lingga (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_SUM_karang_brahi
 ####b_SUM_Karang_Brahi
@@ -1153,11 +1216,17 @@
 }
 ####b_SUM_Teba
 11290 = { #SUM_TEBA
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_karang_brahi (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_SUM_Lahat
 11292 = { #SUM_LAHAT
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_karang_brahi (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ##d_SUM_riau
 ###c_SUM_muara_takus
@@ -1220,6 +1289,9 @@
 }
 ####b_SUM_Pagaruyung
 11284 = { #SUM_PAGARUYUNG
+	# culture/faith/rite copied from the capital of c_SUM_muara_takus (barony became its own county)
+	culture = malay
+	rite = mahayana
 	holding = castle_holding
 
 	867.1.1 = {
@@ -1262,11 +1334,17 @@
 }
 ####b_SUM_Kahwas
 11271 = { #SUM_KAHWAS
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_muara_takus (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_SUM_Kuntu
 11283 = { #SUM_KUNTU
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_muara_takus (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_SUM_kampar
 ####b_SUM_Kampar
@@ -1337,11 +1415,17 @@
 }
 ####b_SUM_Siak
 11273 = { #SUM_SIAK
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_kampar (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_SUM_Boron
 11276 = { #SUM_BORON
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_kampar (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_SUM_rokan
 ####b_SUM_Rokan
@@ -1410,11 +1494,17 @@
 }
 ####b_SUM_Bengkalis
 11268 = { #SUM_BENGKALIS
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_rokan (barony became its own county)
+	culture = malay
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 }
 ####b_SUM_Kalowang
 11266 = { #SUM_KALOWANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_rokan (barony became its own county)
+	culture = malay
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 }
 ###c_SUM_pekanbaru
 ####b_SUM_Pekanbaru
@@ -1456,7 +1546,10 @@
 }
 ####b_SUM_Rokan_Hilir
 11265 = { #SUM_ROKAN_HILIR
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_pekanbaru (barony became its own county)
+	culture = malay
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 }
 ###c_SUM_meranti
 ####b_SUM_Suir
@@ -1496,7 +1589,10 @@
 }
 ####b_SUM_Selat_Panjang
 11275 = { #SUM_SELAT_PANJANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_meranti (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ##d_SUM_aceh
 ###c_SUM_lambri
@@ -1562,6 +1658,9 @@
 }
 ####b_SUM_Barat
 11253 = { #SUM_BARAT
+	# culture/faith/rite copied from the capital of c_SUM_lambri (barony became its own county)
+	culture = acehnese
+	rite = shaivism
 	holding = city_holding
 
 	867.1.1 = {
@@ -1581,6 +1680,7 @@
 	}
 
 	1178.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = villages_district
@@ -1594,6 +1694,9 @@
 }
 ####b_SUM_Samudra
 11255 = { #SUM_SAMUDRA
+	# culture/faith/rite copied from the capital of c_SUM_lambri (barony became its own county)
+	culture = acehnese
+	rite = shaivism
 	holding = church_holding
 
 	867.1.1 = {
@@ -1613,6 +1716,7 @@
 	}
 
 	1178.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = villages_district
@@ -1626,7 +1730,13 @@
 }
 ####b_SUM_Pasai
 11256 = { #SUM_PASAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_lambri (barony became its own county)
+	culture = acehnese
+	rite = shaivism
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_SUM_barus
 ####b_SUM_Barus
@@ -1705,6 +1815,9 @@
 }
 ####b_SUM_Singkil
 11319 = { #SUM_SINGKIL
+	# culture/faith/rite copied from the capital of c_SUM_barus (barony became its own county)
+	culture = acehnese
+	rite = vajrayana
 	holding = city_holding
 	special_district_slot = suvarnadvipa_mines_01_district
 
@@ -1755,11 +1868,17 @@
 }
 ####b_SUM_Tripa
 11320 = { #SUM_TRIPA
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_barus (barony became its own county)
+	culture = acehnese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 }
 ####b_SUM_Calang
 11321 = { #SUM_CALANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_barus (barony became its own county)
+	culture = acehnese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 }
 ###c_SUM_panai
 ####b_SUM_Panai
@@ -1821,6 +1940,9 @@
 }
 ####b_SUM_Kemang
 11261 = { #SUM_KEMANG
+	# culture/faith/rite copied from the capital of c_SUM_panai (barony became its own county)
+	culture = malay
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1875,11 +1997,17 @@
 }
 ####b_SUM_Bahal
 11264 = { #SUM_BAHAL
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_panai (barony became its own county)
+	culture = malay
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 }
 ####b_SUM_Tanjung
 11262 = { #SUM_TANJUNG
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_panai (barony became its own county)
+	culture = malay
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 }
 ###c_SUM_perlak
 ####b_SUM_Perlak
@@ -1942,6 +2070,9 @@
 }
 ####b_SUM_Medan
 11259 = { #SUM_MEDAN
+	# culture/faith/rite copied from the capital of c_SUM_perlak (barony became its own county)
+	culture = acehnese
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1964,6 +2095,7 @@
 	}
 
 	1178.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = villages_district
@@ -1975,11 +2107,23 @@
 }
 ####b_SUM_Aru
 11260 = { #SUM_ARU
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_perlak (barony became its own county)
+	culture = acehnese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_SUM_Tamiang
 11258 = { #SUM_TAMIANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_perlak (barony became its own county)
+	culture = acehnese
+	rite = vajrayana
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = hanafi
+	}
 }
 ##d_SUM_minangkabau
 ###c_SUM_minangkabau
@@ -2049,17 +2193,26 @@
 }
 ####b_SUM_Batan
 11317 = { #SUM_BATAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_minangkabau (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_SUM_Tiku
 11316 = { #SUM_TIKU
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_minangkabau (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ##d_nias
 ###c_mentawai
 ####b_batu
 12823 = { #BATU
-	holding = none
+	# culture/faith/rite copied from the capital of c_mentawai (barony became its own county)
+	culture = nakkavaram
+	rite = bilikuism
+	holding = castle_holding # formerly empty
 }
 ####b_siberut
 
@@ -2116,7 +2269,10 @@
 }
 ####b_sipura
 12825 = { #SIPURA
-	holding = none
+	# culture/faith/rite copied from the capital of c_mentawai (barony became its own county)
+	culture = nakkavaram
+	rite = bilikuism
+	holding = castle_holding # formerly empty
 }
 ###c_nias
 ####b_nias
@@ -2159,7 +2315,10 @@
 }
 ####b_simeulue
 11252 = { #SIMEULUE
-	holding = none
+	# culture/faith/rite copied from the capital of c_nias (barony became its own county)
+	culture = nakkavaram
+	rite = bilikuism
+	holding = castle_holding # formerly empty
 }
 ##d_SUM_minangkabau
 ###c_SUM_bengkulu
@@ -2218,7 +2377,10 @@
 }
 ####b_SUM_Andalas
 11311 = { #SUM_ANDALAS
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_bengkulu (barony became its own county)
+	culture = malay
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }
 ###c_SUM_riak_nan_berbedur
 ####b_SUM_Inderajati
@@ -2258,5 +2420,8 @@
 }
 ####b_SUM_Muko_Muko
 11313 = { #SUM_MUKO_MUKO
-	holding = none
+	# culture/faith/rite copied from the capital of c_SUM_riak_nan_berbedur (barony became its own county)
+	culture = malay
+	rite = hantuism
+	holding = castle_holding # formerly empty
 }

@@ -1237,6 +1237,9 @@
 }
 ####b_sheopur
 3338 = { #SHEOPUR
+	# culture/faith/rite copied from the capital of c_ranthambore (barony became its own county)
+	culture = rajput
+	rite = digambara
 
 	# Misc
 
@@ -1289,6 +1292,8 @@
 ###c_gwalior
 ####b_narwar
 3339 = { #NARWAR
+	# culture/faith/rite copied from the capital of c_gwalior (barony became its own county)
+	culture = hindustani
 	rite = shaivism
 
 	# Misc
@@ -1345,6 +1350,9 @@
 }
 ####b_sabalgarh
 3340 = { #SABALGARH
+	# culture/faith/rite copied from the capital of c_gwalior (barony became its own county)
+	culture = hindustani
+	rite = shaivism
 
 	# Misc
 
@@ -1394,6 +1402,9 @@
 }
 ####b_dabra
 3341 = { #DABRA
+	# culture/faith/rite copied from the capital of c_gwalior (barony became its own county)
+	culture = hindustani
+	rite = shaivism
 
 	# Misc
 
@@ -1486,6 +1497,9 @@
 }
 ####b_ranakpur
 3343 = { #RANAKPUR
+	# culture/faith/rite copied from the capital of c_naddula (barony became its own county)
+	culture = rajput
+	rite = digambara
 
 	# Misc
 
@@ -1532,6 +1546,8 @@
 ###c_ranthambore
 ####b_gangapur
 3344 = { #GANGAPUR
+	# culture/faith/rite copied from the capital of c_ranthambore (barony became its own county)
+	culture = rajput
 	rite = svetambara
 
 	# Misc
@@ -1584,6 +1600,8 @@
 ###c_naddula
 ####b_bhilwara
 3345 = { #BHILWARA
+	# culture/faith/rite copied from the capital of c_naddula (barony became its own county)
+	culture = rajput
 	rite = svetambara
 
 	# Misc
@@ -1631,6 +1649,8 @@
 ###c_ranthambore
 ####b_mandrael
 3346 = { #MANDRAEL
+	# culture/faith/rite copied from the capital of c_ranthambore (barony became its own county)
+	culture = rajput
 	rite = svetambara
 
 	# Misc
@@ -1640,6 +1660,8 @@
 ###c_ajayameru
 ####b_ajayameru
 3347 = { #AJAYAMERU
+	# culture/faith/rite copied from the capital of c_ajayameru (barony became its own county)
+	culture = rajput
 	rite = shaivism
 
 	# Misc
@@ -1749,6 +1771,9 @@
 }
 ####b_dhanop
 3348 = { #DHANOP
+	# culture/faith/rite copied from the capital of c_ajayameru (barony became its own county)
+	culture = rajput
+	rite = digambara
 
 	# Misc
 
@@ -1798,6 +1823,9 @@
 }
 ####b_pushkar
 3349 = { #PUSHKAR
+	# culture/faith/rite copied from the capital of c_ajayameru (barony became its own county)
+	culture = rajput
+	rite = digambara
 
 	# Misc
 
@@ -1807,6 +1835,8 @@
 ###c_satyapura
 ####b_kasara
 3385 = { #KASARA
+	# culture/faith/rite copied from the capital of c_satyapura (barony became its own county)
+	culture = rajput
 	rite = digambara
 
 	# Misc
@@ -1866,16 +1896,21 @@
 }
 ####b_kiratakupa
 3386 = { #KIRATAKUPA
+	# culture/faith/rite copied from the capital of c_satyapura (barony became its own county)
+	culture = rajput
+	rite = digambara
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_ludrava
 ####b_jaisalmer
 3387 = { #JAISALMER
+	# culture/faith/rite copied from the capital of c_ludrava (barony became its own county)
+	culture = rajput
 	rite = digambara
 	holding = castle_holding
 
@@ -1920,6 +1955,9 @@
 }
 ####b_phalavardhika
 3388 = { #PHALAVARDHIKA
+	# culture/faith/rite copied from the capital of c_ludrava (barony became its own county)
+	culture = rajput
+	rite = digambara
 
 	# Misc
 
@@ -1966,6 +2004,9 @@
 }
 ####b_juna_barmer
 3389 = { #JUNA_BARMER
+	# culture/faith/rite copied from the capital of c_ludrava (barony became its own county)
+	culture = rajput
+	rite = digambara
 
 	# Misc
 
@@ -2012,6 +2053,8 @@
 ###c_vikramapura
 ####b_kolayat
 3476 = { #KOLAYAT
+	# culture/faith/rite copied from the capital of c_vikramapura (barony became its own county)
+	culture = rajput
 	rite = digambara
 
 	# Misc
@@ -2049,6 +2092,8 @@
 ###c_reni
 ####b_dadrewa
 3477 = { #DADREWA
+	# culture/faith/rite copied from the capital of c_reni (barony became its own county)
+	culture = rajput
 	rite = kalikula_shaktism
 
 	# Misc
@@ -2094,6 +2139,8 @@
 ###c_nagauda
 ####b_ladnu
 3478 = { #LADNU
+	# culture/faith/rite copied from the capital of c_nagauda (barony became its own county)
+	culture = rajput
 	rite = shaivism
 
 	# Misc
@@ -2135,6 +2182,9 @@
 }
 ####b_kuchaman
 3479 = { #KUCHAMAN
+	# culture/faith/rite copied from the capital of c_nagauda (barony became its own county)
+	culture = rajput
+	rite = digambara
 
 	# Misc
 
@@ -2167,6 +2217,9 @@
 }
 ####b_makrana
 3480 = { #MAKRANA
+	# culture/faith/rite copied from the capital of c_nagauda (barony became its own county)
+	culture = rajput
+	rite = digambara
 
 	# Misc
 
@@ -2176,6 +2229,8 @@
 ###c_vairata
 ####b_vairata
 3481 = { #VAIRATA
+	# culture/faith/rite copied from the capital of c_vairata (barony became its own county)
+	culture = rajput
 	rite = kalikula_shaktism
 
 	# Misc
@@ -2231,6 +2286,9 @@
 }
 ####b_sanganer
 3482 = { #SANGANER
+	# culture/faith/rite copied from the capital of c_vairata (barony became its own county)
+	culture = rajput
+	rite = kalikula_shaktism
 
 	# Misc
 
@@ -2292,6 +2350,9 @@
 }
 ####b_amer
 3483 = { #AMER
+	# culture/faith/rite copied from the capital of c_vairata (barony became its own county)
+	culture = rajput
+	rite = kalikula_shaktism
 
 	# Misc
 
@@ -2301,6 +2362,8 @@
 ###c_mandavyapura
 ####b_osian
 3484 = { #OSIAN
+	# culture/faith/rite copied from the capital of c_mandavyapura (barony became its own county)
+	culture = rajput
 	rite = shaivism
 
 	# Misc
@@ -2351,6 +2414,9 @@
 }
 ####b_sanderaka
 3485 = { #SANDERAKA
+	# culture/faith/rite copied from the capital of c_mandavyapura (barony became its own county)
+	culture = rajput
+	rite = digambara
 
 	# Misc
 
@@ -2394,6 +2460,9 @@
 }
 ####b_siwana
 3486 = { #SIWANA
+	# culture/faith/rite copied from the capital of c_mandavyapura (barony became its own county)
+	culture = rajput
+	rite = digambara
 
 	# Misc
 
@@ -2402,6 +2471,8 @@
 ###c_medantaka
 ####b_purnatallakapura
 3487 = { #PURNATALLAKAPURA
+	# culture/faith/rite copied from the capital of c_medantaka (barony became its own county)
+	culture = rajput
 	rite = svetambara
 
 	# Misc
@@ -2455,6 +2526,8 @@
 ###c_godwad
 ####b_jalor
 3488 = { #JALOR
+	# culture/faith/rite copied from the capital of c_godwad (barony became its own county)
+	culture = rajput
 	rite = svetambara
 
 	# Misc
@@ -2506,6 +2579,9 @@
 }
 ####b_bhillamala
 3489 = { #BHILLAMALA
+	# culture/faith/rite copied from the capital of c_godwad (barony became its own county)
+	culture = rajput
+	rite = digambara
 
 	# Misc
 
@@ -2550,6 +2626,9 @@
 }
 ####b_achalgarh
 3490 = { #ACHALGARH
+	# culture/faith/rite copied from the capital of c_godwad (barony became its own county)
+	culture = rajput
+	rite = digambara
 
 	# Misc
 
@@ -2559,6 +2638,8 @@
 ###c_medapata
 ####b_eklingji
 3491 = { #EKLINGJI
+	# culture/faith/rite copied from the capital of c_medapata (barony became its own county)
+	culture = rajput
 	rite = shaivism
 
 	# Misc
@@ -2614,6 +2695,9 @@
 }
 ####b_nagahrada
 3492 = { #NAGAHRADA
+	# culture/faith/rite copied from the capital of c_medapata (barony became its own county)
+	culture = rajput
+	rite = digambara
 
 	# Misc
 
@@ -2675,6 +2759,9 @@
 }
 ####b_rishabhdeo
 3493 = { #RISHABHDEO
+	# culture/faith/rite copied from the capital of c_medapata (barony became its own county)
+	culture = rajput
+	rite = digambara
 
 	# Misc
 
@@ -2682,6 +2769,9 @@
 }
 ####b_jagadamba
 3494 = { #JAGADAMBA
+	# culture/faith/rite copied from the capital of c_medapata (barony became its own county)
+	culture = rajput
+	rite = digambara
 
 	# Misc
 
@@ -2690,6 +2780,8 @@
 ###c_chitrakut
 ####b_rampura
 3495 = { #RAMPURA
+	# culture/faith/rite copied from the capital of c_chitrakut (barony became its own county)
+	culture = rajput
 	rite = vaishnavism
 
 	# Misc
@@ -2743,6 +2835,9 @@
 }
 ####b_baroli
 3496 = { #BAROLI
+	# culture/faith/rite copied from the capital of c_chitrakut (barony became its own county)
+	culture = rajput
+	rite = vaishnavism
 
 	# Misc
 
@@ -2804,6 +2899,9 @@
 }
 ####b_bhainsrorgarh
 3497 = { #BHAINSRORGARH
+	# culture/faith/rite copied from the capital of c_chitrakut (barony became its own county)
+	culture = rajput
+	rite = vaishnavism
 
 	# Misc
 
@@ -2812,6 +2910,8 @@
 ###c_kota
 ####b_ramgarh
 3498 = { #RAMGARH
+	# culture/faith/rite copied from the capital of c_kota (barony became its own county)
+	culture = rajput
 	rite = svetambara
 
 	# Misc
@@ -2867,6 +2967,9 @@
 }
 ####b_bundi
 3499 = { #BUNDI
+	# culture/faith/rite copied from the capital of c_kota (barony became its own county)
+	culture = rajput
+	rite = digambara
 
 	# Misc
 
@@ -3013,6 +3116,9 @@
 }
 ####b_khaluvana
 3969 = { #KHALUVANA
+	# culture/faith/rite copied from the capital of c_sakarai (barony became its own county)
+	culture = rajput
+	rite = kalikula_shaktism
 
 	# Misc
 

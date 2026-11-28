@@ -314,6 +314,9 @@
 }
 ####b_chioggia
 2504 = { #CHIOGGIA
+	# culture/faith/rite copied from the capital of c_veneto (barony became its own county)
+	culture = cisalpine
+	rite = roman_rite
 	holding = city_holding
 	districts = {
 		district = {
@@ -333,6 +336,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -375,5 +381,11 @@
 }
 ####b_malamacco
 8767 = { #MALAMACCO
-	holding = none
+	# culture/faith/rite copied from the capital of c_veneto (barony became its own county)
+	culture = cisalpine
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }

@@ -88,6 +88,11 @@ e_japan = {
 					
 					color = { 84 9 11 }
 				}
+			}
+
+			c_uji = { # formerly barony of c_yamashiro
+				color = { 48 30 21 }
+
 				b_uji = {
 					province = 10604
 					
@@ -103,11 +108,21 @@ e_japan = {
 					
 					color = { 36 21 19 }
 				}
+			}
+
+			c_watanabe = { # formerly barony of c_settsu
+				color = { 78 15 18 }
+
 				b_watanabe = {
 					province = 10599
 					
 					color = { 74 19 15 }
 				}
+			}
+
+			c_nose = { # formerly barony of c_settsu; barony was formerly empty, castle holding added
+				color = { 72 75 74 }
+
 				b_nose = {
 					province = 10600
 					
@@ -123,16 +138,31 @@ e_japan = {
 					
 					color = { 62 31 28 }
 				}
+			}
+
+			c_kofuku_ji = { # formerly barony of c_yamato
+				color = { 128 105 107 }
+
 				b_kofuku_ji = {
 					province = 10609
 					
 					color = { 138 97 99 }
 				}
+			}
+
+			c_omine = { # formerly barony of c_yamato; barony was formerly empty, castle holding added
+				color = { 132 59 64 }
+
 				b_omine = {
 					province = 10610
 					
 					color = { 135 60 60 }
 				}
+			}
+
+			c_totsukawa = { # formerly barony of c_yamato; barony was formerly empty, castle holding added
+				color = { 168 152 149 }
+
 				b_totsukawa = {
 					province = 10611
 					
@@ -148,11 +178,21 @@ e_japan = {
 					
 					color = { 149 43 44 }
 				}
+			}
+
+			c_otori = { # formerly barony of c_kawachi
+				color = { 76 35 31 }
+
 				b_otori = {
 					province = 10601
 					
 					color = { 69 30 24 }
 				}
+			}
+
+			c_izumi = { # formerly barony of c_kawachi; barony was formerly empty, castle holding added
+				color = { 152 14 7 }
+
 				b_izumi = {
 					province = 10602
 					
@@ -178,21 +218,41 @@ e_japan = {
 					
 					color = { 82 23 22 }
 				}
+			}
+
+			c_ishizuchi = { # formerly barony of c_iyo
+				color = { 48 40 24 }
+
 				b_ishizuchi = {
 					province = 10507
 					
 					color = { 53 31 33 }
 				}
+			}
+
+			c_uma = { # formerly barony of c_iyo; barony was formerly empty, castle holding added
+				color = { 103 60 74 }
+
 				b_uma = {
 					province = 10508
 					
 					color = { 110 70 67 }
 				}
+			}
+
+			c_kita_iyo = { # formerly barony of c_iyo; barony was formerly empty, castle holding added
+				color = { 101 11 8 }
+
 				b_kita_iyo = {
 					province = 10509
 					
 					color = { 109 5 4 }
 				}
+			}
+
+			c_uwa = { # formerly barony of c_iyo; barony was formerly empty, castle holding added
+				color = { 131 55 51 }
+
 				b_uwa = {
 					province = 10510
 					
@@ -208,16 +268,31 @@ e_japan = {
 					
 					color = { 177 76 94 }
 				}
+			}
+
+			c_tsurugi = { # formerly barony of c_awa
+				color = { 232 20 40 }
+
 				b_tsurugi = {
 					province = 10513
 					
 					color = { 226 15 31 }
 				}
+			}
+
+			c_kaifu = { # formerly barony of c_awa; barony was formerly empty, castle holding added
+				color = { 106 0 0 }
+
 				b_kaifu = {
 					province = 10512
 					
 					color = { 103 2 5 }
 				}
+			}
+
+			c_naka_awa = { # formerly barony of c_awa; barony was formerly empty, castle holding added
+				color = { 175 31 41 }
+
 				b_naka_awa = {
 					province = 10514
 					
@@ -233,11 +308,21 @@ e_japan = {
 					
 					color = { 205 29 62 }
 				}
+			}
+
+			c_kotohira = { # formerly barony of c_sanuki
+				color = { 115 61 68 }
+
 				b_kotohira = {
 					province = 10517
 					
 					color = { 109 67 73 }
 				}
+			}
+
+			c_sangawa = { # formerly barony of c_sanuki; barony was formerly empty, castle holding added
+				color = { 236 124 150 }
+
 				b_sangawa = {
 					province = 10516
 					
@@ -253,21 +338,41 @@ e_japan = {
 					
 					color = { 98 33 36 }
 				}
+			}
+
+			c_kami = { # formerly barony of c_tosa; barony was formerly empty, castle holding added
+				color = { 131 12 0 }
+
 				b_kami = {
 					province = 10502
 					
 					color = { 132 10 0 }
 				}
+			}
+
+			c_aki_barony = { # formerly barony of c_tosa; barony was formerly empty, castle holding added
+				color = { 43 26 22 }
+
 				b_aki = {
 					province = 10503
 					
 					color = { 37 19 18 }
 				}
+			}
+
+			c_takaoka = { # formerly barony of c_tosa; barony was formerly empty, castle holding added
+				color = { 153 93 99 }
+
 				b_takaoka = {
 					province = 10504
 					
 					color = { 159 98 100 }
 				}
+			}
+
+			c_hata = { # formerly barony of c_tosa; barony was formerly empty, castle holding added
+				color = { 170 77 62 }
+
 				b_hata = {
 					province = 10505
 					
@@ -283,21 +388,41 @@ e_japan = {
 					
 					color = { 120 28 21 }
 				}
+			}
+
+			c_kongobu_ji = { # formerly barony of c_kii
+				color = { 247 0 13 }
+
 				b_kongobu_ji = {
 					province = 10615
 					
 					color = { 247 6 12 }
 				}
+			}
+
+			c_hidaka = { # formerly barony of c_kii; barony was formerly empty, castle holding added
+				color = { 255 118 89 }
+
 				b_hidaka = {
 					province = 10616
 					
 					color = { 246 113 99 }
 				}
+			}
+
+			c_muro = { # formerly barony of c_kii; barony was formerly empty, castle holding added
+				color = { 173 22 17 }
+
 				b_muro = {
 					province = 10617
 					
 					color = { 175 25 11 }
 				}
+			}
+
+			c_kumano = { # formerly barony of c_kii
+				color = { 196 66 85 }
+
 				b_kumano = {
 					province = 10618
 					
@@ -333,11 +458,21 @@ e_japan = {
 					
 					color = { 250 61 76 }
 				}
+			}
+
+			c_funai = { # formerly barony of c_tanba; barony was formerly empty, castle holding added
+				color = { 112 49 51 }
+
 				b_funai = {
 					province = 10640
 					
 					color = { 120 51 61 }
 				}
+			}
+
+			c_hikami = { # formerly barony of c_tanba; barony was formerly empty, castle holding added
+				color = { 146 0 22 }
+
 				b_hikami = {
 					province = 10639
 					
@@ -353,11 +488,21 @@ e_japan = {
 					
 					color = { 71 2 14 }
 				}
+			}
+
+			c_kinosaki = { # formerly barony of c_tajima; barony was formerly empty, castle holding added
+				color = { 132 7 24 }
+
 				b_kinosaki = {
 					province = 10634
 					
 					color = { 123 5 17 }
 				}
+			}
+
+			c_asago = { # formerly barony of c_tajima; barony was formerly empty, castle holding added
+				color = { 121 48 55 }
+
 				b_asago = {
 					province = 10633
 					
@@ -373,11 +518,21 @@ e_japan = {
 					
 					color = { 220 147 152 }
 				}
+			}
+
+			c_yakami = { # formerly barony of c_inaba; barony was formerly empty, castle holding added
+				color = { 104 46 72 }
+
 				b_yakami = {
 					province = 10631
 					
 					color = { 104 53 62 }
 				}
+			}
+
+			c_takakusa = { # formerly barony of c_inaba; barony was formerly empty, castle holding added
+				color = { 181 88 96 }
+
 				b_takakusa = {
 					province = 10632
 					
@@ -393,6 +548,11 @@ e_japan = {
 					
 					color = { 194 112 123 }
 				}
+			}
+
+			c_kasa_tango = { # formerly barony of c_tango; barony was formerly empty, castle holding added
+				color = { 240 28 29 }
+
 				b_kasa_tango = {
 					province = 10636
 					
@@ -418,16 +578,31 @@ e_japan = {
 					
 					color = { 117 89 93 }
 				}
+			}
+
+			c_kizuki_taisha = { # formerly barony of c_izumo
+				color = { 198 161 155 }
+
 				b_kizuki_taisha = {
 					province = 10623
 					
 					color = { 191 161 162 }
 				}
+			}
+
+			c_shimane = { # formerly barony of c_izumo
+				color = { 173 111 115 }
+
 				b_shimane = {
 					province = 10624
 					
 					color = { 180 116 116 }
 				}
+			}
+
+			c_nita = { # formerly barony of c_izumo; barony was formerly empty, castle holding added
+				color = { 60 46 40 }
+
 				b_nita = {
 					province = 10625
 					
@@ -443,16 +618,31 @@ e_japan = {
 					
 					color = { 56 32 34 }
 				}
+			}
+
+			c_kanoashi = { # formerly barony of c_iwami; barony was formerly empty, castle holding added
+				color = { 104 93 78 }
+
 				b_kanoashi = {
 					province = 10619
 					
 					color = { 106 83 85 }
 				}
+			}
+
+			c_mino_barony = { # formerly barony of c_iwami; barony was formerly empty, castle holding added
+				color = { 111 56 59 }
+
 				b_mino = {
 					province = 10620
 					
 					color = { 117 53 66 }
 				}
+			}
+
+			c_ochi = { # formerly barony of c_iwami; barony was formerly empty, castle holding added
+				color = { 18 19 15 }
+
 				b_ochi = {
 					province = 10622
 					
@@ -468,11 +658,21 @@ e_japan = {
 					
 					color = { 95 29 33 }
 				}
+			}
+
+			c_daisen = { # formerly barony of c_hoki
+				color = { 174 113 113 }
+
 				b_daisen = {
 					province = 10628
 					
 					color = { 169 107 117 }
 				}
+			}
+
+			c_hino = { # formerly barony of c_hoki; barony was formerly empty, castle holding added
+				color = { 155 52 52 }
+
 				b_hino = {
 					province = 10629
 					
@@ -508,16 +708,31 @@ e_japan = {
 					
 					color = { 36 21 22 }
 				}
+			}
+
+			c_itsukushima = { # formerly barony of c_aki
+				color = { 47 55 43 }
+
 				b_itsukushima = {
 					province = 10576
 					
 					color = { 56 50 51 }
 				}
+			}
+
+			c_yamagata = { # formerly barony of c_aki; barony was formerly empty, castle holding added
+				color = { 54 18 44 }
+
 				b_yamagata = {
 					province = 10574
 					
 					color = { 56 28 34 }
 				}
+			}
+
+			c_takada = { # formerly barony of c_aki; barony was formerly empty, castle holding added
+				color = { 11 17 11 }
+
 				b_takada = {
 					province = 10577
 					
@@ -533,16 +748,31 @@ e_japan = {
 					
 					color = { 44 20 21 }
 				}
+			}
+
+			c_mitsugi = { # formerly barony of c_bingo
+				color = { 92 13 0 }
+
 				b_mitsugi = {
 					province = 10578
 					
 					color = { 86 11 6 }
 				}
+			}
+
+			c_konu = { # formerly barony of c_bingo; barony was formerly empty, castle holding added
+				color = { 97 75 57 }
+
 				b_konu = {
 					province = 10580
 					
 					color = { 97 67 67 }
 				}
+			}
+
+			c_mikami = { # formerly barony of c_bingo; barony was formerly empty, castle holding added
+				color = { 97 49 52 }
+
 				b_mikami = {
 					province = 10581
 					
@@ -558,16 +788,31 @@ e_japan = {
 					
 					color = { 43 34 36 }
 				}
+			}
+
+			c_asa = { # formerly barony of c_nagato; barony was formerly empty, castle holding added
+				color = { 94 86 88 }
+
 				b_asa = {
 					province = 10567
 					
 					color = { 88 80 81 }
 				}
+			}
+
+			c_otsu = { # formerly barony of c_nagato; barony was formerly empty, castle holding added
+				color = { 75 51 63 }
+
 				b_otsu = {
 					province = 10569
 					
 					color = { 73 55 57 }
 				}
+			}
+
+			c_abu = { # formerly barony of c_nagato; barony was formerly empty, castle holding added
+				color = { 19 9 15 }
+
 				b_abu = {
 					province = 10568
 					
@@ -583,16 +828,31 @@ e_japan = {
 					
 					color = { 56 30 36 }
 				}
+			}
+
+			c_tsuno = { # formerly barony of c_suo; barony was formerly empty, castle holding added
+				color = { 105 76 84 }
+
 				b_tsuno = {
 					province = 10573
 					
 					color = { 100 82 84 }
 				}
+			}
+
+			c_kumage = { # formerly barony of c_suo; barony was formerly empty, castle holding added
+				color = { 98 37 38 }
+
 				b_kumage = {
 					province = 10572
 					
 					color = { 98 29 48 }
 				}
+			}
+
+			c_kuga = { # formerly barony of c_suo
+				color = { 27 10 9 }
+
 				b_kuga = {
 					province = 10571
 					
@@ -618,21 +878,41 @@ e_japan = {
 					
 					color = { 172 146 145 }
 				}
+			}
+
+			c_ibo = { # formerly barony of c_harima
+				color = { 99 64 71 }
+
 				b_ibo = {
 					province = 10593
 					
 					color = { 89 64 65 }
 				}
+			}
+
+			c_akashi = { # formerly barony of c_harima
+				color = { 222 137 150 }
+
 				b_akashi = {
 					province = 10595
 					
 					color = { 226 145 148 }
 				}
+			}
+
+			c_shiso = { # formerly barony of c_harima; barony was formerly empty, castle holding added
+				color = { 234 209 212 }
+
 				b_shiso = {
 					province = 10596
 					
 					color = { 229 207 204 }
 				}
+			}
+
+			c_taka = { # formerly barony of c_harima; barony was formerly empty, castle holding added
+				color = { 147 96 104 }
+
 				b_taka = {
 					province = 10597
 					
@@ -648,11 +928,21 @@ e_japan = {
 					
 					color = { 182 106 102 }
 				}
+			}
+
+			c_kibitsu = { # formerly barony of c_bitchu
+				color = { 254 112 111 }
+
 				b_kibitsu = {
 					province = 10584
 					
 					color = { 250 110 103 }
 				}
+			}
+
+			c_tetta = { # formerly barony of c_bitchu; barony was formerly empty, castle holding added
+				color = { 245 186 183 }
+
 				b_tetta = {
 					province = 10585
 					
@@ -668,6 +958,11 @@ e_japan = {
 					
 					color = { 154 115 120 }
 				}
+			}
+
+			c_oku = { # formerly barony of c_bizen
+				color = { 238 226 212 }
+
 				b_oku = {
 					province = 10587
 					
@@ -683,11 +978,21 @@ e_japan = {
 					
 					color = { 127 88 84 }
 				}
+			}
+
+			c_mashima = { # formerly barony of c_mimasaka; barony was formerly empty, castle holding added
+				color = { 53 24 29 }
+
 				b_mashima = {
 					province = 10590
 					
 					color = { 60 28 27 }
 				}
+			}
+
+			c_aida = { # formerly barony of c_mimasaka; barony was formerly empty, castle holding added
+				color = { 125 47 40 }
+
 				b_aida = {
 					province = 10591
 					
@@ -725,16 +1030,31 @@ e_japan = {
 
 					color = { 151 77 108 }
 				}
+			}
+
+			c_katori = { # formerly barony of c_shimosa
+				color = { 238 71 144 }
+
 				b_katori = {
 					province = 10769
 
 					color = { 246 62 153 }
 				}
+			}
+
+			c_chiba = { # formerly barony of c_shimosa
+				color = { 253 166 199 }
+
 				b_chiba = {
 					province = 10768
 
 					color = { 244 162 199 }
 				}
+			}
+
+			c_inba = { # formerly barony of c_shimosa; barony was formerly empty, castle holding added
+				color = { 216 103 156 }
+
 				b_inba = {
 					province = 10721
 
@@ -750,21 +1070,41 @@ e_japan = {
 
 					color = { 161 40 85 }
 				}
+			}
+
+			c_kashima_hitachi = { # formerly barony of c_hitachi
+				color = { 226 14 72 }
+
 				b_kashima_hitachi = {
 					province = 10772
 
 					color = { 231 15 74 }
 				}
+			}
+
+			c_naka_hitachi = { # formerly barony of c_hitachi
+				color = { 254 106 148 }
+
 				b_naka_hitachi = {
 					province = 10724
 
 					color = { 246 104 150 }
 				}
+			}
+
+			c_taga_hitachi = { # formerly barony of c_hitachi; barony was formerly empty, castle holding added
+				color = { 245 24 125 }
+
 				b_taga_hitachi = {
 					province = 10725
 
 					color = { 239 18 115 }
 				}
+			}
+
+			c_tsukuba = { # formerly barony of c_hitachi; barony was formerly empty, castle holding added
+				color = { 121 53 76 }
+
 				b_tsukuba = {
 					province = 10726
 
@@ -780,11 +1120,21 @@ e_japan = {
 
 					color = { 71 15 36  }
 				}
+			}
+
+			c_awa_barony = { # formerly barony of c_kazusa
+				color = { 148 79 105 }
+
 				b_awa = {
 					province = 10760
 
 					color = { 143 89 104  }
 				}
+			}
+
+			c_ichinomiya = { # formerly barony of c_kazusa
+				color = { 142 36 72 }
+
 				b_ichinomiya = {
 					province = 10762
 
@@ -800,21 +1150,41 @@ e_japan = {
 
 					color = { 190 89 146 }
 				}
+			}
+
+			c_futara = { # formerly barony of c_shimotsuke
+				color = { 92 38 51 }
+
 				b_futara = {
 					province = 10668
 
 					color = { 87 36 58 }
 				}
+			}
+
+			c_nasu = { # formerly barony of c_shimotsuke; barony was formerly empty, castle holding added
+				color = { 200 9 96 }
+
 				b_nasu = {
 					province = 10665
 
 					color = { 200 15 101 }
 				}
+			}
+
+			c_utsunomiya = { # formerly barony of c_shimotsuke
+				color = { 120 10 73 }
+
 				b_utsunomiya = {
 					province = 10666
 
 					color = { 129 17 72 }
 				}
+			}
+
+			c_shioya = { # formerly barony of c_shimotsuke; barony was formerly empty, castle holding added
+				color = { 143 84 116 }
+
 				b_shioya = {
 					province = 10669
 
@@ -841,21 +1211,41 @@ e_japan = {
 
 					color = { 53 24 35 }
 				}
+			}
+
+			c_adachi_musashi = { # formerly barony of c_musashi
+				color = { 111 35 64 }
+
 				b_adachi_musashi = {
 					province = 10731
 
 					color = { 106 42 68 }
 				}
+			}
+
+			c_toshima = { # formerly barony of c_musashi
+				color = { 115 99 99 }
+
 				b_toshima = {
 					province = 10730
 
 					color = { 123 92 101 }
 				}
+			}
+
+			c_iruma = { # formerly barony of c_musashi; barony was formerly empty, castle holding added
+				color = { 106 19 28 }
+
 				b_iruma = {
 					province = 10727
 
 					color = { 116 16 38 }
 				}
+			}
+
+			c_chichibu = { # formerly barony of c_musashi; barony was formerly empty, castle holding added
+				color = { 67 0 21 }
+
 				b_chichibu = {
 					province = 10729
 
@@ -871,11 +1261,21 @@ e_japan = {
 
 					color = { 144 113 120 }
 				}
+			}
+
+			c_hakone = { # formerly barony of c_sagami
+				color = { 73 47 68 }
+
 				b_hakone = {
 					province = 10766
 
 					color = { 78 50 58 }
 				}
+			}
+
+			c_osumi_barony = { # formerly barony of c_sagami; barony was formerly empty, castle holding added
+				color = { 196 119 142 }
+
 				b_osumi = {
 					province = 10684
 
@@ -891,6 +1291,11 @@ e_japan = {
 
 					color = { 167 22 74 }
 				}
+			}
+
+			c_kamo_izu = { # formerly barony of c_izu; barony was formerly empty, castle holding added
+				color = { 85 40 40 }
+
 				b_kamo_izu = {
 					province = 10763
 
@@ -906,16 +1311,31 @@ e_japan = {
 
 					color = { 28 14 18 }
 				}
+			}
+
+			c_tone = { # formerly barony of c_kozuke; barony was formerly empty, castle holding added
+				color = { 34 32 40 }
+
 				b_tone = {
 					province = 10670
 
 					color = { 44 38 38 }
 				}
+			}
+
+			c_nitta = { # formerly barony of c_kozuke
+				color = { 48 7 10 }
+
 				b_nitta = {
 					province = 10671
 
 					color = { 44 15 18 }
 				}
+			}
+
+			c_agatsuma = { # formerly barony of c_kozuke; barony was formerly empty, castle holding added
+				color = { 51 30 30 }
+
 				b_agatsuma = {
 					province = 10673
 
@@ -941,21 +1361,41 @@ e_japan = {
 
 					color = { 79 16 44 }
 				}
+			}
+
+			c_ise_jingu = { # formerly barony of c_ise
+				color = { 44 26 32 }
+
 				b_ise_jingu = {
 					province = 10757
 
 					color = { 40 21 29 }
 				}
+			}
+
+			c_iga = { # formerly barony of c_ise
+				color = { 85 65 86 }
+
 				b_iga = {
 					province = 10738
 
 					color = { 94 67 79 }
 				}
+			}
+
+			c_mie = { # formerly barony of c_ise; barony was formerly empty, castle holding added
+				color = { 132 10 56 }
+
 				b_mie = {
 					province = 10755
 
 					color = { 124 5 52 }
 				}
+			}
+
+			c_shima = { # formerly barony of c_ise
+				color = { 118 52 93 }
+
 				b_shima = {
 					province = 10758
 
@@ -971,11 +1411,21 @@ e_japan = {
 
 					color = { 117 2 44 }
 				}
+			}
+
+			c_atsuta = { # formerly barony of c_owari
+				color = { 211 16 90 }
+
 				b_atsuta = {
 					province = 10752
 
 					color = { 202 16 83 }
 				}
+			}
+
+			c_kasugai = { # formerly barony of c_owari; barony was formerly empty, castle holding added
+				color = { 180 85 122 }
+
 				b_kasugai = {
 					province = 10753
 
@@ -991,16 +1441,31 @@ e_japan = {
 
 					color = { 208 67 131 }
 				}
+			}
+
+			c_nukata = { # formerly barony of c_mikawa; barony was formerly empty, castle holding added
+				color = { 87 64 72 }
+
 				b_nukata = {
 					province = 10750
 
 					color = { 94 63 73 }
 				}
+			}
+
+			c_shitara = { # formerly barony of c_mikawa; barony was formerly empty, castle holding added
+				color = { 206 143 170 }
+
 				b_shitara = {
 					province = 10749
 
 					color = { 213 145 169 }
 				}
+			}
+
+			c_kamo_mikawa = { # formerly barony of c_mikawa; barony was formerly empty, castle holding added
+				color = { 135 31 82 }
+
 				b_kamo_mikawa = {
 					province = 10751
 
@@ -1016,11 +1481,21 @@ e_japan = {
 
 					color = { 26 19 22 }
 				}
+			}
+
+			c_fuji = { # formerly barony of c_suruga
+				color = { 57 20 51 }
+
 				b_fuji = {
 					province = 10685
 
 					color = { 54 26 43 }
 				}
+			}
+
+			c_shida = { # formerly barony of c_suruga; barony was formerly empty, castle holding added
+				color = { 60 48 42 }
+
 				b_shida = {
 					province = 10687
 
@@ -1036,11 +1511,21 @@ e_japan = {
 
 					color = { 102 71 86 }
 				}
+			}
+
+			c_suchi = { # formerly barony of c_totomi
+				color = { 158 114 131 }
+
 				b_suchi = {
 					province = 10688
 
 					color = { 150 121 130 }
 				}
+			}
+
+			c_fuchi = { # formerly barony of c_totomi; barony was formerly empty, castle holding added
+				color = { 145 85 110 }
+
 				b_fuchi = {
 					province = 10691
 
@@ -1066,16 +1551,31 @@ e_japan = {
 
 					color = { 173 141 153 }
 				}
+			}
+
+			c_enryaku_ji = { # formerly barony of c_omi
+				color = { 255 158 184 }
+
 				b_enryaku_ji = {
 					province = 10739
 
 					color = { 250 154 191 }
 				}
+			}
+
+			c_inukami = { # formerly barony of c_omi
+				color = { 255 192 231 }
+
 				b_inukami = {
 					province = 10741
 
 					color = { 249 200 221 }
 				}
+			}
+
+			c_azai = { # formerly barony of c_omi; barony was formerly empty, castle holding added
+				color = { 132 73 86 }
+
 				b_azai = {
 					province = 10740
 
@@ -1091,21 +1591,41 @@ e_japan = {
 
 					color = { 89 61 72 }
 				}
+			}
+
+			c_gujo = { # formerly barony of c_mino; barony was formerly empty, castle holding added
+				color = { 172 80 100 }
+
 				b_gujo = {
 					province = 10743
 
 					color = { 168 70 98 }
 				}
+			}
+
+			c_kani = { # formerly barony of c_mino
+				color = { 165 114 133 }
+
 				b_kani = {
 					province = 10744
 
 					color = { 169 120 138 }
 				}
+			}
+
+			c_motosu = { # formerly barony of c_mino; barony was formerly empty, castle holding added
+				color = { 194 173 183 }
+
 				b_motosu = {
 					province = 10746
 
 					color = { 204 177 186 }
 				}
+			}
+
+			c_mugi = { # formerly barony of c_mino; barony was formerly empty, castle holding added
+				color = { 106 34 74 }
+
 				b_mugi = {
 					province = 10771
 
@@ -1121,11 +1641,21 @@ e_japan = {
 
 					color = { 151 47 108 }
 				}
+			}
+
+			c_yoshiki_hida = { # formerly barony of c_hida; barony was formerly empty, castle holding added
+				color = { 245 162 202 }
+
 				b_yoshiki_hida = {
 					province = 10654
 
 					color = { 250 162 201 }
 				}
+			}
+
+			c_mashita = { # formerly barony of c_hida; barony was formerly empty, castle holding added
+				color = { 247 63 161 }
+
 				b_mashita = {
 					province = 10656
 
@@ -1141,16 +1671,31 @@ e_japan = {
 
 					color = { 187 13 92 }
 				}
+			}
+
+			c_zenko_ji = { # formerly barony of c_shinano
+				color = { 101 70 92 }
+
 				b_zenko_ji = {
 					province = 10662
 
 					color = { 107 63 86 }
 				}
+			}
+
+			c_saku = { # formerly barony of c_shinano
+				color = { 201 111 145 }
+
 				b_saku = {
 					province = 10663
 
 					color = { 203 103 148 }
 				}
+			}
+
+			c_azumi = { # formerly barony of c_shinano; barony was formerly empty, castle holding added
+				color = { 114 21 54 }
+
 				b_azumi = {
 					province = 10664
 
@@ -1166,11 +1711,21 @@ e_japan = {
 
 					color = { 40 31 34 }
 				}
+			}
+
+			c_tsuru = { # formerly barony of c_kai; barony was formerly empty, castle holding added
+				color = { 98 67 73 }
+
 				b_tsuru = {
 					province = 10680
 
 					color = { 88 75 80 }
 				}
+			}
+
+			c_koma = { # formerly barony of c_kai
+				color = { 64 39 51 }
+
 				b_koma = {
 					province = 10683
 
@@ -1196,21 +1751,41 @@ e_japan = {
 
 					color = { 202 155 183 }
 				}
+			}
+
+			c_ono_echizen = { # formerly barony of c_echizen
+				color = { 255 226 240 }
+
 				b_ono_echizen = {
 					province = 10733
 
 					color = { 250 216 233 }
 				}
+			}
+
+			c_tsuruga = { # formerly barony of c_echizen
+				color = { 136 121 117 }
+
 				b_tsuruga = {
 					province = 10736
 
 					color = { 133 113 124 }
 				}
+			}
+
+			c_wakasa = { # formerly barony of c_echizen
+				color = { 75 66 84 }
+
 				b_wakasa = {
 					province = 10737
 
 					color = { 84 64 74 }
 				}
+			}
+
+			c_sakai = { # formerly barony of c_echizen; barony was formerly empty, castle holding added
+				color = { 246 178 219 }
+
 				b_sakai = {
 					province = 10734
 
@@ -1226,26 +1801,51 @@ e_japan = {
 
 					color = { 132 76 104 }
 				}
+			}
+
+			c_yahiko = { # formerly barony of c_echigo
+				color = { 204 152 165 }
+
 				b_yahiko = {
 					province = 10696
 
 					color = { 200 154 174 }
 				}
+			}
+
+			c_kambara = { # formerly barony of c_echigo
+				color = { 200 110 152 }
+
 				b_kambara = {
 					province = 10651
 
 					color = { 195 108 151 }
 				}
+			}
+
+			c_iwafune = { # formerly barony of c_echigo; barony was formerly empty, castle holding added
+				color = { 79 74 70 }
+
 				b_iwafune = {
 					province = 10650
 
 					color = { 88 69 75 }
 				}
+			}
+
+			c_sado = { # formerly barony of c_echigo; barony was formerly empty, castle holding added
+				color = { 48 15 41 }
+
 				b_sado = {
 					province = 10649
 
 					color = { 51 23 36 }
 				}
+			}
+
+			c_uonuma = { # formerly barony of c_echigo; barony was formerly empty, castle holding added
+				color = { 128 114 122 }
+
 				b_uonuma = {
 					province = 10653
 
@@ -1261,6 +1861,11 @@ e_japan = {
 
 					color = { 144 68 112 }
 				}
+			}
+
+			c_tateyama = { # formerly barony of c_etchu
+				color = { 231 180 196 }
+
 				b_tateyama = {
 					province = 10677
 
@@ -1276,6 +1881,11 @@ e_japan = {
 
 					color = { 231 187 210 }
 				}
+			}
+
+			c_fugeshi = { # formerly barony of c_noto
+				color = { 112 82 91 }
+
 				b_fugeshi = {
 					province = 10674
 
@@ -1291,6 +1901,11 @@ e_japan = {
 
 					color = { 60 34 48 }
 				}
+			}
+
+			c_haku = { # formerly barony of c_kaga
+				color = { 104 83 88 }
+
 				b_haku = {
 					province = 10678
 
@@ -1329,16 +1944,31 @@ e_japan = {
 					
 					color = { 226 199 146 }
 				}
+			}
+
+			c_hakata = { # formerly barony of c_chikuzen
+				color = { 111 88 47 }
+
 				b_hakata = {
 					province = 10529
 					
 					color = { 109 86 45 }
 				}
+			}
+
+			c_munakata = { # formerly barony of c_chikuzen
+				color = { 245 207 112 }
+
 				b_munakata = {
 					province = 10530
 					
 					color = { 250 215 109 }
 				}
+			}
+
+			c_kurate = { # formerly barony of c_chikuzen; barony was formerly empty, castle holding added
+				color = { 182 142 71 }
+
 				b_kurate = {
 					province = 10531
 					
@@ -1354,21 +1984,41 @@ e_japan = {
 					
 					color = { 85 73 59 }
 				}
+			}
+
+			c_amabe = { # formerly barony of c_bungo
+				color = { 155 136 82 }
+
 				b_amabe = {
 					province = 10520
 					
 					color = { 152 127 78 }
 				}
+			}
+
+			c_ono = { # formerly barony of c_bungo; barony was formerly empty, castle holding added
+				color = { 143 138 128 }
+
 				b_ono = {
 					province = 10522
 					
 					color = { 146 135 122 }
 				}
+			}
+
+			c_kunisaki = { # formerly barony of c_bungo; barony was formerly empty, castle holding added
+				color = { 122 83 36 }
+
 				b_kunisaki = {
 					province = 10523
 					
 					color = { 117 75 34 }
 				}
+			}
+
+			c_hita = { # formerly barony of c_bungo; barony was formerly empty, castle holding added
+				color = { 27 26 18 }
+
 				b_hita = {
 					province = 10524
 					
@@ -1384,11 +2034,21 @@ e_japan = {
 					
 					color = { 232 169 56 }
 				}
+			}
+
+			c_hiko = { # formerly barony of c_buzen
+				color = { 116 103 46 }
+
 				b_hiko = {
 					province = 10527
 					
 					color = { 117 94 51 }
 				}
+			}
+
+			c_kiku = { # formerly barony of c_buzen; barony was formerly empty, castle holding added
+				color = { 150 97 21 }
+
 				b_kiku = {
 					province = 10526
 					
@@ -1404,6 +2064,11 @@ e_japan = {
 					
 					color = { 129 76 19 }
 				}
+			}
+
+			c_mizuma = { # formerly barony of c_chikugo; barony was formerly empty, castle holding added
+				color = { 191 147 95 }
+
 				b_mizuma = {
 					province = 10532
 					
@@ -1419,16 +2084,31 @@ e_japan = {
 					
 					color = { 75 36 2 }
 				}
+			}
+
+			c_matsura = { # formerly barony of c_hizen
+				color = { 45 37 16 }
+
 				b_matsura = {
 					province = 10536
 					
 					color = { 44 31 21 }
 				}
+			}
+
+			c_sonogi = { # formerly barony of c_hizen; barony was formerly empty, castle holding added
+				color = { 105 76 51 }
+
 				b_sonogi = {
 					province = 10538
 					
 					color = { 105 82 50 }
 				}
+			}
+
+			c_chikanoshima = { # formerly barony of c_hizen; barony was formerly empty, castle holding added
+				color = { 113 73 12 }
+
 				b_chikanoshima = {
 					province = 10539
 					
@@ -1464,16 +2144,31 @@ e_japan = {
 					
 					color = { 129 81 42 }
 				}
+			}
+
+			c_kawanabe = { # formerly barony of c_satsuma
+				color = { 231 104 20 }
+
 				b_kawanabe = {
 					province = 10561
 					
 					color = { 221 94 12 }
 				}
+			}
+
+			c_kagoshima = { # formerly barony of c_satsuma
+				color = { 200 153 72 }
+
 				b_kagoshima = {
 					province = 10557
 					
 					color = { 210 151 78 }
 				}
+			}
+
+			c_isa = { # formerly barony of c_satsuma; barony was formerly empty, castle holding added
+				color = { 160 72 8 }
+
 				b_isa = {
 					province = 10558
 					
@@ -1489,26 +2184,51 @@ e_japan = {
 					
 					color = { 200 111 45 }
 				}
+			}
+
+			c_aso_higo = { # formerly barony of c_higo
+				color = { 246 101 1 }
+
 				b_aso_higo = {
 					province = 10552
 					
 					color = { 246 93 2 }
 				}
+			}
+
+			c_kikuchi = { # formerly barony of c_higo
+				color = { 146 105 57 }
+
 				b_kikuchi = {
 					province = 10551
 					
 					color = { 151 102 60 }
 				}
+			}
+
+			c_amakusa = { # formerly barony of c_higo; barony was formerly empty, castle holding added
+				color = { 255 161 33 }
+
 				b_amakusa = {
 					province = 10554
 					
 					color = { 250 153 34 }
 				}
+			}
+
+			c_yatsushiro_higo = { # formerly barony of c_higo; barony was formerly empty, castle holding added
+				color = { 199 149 78 }
+
 				b_yatsushiro_higo = {
 					province = 10555
 					
 					color = { 206 151 81 }
 				}
+			}
+
+			c_kuma = { # formerly barony of c_higo; barony was formerly empty, castle holding added
+				color = { 129 45 9 }
+
 				b_kuma = {
 					province = 10556
 					
@@ -1524,21 +2244,41 @@ e_japan = {
 					
 					color = { 109 86 44 }
 				}
+			}
+
+			c_naka = { # formerly barony of c_hyuga
+				color = { 226 192 92 }
+
 				b_naka = {
 					province = 10543
 					
 					color = { 230 185 94 }
 				}
+			}
+
+			c_miyazaki = { # formerly barony of c_hyuga; barony was formerly empty, castle holding added
+				color = { 169 97 27 }
+
 				b_miyazaki = {
 					province = 10542
 					
 					color = { 170 105 33 }
 				}
+			}
+
+			c_usuki = { # formerly barony of c_hyuga; barony was formerly empty, castle holding added
+				color = { 221 169 136 }
+
 				b_usuki = {
 					province = 10541
 					
 					color = { 214 172 130 }
 				}
+			}
+
+			c_morokata = { # formerly barony of c_hyuga; barony was formerly empty, castle holding added
+				color = { 252 169 27 }
+
 				b_morokata = {
 					province = 10544
 					
@@ -1554,16 +2294,31 @@ e_japan = {
 					
 					color = { 174 127 41 }
 				}
+			}
+
+			c_kimotsuki = { # formerly barony of c_osumi; barony was formerly empty, castle holding added
+				color = { 252 132 10 }
+
 				b_kimotsuki = {
 					province = 10545
 					
 					color = { 249 140 17 }
 				}
+			}
+
+			c_kuwabara = { # formerly barony of c_osumi; barony was formerly empty, castle holding added
+				color = { 254 186 132 }
+
 				b_kuwabara = {
 					province = 10546
 					
 					color = { 247 192 137 }
 				}
+			}
+
+			c_tane = { # formerly barony of c_osumi; barony was formerly empty, castle holding added
+				color = { 155 129 88 }
+
 				b_tane = {
 					province = 10560
 					
@@ -1865,3 +2620,157 @@ d_laamp_band_of_the_inland_sea = { # Tsukushi no Koretaka, Band of the Inland Se
 
 	ai_primary_priority = { add = @never_primary_score }
 }
+
+
+# ===== Barony -> county conversion record =====
+# c_uji FORMERLY IN c_yamashiro
+# c_watanabe FORMERLY IN c_settsu
+# c_nose FORMERLY IN c_settsu
+# c_kofuku_ji FORMERLY IN c_yamato
+# c_omine FORMERLY IN c_yamato
+# c_totsukawa FORMERLY IN c_yamato
+# c_otori FORMERLY IN c_kawachi
+# c_izumi FORMERLY IN c_kawachi
+# c_ishizuchi FORMERLY IN c_iyo
+# c_uma FORMERLY IN c_iyo
+# c_kita_iyo FORMERLY IN c_iyo
+# c_uwa FORMERLY IN c_iyo
+# c_tsurugi FORMERLY IN c_awa
+# c_kaifu FORMERLY IN c_awa
+# c_naka_awa FORMERLY IN c_awa
+# c_kotohira FORMERLY IN c_sanuki
+# c_sangawa FORMERLY IN c_sanuki
+# c_kami FORMERLY IN c_tosa
+# c_aki_barony FORMERLY IN c_tosa
+# c_takaoka FORMERLY IN c_tosa
+# c_hata FORMERLY IN c_tosa
+# c_kongobu_ji FORMERLY IN c_kii
+# c_hidaka FORMERLY IN c_kii
+# c_muro FORMERLY IN c_kii
+# c_kumano FORMERLY IN c_kii
+# c_funai FORMERLY IN c_tanba
+# c_hikami FORMERLY IN c_tanba
+# c_kinosaki FORMERLY IN c_tajima
+# c_asago FORMERLY IN c_tajima
+# c_yakami FORMERLY IN c_inaba
+# c_takakusa FORMERLY IN c_inaba
+# c_kasa_tango FORMERLY IN c_tango
+# c_kizuki_taisha FORMERLY IN c_izumo
+# c_shimane FORMERLY IN c_izumo
+# c_nita FORMERLY IN c_izumo
+# c_kanoashi FORMERLY IN c_iwami
+# c_mino_barony FORMERLY IN c_iwami
+# c_ochi FORMERLY IN c_iwami
+# c_daisen FORMERLY IN c_hoki
+# c_hino FORMERLY IN c_hoki
+# c_itsukushima FORMERLY IN c_aki
+# c_yamagata FORMERLY IN c_aki
+# c_takada FORMERLY IN c_aki
+# c_mitsugi FORMERLY IN c_bingo
+# c_konu FORMERLY IN c_bingo
+# c_mikami FORMERLY IN c_bingo
+# c_asa FORMERLY IN c_nagato
+# c_otsu FORMERLY IN c_nagato
+# c_abu FORMERLY IN c_nagato
+# c_tsuno FORMERLY IN c_suo
+# c_kumage FORMERLY IN c_suo
+# c_kuga FORMERLY IN c_suo
+# c_ibo FORMERLY IN c_harima
+# c_akashi FORMERLY IN c_harima
+# c_shiso FORMERLY IN c_harima
+# c_taka FORMERLY IN c_harima
+# c_kibitsu FORMERLY IN c_bitchu
+# c_tetta FORMERLY IN c_bitchu
+# c_oku FORMERLY IN c_bizen
+# c_mashima FORMERLY IN c_mimasaka
+# c_aida FORMERLY IN c_mimasaka
+# c_katori FORMERLY IN c_shimosa
+# c_chiba FORMERLY IN c_shimosa
+# c_inba FORMERLY IN c_shimosa
+# c_kashima_hitachi FORMERLY IN c_hitachi
+# c_naka_hitachi FORMERLY IN c_hitachi
+# c_taga_hitachi FORMERLY IN c_hitachi
+# c_tsukuba FORMERLY IN c_hitachi
+# c_awa_barony FORMERLY IN c_kazusa
+# c_ichinomiya FORMERLY IN c_kazusa
+# c_futara FORMERLY IN c_shimotsuke
+# c_nasu FORMERLY IN c_shimotsuke
+# c_utsunomiya FORMERLY IN c_shimotsuke
+# c_shioya FORMERLY IN c_shimotsuke
+# c_adachi_musashi FORMERLY IN c_musashi
+# c_toshima FORMERLY IN c_musashi
+# c_iruma FORMERLY IN c_musashi
+# c_chichibu FORMERLY IN c_musashi
+# c_hakone FORMERLY IN c_sagami
+# c_osumi_barony FORMERLY IN c_sagami
+# c_kamo_izu FORMERLY IN c_izu
+# c_tone FORMERLY IN c_kozuke
+# c_nitta FORMERLY IN c_kozuke
+# c_agatsuma FORMERLY IN c_kozuke
+# c_ise_jingu FORMERLY IN c_ise
+# c_iga FORMERLY IN c_ise
+# c_mie FORMERLY IN c_ise
+# c_shima FORMERLY IN c_ise
+# c_atsuta FORMERLY IN c_owari
+# c_kasugai FORMERLY IN c_owari
+# c_nukata FORMERLY IN c_mikawa
+# c_shitara FORMERLY IN c_mikawa
+# c_kamo_mikawa FORMERLY IN c_mikawa
+# c_fuji FORMERLY IN c_suruga
+# c_shida FORMERLY IN c_suruga
+# c_suchi FORMERLY IN c_totomi
+# c_fuchi FORMERLY IN c_totomi
+# c_enryaku_ji FORMERLY IN c_omi
+# c_inukami FORMERLY IN c_omi
+# c_azai FORMERLY IN c_omi
+# c_gujo FORMERLY IN c_mino
+# c_kani FORMERLY IN c_mino
+# c_motosu FORMERLY IN c_mino
+# c_mugi FORMERLY IN c_mino
+# c_yoshiki_hida FORMERLY IN c_hida
+# c_mashita FORMERLY IN c_hida
+# c_zenko_ji FORMERLY IN c_shinano
+# c_saku FORMERLY IN c_shinano
+# c_azumi FORMERLY IN c_shinano
+# c_tsuru FORMERLY IN c_kai
+# c_koma FORMERLY IN c_kai
+# c_ono_echizen FORMERLY IN c_echizen
+# c_tsuruga FORMERLY IN c_echizen
+# c_wakasa FORMERLY IN c_echizen
+# c_sakai FORMERLY IN c_echizen
+# c_yahiko FORMERLY IN c_echigo
+# c_kambara FORMERLY IN c_echigo
+# c_iwafune FORMERLY IN c_echigo
+# c_sado FORMERLY IN c_echigo
+# c_uonuma FORMERLY IN c_echigo
+# c_tateyama FORMERLY IN c_etchu
+# c_fugeshi FORMERLY IN c_noto
+# c_haku FORMERLY IN c_kaga
+# c_hakata FORMERLY IN c_chikuzen
+# c_munakata FORMERLY IN c_chikuzen
+# c_kurate FORMERLY IN c_chikuzen
+# c_amabe FORMERLY IN c_bungo
+# c_ono FORMERLY IN c_bungo
+# c_kunisaki FORMERLY IN c_bungo
+# c_hita FORMERLY IN c_bungo
+# c_hiko FORMERLY IN c_buzen
+# c_kiku FORMERLY IN c_buzen
+# c_mizuma FORMERLY IN c_chikugo
+# c_matsura FORMERLY IN c_hizen
+# c_sonogi FORMERLY IN c_hizen
+# c_chikanoshima FORMERLY IN c_hizen
+# c_kawanabe FORMERLY IN c_satsuma
+# c_kagoshima FORMERLY IN c_satsuma
+# c_isa FORMERLY IN c_satsuma
+# c_aso_higo FORMERLY IN c_higo
+# c_kikuchi FORMERLY IN c_higo
+# c_amakusa FORMERLY IN c_higo
+# c_yatsushiro_higo FORMERLY IN c_higo
+# c_kuma FORMERLY IN c_higo
+# c_naka FORMERLY IN c_hyuga
+# c_miyazaki FORMERLY IN c_hyuga
+# c_usuki FORMERLY IN c_hyuga
+# c_morokata FORMERLY IN c_hyuga
+# c_kimotsuki FORMERLY IN c_osumi
+# c_kuwabara FORMERLY IN c_osumi
+# c_tane FORMERLY IN c_osumi

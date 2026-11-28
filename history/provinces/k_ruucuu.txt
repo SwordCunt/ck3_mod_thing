@@ -57,11 +57,17 @@
 }
 ####b_nakajan
 10646 = { #NAKAJAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_ucinaa (barony became its own county)
+	culture = ryukyuan
+	rite = utaki
+	holding = castle_holding # formerly empty
 }
 ####b_kunjan_ucinaa
 10647 = { #KUNJAN_UCINAA
-	holding = none
+	# culture/faith/rite copied from the capital of c_ucinaa (barony became its own county)
+	culture = ryukyuan
+	rite = utaki
+	holding = castle_holding # formerly empty
 }
 ###c_amami
 ####b_amami

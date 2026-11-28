@@ -93,16 +93,31 @@ e_goryeo = {
 
 					color = { 90 120 225 }
 				}
+			}
+
+			c_Goryeo_Gaeseong_Tosan = { # formerly barony of c_gaeseong
+				color = { 85 124 235 }
+
 				b_Goryeo_Gaeseong_Tosan = {
 					province = 9905
 
 					color = { 90 120 225 }
 				}
+			}
+
+			c_Goryeo_Gaeseong_Chuiljeon = { # formerly barony of c_gaeseong; barony was formerly empty, castle holding added
+				color = { 81 118 218 }
+
 				b_Goryeo_Gaeseong_Chuiljeon = {
 					province = 9907
 
 					color = { 90 120 225 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Ganghwa = { # formerly barony of c_gaeseong
+				color = { 99 113 228 }
+
 				b_Goryeo_Yanggwan_Ganghwa = {
 					province = 9945
 
@@ -118,16 +133,31 @@ e_goryeo = {
 
 					color = { 55 90 225 }
 				}
+			}
+
+			c_Goryeo_Seohae_Suan = { # formerly barony of c_gokju; barony was formerly empty, castle holding added
+				color = { 61 86 219 }
+
 				b_Goryeo_Seohae_Suan = {
 					province = 9909
 
 					color = { 55 90 225 }
 				}
+			}
+
+			c_Goryeo_Seohae_Tosan = { # formerly barony of c_gokju
+				color = { 45 87 218 }
+
 				b_Goryeo_Seohae_Tosan = {
 					province = 9908
 
 					color = { 55 90 225 }
 				}
+			}
+
+			c_Goryeo_Seohae_Sineun = { # formerly barony of c_gokju; barony was formerly empty, castle holding added
+				color = { 54 87 216 }
+
 				b_Goryeo_Seohae_Sineun = {
 					province = 9910
 
@@ -143,6 +173,11 @@ e_goryeo = {
 
 					color = { 100 125 210 }
 				}
+			}
+
+			c_Goryeo_Seohae_Dongju = { # formerly barony of c_pyeongju; barony was formerly empty, castle holding added
+				color = { 127 220 232 }
+
 				b_Goryeo_Seohae_Dongju = {
 					province = 9915
 
@@ -164,11 +199,21 @@ e_goryeo = {
 
 					color = { 51 186 193 }
 				}
+			}
+
+			c_Goryeo_Seohae_Ongjin = { # formerly barony of c_haeju; barony was formerly empty, castle holding added
+				color = { 55 186 188 }
+
 				b_Goryeo_Seohae_Ongjin = {
 					province = 9920
 
 					color = { 51 186 193 }
 				}
+			}
+
+			c_Goryeo_Seohae_Yeomju = { # formerly barony of c_haeju
+				color = { 101 132 201 }
+
 				b_Goryeo_Seohae_Yeomju = {
 					province = 9921
 
@@ -184,11 +229,21 @@ e_goryeo = {
 
 					color = { 120 225 230 }
 				}
+			}
+
+			c_Goryeo_Seohae_Anak = { # formerly barony of c_hwangju
+				color = { 126 226 225 }
+
 				b_Goryeo_Seohae_Anak = {
 					province = 9913
 
 					color = { 120 225 230 }
 				}
+			}
+
+			c_Goryeo_Seohae_Bongju = { # formerly barony of c_hwangju; barony was formerly empty, castle holding added
+				color = { 116 216 221 }
+
 				b_Goryeo_Seohae_Bongju = {
 					province = 9914
 
@@ -204,11 +259,21 @@ e_goryeo = {
 
 					color = { 20 205 215 }
 				}
+			}
+
+			c_Goryeo_Seohae_Jangyeon = { # formerly barony of c_pungju
+				color = { 18 199 209 }
+
 				b_Goryeo_Seohae_Jangyeon = {
 					province = 9917
 
 					color = { 20 205 215 }
 				}
+			}
+
+			c_Goryeo_Seohae_Cheongsong = { # formerly barony of c_pungju; barony was formerly empty, castle holding added
+				color = { 17 206 207 }
+
 				b_Goryeo_Seohae_Cheongsong = {
 					province = 9918
 
@@ -230,11 +295,21 @@ e_goryeo = {
 
 					color = { 70 140 245 }
 				}
+			}
+
+			c_Goryeo_Gyoju_Geumseong = { # formerly barony of c_gyoju
+				color = { 70 141 255 }
+
 				b_Goryeo_Gyoju_Geumseong = {
 					province = 9874
 
 					color = { 70 140 245 }
 				}
+			}
+
+			c_Goryeo_Gyoju_Nangcheon = { # formerly barony of c_gyoju
+				color = { 65 146 247 }
+
 				b_Goryeo_Gyoju_Nangcheon = {
 					province = 9875
 
@@ -250,6 +325,11 @@ e_goryeo = {
 
 					color = { 95 155 250 }
 				}
+			}
+
+			c_Goryeo_Gyoju_Yanggu = { # formerly barony of c_inje
+				color = { 92 146 255 }
+
 				b_Goryeo_Gyoju_Yanggu = {
 					province = 9872
 
@@ -265,16 +345,31 @@ e_goryeo = {
 
 					color = { 30 115 240 }
 				}
+			}
+
+			c_Goryeo_Gyoju_Pyeonggang = { # formerly barony of c_dongju; barony was formerly empty, castle holding added
+				color = { 34 124 240 }
+
 				b_Goryeo_Gyoju_Pyeonggang = {
 					province = 9876
 
 					color = { 30 115 240 }
 				}
+			}
+
+			c_Goryeo_Gyoju_Icheon = { # formerly barony of c_dongju; barony was formerly empty, castle holding added
+				color = { 38 112 237 }
+
 				b_Goryeo_Gyoju_Icheon = {
 					province = 9877
 
 					color = { 30 115 240 }
 				}
+			}
+
+			c_Goryeo_Gyoju_Anhyeop = { # formerly barony of c_dongju
+				color = { 29 111 242 }
+
 				b_Goryeo_Gyoju_Anhyeop = {
 					province = 9878
 
@@ -290,11 +385,21 @@ e_goryeo = {
 
 					color = { 30 90 170 }
 				}
+			}
+
+			c_Goryeo_Gyoju_Hoengcheon = { # formerly barony of c_chunju
+				color = { 35 88 166 }
+
 				b_Goryeo_Gyoju_Hoengcheon = {
 					province = 9881
 
 					color = { 30 90 170 }
 				}
+			}
+
+			c_Goryeo_Gyoju_Hongcheon = { # formerly barony of c_chunju; barony was formerly empty, castle holding added
+				color = { 27 88 173 }
+
 				b_Goryeo_Gyoju_Hongcheon = {
 					province = 9882
 
@@ -316,11 +421,21 @@ e_goryeo = {
 
 					color = { 35 35 120 }
 				}
+			}
+
+			c_Goryeo_Bukgye_Sakju = { # formerly barony of c_jangjeong
+				color = { 41 38 121 }
+
 				b_Goryeo_Bukgye_Sakju = {
 					province = 9888
 
 					color = { 35 35 120 }
 				}
+			}
+
+			c_FIC_EMan_Bao = { # formerly barony of c_jangjeong; barony was formerly empty, castle holding added
+				color = { 36 39 128 }
+
 				b_FIC_EMan_Bao = {
 					province = 12454
 
@@ -336,6 +451,11 @@ e_goryeo = {
 
 					color = { 60 60 130 }
 				}
+			}
+
+			c_Goryeo_Bukgye_Cheolju = { # formerly barony of c_uiju
+				color = { 66 68 128 }
+
 				b_Goryeo_Bukgye_Cheolju = {
 					province = 9890
 
@@ -351,11 +471,21 @@ e_goryeo = {
 
 					color = { 40 45 170 }
 				}
+			}
+
+			c_Goryeo_Bukgye_Seonju = { # formerly barony of c_gwiju
+				color = { 47 48 172 }
+
 				b_Goryeo_Bukgye_Seonju = {
 					province = 9892
 
 					color = { 40 45 170 }
 				}
+			}
+
+			c_Goryeo_Bukgye_Gaju = { # formerly barony of c_gwiju; barony was formerly empty, castle holding added
+				color = { 37 41 166 }
+
 				b_Goryeo_Bukgye_Gaju = {
 					province = 9893
 
@@ -371,11 +501,21 @@ e_goryeo = {
 
 					color = { 30 35 220 }
 				}
+			}
+
+			c_Goryeo_Bukgye_Sukju = { # formerly barony of c_taeju
+				color = { 34 44 219 }
+
 				b_Goryeo_Bukgye_Sukju = {
 					province = 9895
 
 					color = { 30 35 220 }
 				}
+			}
+
+			c_Goryeo_Bukgye_Wiju = { # formerly barony of c_taeju; barony was formerly empty, castle holding added
+				color = { 20 29 218 }
+
 				b_Goryeo_Bukgye_Wiju = {
 					province = 9896
 
@@ -397,16 +537,31 @@ e_goryeo = {
 
 					color = { 135 42 169 }
 				}
+			}
+
+			c_Goryeo_Bukgye_Tonghae = { # formerly barony of c_seogyeong; barony was formerly empty, castle holding added
+				color = { 143 52 169 }
+
 				b_Goryeo_Bukgye_Tonghae = {
 					province = 9900
 
 					color = { 135 42 169 }
 				}
+			}
+
+			c_Goryeo_Bukgye_Samhwa = { # formerly barony of c_seogyeong; barony was formerly empty, castle holding added
+				color = { 139 51 161 }
+
 				b_Goryeo_Bukgye_Samhwa = {
 					province = 9897
 
 					color = { 135 42 169 }
 				}
+			}
+
+			c_Goryeo_Bukgye_Yonggang = { # formerly barony of c_seogyeong
+				color = { 144 50 168 }
+
 				b_Goryeo_Bukgye_Yonggang = {
 					province = 9898
 
@@ -422,16 +577,31 @@ e_goryeo = {
 
 					color = { 180 92 195 }
 				}
+			}
+
+			c_Goryeo_Bukgye_Jaju = { # formerly barony of c_seongju; barony was formerly empty, castle holding added
+				color = { 186 84 190 }
+
 				b_Goryeo_Bukgye_Jaju = {
 					province = 9901
 
 					color = { 180 92 195 }
 				}
+			}
+
+			c_Goryeo_Bukgye_Yangam = { # formerly barony of c_seongju
+				color = { 178 96 201 }
+
 				b_Goryeo_Bukgye_Yangam = {
 					province = 9903
 
 					color = { 180 92 195 }
 				}
+			}
+
+			c_Goryeo_Bukgye_Isan = { # formerly barony of c_seongju; barony was formerly empty, castle holding added
+				color = { 172 99 190 }
+
 				b_Goryeo_Bukgye_Isan = {
 					province = 9904
 
@@ -447,16 +617,31 @@ e_goryeo = {
 
 					color = { 155 100 165 }
 				}
+			}
+
+			c_Goryeo_Bukgye_Muju = { # formerly barony of c_yeongwon
+				color = { 156 101 163 }
+
 				b_Goryeo_Bukgye_Muju = {
 					province = 9884
 
 					color = { 155 100 165 }
 				}
+			}
+
+			c_Goryeo_Bukgye_Deokju = { # formerly barony of c_yeongwon
+				color = { 150 95 172 }
+
 				b_Goryeo_Bukgye_Deokju = {
 					province = 9885
 
 					color = { 155 100 165 }
 				}
+			}
+
+			c_Goryeo_Bukgye_Maengju = { # formerly barony of c_yeongwon; barony was formerly empty, castle holding added
+				color = { 152 101 163 }
+
 				b_Goryeo_Bukgye_Maengju = {
 					province = 9886
 
@@ -478,11 +663,21 @@ e_goryeo = {
 
 					color = { 135 192 194 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Yanggeun = { # formerly barony of c_gwangju
+				color = { 112 190 201 }
+
 				b_Goryeo_Yanggwan_Yanggeun = {
 					province = 9928
 
 					color = { 105 190 205 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Cheonyeong = { # formerly barony of c_gwangju; barony was formerly empty, castle holding added
+				color = { 110 196 206 }
+
 				b_Goryeo_Yanggwan_Cheonyeong = {
 					province = 9929
 
@@ -498,11 +693,21 @@ e_goryeo = {
 
 					color = { 135 192 194 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Gyeonju = { # formerly barony of c_yangju; barony was formerly empty, castle holding added
+				color = { 126 191 193 }
+
 				b_Goryeo_Yanggwan_Gyeonju = {
 					province = 9924
 
 					color = { 135 192 194 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Poju = { # formerly barony of c_yangju
+				color = { 138 192 191 }
+
 				b_Goryeo_Yanggwan_Poju = {
 					province = 9923
 
@@ -518,11 +723,21 @@ e_goryeo = {
 
 					color = { 120 185 175 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Anseong = { # formerly barony of c_dangseong; barony was formerly empty, castle holding added
+				color = { 115 176 177 }
+
 				b_Goryeo_Yanggwan_Anseong = {
 					province = 9948
 
 					color = { 120 185 175 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Jukju = { # formerly barony of c_dangseong
+				color = { 112 182 172 }
+
 				b_Goryeo_Yanggwan_Jukju = {
 					province = 9947
 
@@ -568,11 +783,21 @@ e_goryeo = {
 
 					color = { 150 75 70 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Janggi = { # formerly barony of c_gyeongju; barony was formerly empty, castle holding added
+				color = { 147 74 79 }
+
 				b_Goryeo_Gyeongsang_Janggi = {
 					province = 9970
 
 					color = { 150 75 70 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Yeju = { # formerly barony of c_gyeongju; barony was formerly empty, castle holding added
+				color = { 140 84 64 }
+
 				b_Goryeo_Gyeongsang_Yeju = {
 					province = 9972
 
@@ -588,11 +813,21 @@ e_goryeo = {
 
 					color = { 205 125 115 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Sunan = { # formerly barony of c_andong
+				color = { 199 132 110 }
+
 				b_Goryeo_Gyeongsang_Sunan = {
 					province = 9978
 
 					color = { 205 125 115 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Jaesan = { # formerly barony of c_andong; barony was formerly empty, castle holding added
+				color = { 205 129 111 }
+
 				b_Goryeo_Gyeongsang_Jaesan = {
 					province = 9977
 
@@ -608,11 +843,21 @@ e_goryeo = {
 
 					color = { 235 90 80 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Dain = { # formerly barony of c_sangju
+				color = { 232 90 86 }
+
 				b_Goryeo_Gyeongsang_Dain = {
 					province = 9985
 
 					color = { 235 90 80 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Giju = { # formerly barony of c_sangju; barony was formerly empty, castle holding added
+				color = { 240 96 73 }
+
 				b_Goryeo_Gyeongsang_Giju = {
 					province = 9986
 
@@ -628,11 +873,21 @@ e_goryeo = {
 
 					color = { 180 60 55 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Gaeryeong = { # formerly barony of c_ilseon
+				color = { 171 52 63 }
+
 				b_Goryeo_Gyeongsang_Gaeryeong = {
 					province = 9992
 
 					color = { 180 60 55 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Yeongju = { # formerly barony of c_ilseon; barony was formerly empty, castle holding added
+				color = { 175 56 51 }
+
 				b_Goryeo_Gyeongsang_Yeongju = {
 					province = 9993
 
@@ -654,11 +909,21 @@ e_goryeo = {
 
 					color = { 70 35 28 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Hadong = { # formerly barony of c_jinju
+				color = { 66 43 28 }
+
 				b_Goryeo_Gyeongsang_Hadong = {
 					province = 9980
 
 					color = { 70 35 28 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Geoje = { # formerly barony of c_jinju; barony was formerly empty, castle holding added
+				color = { 62 38 26 }
+
 				b_Goryeo_Gyeongsang_Geoje = {
 					province = 9982
 
@@ -674,11 +939,21 @@ e_goryeo = {
 
 					color = { 80 20 10 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Gijang = { # formerly barony of c_ulju; barony was formerly empty, castle holding added
+				color = { 80 16 20 }
+
 				b_Goryeo_Gyeongsang_Gijang = {
 					province = 9975
 
 					color = { 80 20 10 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Milseong = { # formerly barony of c_ulju
+				color = { 81 22 0 }
+
 				b_Goryeo_Gyeongsang_Milseong = {
 					province = 9976
 
@@ -694,16 +969,31 @@ e_goryeo = {
 
 					color = { 70 55 50 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Geochang = { # formerly barony of c_hamyang; barony was formerly empty, castle holding added
+				color = { 74 59 46 }
+
 				b_Goryeo_Gyeongsang_Geochang = {
 					province = 9988
 
 					color = { 70 55 50 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Gyeongsanbu = { # formerly barony of c_hamyang
+				color = { 61 57 55 }
+
 				b_Goryeo_Gyeongsang_Gyeongsanbu = {
 					province = 9989
 
 					color = { 70 55 50 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Hapcheon = { # formerly barony of c_hamyang
+				color = { 68 58 49 }
+
 				b_Goryeo_Gyeongsang_Hapcheon = {
 					province = 9990
 
@@ -719,6 +1009,11 @@ e_goryeo = {
 
 					color = { 80 45 15 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Yeongsan = { # formerly barony of c_guemju
+				color = { 72 51 15 }
+
 				b_Goryeo_Gyeongsang_Yeongsan = {
 					province = 9994
 
@@ -740,16 +1035,31 @@ e_goryeo = {
 
 					color = { 160 45 5 }
 				}
+			}
+
+			c_Goryeo_Donggye_Samcheok = { # formerly barony of c_myeongju
+				color = { 155 52 5 }
+
 				b_Goryeo_Donggye_Samcheok = {
 					province = 9859
 
 					color = { 160 45 5 }
 				}
+			}
+
+			c_Goryeo_Donggye_Ingnyeong = { # formerly barony of c_myeongju
+				color = { 154 50 7 }
+
 				b_Goryeo_Donggye_Ingnyeong = {
 					province = 9860
 
 					color = { 160 45 5 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Uljin = { # formerly barony of c_myeongju
+				color = { 145 71 68 }
+
 				b_Goryeo_Gyeongsang_Uljin = {
 					province = 9971
 
@@ -765,16 +1075,31 @@ e_goryeo = {
 
 					color = { 136 81 19 }
 				}
+			}
+
+			c_Goryeo_Donggye_Ganseong = { # formerly barony of c_goseong
+				color = { 126 74 26 }
+
 				b_Goryeo_Donggye_Ganseong = {
 					province = 9861
 
 					color = { 136 81 19 }
 				}
+			}
+
+			c_Goryeo_Donggye_Tongcheon = { # formerly barony of c_goseong
+				color = { 138 72 29 }
+
 				b_Goryeo_Donggye_Tongcheon = {
 					province = 9863
 
 					color = { 136 81 19 }
 				}
+			}
+
+			c_Goryeo_Donggye_Heupgok = { # formerly barony of c_goseong; barony was formerly empty, castle holding added
+				color = { 144 84 28 }
+
 				b_Goryeo_Donggye_Heupgok = {
 					province = 9864
 
@@ -790,16 +1115,31 @@ e_goryeo = {
 
 					color = { 170 125 15 }
 				}
+			}
+
+			c_Goryeo_Donggye_Yeju = { # formerly barony of c_deungju
+				color = { 177 120 15 }
+
 				b_Goryeo_Donggye_Yeju = {
 					province = 9868
 
 					color = { 170 125 15 }
 				}
+			}
+
+			c_Goryeo_Donggye_Uiju = { # formerly barony of c_deungju
+				color = { 160 121 25 }
+
 				b_Goryeo_Donggye_Uiju = {
 					province = 9866
 
 					color = { 170 125 15 }
 				}
+			}
+
+			c_Goryeo_Donggye_Hwaju = { # formerly barony of c_deungju; barony was formerly empty, castle holding added
+				color = { 167 132 11 }
+
 				b_Goryeo_Donggye_Hwaju = {
 					province = 9867
 
@@ -815,21 +1155,41 @@ e_goryeo = {
 
 					color = { 105 190 205 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Yeongwol = { # formerly barony of c_wonju; barony was formerly empty, castle holding added
+				color = { 125 77 2 }
+
 				b_Goryeo_Yanggwan_Yeongwol = {
 					province = 9931
 
 					color = { 115 85 10 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Pyeongchang = { # formerly barony of c_wonju
+				color = { 110 86 12 }
+
 				b_Goryeo_Yanggwan_Pyeongchang = {
 					province = 9930
 
 					color = { 115 85 10 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Jecheon = { # formerly barony of c_wonju; barony was formerly empty, castle holding added
+				color = { 112 88 18 }
+
 				b_Goryeo_Yanggwan_Jecheon = {
 					province = 9932
 
 					color = { 115 85 10 }
 				}
+			}
+
+			c_Goryeo_Gyoju_Girin = { # formerly barony of c_wonju; barony was formerly empty, castle holding added
+				color = { 121 95 7 }
+
 				b_Goryeo_Gyoju_Girin = {
 					province = 9871
 
@@ -885,16 +1245,31 @@ e_goryeo = {
 
 					color = { 33 170 85 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Goeju = { # formerly barony of c_chungju; barony was formerly empty, castle holding added
+				color = { 43 163 83 }
+
 				b_Goryeo_Yanggwan_Goeju = {
 					province = 9934
 
 					color = { 33 170 85 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Jangyeon = { # formerly barony of c_chungju; barony was formerly empty, castle holding added
+				color = { 30 172 79 }
+
 				b_Goryeo_Yanggwan_Jangyeon = {
 					province = 9935
 
 					color = { 33 170 85 }
 				}
+			}
+
+			c_Goryeo_Gyeongsang_Boryeong = { # formerly barony of c_chungju
+				color = { 36 162 84 }
+
 				b_Goryeo_Gyeongsang_Boryeong = {
 					province = 9983
 
@@ -910,6 +1285,11 @@ e_goryeo = {
 
 					color = { 40 135 100 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Buseong = { # formerly barony of c_hongju
+				color = { 35 133 105 }
+
 				b_Goryeo_Yanggwan_Buseong = {
 					province = 9942
 
@@ -925,16 +1305,31 @@ e_goryeo = {
 
 					color = { 9 150 95 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Nampo = { # formerly barony of c_gongju; barony was formerly empty, castle holding added
+				color = { 50 144 101 }
+
 				b_Goryeo_Yanggwan_Nampo = {
 					province = 9941
 
 					color = { 40 135 100 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Cheonan = { # formerly barony of c_gongju
+				color = { 45 126 109 }
+
 				b_Goryeo_Yanggwan_Cheonan = {
 					province = 9927
 
 					color = { 40 135 100 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Yesan = { # formerly barony of c_gongju; barony was formerly empty, castle holding added
+				color = { 45 145 100 }
+
 				b_Goryeo_Yanggwan_Yesan = {
 					province = 9944
 
@@ -950,11 +1345,21 @@ e_goryeo = {
 
 					color = { 9 150 95 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Yeonsan = { # formerly barony of c_cheongju
+				color = { 4 148 86 }
+
 				b_Goryeo_Yanggwan_Yeonsan = {
 					province = 9938
 
 					color = { 9 150 95 }
 				}
+			}
+
+			c_Goryeo_Yanggwan_Seorim = { # formerly barony of c_cheongju; barony was formerly empty, castle holding added
+				color = { 1 141 90 }
+
 				b_Goryeo_Yanggwan_Seorim = {
 					province = 9940
 
@@ -976,16 +1381,31 @@ e_goryeo = {
 
 					color = { 45 120 25 }
 				}
+			}
+
+			c_Goryeo_Jeolla_Yeongam = { # formerly barony of c_naju
+				color = { 52 114 23 }
+
 				b_Goryeo_Jeolla_Yeongam = {
 					province = 9950
 
 					color = { 45 120 25 }
 				}
+			}
+
+			c_Goryeo_Jeolla_Neungseong = { # formerly barony of c_naju
+				color = { 51 128 22 }
+
 				b_Goryeo_Jeolla_Neungseong = {
 					province = 9966
 
 					color = { 45 120 25 }
 				}
+			}
+
+			c_Goryeo_Jeolla_Haeyang = { # formerly barony of c_naju
+				color = { 37 119 28 }
+
 				b_Goryeo_Jeolla_Haeyang = {
 					province = 9967
 
@@ -1001,11 +1421,21 @@ e_goryeo = {
 
 					color = { 40 150 10 }
 				}
+			}
+
+			c_Goryeo_Jeolla_Donggang = { # formerly barony of c_jangheung; barony was formerly empty, castle holding added
+				color = { 42 156 13 }
+
 				b_Goryeo_Jeolla_Donggang = {
 					province = 9955
 
 					color = { 40 150 10 }
 				}
+			}
+
+			c_Goryeo_Jeolla_Jindo = { # formerly barony of c_jangheung
+				color = { 39 147 12 }
+
 				b_Goryeo_Jeolla_Jindo = {
 					province = 9956
 
@@ -1021,11 +1451,21 @@ e_goryeo = {
 
 					color = { 120 215 60 }
 				}
+			}
+
+			c_Goryeo_Jeolla_Seungpyeong = { # formerly barony of c_boseong
+				color = { 121 225 60 }
+
 				b_Goryeo_Jeolla_Seungpyeong = {
 					province = 9963
 
 					color = { 120 215 60 }
 				}
+			}
+
+			c_Goryeo_Jeolla_Namyang = { # formerly barony of c_boseong; barony was formerly empty, castle holding added
+				color = { 110 219 63 }
+
 				b_Goryeo_Jeolla_Namyang = {
 					province = 9965
 
@@ -1047,6 +1487,11 @@ e_goryeo = {
 
 					color = { 45 245 135 }
 				}
+			}
+
+			c_Goryeo_Tamna_WestTamna = { # formerly barony of c_tamna
+				color = { 44 245 145 }
+
 				b_Goryeo_Tamna_WestTamna = {
 					province = 9969
 
@@ -1068,11 +1513,21 @@ e_goryeo = {
 
 					color = { 50 110 90 }
 				}
+			}
+
+			c_Goryeo_Jeolla_Yeonggwang = { # formerly barony of c_jeonju
+				color = { 46 106 99 }
+
 				b_Goryeo_Jeolla_Yeonggwang = {
 					province = 9951
 
 					color = { 50 110 90 }
 				}
+			}
+
+			c_Goryeo_Jeolla_Gangseong = { # formerly barony of c_jeonju
+				color = { 60 107 82 }
+
 				b_Goryeo_Jeolla_Gangseong = {
 					province = 9952
 
@@ -1088,11 +1543,21 @@ e_goryeo = {
 
 					color = { 25 65 40 }
 				}
+			}
+
+			c_Goryeo_Jeolla_Jindong = { # formerly barony of c_jillye; barony was formerly empty, castle holding added
+				color = { 24 55 33 }
+
 				b_Goryeo_Jeolla_Jindong = {
 					province = 9957
 
 					color = { 25 65 40 }
 				}
+			}
+
+			c_Goryeo_Jeolla_Mupung = { # formerly barony of c_jillye
+				color = { 18 69 47 }
+
 				b_Goryeo_Jeolla_Mupung = {
 					province = 9959
 
@@ -1108,11 +1573,21 @@ e_goryeo = {
 
 					color = { 50 70 60 }
 				}
+			}
+
+			c_Goryeo_Jeolla_Imsil = { # formerly barony of c_namwon
+				color = { 45 62 70 }
+
 				b_Goryeo_Jeolla_Imsil = {
 					province = 9962
 
 					color = { 50 70 60 }
 				}
+			}
+
+			c_Goryeo_Jeolla_Jinan = { # formerly barony of c_namwon; barony was formerly empty, castle holding added
+				color = { 60 62 61 }
+
 				b_Goryeo_Jeolla_Jinan = {
 					province = 9960
 
@@ -1175,3 +1650,101 @@ k_yongson_throne = {
 		}
 	}
 }
+
+
+# ===== Barony -> county conversion record =====
+# c_Goryeo_Gaeseong_Tosan FORMERLY IN c_gaeseong
+# c_Goryeo_Gaeseong_Chuiljeon FORMERLY IN c_gaeseong
+# c_Goryeo_Yanggwan_Ganghwa FORMERLY IN c_gaeseong
+# c_Goryeo_Seohae_Suan FORMERLY IN c_gokju
+# c_Goryeo_Seohae_Tosan FORMERLY IN c_gokju
+# c_Goryeo_Seohae_Sineun FORMERLY IN c_gokju
+# c_Goryeo_Seohae_Dongju FORMERLY IN c_pyeongju
+# c_Goryeo_Seohae_Ongjin FORMERLY IN c_haeju
+# c_Goryeo_Seohae_Yeomju FORMERLY IN c_haeju
+# c_Goryeo_Seohae_Anak FORMERLY IN c_hwangju
+# c_Goryeo_Seohae_Bongju FORMERLY IN c_hwangju
+# c_Goryeo_Seohae_Jangyeon FORMERLY IN c_pungju
+# c_Goryeo_Seohae_Cheongsong FORMERLY IN c_pungju
+# c_Goryeo_Gyoju_Geumseong FORMERLY IN c_gyoju
+# c_Goryeo_Gyoju_Nangcheon FORMERLY IN c_gyoju
+# c_Goryeo_Gyoju_Yanggu FORMERLY IN c_inje
+# c_Goryeo_Gyoju_Pyeonggang FORMERLY IN c_dongju
+# c_Goryeo_Gyoju_Icheon FORMERLY IN c_dongju
+# c_Goryeo_Gyoju_Anhyeop FORMERLY IN c_dongju
+# c_Goryeo_Gyoju_Hoengcheon FORMERLY IN c_chunju
+# c_Goryeo_Gyoju_Hongcheon FORMERLY IN c_chunju
+# c_Goryeo_Bukgye_Sakju FORMERLY IN c_jangjeong
+# c_FIC_EMan_Bao FORMERLY IN c_jangjeong
+# c_Goryeo_Bukgye_Cheolju FORMERLY IN c_uiju
+# c_Goryeo_Bukgye_Seonju FORMERLY IN c_gwiju
+# c_Goryeo_Bukgye_Gaju FORMERLY IN c_gwiju
+# c_Goryeo_Bukgye_Sukju FORMERLY IN c_taeju
+# c_Goryeo_Bukgye_Wiju FORMERLY IN c_taeju
+# c_Goryeo_Bukgye_Tonghae FORMERLY IN c_seogyeong
+# c_Goryeo_Bukgye_Samhwa FORMERLY IN c_seogyeong
+# c_Goryeo_Bukgye_Yonggang FORMERLY IN c_seogyeong
+# c_Goryeo_Bukgye_Jaju FORMERLY IN c_seongju
+# c_Goryeo_Bukgye_Yangam FORMERLY IN c_seongju
+# c_Goryeo_Bukgye_Isan FORMERLY IN c_seongju
+# c_Goryeo_Bukgye_Muju FORMERLY IN c_yeongwon
+# c_Goryeo_Bukgye_Deokju FORMERLY IN c_yeongwon
+# c_Goryeo_Bukgye_Maengju FORMERLY IN c_yeongwon
+# c_Goryeo_Yanggwan_Yanggeun FORMERLY IN c_gwangju
+# c_Goryeo_Yanggwan_Cheonyeong FORMERLY IN c_gwangju
+# c_Goryeo_Yanggwan_Gyeonju FORMERLY IN c_yangju
+# c_Goryeo_Yanggwan_Poju FORMERLY IN c_yangju
+# c_Goryeo_Yanggwan_Anseong FORMERLY IN c_dangseong
+# c_Goryeo_Yanggwan_Jukju FORMERLY IN c_dangseong
+# c_Goryeo_Gyeongsang_Janggi FORMERLY IN c_gyeongju
+# c_Goryeo_Gyeongsang_Yeju FORMERLY IN c_gyeongju
+# c_Goryeo_Gyeongsang_Sunan FORMERLY IN c_andong
+# c_Goryeo_Gyeongsang_Jaesan FORMERLY IN c_andong
+# c_Goryeo_Gyeongsang_Dain FORMERLY IN c_sangju
+# c_Goryeo_Gyeongsang_Giju FORMERLY IN c_sangju
+# c_Goryeo_Gyeongsang_Gaeryeong FORMERLY IN c_ilseon
+# c_Goryeo_Gyeongsang_Yeongju FORMERLY IN c_ilseon
+# c_Goryeo_Gyeongsang_Hadong FORMERLY IN c_jinju
+# c_Goryeo_Gyeongsang_Geoje FORMERLY IN c_jinju
+# c_Goryeo_Gyeongsang_Gijang FORMERLY IN c_ulju
+# c_Goryeo_Gyeongsang_Milseong FORMERLY IN c_ulju
+# c_Goryeo_Gyeongsang_Geochang FORMERLY IN c_hamyang
+# c_Goryeo_Gyeongsang_Gyeongsanbu FORMERLY IN c_hamyang
+# c_Goryeo_Gyeongsang_Hapcheon FORMERLY IN c_hamyang
+# c_Goryeo_Gyeongsang_Yeongsan FORMERLY IN c_guemju
+# c_Goryeo_Donggye_Samcheok FORMERLY IN c_myeongju
+# c_Goryeo_Donggye_Ingnyeong FORMERLY IN c_myeongju
+# c_Goryeo_Gyeongsang_Uljin FORMERLY IN c_myeongju
+# c_Goryeo_Donggye_Ganseong FORMERLY IN c_goseong
+# c_Goryeo_Donggye_Tongcheon FORMERLY IN c_goseong
+# c_Goryeo_Donggye_Heupgok FORMERLY IN c_goseong
+# c_Goryeo_Donggye_Yeju FORMERLY IN c_deungju
+# c_Goryeo_Donggye_Uiju FORMERLY IN c_deungju
+# c_Goryeo_Donggye_Hwaju FORMERLY IN c_deungju
+# c_Goryeo_Yanggwan_Yeongwol FORMERLY IN c_wonju
+# c_Goryeo_Yanggwan_Pyeongchang FORMERLY IN c_wonju
+# c_Goryeo_Yanggwan_Jecheon FORMERLY IN c_wonju
+# c_Goryeo_Gyoju_Girin FORMERLY IN c_wonju
+# c_Goryeo_Yanggwan_Goeju FORMERLY IN c_chungju
+# c_Goryeo_Yanggwan_Jangyeon FORMERLY IN c_chungju
+# c_Goryeo_Gyeongsang_Boryeong FORMERLY IN c_chungju
+# c_Goryeo_Yanggwan_Buseong FORMERLY IN c_hongju
+# c_Goryeo_Yanggwan_Nampo FORMERLY IN c_gongju
+# c_Goryeo_Yanggwan_Cheonan FORMERLY IN c_gongju
+# c_Goryeo_Yanggwan_Yesan FORMERLY IN c_gongju
+# c_Goryeo_Yanggwan_Yeonsan FORMERLY IN c_cheongju
+# c_Goryeo_Yanggwan_Seorim FORMERLY IN c_cheongju
+# c_Goryeo_Jeolla_Yeongam FORMERLY IN c_naju
+# c_Goryeo_Jeolla_Neungseong FORMERLY IN c_naju
+# c_Goryeo_Jeolla_Haeyang FORMERLY IN c_naju
+# c_Goryeo_Jeolla_Donggang FORMERLY IN c_jangheung
+# c_Goryeo_Jeolla_Jindo FORMERLY IN c_jangheung
+# c_Goryeo_Jeolla_Seungpyeong FORMERLY IN c_boseong
+# c_Goryeo_Jeolla_Namyang FORMERLY IN c_boseong
+# c_Goryeo_Tamna_WestTamna FORMERLY IN c_tamna
+# c_Goryeo_Jeolla_Yeonggwang FORMERLY IN c_jeonju
+# c_Goryeo_Jeolla_Gangseong FORMERLY IN c_jeonju
+# c_Goryeo_Jeolla_Jindong FORMERLY IN c_jillye
+# c_Goryeo_Jeolla_Mupung FORMERLY IN c_jillye
+# c_Goryeo_Jeolla_Imsil FORMERLY IN c_namwon
+# c_Goryeo_Jeolla_Jinan FORMERLY IN c_namwon

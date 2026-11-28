@@ -723,6 +723,124 @@ c_tamna = {
 	}
 }
 
+# c_Goryeo_Tamna_WestTamna FORMERLY IN c_tamna (barony b_Goryeo_Tamna_WestTamna became its own county; history copied from c_tamna)
+c_Goryeo_Tamna_WestTamna = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	20.1.1 = {
+		holder = korean_go_jeju_33 # Du_myeong
+		government = feudal_government
+	}
+	43.1.1 = {
+		holder = korean_go_jeju_32 # Seon_ju
+	}
+	93.1.1 = {
+		holder = korean_go_jeju_31 # Ji_nam
+	}
+	144.1.1 = {
+		holder = korean_go_jeju_30 # Seong_bang
+	}
+	195.1.1 = {
+		holder = korean_go_jeju_29 # Mun_seong
+	}
+	243.1.1 = {
+		holder = korean_go_jeju_28 # Ik
+	}
+	293.1.1 = {
+		holder = korean_go_jeju_27 # Ji_hyo
+	}
+	343.1.1 = {
+		holder = korean_go_jeju_26 # Suk
+	}
+	393.1.1 = {
+		holder = korean_go_jeju_25 # Hyeon_bang
+	}
+	423.1.1 = {
+		holder = korean_go_jeju_24 # Gi
+	}
+	453.1.1 = {
+		holder = korean_go_jeju_23 # Dam
+	}
+	483.1.1 = {
+		holder = korean_go_jeju_22 # Ji_un
+	}
+	508.1.1 = {
+		holder = korean_go_jeju_21 # Seo
+	}
+	533.1.1 = {
+		holder = korean_go_jeju_20 # Dam_yeong
+	}
+	558.1.1 = {
+		holder = korean_go_jeju_19 # Dam
+	}
+	583.1.1 = {
+		holder = korean_go_jeju_18 # Che_sam
+	}
+	608.1.1 = {
+		holder = korean_go_jeju_17 # Seong_jin
+	}
+	633.1.1 = {
+		holder = korean_go_jeju_16 # Hong
+	}
+	658.1.1 = {
+		holder = korean_go_jeju_15 # Cheo_ryang
+	}
+	683.1.1 = {
+		holder = korean_go_jeju_14 # Won
+	}
+	708.1.1 = {
+		holder = korean_go_jeju_13 # Pyo_ryun
+	}
+	733.1.1 = {
+		holder = korean_go_jeju_12 # Hyeong
+	}
+	758.1.1 = {
+		holder = korean_go_jeju_11 # Chi_do
+	}
+	783.1.1 = {
+		holder = korean_go_jeju_10 # Uk
+	}
+	808.1.1 = {
+		holder = korean_go_jeju_9 # Cheon_won
+	}
+	833.1.1 = {
+		holder = korean_go_jeju_8 # Ho_gong
+	}
+	858.1.1 = {
+		holder = korean_go_jeju_7 # So
+	}
+	883.1.1 = {
+		holder = korean_go_jeju_6 # Gyeong_jik
+	}
+	908.1.1 = {
+		holder = korean_go_jeju_5 # Min
+	}
+	933.1.1 = {
+		holder = korean_go_jeju_4 # Ja_gyeon
+	}
+	938.1.1 = {
+		holder = korean_go_jeju_3 # Mal_ro
+	}
+	1024.1.1 = {
+		holder = korean_go_jeju_41 # Gang
+	}
+	1034.1.1 = {
+		liege = e_goryeo
+		holder = korean_go_jeju_1 # Il
+	}
+	1090.1.1 = {
+		holder = korean_go_jeju_36 # Jo_gi
+	}
+	1157.1.1 = {
+		holder = korean_go_jeju_37 # Jeong_ho
+	}
+	1176.1.1 = {
+		holder = korean_go_jeju_38 # Jeong_ik
+	}
+}
+
 c_ulleong = {
 	867.1.1 = { change_prosperity_level = 1 }
 	1066.1.1 = { change_prosperity_level = 2 }
@@ -778,6 +896,66 @@ c_yeongwon = {
 	}
 }
 
+# c_Goryeo_Bukgye_Muju FORMERLY IN c_yeongwon (barony b_Goryeo_Bukgye_Muju became its own county; history copied from c_yeongwon)
+c_Goryeo_Bukgye_Muju = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = tribal_government
+		holder = mohe_a_1 # Eo_gan
+	}
+	1066.1.1 = {
+		liege = d_bukgye
+		government = meritocratic_government
+		holder = korean_wang_goryeo_22 # Gi
+	}
+	1178.1.1 = {
+		holder = korean_yun_papyeong_20 # Sang_yeong
+	}
+}
+
+# c_Goryeo_Bukgye_Deokju FORMERLY IN c_yeongwon (barony b_Goryeo_Bukgye_Deokju became its own county; history copied from c_yeongwon)
+c_Goryeo_Bukgye_Deokju = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = tribal_government
+		holder = mohe_a_1 # Eo_gan
+	}
+	1066.1.1 = {
+		liege = d_bukgye
+		government = meritocratic_government
+		holder = korean_wang_goryeo_22 # Gi
+	}
+	1178.1.1 = {
+		holder = korean_yun_papyeong_20 # Sang_yeong
+	}
+}
+
+# c_Goryeo_Bukgye_Maengju FORMERLY IN c_yeongwon (barony b_Goryeo_Bukgye_Maengju became its own county; history copied from c_yeongwon)
+c_Goryeo_Bukgye_Maengju = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = tribal_government
+		holder = mohe_a_1 # Eo_gan
+	}
+	1066.1.1 = {
+		liege = d_bukgye
+		government = meritocratic_government
+		holder = korean_wang_goryeo_22 # Gi
+	}
+	1178.1.1 = {
+		holder = korean_yun_papyeong_20 # Sang_yeong
+	}
+}
+
 c_seogyeong = {
 	867.1.1 = { change_prosperity_level = 9 }
 	1066.1.1 = { change_prosperity_level = 16 }
@@ -802,7 +980,142 @@ c_seogyeong = {
 	}
 }
 
+# c_Goryeo_Bukgye_Tonghae FORMERLY IN c_seogyeong (barony b_Goryeo_Bukgye_Tonghae became its own county; history copied from c_seogyeong)
+c_Goryeo_Bukgye_Tonghae = {
+	867.1.1 = { change_prosperity_level = 9 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 29 }
+
+	867.1.1 = {
+		liege = d_bukgye
+		government = meritocratic_government
+		holder = korean_geom_nakrang_1 # 
+	}
+	918.1.1 = {
+		holder = korean_wang_goryeo_45 # Sing_nyeom
+	}
+	949.1.1 = {
+		holder = korean_wang_goryeo_48 # Ham_yun
+	}
+	1066.1.1 = {
+		holder = korean_wang_goryeo_22 # Gi
+	}
+	1178.1.1 = {
+		holder = korean_du_dureung_9 # Gyeong_seung
+	}
+}
+
+# c_Goryeo_Bukgye_Samhwa FORMERLY IN c_seogyeong (barony b_Goryeo_Bukgye_Samhwa became its own county; history copied from c_seogyeong)
+c_Goryeo_Bukgye_Samhwa = {
+	867.1.1 = { change_prosperity_level = 9 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 29 }
+
+	867.1.1 = {
+		liege = d_bukgye
+		government = meritocratic_government
+		holder = korean_geom_nakrang_1 # 
+	}
+	918.1.1 = {
+		holder = korean_wang_goryeo_45 # Sing_nyeom
+	}
+	949.1.1 = {
+		holder = korean_wang_goryeo_48 # Ham_yun
+	}
+	1066.1.1 = {
+		holder = korean_wang_goryeo_22 # Gi
+	}
+	1178.1.1 = {
+		holder = korean_du_dureung_9 # Gyeong_seung
+	}
+}
+
+# c_Goryeo_Bukgye_Yonggang FORMERLY IN c_seogyeong (barony b_Goryeo_Bukgye_Yonggang became its own county; history copied from c_seogyeong)
+c_Goryeo_Bukgye_Yonggang = {
+	867.1.1 = { change_prosperity_level = 9 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 29 }
+
+	867.1.1 = {
+		liege = d_bukgye
+		government = meritocratic_government
+		holder = korean_geom_nakrang_1 # 
+	}
+	918.1.1 = {
+		holder = korean_wang_goryeo_45 # Sing_nyeom
+	}
+	949.1.1 = {
+		holder = korean_wang_goryeo_48 # Ham_yun
+	}
+	1066.1.1 = {
+		holder = korean_wang_goryeo_22 # Gi
+	}
+	1178.1.1 = {
+		holder = korean_du_dureung_9 # Gyeong_seung
+	}
+}
+
 c_seongju = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_bukgye
+		government = meritocratic_government
+		holder = korean_hwangbo_3 # Mo_jam
+	}
+	1066.1.1 = {
+		liege = d_bukgye
+		holder = korean_wang_goryeo_22 # Gi
+	}
+	1178.1.1 = {
+		holder = korean_yun_papyeong_20 # Sang_yeong
+	}
+}
+
+# c_Goryeo_Bukgye_Jaju FORMERLY IN c_seongju (barony b_Goryeo_Bukgye_Jaju became its own county; history copied from c_seongju)
+c_Goryeo_Bukgye_Jaju = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_bukgye
+		government = meritocratic_government
+		holder = korean_hwangbo_3 # Mo_jam
+	}
+	1066.1.1 = {
+		liege = d_bukgye
+		holder = korean_wang_goryeo_22 # Gi
+	}
+	1178.1.1 = {
+		holder = korean_yun_papyeong_20 # Sang_yeong
+	}
+}
+
+# c_Goryeo_Bukgye_Yangam FORMERLY IN c_seongju (barony b_Goryeo_Bukgye_Yangam became its own county; history copied from c_seongju)
+c_Goryeo_Bukgye_Yangam = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_bukgye
+		government = meritocratic_government
+		holder = korean_hwangbo_3 # Mo_jam
+	}
+	1066.1.1 = {
+		liege = d_bukgye
+		holder = korean_wang_goryeo_22 # Gi
+	}
+	1178.1.1 = {
+		holder = korean_yun_papyeong_20 # Sang_yeong
+	}
+}
+
+# c_Goryeo_Bukgye_Isan FORMERLY IN c_seongju (barony b_Goryeo_Bukgye_Isan became its own county; history copied from c_seongju)
+c_Goryeo_Bukgye_Isan = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 7 }
 	1178.1.1 = { change_prosperity_level = 12 }
@@ -869,6 +1182,54 @@ c_haeju = {
 	}
 }
 
+# c_Goryeo_Seohae_Ongjin FORMERLY IN c_haeju (barony b_Goryeo_Seohae_Ongjin became its own county; history copied from c_haeju)
+c_Goryeo_Seohae_Ongjin = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 18 }
+
+	867.1.1 = {
+		liege = d_haeju
+		government = meritocratic_government
+		holder = korean_gang_sincheon_121 # Man_ru
+	}
+	# 김흥조 - Kim Jeung_jo - ?
+	1000.1.1 = { # ?
+		holder = korean_choe_haeju_1 # On
+	}
+	1027.1.1 = {
+		government = meritocratic_government
+		holder = korean_choe_haeju_2 # Chung
+	}
+	1178.1.1 = {
+		holder = korean_jeong_haeju_2 # Gyun
+	}
+}
+
+# c_Goryeo_Seohae_Yeomju FORMERLY IN c_haeju (barony b_Goryeo_Seohae_Yeomju became its own county; history copied from c_haeju)
+c_Goryeo_Seohae_Yeomju = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 18 }
+
+	867.1.1 = {
+		liege = d_haeju
+		government = meritocratic_government
+		holder = korean_gang_sincheon_121 # Man_ru
+	}
+	# 김흥조 - Kim Jeung_jo - ?
+	1000.1.1 = { # ?
+		holder = korean_choe_haeju_1 # On
+	}
+	1027.1.1 = {
+		government = meritocratic_government
+		holder = korean_choe_haeju_2 # Chung
+	}
+	1178.1.1 = {
+		holder = korean_jeong_haeju_2 # Gyun
+	}
+}
+
 c_hwangju = {
 	867.1.1 = { change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 9 }
@@ -893,7 +1254,105 @@ c_hwangju = {
 	}
 }
 
+# c_Goryeo_Seohae_Anak FORMERLY IN c_hwangju (barony b_Goryeo_Seohae_Anak became its own county; history copied from c_hwangju)
+c_Goryeo_Seohae_Anak = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	867.1.1 = {
+		liege = d_haeju
+		government = meritocratic_government
+		holder = korean_myeong_1 # Gwi
+	}
+	# 김흥조 - Kim Jeung_jo - ?
+	1000.1.1 = { # ?
+		liege = d_haeju
+		holder = korean_choe_haeju_1 # On
+	}
+	1027.1.1 = {
+		government = meritocratic_government
+		holder = korean_choe_haeju_2 # Chung
+	}
+	1178.1.1 = {
+		holder = korean_jeong_haeju_2 # Gyun
+	}
+}
+
+# c_Goryeo_Seohae_Bongju FORMERLY IN c_hwangju (barony b_Goryeo_Seohae_Bongju became its own county; history copied from c_hwangju)
+c_Goryeo_Seohae_Bongju = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	867.1.1 = {
+		liege = d_haeju
+		government = meritocratic_government
+		holder = korean_myeong_1 # Gwi
+	}
+	# 김흥조 - Kim Jeung_jo - ?
+	1000.1.1 = { # ?
+		liege = d_haeju
+		holder = korean_choe_haeju_1 # On
+	}
+	1027.1.1 = {
+		government = meritocratic_government
+		holder = korean_choe_haeju_2 # Chung
+	}
+	1178.1.1 = {
+		holder = korean_jeong_haeju_2 # Gyun
+	}
+}
+
 c_pungju = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		liege = d_haeju
+		government = meritocratic_government
+		holder = korean_gang_sincheon_121 # Man_ru
+	}
+	# 김흥조 - Kim Jeung_jo - ?
+	1000.1.1 = { # ?
+		holder = korean_choe_haeju_1 # On
+	}
+	1027.1.1 = {
+		government = meritocratic_government
+		holder = korean_choe_haeju_2 # Chung
+	}
+	1178.1.1 = {
+		holder = korean_jeong_haeju_2 # Gyun
+	}
+}
+
+# c_Goryeo_Seohae_Jangyeon FORMERLY IN c_pungju (barony b_Goryeo_Seohae_Jangyeon became its own county; history copied from c_pungju)
+c_Goryeo_Seohae_Jangyeon = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		liege = d_haeju
+		government = meritocratic_government
+		holder = korean_gang_sincheon_121 # Man_ru
+	}
+	# 김흥조 - Kim Jeung_jo - ?
+	1000.1.1 = { # ?
+		holder = korean_choe_haeju_1 # On
+	}
+	1027.1.1 = {
+		government = meritocratic_government
+		holder = korean_choe_haeju_2 # Chung
+	}
+	1178.1.1 = {
+		holder = korean_jeong_haeju_2 # Gyun
+	}
+}
+
+# c_Goryeo_Seohae_Cheongsong FORMERLY IN c_pungju (barony b_Goryeo_Seohae_Cheongsong became its own county; history copied from c_pungju)
+c_Goryeo_Seohae_Cheongsong = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 6 }
 	1178.1.1 = { change_prosperity_level = 10 }
@@ -960,7 +1419,101 @@ c_gyeongju = {
 	}
 }
 
+# c_Goryeo_Gyeongsang_Janggi FORMERLY IN c_gyeongju (barony b_Goryeo_Gyeongsang_Janggi became its own county; history copied from c_gyeongju)
+c_Goryeo_Gyeongsang_Janggi = {
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_gyeongju
+		government = meritocratic_government
+		holder = korean_gim_silla_33 # King Eungryeom
+	}
+	1066.1.1 = {
+		holder = korean_gim_gyeongju_3 # Geun
+	}
+	1102.1.1 = {
+		holder = korean_gim_gyeongju_5 # Bu_il
+	}
+	1178.1.1 = {
+		holder = korean_gim_gyeongju_10 # Gun_su
+	}
+}
+
+# c_Goryeo_Gyeongsang_Yeju FORMERLY IN c_gyeongju (barony b_Goryeo_Gyeongsang_Yeju became its own county; history copied from c_gyeongju)
+c_Goryeo_Gyeongsang_Yeju = {
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_gyeongju
+		government = meritocratic_government
+		holder = korean_gim_silla_33 # King Eungryeom
+	}
+	1066.1.1 = {
+		holder = korean_gim_gyeongju_3 # Geun
+	}
+	1102.1.1 = {
+		holder = korean_gim_gyeongju_5 # Bu_il
+	}
+	1178.1.1 = {
+		holder = korean_gim_gyeongju_10 # Gun_su
+	}
+}
+
 c_sangju = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 19 }
+
+	867.1.1 = {
+		liege = d_gyeongju
+		government = meritocratic_government
+		holder = korean_gyeon_gaeunhyeon_1 # A_ja_gae
+	}
+	911.1.1 = {
+		holder = korean_bak_silla_14 # Eon_chang
+	}
+	1066.1.1 = {
+		holder = korean_gim_gyeongju_3 # Geun
+	}
+	1102.1.1 = {
+		holder = korean_gim_gyeongju_5 # Bu_il
+	}
+	1178.1.1 = {
+		holder = korean_gim_gyeongju_10 # Gun_su
+	}
+}
+
+# c_Goryeo_Gyeongsang_Dain FORMERLY IN c_sangju (barony b_Goryeo_Gyeongsang_Dain became its own county; history copied from c_sangju)
+c_Goryeo_Gyeongsang_Dain = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 19 }
+
+	867.1.1 = {
+		liege = d_gyeongju
+		government = meritocratic_government
+		holder = korean_gyeon_gaeunhyeon_1 # A_ja_gae
+	}
+	911.1.1 = {
+		holder = korean_bak_silla_14 # Eon_chang
+	}
+	1066.1.1 = {
+		holder = korean_gim_gyeongju_3 # Geun
+	}
+	1102.1.1 = {
+		holder = korean_gim_gyeongju_5 # Bu_il
+	}
+	1178.1.1 = {
+		holder = korean_gim_gyeongju_10 # Gun_su
+	}
+}
+
+# c_Goryeo_Gyeongsang_Giju FORMERLY IN c_sangju (barony b_Goryeo_Gyeongsang_Giju became its own county; history copied from c_sangju)
+c_Goryeo_Gyeongsang_Giju = {
 	867.1.1 = { change_prosperity_level = 6 }
 	1066.1.1 = { change_prosperity_level = 12 }
 	1178.1.1 = { change_prosperity_level = 19 }
@@ -1005,7 +1558,95 @@ c_ilseon = {
 	}
 }
 
+# c_Goryeo_Gyeongsang_Gaeryeong FORMERLY IN c_ilseon (barony b_Goryeo_Gyeongsang_Gaeryeong became its own county; history copied from c_ilseon)
+c_Goryeo_Gyeongsang_Gaeryeong = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 13 }
+
+	867.1.1 = {
+		liege = d_gyeongju
+		government = meritocratic_government
+		holder = korean_gyeon_gaeunhyeon_1 # A_ja_gae
+	}
+	1066.1.1 = {
+		holder = korean_gim_gyeongju_3 # Geun
+	}
+	1102.1.1 = {
+		holder = korean_gim_gyeongju_5 # Bu_il
+	}
+	1178.1.1 = {
+		holder = korean_gim_gyeongju_10 # Gun_su
+	}
+}
+
+# c_Goryeo_Gyeongsang_Yeongju FORMERLY IN c_ilseon (barony b_Goryeo_Gyeongsang_Yeongju became its own county; history copied from c_ilseon)
+c_Goryeo_Gyeongsang_Yeongju = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 13 }
+
+	867.1.1 = {
+		liege = d_gyeongju
+		government = meritocratic_government
+		holder = korean_gyeon_gaeunhyeon_1 # A_ja_gae
+	}
+	1066.1.1 = {
+		holder = korean_gim_gyeongju_3 # Geun
+	}
+	1102.1.1 = {
+		holder = korean_gim_gyeongju_5 # Bu_il
+	}
+	1178.1.1 = {
+		holder = korean_gim_gyeongju_10 # Gun_su
+	}
+}
+
 c_andong = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		liege = d_gyeongju
+		government = meritocratic_government
+		holder = korean_gim_silla_33 # King Eungryeom
+	}
+	1066.1.1 = {
+		holder = korean_gim_gyeongju_3 # Geun
+	}
+	1102.1.1 = {
+		holder = korean_gim_gyeongju_5 # Bu_il
+	}
+	1178.1.1 = {
+		holder = korean_gim_gyeongju_10 # Gun_su
+	}
+}
+
+# c_Goryeo_Gyeongsang_Sunan FORMERLY IN c_andong (barony b_Goryeo_Gyeongsang_Sunan became its own county; history copied from c_andong)
+c_Goryeo_Gyeongsang_Sunan = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		liege = d_gyeongju
+		government = meritocratic_government
+		holder = korean_gim_silla_33 # King Eungryeom
+	}
+	1066.1.1 = {
+		holder = korean_gim_gyeongju_3 # Geun
+	}
+	1102.1.1 = {
+		holder = korean_gim_gyeongju_5 # Bu_il
+	}
+	1178.1.1 = {
+		holder = korean_gim_gyeongju_10 # Gun_su
+	}
+}
+
+# c_Goryeo_Gyeongsang_Jaesan FORMERLY IN c_andong (barony b_Goryeo_Gyeongsang_Jaesan became its own county; history copied from c_andong)
+c_Goryeo_Gyeongsang_Jaesan = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 6 }
 	1178.1.1 = { change_prosperity_level = 10 }
@@ -1097,7 +1738,104 @@ c_ulju = {
 	}
 }
 
+# c_Goryeo_Gyeongsang_Gijang FORMERLY IN c_ulju (barony b_Goryeo_Gyeongsang_Gijang became its own county; history copied from c_ulju)
+c_Goryeo_Gyeongsang_Gijang = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 17 }
+
+	867.1.1 = {
+		liege = d_jinju
+		government = meritocratic_government
+		holder = korean_jang_andong_2 # Jeong_cheol
+	}
+	1066.1.1 = {
+		liege = d_jinju
+		holder = korean_bak_milyang_11 # Eon_bu
+	}
+	1178.1.1 = {
+		holder = korean_gim_gimhae_21 # Su_seong
+	}
+}
+
+# c_Goryeo_Gyeongsang_Milseong FORMERLY IN c_ulju (barony b_Goryeo_Gyeongsang_Milseong became its own county; history copied from c_ulju)
+c_Goryeo_Gyeongsang_Milseong = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 17 }
+
+	867.1.1 = {
+		liege = d_jinju
+		government = meritocratic_government
+		holder = korean_jang_andong_2 # Jeong_cheol
+	}
+	1066.1.1 = {
+		liege = d_jinju
+		holder = korean_bak_milyang_11 # Eon_bu
+	}
+	1178.1.1 = {
+		holder = korean_gim_gimhae_21 # Su_seong
+	}
+}
+
 c_hamyang = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		liege = d_jinju
+		government = meritocratic_government
+		holder = korean_gim_gimhae_4 # Gyeong_ju
+	}
+	1066.1.1 = {
+		holder = korean_gim_gimhae_15 # Jin_yu
+	}
+	1178.1.1 = {
+		holder = korean_gim_gimhae_21 # Su_seong
+	}
+}
+
+# c_Goryeo_Gyeongsang_Geochang FORMERLY IN c_hamyang (barony b_Goryeo_Gyeongsang_Geochang became its own county; history copied from c_hamyang)
+c_Goryeo_Gyeongsang_Geochang = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		liege = d_jinju
+		government = meritocratic_government
+		holder = korean_gim_gimhae_4 # Gyeong_ju
+	}
+	1066.1.1 = {
+		holder = korean_gim_gimhae_15 # Jin_yu
+	}
+	1178.1.1 = {
+		holder = korean_gim_gimhae_21 # Su_seong
+	}
+}
+
+# c_Goryeo_Gyeongsang_Gyeongsanbu FORMERLY IN c_hamyang (barony b_Goryeo_Gyeongsang_Gyeongsanbu became its own county; history copied from c_hamyang)
+c_Goryeo_Gyeongsang_Gyeongsanbu = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		liege = d_jinju
+		government = meritocratic_government
+		holder = korean_gim_gimhae_4 # Gyeong_ju
+	}
+	1066.1.1 = {
+		holder = korean_gim_gimhae_15 # Jin_yu
+	}
+	1178.1.1 = {
+		holder = korean_gim_gimhae_21 # Su_seong
+	}
+}
+
+# c_Goryeo_Gyeongsang_Hapcheon FORMERLY IN c_hamyang (barony b_Goryeo_Gyeongsang_Hapcheon became its own county; history copied from c_hamyang)
+c_Goryeo_Gyeongsang_Hapcheon = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 6 }
 	1178.1.1 = { change_prosperity_level = 10 }
@@ -1133,7 +1871,126 @@ c_guemju = {
 	}
 }
 
+# c_Goryeo_Gyeongsang_Yeongsan FORMERLY IN c_guemju (barony b_Goryeo_Gyeongsang_Yeongsan became its own county; history copied from c_guemju)
+c_Goryeo_Gyeongsang_Yeongsan = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 13 }
+
+	867.1.1 = {
+		liege = d_jinju
+		government = meritocratic_government
+		holder = korean_gim_gimhae_4 # Gyeong_ju
+	}
+	1066.1.1 = {
+		holder = korean_gim_gimhae_15 # Jin_yu
+	}
+	1178.1.1 = {
+		holder = korean_gim_gimhae_21 # Su_seong
+	}
+}
+
 c_jinju = {
+	150.1.1 = {
+		government = feudal_government
+		holder = korean_gim_gimhae_26 # Su_ro
+	}
+	199.3.23 = {
+		holder = korean_gim_gimhae_27 # Geo_deung
+	}
+	253.9.17 = {
+		holder = korean_gim_gimhae_28 # Ma_pum
+	}
+	291.1.29 = {
+		holder = korean_gim_gimhae_29 # Geo_jil_mi
+	}
+	346.7.8 = {
+		holder = korean_gim_gimhae_30 # I_si_pum
+	}
+	407.7.10 = {
+		holder = korean_gim_gimhae_31 # Jwa_ji
+	}
+	421.5.21 = {
+		holder = korean_gim_gimhae_32 # Chwi_hui
+	}
+	451.2.3 = {
+		holder = korean_gim_gimhae_33 # Jil_ji
+	}
+	492.10.4 = {
+		holder = korean_gim_gimhae_34 # Gyeom_ji
+	}
+	521.4.7 = {
+		holder = korean_gim_gimhae_35 # Gu_hyeong
+	}
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+	867.1.1 = {
+		liege = d_jinju
+		government = meritocratic_government
+		holder = korean_gim_gimhae_4 # Gyeong_ju
+	}
+	1066.1.1 = {
+		liege = d_jinju
+		holder = korean_gang_jinju_3 # Dan_B2E8
+	}
+	1178.1.1 = {
+		holder = korean_gim_gimhae_21 # Su_seong
+	}
+}
+
+# c_Goryeo_Gyeongsang_Hadong FORMERLY IN c_jinju (barony b_Goryeo_Gyeongsang_Hadong became its own county; history copied from c_jinju)
+c_Goryeo_Gyeongsang_Hadong = {
+	150.1.1 = {
+		government = feudal_government
+		holder = korean_gim_gimhae_26 # Su_ro
+	}
+	199.3.23 = {
+		holder = korean_gim_gimhae_27 # Geo_deung
+	}
+	253.9.17 = {
+		holder = korean_gim_gimhae_28 # Ma_pum
+	}
+	291.1.29 = {
+		holder = korean_gim_gimhae_29 # Geo_jil_mi
+	}
+	346.7.8 = {
+		holder = korean_gim_gimhae_30 # I_si_pum
+	}
+	407.7.10 = {
+		holder = korean_gim_gimhae_31 # Jwa_ji
+	}
+	421.5.21 = {
+		holder = korean_gim_gimhae_32 # Chwi_hui
+	}
+	451.2.3 = {
+		holder = korean_gim_gimhae_33 # Jil_ji
+	}
+	492.10.4 = {
+		holder = korean_gim_gimhae_34 # Gyeom_ji
+	}
+	521.4.7 = {
+		holder = korean_gim_gimhae_35 # Gu_hyeong
+	}
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+	867.1.1 = {
+		liege = d_jinju
+		government = meritocratic_government
+		holder = korean_gim_gimhae_4 # Gyeong_ju
+	}
+	1066.1.1 = {
+		liege = d_jinju
+		holder = korean_gang_jinju_3 # Dan_B2E8
+	}
+	1178.1.1 = {
+		holder = korean_gim_gimhae_21 # Su_seong
+	}
+}
+
+# c_Goryeo_Gyeongsang_Geoje FORMERLY IN c_jinju (barony b_Goryeo_Gyeongsang_Geoje became its own county; history copied from c_jinju)
+c_Goryeo_Gyeongsang_Geoje = {
 	150.1.1 = {
 		government = feudal_government
 		holder = korean_gim_gimhae_26 # Su_ro
@@ -1219,6 +2076,44 @@ c_jeonju = {
 	}
 }
 
+# c_Goryeo_Jeolla_Yeonggwang FORMERLY IN c_jeonju (barony b_Goryeo_Jeolla_Yeonggwang became its own county; history copied from c_jeonju)
+c_Goryeo_Jeolla_Yeonggwang = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 25 }
+
+	867.1.1 = {
+		liege = d_jeonju
+		government = meritocratic_government
+		holder = korean_i_jeonju_5 # Geung_hyu
+	}
+	1066.1.1 = {
+		holder = korean_i_jeonju_12 # Jin_yu
+	}
+	1170.9.2 = {
+		holder = korean_i_jeonju_17 # Rin
+	}
+}
+
+# c_Goryeo_Jeolla_Gangseong FORMERLY IN c_jeonju (barony b_Goryeo_Jeolla_Gangseong became its own county; history copied from c_jeonju)
+c_Goryeo_Jeolla_Gangseong = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 25 }
+
+	867.1.1 = {
+		liege = d_jeonju
+		government = meritocratic_government
+		holder = korean_i_jeonju_5 # Geung_hyu
+	}
+	1066.1.1 = {
+		holder = korean_i_jeonju_12 # Jin_yu
+	}
+	1170.9.2 = {
+		holder = korean_i_jeonju_17 # Rin
+	}
+}
+
 c_jillye = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 4 }
@@ -1237,7 +2132,83 @@ c_jillye = {
 	}
 }
 
+# c_Goryeo_Jeolla_Jindong FORMERLY IN c_jillye (barony b_Goryeo_Jeolla_Jindong became its own county; history copied from c_jillye)
+c_Goryeo_Jeolla_Jindong = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+
+	867.1.1 = {
+		liege = d_jeonju
+		government = meritocratic_government
+		holder = korean_i_jeonju_5 # Geung_hyu
+	}
+	1066.1.1 = {
+		holder = korean_i_jeonju_12 # Jin_yu
+	}
+	1170.9.2 = {
+		holder = korean_i_jeonju_17 # Rin
+	}
+}
+
+# c_Goryeo_Jeolla_Mupung FORMERLY IN c_jillye (barony b_Goryeo_Jeolla_Mupung became its own county; history copied from c_jillye)
+c_Goryeo_Jeolla_Mupung = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+
+	867.1.1 = {
+		liege = d_jeonju
+		government = meritocratic_government
+		holder = korean_i_jeonju_5 # Geung_hyu
+	}
+	1066.1.1 = {
+		holder = korean_i_jeonju_12 # Jin_yu
+	}
+	1170.9.2 = {
+		holder = korean_i_jeonju_17 # Rin
+	}
+}
+
 c_namwon = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		liege = d_jeonju
+		government = meritocratic_government
+		holder = korean_i_jeonju_5 # Geung_hyu
+	}
+	1066.1.1 = {
+		holder = korean_i_jeonju_12 # Jin_yu
+	}
+	1170.9.2 = {
+		holder = korean_i_jeonju_17 # Rin
+	}
+}
+
+# c_Goryeo_Jeolla_Imsil FORMERLY IN c_namwon (barony b_Goryeo_Jeolla_Imsil became its own county; history copied from c_namwon)
+c_Goryeo_Jeolla_Imsil = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		liege = d_jeonju
+		government = meritocratic_government
+		holder = korean_i_jeonju_5 # Geung_hyu
+	}
+	1066.1.1 = {
+		holder = korean_i_jeonju_12 # Jin_yu
+	}
+	1170.9.2 = {
+		holder = korean_i_jeonju_17 # Rin
+	}
+}
+
+# c_Goryeo_Jeolla_Jinan FORMERLY IN c_namwon (barony b_Goryeo_Jeolla_Jinan became its own county; history copied from c_namwon)
+c_Goryeo_Jeolla_Jinan = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 9 }
@@ -1292,6 +2263,63 @@ c_naju = {
 	}
 }
 
+# c_Goryeo_Jeolla_Yeongam FORMERLY IN c_naju (barony b_Goryeo_Jeolla_Yeongam became its own county; history copied from c_naju)
+c_Goryeo_Jeolla_Yeongam = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_naju
+		government = meritocratic_government
+		holder = korean_o_naju_1 # Bu_don
+	}
+	1066.1.1 = {
+		holder = korean_mun_nampyeong_2 # Chak
+	}
+	1178.1.1 = {
+		holder = korean_mun_nampyeong_8 # Geuk_gyeom
+	}
+}
+
+# c_Goryeo_Jeolla_Neungseong FORMERLY IN c_naju (barony b_Goryeo_Jeolla_Neungseong became its own county; history copied from c_naju)
+c_Goryeo_Jeolla_Neungseong = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_naju
+		government = meritocratic_government
+		holder = korean_o_naju_1 # Bu_don
+	}
+	1066.1.1 = {
+		holder = korean_mun_nampyeong_2 # Chak
+	}
+	1178.1.1 = {
+		holder = korean_mun_nampyeong_8 # Geuk_gyeom
+	}
+}
+
+# c_Goryeo_Jeolla_Haeyang FORMERLY IN c_naju (barony b_Goryeo_Jeolla_Haeyang became its own county; history copied from c_naju)
+c_Goryeo_Jeolla_Haeyang = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_naju
+		government = meritocratic_government
+		holder = korean_o_naju_1 # Bu_don
+	}
+	1066.1.1 = {
+		holder = korean_mun_nampyeong_2 # Chak
+	}
+	1178.1.1 = {
+		holder = korean_mun_nampyeong_8 # Geuk_gyeom
+	}
+}
+
 c_jangheung = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 5 }
@@ -1311,7 +2339,85 @@ c_jangheung = {
 	}
 }
 
+# c_Goryeo_Jeolla_Donggang FORMERLY IN c_jangheung (barony b_Goryeo_Jeolla_Donggang became its own county; history copied from c_jangheung)
+c_Goryeo_Jeolla_Donggang = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		liege = d_naju
+		government = meritocratic_government
+		holder = korean_sin_pyeongsan_1 # 
+	}
+	1066.1.1 = {
+		liege = d_naju
+		holder = korean_im_jangheung_2 # Ho
+	}
+	1178.1.1 = {
+		holder = korean_song_2 # Gun_su
+	}
+}
+
+# c_Goryeo_Jeolla_Jindo FORMERLY IN c_jangheung (barony b_Goryeo_Jeolla_Jindo became its own county; history copied from c_jangheung)
+c_Goryeo_Jeolla_Jindo = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		liege = d_naju
+		government = meritocratic_government
+		holder = korean_sin_pyeongsan_1 # 
+	}
+	1066.1.1 = {
+		liege = d_naju
+		holder = korean_im_jangheung_2 # Ho
+	}
+	1178.1.1 = {
+		holder = korean_song_2 # Gun_su
+	}
+}
+
 c_boseong = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_naju
+		government = meritocratic_government
+		holder = korean_bak_seungju_1 # 
+	}
+	1066.1.1 = {
+		holder = korean_mun_nampyeong_2 # Chak
+	}
+	1178.1.1 = {
+		holder = korean_mun_nampyeong_8 # Geuk_gyeom
+	}
+}
+
+# c_Goryeo_Jeolla_Seungpyeong FORMERLY IN c_boseong (barony b_Goryeo_Jeolla_Seungpyeong became its own county; history copied from c_boseong)
+c_Goryeo_Jeolla_Seungpyeong = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_naju
+		government = meritocratic_government
+		holder = korean_bak_seungju_1 # 
+	}
+	1066.1.1 = {
+		holder = korean_mun_nampyeong_2 # Chak
+	}
+	1178.1.1 = {
+		holder = korean_mun_nampyeong_8 # Geuk_gyeom
+	}
+}
+
+# c_Goryeo_Jeolla_Namyang FORMERLY IN c_boseong (barony b_Goryeo_Jeolla_Namyang became its own county; history copied from c_boseong)
+c_Goryeo_Jeolla_Namyang = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 7 }
 	1178.1.1 = { change_prosperity_level = 12 }
@@ -1366,7 +2472,108 @@ c_chungju = {
 	}
 }
 
+# c_Goryeo_Yanggwan_Goeju FORMERLY IN c_chungju (barony b_Goryeo_Yanggwan_Goeju became its own county; history copied from c_chungju)
+c_Goryeo_Yanggwan_Goeju = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 21 }
+
+	867.1.1 = {
+		liege = d_chungju
+		government = meritocratic_government
+		holder = korean_yu_chungju_1 # 
+	}
+	1066.1.1 = {
+		holder = korean_choe_jiksan_1 # ?
+	}
+	1178.1.1 = {
+		holder = korean_choe_jiksan_6 # Dohyu
+	}
+}
+
+# c_Goryeo_Yanggwan_Jangyeon FORMERLY IN c_chungju (barony b_Goryeo_Yanggwan_Jangyeon became its own county; history copied from c_chungju)
+c_Goryeo_Yanggwan_Jangyeon = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 21 }
+
+	867.1.1 = {
+		liege = d_chungju
+		government = meritocratic_government
+		holder = korean_yu_chungju_1 # 
+	}
+	1066.1.1 = {
+		holder = korean_choe_jiksan_1 # ?
+	}
+	1178.1.1 = {
+		holder = korean_choe_jiksan_6 # Dohyu
+	}
+}
+
+# c_Goryeo_Gyeongsang_Boryeong FORMERLY IN c_chungju (barony b_Goryeo_Gyeongsang_Boryeong became its own county; history copied from c_chungju)
+c_Goryeo_Gyeongsang_Boryeong = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 21 }
+
+	867.1.1 = {
+		liege = d_chungju
+		government = meritocratic_government
+		holder = korean_yu_chungju_1 # 
+	}
+	1066.1.1 = {
+		holder = korean_choe_jiksan_1 # ?
+	}
+	1178.1.1 = {
+		holder = korean_choe_jiksan_6 # Dohyu
+	}
+}
+
 c_cheongju = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 13 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	867.1.1 = {
+		liege = d_chungju
+		government = meritocratic_government
+		holder = korean_bok_myeoncheon_1 # Hak_sa
+	}
+	1005.1.1 = {
+		holder = korean_gim_ansan_2 # Eun_bu
+	}
+	1066.1.1 = {
+		holder = korean_choe_jiksan_1 # ?
+	}
+	1178.1.1 = {
+		holder = korean_gyeong_cheongju_2 # Dae_seung
+	}
+}
+
+# c_Goryeo_Yanggwan_Yeonsan FORMERLY IN c_cheongju (barony b_Goryeo_Yanggwan_Yeonsan became its own county; history copied from c_cheongju)
+c_Goryeo_Yanggwan_Yeonsan = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 13 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	867.1.1 = {
+		liege = d_chungju
+		government = meritocratic_government
+		holder = korean_bok_myeoncheon_1 # Hak_sa
+	}
+	1005.1.1 = {
+		holder = korean_gim_ansan_2 # Eun_bu
+	}
+	1066.1.1 = {
+		holder = korean_choe_jiksan_1 # ?
+	}
+	1178.1.1 = {
+		holder = korean_gyeong_cheongju_2 # Dae_seung
+	}
+}
+
+# c_Goryeo_Yanggwan_Seorim FORMERLY IN c_cheongju (barony b_Goryeo_Yanggwan_Seorim became its own county; history copied from c_cheongju)
+c_Goryeo_Yanggwan_Seorim = {
 	867.1.1 = { change_prosperity_level = 7 }
 	1066.1.1 = { change_prosperity_level = 13 }
 	1178.1.1 = { change_prosperity_level = 24 }
@@ -1405,7 +2612,83 @@ c_gongju = {
 	}
 }
 
+# c_Goryeo_Yanggwan_Nampo FORMERLY IN c_gongju (barony b_Goryeo_Yanggwan_Nampo became its own county; history copied from c_gongju)
+c_Goryeo_Yanggwan_Nampo = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		liege = d_chungju
+		government = meritocratic_government
+		holder = korean_bok_myeoncheon_1 # Hak_sa
+	}
+	1066.1.1 = {
+		holder = korean_choe_jiksan_1 # ?
+	}
+	1178.1.1 = {
+		holder = korean_choe_jiksan_6 # Dohyu
+	}
+}
+
+# c_Goryeo_Yanggwan_Cheonan FORMERLY IN c_gongju (barony b_Goryeo_Yanggwan_Cheonan became its own county; history copied from c_gongju)
+c_Goryeo_Yanggwan_Cheonan = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		liege = d_chungju
+		government = meritocratic_government
+		holder = korean_bok_myeoncheon_1 # Hak_sa
+	}
+	1066.1.1 = {
+		holder = korean_choe_jiksan_1 # ?
+	}
+	1178.1.1 = {
+		holder = korean_choe_jiksan_6 # Dohyu
+	}
+}
+
+# c_Goryeo_Yanggwan_Yesan FORMERLY IN c_gongju (barony b_Goryeo_Yanggwan_Yesan became its own county; history copied from c_gongju)
+c_Goryeo_Yanggwan_Yesan = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		liege = d_chungju
+		government = meritocratic_government
+		holder = korean_bok_myeoncheon_1 # Hak_sa
+	}
+	1066.1.1 = {
+		holder = korean_choe_jiksan_1 # ?
+	}
+	1178.1.1 = {
+		holder = korean_choe_jiksan_6 # Dohyu
+	}
+}
+
 c_hongju = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		liege = d_chungju
+		government = meritocratic_government
+		holder = korean_bok_myeoncheon_1 # Hak_sa
+	}
+	1066.1.1 = {
+		holder = korean_choe_jiksan_1 # ?
+	}
+	1178.1.1 = {
+		holder = korean_choe_jiksan_6 # Dohyu
+	}
+}
+
+# c_Goryeo_Yanggwan_Buseong FORMERLY IN c_hongju (barony b_Goryeo_Yanggwan_Buseong became its own county; history copied from c_hongju)
+c_Goryeo_Yanggwan_Buseong = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 9 }
@@ -1459,7 +2742,64 @@ c_jangjeong = {
 	}
 }
 
+# c_Goryeo_Bukgye_Sakju FORMERLY IN c_jangjeong (barony b_Goryeo_Bukgye_Sakju became its own county; history copied from c_jangjeong)
+c_Goryeo_Bukgye_Sakju = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		liege = d_yukju
+		government = meritocratic_government
+		holder = balhae_wi_1 # 
+	}
+	1066.1.1 = {
+		holder = korean_yang_anak_2 # Dae_chun
+	}
+	1178.1.1 = {
+		holder = korean_mun_gangneung_4 # Jang_pil
+	}
+}
+
+# c_FIC_EMan_Bao FORMERLY IN c_jangjeong (barony b_FIC_EMan_Bao became its own county; history copied from c_jangjeong)
+c_FIC_EMan_Bao = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		liege = d_yukju
+		government = meritocratic_government
+		holder = balhae_wi_1 # 
+	}
+	1066.1.1 = {
+		holder = korean_yang_anak_2 # Dae_chun
+	}
+	1178.1.1 = {
+		holder = korean_mun_gangneung_4 # Jang_pil
+	}
+}
+
 c_uiju = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 19 }
+
+	867.1.1 = {
+		liege = d_yukju
+		government = meritocratic_government
+		holder = balhae_wi_1 # 
+	}
+	1066.1.1 = {
+		holder = korean_yang_anak_2 # Dae_chun
+	}
+	1178.1.1 = {
+		holder = korean_mun_gangneung_4 # Jang_pil
+	}
+}
+
+# c_Goryeo_Bukgye_Cheolju FORMERLY IN c_uiju (barony b_Goryeo_Bukgye_Cheolju became its own county; history copied from c_uiju)
+c_Goryeo_Bukgye_Cheolju = {
 	867.1.1 = { change_prosperity_level = 6 }
 	1066.1.1 = { change_prosperity_level = 11 }
 	1178.1.1 = { change_prosperity_level = 19 }
@@ -1495,7 +2835,83 @@ c_gwiju = {
 	}
 }
 
+# c_Goryeo_Bukgye_Seonju FORMERLY IN c_gwiju (barony b_Goryeo_Bukgye_Seonju became its own county; history copied from c_gwiju)
+c_Goryeo_Bukgye_Seonju = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_yukju
+		government = meritocratic_government
+		holder = balhae_wi_1 # 
+	}
+	1066.1.1 = {
+		holder = korean_yang_anak_2 # Dae_chun
+	}
+	1178.1.1 = {
+		holder = korean_baek_daeheung_2 # Im_ji
+	}
+}
+
+# c_Goryeo_Bukgye_Gaju FORMERLY IN c_gwiju (barony b_Goryeo_Bukgye_Gaju became its own county; history copied from c_gwiju)
+c_Goryeo_Bukgye_Gaju = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_yukju
+		government = meritocratic_government
+		holder = balhae_wi_1 # 
+	}
+	1066.1.1 = {
+		holder = korean_yang_anak_2 # Dae_chun
+	}
+	1178.1.1 = {
+		holder = korean_baek_daeheung_2 # Im_ji
+	}
+}
+
 c_taeju = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	867.1.1 = {
+		liege = d_yukju
+		government = meritocratic_government
+		holder = balhae_wi_1 # 
+	}
+	1066.1.1 = {
+		holder = korean_yang_anak_2 # Dae_chun
+	}
+	1178.1.1 = {
+		holder = korean_baek_daeheung_2 # Im_ji
+	}
+}
+
+# c_Goryeo_Bukgye_Sukju FORMERLY IN c_taeju (barony b_Goryeo_Bukgye_Sukju became its own county; history copied from c_taeju)
+c_Goryeo_Bukgye_Sukju = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	867.1.1 = {
+		liege = d_yukju
+		government = meritocratic_government
+		holder = balhae_wi_1 # 
+	}
+	1066.1.1 = {
+		holder = korean_yang_anak_2 # Dae_chun
+	}
+	1178.1.1 = {
+		holder = korean_baek_daeheung_2 # Im_ji
+	}
+}
+
+# c_Goryeo_Bukgye_Wiju FORMERLY IN c_taeju (barony b_Goryeo_Bukgye_Wiju became its own county; history copied from c_taeju)
+c_Goryeo_Bukgye_Wiju = {
 	867.1.1 = { change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 9 }
 	1178.1.1 = { change_prosperity_level = 15 }
@@ -1550,7 +2966,64 @@ c_inje = {
 	}
 }
 
+# c_Goryeo_Gyoju_Yanggu FORMERLY IN c_inje (barony b_Goryeo_Gyoju_Yanggu became its own county; history copied from c_inje)
+c_Goryeo_Gyoju_Yanggu = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+
+	867.1.1 = {
+		liege = d_gyoju
+		government = meritocratic_government
+		holder = korean_gim_gangneung_31 # 
+	}
+	1066.1.1 = {
+		holder = korean_choe_dongju_1 # Seok
+	}
+	1178.1.1 = {
+		holder = korean_choe_dongju_3 # Jeong
+	}
+}
+
 c_gyoju = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_gyoju
+		government = meritocratic_government
+		holder = korean_gim_gangneung_31 # 
+	}
+	1066.1.1 = {
+		holder = korean_choe_dongju_1 # Seok
+	}
+	1178.1.1 = {
+		holder = korean_choe_dongju_3 # Jeong
+	}
+}
+
+# c_Goryeo_Gyoju_Geumseong FORMERLY IN c_gyoju (barony b_Goryeo_Gyoju_Geumseong became its own county; history copied from c_gyoju)
+c_Goryeo_Gyoju_Geumseong = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_gyoju
+		government = meritocratic_government
+		holder = korean_gim_gangneung_31 # 
+	}
+	1066.1.1 = {
+		holder = korean_choe_dongju_1 # Seok
+	}
+	1178.1.1 = {
+		holder = korean_choe_dongju_3 # Jeong
+	}
+}
+
+# c_Goryeo_Gyoju_Nangcheon FORMERLY IN c_gyoju (barony b_Goryeo_Gyoju_Nangcheon became its own county; history copied from c_gyoju)
+c_Goryeo_Gyoju_Nangcheon = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 7 }
 	1178.1.1 = { change_prosperity_level = 12 }
@@ -1587,7 +3060,105 @@ c_dongju = {
 	}
 }
 
+# c_Goryeo_Gyoju_Pyeonggang FORMERLY IN c_dongju (barony b_Goryeo_Gyoju_Pyeonggang became its own county; history copied from c_dongju)
+c_Goryeo_Gyoju_Pyeonggang = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		liege = d_gyoju
+		government = meritocratic_government
+		holder = korean_gim_gangneung_31 # 
+	}
+	1066.1.1 = {
+		holder = korean_choe_dongju_1 # Seok
+	}
+	1178.1.1 = {
+		liege = d_gyoju
+		holder = korean_chae_pyeonggang_1 # Yeong
+	}
+}
+
+# c_Goryeo_Gyoju_Icheon FORMERLY IN c_dongju (barony b_Goryeo_Gyoju_Icheon became its own county; history copied from c_dongju)
+c_Goryeo_Gyoju_Icheon = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		liege = d_gyoju
+		government = meritocratic_government
+		holder = korean_gim_gangneung_31 # 
+	}
+	1066.1.1 = {
+		holder = korean_choe_dongju_1 # Seok
+	}
+	1178.1.1 = {
+		liege = d_gyoju
+		holder = korean_chae_pyeonggang_1 # Yeong
+	}
+}
+
+# c_Goryeo_Gyoju_Anhyeop FORMERLY IN c_dongju (barony b_Goryeo_Gyoju_Anhyeop became its own county; history copied from c_dongju)
+c_Goryeo_Gyoju_Anhyeop = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		liege = d_gyoju
+		government = meritocratic_government
+		holder = korean_gim_gangneung_31 # 
+	}
+	1066.1.1 = {
+		holder = korean_choe_dongju_1 # Seok
+	}
+	1178.1.1 = {
+		liege = d_gyoju
+		holder = korean_chae_pyeonggang_1 # Yeong
+	}
+}
+
 c_chunju = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 13 }
+	1178.1.1 = { change_prosperity_level = 23 }
+
+	867.1.1 = {
+		liege = d_gyoju
+		government = meritocratic_government
+		holder = korean_gim_gangneung_31 # 
+	}
+	1066.1.1 = {
+		holder = korean_choe_dongju_1 # Seok
+	}
+	1178.1.1 = {
+		holder = korean_choe_dongju_3 # Jeong
+	}
+}
+
+# c_Goryeo_Gyoju_Hoengcheon FORMERLY IN c_chunju (barony b_Goryeo_Gyoju_Hoengcheon became its own county; history copied from c_chunju)
+c_Goryeo_Gyoju_Hoengcheon = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 13 }
+	1178.1.1 = { change_prosperity_level = 23 }
+
+	867.1.1 = {
+		liege = d_gyoju
+		government = meritocratic_government
+		holder = korean_gim_gangneung_31 # 
+	}
+	1066.1.1 = {
+		holder = korean_choe_dongju_1 # Seok
+	}
+	1178.1.1 = {
+		holder = korean_choe_dongju_3 # Jeong
+	}
+}
+
+# c_Goryeo_Gyoju_Hongcheon FORMERLY IN c_chunju (barony b_Goryeo_Gyoju_Hongcheon became its own county; history copied from c_chunju)
+c_Goryeo_Gyoju_Hongcheon = {
 	867.1.1 = { change_prosperity_level = 7 }
 	1066.1.1 = { change_prosperity_level = 13 }
 	1178.1.1 = { change_prosperity_level = 23 }
@@ -1641,7 +3212,83 @@ c_gwangju = {
 	}
 }
 
+# c_Goryeo_Yanggwan_Yanggeun FORMERLY IN c_gwangju (barony b_Goryeo_Yanggwan_Yanggeun became its own county; history copied from c_gwangju)
+c_Goryeo_Yanggwan_Yanggeun = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 26 }
+
+	867.1.1 = {
+		liege = d_gwangju
+		government = meritocratic_government
+		holder = korean_yang_wonju_2 # Gil
+	}
+	1066.1.1 = {
+		holder = korean_heo_gongam_2 # Won
+	}
+	1178.1.1 = {
+		holder = korean_i_gyeongwon_65 # Gwang_jin
+	}
+}
+
+# c_Goryeo_Yanggwan_Cheonyeong FORMERLY IN c_gwangju (barony b_Goryeo_Yanggwan_Cheonyeong became its own county; history copied from c_gwangju)
+c_Goryeo_Yanggwan_Cheonyeong = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 26 }
+
+	867.1.1 = {
+		liege = d_gwangju
+		government = meritocratic_government
+		holder = korean_yang_wonju_2 # Gil
+	}
+	1066.1.1 = {
+		holder = korean_heo_gongam_2 # Won
+	}
+	1178.1.1 = {
+		holder = korean_i_gyeongwon_65 # Gwang_jin
+	}
+}
+
 c_yangju = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 26 }
+
+	867.1.1 = {
+		liege = d_gwangju
+		government = meritocratic_government
+		holder = korean_yang_wonju_2 # Gil
+	}
+	1066.1.1 = {
+		holder = korean_heo_gongam_2 # Won
+	}
+	1178.1.1 = {
+		holder = korean_i_gyeongwon_65 # Gwang_jin
+	}
+}
+
+# c_Goryeo_Yanggwan_Gyeonju FORMERLY IN c_yangju (barony b_Goryeo_Yanggwan_Gyeonju became its own county; history copied from c_yangju)
+c_Goryeo_Yanggwan_Gyeonju = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 26 }
+
+	867.1.1 = {
+		liege = d_gwangju
+		government = meritocratic_government
+		holder = korean_yang_wonju_2 # Gil
+	}
+	1066.1.1 = {
+		holder = korean_heo_gongam_2 # Won
+	}
+	1178.1.1 = {
+		holder = korean_i_gyeongwon_65 # Gwang_jin
+	}
+}
+
+# c_Goryeo_Yanggwan_Poju FORMERLY IN c_yangju (barony b_Goryeo_Yanggwan_Poju became its own county; history copied from c_yangju)
+c_Goryeo_Yanggwan_Poju = {
 	867.1.1 = { change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 14 }
 	1178.1.1 = { change_prosperity_level = 26 }
@@ -1678,7 +3325,125 @@ c_wonju = {
 	}
 }
 
+# c_Goryeo_Yanggwan_Yeongwol FORMERLY IN c_wonju (barony b_Goryeo_Yanggwan_Yeongwol became its own county; history copied from c_wonju)
+c_Goryeo_Yanggwan_Yeongwol = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 19 }
+
+	867.1.1 = {
+		liege = d_donggye
+		government = meritocratic_government
+		holder = korean_gim_gangneung_24 # Dong_jeong
+	}
+	1066.1.1 = {
+		liege = d_donggye
+		holder = korean_i_gyeongwon_27 # Jeong
+	}
+	1178.1.1 = {
+		holder = korean_i_gyeongwon_65 # Gwang_jin
+	}
+}
+
+# c_Goryeo_Yanggwan_Pyeongchang FORMERLY IN c_wonju (barony b_Goryeo_Yanggwan_Pyeongchang became its own county; history copied from c_wonju)
+c_Goryeo_Yanggwan_Pyeongchang = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 19 }
+
+	867.1.1 = {
+		liege = d_donggye
+		government = meritocratic_government
+		holder = korean_gim_gangneung_24 # Dong_jeong
+	}
+	1066.1.1 = {
+		liege = d_donggye
+		holder = korean_i_gyeongwon_27 # Jeong
+	}
+	1178.1.1 = {
+		holder = korean_i_gyeongwon_65 # Gwang_jin
+	}
+}
+
+# c_Goryeo_Yanggwan_Jecheon FORMERLY IN c_wonju (barony b_Goryeo_Yanggwan_Jecheon became its own county; history copied from c_wonju)
+c_Goryeo_Yanggwan_Jecheon = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 19 }
+
+	867.1.1 = {
+		liege = d_donggye
+		government = meritocratic_government
+		holder = korean_gim_gangneung_24 # Dong_jeong
+	}
+	1066.1.1 = {
+		liege = d_donggye
+		holder = korean_i_gyeongwon_27 # Jeong
+	}
+	1178.1.1 = {
+		holder = korean_i_gyeongwon_65 # Gwang_jin
+	}
+}
+
+# c_Goryeo_Gyoju_Girin FORMERLY IN c_wonju (barony b_Goryeo_Gyoju_Girin became its own county; history copied from c_wonju)
+c_Goryeo_Gyoju_Girin = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 19 }
+
+	867.1.1 = {
+		liege = d_donggye
+		government = meritocratic_government
+		holder = korean_gim_gangneung_24 # Dong_jeong
+	}
+	1066.1.1 = {
+		liege = d_donggye
+		holder = korean_i_gyeongwon_27 # Jeong
+	}
+	1178.1.1 = {
+		holder = korean_i_gyeongwon_65 # Gwang_jin
+	}
+}
+
 c_dangseong = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_gwangju
+		government = meritocratic_government
+		holder = korean_yang_wonju_2 # Gil
+	}
+	1066.1.1 = {
+		holder = korean_gang_geumcheon_4 # Won_gwang
+	}
+	1178.1.1 = {
+		holder = korean_i_gyeongwon_65 # Gwang_jin
+	}
+}
+
+# c_Goryeo_Yanggwan_Anseong FORMERLY IN c_dangseong (barony b_Goryeo_Yanggwan_Anseong became its own county; history copied from c_dangseong)
+c_Goryeo_Yanggwan_Anseong = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_gwangju
+		government = meritocratic_government
+		holder = korean_yang_wonju_2 # Gil
+	}
+	1066.1.1 = {
+		holder = korean_gang_geumcheon_4 # Won_gwang
+	}
+	1178.1.1 = {
+		holder = korean_i_gyeongwon_65 # Gwang_jin
+	}
+}
+
+# c_Goryeo_Yanggwan_Jukju FORMERLY IN c_dangseong (barony b_Goryeo_Yanggwan_Jukju became its own county; history copied from c_dangseong)
+c_Goryeo_Yanggwan_Jukju = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 7 }
 	1178.1.1 = { change_prosperity_level = 12 }
@@ -1732,6 +3497,63 @@ c_myeongju = {
 	}
 }
 
+# c_Goryeo_Donggye_Samcheok FORMERLY IN c_myeongju (barony b_Goryeo_Donggye_Samcheok became its own county; history copied from c_myeongju)
+c_Goryeo_Donggye_Samcheok = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	867.1.1 = {
+		liege = d_donggye
+		government = meritocratic_government
+		holder = korean_gim_gangneung_24 # Dong_jeong
+	}
+	1066.1.1 = {
+		holder = korean_yun_papyeong_4 # Jip_hyeong
+	}
+	1178.1.1 = {
+		holder = korean_tak_2 # 
+	}
+}
+
+# c_Goryeo_Donggye_Ingnyeong FORMERLY IN c_myeongju (barony b_Goryeo_Donggye_Ingnyeong became its own county; history copied from c_myeongju)
+c_Goryeo_Donggye_Ingnyeong = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	867.1.1 = {
+		liege = d_donggye
+		government = meritocratic_government
+		holder = korean_gim_gangneung_24 # Dong_jeong
+	}
+	1066.1.1 = {
+		holder = korean_yun_papyeong_4 # Jip_hyeong
+	}
+	1178.1.1 = {
+		holder = korean_tak_2 # 
+	}
+}
+
+# c_Goryeo_Gyeongsang_Uljin FORMERLY IN c_myeongju (barony b_Goryeo_Gyeongsang_Uljin became its own county; history copied from c_myeongju)
+c_Goryeo_Gyeongsang_Uljin = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	867.1.1 = {
+		liege = d_donggye
+		government = meritocratic_government
+		holder = korean_gim_gangneung_24 # Dong_jeong
+	}
+	1066.1.1 = {
+		holder = korean_yun_papyeong_4 # Jip_hyeong
+	}
+	1178.1.1 = {
+		holder = korean_tak_2 # 
+	}
+}
+
 c_goseong = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 5 }
@@ -1750,7 +3572,121 @@ c_goseong = {
 	}
 }
 
+# c_Goryeo_Donggye_Ganseong FORMERLY IN c_goseong (barony b_Goryeo_Donggye_Ganseong became its own county; history copied from c_goseong)
+c_Goryeo_Donggye_Ganseong = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		liege = d_donggye
+		government = meritocratic_government
+		holder = korean_gim_gangneung_32 # Heo_wol
+	}
+	1066.1.1 = {
+		holder = korean_yun_papyeong_4 # Jip_hyeong
+	}
+	1178.1.1 = {
+		holder = korean_jo_hanyang_1 # 
+	}
+}
+
+# c_Goryeo_Donggye_Tongcheon FORMERLY IN c_goseong (barony b_Goryeo_Donggye_Tongcheon became its own county; history copied from c_goseong)
+c_Goryeo_Donggye_Tongcheon = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		liege = d_donggye
+		government = meritocratic_government
+		holder = korean_gim_gangneung_32 # Heo_wol
+	}
+	1066.1.1 = {
+		holder = korean_yun_papyeong_4 # Jip_hyeong
+	}
+	1178.1.1 = {
+		holder = korean_jo_hanyang_1 # 
+	}
+}
+
+# c_Goryeo_Donggye_Heupgok FORMERLY IN c_goseong (barony b_Goryeo_Donggye_Heupgok became its own county; history copied from c_goseong)
+c_Goryeo_Donggye_Heupgok = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		liege = d_donggye
+		government = meritocratic_government
+		holder = korean_gim_gangneung_32 # Heo_wol
+	}
+	1066.1.1 = {
+		holder = korean_yun_papyeong_4 # Jip_hyeong
+	}
+	1178.1.1 = {
+		holder = korean_jo_hanyang_1 # 
+	}
+}
+
 c_deungju = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_donggye
+		government = meritocratic_government
+		holder = korean_gim_gangneung_32 # Heo_wol
+	}
+	1066.1.1 = {
+		holder = korean_yun_papyeong_4 # Jip_hyeong
+	}
+	1178.1.1 = {
+		holder = korean_tak_2 # 
+	}
+}
+
+# c_Goryeo_Donggye_Yeju FORMERLY IN c_deungju (barony b_Goryeo_Donggye_Yeju became its own county; history copied from c_deungju)
+c_Goryeo_Donggye_Yeju = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_donggye
+		government = meritocratic_government
+		holder = korean_gim_gangneung_32 # Heo_wol
+	}
+	1066.1.1 = {
+		holder = korean_yun_papyeong_4 # Jip_hyeong
+	}
+	1178.1.1 = {
+		holder = korean_tak_2 # 
+	}
+}
+
+# c_Goryeo_Donggye_Uiju FORMERLY IN c_deungju (barony b_Goryeo_Donggye_Uiju became its own county; history copied from c_deungju)
+c_Goryeo_Donggye_Uiju = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		liege = d_donggye
+		government = meritocratic_government
+		holder = korean_gim_gangneung_32 # Heo_wol
+	}
+	1066.1.1 = {
+		holder = korean_yun_papyeong_4 # Jip_hyeong
+	}
+	1178.1.1 = {
+		holder = korean_tak_2 # 
+	}
+}
+
+# c_Goryeo_Donggye_Hwaju FORMERLY IN c_deungju (barony b_Goryeo_Donggye_Hwaju became its own county; history copied from c_deungju)
+c_Goryeo_Donggye_Hwaju = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 7 }
 	1178.1.1 = { change_prosperity_level = 12 }
@@ -1816,6 +3752,81 @@ c_gaeseong = {
 	}
 }
 
+# c_Goryeo_Gaeseong_Tosan FORMERLY IN c_gaeseong (barony b_Goryeo_Gaeseong_Tosan became its own county; history copied from c_gaeseong)
+c_Goryeo_Gaeseong_Tosan = {
+	867.1.1 = { change_prosperity_level = 11 }
+	1066.1.1 = { change_prosperity_level = 20 }
+	1178.1.1 = { change_prosperity_level = 42 }
+
+	850.1.1 = {
+		liege = d_gaeseong
+		government = meritocratic_government
+		holder = korean_wang_goryeo_43 # Jak_je_geon
+	}
+	875.1.1 = {
+		holder = korean_wang_goryeo_42 # Se_jo
+	}
+	897.5.1 = {
+		holder = korean_wang_goryeo_1 # King Tae_jo
+	}
+	1066.1.1 = {
+		holder = korean_wang_goryeo_13 # King Mun_jong
+	}
+	1178.1.1 = {
+		holder = korean_jeong_haeju_1 # Jung_bu
+	}
+}
+
+# c_Goryeo_Gaeseong_Chuiljeon FORMERLY IN c_gaeseong (barony b_Goryeo_Gaeseong_Chuiljeon became its own county; history copied from c_gaeseong)
+c_Goryeo_Gaeseong_Chuiljeon = {
+	867.1.1 = { change_prosperity_level = 11 }
+	1066.1.1 = { change_prosperity_level = 20 }
+	1178.1.1 = { change_prosperity_level = 42 }
+
+	850.1.1 = {
+		liege = d_gaeseong
+		government = meritocratic_government
+		holder = korean_wang_goryeo_43 # Jak_je_geon
+	}
+	875.1.1 = {
+		holder = korean_wang_goryeo_42 # Se_jo
+	}
+	897.5.1 = {
+		holder = korean_wang_goryeo_1 # King Tae_jo
+	}
+	1066.1.1 = {
+		holder = korean_wang_goryeo_13 # King Mun_jong
+	}
+	1178.1.1 = {
+		holder = korean_jeong_haeju_1 # Jung_bu
+	}
+}
+
+# c_Goryeo_Yanggwan_Ganghwa FORMERLY IN c_gaeseong (barony b_Goryeo_Yanggwan_Ganghwa became its own county; history copied from c_gaeseong)
+c_Goryeo_Yanggwan_Ganghwa = {
+	867.1.1 = { change_prosperity_level = 11 }
+	1066.1.1 = { change_prosperity_level = 20 }
+	1178.1.1 = { change_prosperity_level = 42 }
+
+	850.1.1 = {
+		liege = d_gaeseong
+		government = meritocratic_government
+		holder = korean_wang_goryeo_43 # Jak_je_geon
+	}
+	875.1.1 = {
+		holder = korean_wang_goryeo_42 # Se_jo
+	}
+	897.5.1 = {
+		holder = korean_wang_goryeo_1 # King Tae_jo
+	}
+	1066.1.1 = {
+		holder = korean_wang_goryeo_13 # King Mun_jong
+	}
+	1178.1.1 = {
+		holder = korean_jeong_haeju_1 # Jung_bu
+	}
+}
+
 c_pyeongju = {
 	867.1.1 = { change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 9 }
@@ -1837,7 +3848,86 @@ c_pyeongju = {
 	}
 }
 
+# c_Goryeo_Seohae_Dongju FORMERLY IN c_pyeongju (barony b_Goryeo_Seohae_Dongju became its own county; history copied from c_pyeongju)
+c_Goryeo_Seohae_Dongju = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	867.1.1 = {
+		liege = d_gaeseong
+		government = meritocratic_government
+		holder = korean_ryu_yeomju_1 # Geung_sun
+	}
+	937.1.1 = {
+		holder = balhae_dae_31 # Gwang_hyeon
+	}
+	1066.1.1 = {
+		holder = korean_wang_goryeo_13 # King Munjong
+	}
+	1178.1.1 = {
+		holder = korean_jeong_haeju_1 # Jung_bu
+	}
+}
+
 c_gokju = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		liege = d_gaeseong
+		government = meritocratic_government
+		holder = korean_bak_pyeongsan_3 # Jik_yun
+	}
+	1066.1.1 = {
+		holder = korean_sin_pyeongsan_9 # Myeong_bu
+	}
+	1178.1.1 = {
+		holder = korean_sin_pyeongsan_12 # Jeok
+	}
+}
+
+# c_Goryeo_Seohae_Suan FORMERLY IN c_gokju (barony b_Goryeo_Seohae_Suan became its own county; history copied from c_gokju)
+c_Goryeo_Seohae_Suan = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		liege = d_gaeseong
+		government = meritocratic_government
+		holder = korean_bak_pyeongsan_3 # Jik_yun
+	}
+	1066.1.1 = {
+		holder = korean_sin_pyeongsan_9 # Myeong_bu
+	}
+	1178.1.1 = {
+		holder = korean_sin_pyeongsan_12 # Jeok
+	}
+}
+
+# c_Goryeo_Seohae_Tosan FORMERLY IN c_gokju (barony b_Goryeo_Seohae_Tosan became its own county; history copied from c_gokju)
+c_Goryeo_Seohae_Tosan = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		liege = d_gaeseong
+		government = meritocratic_government
+		holder = korean_bak_pyeongsan_3 # Jik_yun
+	}
+	1066.1.1 = {
+		holder = korean_sin_pyeongsan_9 # Myeong_bu
+	}
+	1178.1.1 = {
+		holder = korean_sin_pyeongsan_12 # Jeok
+	}
+}
+
+# c_Goryeo_Seohae_Sineun FORMERLY IN c_gokju (barony b_Goryeo_Seohae_Sineun became its own county; history copied from c_gokju)
+c_Goryeo_Seohae_Sineun = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 9 }

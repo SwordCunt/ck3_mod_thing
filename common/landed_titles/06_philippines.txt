@@ -30,21 +30,41 @@ e_nusantara = {
 
 					color = { 255 223 25 }
 				}
+			}
+
+			c_PHI_Kapampangan = { # formerly barony of c_PHI_tondo; barony was formerly empty, castle holding added
+				color = { 218 228 7 }
+
 				b_PHI_Kapampangan = {
 					province = 11020
 
 					color = { 216 231 17 }
 				}
+			}
+
+			c_PHI_Maynila = { # formerly barony of c_PHI_tondo
+				color = { 156 174 23 }
+
 				b_PHI_Maynila = {   #Manilla
 					province = 11024
 
 					color = { 154 165 18 }
 				}
+			}
+
+			c_PHI_Batangan = { # formerly barony of c_PHI_tondo; barony was formerly empty, castle holding added
+				color = { 255 134 24 }
+
 				b_PHI_Batangan = {  #Batangas
 					province = 11025
 
 					color = { 254 134 19 }
 				}
+			}
+
+			c_PHI_Binangonan = { # formerly barony of c_PHI_tondo; barony was formerly empty, castle holding added
+				color = { 161 214 25 }
+
 				b_PHI_Binangonan = {
 					province = 11022
 
@@ -60,16 +80,31 @@ e_nusantara = {
 
 					color = { 184 90 22 }
 				}
+			}
+
+			c_PHI_Bondoc = { # formerly barony of c_PHI_kalilayan; barony was formerly empty, castle holding added
+				color = { 156 148 17 }
+
 				b_PHI_Bondoc = {	#Bondoc Peninsula
 					province = 11026
 
 					color = { 149 147 24 }
 				}
+			}
+
+			c_PHI_Pulilu = { # formerly barony of c_PHI_kalilayan; barony was formerly empty, castle holding added
+				color = { 97 114 26 }
+
 				b_PHI_Pulilu = {	#Polillo Islands
 					province = 11031
 
 					color = { 103 118 19 }
 				}
+			}
+
+			c_PHI_Malindig = { # formerly barony of c_PHI_kalilayan; barony was formerly empty, castle holding added
+				color = { 139 91 6 }
+
 				b_PHI_Malindig = {  #Marinduque
 					province = 11033
 
@@ -110,21 +145,41 @@ e_nusantara = {
 
 					color = { 233 130 24 }
 				}
+			}
+
+			c_PHI_Daet = { # formerly barony of c_PHI_ibalong; barony was formerly empty, castle holding added
+				color = { 172 92 15 }
+
 				b_PHI_Daet = {
 					province = 11027
 
 					color = { 171 90 15 }
 				}
+			}
+
+			c_PHI_Ibalon = { # formerly barony of c_PHI_ibalong; barony was formerly empty, castle holding added
+				color = { 255 102 19 }
+
 				b_PHI_Ibalon = {
 					province = 11028
 
 					color = { 255 96 20 }
 				}
+			}
+
+			c_PHI_Sorsogon = { # formerly barony of c_PHI_ibalong; barony was formerly empty, castle holding added
+				color = { 170 147 25 }
+
 				b_PHI_Sorsogon = {
 					province = 11030
 
 					color = { 175 137 28 }
 				}
+			}
+
+			c_PHI_Katanduan = { # formerly barony of c_PHI_ibalong; barony was formerly empty, castle holding added
+				color = { 214 71 22 }
+
 				b_PHI_Katanduan = { #Catanduanes
 					province = 11032
 
@@ -140,11 +195,21 @@ e_nusantara = {
 
 					color = { 255 149 22 }
 				}
+			}
+
+			c_PHI_Ticao = { # formerly barony of c_PHI_masbate; barony was formerly empty, castle holding added
+				color = { 207 148 22 }
+
 				b_PHI_Ticao = { #Ticao & Burias
 					province = 11034
 
 					color = { 213 148 32 }
 				}
+			}
+
+			c_PHI_Donblon = { # formerly barony of c_PHI_masbate; barony was formerly empty, castle holding added
+				color = { 173 123 27 }
+
 				b_PHI_Donblon = {   #Romblon
 					province = 11036
 
@@ -166,16 +231,31 @@ e_nusantara = {
 
 					color = { 211 147 19 }
 				}
+			}
+
+			c_PHI_Bolinao = { # formerly barony of c_PHI_pangasinan; barony was formerly empty, castle holding added
+				color = { 202 118 11 }
+
 				b_PHI_Bolinao = {
 					province = 11019
 
 					color = { 201 108 21 }
 				}
+			}
+
+			c_PHI_Pantabagan = { # formerly barony of c_PHI_pangasinan; barony was formerly empty, castle holding added
+				color = { 250 146 24 }
+
 				b_PHI_Pantabagan = {
 					province = 11017
 
 					color = { 255 150 17 }
 				}
+			}
+
+			c_PHI_Sambala = { # formerly barony of c_PHI_pangasinan; barony was formerly empty, castle holding added
+				color = { 255 91 12 }
+
 				b_PHI_Sambala = {
 					province = 11018
 
@@ -191,11 +271,21 @@ e_nusantara = {
 
 					color = { 150 155 19 }
 				}
+			}
+
+			c_PHI_Kandong = { # formerly barony of c_PHI_samtoy; barony was formerly empty, castle holding added
+				color = { 252 205 31 }
+
 				b_PHI_Kandong = {
 					province = 11005
 
 					color = { 245 200 32 }
 				}
+			}
+
+			c_PHI_Nagparitan = { # formerly barony of c_PHI_samtoy; barony was formerly empty, castle holding added
+				color = { 231 250 36 }
+
 				b_PHI_Nagparitan = {
 					province = 11003
 
@@ -211,11 +301,21 @@ e_nusantara = {
 
 					color = { 157 145 24 }
 				}
+			}
+
+			c_PHI_Calayan = { # formerly barony of c_PHI_ivatan; barony was formerly empty, castle holding added
+				color = { 216 218 33 }
+
 				b_PHI_Calayan = {
 					province = 11002
 
 					color = { 223 223 37 }
 				}
+			}
+
+			c_PHI_Aparri = { # formerly barony of c_PHI_ivatan; barony was formerly empty, castle holding added
+				color = { 229 140 42 }
+
 				b_PHI_Aparri = {
 					province = 11007
 
@@ -231,11 +331,21 @@ e_nusantara = {
 
 					color = { 151 190 24 }
 				}
+			}
+
+			c_PHI_Kalinga = { # formerly barony of c_PHI_igorot; barony was formerly empty, castle holding added
+				color = { 239 147 29 }
+
 				b_PHI_Kalinga = {
 					province = 11010
 
 					color = { 248 143 26 }
 				}
+			}
+
+			c_PHI_Benguet = { # formerly barony of c_PHI_igorot; barony was formerly empty, castle holding added
+				color = { 156 223 37 }
+
 				b_PHI_Benguet = {
 					province = 11014
 
@@ -257,11 +367,21 @@ e_nusantara = {
 
 					color = { 150 80 20 }
 				}
+			}
+
+			c_PHI_Engano = { # formerly barony of c_PHI_cagayan_valley; barony was formerly empty, castle holding added
+				color = { 248 119 36 }
+
 				b_PHI_Engano = {
 					province = 11009
 
 					color = { 255 129 28 }
 				}
+			}
+
+			c_PHI_Ilongot = { # formerly barony of c_PHI_cagayan_valley; barony was formerly empty, castle holding added
+				color = { 205 138 7 }
+
 				b_PHI_Ilongot = {
 					province = 11012
 
@@ -277,11 +397,21 @@ e_nusantara = {
 
 					color = { 208 93 17 }
 				}
+			}
+
+			c_PHI_Kirino = { # formerly barony of c_PHI_kasiguranin; barony was formerly empty, castle holding added
+				color = { 125 125 7 }
+
 				b_PHI_Kirino = {	#fictional renaming of "Quirino" to make it look less hispanized
 					province = 11013
 
 					color = { 130 129 17 }
 				}
+			}
+
+			c_PHI_Palana = { # formerly barony of c_PHI_kasiguranin; barony was formerly empty, castle holding added
+				color = { 160 162 12 }
+
 				b_PHI_Palana = {
 					province = 11016
 
@@ -303,11 +433,21 @@ e_nusantara = {
 
 					color = { 191 176 24 }
 				}
+			}
+
+			c_PHI_Jamayan = { # formerly barony of c_PHI_taytay; barony was formerly empty, castle holding added
+				color = { 253 164 23 }
+
 				b_PHI_Jamayan = {
 					province = 11041
 
 					color = { 255 163 13 }
 				}
+			}
+
+			c_PHI_Cuyo = { # formerly barony of c_PHI_taytay; barony was formerly empty, castle holding added
+				color = { 255 119 18 }
+
 				b_PHI_Cuyo = {  #Cuyo
 					province = 11042
 
@@ -323,11 +463,21 @@ e_nusantara = {
 
 					color = { 201 255 24 }
 				}
+			}
+
+			c_PHI_Pala_wan = { # formerly barony of c_PHI_south_palawan; barony was formerly empty, castle holding added
+				color = { 227 216 31 }
+
 				b_PHI_Pala_wan = {  #Palawan/o people
 					province = 11045
 
 					color = { 237 210 26 }
 				}
+			}
+
+			c_PHI_Balabac = { # formerly barony of c_PHI_south_palawan; barony was formerly empty, castle holding added
+				color = { 169 223 30 }
+
 				b_PHI_Balabac = {
 					province = 11046
 
@@ -355,20 +505,30 @@ e_nusantara = {
 
 					color = { 89 47 62 }
 				}
+				b_PHI_Himal-os = {  #Guimaras
+					province = 11061
+
+					color = { 131 32 34 }
+				}
+			}
+
+			c_PHI_Hamtik = { # formerly barony of c_PHI_panay; barony was formerly empty, castle holding added
+				color = { 168 85 80 }
+
 				b_PHI_Hamtik = {
 					province = 11063
 
 					color = { 170 87 87 }
 				}
+			}
+
+			c_PHI_Akean = { # formerly barony of c_PHI_panay; barony was formerly empty, castle holding added
+				color = { 141 30 48 }
+
 				b_PHI_Akean = {
 					province = 11064
 
 					color = { 150 33 53 }
-				}
-				b_PHI_Himal-os = {  #Guimaras
-					province = 11061
-
-					color = { 131 32 34 }
 				}
 			}
 
@@ -380,16 +540,31 @@ e_nusantara = {
 
 					color = { 105 44 50 }
 				}
+			}
+
+			c_PHI_Ilog = { # formerly barony of c_PHI_buglas; barony was formerly empty, castle holding added
+				color = { 177 98 83 }
+
 				b_PHI_Ilog = {
 					province = 11058
 
 					color = { 186 106 76 }
 				}
+			}
+
+			c_PHI_Dananguet = { # formerly barony of c_PHI_buglas; barony was formerly empty, castle holding added
+				color = { 132 43 41 }
+
 				b_PHI_Dananguet = { #Dumaguete
 					province = 11057
 
 					color = { 133 33 31 }
 				}
+			}
+
+			c_PHI_Nabingkalan = { # formerly barony of c_PHI_buglas; barony was formerly empty, castle holding added
+				color = { 189 71 80 }
+
 				b_PHI_Nabingkalan = {   #San Carlos
 					province = 11059
 
@@ -405,16 +580,31 @@ e_nusantara = {
 
 					color = { 120 38 56 }
 				}
+			}
+
+			c_PHI_Sugbu = { # formerly barony of c_PHI_bool_and_cebu; barony was formerly empty, castle holding added
+				color = { 139 22 34 }
+
 				b_PHI_Sugbu = { #Cebu
 					province = 11054
 
 					color = { 134 31 30 }
 				}
+			}
+
+			c_PHI_Siaro = { # formerly barony of c_PHI_bool_and_cebu; barony was formerly empty, castle holding added
+				color = { 174 6 0 }
+
 				b_PHI_Siaro = {
 					province = 11055
 
 					color = { 181 2 6 }
 				}
+			}
+
+			c_PHI_Katugasan = { # formerly barony of c_PHI_bool_and_cebu; barony was formerly empty, castle holding added
+				color = { 155 28 8 }
+
 				b_PHI_Katugasan = { #Siquijor
 					province = 11056
 
@@ -430,11 +620,21 @@ e_nusantara = {
 
 					color = { 136 34 29 }
 				}
+			}
+
+			c_PHI_Kankabatok = { # formerly barony of c_PHI_tandaya; barony was formerly empty, castle holding added
+				color = { 142 53 19 }
+
 				b_PHI_Kankabatok = {	#Tacloban
 					province = 11051
 
 					color = { 150 54 18 }
 				}
+			}
+
+			c_PHI_Panamao = { # formerly barony of c_PHI_tandaya; barony was formerly empty, castle holding added
+				color = { 160 31 0 }
+
 				b_PHI_Panamao = {   #Biliran
 					province = 11050
 
@@ -450,11 +650,21 @@ e_nusantara = {
 
 					color = { 152 71 84 }
 				}
+			}
+
+			c_PHI_Catbalogan = { # formerly barony of c_PHI_samar; barony was formerly empty, castle holding added
+				color = { 176 68 71 }
+
 				b_PHI_Catbalogan = {
 					province = 11048
 
 					color = { 166 69 62 }
 				}
+			}
+
+			c_PHI_Borongan = { # formerly barony of c_PHI_samar; barony was formerly empty, castle holding added
+				color = { 171 57 56 }
+
 				b_PHI_Borongan = {
 					province = 11049
 
@@ -476,16 +686,31 @@ e_nusantara = {
 
 					color = { 140 58 48 }
 				}
+			}
+
+			c_PHI_Masiu = { # formerly barony of c_PHI_lanao; barony was formerly empty, castle holding added
+				color = { 150 82 29 }
+
 				b_PHI_Masiu = {
 					province = 11079
 
 					color = { 154 77 38 }
 				}
+			}
+
+			c_PHI_Marahui = { # formerly barony of c_PHI_lanao; barony was formerly empty, castle holding added
+				color = { 163 63 36 }
+
 				b_PHI_Marahui = {
 					province = 11081
 
 					color = { 168 58 26 }
 				}
+			}
+
+			c_PHI_Tagoloan = { # formerly barony of c_PHI_lanao; barony was formerly empty, castle holding added
+				color = { 188 94 6 }
+
 				b_PHI_Tagoloan = {
 					province = 11076
 
@@ -501,11 +726,21 @@ e_nusantara = {
 
 					color = { 156 82 38 }
 				}
+			}
+
+			c_PHI_Malaybalay = { # formerly barony of c_PHI_cotabato; barony was formerly empty, castle holding added
+				color = { 160 107 23 }
+
 				b_PHI_Malaybalay = {
 					province = 11077
 
 					color = { 170 112 25 }
 				}
+			}
+
+			c_PHI_Idalemen = { # formerly barony of c_PHI_cotabato; barony was formerly empty, castle holding added
+				color = { 194 87 13 }
+
 				b_PHI_Idalemen = {
 					province = 11078
 
@@ -521,11 +756,21 @@ e_nusantara = {
 
 					color = { 171 63 27 }
 				}
+			}
+
+			c_PHI_Kumalarang = { # formerly barony of c_PHI_zamboanga; barony was formerly empty, castle holding added
+				color = { 180 93 16 }
+
 				b_PHI_Kumalarang = {
 					province = 11083
 
 					color = { 185 94 12 }
 				}
+			}
+
+			c_PHI_Bolong = { # formerly barony of c_PHI_zamboanga; barony was formerly empty, castle holding added
+				color = { 191 75 0 }
+
 				b_PHI_Bolong = {
 					province = 11084
 
@@ -541,16 +786,31 @@ e_nusantara = {
 
 					color = { 187 112 30 }
 				}
+			}
+
+			c_PHI_Lebak = { # formerly barony of c_PHI_maguindanao; barony was formerly empty, castle holding added
+				color = { 207 147 17 }
+
 				b_PHI_Lebak = {
 					province = 11090
 
 					color = { 201 153 14 }
 				}
+			}
+
+			c_PHI_Sapakan = { # formerly barony of c_PHI_maguindanao; barony was formerly empty, castle holding added
+				color = { 212 130 0 }
+
 				b_PHI_Sapakan = {
 					province = 11091
 
 					color = { 215 137 0 }
 				}
+			}
+
+			c_PHI_Makar = { # formerly barony of c_PHI_maguindanao; barony was formerly empty, castle holding added
+				color = { 237 190 0 }
+
 				b_PHI_Makar = {
 					province = 11095
 
@@ -566,16 +826,31 @@ e_nusantara = {
 
 					color = { 203 103 58 }
 				}
+			}
+
+			c_PHI_Sulug = { # formerly barony of c_PHI_sulu; barony was formerly empty, castle holding added
+				color = { 214 137 42 }
+
 				b_PHI_Sulug = { #Jolo
 					province = 11086
 
 					color = { 217 136 42 }
 				}
+			}
+
+			c_PHI_Pangutaran = { # formerly barony of c_PHI_sulu; barony was formerly empty, castle holding added
+				color = { 235 115 13 }
+
 				b_PHI_Pangutaran = {	#Pangutaran
 					province = 11087
 
 					color = { 231 113 23 }
 				}
+			}
+
+			c_PHI_Tawi_Tawi = { # formerly barony of c_PHI_sulu; barony was formerly empty, castle holding added
+				color = { 250 169 4 }
+
 				b_PHI_Tawi_Tawi = { #Tawi-Tawi
 					province = 11088
 
@@ -597,16 +872,31 @@ e_nusantara = {
 
 					color = { 158 54 72 }
 				}
+			}
+
+			c_PHI_Cabadbaran = { # formerly barony of c_PHI_butuan; barony was formerly empty, castle holding added
+				color = { 177 54 50 }
+
 				b_PHI_Cabadbaran = {
 					province = 11069
 
 					color = { 172 49 43 }
 				}
+			}
+
+			c_PHI_Baganga = { # formerly barony of c_PHI_butuan; barony was formerly empty, castle holding added
+				color = { 211 15 7 }
+
 				b_PHI_Baganga = {
 					province = 11070
 
 					color = { 219 12 8 }
 				}
+			}
+
+			c_PHI_Agusan = { # formerly barony of c_PHI_butuan; barony was formerly empty, castle holding added
+				color = { 190 45 9 }
+
 				b_PHI_Agusan = {
 					province = 11074
 
@@ -622,16 +912,31 @@ e_nusantara = {
 
 					color = { 174 54 41 }
 				}
+			}
+
+			c_PHI_Dinagat = { # formerly barony of c_PHI_calagan; barony was formerly empty, castle holding added
+				color = { 179 72 30 }
+
 				b_PHI_Dinagat = {   #Dinagat
 					province = 11065
 
 					color = { 188 79 27 }
 				}
+			}
+
+			c_PHI_Siargao = { # formerly barony of c_PHI_calagan; barony was formerly empty, castle holding added
+				color = { 212 54 7 }
+
 				b_PHI_Siargao = {   #Siargao
 					province = 11066
 
 					color = { 202 51 10 }
 				}
+			}
+
+			c_PHI_Tandag = { # formerly barony of c_PHI_calagan; barony was formerly empty, castle holding added
+				color = { 226 106 5 }
+
 				b_PHI_Tandag = {
 					province = 11068
 
@@ -647,11 +952,21 @@ e_nusantara = {
 
 					color = { 189 30 35 }
 				}
+			}
+
+			c_PHI_Mati = { # formerly barony of c_PHI_mandaya; barony was formerly empty, castle holding added
+				color = { 212 61 22 }
+
 				b_PHI_Mati = {
 					province = 11071
 
 					color = { 203 51 14 }
 				}
+			}
+
+			c_PHI_Kuambog = { # formerly barony of c_PHI_mandaya; barony was formerly empty, castle holding added
+				color = { 216 14 10 }
+
 				b_PHI_Kuambog = {
 					province = 11072
 
@@ -667,11 +982,21 @@ e_nusantara = {
 
 					color = { 205 75 33 }
 				}
+			}
+
+			c_PHI_Glan = { # formerly barony of c_PHI_sarangani; barony was formerly empty, castle holding added
+				color = { 217 109 22 }
+
 				b_PHI_Glan = {
 					province = 11096
 
 					color = { 219 111 15 }
 				}
+			}
+
+			c_PHI_Sarangani = { # formerly barony of c_PHI_sarangani; barony was formerly empty, castle holding added
+				color = { 233 93 9 }
+
 				b_PHI_Sarangani = {
 					province = 11097
 
@@ -699,16 +1024,31 @@ e_nusantara = {
 
 					color = { 89 130 45 }
 				}
+			}
+
+			c_taiwan_miaoli = { # formerly barony of c_hoanya; barony was formerly empty, castle holding added
+				color = { 50 158 24 }
+
 				b_taiwan_miaoli = {
 					province = 9850
 
 					color = { 58 157 34 }
 				}
+			}
+
+			c_taiwan_taipei = { # formerly barony of c_hoanya; barony was formerly empty, castle holding added
+				color = { 58 103 46 }
+
 				b_taiwan_taipei = {
 					province = 9851
 
 					color = {61 100 45 }
 				}
+			}
+
+			c_taiwan_new_4 = { # formerly barony of c_hoanya; barony was formerly empty, castle holding added
+				color = { 46 193 25 }
+
 				b_taiwan_new_4 = {
 					province = 10473
 
@@ -723,11 +1063,21 @@ e_nusantara = {
 
 					color = { 97 214 37 }
 				}
+			}
+
+			c_taiwan_kaohsiung = { # formerly barony of c_siraya; barony was formerly empty, castle holding added
+				color = { 58 241 49 }
+
 				b_taiwan_kaohsiung = {
 					province = 9848
 
 					color = { 53 232 47 }
 				}
+			}
+
+			c_taiwan_pingtung = { # formerly barony of c_siraya; barony was formerly empty, castle holding added
+				color = { 94 143 31 }
+
 				b_taiwan_pingtung = {
 					province = 9849
 
@@ -742,11 +1092,21 @@ e_nusantara = {
 
 					color = { 56 98 58 }
 				}
+			}
+
+			c_taiwan_new_2 = { # formerly barony of c_amis; barony was formerly empty, castle holding added
+				color = { 82 155 77 }
+
 				b_taiwan_new_2 = {
 					province = 10465
 
 					color = { 84 154 70 }
 				}
+			}
+
+			c_taiwan_new_3 = { # formerly barony of c_amis; barony was formerly empty, castle holding added
+				color = { 48 164 46 }
+
 				b_taiwan_new_3 = {
 					province = 10466
 
@@ -774,16 +1134,31 @@ e_nusantara = {
 
 					color = { 37 107 66 }
 				}
+			}
+
+			c_BOR_Landak = { # formerly barony of c_BOR_sambas
+				color = { 41 114 98 }
+
 				b_BOR_Landak = {
 					province = 11121
 
 					color = { 31 121 89 }
 				}
+			}
+
+			c_BOR_Mempawah = { # formerly barony of c_BOR_sambas; barony was formerly empty, castle holding added
+				color = { 33 84 61 }
+
 				b_BOR_Mempawah = {
 					province = 11122
 
 					color = { 31 87 61 }
 				}
+			}
+
+			c_BOR_Sanggau = { # formerly barony of c_BOR_sambas
+				color = { 58 152 84 }
+
 				b_BOR_Sanggau = {
 					province = 11120
 
@@ -799,11 +1174,21 @@ e_nusantara = {
 
 					color = { 18 81 62 }
 				}
+			}
+
+			c_BOR_Samedang = { # formerly barony of c_BOR_sukadana
+				color = { 10 95 87 }
+
 				b_BOR_Samedang = {
 					province = 11123
 
 					color = { 13 95 89 }
 				}
+			}
+
+			c_BOR_Sekadao = { # formerly barony of c_BOR_sukadana; barony was formerly empty, castle holding added
+				color = { 0 143 133 }
+
 				b_BOR_Sekadao = {
 					province = 11124
 
@@ -819,6 +1204,11 @@ e_nusantara = {
 
 					color = { 52 118 102 }
 				}
+			}
+
+			c_BOR_Teinangga = { # formerly barony of c_BOR_sintang; barony was formerly empty, castle holding added
+				color = { 39 136 128 }
+
 				b_BOR_Teinangga = {
 					province = 11116
 
@@ -834,11 +1224,21 @@ e_nusantara = {
 
 					color = { 43 112 68 }
 				}
+			}
+
+			c_BOR_Warau = { # formerly barony of c_BOR_waringin
+				color = { 29 134 80 }
+
 				b_BOR_Warau = {
 					province = 11126
 
 					color = { 36 126 89 }
 				}
+			}
+
+			c_BOR_Seruyan = { # formerly barony of c_BOR_waringin; barony was formerly empty, castle holding added
+				color = { 12 177 97 }
+
 				b_BOR_Seruyan = {
 					province = 11127
 
@@ -860,16 +1260,31 @@ e_nusantara = {
 
 					color = { 25 74 64 }
 				}
+			}
+
+			c_BOR_Papar = { # formerly barony of c_BOR_brunei
+				color = { 20 113 129 }
+
 				b_BOR_Papar = {
 					province = 11101
 
 					color = { 16 111 121 }
 				}
+			}
+
+			c_BOR_Seria = { # formerly barony of c_BOR_brunei; barony was formerly empty, castle holding added
+				color = { 7 126 136 }
+
 				b_BOR_Seria = {
 					province = 11103
 
 					color = { 6 135 134 }
 				}
+			}
+
+			c_BOR_Punan = { # formerly barony of c_BOR_brunei; barony was formerly empty, castle holding added
+				color = { 34 158 138 }
+
 				b_BOR_Punan = {
 					province = 11104
 
@@ -885,16 +1300,31 @@ e_nusantara = {
 
 					color = { 17 69 74 }
 				}
+			}
+
+			c_BOR_Marudu = { # formerly barony of c_BOR_kudat; barony was formerly empty, castle holding added
+				color = { 31 100 151 }
+
 				b_BOR_Marudu = {
 					province = 11161
 
 					color = { 35 101 155 }
 				}
+			}
+
+			c_BOR_Kinabatangan = { # formerly barony of c_BOR_kudat; barony was formerly empty, castle holding added
+				color = { 7 105 129 }
+
 				b_BOR_Kinabatangan = {
 					province = 11160
 
 					color = { 0 98 135 }
 				}
+			}
+
+			c_BOR_Ranau = { # formerly barony of c_BOR_kudat; barony was formerly empty, castle holding added
+				color = { 30 145 140 }
+
 				b_BOR_Ranau = {
 					province = 11162
 
@@ -910,11 +1340,21 @@ e_nusantara = {
 
 					color = { 19 117 120 }
 				}
+			}
+
+			c_BOR_Tawau = { # formerly barony of c_BOR_lahad_datu; barony was formerly empty, castle holding added
+				color = { 3 101 140 }
+
 				b_BOR_Tawau = {
 					province = 11156
 
 					color = { 9 101 134 }
 				}
+			}
+
+			c_BOR_Sibutu = { # formerly barony of c_BOR_lahad_datu; barony was formerly empty, castle holding added
+				color = { 6 137 184 }
+
 				b_BOR_Sibutu = {
 					province = 11157
 
@@ -930,6 +1370,11 @@ e_nusantara = {
 
 					color = { 16 80 98 }
 				}
+			}
+
+			c_BOR_Kadazan = { # formerly barony of c_BOR_menjelutung; barony was formerly empty, castle holding added
+				color = { 6 56 108 }
+
 				b_BOR_Kadazan = {
 					province = 11159
 
@@ -945,6 +1390,11 @@ e_nusantara = {
 
 					color = { 32 113 114 }
 				}
+			}
+
+			c_BOR_Selamban = { # formerly barony of c_BOR_nabawan; barony was formerly empty, castle holding added
+				color = { 57 138 200 }
+
 				b_BOR_Selamban = {
 					province = 11154
 
@@ -966,16 +1416,31 @@ e_nusantara = {
 
 					color = { 31 74 39 }
 				}
+			}
+
+			c_BOR_Sedu = { # formerly barony of c_BOR_santubong; barony was formerly empty, castle holding added
+				color = { 74 149 116 }
+
 				b_BOR_Sedu = {
 					province = 11117
 
 					color = { 64 155 113 }
 				}
+			}
+
+			c_BOR_Sigalang = { # formerly barony of c_BOR_santubong; barony was formerly empty, castle holding added
+				color = { 22 137 60 }
+
 				b_BOR_Sigalang = {
 					province = 11111
 
 					color = { 16 135 59 }
 				}
+			}
+
+			c_BOR_Kanowit = { # formerly barony of c_BOR_santubong; barony was formerly empty, castle holding added
+				color = { 44 156 62 }
+
 				b_BOR_Kanowit = {
 					province = 11112
 
@@ -991,16 +1456,31 @@ e_nusantara = {
 
 					color = { 28 89 55 }
 				}
+			}
+
+			c_BOR_Melano = { # formerly barony of c_BOR_iban; barony was formerly empty, castle holding added
+				color = { 32 111 81 }
+
 				b_BOR_Melano = {
 					province = 11109
 
 					color = { 23 103 76 }
 				}
+			}
+
+			c_BOR_Bintulu = { # formerly barony of c_BOR_iban; barony was formerly empty, castle holding added
+				color = { 0 150 105 }
+
 				b_BOR_Bintulu = {
 					province = 11106
 
 					color = { 1 150 95 }
 				}
+			}
+
+			c_BOR_Miri = { # formerly barony of c_BOR_iban; barony was formerly empty, castle holding added
+				color = { 48 170 90 }
+
 				b_BOR_Miri = {
 					province = 11105
 
@@ -1016,6 +1496,11 @@ e_nusantara = {
 
 					color = { 22 104 48 }
 				}
+			}
+
+			c_BOR_Rajang_Atas = { # formerly barony of c_BOR_rajang; barony was formerly empty, castle holding added
+				color = { 16 111 61 }
+
 				b_BOR_Rajang_Atas = {
 					province = 11107
 
@@ -1031,6 +1516,11 @@ e_nusantara = {
 
 					color = { 19 120 78 }
 				}
+			}
+
+			c_BOR_Malu = { # formerly barony of c_BOR_tanah_taman; barony was formerly empty, castle holding added
+				color = { 4 124 114 }
+
 				b_BOR_Malu = {
 					province = 11113
 
@@ -1052,16 +1542,31 @@ e_nusantara = {
 
 					color = { 25 74 52 }
 				}
+			}
+
+			c_BOR_Katingan = { # formerly barony of c_BOR_banjar; barony was formerly empty, castle holding added
+				color = { 29 87 80 }
+
 				b_BOR_Katingan = {
 					province = 11132
 
 					color = { 22 88 73 }
 				}
+			}
+
+			c_BOR_Kota_Raden = { # formerly barony of c_BOR_banjar; barony was formerly empty, castle holding added
+				color = { 0 145 104 }
+
 				b_BOR_Kota_Raden = {
 					province = 11139
 
 					color = { 5 135 102 }
 				}
+			}
+
+			c_BOR_Kapuas = { # formerly barony of c_BOR_banjar; barony was formerly empty, castle holding added
+				color = { 30 151 93 }
+
 				b_BOR_Kapuas = {
 					province = 11133
 
@@ -1077,11 +1582,21 @@ e_nusantara = {
 
 					color = { 20 85 74 }
 				}
+			}
+
+			c_BOR_Sepunang = { # formerly barony of c_BOR_tabalung; barony was formerly empty, castle holding added
+				color = { 16 85 97 }
+
 				b_BOR_Sepunang = {
 					province = 11141
 
 					color = { 15 94 99 }
 				}
+			}
+
+			c_BOR_Tunkaren = { # formerly barony of c_BOR_tabalung; barony was formerly empty, castle holding added
+				color = { 9 116 102 }
+
 				b_BOR_Tunkaren = {
 					province = 11140
 
@@ -1097,11 +1612,21 @@ e_nusantara = {
 
 					color = { 16 100 76 }
 				}
+			}
+
+			c_BOR_Kaburo = { # formerly barony of c_BOR_taiao; barony was formerly empty, castle holding added
+				color = { 15 112 115 }
+
 				b_BOR_Kaburo = {
 					province = 11137
 
 					color = { 8 114 107 }
 				}
+			}
+
+			c_BOR_Laut = { # formerly barony of c_BOR_taiao; barony was formerly empty, castle holding added
+				color = { 3 158 151 }
+
 				b_BOR_Laut = {
 					province = 11136
 
@@ -1117,11 +1642,21 @@ e_nusantara = {
 
 					color = { 19 116 114 }
 				}
+			}
+
+			c_BOR_Pembuang = { # formerly barony of c_BOR_sampit; barony was formerly empty, castle holding added
+				color = { 2 100 122 }
+
 				b_BOR_Pembuang = {
 					province = 11130
 
 					color = { 9 105 130 }
 				}
+			}
+
+			c_BOR_Sebangau = { # formerly barony of c_BOR_sampit; barony was formerly empty, castle holding added
+				color = { 6 142 171 }
+
 				b_BOR_Sebangau = {
 					province = 11131
 
@@ -1144,16 +1679,31 @@ e_nusantara = {
 
 					color = { 25 73 74 }
 				}
+			}
+
+			c_BOR_Pemarangan = { # formerly barony of c_BOR_martapura
+				color = { 19 95 116 }
+
 				b_BOR_Pemarangan = {
 					province = 11143
 
 					color = { 15 88 121 }
 				}
+			}
+
+			c_BOR_Kutai_Loman = { # formerly barony of c_BOR_martapura
+				color = { 3 100 134 }
+
 				b_BOR_Kutai_Loman = {
 					province = 11144
 
 					color = { 4 109 135 }
 				}
+			}
+
+			c_BOR_Bontang = { # formerly barony of c_BOR_martapura; barony was formerly empty, castle holding added
+				color = { 36 150 155 }
+
 				b_BOR_Bontang = {
 					province = 11145
 
@@ -1169,11 +1719,21 @@ e_nusantara = {
 
 					color = { 13 56 81 }
 				}
+			}
+
+			c_BOR_Sangkira = { # formerly barony of c_BOR_kutai_utara; barony was formerly empty, castle holding added
+				color = { 7 39 97 }
+
 				b_BOR_Sangkira = {
 					province = 11149
 
 					color = { 6 43 95 }
 				}
+			}
+
+			c_BOR_Muara_Wehea = { # formerly barony of c_BOR_kutai_utara; barony was formerly empty, castle holding added
+				color = { 0 67 133 }
+
 				b_BOR_Muara_Wehea = {
 					province = 11148
 
@@ -1189,11 +1749,21 @@ e_nusantara = {
 
 					color = { 12 65 74 }
 				}
+			}
+
+			c_BOR_Sambiliong = { # formerly barony of c_BOR_berau; barony was formerly empty, castle holding added
+				color = { 0 65 125 }
+
 				b_BOR_Sambiliong = {
 					province = 11151
 
 					color = { 0 67 121 }
 				}
+			}
+
+			c_BOR_Tanjung_Selor = { # formerly barony of c_BOR_berau; barony was formerly empty, castle holding added
+				color = { 0 87 127 }
+
 				b_BOR_Tanjung_Selor = {
 					province = 11153
 
@@ -1209,6 +1779,11 @@ e_nusantara = {
 
 					color = { 28 110 112 }
 				}
+			}
+
+			c_BOR_Melak = { # formerly barony of c_BOR_kutai_jauh; barony was formerly empty, castle holding added
+				color = { 53 126 186 }
+
 				b_BOR_Melak = {
 					province = 11147
 
@@ -1236,16 +1811,31 @@ e_nusantara = {
 
 					color = { 255 198 63 }
 				}
+			}
+
+			c_SUL_Palopo = { # formerly barony of c_SuMa_luwu; barony was formerly empty, castle holding added
+				color = { 226 245 38 }
+
 				b_SUL_Palopo = {
 					province = 11176
 
 					color = { 218 255 40 }
 				}
+			}
+
+			c_SUL_Ussu = { # formerly barony of c_SuMa_luwu; barony was formerly empty, castle holding added
+				color = { 255 250 78 }
+
 				b_SUL_Ussu = {
 					province = 11178
 
 					color = { 255 255 70 }
 				}
+			}
+
+			c_SUL_Malili = { # formerly barony of c_SuMa_luwu; barony was formerly empty, castle holding added
+				color = { 201 201 35 }
+
 				b_SUL_Malili = {
 					province = 11179
 
@@ -1261,16 +1851,31 @@ e_nusantara = {
 
 					color = { 141 163 97 }
 				}
+			}
+
+			c_SUL_Bungoro = { # formerly barony of c_SuMa_siang; barony was formerly empty, castle holding added
+				color = { 231 189 61 }
+
 				b_SUL_Bungoro = {
 					province = 11173
 
 					color = { 235 196 69 }
 				}
+			}
+
+			c_SUL_Bantaeg = { # formerly barony of c_SuMa_siang; barony was formerly empty, castle holding added
+				color = { 195 117 67 }
+
 				b_SUL_Bantaeg = {
 					province = 11171
 
 					color = { 187 121 69 }
 				}
+			}
+
+			c_SUL_Boni = { # formerly barony of c_SuMa_siang; barony was formerly empty, castle holding added
+				color = { 124 104 59 }
+
 				b_SUL_Boni = {	#Watampone
 					province = 11172
 
@@ -1286,11 +1891,21 @@ e_nusantara = {
 
 					color = { 252 117 93 }
 				}
+			}
+
+			c_SUL_Tosora = { # formerly barony of c_SuMa_ajatappareng; barony was formerly empty, castle holding added
+				color = { 191 145 65 }
+
 				b_SUL_Tosora = {
 					province = 11175
 
 					color = { 194 148 69 }
 				}
+			}
+
+			c_SUL_Lemo_Lemo = { # formerly barony of c_SuMa_ajatappareng; barony was formerly empty, castle holding added
+				color = { 253 193 66 }
+
 				b_SUL_Lemo_Lemo = {
 					province = 11202
 
@@ -1306,6 +1921,11 @@ e_nusantara = {
 
 					color = { 255 254 101 }
 				}
+			}
+
+			c_SUL_Tipor = { # formerly barony of c_SuMa_sampaga; barony was formerly empty, castle holding added
+				color = { 255 133 75 }
+
 				b_SUL_Tipor = {
 					province = 11204
 
@@ -1327,16 +1947,31 @@ e_nusantara = {
 
 					color = { 133 171 111 }
 				}
+			}
+
+			c_SUL_Kendari = { # formerly barony of c_SuMa_konawe; barony was formerly empty, castle holding added
+				color = { 218 132 114 }
+
 				b_SUL_Kendari = {
 					province = 11186
 
 					color = { 209 133 121 }
 				}
+			}
+
+			c_SUL_Kolaka = { # formerly barony of c_SuMa_konawe; barony was formerly empty, castle holding added
+				color = { 255 199 79 }
+
 				b_SUL_Kolaka = {
 					province = 11184
 
 					color = { 255 207 78 }
 				}
+			}
+
+			c_SUL_Wowoni = { # formerly barony of c_SuMa_konawe; barony was formerly empty, castle holding added
+				color = { 171 155 125 }
+
 				b_SUL_Wowoni = {
 					province = 11187
 
@@ -1352,16 +1987,31 @@ e_nusantara = {
 
 					color = { 94 157 65 }
 				}
+			}
+
+			c_SUL_Goram = { # formerly barony of c_SuMa_butun; barony was formerly empty, castle holding added
+				color = { 88 157 124 }
+
 				b_SUL_Goram = {
 					province = 11189
 
 					color = { 98 155 122 }
 				}
+			}
+
+			c_SUL_Muna = { # formerly barony of c_SuMa_butun; barony was formerly empty, castle holding added
+				color = { 160 103 101 }
+
 				b_SUL_Muna = {
 					province = 11191
 
 					color = { 169 111 95 }
 				}
+			}
+
+			c_SUL_Tukangbesi = { # formerly barony of c_SuMa_butun; barony was formerly empty, castle holding added
+				color = { 149 188 82 }
+
 				b_SUL_Tukangbesi = {
 					province = 11188
 
@@ -1377,6 +2027,11 @@ e_nusantara = {
 
 					color = { 150 99 134 }
 				}
+			}
+
+			c_SUL_Kabaena = { # formerly barony of c_SuMa_moronene; barony was formerly empty, castle holding added
+				color = { 112 74 102 }
+
 				b_SUL_Kabaena = {
 					province = 11192
 
@@ -1392,11 +2047,21 @@ e_nusantara = {
 
 					color = { 255 127 137 }
 				}
+			}
+
+			c_SUL_Pano = { # formerly barony of c_SuMa_tamboeko; barony was formerly empty, castle holding added
+				color = { 198 139 127 }
+
 				b_SUL_Pano = {
 					province = 11181
 
 					color = { 189 143 124 }
 				}
+			}
+
+			c_SUL_Towuti = { # formerly barony of c_SuMa_tamboeko; barony was formerly empty, castle holding added
+				color = { 255 154 94 }
+
 				b_SUL_Towuti = {
 					province = 11182
 
@@ -1418,16 +2083,31 @@ e_nusantara = {
 
 					color = { 193 202 179 }
 				}
+			}
+
+			c_SUL_Suwawa = { # formerly barony of c_SuMa_gorontalo; barony was formerly empty, castle holding added
+				color = { 210 170 218 }
+
 				b_SUL_Suwawa = {
 					province = 11211
 
 					color = { 209 171 214 }
 				}
+			}
+
+			c_SUL_Kali = { # formerly barony of c_SuMa_gorontalo; barony was formerly empty, castle holding added
+				color = { 249 208 173 }
+
 				b_SUL_Kali = {
 					province = 11209
 
 					color = { 251 198 182 }
 				}
+			}
+
+			c_SUL_Bolango = { # formerly barony of c_SuMa_gorontalo; barony was formerly empty, castle holding added
+				color = { 205 187 105 }
+
 				b_SUL_Bolango = {
 					province = 11208
 
@@ -1443,11 +2123,21 @@ e_nusantara = {
 
 					color = { 148 165 110 }
 				}
+			}
+
+			c_SUL_Bolaang = { # formerly barony of c_SuMa_wenang; barony was formerly empty, castle holding added
+				color = { 205 229 133 }
+
 				b_SUL_Bolaang = {
 					province = 11212
 
 					color = { 211 220 141 }
 				}
+			}
+
+			c_SUL_Sangihe = { # formerly barony of c_SuMa_wenang; barony was formerly empty, castle holding added
+				color = { 251 221 105 }
+
 				b_SUL_Sangihe = {
 					province = 11214
 
@@ -1463,11 +2153,21 @@ e_nusantara = {
 
 					color = { 199 255 89 }
 				}
+			}
+
+			c_SUL_Parigi = { # formerly barony of c_SuMa_banawa; barony was formerly empty, castle holding added
+				color = { 255 222 75 }
+
 				b_SUL_Parigi = {
 					province = 11206
 
 					color = { 255 212 67 }
 				}
+			}
+
+			c_SUL_Donda = { # formerly barony of c_SuMa_banawa; barony was formerly empty, castle holding added
+				color = { 237 154 97 }
+
 				b_SUL_Donda = {
 					province = 11207
 
@@ -1489,11 +2189,21 @@ e_nusantara = {
 
 					color = { 221 255 108 }
 				}
+			}
+
+			c_SUL_Balantak = { # formerly barony of c_SuMa_banggai; barony was formerly empty, castle holding added
+				color = { 238 202 127 }
+
 				b_SUL_Balantak = {
 					province = 11194
 
 					color = { 248 198 123 }
 				}
+			}
+
+			c_SUL_Luwuk = { # formerly barony of c_SuMa_banggai; barony was formerly empty, castle holding added
+				color = { 248 255 76 }
+
 				b_SUL_Luwuk = {
 					province = 11195
 
@@ -1509,11 +2219,21 @@ e_nusantara = {
 
 					color = { 232 147 93 }
 				}
+			}
+
+			c_SUL_Panga = { # formerly barony of c_SuMa_mori; barony was formerly empty, castle holding added
+				color = { 136 135 128 }
+
 				b_SUL_Panga = {
 					province = 11200
 
 					color = { 138 140 128 }
 				}
+			}
+
+			c_SUL_Waya = { # formerly barony of c_SuMa_mori; barony was formerly empty, castle holding added
+				color = { 208 226 79 }
+
 				b_SUL_Waya = {
 					province = 11199
 
@@ -1529,11 +2249,21 @@ e_nusantara = {
 
 					color = { 211 255 58 }
 				}
+			}
+
+			c_SUL_Togian = { # formerly barony of c_SuMa_banggai_utara; barony was formerly empty, castle holding added
+				color = { 254 254 68 }
+
 				b_SUL_Togian = {
 					province = 11197
 
 					color = { 248 255 76 }
 				}
+			}
+
+			c_SUL_Bunta = { # formerly barony of c_SuMa_banggai_utara; barony was formerly empty, castle holding added
+				color = { 255 159 40 }
+
 				b_SUL_Bunta = {
 					province = 11196
 
@@ -1561,11 +2291,21 @@ e_nusantara = {
 
 					color = { 154 42 48 }
 				}
+			}
+
+			c_MAL_Jailolo = { # formerly barony of c_SuMa_ternate; barony was formerly empty, castle holding added
+				color = { 101 32 37 }
+
 				b_MAL_Jailolo = {
 					province = 11230
 
 					color = { 101 32 40 }
 				}
+			}
+
+			c_MAL_Golea = { # formerly barony of c_SuMa_ternate; barony was formerly empty, castle holding added
+				color = { 165 40 45 }
+
 				b_MAL_Golea = {
 					province = 11231
 
@@ -1581,11 +2321,21 @@ e_nusantara = {
 
 					color = { 246 76 31 }
 				}
+			}
+
+			c_MAL_Koye = { # formerly barony of c_SuMa_tidore; barony was formerly empty, castle holding added
+				color = { 195 54 31 }
+
 				b_MAL_Koye = {
 					province = 11227
 
 					color = { 185 62 30 }
 				}
+			}
+
+			c_MAL_Wasile = { # formerly barony of c_SuMa_tidore; barony was formerly empty, castle holding added
+				color = { 215 34 48 }
+
 				b_MAL_Wasile = {
 					province = 11228
 
@@ -1601,11 +2351,21 @@ e_nusantara = {
 
 					color = { 142 40 65 }
 				}
+			}
+
+			c_MAL_Weda = { # formerly barony of c_SuMa_bacan; barony was formerly empty, castle holding added
+				color = { 203 34 44 }
+
 				b_MAL_Weda = {
 					province = 11225
 
 					color = { 193 27 44 }
 				}
+			}
+
+			c_MAL_Obi = { # formerly barony of c_SuMa_bacan; barony was formerly empty, castle holding added
+				color = { 117 41 31 }
+
 				b_MAL_Obi = {
 					province = 11223
 
@@ -1627,11 +2387,21 @@ e_nusantara = {
 
 					color = { 51 28 18 }
 				}
+			}
+
+			c_MAL_Wahai = { # formerly barony of c_SuMa_seram; barony was formerly empty, castle holding added
+				color = { 99 33 13 }
+
 				b_MAL_Wahai = {
 					province = 11219
 
 					color = { 99 24 14 }
 				}
+			}
+
+			c_MAL_Waru = { # formerly barony of c_SuMa_seram; barony was formerly empty, castle holding added
+				color = { 75 31 11 }
+
 				b_MAL_Waru = {
 					province = 11220
 
@@ -1647,6 +2417,11 @@ e_nusantara = {
 
 					color = { 170 26 31 }
 				}
+			}
+
+			c_MAL_Misool = { # formerly barony of c_SuMa_raja_ampat; barony was formerly empty, castle holding added
+				color = { 122 38 19 }
+
 				b_MAL_Misool = {
 					province = 11221
 
@@ -1683,11 +2458,21 @@ e_nusantara = {
 
 					color = { 195 67 63 }
 				}
+			}
+
+			c_IDO_Lembata = { # formerly barony of c_IDO_galiyao; barony was formerly empty, castle holding added
+				color = { 130 48 53 }
+
 				b_IDO_Lembata = {
 					province = 11373
 
 					color = { 136 54 53 }
 				}
+			}
+
+			c_IDO_Alor = { # formerly barony of c_IDO_galiyao; barony was formerly empty, castle holding added
+				color = { 171 68 51 }
+
 				b_IDO_Alor = {
 					province = 11375
 
@@ -1703,11 +2488,21 @@ e_nusantara = {
 
 					color = { 94 39 75 }
 				}
+			}
+
+			c_IDO_Endeh = { # formerly barony of c_IDO_nusa_nipa; barony was formerly empty, castle holding added
+				color = { 131 66 69 }
+
 				b_IDO_Endeh = {
 					province = 11371
 
 					color = { 129 61 67 }
 				}
+			}
+
+			c_IDO_Bajo = { # formerly barony of c_IDO_nusa_nipa; barony was formerly empty, castle holding added
+				color = { 72 25 53 }
+
 				b_IDO_Bajo = {
 					province = 11370
 
@@ -1723,11 +2518,21 @@ e_nusantara = {
 
 					color = { 237 28 41 }
 				}
+			}
+
+			c_IDO_Melolo = { # formerly barony of c_IDO_humba; barony was formerly empty, castle holding added
+				color = { 122 42 57 }
+
 				b_IDO_Melolo = {
 					province = 11380
 
 					color = { 126 40 54 }
 				}
+			}
+
+			c_IDO_Sawu = { # formerly barony of c_IDO_humba; barony was formerly empty, castle holding added
+				color = { 161 40 77 }
+
 				b_IDO_Sawu = {
 					province = 11381
 
@@ -1749,16 +2554,31 @@ e_nusantara = {
 
 					color = { 94 46 52 }
 				}
+			}
+
+			c_IDO_Sorbian = { # formerly barony of c_IDO_sonba_i; barony was formerly empty, castle holding added
+				color = { 133 45 73 }
+
 				b_IDO_Sorbian = {
 					province = 11384
 
 					color = { 135 38 68 }
 				}
+			}
+
+			c_IDO_Roti = { # formerly barony of c_IDO_sonba_i; barony was formerly empty, castle holding added
+				color = { 75 23 77 }
+
 				b_IDO_Roti = {
 					province = 11382
 
 					color = { 81 32 71 }
 				}
+			}
+
+			c_IDO_Oetune = { # formerly barony of c_IDO_sonba_i; barony was formerly empty, castle holding added
+				color = { 135 40 50 }
+
 				b_IDO_Oetune = {
 					province = 11385
 
@@ -1774,16 +2594,31 @@ e_nusantara = {
 
 					color = { 176 56 37 }
 				}
+			}
+
+			c_IDO_Insana = { # formerly barony of c_IDO_wehale; barony was formerly empty, castle holding added
+				color = { 216 72 37 }
+
 				b_IDO_Insana = {
 					province = 11387
 
 					color = { 216 75 39 }
 				}
+			}
+
+			c_IDO_Noimuti = { # formerly barony of c_IDO_wehale; barony was formerly empty, castle holding added
+				color = { 130 29 44 }
+
 				b_IDO_Noimuti = {
 					province = 11386
 
 					color = { 135 39 41 }
 				}
+			}
+
+			c_IDO_Lahoasupala = { # formerly barony of c_IDO_wehale; barony was formerly empty, castle holding added
+				color = { 159 71 34 }
+
 				b_IDO_Lahoasupala = {
 					province = 11389
 
@@ -1799,11 +2634,21 @@ e_nusantara = {
 
 					color = { 239 42 60 }
 				}
+			}
+
+			c_IDO_Barat_Daya = { # formerly barony of c_IDO_barat_daya; barony was formerly empty, castle holding added
+				color = { 182 45 54 }
+
 				b_IDO_Barat_Daya = {
 					province = 11377
 
 					color = { 182 52 51 }
 				}
+			}
+
+			c_IDO_Tanimbar = { # formerly barony of c_IDO_barat_daya; barony was formerly empty, castle holding added
+				color = { 148 71 53 }
+
 				b_IDO_Tanimbar = {
 					province = 11378
 
@@ -1823,14 +2668,29 @@ e_nusantara = {
 					color = { 200 44 35 }
 					province = 12838
 				}
+			}
+
+			c_weri = { # formerly barony of c_sran; barony was formerly empty, castle holding added
+				color = { 236 24 35 }
+
 				b_weri = {
 					color = { 239 28 27 }
 					province = 12839
 				}
+			}
+
+			c_namatota = { # formerly barony of c_sran; barony was formerly empty, castle holding added
+				color = { 158 23 20 }
+
 				b_namatota = {
 					color = { 164 26 21 }
 					province = 12840
 				}
+			}
+
+			c_timika = { # formerly barony of c_sran; barony was formerly empty, castle holding added
+				color = { 132 52 51 }
+
 				b_timika = {
 					color = { 134 46 41 }
 					province = 12844
@@ -1842,10 +2702,20 @@ e_nusantara = {
 					color = { 146 29 59 }
 					province = 12835
 				}
+			}
+
+			c_maybrat = { # formerly barony of c_kepala_burung; barony was formerly empty, castle holding added
+				color = { 100 43 37 }
+
 				b_maybrat = {
 					color = { 102 43 46 }
 					province = 12836
 				}
+			}
+
+			c_bintuni = { # formerly barony of c_kepala_burung; barony was formerly empty, castle holding added
+				color = { 196 18 60 }
+
 				b_bintuni = {
 					color = { 188 27 54 }
 					province = 12837
@@ -1857,10 +2727,20 @@ e_nusantara = {
 					color = { 82 35 23 }
 					province = 12842
 				}
+			}
+
+			c_mapi = { # formerly barony of c_papua_selatan; barony was formerly empty, castle holding added
+				color = { 131 37 23 }
+
 				b_mapi = { 
 					color = { 125 37 30 }
 					province = 12843
 				}
+			}
+
+			c_dolok = { # formerly barony of c_papua_selatan; barony was formerly empty, castle holding added
+				color = { 104 63 30 }
+
 				b_dolok = {
 					color = { 104 71 34 }
 					province = 12845
@@ -1875,6 +2755,11 @@ e_nusantara = {
 
 					color = { 111 47 43 }
 				}
+			}
+
+			c_trangan = { # formerly barony of c_aru; barony was formerly empty, castle holding added
+				color = { 76 59 29 }
+
 				b_trangan = {
 					province = 12847
 
@@ -1935,6 +2820,15 @@ e_nusantara = {
 					
 					color = { 0 116 43 }
 				}
+			}
+
+			c_nakajan = { # formerly barony of c_ucinaa; barony was formerly empty, castle holding added
+				color = { 6 84 28 }
+				cultural_names = {
+					name_list_yamato = cn_nakagami
+					name_list_emishi = cn_nakagami
+				}
+
 				b_nakajan = {
 					province = 10646
 
@@ -1945,6 +2839,15 @@ e_nusantara = {
 					
 					color = { 0 77 30 }
 				}
+			}
+
+			c_kunjan_ucinaa = { # formerly barony of c_ucinaa; barony was formerly empty, castle holding added
+				color = { 8 113 29 }
+				cultural_names = {
+					name_list_yamato = cn_kunigami
+					name_list_emishi = cn_kunigami
+				}
+
 				b_kunjan_ucinaa = {
 					province = 10647
 
@@ -1970,3 +2873,185 @@ e_nusantara = {
 		}
 	}
 }
+
+
+# ===== Barony -> county conversion record =====
+# c_PHI_Kapampangan FORMERLY IN c_PHI_tondo
+# c_PHI_Maynila FORMERLY IN c_PHI_tondo
+# c_PHI_Batangan FORMERLY IN c_PHI_tondo
+# c_PHI_Binangonan FORMERLY IN c_PHI_tondo
+# c_PHI_Bondoc FORMERLY IN c_PHI_kalilayan
+# c_PHI_Pulilu FORMERLY IN c_PHI_kalilayan
+# c_PHI_Malindig FORMERLY IN c_PHI_kalilayan
+# c_PHI_Daet FORMERLY IN c_PHI_ibalong
+# c_PHI_Ibalon FORMERLY IN c_PHI_ibalong
+# c_PHI_Sorsogon FORMERLY IN c_PHI_ibalong
+# c_PHI_Katanduan FORMERLY IN c_PHI_ibalong
+# c_PHI_Ticao FORMERLY IN c_PHI_masbate
+# c_PHI_Donblon FORMERLY IN c_PHI_masbate
+# c_PHI_Bolinao FORMERLY IN c_PHI_pangasinan
+# c_PHI_Pantabagan FORMERLY IN c_PHI_pangasinan
+# c_PHI_Sambala FORMERLY IN c_PHI_pangasinan
+# c_PHI_Kandong FORMERLY IN c_PHI_samtoy
+# c_PHI_Nagparitan FORMERLY IN c_PHI_samtoy
+# c_PHI_Calayan FORMERLY IN c_PHI_ivatan
+# c_PHI_Aparri FORMERLY IN c_PHI_ivatan
+# c_PHI_Kalinga FORMERLY IN c_PHI_igorot
+# c_PHI_Benguet FORMERLY IN c_PHI_igorot
+# c_PHI_Engano FORMERLY IN c_PHI_cagayan_valley
+# c_PHI_Ilongot FORMERLY IN c_PHI_cagayan_valley
+# c_PHI_Kirino FORMERLY IN c_PHI_kasiguranin
+# c_PHI_Palana FORMERLY IN c_PHI_kasiguranin
+# c_PHI_Jamayan FORMERLY IN c_PHI_taytay
+# c_PHI_Cuyo FORMERLY IN c_PHI_taytay
+# c_PHI_Pala_wan FORMERLY IN c_PHI_south_palawan
+# c_PHI_Balabac FORMERLY IN c_PHI_south_palawan
+# c_PHI_Hamtik FORMERLY IN c_PHI_panay
+# c_PHI_Akean FORMERLY IN c_PHI_panay
+# c_PHI_Ilog FORMERLY IN c_PHI_buglas
+# c_PHI_Dananguet FORMERLY IN c_PHI_buglas
+# c_PHI_Nabingkalan FORMERLY IN c_PHI_buglas
+# c_PHI_Sugbu FORMERLY IN c_PHI_bool_and_cebu
+# c_PHI_Siaro FORMERLY IN c_PHI_bool_and_cebu
+# c_PHI_Katugasan FORMERLY IN c_PHI_bool_and_cebu
+# c_PHI_Kankabatok FORMERLY IN c_PHI_tandaya
+# c_PHI_Panamao FORMERLY IN c_PHI_tandaya
+# c_PHI_Catbalogan FORMERLY IN c_PHI_samar
+# c_PHI_Borongan FORMERLY IN c_PHI_samar
+# c_PHI_Masiu FORMERLY IN c_PHI_lanao
+# c_PHI_Marahui FORMERLY IN c_PHI_lanao
+# c_PHI_Tagoloan FORMERLY IN c_PHI_lanao
+# c_PHI_Malaybalay FORMERLY IN c_PHI_cotabato
+# c_PHI_Idalemen FORMERLY IN c_PHI_cotabato
+# c_PHI_Kumalarang FORMERLY IN c_PHI_zamboanga
+# c_PHI_Bolong FORMERLY IN c_PHI_zamboanga
+# c_PHI_Lebak FORMERLY IN c_PHI_maguindanao
+# c_PHI_Sapakan FORMERLY IN c_PHI_maguindanao
+# c_PHI_Makar FORMERLY IN c_PHI_maguindanao
+# c_PHI_Sulug FORMERLY IN c_PHI_sulu
+# c_PHI_Pangutaran FORMERLY IN c_PHI_sulu
+# c_PHI_Tawi_Tawi FORMERLY IN c_PHI_sulu
+# c_PHI_Cabadbaran FORMERLY IN c_PHI_butuan
+# c_PHI_Baganga FORMERLY IN c_PHI_butuan
+# c_PHI_Agusan FORMERLY IN c_PHI_butuan
+# c_PHI_Dinagat FORMERLY IN c_PHI_calagan
+# c_PHI_Siargao FORMERLY IN c_PHI_calagan
+# c_PHI_Tandag FORMERLY IN c_PHI_calagan
+# c_PHI_Mati FORMERLY IN c_PHI_mandaya
+# c_PHI_Kuambog FORMERLY IN c_PHI_mandaya
+# c_PHI_Glan FORMERLY IN c_PHI_sarangani
+# c_PHI_Sarangani FORMERLY IN c_PHI_sarangani
+# c_taiwan_miaoli FORMERLY IN c_hoanya
+# c_taiwan_taipei FORMERLY IN c_hoanya
+# c_taiwan_new_4 FORMERLY IN c_hoanya
+# c_taiwan_kaohsiung FORMERLY IN c_siraya
+# c_taiwan_pingtung FORMERLY IN c_siraya
+# c_taiwan_new_2 FORMERLY IN c_amis
+# c_taiwan_new_3 FORMERLY IN c_amis
+# c_BOR_Landak FORMERLY IN c_BOR_sambas
+# c_BOR_Mempawah FORMERLY IN c_BOR_sambas
+# c_BOR_Sanggau FORMERLY IN c_BOR_sambas
+# c_BOR_Samedang FORMERLY IN c_BOR_sukadana
+# c_BOR_Sekadao FORMERLY IN c_BOR_sukadana
+# c_BOR_Teinangga FORMERLY IN c_BOR_sintang
+# c_BOR_Warau FORMERLY IN c_BOR_waringin
+# c_BOR_Seruyan FORMERLY IN c_BOR_waringin
+# c_BOR_Papar FORMERLY IN c_BOR_brunei
+# c_BOR_Seria FORMERLY IN c_BOR_brunei
+# c_BOR_Punan FORMERLY IN c_BOR_brunei
+# c_BOR_Marudu FORMERLY IN c_BOR_kudat
+# c_BOR_Kinabatangan FORMERLY IN c_BOR_kudat
+# c_BOR_Ranau FORMERLY IN c_BOR_kudat
+# c_BOR_Tawau FORMERLY IN c_BOR_lahad_datu
+# c_BOR_Sibutu FORMERLY IN c_BOR_lahad_datu
+# c_BOR_Kadazan FORMERLY IN c_BOR_menjelutung
+# c_BOR_Selamban FORMERLY IN c_BOR_nabawan
+# c_BOR_Sedu FORMERLY IN c_BOR_santubong
+# c_BOR_Sigalang FORMERLY IN c_BOR_santubong
+# c_BOR_Kanowit FORMERLY IN c_BOR_santubong
+# c_BOR_Melano FORMERLY IN c_BOR_iban
+# c_BOR_Bintulu FORMERLY IN c_BOR_iban
+# c_BOR_Miri FORMERLY IN c_BOR_iban
+# c_BOR_Rajang_Atas FORMERLY IN c_BOR_rajang
+# c_BOR_Malu FORMERLY IN c_BOR_tanah_taman
+# c_BOR_Katingan FORMERLY IN c_BOR_banjar
+# c_BOR_Kota_Raden FORMERLY IN c_BOR_banjar
+# c_BOR_Kapuas FORMERLY IN c_BOR_banjar
+# c_BOR_Sepunang FORMERLY IN c_BOR_tabalung
+# c_BOR_Tunkaren FORMERLY IN c_BOR_tabalung
+# c_BOR_Kaburo FORMERLY IN c_BOR_taiao
+# c_BOR_Laut FORMERLY IN c_BOR_taiao
+# c_BOR_Pembuang FORMERLY IN c_BOR_sampit
+# c_BOR_Sebangau FORMERLY IN c_BOR_sampit
+# c_BOR_Pemarangan FORMERLY IN c_BOR_martapura
+# c_BOR_Kutai_Loman FORMERLY IN c_BOR_martapura
+# c_BOR_Bontang FORMERLY IN c_BOR_martapura
+# c_BOR_Sangkira FORMERLY IN c_BOR_kutai_utara
+# c_BOR_Muara_Wehea FORMERLY IN c_BOR_kutai_utara
+# c_BOR_Sambiliong FORMERLY IN c_BOR_berau
+# c_BOR_Tanjung_Selor FORMERLY IN c_BOR_berau
+# c_BOR_Melak FORMERLY IN c_BOR_kutai_jauh
+# c_SUL_Palopo FORMERLY IN c_SuMa_luwu
+# c_SUL_Ussu FORMERLY IN c_SuMa_luwu
+# c_SUL_Malili FORMERLY IN c_SuMa_luwu
+# c_SUL_Bungoro FORMERLY IN c_SuMa_siang
+# c_SUL_Bantaeg FORMERLY IN c_SuMa_siang
+# c_SUL_Boni FORMERLY IN c_SuMa_siang
+# c_SUL_Tosora FORMERLY IN c_SuMa_ajatappareng
+# c_SUL_Lemo_Lemo FORMERLY IN c_SuMa_ajatappareng
+# c_SUL_Tipor FORMERLY IN c_SuMa_sampaga
+# c_SUL_Kendari FORMERLY IN c_SuMa_konawe
+# c_SUL_Kolaka FORMERLY IN c_SuMa_konawe
+# c_SUL_Wowoni FORMERLY IN c_SuMa_konawe
+# c_SUL_Goram FORMERLY IN c_SuMa_butun
+# c_SUL_Muna FORMERLY IN c_SuMa_butun
+# c_SUL_Tukangbesi FORMERLY IN c_SuMa_butun
+# c_SUL_Kabaena FORMERLY IN c_SuMa_moronene
+# c_SUL_Pano FORMERLY IN c_SuMa_tamboeko
+# c_SUL_Towuti FORMERLY IN c_SuMa_tamboeko
+# c_SUL_Suwawa FORMERLY IN c_SuMa_gorontalo
+# c_SUL_Kali FORMERLY IN c_SuMa_gorontalo
+# c_SUL_Bolango FORMERLY IN c_SuMa_gorontalo
+# c_SUL_Bolaang FORMERLY IN c_SuMa_wenang
+# c_SUL_Sangihe FORMERLY IN c_SuMa_wenang
+# c_SUL_Parigi FORMERLY IN c_SuMa_banawa
+# c_SUL_Donda FORMERLY IN c_SuMa_banawa
+# c_SUL_Balantak FORMERLY IN c_SuMa_banggai
+# c_SUL_Luwuk FORMERLY IN c_SuMa_banggai
+# c_SUL_Panga FORMERLY IN c_SuMa_mori
+# c_SUL_Waya FORMERLY IN c_SuMa_mori
+# c_SUL_Togian FORMERLY IN c_SuMa_banggai_utara
+# c_SUL_Bunta FORMERLY IN c_SuMa_banggai_utara
+# c_MAL_Jailolo FORMERLY IN c_SuMa_ternate
+# c_MAL_Golea FORMERLY IN c_SuMa_ternate
+# c_MAL_Koye FORMERLY IN c_SuMa_tidore
+# c_MAL_Wasile FORMERLY IN c_SuMa_tidore
+# c_MAL_Weda FORMERLY IN c_SuMa_bacan
+# c_MAL_Obi FORMERLY IN c_SuMa_bacan
+# c_MAL_Wahai FORMERLY IN c_SuMa_seram
+# c_MAL_Waru FORMERLY IN c_SuMa_seram
+# c_MAL_Misool FORMERLY IN c_SuMa_raja_ampat
+# c_IDO_Lembata FORMERLY IN c_IDO_galiyao
+# c_IDO_Alor FORMERLY IN c_IDO_galiyao
+# c_IDO_Endeh FORMERLY IN c_IDO_nusa_nipa
+# c_IDO_Bajo FORMERLY IN c_IDO_nusa_nipa
+# c_IDO_Melolo FORMERLY IN c_IDO_humba
+# c_IDO_Sawu FORMERLY IN c_IDO_humba
+# c_IDO_Sorbian FORMERLY IN c_IDO_sonba_i
+# c_IDO_Roti FORMERLY IN c_IDO_sonba_i
+# c_IDO_Oetune FORMERLY IN c_IDO_sonba_i
+# c_IDO_Insana FORMERLY IN c_IDO_wehale
+# c_IDO_Noimuti FORMERLY IN c_IDO_wehale
+# c_IDO_Lahoasupala FORMERLY IN c_IDO_wehale
+# c_IDO_Barat_Daya FORMERLY IN c_IDO_barat_daya
+# c_IDO_Tanimbar FORMERLY IN c_IDO_barat_daya
+# c_weri FORMERLY IN c_sran
+# c_namatota FORMERLY IN c_sran
+# c_timika FORMERLY IN c_sran
+# c_maybrat FORMERLY IN c_kepala_burung
+# c_bintuni FORMERLY IN c_kepala_burung
+# c_mapi FORMERLY IN c_papua_selatan
+# c_dolok FORMERLY IN c_papua_selatan
+# c_trangan FORMERLY IN c_aru
+# c_nakajan FORMERLY IN c_ucinaa
+# c_kunjan_ucinaa FORMERLY IN c_ucinaa

@@ -102,6 +102,9 @@
 }
 ####b_lan_song
 10848 = {
+	# culture/faith/rite copied from the capital of c_hai_dong (barony became its own county)
+	culture = viet
+	rite = dhyana
 	holding = city_holding
 
 	867.1.1 = {
@@ -164,6 +167,9 @@
 }
 ####b_van_asia
 10849 = {
+	# culture/faith/rite copied from the capital of c_hai_dong (barony became its own county)
+	culture = viet
+	rite = dhyana
 	holding = church_holding
 
 	867.1.1 = {
@@ -272,19 +278,31 @@
 }
 ####b_vi_long
 10853 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_binh_nguyen (barony became its own county)
+	culture = bouxcuengh
+	rite = moism
+	holding = castle_holding # formerly empty
 }
 ####b_thuong_nguyen
 10854 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_binh_nguyen (barony became its own county)
+	culture = bouxcuengh
+	rite = moism
+	holding = castle_holding # formerly empty
 }
 ####b_quang_nguyen
 10851 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_binh_nguyen (barony became its own county)
+	culture = bouxcuengh
+	rite = moism
+	holding = castle_holding # formerly empty
 }
 ####b_nung
 10850 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_binh_nguyen (barony became its own county)
+	culture = bouxcuengh
+	rite = moism
+	holding = castle_holding # formerly empty
 }
 ##d_nghe_an
 ###c_nghe_an
@@ -369,6 +387,9 @@
 }
 ####b_dien_chau
 10840 = {
+	# culture/faith/rite copied from the capital of c_nghe_an (barony became its own county)
+	culture = viet
+	rite = dhyana
 	holding = city_holding
 
 	867.1.1 = {
@@ -429,6 +450,9 @@
 }
 ####b_nghe_an_2
 12509 = {
+	# culture/faith/rite copied from the capital of c_nghe_an (barony became its own county)
+	culture = viet
+	rite = dhyana
 	holding = church_holding
 
 	867.1.1 = {
@@ -468,7 +492,10 @@
 }
 ####b_tra_lan
 12545 = { #TRA_LAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_nghe_an (barony became its own county)
+	culture = viet
+	rite = dhyana
+	holding = castle_holding # formerly empty
 }
 ###c_sam_nuea # SAM NUEA
 ####b_sam_nuea
@@ -547,6 +574,9 @@
 }
 ####b_hua_muong
 11491 = { #HUA_MUONG
+	# culture/faith/rite copied from the capital of c_sam_nuea (barony became its own county)
+	culture = tai
+	rite = satsana_phi
 	holding = city_holding
 
 	867.1.1 = {
@@ -671,6 +701,9 @@
 }
 ####b_thanh_hoa
 10841 = {
+	# culture/faith/rite copied from the capital of c_nam_dinh (barony became its own county)
+	culture = viet
+	rite = dhyana
 	holding = city_holding
 
 	867.1.1 = {
@@ -729,6 +762,9 @@
 }
 ####b_lam_son
 11492 = {
+	# culture/faith/rite copied from the capital of c_nam_dinh (barony became its own county)
+	culture = viet
+	rite = dhyana
 	holding = church_holding
 
 	867.1.1 = {
@@ -779,7 +815,10 @@
 }
 ####b_truong_yen
 10842 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_nam_dinh (barony became its own county)
+	culture = viet
+	rite = dhyana
+	holding = castle_holding # formerly empty
 }
 ##d_lam_tay
 ###c_lam_tay
@@ -846,6 +885,9 @@
 }
 ####b_tam_giang
 10859 = {
+	# culture/faith/rite copied from the capital of c_lam_tay (barony became its own county)
+	culture = viet
+	rite = dhyana
 	holding = city_holding
 
 	867.1.1 = {
@@ -889,6 +931,9 @@
 }
 ####b_chau_phong
 10862 = {
+	# culture/faith/rite copied from the capital of c_lam_tay (barony became its own county)
+	culture = viet
+	rite = dhyana
 	holding = church_holding
 
 	867.1.1 = {
@@ -932,7 +977,10 @@
 }
 ####b_ha_giang
 11499 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_lam_tay (barony became its own county)
+	culture = viet
+	rite = dhyana
+	holding = castle_holding # formerly empty
 }
 ###c_quoc_oai
 ####b_quoc_oai
@@ -1005,6 +1053,9 @@
 }
 ####b_hoang_giang
 10858 = {
+	# culture/faith/rite copied from the capital of c_quoc_oai (barony became its own county)
+	culture = viet
+	rite = dhyana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1044,6 +1095,9 @@
 }
 ####b_son_la
 11445 = {
+	# culture/faith/rite copied from the capital of c_quoc_oai (barony became its own county)
+	culture = viet
+	rite = dhyana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1089,7 +1143,10 @@
 }
 ####b_muong_lay
 11500 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_quoc_oai (barony became its own county)
+	culture = viet
+	rite = dhyana
+	holding = castle_holding # formerly empty
 }
 ##d_thang_long
 ###c_long_hung
@@ -1162,6 +1219,9 @@
 }
 ####b_kien_xuong
 10845 = {
+	# culture/faith/rite copied from the capital of c_long_hung (barony became its own county)
+	culture = viet
+	rite = dhyana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1207,6 +1267,9 @@
 }
 ####b_tan_hung
 10846 = {
+	# culture/faith/rite copied from the capital of c_long_hung (barony became its own county)
+	culture = viet
+	rite = dhyana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1461,6 +1524,9 @@
 }
 ####b_ha_bac
 10857 = {
+	# culture/faith/rite copied from the capital of c_thang_long (barony became its own county)
+	culture = viet
+	rite = dhyana
 	holding = church_holding
 	special_district_slot = dau_temple_01_district
 	# History
@@ -1530,6 +1596,9 @@
 }
 ####b_phu_luong
 10856 = {
+	# culture/faith/rite copied from the capital of c_thang_long (barony became its own county)
+	culture = viet
+	rite = dhyana
 	holding = city_holding
 
 	867.1.1 = {

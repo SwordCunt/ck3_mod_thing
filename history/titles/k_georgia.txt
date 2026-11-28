@@ -271,8 +271,408 @@ c_tao = {
 
 }
 
+# c_taoskari FORMERLY IN c_tao (barony b_taoskari became its own county; history copied from c_tao)
+c_taoskari = {
+	646.1.1 = {
+		liege = d_greater_armenia
+	}
+	646.1.1 = {
+		holder = 159918
+	}
+	673.1.1 = {
+		holder = 70448
+	}
+	690.1.1 = {
+		holder = 70447
+	}
+	726.1.1 = {
+		holder = 41500
+	}
+	749.1.1 = {
+		holder = 41538
+	}
+	765.1.1 = {
+		holder = 41539
+	}
+	#
+	780.1.1 = {
+		liege = d_tao-klarjeti
+	}
+	809.1.1 = {
+		holder = 41540
+	}
+	826.1.29 = {
+		holder = 41541
+	}
+	827.1.1 = {
+		holder = 41530
+	}
+	851.1.1 = {
+		holder = 41531
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1064.1.1 = {
+		holder = 9957
+	}
+	1102.1.1 = {
+		holder = 41550
+	}
+	1122.1.1 = {
+		holder = 216524
+	}
+	1178.1.1 = {
+		holder = 232768 # Botso Jaqeli
+	}
+	1180.1.1 = {
+		holder = 232764
+	}
+	1204.1.2 = {
+		holder = 232765
+	}
+	1226.1.2 = {
+		holder = 232766
+	}
+	1229.1.2 = {
+		holder = 232767
+	}
+	1231.1.2 = {
+		holder = 232769
+	}
+	1250.1.1 = {
+		holder = 466750
+	}
+	1306.1.1 = {
+		holder = 466752
+	}
+	1334.1.2 = {
+		holder = 466753
+	}
+
+}
+
+# c_oltisi FORMERLY IN c_tao (barony b_oltisi became its own county; history copied from c_tao)
+c_oltisi = {
+	646.1.1 = {
+		liege = d_greater_armenia
+	}
+	646.1.1 = {
+		holder = 159918
+	}
+	673.1.1 = {
+		holder = 70448
+	}
+	690.1.1 = {
+		holder = 70447
+	}
+	726.1.1 = {
+		holder = 41500
+	}
+	749.1.1 = {
+		holder = 41538
+	}
+	765.1.1 = {
+		holder = 41539
+	}
+	#
+	780.1.1 = {
+		liege = d_tao-klarjeti
+	}
+	809.1.1 = {
+		holder = 41540
+	}
+	826.1.29 = {
+		holder = 41541
+	}
+	827.1.1 = {
+		holder = 41530
+	}
+	851.1.1 = {
+		holder = 41531
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1064.1.1 = {
+		holder = 9957
+	}
+	1102.1.1 = {
+		holder = 41550
+	}
+	1122.1.1 = {
+		holder = 216524
+	}
+	1178.1.1 = {
+		holder = 232768 # Botso Jaqeli
+	}
+	1180.1.1 = {
+		holder = 232764
+	}
+	1204.1.2 = {
+		holder = 232765
+	}
+	1226.1.2 = {
+		holder = 232766
+	}
+	1229.1.2 = {
+		holder = 232767
+	}
+	1231.1.2 = {
+		holder = 232769
+	}
+	1250.1.1 = {
+		holder = 466750
+	}
+	1306.1.1 = {
+		holder = 466752
+	}
+	1334.1.2 = {
+		holder = 466753
+	}
+
+}
+
 
 c_klarjeti = {
+	646.1.1 = {
+		liege = d_greater_armenia
+	}
+	646.1.1 = {
+		holder = 159918
+	}
+	673.1.1 = {
+		holder = 70448
+	}
+	690.1.1 = {
+		holder = 70447
+	}
+	726.1.1 = {
+		holder = 41500
+	}
+	749.1.1 = {
+		holder = 41538
+	}
+	765.1.1 = {
+		holder = 41539
+	}
+	#
+	780.1.1 = {
+		liege = d_tao-klarjeti
+	}
+	809.1.1 = {
+		holder = 41540
+	}
+	826.1.29 = {
+		holder = 41541
+	}
+	827.1.1 = {
+		holder = 41530
+	}
+	851.1.1 = {
+		holder = 41531
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1064.1.1 = {
+		holder = 9957
+	}
+	1102.1.1 = {
+		holder = 41550
+	}
+	1122.1.1 = {
+		holder = 216524
+	}
+	1178.1.1 = {
+		holder = 232768 # Botso Jaqeli
+	}
+	1180.1.1 = {
+		holder = 232764
+	}
+	1204.1.2 = {
+		holder = 232765
+	}
+	1226.1.2 = {
+		holder = 232766
+	}
+	1229.1.2 = {
+		holder = 232767
+	}
+	1231.1.2 = {
+		holder = 232769
+	}
+	1250.1.1 = {
+		holder = 466750
+	}
+	1306.1.1 = {
+		holder = 466752
+	}
+	1334.1.2 = {
+		holder = 466753
+	}
+
+}
+
+# c_tmogvi FORMERLY IN c_klarjeti (barony b_tmogvi became its own county; history copied from c_klarjeti)
+c_tmogvi = {
+	646.1.1 = {
+		liege = d_greater_armenia
+	}
+	646.1.1 = {
+		holder = 159918
+	}
+	673.1.1 = {
+		holder = 70448
+	}
+	690.1.1 = {
+		holder = 70447
+	}
+	726.1.1 = {
+		holder = 41500
+	}
+	749.1.1 = {
+		holder = 41538
+	}
+	765.1.1 = {
+		holder = 41539
+	}
+	#
+	780.1.1 = {
+		liege = d_tao-klarjeti
+	}
+	809.1.1 = {
+		holder = 41540
+	}
+	826.1.29 = {
+		holder = 41541
+	}
+	827.1.1 = {
+		holder = 41530
+	}
+	851.1.1 = {
+		holder = 41531
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1064.1.1 = {
+		holder = 9957
+	}
+	1102.1.1 = {
+		holder = 41550
+	}
+	1122.1.1 = {
+		holder = 216524
+	}
+	1178.1.1 = {
+		holder = 232768 # Botso Jaqeli
+	}
+	1180.1.1 = {
+		holder = 232764
+	}
+	1204.1.2 = {
+		holder = 232765
+	}
+	1226.1.2 = {
+		holder = 232766
+	}
+	1229.1.2 = {
+		holder = 232767
+	}
+	1231.1.2 = {
+		holder = 232769
+	}
+	1250.1.1 = {
+		holder = 466750
+	}
+	1306.1.1 = {
+		holder = 466752
+	}
+	1334.1.2 = {
+		holder = 466753
+	}
+
+}
+
+# c_akhaltsikhe FORMERLY IN c_klarjeti (barony b_akhaltsikhe became its own county; history copied from c_klarjeti)
+c_akhaltsikhe = {
+	646.1.1 = {
+		liege = d_greater_armenia
+	}
+	646.1.1 = {
+		holder = 159918
+	}
+	673.1.1 = {
+		holder = 70448
+	}
+	690.1.1 = {
+		holder = 70447
+	}
+	726.1.1 = {
+		holder = 41500
+	}
+	749.1.1 = {
+		holder = 41538
+	}
+	765.1.1 = {
+		holder = 41539
+	}
+	#
+	780.1.1 = {
+		liege = d_tao-klarjeti
+	}
+	809.1.1 = {
+		holder = 41540
+	}
+	826.1.29 = {
+		holder = 41541
+	}
+	827.1.1 = {
+		holder = 41530
+	}
+	851.1.1 = {
+		holder = 41531
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1064.1.1 = {
+		holder = 9957
+	}
+	1102.1.1 = {
+		holder = 41550
+	}
+	1122.1.1 = {
+		holder = 216524
+	}
+	1178.1.1 = {
+		holder = 232768 # Botso Jaqeli
+	}
+	1180.1.1 = {
+		holder = 232764
+	}
+	1204.1.2 = {
+		holder = 232765
+	}
+	1226.1.2 = {
+		holder = 232766
+	}
+	1229.1.2 = {
+		holder = 232767
+	}
+	1231.1.2 = {
+		holder = 232769
+	}
+	1250.1.1 = {
+		holder = 466750
+	}
+	1306.1.1 = {
+		holder = 466752
+	}
+	1334.1.2 = {
+		holder = 466753
+	}
+
+}
+
+# c_artaani FORMERLY IN c_klarjeti (barony b_artaani became its own county; history copied from c_klarjeti)
+c_artaani = {
 	646.1.1 = {
 		liege = d_greater_armenia
 	}
@@ -436,8 +836,260 @@ c_kartli = {
 
 }
 
+# c_tskhinvali FORMERLY IN c_kartli (barony b_tskhinvali became its own county; history copied from c_kartli)
+c_tskhinvali = {
+	867.1.1 = {	change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	646.1.1 = {
+		liege = d_greater_armenia
+	}
+	646.1.1 = {
+		holder = 159918
+	}
+	673.1.1 = {
+		holder = 70448
+	}
+	690.1.1 = {
+		holder = 70447
+	}
+	726.1.1 = {
+		holder = 41500
+	}
+	749.1.1 = {
+		holder = 41538
+	}
+	765.1.1 = {
+		holder = 41539
+	}
+	#
+	780.1.1 = {
+		liege = d_tao-klarjeti
+	}
+	809.1.1 = {
+		holder = 41540
+	}
+	826.1.29 = {
+		holder = 41541
+	}
+	827.1.1 = {
+		holder = 41530
+	}
+	851.1.1 = {
+		holder = 41531
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1064.1.1 = {
+		holder = 41553
+	}
+	1102.1.1 = {
+		holder = 41550
+	}
+	1122.1.1 = {
+		holder = 216524
+	}
+	1177.1.1 = {
+		holder = surameli_1 # Rati Surameli
+		liege = k_georgia
+	}
+	1180.1.1 = {
+		holder = 232764
+	}
+	1204.1.2 = {
+		holder = 232765
+	}
+	1226.1.2 = {
+		holder = 232766
+	}
+	1229.1.2 = {
+		holder = 232767
+	}
+	1231.1.2 = {
+		holder = 232769
+	}
+	1250.1.1 = {
+		holder = 466750
+	}
+	1306.1.1 = {
+		holder = 466752
+	}
+	1334.1.2 = {
+		holder = 466753
+	}
+
+}
+
+# c_gori FORMERLY IN c_kartli (barony b_gori became its own county; history copied from c_kartli)
+c_gori = {
+	867.1.1 = {	change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	646.1.1 = {
+		liege = d_greater_armenia
+	}
+	646.1.1 = {
+		holder = 159918
+	}
+	673.1.1 = {
+		holder = 70448
+	}
+	690.1.1 = {
+		holder = 70447
+	}
+	726.1.1 = {
+		holder = 41500
+	}
+	749.1.1 = {
+		holder = 41538
+	}
+	765.1.1 = {
+		holder = 41539
+	}
+	#
+	780.1.1 = {
+		liege = d_tao-klarjeti
+	}
+	809.1.1 = {
+		holder = 41540
+	}
+	826.1.29 = {
+		holder = 41541
+	}
+	827.1.1 = {
+		holder = 41530
+	}
+	851.1.1 = {
+		holder = 41531
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1064.1.1 = {
+		holder = 41553
+	}
+	1102.1.1 = {
+		holder = 41550
+	}
+	1122.1.1 = {
+		holder = 216524
+	}
+	1177.1.1 = {
+		holder = surameli_1 # Rati Surameli
+		liege = k_georgia
+	}
+	1180.1.1 = {
+		holder = 232764
+	}
+	1204.1.2 = {
+		holder = 232765
+	}
+	1226.1.2 = {
+		holder = 232766
+	}
+	1229.1.2 = {
+		holder = 232767
+	}
+	1231.1.2 = {
+		holder = 232769
+	}
+	1250.1.1 = {
+		holder = 466750
+	}
+	1306.1.1 = {
+		holder = 466752
+	}
+	1334.1.2 = {
+		holder = 466753
+	}
+
+}
+
 
 c_acampse = {
+	646.1.1 = {
+		liege = "d_greater_armenia"
+	}
+	646.1.1 = {
+		holder = 159918
+	}
+	673.1.1 = {
+		holder = 70448
+	}
+	690.1.1 = {
+		holder = 70447
+	}
+	726.1.1 = {
+		holder = 41500
+	}
+	749.1.1 = {
+		holder = 41538
+	}
+	765.1.1 = {
+		holder = 41539
+	}
+	780.1.1 = {
+		liege = "d_tao-klarjeti"
+	}
+	809.1.1 = {
+		holder = 41540
+	}
+	826.1.29 = {
+		holder = 41541
+	}
+	827.1.1 = {
+		holder = 41530
+	}
+	851.1.1 = {
+		holder = 41531
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1064.1.1 = {
+		liege = "d_tao-klarjeti"
+	}
+	1064.1.1 = {
+		holder = 9957
+	}
+	1102.1.1 = {
+		holder = 41550
+	}
+	1122.1.1 = {
+		holder = 216524
+	}
+	1178.1.1 = {
+		holder = 232768 # Botso Jaqeli
+	}
+	1180.1.1 = {
+		holder = 232764
+	}
+	1204.1.2 = {
+		holder = 232765
+	}
+	1226.1.2 = {
+		holder = 232766
+	}
+	1229.1.2 = {
+		holder = 232767
+	}
+	1231.1.2 = {
+		holder = 232769
+	}
+	1250.1.1 = {
+		holder = 466750
+	}
+	1306.1.1 = {
+		holder = 466752
+	}
+	1334.1.2 = {
+		holder = 466753
+	}
+
+}
+
+# c_petra FORMERLY IN c_acampse (barony b_petra became its own county; history copied from c_acampse)
+c_petra = {
 	646.1.1 = {
 		liege = "d_greater_armenia"
 	}
@@ -764,8 +1416,794 @@ c_abkhazia = {
 
 }
 
+# c_nicopsia FORMERLY IN c_abkhazia (barony b_nicopsia became its own county; history copied from c_abkhazia)
+c_nicopsia = {
+	500.1.1 = {
+		holder = 160021
+		liege = "d_abkhazia"
+	}
+	530.1.1 = {
+		holder = 160022
+	}
+	550.1.1 = {
+		holder = 160023
+	}
+	580.1.1 = {
+		holder = 160024
+	}
+	610.1.1 = {
+		holder = 160025
+	}
+	640.1.1 = {
+		holder = 160026
+	}
+	660.1.1 = {
+		holder = 160027
+	}
+	680.1.1 = {
+		holder = 160028
+	}
+	710.1.1 = {
+		holder = 160029
+	}
+	730.1.1 = {
+		holder = 160030
+	}
+	745.1.1 = {
+		holder = 160031
+	}
+	767.1.1 = {
+		holder = 70472
+	}
+	812.1.1 = {
+		holder = 70471
+	}
+	873.1.1 = {
+		holder = 70470
+	}
+	899.1.1 = {
+		holder = 70469
+	}
+	917.1.1 = {
+		holder = 70468
+	}
+	960.1.1 = {
+		holder = 70465
+	}
+	969.1.1 = {
+		holder = 70466
+	}
+	976.1.1 = {
+		holder = 70467
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1027.8.6 = {
+		holder = 9952
+	}
+	1072.11.24 = {
+		holder = 9954
+	}
+	1089.1.1 = {
+		holder = 216517
+	}
+	1120.1.1 = {
+		holder = 93523
+	}
+	1150.1.1 = {
+		holder = 232762
+	}
+	1184.1.1 = {
+		holder = 93522
+	}
+	1213.1.1 = {
+		holder = 93524
+	}
+	1243.1.1 = {
+		holder = 466518
+	}
+	1245.1.1 = {
+		holder = 466519
+	}
+	1259.1.1 = {
+		holder = 466514
+	}
+	1270.1.1 = {
+		holder = 466501
+	}
+	1289.3.12 = {
+		holder = 144009
+	}
+	1292.1.1 = {
+		holder = 466511
+	}
+	1311.1.1 = {	
+		holder = 466512
+	}
+	1313.1.1 = {
+		holder = 466500
+	}
+
+}
+
+# c_bichvinta FORMERLY IN c_abkhazia (barony b_bichvinta became its own county; history copied from c_abkhazia)
+c_bichvinta = {
+	500.1.1 = {
+		holder = 160021
+		liege = "d_abkhazia"
+	}
+	530.1.1 = {
+		holder = 160022
+	}
+	550.1.1 = {
+		holder = 160023
+	}
+	580.1.1 = {
+		holder = 160024
+	}
+	610.1.1 = {
+		holder = 160025
+	}
+	640.1.1 = {
+		holder = 160026
+	}
+	660.1.1 = {
+		holder = 160027
+	}
+	680.1.1 = {
+		holder = 160028
+	}
+	710.1.1 = {
+		holder = 160029
+	}
+	730.1.1 = {
+		holder = 160030
+	}
+	745.1.1 = {
+		holder = 160031
+	}
+	767.1.1 = {
+		holder = 70472
+	}
+	812.1.1 = {
+		holder = 70471
+	}
+	873.1.1 = {
+		holder = 70470
+	}
+	899.1.1 = {
+		holder = 70469
+	}
+	917.1.1 = {
+		holder = 70468
+	}
+	960.1.1 = {
+		holder = 70465
+	}
+	969.1.1 = {
+		holder = 70466
+	}
+	976.1.1 = {
+		holder = 70467
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1027.8.6 = {
+		holder = 9952
+	}
+	1072.11.24 = {
+		holder = 9954
+	}
+	1089.1.1 = {
+		holder = 216517
+	}
+	1120.1.1 = {
+		holder = 93523
+	}
+	1150.1.1 = {
+		holder = 232762
+	}
+	1184.1.1 = {
+		holder = 93522
+	}
+	1213.1.1 = {
+		holder = 93524
+	}
+	1243.1.1 = {
+		holder = 466518
+	}
+	1245.1.1 = {
+		holder = 466519
+	}
+	1259.1.1 = {
+		holder = 466514
+	}
+	1270.1.1 = {
+		holder = 466501
+	}
+	1289.3.12 = {
+		holder = 144009
+	}
+	1292.1.1 = {
+		holder = 466511
+	}
+	1311.1.1 = {	
+		holder = 466512
+	}
+	1313.1.1 = {
+		holder = 466500
+	}
+
+}
+
+# c_anacopia FORMERLY IN c_abkhazia (barony b_anacopia became its own county; history copied from c_abkhazia)
+c_anacopia = {
+	500.1.1 = {
+		holder = 160021
+		liege = "d_abkhazia"
+	}
+	530.1.1 = {
+		holder = 160022
+	}
+	550.1.1 = {
+		holder = 160023
+	}
+	580.1.1 = {
+		holder = 160024
+	}
+	610.1.1 = {
+		holder = 160025
+	}
+	640.1.1 = {
+		holder = 160026
+	}
+	660.1.1 = {
+		holder = 160027
+	}
+	680.1.1 = {
+		holder = 160028
+	}
+	710.1.1 = {
+		holder = 160029
+	}
+	730.1.1 = {
+		holder = 160030
+	}
+	745.1.1 = {
+		holder = 160031
+	}
+	767.1.1 = {
+		holder = 70472
+	}
+	812.1.1 = {
+		holder = 70471
+	}
+	873.1.1 = {
+		holder = 70470
+	}
+	899.1.1 = {
+		holder = 70469
+	}
+	917.1.1 = {
+		holder = 70468
+	}
+	960.1.1 = {
+		holder = 70465
+	}
+	969.1.1 = {
+		holder = 70466
+	}
+	976.1.1 = {
+		holder = 70467
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1027.8.6 = {
+		holder = 9952
+	}
+	1072.11.24 = {
+		holder = 9954
+	}
+	1089.1.1 = {
+		holder = 216517
+	}
+	1120.1.1 = {
+		holder = 93523
+	}
+	1150.1.1 = {
+		holder = 232762
+	}
+	1184.1.1 = {
+		holder = 93522
+	}
+	1213.1.1 = {
+		holder = 93524
+	}
+	1243.1.1 = {
+		holder = 466518
+	}
+	1245.1.1 = {
+		holder = 466519
+	}
+	1259.1.1 = {
+		holder = 466514
+	}
+	1270.1.1 = {
+		holder = 466501
+	}
+	1289.3.12 = {
+		holder = 144009
+	}
+	1292.1.1 = {
+		holder = 466511
+	}
+	1311.1.1 = {	
+		holder = 466512
+	}
+	1313.1.1 = {
+		holder = 466500
+	}
+
+}
+
 
 c_odishi = {
+	500.1.1 = {
+		holder = 160021
+		liege = "d_abkhazia"
+	}
+	530.1.1 = {
+		holder = 160022
+	}
+	550.1.1 = {
+		holder = 160023
+	}
+	580.1.1 = {
+		holder = 160024
+	}
+	610.1.1 = {
+		holder = 160025
+	}
+	640.1.1 = {
+		holder = 160026
+	}
+	660.1.1 = {
+		holder = 160027
+	}
+	680.1.1 = {
+		holder = 160028
+	}
+	710.1.1 = {
+		holder = 160029
+	}
+	730.1.1 = {
+		holder = 160030
+	}
+	745.1.1 = {
+		holder = 160031
+	}
+	767.1.1 = {
+		holder = 70472
+	}
+	812.1.1 = {
+		holder = 70471
+	}
+	873.1.1 = {
+		holder = 70470
+	}
+	899.1.1 = {
+		holder = 70469
+	}
+	917.1.1 = {
+		holder = 70468
+	}
+	960.1.1 = {
+		holder = 70465
+	}
+	969.1.1 = {
+		holder = 70466
+	}
+	976.1.1 = {
+		holder = 70467
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1027.8.6 = {
+		holder = 9952
+	}
+	1072.11.24 = {
+		holder = 9954
+	}
+	1089.1.1 = {
+		holder = 216517
+	}
+	1120.1.1 = {
+		holder = 93523
+	}
+	1150.1.1 = {
+		holder = 232762
+	}
+	1178.1.1 = {
+		holder = 232764 # Vardan Dadiani
+		liege = d_abkhazia
+	}
+	1184.1.1 = {
+		holder = 93522
+	}
+	1213.1.1 = {
+		holder = 93524
+	}
+	1243.1.1 = {
+		holder = 466518
+	}
+	1245.1.1 = {
+		holder = 466519
+	}
+	1259.1.1 = {
+		holder = 466514
+	}
+	1270.1.1 = {
+		holder = 466501
+	}
+	1289.3.12 = {
+		holder = 144009
+	}
+	1292.1.1 = {
+		holder = 466511
+	}
+	1311.1.1 = {	
+		holder = 466512
+	}
+	1313.1.1 = {
+		holder = 466500
+	}
+
+}
+
+# c_gudakva FORMERLY IN c_odishi (barony b_gudakva became its own county; history copied from c_odishi)
+c_gudakva = {
+	500.1.1 = {
+		holder = 160021
+		liege = "d_abkhazia"
+	}
+	530.1.1 = {
+		holder = 160022
+	}
+	550.1.1 = {
+		holder = 160023
+	}
+	580.1.1 = {
+		holder = 160024
+	}
+	610.1.1 = {
+		holder = 160025
+	}
+	640.1.1 = {
+		holder = 160026
+	}
+	660.1.1 = {
+		holder = 160027
+	}
+	680.1.1 = {
+		holder = 160028
+	}
+	710.1.1 = {
+		holder = 160029
+	}
+	730.1.1 = {
+		holder = 160030
+	}
+	745.1.1 = {
+		holder = 160031
+	}
+	767.1.1 = {
+		holder = 70472
+	}
+	812.1.1 = {
+		holder = 70471
+	}
+	873.1.1 = {
+		holder = 70470
+	}
+	899.1.1 = {
+		holder = 70469
+	}
+	917.1.1 = {
+		holder = 70468
+	}
+	960.1.1 = {
+		holder = 70465
+	}
+	969.1.1 = {
+		holder = 70466
+	}
+	976.1.1 = {
+		holder = 70467
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1027.8.6 = {
+		holder = 9952
+	}
+	1072.11.24 = {
+		holder = 9954
+	}
+	1089.1.1 = {
+		holder = 216517
+	}
+	1120.1.1 = {
+		holder = 93523
+	}
+	1150.1.1 = {
+		holder = 232762
+	}
+	1178.1.1 = {
+		holder = 232764 # Vardan Dadiani
+		liege = d_abkhazia
+	}
+	1184.1.1 = {
+		holder = 93522
+	}
+	1213.1.1 = {
+		holder = 93524
+	}
+	1243.1.1 = {
+		holder = 466518
+	}
+	1245.1.1 = {
+		holder = 466519
+	}
+	1259.1.1 = {
+		holder = 466514
+	}
+	1270.1.1 = {
+		holder = 466501
+	}
+	1289.3.12 = {
+		holder = 144009
+	}
+	1292.1.1 = {
+		holder = 466511
+	}
+	1311.1.1 = {	
+		holder = 466512
+	}
+	1313.1.1 = {
+		holder = 466500
+	}
+
+}
+
+# c_seti FORMERLY IN c_odishi (barony b_seti became its own county; history copied from c_odishi)
+c_seti = {
+	500.1.1 = {
+		holder = 160021
+		liege = "d_abkhazia"
+	}
+	530.1.1 = {
+		holder = 160022
+	}
+	550.1.1 = {
+		holder = 160023
+	}
+	580.1.1 = {
+		holder = 160024
+	}
+	610.1.1 = {
+		holder = 160025
+	}
+	640.1.1 = {
+		holder = 160026
+	}
+	660.1.1 = {
+		holder = 160027
+	}
+	680.1.1 = {
+		holder = 160028
+	}
+	710.1.1 = {
+		holder = 160029
+	}
+	730.1.1 = {
+		holder = 160030
+	}
+	745.1.1 = {
+		holder = 160031
+	}
+	767.1.1 = {
+		holder = 70472
+	}
+	812.1.1 = {
+		holder = 70471
+	}
+	873.1.1 = {
+		holder = 70470
+	}
+	899.1.1 = {
+		holder = 70469
+	}
+	917.1.1 = {
+		holder = 70468
+	}
+	960.1.1 = {
+		holder = 70465
+	}
+	969.1.1 = {
+		holder = 70466
+	}
+	976.1.1 = {
+		holder = 70467
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1027.8.6 = {
+		holder = 9952
+	}
+	1072.11.24 = {
+		holder = 9954
+	}
+	1089.1.1 = {
+		holder = 216517
+	}
+	1120.1.1 = {
+		holder = 93523
+	}
+	1150.1.1 = {
+		holder = 232762
+	}
+	1178.1.1 = {
+		holder = 232764 # Vardan Dadiani
+		liege = d_abkhazia
+	}
+	1184.1.1 = {
+		holder = 93522
+	}
+	1213.1.1 = {
+		holder = 93524
+	}
+	1243.1.1 = {
+		holder = 466518
+	}
+	1245.1.1 = {
+		holder = 466519
+	}
+	1259.1.1 = {
+		holder = 466514
+	}
+	1270.1.1 = {
+		holder = 466501
+	}
+	1289.3.12 = {
+		holder = 144009
+	}
+	1292.1.1 = {
+		holder = 466511
+	}
+	1311.1.1 = {	
+		holder = 466512
+	}
+	1313.1.1 = {
+		holder = 466500
+	}
+
+}
+
+# c_zugdidi FORMERLY IN c_odishi (barony b_zugdidi became its own county; history copied from c_odishi)
+c_zugdidi = {
+	500.1.1 = {
+		holder = 160021
+		liege = "d_abkhazia"
+	}
+	530.1.1 = {
+		holder = 160022
+	}
+	550.1.1 = {
+		holder = 160023
+	}
+	580.1.1 = {
+		holder = 160024
+	}
+	610.1.1 = {
+		holder = 160025
+	}
+	640.1.1 = {
+		holder = 160026
+	}
+	660.1.1 = {
+		holder = 160027
+	}
+	680.1.1 = {
+		holder = 160028
+	}
+	710.1.1 = {
+		holder = 160029
+	}
+	730.1.1 = {
+		holder = 160030
+	}
+	745.1.1 = {
+		holder = 160031
+	}
+	767.1.1 = {
+		holder = 70472
+	}
+	812.1.1 = {
+		holder = 70471
+	}
+	873.1.1 = {
+		holder = 70470
+	}
+	899.1.1 = {
+		holder = 70469
+	}
+	917.1.1 = {
+		holder = 70468
+	}
+	960.1.1 = {
+		holder = 70465
+	}
+	969.1.1 = {
+		holder = 70466
+	}
+	976.1.1 = {
+		holder = 70467
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1027.8.6 = {
+		holder = 9952
+	}
+	1072.11.24 = {
+		holder = 9954
+	}
+	1089.1.1 = {
+		holder = 216517
+	}
+	1120.1.1 = {
+		holder = 93523
+	}
+	1150.1.1 = {
+		holder = 232762
+	}
+	1178.1.1 = {
+		holder = 232764 # Vardan Dadiani
+		liege = d_abkhazia
+	}
+	1184.1.1 = {
+		holder = 93522
+	}
+	1213.1.1 = {
+		holder = 93524
+	}
+	1243.1.1 = {
+		holder = 466518
+	}
+	1245.1.1 = {
+		holder = 466519
+	}
+	1259.1.1 = {
+		holder = 466514
+	}
+	1270.1.1 = {
+		holder = 466501
+	}
+	1289.3.12 = {
+		holder = 144009
+	}
+	1292.1.1 = {
+		holder = 466511
+	}
+	1311.1.1 = {	
+		holder = 466512
+	}
+	1313.1.1 = {
+		holder = 466500
+	}
+
+}
+
+# c_tsageri FORMERLY IN c_odishi (barony b_tsageri became its own county; history copied from c_odishi)
+c_tsageri = {
 	500.1.1 = {
 		holder = 160021
 		liege = "d_abkhazia"
@@ -988,8 +2426,570 @@ c_svaneti = {
 
 }
 
+# c_ambrolauri FORMERLY IN c_svaneti (barony b_ambrolauri became its own county; history copied from c_svaneti)
+c_ambrolauri = {
+	500.1.1 = {
+		holder = 160021
+		liege = "d_abkhazia"
+	}
+	530.1.1 = {
+		holder = 160022
+	}
+	550.1.1 = {
+		holder = 160023
+	}
+	580.1.1 = {
+		holder = 160024
+	}
+	610.1.1 = {
+		holder = 160025
+	}
+	640.1.1 = {
+		holder = 160026
+	}
+	660.1.1 = {
+		holder = 160027
+	}
+	680.1.1 = {
+		holder = 160028
+	}
+	710.1.1 = {
+		holder = 160029
+	}
+	730.1.1 = {
+		holder = 160030
+	}
+	745.1.1 = {
+		holder = 160031
+	}
+	767.1.1 = {
+		holder = 70472
+	}
+	812.1.1 = {
+		holder = 70471
+	}
+	873.1.1 = {
+		holder = 70470
+	}
+	899.1.1 = {
+		holder = 70469
+	}
+	917.1.1 = {
+		holder = 70468
+	}
+	960.1.1 = {
+		holder = 70465
+	}
+	969.1.1 = {
+		holder = 70466
+	}
+	976.1.1 = {
+		holder = 70467
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1027.8.6 = {
+		holder = 9952
+	}
+	1072.11.24 = {
+		holder = 9954
+	}
+	1089.1.1 = {
+		holder = 216517
+	}
+	1120.1.1 = {
+		holder = 93523
+	}
+	1150.1.1 = {
+		holder = 232762
+	}
+	1184.1.1 = {
+		holder = 93522
+	}
+	1213.1.1 = {
+		holder = 93524
+	}
+	1243.1.1 = {
+		holder = 466518
+	}
+	1245.1.1 = {
+		holder = 466519
+	}
+	1259.1.1 = {
+		holder = 466514
+	}
+	1270.1.1 = {
+		holder = 466501
+	}
+	1289.3.12 = {
+		holder = 144009
+	}
+	1292.1.1 = {
+		holder = 466511
+	}
+	1311.1.1 = {	
+		holder = 466512
+	}
+	1313.1.1 = {
+		holder = 466500
+	}
+
+}
+
+# c_kvara FORMERLY IN c_svaneti (barony b_kvara became its own county; history copied from c_svaneti)
+c_kvara = {
+	500.1.1 = {
+		holder = 160021
+		liege = "d_abkhazia"
+	}
+	530.1.1 = {
+		holder = 160022
+	}
+	550.1.1 = {
+		holder = 160023
+	}
+	580.1.1 = {
+		holder = 160024
+	}
+	610.1.1 = {
+		holder = 160025
+	}
+	640.1.1 = {
+		holder = 160026
+	}
+	660.1.1 = {
+		holder = 160027
+	}
+	680.1.1 = {
+		holder = 160028
+	}
+	710.1.1 = {
+		holder = 160029
+	}
+	730.1.1 = {
+		holder = 160030
+	}
+	745.1.1 = {
+		holder = 160031
+	}
+	767.1.1 = {
+		holder = 70472
+	}
+	812.1.1 = {
+		holder = 70471
+	}
+	873.1.1 = {
+		holder = 70470
+	}
+	899.1.1 = {
+		holder = 70469
+	}
+	917.1.1 = {
+		holder = 70468
+	}
+	960.1.1 = {
+		holder = 70465
+	}
+	969.1.1 = {
+		holder = 70466
+	}
+	976.1.1 = {
+		holder = 70467
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1027.8.6 = {
+		holder = 9952
+	}
+	1072.11.24 = {
+		holder = 9954
+	}
+	1089.1.1 = {
+		holder = 216517
+	}
+	1120.1.1 = {
+		holder = 93523
+	}
+	1150.1.1 = {
+		holder = 232762
+	}
+	1184.1.1 = {
+		holder = 93522
+	}
+	1213.1.1 = {
+		holder = 93524
+	}
+	1243.1.1 = {
+		holder = 466518
+	}
+	1245.1.1 = {
+		holder = 466519
+	}
+	1259.1.1 = {
+		holder = 466514
+	}
+	1270.1.1 = {
+		holder = 466501
+	}
+	1289.3.12 = {
+		holder = 144009
+	}
+	1292.1.1 = {
+		holder = 466511
+	}
+	1311.1.1 = {	
+		holder = 466512
+	}
+	1313.1.1 = {
+		holder = 466500
+	}
+
+}
+
 
 c_guria = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	500.1.1 = {
+		holder = 160021
+		liege = "d_abkhazia"
+	}
+	530.1.1 = {
+		holder = 160022
+	}
+	550.1.1 = {
+		holder = 160023
+	}
+	580.1.1 = {
+		holder = 160024
+	}
+	610.1.1 = {
+		holder = 160025
+	}
+	640.1.1 = {
+		holder = 160026
+	}
+	660.1.1 = {
+		holder = 160027
+	}
+	680.1.1 = {
+		holder = 160028
+	}
+	710.1.1 = {
+		holder = 160029
+	}
+	730.1.1 = {
+		holder = 160030
+	}
+	745.1.1 = {
+		holder = 160031
+	}
+	767.1.1 = {
+		holder = 70472
+	}
+	812.1.1 = {
+		holder = 70471
+	}
+	873.1.1 = {
+		holder = 70470
+	}
+	899.1.1 = {
+		holder = 70469
+	}
+	917.1.1 = {
+		holder = 70468
+	}
+	960.1.1 = {
+		holder = 70465
+	}
+	969.1.1 = {
+		holder = 70466
+	}
+	976.1.1 = {
+		holder = 70467
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1027.8.6 = {
+		holder = 9952
+	}
+	1072.11.24 = {
+		holder = 9954
+	}
+	1089.1.1 = {
+		holder = 216517
+	}
+	1120.1.1 = {
+		holder = 93523
+	}
+	1150.1.1 = {
+		holder = 232762
+	}
+	1184.1.1 = {
+		holder = 93522
+	}
+	1213.1.1 = {
+		holder = 93524
+	}
+	1243.1.1 = {
+		holder = 466518
+	}
+	1245.1.1 = {
+		holder = 466519
+	}
+	1259.1.1 = {
+		holder = 466514
+	}
+	1270.1.1 = {
+		holder = 466501
+	}
+	1289.3.12 = {
+		holder = 144009
+	}
+	1292.1.1 = {
+		holder = 466511
+	}
+	1311.1.1 = {	
+		holder = 466512
+	}
+	1313.1.1 = {
+		holder = 466500
+	}
+
+}
+
+# c_poti FORMERLY IN c_guria (barony b_poti became its own county; history copied from c_guria)
+c_poti = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	500.1.1 = {
+		holder = 160021
+		liege = "d_abkhazia"
+	}
+	530.1.1 = {
+		holder = 160022
+	}
+	550.1.1 = {
+		holder = 160023
+	}
+	580.1.1 = {
+		holder = 160024
+	}
+	610.1.1 = {
+		holder = 160025
+	}
+	640.1.1 = {
+		holder = 160026
+	}
+	660.1.1 = {
+		holder = 160027
+	}
+	680.1.1 = {
+		holder = 160028
+	}
+	710.1.1 = {
+		holder = 160029
+	}
+	730.1.1 = {
+		holder = 160030
+	}
+	745.1.1 = {
+		holder = 160031
+	}
+	767.1.1 = {
+		holder = 70472
+	}
+	812.1.1 = {
+		holder = 70471
+	}
+	873.1.1 = {
+		holder = 70470
+	}
+	899.1.1 = {
+		holder = 70469
+	}
+	917.1.1 = {
+		holder = 70468
+	}
+	960.1.1 = {
+		holder = 70465
+	}
+	969.1.1 = {
+		holder = 70466
+	}
+	976.1.1 = {
+		holder = 70467
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1027.8.6 = {
+		holder = 9952
+	}
+	1072.11.24 = {
+		holder = 9954
+	}
+	1089.1.1 = {
+		holder = 216517
+	}
+	1120.1.1 = {
+		holder = 93523
+	}
+	1150.1.1 = {
+		holder = 232762
+	}
+	1184.1.1 = {
+		holder = 93522
+	}
+	1213.1.1 = {
+		holder = 93524
+	}
+	1243.1.1 = {
+		holder = 466518
+	}
+	1245.1.1 = {
+		holder = 466519
+	}
+	1259.1.1 = {
+		holder = 466514
+	}
+	1270.1.1 = {
+		holder = 466501
+	}
+	1289.3.12 = {
+		holder = 144009
+	}
+	1292.1.1 = {
+		holder = 466511
+	}
+	1311.1.1 = {	
+		holder = 466512
+	}
+	1313.1.1 = {
+		holder = 466500
+	}
+
+}
+
+# c_vartsikhe FORMERLY IN c_guria (barony b_vartsikhe became its own county; history copied from c_guria)
+c_vartsikhe = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	500.1.1 = {
+		holder = 160021
+		liege = "d_abkhazia"
+	}
+	530.1.1 = {
+		holder = 160022
+	}
+	550.1.1 = {
+		holder = 160023
+	}
+	580.1.1 = {
+		holder = 160024
+	}
+	610.1.1 = {
+		holder = 160025
+	}
+	640.1.1 = {
+		holder = 160026
+	}
+	660.1.1 = {
+		holder = 160027
+	}
+	680.1.1 = {
+		holder = 160028
+	}
+	710.1.1 = {
+		holder = 160029
+	}
+	730.1.1 = {
+		holder = 160030
+	}
+	745.1.1 = {
+		holder = 160031
+	}
+	767.1.1 = {
+		holder = 70472
+	}
+	812.1.1 = {
+		holder = 70471
+	}
+	873.1.1 = {
+		holder = 70470
+	}
+	899.1.1 = {
+		holder = 70469
+	}
+	917.1.1 = {
+		holder = 70468
+	}
+	960.1.1 = {
+		holder = 70465
+	}
+	969.1.1 = {
+		holder = 70466
+	}
+	976.1.1 = {
+		holder = 70467
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1027.8.6 = {
+		holder = 9952
+	}
+	1072.11.24 = {
+		holder = 9954
+	}
+	1089.1.1 = {
+		holder = 216517
+	}
+	1120.1.1 = {
+		holder = 93523
+	}
+	1150.1.1 = {
+		holder = 232762
+	}
+	1184.1.1 = {
+		holder = 93522
+	}
+	1213.1.1 = {
+		holder = 93524
+	}
+	1243.1.1 = {
+		holder = 466518
+	}
+	1245.1.1 = {
+		holder = 466519
+	}
+	1259.1.1 = {
+		holder = 466514
+	}
+	1270.1.1 = {
+		holder = 466501
+	}
+	1289.3.12 = {
+		holder = 144009
+	}
+	1292.1.1 = {
+		holder = 466511
+	}
+	1311.1.1 = {	
+		holder = 466512
+	}
+	1313.1.1 = {
+		holder = 466500
+	}
+
+}
+
+# c_shorapann FORMERLY IN c_guria (barony b_shorapann became its own county; history copied from c_guria)
+c_shorapann = {
 	867.1.1 = {	change_prosperity_level = 7 }
 	1066.1.1 = { change_prosperity_level = 10 }
 	1178.1.1 = { change_prosperity_level = 24 }
@@ -1347,8 +3347,630 @@ c_tbilisi = {
 
 }
 
+# c_dmanisi FORMERLY IN c_tbilisi (barony b_dmanisi became its own county; history copied from c_tbilisi)
+c_dmanisi = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 43 }
+	
+	50.1.1 = {
+		holder = 159909
+	}
+	58.1.1 = {
+		holder = 159910
+	}
+	106.1.1 = {
+		holder = 159911
+	}
+	116.1.1 = {
+		holder = 159912
+	}
+	135.1.1 = {
+		holder = 159913
+	}
+	138.1.1 = {
+		holder = 159914
+	}
+	185.1.1 = {
+		holder = 159915
+	}
+	189.1.1 = {
+		holder = 159593
+	}
+	216.1.1 = {
+		holder = 159594
+	}
+	234.1.1 = {
+		holder = 159595
+	}
+	249.1.1 = {
+		holder = 159596
+	}
+	265.1.1 = {
+		holder = 159597
+	}
+	284.1.1 = {
+		holder = 159604
+	}
+	345.1.1 = {
+		holder = 159606
+	}
+	361.1.1 = {
+		holder = 159758
+	}
+	363.1.1 = {
+		holder = 159605
+	}
+	365.1.1 = {
+		holder = 159763
+	}
+	380.1.1 = {
+		holder = 159770
+	}
+	394.1.1 = {
+		holder = 159761
+	}
+	406.1.1 = {
+		holder = 159762
+	}
+	409.1.1 = {
+		holder = 159763
+	}
+	411.1.1 = {
+		holder = 159764
+	}
+	435.1.1 = {
+		holder = 159765
+	}
+	447.1.1 = {
+		holder = 159766
+	}
+	522.1.1 = {
+		liege = d_georgia
+		holder = 159767
+	}
+	534.1.1 = {
+		holder = 159768
+	}
+	547.1.1 = {
+		holder = 159769
+	}
+	561.1.1 = {
+		holder = 159772
+	}
+	570.1.1 = {
+		holder = 159773
+	}
+	588.1.1 = {
+		holder = 159776
+	}
+	590.1.1 = {
+		holder = 159777
+	}
+	627.1.1 = {
+		holder = 159778
+	}
+	637.1.1 = {
+		holder = 159779
+	}
+	650.1.1 = {
+		holder = 159780
+	}
+	684.1.1 = {
+		holder=159783
+	}
+	693.1.1 = {
+		holder = 159785
+	}
+	
+	#Conquered by Marwan II ibn-Muhammad
+	737.1.1 = {
+		holder = 163041
+		liege = e_arabia
+	}
+	
+	800.1.1 = {
+		holder = 302377	#fictional Shuab Shuabid
+	}
+	811.1.1 = {
+		holder = 302363	#Ismail bin Shuab Shuabid
+	}
+	813.1.1 = {
+		holder = 302364	#Mohammed bin Atab
+	}
+	829.1.1 = {
+		holder = 302365	#Ali bin Shuab
+	}
+	833.1.1 = {
+		holder = 302366	#Ishaq bin Ismail bin Shuab
+	}
+	850.1.1 = {
+		liege = 0
+	}
+	
+	#Invaded by Bugha al-Kabir "the Turk" in 853
+	853.1.1 = {
+		holder = 163167	#Mohammed bin Khalil Shaybanid
+		liege = k_armenian_principality # changed from e_arabia for more coherent map
+	}
+	870.1.1 = {
+		holder = 159732	#Isa bin ash-Sheikh ash-Shayban
+	}
+	876.1.1 = {
+		holder = 302361	#Ibrahim Shaybanid
+	}
+	878.1.1 = {
+		holder = 302362	#Gabuloc Shaybanid
+	}
+	880.1.1 = {
+		holder = 302367	#Jaffar I bin Ali Jaffarid
+	}
+	914.1.1 = {
+		holder = 302368	#Mansur bin Jaffar Jaffarid
+	}
+	952.1.1 = {
+		holder = 302369	#Jaffar II bin Mansur Jaffarid
+	}
+	981.1.1 = {
+		holder = 302370	#Ali bin Jaffar Jaffarid
+	}
+	#1008 unification of Georgia and new kingdom
+	1032.1.1 = {
+		holder = 302371	#Jaffar III bin Ali Jaffarid
+	}
+	1046.1.1 = {
+		holder = 302372	#Mansur bin Jaffar Jaffarid
+	}
+	1054.1.1 = {
+		holder = 302373	#Abul-Haija bin Jaffar Jaffarid
+	}
+	1062.1.1 = {
+		holder = 302374	#Placeholder for city council
+	}
+	#1066 startdate
+	1068.1.1 = {
+		holder = 302375	#Fadlun of Ganja Jaffarid
+	}
+	1080.1.1 = {
+		holder = 302376	#Placeholder for city council
+	}
+	1088.1.1 = {
+		holder = 41608	#Placeholder for city council
+	}
+	
+	#David the Builder (Georgia) retakes Tbilisi in 1122
+	1122.1.1 = {
+		holder = 216517
+		liege = k_georgia
+	}
+	1125.1.24 = {
+		holder = 216516
+	}
+	1154.1.1 = {
+		holder = 144010
+	}
+	1155.1.1 = {
+		holder = 216516
+	}
+	1156.1.1 = {
+		holder = 216515
+	}
+	1184.4.6 = {
+		holder = 466517
+	}
+	1212.1.8 = {
+		holder = 466515
+	}
+	1223.1.1 = {
+		holder = 466518
+	}
+	1245.1.1 = {
+		holder = 466519
+	}
+	1259.1.1 = {
+		holder = 466514
+	}
+	1270.1.1 = {
+		holder = 466501
+	}
+	1289.3.12 = {
+		holder = 144009
+	}
+	1292.1.1 = {
+		holder = 466511
+	}
+	1311.1.1 = {	
+		holder = 466512
+	}
+	1313.1.1 = {
+		holder=466500
+	}
+
+}
+
+# c_rustavi FORMERLY IN c_tbilisi (barony b_rustavi became its own county; history copied from c_tbilisi)
+c_rustavi = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 43 }
+	
+	50.1.1 = {
+		holder = 159909
+	}
+	58.1.1 = {
+		holder = 159910
+	}
+	106.1.1 = {
+		holder = 159911
+	}
+	116.1.1 = {
+		holder = 159912
+	}
+	135.1.1 = {
+		holder = 159913
+	}
+	138.1.1 = {
+		holder = 159914
+	}
+	185.1.1 = {
+		holder = 159915
+	}
+	189.1.1 = {
+		holder = 159593
+	}
+	216.1.1 = {
+		holder = 159594
+	}
+	234.1.1 = {
+		holder = 159595
+	}
+	249.1.1 = {
+		holder = 159596
+	}
+	265.1.1 = {
+		holder = 159597
+	}
+	284.1.1 = {
+		holder = 159604
+	}
+	345.1.1 = {
+		holder = 159606
+	}
+	361.1.1 = {
+		holder = 159758
+	}
+	363.1.1 = {
+		holder = 159605
+	}
+	365.1.1 = {
+		holder = 159763
+	}
+	380.1.1 = {
+		holder = 159770
+	}
+	394.1.1 = {
+		holder = 159761
+	}
+	406.1.1 = {
+		holder = 159762
+	}
+	409.1.1 = {
+		holder = 159763
+	}
+	411.1.1 = {
+		holder = 159764
+	}
+	435.1.1 = {
+		holder = 159765
+	}
+	447.1.1 = {
+		holder = 159766
+	}
+	522.1.1 = {
+		liege = d_georgia
+		holder = 159767
+	}
+	534.1.1 = {
+		holder = 159768
+	}
+	547.1.1 = {
+		holder = 159769
+	}
+	561.1.1 = {
+		holder = 159772
+	}
+	570.1.1 = {
+		holder = 159773
+	}
+	588.1.1 = {
+		holder = 159776
+	}
+	590.1.1 = {
+		holder = 159777
+	}
+	627.1.1 = {
+		holder = 159778
+	}
+	637.1.1 = {
+		holder = 159779
+	}
+	650.1.1 = {
+		holder = 159780
+	}
+	684.1.1 = {
+		holder=159783
+	}
+	693.1.1 = {
+		holder = 159785
+	}
+	
+	#Conquered by Marwan II ibn-Muhammad
+	737.1.1 = {
+		holder = 163041
+		liege = e_arabia
+	}
+	
+	800.1.1 = {
+		holder = 302377	#fictional Shuab Shuabid
+	}
+	811.1.1 = {
+		holder = 302363	#Ismail bin Shuab Shuabid
+	}
+	813.1.1 = {
+		holder = 302364	#Mohammed bin Atab
+	}
+	829.1.1 = {
+		holder = 302365	#Ali bin Shuab
+	}
+	833.1.1 = {
+		holder = 302366	#Ishaq bin Ismail bin Shuab
+	}
+	850.1.1 = {
+		liege = 0
+	}
+	
+	#Invaded by Bugha al-Kabir "the Turk" in 853
+	853.1.1 = {
+		holder = 163167	#Mohammed bin Khalil Shaybanid
+		liege = k_armenian_principality # changed from e_arabia for more coherent map
+	}
+	870.1.1 = {
+		holder = 159732	#Isa bin ash-Sheikh ash-Shayban
+	}
+	876.1.1 = {
+		holder = 302361	#Ibrahim Shaybanid
+	}
+	878.1.1 = {
+		holder = 302362	#Gabuloc Shaybanid
+	}
+	880.1.1 = {
+		holder = 302367	#Jaffar I bin Ali Jaffarid
+	}
+	914.1.1 = {
+		holder = 302368	#Mansur bin Jaffar Jaffarid
+	}
+	952.1.1 = {
+		holder = 302369	#Jaffar II bin Mansur Jaffarid
+	}
+	981.1.1 = {
+		holder = 302370	#Ali bin Jaffar Jaffarid
+	}
+	#1008 unification of Georgia and new kingdom
+	1032.1.1 = {
+		holder = 302371	#Jaffar III bin Ali Jaffarid
+	}
+	1046.1.1 = {
+		holder = 302372	#Mansur bin Jaffar Jaffarid
+	}
+	1054.1.1 = {
+		holder = 302373	#Abul-Haija bin Jaffar Jaffarid
+	}
+	1062.1.1 = {
+		holder = 302374	#Placeholder for city council
+	}
+	#1066 startdate
+	1068.1.1 = {
+		holder = 302375	#Fadlun of Ganja Jaffarid
+	}
+	1080.1.1 = {
+		holder = 302376	#Placeholder for city council
+	}
+	1088.1.1 = {
+		holder = 41608	#Placeholder for city council
+	}
+	
+	#David the Builder (Georgia) retakes Tbilisi in 1122
+	1122.1.1 = {
+		holder = 216517
+		liege = k_georgia
+	}
+	1125.1.24 = {
+		holder = 216516
+	}
+	1154.1.1 = {
+		holder = 144010
+	}
+	1155.1.1 = {
+		holder = 216516
+	}
+	1156.1.1 = {
+		holder = 216515
+	}
+	1184.4.6 = {
+		holder = 466517
+	}
+	1212.1.8 = {
+		holder = 466515
+	}
+	1223.1.1 = {
+		holder = 466518
+	}
+	1245.1.1 = {
+		holder = 466519
+	}
+	1259.1.1 = {
+		holder = 466514
+	}
+	1270.1.1 = {
+		holder = 466501
+	}
+	1289.3.12 = {
+		holder = 144009
+	}
+	1292.1.1 = {
+		holder = 466511
+	}
+	1311.1.1 = {	
+		holder = 466512
+	}
+	1313.1.1 = {
+		holder=466500
+	}
+
+}
+
 
 c_lori = {
+	646.1.1 = {
+		liege = "d_greater_armenia"
+	}
+	646.1.1 = {
+		holder = 159918
+	}
+	673.1.1 = {
+		holder = 70448
+	}
+	690.1.1 = {
+		holder = 70447
+	}
+	726.1.1 = {
+		holder = 41500
+	}
+	749.1.1 = {
+		holder = 41501
+	}
+	775.4.15 = {
+		holder = 41502
+	}
+	826.1.1 = {
+		holder = 41504
+	}
+	862.1.1 = {
+		holder = 41505
+	}
+	1045.1.1 = {
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = 41513
+	}
+	1178.1.1 = {
+		holder = 232758 # Sargis Zakarian
+		liege = k_georgia
+	}
+	1191.1.1 = {
+		holder = 232759
+	}
+	1202.1.1 = {
+		holder = 232760
+	}
+	1202.7.1 = {
+		liege = "d_greater_armenia"
+		holder = 159207
+	}
+	1225.1.2 = {
+		liege = "d_erzerum"
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1250.1.1 = {
+		holder = 34399
+	}
+	1280.1.1 = {
+		holder = 34400
+	}
+	1300.1.1 = {
+		holder = 34401
+	}
+	
+
+}
+
+# c_bolnisi FORMERLY IN c_lori (barony b_bolnisi became its own county; history copied from c_lori)
+c_bolnisi = {
+	646.1.1 = {
+		liege = "d_greater_armenia"
+	}
+	646.1.1 = {
+		holder = 159918
+	}
+	673.1.1 = {
+		holder = 70448
+	}
+	690.1.1 = {
+		holder = 70447
+	}
+	726.1.1 = {
+		holder = 41500
+	}
+	749.1.1 = {
+		holder = 41501
+	}
+	775.4.15 = {
+		holder = 41502
+	}
+	826.1.1 = {
+		holder = 41504
+	}
+	862.1.1 = {
+		holder = 41505
+	}
+	1045.1.1 = {
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = 41513
+	}
+	1178.1.1 = {
+		holder = 232758 # Sargis Zakarian
+		liege = k_georgia
+	}
+	1191.1.1 = {
+		holder = 232759
+	}
+	1202.1.1 = {
+		holder = 232760
+	}
+	1202.7.1 = {
+		liege = "d_greater_armenia"
+		holder = 159207
+	}
+	1225.1.2 = {
+		liege = "d_erzerum"
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1250.1.1 = {
+		holder = 34399
+	}
+	1280.1.1 = {
+		holder = 34400
+	}
+	1300.1.1 = {
+		holder = 34401
+	}
+	
+
+}
+
+# c_kayan FORMERLY IN c_lori (barony b_kayan became its own county; history copied from c_lori)
+c_kayan = {
 	646.1.1 = {
 		liege = "d_greater_armenia"
 	}
@@ -1589,8 +4211,1225 @@ c_kakheti = {
 
 }
 
+# c_nektesi FORMERLY IN c_kakheti (barony b_nektesi became its own county; history copied from c_kakheti)
+c_nektesi = {
+	50.1.1 = {
+		holder = 159909
+	}
+	58.1.1 = {
+		holder = 159910
+	}
+	106.1.1 = {
+		holder = 159911
+	}
+	116.1.1 = {
+		holder = 159912
+	}
+	135.1.1 = {
+		holder = 159913
+	}
+	138.1.1 = {
+		holder = 159914
+	}
+	185.1.1 = {
+		holder = 159915
+	}
+	189.1.1 = {
+		holder = 159593
+	}
+	216.1.1 = {
+		holder = 159594
+	}
+	234.1.1 = {
+		holder = 159595
+	}
+	249.1.1 = {
+		holder = 159596
+	}
+	265.1.1 = {
+		holder = 159597
+	}
+	284.1.1 = {
+		holder = 159604
+	}
+	345.1.1 = {
+		holder = 159606
+	}
+	361.1.1 = {
+		holder = 159758
+	}
+	363.1.1 = {
+		holder = 159605
+	}
+	365.1.1 = {
+		holder = 159763
+	}
+	380.1.1 = {
+		holder = 159770
+	}
+	394.1.1 = {
+		holder = 159761
+	}
+	406.1.1 = {
+		holder = 159762
+	}
+	409.1.1 = {
+		holder = 159763
+	}
+	411.1.1 = {
+		holder = 159764
+	}
+	435.1.1 = {
+		holder = 159765
+	}
+	447.1.1 = {
+		holder = 159766
+	}
+	522.1.1 = {
+		liege = 0
+		holder = 159767
+	}
+	534.1.1 = {
+		holder = 159768
+	}
+	547.1.1 = {
+		holder = 159769
+	}
+	561.1.1 = {
+		holder = 159772
+	}
+	570.1.1 = {
+		holder = 159773
+	}
+	588.1.1 = {
+		holder = 159776
+	}
+	590.1.1 = {
+		holder = 159777
+	}
+	627.1.1 = {
+		holder = 159778
+	}
+	637.1.1 = {
+		holder = 159779
+	}
+	650.1.1 = {
+		holder = 159780
+	}
+	684.1.1 = {
+		holder = 159783
+	}
+	693.1.1 = {
+		holder = 159785
+	}
+	748.1.1 = {
+		holder = 159787
+	}
+	760.1.1 = {
+		holder = 159788
+	}
+	779.1.1 = {
+		holder = 159786
+	}
+	#826.1.29 = {
+	#	liege = "k_georgia"
+	#}
+	826.1.29 = {
+		holder = 41541
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1058.1.1 = {
+		holder = 41515 # Agsartan
+	}
+	1088.1.1 = {
+		holder = 41608
+	}
+	1122.1.1 = {
+		holder = 216524
+	}
+	1178.1.1 = {
+		holder = 466517 # Tamar
+	}
+	1180.1.1 = {
+		holder = 232764
+	}
+	1204.1.2 = {
+		holder = 232765
+	}
+	
+	#Taken by Georgia
+	1120.1.1 = {
+		liege = k_georgia
+	}
+	1226.1.2 = {
+		holder = 232766
+	}
+	1229.1.2 = {
+		holder = 232767
+	}
+	1231.1.2 = {
+		holder = 232769
+	}
+	1250.1.1 = {
+		holder = 466750
+	}
+	1306.1.1 = {
+		holder = 466752
+	}
+	1334.1.2 = {
+		holder = 466753
+	}
+
+}
+
+# c_mtskheta FORMERLY IN c_kakheti (barony b_mtskheta became its own county; history copied from c_kakheti)
+c_mtskheta = {
+	50.1.1 = {
+		holder = 159909
+	}
+	58.1.1 = {
+		holder = 159910
+	}
+	106.1.1 = {
+		holder = 159911
+	}
+	116.1.1 = {
+		holder = 159912
+	}
+	135.1.1 = {
+		holder = 159913
+	}
+	138.1.1 = {
+		holder = 159914
+	}
+	185.1.1 = {
+		holder = 159915
+	}
+	189.1.1 = {
+		holder = 159593
+	}
+	216.1.1 = {
+		holder = 159594
+	}
+	234.1.1 = {
+		holder = 159595
+	}
+	249.1.1 = {
+		holder = 159596
+	}
+	265.1.1 = {
+		holder = 159597
+	}
+	284.1.1 = {
+		holder = 159604
+	}
+	345.1.1 = {
+		holder = 159606
+	}
+	361.1.1 = {
+		holder = 159758
+	}
+	363.1.1 = {
+		holder = 159605
+	}
+	365.1.1 = {
+		holder = 159763
+	}
+	380.1.1 = {
+		holder = 159770
+	}
+	394.1.1 = {
+		holder = 159761
+	}
+	406.1.1 = {
+		holder = 159762
+	}
+	409.1.1 = {
+		holder = 159763
+	}
+	411.1.1 = {
+		holder = 159764
+	}
+	435.1.1 = {
+		holder = 159765
+	}
+	447.1.1 = {
+		holder = 159766
+	}
+	522.1.1 = {
+		liege = 0
+		holder = 159767
+	}
+	534.1.1 = {
+		holder = 159768
+	}
+	547.1.1 = {
+		holder = 159769
+	}
+	561.1.1 = {
+		holder = 159772
+	}
+	570.1.1 = {
+		holder = 159773
+	}
+	588.1.1 = {
+		holder = 159776
+	}
+	590.1.1 = {
+		holder = 159777
+	}
+	627.1.1 = {
+		holder = 159778
+	}
+	637.1.1 = {
+		holder = 159779
+	}
+	650.1.1 = {
+		holder = 159780
+	}
+	684.1.1 = {
+		holder = 159783
+	}
+	693.1.1 = {
+		holder = 159785
+	}
+	748.1.1 = {
+		holder = 159787
+	}
+	760.1.1 = {
+		holder = 159788
+	}
+	779.1.1 = {
+		holder = 159786
+	}
+	#826.1.29 = {
+	#	liege = "k_georgia"
+	#}
+	826.1.29 = {
+		holder = 41541
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1058.1.1 = {
+		holder = 41515 # Agsartan
+	}
+	1088.1.1 = {
+		holder = 41608
+	}
+	1122.1.1 = {
+		holder = 216524
+	}
+	1178.1.1 = {
+		holder = 466517 # Tamar
+	}
+	1180.1.1 = {
+		holder = 232764
+	}
+	1204.1.2 = {
+		holder = 232765
+	}
+	
+	#Taken by Georgia
+	1120.1.1 = {
+		liege = k_georgia
+	}
+	1226.1.2 = {
+		holder = 232766
+	}
+	1229.1.2 = {
+		holder = 232767
+	}
+	1231.1.2 = {
+		holder = 232769
+	}
+	1250.1.1 = {
+		holder = 466750
+	}
+	1306.1.1 = {
+		holder = 466752
+	}
+	1334.1.2 = {
+		holder = 466753
+	}
+
+}
+
+# c_gavazi FORMERLY IN c_kakheti (barony b_gavazi became its own county; history copied from c_kakheti)
+c_gavazi = {
+	50.1.1 = {
+		holder = 159909
+	}
+	58.1.1 = {
+		holder = 159910
+	}
+	106.1.1 = {
+		holder = 159911
+	}
+	116.1.1 = {
+		holder = 159912
+	}
+	135.1.1 = {
+		holder = 159913
+	}
+	138.1.1 = {
+		holder = 159914
+	}
+	185.1.1 = {
+		holder = 159915
+	}
+	189.1.1 = {
+		holder = 159593
+	}
+	216.1.1 = {
+		holder = 159594
+	}
+	234.1.1 = {
+		holder = 159595
+	}
+	249.1.1 = {
+		holder = 159596
+	}
+	265.1.1 = {
+		holder = 159597
+	}
+	284.1.1 = {
+		holder = 159604
+	}
+	345.1.1 = {
+		holder = 159606
+	}
+	361.1.1 = {
+		holder = 159758
+	}
+	363.1.1 = {
+		holder = 159605
+	}
+	365.1.1 = {
+		holder = 159763
+	}
+	380.1.1 = {
+		holder = 159770
+	}
+	394.1.1 = {
+		holder = 159761
+	}
+	406.1.1 = {
+		holder = 159762
+	}
+	409.1.1 = {
+		holder = 159763
+	}
+	411.1.1 = {
+		holder = 159764
+	}
+	435.1.1 = {
+		holder = 159765
+	}
+	447.1.1 = {
+		holder = 159766
+	}
+	522.1.1 = {
+		liege = 0
+		holder = 159767
+	}
+	534.1.1 = {
+		holder = 159768
+	}
+	547.1.1 = {
+		holder = 159769
+	}
+	561.1.1 = {
+		holder = 159772
+	}
+	570.1.1 = {
+		holder = 159773
+	}
+	588.1.1 = {
+		holder = 159776
+	}
+	590.1.1 = {
+		holder = 159777
+	}
+	627.1.1 = {
+		holder = 159778
+	}
+	637.1.1 = {
+		holder = 159779
+	}
+	650.1.1 = {
+		holder = 159780
+	}
+	684.1.1 = {
+		holder = 159783
+	}
+	693.1.1 = {
+		holder = 159785
+	}
+	748.1.1 = {
+		holder = 159787
+	}
+	760.1.1 = {
+		holder = 159788
+	}
+	779.1.1 = {
+		holder = 159786
+	}
+	#826.1.29 = {
+	#	liege = "k_georgia"
+	#}
+	826.1.29 = {
+		holder = 41541
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1058.1.1 = {
+		holder = 41515 # Agsartan
+	}
+	1088.1.1 = {
+		holder = 41608
+	}
+	1122.1.1 = {
+		holder = 216524
+	}
+	1178.1.1 = {
+		holder = 466517 # Tamar
+	}
+	1180.1.1 = {
+		holder = 232764
+	}
+	1204.1.2 = {
+		holder = 232765
+	}
+	
+	#Taken by Georgia
+	1120.1.1 = {
+		liege = k_georgia
+	}
+	1226.1.2 = {
+		holder = 232766
+	}
+	1229.1.2 = {
+		holder = 232767
+	}
+	1231.1.2 = {
+		holder = 232769
+	}
+	1250.1.1 = {
+		holder = 466750
+	}
+	1306.1.1 = {
+		holder = 466752
+	}
+	1334.1.2 = {
+		holder = 466753
+	}
+
+}
+
+# c_kharnabuji FORMERLY IN c_kakheti (barony b_kharnabuji became its own county; history copied from c_kakheti)
+c_kharnabuji = {
+	50.1.1 = {
+		holder = 159909
+	}
+	58.1.1 = {
+		holder = 159910
+	}
+	106.1.1 = {
+		holder = 159911
+	}
+	116.1.1 = {
+		holder = 159912
+	}
+	135.1.1 = {
+		holder = 159913
+	}
+	138.1.1 = {
+		holder = 159914
+	}
+	185.1.1 = {
+		holder = 159915
+	}
+	189.1.1 = {
+		holder = 159593
+	}
+	216.1.1 = {
+		holder = 159594
+	}
+	234.1.1 = {
+		holder = 159595
+	}
+	249.1.1 = {
+		holder = 159596
+	}
+	265.1.1 = {
+		holder = 159597
+	}
+	284.1.1 = {
+		holder = 159604
+	}
+	345.1.1 = {
+		holder = 159606
+	}
+	361.1.1 = {
+		holder = 159758
+	}
+	363.1.1 = {
+		holder = 159605
+	}
+	365.1.1 = {
+		holder = 159763
+	}
+	380.1.1 = {
+		holder = 159770
+	}
+	394.1.1 = {
+		holder = 159761
+	}
+	406.1.1 = {
+		holder = 159762
+	}
+	409.1.1 = {
+		holder = 159763
+	}
+	411.1.1 = {
+		holder = 159764
+	}
+	435.1.1 = {
+		holder = 159765
+	}
+	447.1.1 = {
+		holder = 159766
+	}
+	522.1.1 = {
+		liege = 0
+		holder = 159767
+	}
+	534.1.1 = {
+		holder = 159768
+	}
+	547.1.1 = {
+		holder = 159769
+	}
+	561.1.1 = {
+		holder = 159772
+	}
+	570.1.1 = {
+		holder = 159773
+	}
+	588.1.1 = {
+		holder = 159776
+	}
+	590.1.1 = {
+		holder = 159777
+	}
+	627.1.1 = {
+		holder = 159778
+	}
+	637.1.1 = {
+		holder = 159779
+	}
+	650.1.1 = {
+		holder = 159780
+	}
+	684.1.1 = {
+		holder = 159783
+	}
+	693.1.1 = {
+		holder = 159785
+	}
+	748.1.1 = {
+		holder = 159787
+	}
+	760.1.1 = {
+		holder = 159788
+	}
+	779.1.1 = {
+		holder = 159786
+	}
+	#826.1.29 = {
+	#	liege = "k_georgia"
+	#}
+	826.1.29 = {
+		holder = 41541
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1058.1.1 = {
+		holder = 41515 # Agsartan
+	}
+	1088.1.1 = {
+		holder = 41608
+	}
+	1122.1.1 = {
+		holder = 216524
+	}
+	1178.1.1 = {
+		holder = 466517 # Tamar
+	}
+	1180.1.1 = {
+		holder = 232764
+	}
+	1204.1.2 = {
+		holder = 232765
+	}
+	
+	#Taken by Georgia
+	1120.1.1 = {
+		liege = k_georgia
+	}
+	1226.1.2 = {
+		holder = 232766
+	}
+	1229.1.2 = {
+		holder = 232767
+	}
+	1231.1.2 = {
+		holder = 232769
+	}
+	1250.1.1 = {
+		holder = 466750
+	}
+	1306.1.1 = {
+		holder = 466752
+	}
+	1334.1.2 = {
+		holder = 466753
+	}
+
+}
+
+# c_ujarma FORMERLY IN c_kakheti (barony b_ujarma became its own county; history copied from c_kakheti)
+c_ujarma = {
+	50.1.1 = {
+		holder = 159909
+	}
+	58.1.1 = {
+		holder = 159910
+	}
+	106.1.1 = {
+		holder = 159911
+	}
+	116.1.1 = {
+		holder = 159912
+	}
+	135.1.1 = {
+		holder = 159913
+	}
+	138.1.1 = {
+		holder = 159914
+	}
+	185.1.1 = {
+		holder = 159915
+	}
+	189.1.1 = {
+		holder = 159593
+	}
+	216.1.1 = {
+		holder = 159594
+	}
+	234.1.1 = {
+		holder = 159595
+	}
+	249.1.1 = {
+		holder = 159596
+	}
+	265.1.1 = {
+		holder = 159597
+	}
+	284.1.1 = {
+		holder = 159604
+	}
+	345.1.1 = {
+		holder = 159606
+	}
+	361.1.1 = {
+		holder = 159758
+	}
+	363.1.1 = {
+		holder = 159605
+	}
+	365.1.1 = {
+		holder = 159763
+	}
+	380.1.1 = {
+		holder = 159770
+	}
+	394.1.1 = {
+		holder = 159761
+	}
+	406.1.1 = {
+		holder = 159762
+	}
+	409.1.1 = {
+		holder = 159763
+	}
+	411.1.1 = {
+		holder = 159764
+	}
+	435.1.1 = {
+		holder = 159765
+	}
+	447.1.1 = {
+		holder = 159766
+	}
+	522.1.1 = {
+		liege = 0
+		holder = 159767
+	}
+	534.1.1 = {
+		holder = 159768
+	}
+	547.1.1 = {
+		holder = 159769
+	}
+	561.1.1 = {
+		holder = 159772
+	}
+	570.1.1 = {
+		holder = 159773
+	}
+	588.1.1 = {
+		holder = 159776
+	}
+	590.1.1 = {
+		holder = 159777
+	}
+	627.1.1 = {
+		holder = 159778
+	}
+	637.1.1 = {
+		holder = 159779
+	}
+	650.1.1 = {
+		holder = 159780
+	}
+	684.1.1 = {
+		holder = 159783
+	}
+	693.1.1 = {
+		holder = 159785
+	}
+	748.1.1 = {
+		holder = 159787
+	}
+	760.1.1 = {
+		holder = 159788
+	}
+	779.1.1 = {
+		holder = 159786
+	}
+	#826.1.29 = {
+	#	liege = "k_georgia"
+	#}
+	826.1.29 = {
+		holder = 41541
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1058.1.1 = {
+		holder = 41515 # Agsartan
+	}
+	1088.1.1 = {
+		holder = 41608
+	}
+	1122.1.1 = {
+		holder = 216524
+	}
+	1178.1.1 = {
+		holder = 466517 # Tamar
+	}
+	1180.1.1 = {
+		holder = 232764
+	}
+	1204.1.2 = {
+		holder = 232765
+	}
+	
+	#Taken by Georgia
+	1120.1.1 = {
+		liege = k_georgia
+	}
+	1226.1.2 = {
+		holder = 232766
+	}
+	1229.1.2 = {
+		holder = 232767
+	}
+	1231.1.2 = {
+		holder = 232769
+	}
+	1250.1.1 = {
+		holder = 466750
+	}
+	1306.1.1 = {
+		holder = 466752
+	}
+	1334.1.2 = {
+		holder = 466753
+	}
+
+}
+
 
 c_hereti = {
+	270.1.1 = {
+		#liege = "d_albania"
+		holder = 159580
+	}
+	300.1.1 = {
+		holder = 159581
+	}
+	330.1.1 = {
+		holder = 159582
+	}
+	372.1.1 = {
+		holder = 159583
+	}
+	402.1.1 = {
+		holder = 159585
+	}
+	435.1.1 = {
+		holder = 159586
+	}
+	440.1.1 = {
+		holder = 159587
+	}
+	460.1.1 = {
+		holder = 159588
+	}
+	465.1.1 = {
+		holder = 159589
+	}
+	500.1.1 = {
+		holder = 159591
+	}
+	530.1.1 = {
+		holder = 159615
+	}
+	570.1.1 = {
+		holder = 159617
+	}
+	600.1.1 = {
+		holder = 159618
+	}
+	635.1.1 = {
+		holder = 160036
+	}
+	636.1.1 = {
+		holder = 159619
+	}
+	668.1.1 = {
+		holder = 159620
+	}
+	699.1.1 = {
+		holder = 159627
+	}
+	705.1.1 = {
+		holder = 160037
+	}
+	710.1.1 = {
+		holder = 159628
+	}
+	740.1.1 = {
+		holder = 159629
+	}
+	750.1.1 = {
+		holder = 159630
+	}
+	821.1.1 = {
+		holder = 159631
+	}
+	821.9.1 = {
+		holder = 159973
+	}
+	822.1.1 = {
+		holder = 159966
+	}
+	826.1.29 = {
+		holder = 41541
+	}
+	853.1.1 = {
+		holder = 159976
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1058.1.1 = {
+		holder = 41515 # Agsartan
+	}
+	1088.1.1 = {
+		holder = 41608
+	}
+	#Taken by Georgia
+	1120.1.1 = {
+		liege = k_georgia
+	}
+	1122.1.1 = {
+		holder = 216524
+	}
+	1178.1.1 = {
+		holder = grigolisdze_1 # Asat Grigolisdze
+	}
+	1226.1.2 = {
+		holder = 232766
+	}
+	1229.1.2 = {
+		holder = 232767
+	}
+	1231.1.2 = {
+		holder = 232769
+	}
+	1250.1.1 = {
+		holder = 466750
+	}
+	1306.1.1 = {
+		holder = 466752
+	}
+	1334.1.2 = {
+		holder = 466753
+	}
+}
+
+# c_ghisi FORMERLY IN c_hereti (barony b_ghisi became its own county; history copied from c_hereti)
+c_ghisi = {
+	270.1.1 = {
+		#liege = "d_albania"
+		holder = 159580
+	}
+	300.1.1 = {
+		holder = 159581
+	}
+	330.1.1 = {
+		holder = 159582
+	}
+	372.1.1 = {
+		holder = 159583
+	}
+	402.1.1 = {
+		holder = 159585
+	}
+	435.1.1 = {
+		holder = 159586
+	}
+	440.1.1 = {
+		holder = 159587
+	}
+	460.1.1 = {
+		holder = 159588
+	}
+	465.1.1 = {
+		holder = 159589
+	}
+	500.1.1 = {
+		holder = 159591
+	}
+	530.1.1 = {
+		holder = 159615
+	}
+	570.1.1 = {
+		holder = 159617
+	}
+	600.1.1 = {
+		holder = 159618
+	}
+	635.1.1 = {
+		holder = 160036
+	}
+	636.1.1 = {
+		holder = 159619
+	}
+	668.1.1 = {
+		holder = 159620
+	}
+	699.1.1 = {
+		holder = 159627
+	}
+	705.1.1 = {
+		holder = 160037
+	}
+	710.1.1 = {
+		holder = 159628
+	}
+	740.1.1 = {
+		holder = 159629
+	}
+	750.1.1 = {
+		holder = 159630
+	}
+	821.1.1 = {
+		holder = 159631
+	}
+	821.9.1 = {
+		holder = 159973
+	}
+	822.1.1 = {
+		holder = 159966
+	}
+	826.1.29 = {
+		holder = 41541
+	}
+	853.1.1 = {
+		holder = 159976
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1058.1.1 = {
+		holder = 41515 # Agsartan
+	}
+	1088.1.1 = {
+		holder = 41608
+	}
+	#Taken by Georgia
+	1120.1.1 = {
+		liege = k_georgia
+	}
+	1122.1.1 = {
+		holder = 216524
+	}
+	1178.1.1 = {
+		holder = grigolisdze_1 # Asat Grigolisdze
+	}
+	1226.1.2 = {
+		holder = 232766
+	}
+	1229.1.2 = {
+		holder = 232767
+	}
+	1231.1.2 = {
+		holder = 232769
+	}
+	1250.1.1 = {
+		holder = 466750
+	}
+	1306.1.1 = {
+		holder = 466752
+	}
+	1334.1.2 = {
+		holder = 466753
+	}
+}
+
+# c_dedoplitskhara FORMERLY IN c_hereti (barony b_dedoplitskhara became its own county; history copied from c_hereti)
+c_dedoplitskhara = {
+	270.1.1 = {
+		#liege = "d_albania"
+		holder = 159580
+	}
+	300.1.1 = {
+		holder = 159581
+	}
+	330.1.1 = {
+		holder = 159582
+	}
+	372.1.1 = {
+		holder = 159583
+	}
+	402.1.1 = {
+		holder = 159585
+	}
+	435.1.1 = {
+		holder = 159586
+	}
+	440.1.1 = {
+		holder = 159587
+	}
+	460.1.1 = {
+		holder = 159588
+	}
+	465.1.1 = {
+		holder = 159589
+	}
+	500.1.1 = {
+		holder = 159591
+	}
+	530.1.1 = {
+		holder = 159615
+	}
+	570.1.1 = {
+		holder = 159617
+	}
+	600.1.1 = {
+		holder = 159618
+	}
+	635.1.1 = {
+		holder = 160036
+	}
+	636.1.1 = {
+		holder = 159619
+	}
+	668.1.1 = {
+		holder = 159620
+	}
+	699.1.1 = {
+		holder = 159627
+	}
+	705.1.1 = {
+		holder = 160037
+	}
+	710.1.1 = {
+		holder = 159628
+	}
+	740.1.1 = {
+		holder = 159629
+	}
+	750.1.1 = {
+		holder = 159630
+	}
+	821.1.1 = {
+		holder = 159631
+	}
+	821.9.1 = {
+		holder = 159973
+	}
+	822.1.1 = {
+		holder = 159966
+	}
+	826.1.29 = {
+		holder = 41541
+	}
+	853.1.1 = {
+		holder = 159976
+	}
+	
+	#1008 Unification of Georgia, k_georgia created
+	1058.1.1 = {
+		holder = 41515 # Agsartan
+	}
+	1088.1.1 = {
+		holder = 41608
+	}
+	#Taken by Georgia
+	1120.1.1 = {
+		liege = k_georgia
+	}
+	1122.1.1 = {
+		holder = 216524
+	}
+	1178.1.1 = {
+		holder = grigolisdze_1 # Asat Grigolisdze
+	}
+	1226.1.2 = {
+		holder = 232766
+	}
+	1229.1.2 = {
+		holder = 232767
+	}
+	1231.1.2 = {
+		holder = 232769
+	}
+	1250.1.1 = {
+		holder = 466750
+	}
+	1306.1.1 = {
+		holder = 466752
+	}
+	1334.1.2 = {
+		holder = 466753
+	}
+}
+
+# c_nukhpata FORMERLY IN c_hereti (barony b_nukhpata became its own county; history copied from c_hereti)
+c_nukhpata = {
 	270.1.1 = {
 		#liege = "d_albania"
 		holder = 159580

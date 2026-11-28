@@ -10,11 +10,17 @@
 
 ####b_FIC_Liao_Xitielian
 11815 = { #FIC_LIAO_XITIELIAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_delizhen (barony became its own county)
+	culture = jurchen
+	rite = shamanism
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_EMan_Zhongtieli
 11855 = { #FIC_EMAN_ZHONGTIELI
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_delizhen (barony became its own county)
+	culture = jurchen
+	rite = shamanism
+	holding = castle_holding # formerly empty
 }
 ###c_BAL_huligai
 ####b_EMan_Huligai
@@ -26,11 +32,17 @@
 
 ####b_FIC_EMan_Hulilusean
 11857 = { #FIC_EMAN_HULILUSEAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_huligai (barony became its own county)
+	culture = jurchen
+	rite = shamanism
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_EMan_Qiligashan
 11861 = { #FIC_EMAN_QILIGASHAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_huligai (barony became its own county)
+	culture = jurchen
+	rite = shamanism
+	holding = castle_holding # formerly empty
 }
 ###c_BAL_west_cheolli
 ####b_FIC_Amur_Dahedu
@@ -41,7 +53,10 @@
 }
 ####b_FIC_Amur_Henghetieli
 11697 = { #FIC_AMUR_HENGHETIELI
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_west_cheolli (barony became its own county)
+	culture = jurchen
+	rite = shamanism
+	holding = castle_holding # formerly empty
 }
 ##d_BAL_hoewon
 ###c_BAL_dazhou
@@ -53,11 +68,17 @@
 }
 ####b_FIC_Amur_Haixidu
 11692 = { #FIC_AMUR_HAIXIDU
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_dazhou (barony became its own county)
+	culture = jurchen
+	rite = shamanism
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Helincun
 11694 = { #FIC_AMUR_HELINCUN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_dazhou (barony became its own county)
+	culture = jurchen
+	rite = shamanism
+	holding = castle_holding # formerly empty
 }
 ###c_BAL_ilanshan
 ####b_FIC_Amur_Ilanshan
@@ -68,7 +89,10 @@
 }
 ####b_FIC_Amur_Senlincun
 11693 = { #FIC_AMUR_SENLINCUN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_ilanshan (barony became its own county)
+	culture = jurchen
+	rite = shamanism
+	holding = castle_holding # formerly empty
 }
 ###c_BAL_south_hoewon
 ####b_FIC_EMan_Baihuaicun
@@ -79,11 +103,17 @@
 }
 ####b_FIC_EMan_Songhuajiang
 11859 = { #FIC_EMAN_SONGHUAJIANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_south_hoewon (barony became its own county)
+	culture = jurchen
+	rite = shamanism
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_EMan_Huaicao
 11860 = { #FIC_EMAN_HUAICAO
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_south_hoewon (barony became its own county)
+	culture = jurchen
+	rite = shamanism
+	holding = castle_holding # formerly empty
 }
 ###c_BAL_central_hoewon
 ####b_FIC_EMan_Dacun
@@ -111,11 +141,23 @@
 }
 ####b_FIC_EMan_Huanghuai
 11863 = { #FIC_EMAN_HUANGHUAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_central_hoewon (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ####b_FIC_EMan_Beihuaicun
 11865 = { #FIC_EMAN_BEIHUAICUN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_central_hoewon (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ###c_BAL_east_hoewon
 ####b_FIC_EMan_Naolijiang
@@ -138,7 +180,13 @@
 }
 ####b_FIC_EMan_Bixinjiang
 11895 = { #FIC_EMAN_BIXINJIANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_east_hoewon (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ##d_BAL_dongpyeong
 ###c_BAL_dongpyeong_yizhou
@@ -172,11 +220,23 @@
 }
 ####b_FIC_EMan_Beidongan
 11869 = { #FIC_EMAN_BEIDONGAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_dongpyeong_yizhou (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ####b_FIC_EMan_Heihubo
 11862 = { #FIC_EMAN_HEIHUBO
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_dongpyeong_yizhou (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ###c_BAL_jixi
 ####b_EMan_Jixi
@@ -199,17 +259,35 @@
 }
 ####b_FIC_EMan_Dongxian
 11872 = { #FIC_EMAN_DONGXIAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_jixi (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ####b_FIC_EMan_Dongying
 11856 = { #FIC_EMAN_DONGYING
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_jixi (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ##d_BAL_yeojintang
 ###c_BAL_solbin
 ####b_Liao_Jianzhou2
 11851 = { #LIAO_JIANZHOU2
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_solbin (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ####b_EMan_Huazhou
 11913 = { #EMAN_HUAZHOU
@@ -237,11 +315,23 @@
 }
 ####b_FIC_EMan_Shuaibinan
 11914 = { #FIC_EMAN_SHUAIBINAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_solbin (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ####b_FIC_EMan_Nanxingkai
 11873 = { #FIC_EMAN_NANXINGKAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_solbin (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ###c_BAL_jeongni
 ####b_EMan_Dingzhou
@@ -268,15 +358,33 @@
 }
 ####b_EMan_Yongmingcheng
 11912 = { #EMAN_YONGMINGCHENG
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_jeongni (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ####b_FIC_EMan_Dinglian
 11910 = { #FIC_EMAN_DINGLIAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_jeongni (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ####b_FIC_EMan_Shanganjugu
 11909 = { #FIC_EMAN_SHANGANJUGU
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_jeongni (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ###c_BAL_anbyeon
 ####b_EMan_Anzhou
@@ -305,11 +413,23 @@
 }
 ####b_FIC_EMan_Silata_an
 11906 = { #FIC_EMAN_SILATA_AN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_anbyeon (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ####b_FIC_EMan_Luseqiu
 11907 = { #FIC_EMAN_LUSEQIU
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_anbyeon (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ###c_BAL_north_anbyeon
 ####b_FIC_EMan_Beiqiulin
@@ -344,11 +464,23 @@
 }
 ####b_FIC_EMan_Zhenzhuhai
 11904 = { #FIC_EMAN_ZHENZHUHAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_north_anbyeon (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ####b_FIC_EMan_Heizhuhai
 11903 = { #FIC_EMAN_HEIZHUHAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_north_anbyeon (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ##d_BAL_anwon
 ###c_BAL_ningzhou
@@ -372,11 +504,23 @@
 }
 ####b_FIC_EMan_Qingshancun
 11900 = { #FIC_EMAN_QINGSHANCUN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_ningzhou (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ####b_FIC_EMan_Huangyuan
 11901 = { #FIC_EMAN_HUANGYUAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_ningzhou (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ###c_BAL_supin
 ####b_EMan_Supin
@@ -422,15 +566,33 @@
 }
 ####b_FIC_EMan_Xuduohe
 11874 = { #FIC_EMAN_XUDUOHE
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_supin (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ####b_FIC_EMan_Dongxingkai
 11875 = { #FIC_EMAN_DONGXINGKAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_supin (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ####b_FIC_EMan_Sanhean
 11908 = { #FIC_EMAN_SANHEAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_supin (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ###c_BAL_north_anwon
 ####b_FIC_EMan_Alimenyang
@@ -466,11 +628,23 @@
 }
 ####b_FIC_EMan_Zhonganyuan
 11897 = { #FIC_EMAN_ZHONGANYUAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_north_anwon (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ####b_FIC_EMan_Dongning
 11898 = { #FIC_EMAN_DONGNING
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_north_anwon (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }
 ###c_BAL_heuksu_anwon
 ####b_FIC_EMan_Yozejiang
@@ -494,5 +668,11 @@
 }
 ####b_FIC_EMan_Shuilinhai
 11889 = { #FIC_EMAN_SHUILINHAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_BAL_heuksu_anwon (barony became its own county)
+	culture = mohe
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+	}
 }

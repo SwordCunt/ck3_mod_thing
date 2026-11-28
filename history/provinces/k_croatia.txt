@@ -116,6 +116,9 @@
 }
 ####b_nin
 3545 = { #NIN
+	# culture/faith/rite copied from the capital of c_zadar (barony became its own county)
+	culture = greek
+	rite = roman_rite
 	holding = city_holding
 	#Settled in the beginning of the VIIth, 1st Croatian royal town
 
@@ -131,7 +134,12 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
+		culture = croatian
+		rite = roman_rite
 		districts = {
 			district = {
 				type = city_holding_district
@@ -171,6 +179,9 @@
 }
 ####b_biograd
 3547 = { #BIOGRAD (na Moru)
+	# culture/faith/rite copied from the capital of c_zadar (barony became its own county)
+	culture = greek
+	rite = roman_rite
 	holding = church_holding
 	#church built in VIth, basilica based off of it in IXth
 
@@ -182,7 +193,12 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
+		culture = croatian
+		rite = roman_rite
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -217,8 +233,18 @@
 }
 ####b_obrovac
 3546 = { #OBROVAC
-	holding = none
+	# culture/faith/rite copied from the capital of c_zadar (barony became its own county)
+	culture = greek
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#created in 1337 ?
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		culture = croatian
+		rite = roman_rite
+	}
 }
 ###c_knin
 ####b_knin
@@ -298,6 +324,9 @@
 }
 ####b_bribir
 3549 = { #BRIBIR
+	# culture/faith/rite copied from the capital of c_knin (barony became its own county)
+	culture = croatian
+	rite = roman_rite
 	holding = city_holding
 	#Built & settled by the romans, then constantly inhabitted
 
@@ -309,6 +338,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -345,6 +377,9 @@
 }
 ####b_sibenik
 3550 = { #SIBENIK
+	# culture/faith/rite copied from the capital of c_knin (barony became its own county)
+	culture = croatian
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -359,6 +394,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		#1st mentionned under its name in 1066, couldn't pass that coincidence !
 		#Set as church_holding so we have all 3 types in the county
@@ -495,6 +533,9 @@
 }
 ####b_split
 467 = { #SPLIT
+	# culture/faith/rite copied from the capital of c_cetina (barony became its own county)
+	culture = greek
+	rite = roman_rite
 	holding = city_holding
 	#Veeeeery old settlement
 
@@ -514,7 +555,12 @@
 		}
 
 	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
+		culture = greek
+		rite = roman_rite
 		province_size = 3
 		districts = {
 			district = {
@@ -565,6 +611,9 @@
 }
 ####b_solin
 3552 = { #SOLIN
+	# culture/faith/rite copied from the capital of c_cetina (barony became its own county)
+	culture = greek
+	rite = roman_rite
 	holding = church_holding
 	#Old city
 	#Set as church_holding to have all 3 holding types
@@ -578,7 +627,12 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
+		culture = greek
+		rite = roman_rite
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -694,10 +748,19 @@
 }
 ####b_brinje
 3540 = { #BRINJE
-	holding = none
+	# culture/faith/rite copied from the capital of c_gacka (barony became its own county)
+	culture = croatian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_rijeka
 2523 = { #RIJEKA
+	# culture/faith/rite copied from the capital of c_gacka (barony became its own county)
+	culture = croatian
+	rite = roman_rite
 	holding = city_holding
 	#old city since roman times
 
@@ -711,6 +774,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -820,10 +886,19 @@
 }
 ####b_bag
 3542 = { #BAG
-	holding = none
+	# culture/faith/rite copied from the capital of c_lika (barony became its own county)
+	culture = croatian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_udbina
 3544 = { #UDBINA
+	# culture/faith/rite copied from the capital of c_lika (barony became its own county)
+	culture = croatian
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -831,6 +906,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -863,7 +941,13 @@
 }
 ####b_dreznik
 3541 = { #DREZNIK
-	holding = none
+	# culture/faith/rite copied from the capital of c_lika (barony became its own county)
+	culture = croatian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_cherso
 ####b_cres
@@ -941,6 +1025,9 @@
 }
 ####b_krk
 459 = { #KRK (Veglia)
+	# culture/faith/rite copied from the capital of c_cherso (barony became its own county)
+	culture = greek
+	rite = roman_rite
 	holding = city_holding
 	#Pretty old city
 
@@ -956,7 +1043,12 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
+		culture = croatian
+		rite = roman_rite
 		districts = {
 			district = {
 				type = city_holding_district
@@ -1066,16 +1158,34 @@
 }
 ####b_okic
 3537 = { #OKIC
-	holding = none
+	# culture/faith/rite copied from the capital of c_modrus (barony became its own county)
+	culture = croatian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_dubovac
 3536 = { #DUBOVAC
-	holding = none
+	# culture/faith/rite copied from the capital of c_modrus (barony became its own county)
+	culture = croatian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#Castle in XIIIth century
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_topusko
 3538 = { #TOPUSKO
-	holding = none
+	# culture/faith/rite copied from the capital of c_modrus (barony became its own county)
+	culture = croatian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_slavonia
 ###c_zagreb
@@ -1158,6 +1268,9 @@
 }
 ####b_cazma
 3533 = { #CAZMA
+	# culture/faith/rite copied from the capital of c_zagreb (barony became its own county)
+	culture = croatian
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -1165,6 +1278,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		#Mentionned for the 1st time in 1094, so likely built before
 		#Set as church_holding as it was held by a bishop then
@@ -1205,11 +1321,20 @@
 }
 ####b_samobor
 3534 = { #SAMOBOR
-	holding = none
+	# culture/faith/rite copied from the capital of c_zagreb (barony became its own county)
+	culture = croatian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#1242
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_sisak
 3535 = { #SISAK
+	# culture/faith/rite copied from the capital of c_zagreb (barony became its own county)
+	culture = croatian
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1217,6 +1342,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1332,22 +1460,46 @@
 }
 ####b_garestin
 460 = { #GARESTIN (Varadzin)
-	holding = none
+	# culture/faith/rite copied from the capital of c_zagorje (barony became its own county)
+	culture = croatian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#1st mention in 1181
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_krizevci
 462 = { #KRIZEVCI
-	holding = none
+	# culture/faith/rite copied from the capital of c_zagorje (barony became its own county)
+	culture = croatian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#1st mention in 1193
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_koprivnica
 3531 = { #KOPRIVNICA
-	holding = none
+	# culture/faith/rite copied from the capital of c_zagorje (barony became its own county)
+	culture = croatian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#1st mention in the XIIIth century
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_verevce
 3532 = { #VEREVCE
-	holding = none
+	# culture/faith/rite copied from the capital of c_zagorje (barony became its own county)
+	culture = croatian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_pozega
 ####b_pozega
@@ -1421,12 +1573,24 @@
 }
 ####b_kutina
 3528 = { #KUTINA
-	holding = none
+	# culture/faith/rite copied from the capital of c_pozega (barony became its own county)
+	culture = croatian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#1st mention in XIIIth
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_brod
 3530 = { #BROD (Slavonski Brod)
-	holding = none
+	# culture/faith/rite copied from the capital of c_pozega (barony became its own county)
+	culture = croatian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_vukovar
 ####b_vakovo
@@ -1498,6 +1662,9 @@
 }
 ####b_osijek
 3609 = { #OSIJEK
+	# culture/faith/rite copied from the capital of c_vukovar (barony became its own county)
+	culture = croatian
+	rite = roman_rite
 	holding = city_holding
 	#1st mention in 1196
 	#Set as city in 1000 nonetheless to have some holdings pre-built
@@ -1512,6 +1679,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1544,8 +1714,14 @@
 }
 ####b_orahovica
 3608 = { #ORAHOVICA
-	holding = none
+	# culture/faith/rite copied from the capital of c_vukovar (barony became its own county)
+	culture = croatian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#1st mention in 1228
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_bosna
 ###c_rama
@@ -1607,20 +1783,32 @@
 }
 ####b_prozor
 504 = { #PROZOR
-	holding = none
+	# culture/faith/rite copied from the capital of c_rama (barony became its own county)
+	culture = bosnian
+	rite = bosnian_church
+	holding = castle_holding # formerly empty
 }
 ####b_vranduk
 3524 = { #VRANDUK
-	holding = none
+	# culture/faith/rite copied from the capital of c_rama (barony became its own county)
+	culture = bosnian
+	rite = bosnian_church
+	holding = castle_holding # formerly empty
 	#Seems to be from ~XIVth century
 }
 ####b_bobovac
 3525 = { #BOBOVAC
-	holding = none
+	# culture/faith/rite copied from the capital of c_rama (barony became its own county)
+	culture = bosnian
+	rite = bosnian_church
+	holding = castle_holding # formerly empty
 	#Built in 1349
 }
 ####b_travnik
 3526 = { #TRAVNIK
+	# culture/faith/rite copied from the capital of c_rama (barony became its own county)
+	culture = bosnian
+	rite = bosnian_church
 	holding = city_holding
 	#Already inhabited and used in Roman times
 
@@ -1722,14 +1910,23 @@
 }
 ####b_kljucnasani
 3504 = { #KLJUCNASANI
-	holding = none
+	# culture/faith/rite copied from the capital of c_donjikraji (barony became its own county)
+	culture = bosnian
+	rite = bosnian_church
+	holding = castle_holding # formerly empty
 }
 ####b_greben
 3505 = { #GREBEN
-	holding = none
+	# culture/faith/rite copied from the capital of c_donjikraji (barony became its own county)
+	culture = bosnian
+	rite = bosnian_church
+	holding = castle_holding # formerly empty
 }
 ####b_kotorvaros
 3506 = { #KOTORVAROS
+	# culture/faith/rite copied from the capital of c_donjikraji (barony became its own county)
+	culture = bosnian
+	rite = bosnian_church
 	holding = church_holding
 	#There was a basilica in roman times already
 
@@ -1770,7 +1967,10 @@
 }
 ####b_sokol
 3508 = { #SOKOL
-	holding = none
+	# culture/faith/rite copied from the capital of c_donjikraji (barony became its own county)
+	culture = bosnian
+	rite = bosnian_church
+	holding = castle_holding # formerly empty
 	#XVth century
 }
 ###c_vhrbosna
@@ -1844,15 +2044,24 @@
 }
 ####b_olovo
 3564 = { #OLOVO
-	holding = none
+	# culture/faith/rite copied from the capital of c_vhrbosna (barony became its own county)
+	culture = bosnian
+	rite = bosnian_church
+	holding = castle_holding # formerly empty
 	#1382
 }
 ####b_kuclat
 3565 = { #KUCLAT
-	holding = none
+	# culture/faith/rite copied from the capital of c_vhrbosna (barony became its own county)
+	culture = bosnian
+	rite = bosnian_church
+	holding = castle_holding # formerly empty
 }
 ####b_srebrenica
 3566 = { #SREBRENICA
+	# culture/faith/rite copied from the capital of c_vhrbosna (barony became its own county)
+	culture = bosnian
+	rite = bosnian_church
 	holding = castle_holding
 	#Roman settlement
 
@@ -1901,7 +2110,10 @@
 }
 ####b_rogatica
 3568 = { #ROGATICA
-	holding = none
+	# culture/faith/rite copied from the capital of c_vhrbosna (barony became its own county)
+	culture = bosnian
+	rite = bosnian_church
+	holding = castle_holding # formerly empty
 }
 ###c_pset
 ####b_bihac
@@ -1970,12 +2182,18 @@
 }
 ####b_krupa
 3521 = { #KRUPA
-	holding = none
+	# culture/faith/rite copied from the capital of c_pset (barony became its own county)
+	culture = bosnian
+	rite = bosnian_church
+	holding = castle_holding # formerly empty
 	#Fortress built in XIIIth
 }
 ####b_pset
 3523 = { #PSET
-	holding = none
+	# culture/faith/rite copied from the capital of c_pset (barony became its own county)
+	culture = bosnian
+	rite = bosnian_church
+	holding = castle_holding # formerly empty
 }
 ##d_lower_bosna
 ###c_vodica
@@ -2042,6 +2260,9 @@
 }
 ####b_dubica
 3518 = { #DUBICA
+	# culture/faith/rite copied from the capital of c_vodica (barony became its own county)
+	culture = croatian
+	rite = bosnian_church
 	holding = city_holding
 
 	867.1.1 = {
@@ -2052,6 +2273,9 @@
 		}
 	}
 
+	950.1.1 = {
+		culture = bosnian
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2152,6 +2376,9 @@
 }
 ####b_gradiska
 3515 = { #GRADISKA
+	# culture/faith/rite copied from the capital of c_vrbas (barony became its own county)
+	culture = croatian
+	rite = bosnian_church
 	holding = city_holding
 	#First mentionned in 1330, but there was a roman settlement there
 
@@ -2160,6 +2387,9 @@
 		}
 	}
 
+	950.1.1 = {
+		culture = bosnian
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2197,7 +2427,13 @@
 }
 ####b_glaz
 3517 = { #GLAZ
-	holding = none
+	# culture/faith/rite copied from the capital of c_vrbas (barony became its own county)
+	culture = croatian
+	rite = bosnian_church
+	holding = castle_holding # formerly empty
+	950.1.1 = {
+		culture = bosnian
+	}
 }
 ###c_usora
 ####b_srebrenik
@@ -2268,18 +2504,48 @@
 }
 ####b_usora
 463 = { #USORA
-	holding = none
+	# culture/faith/rite copied from the capital of c_usora (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 	#First mention in 1225
+	870.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = bosnian
+		rite = bosnian_church
+	}
 }
 ####b_maglaj
 3514 = { #MAGLAJ
-	holding = none
+	# culture/faith/rite copied from the capital of c_usora (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 	#Built/1st mention in XIVth century
+	870.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = bosnian
+		rite = bosnian_church
+	}
 }
 ####b_tolisa
 3512 = { #TOLISA
-	holding = none
+	# culture/faith/rite copied from the capital of c_usora (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 	#First mention in XIIIth century
+	870.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = bosnian
+		rite = bosnian_church
+	}
 }
 ###c_soli
 ####b_soli
@@ -2360,6 +2626,9 @@
 }
 ####b_bijeljina
 3509 = { #BIJELJINA
+	# culture/faith/rite copied from the capital of c_soli (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
 	holding = city_holding
 	#Some settlements built around around VIIth-XIIth
 
@@ -2368,6 +2637,13 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = bosnian
+		rite = bosnian_church
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2411,9 +2687,19 @@
 }
 ####b_zvornik
 3511 = { #ZVORNIK
-	holding = none
+	# culture/faith/rite copied from the capital of c_soli (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 	#Zvornik first mentionned in 1410
 	#Zvornik fortress built in the XIIth century
+	870.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = bosnian
+		rite = bosnian_church
+	}
 }
 ##d_usora
 ###c_zachlumia
@@ -2510,11 +2796,23 @@
 }
 ####b_nevesinje
 3561 = { #NEVESINJE
-	holding = none
+	# culture/faith/rite copied from the capital of c_zachlumia (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 	#First mention in XIIth century
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_drijeva
 3562 = { #DRIJEVA
+	# culture/faith/rite copied from the capital of c_zachlumia (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
 	holding = city_holding
 	#Medieval marketplace
 
@@ -2523,6 +2821,12 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2561,10 +2865,22 @@
 }
 ####b_kljuc
 3563 = { #KLJUC
-	holding = none
+	# culture/faith/rite copied from the capital of c_zachlumia (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_mostar
 3558 = { #MOSTAR
+	# culture/faith/rite copied from the capital of c_zachlumia (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
 	holding = city_holding
 	#Used since roman times
 
@@ -2578,6 +2894,12 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2700,12 +3022,30 @@
 }
 ####b_konjic
 3557 = { #KONJIC
-	holding = none
+	# culture/faith/rite copied from the capital of c_zelengora (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 	#1st mention in 1382
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_obalj
 3559 = { #OBALJ
-	holding = none
+	# culture/faith/rite copied from the capital of c_zelengora (barony became its own county)
+	culture = serbian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ###c_zavrsje
 ####b_hlivno
@@ -2771,6 +3111,9 @@
 }
 ####b_glamoc
 3500 = { #GLAMOC
+	# culture/faith/rite copied from the capital of c_zavrsje (barony became its own county)
+	culture = bosnian
+	rite = bosnian_church
 	holding = church_holding
 	#Since roman times
 	#Basilicas and ties to dioceses and parishes
@@ -2812,6 +3155,9 @@
 }
 ####b_duvno
 3502 = { #DUVNO
+	# culture/faith/rite copied from the capital of c_zavrsje (barony became its own county)
+	culture = bosnian
+	rite = bosnian_church
 	holding = city_holding
 	#Ancient important place
 
@@ -2862,7 +3208,10 @@
 }
 ####b_imotski
 3503 = { #IMOTSKI
-	holding = none
+	# culture/faith/rite copied from the capital of c_zavrsje (barony became its own county)
+	culture = bosnian
+	rite = bosnian_church
+	holding = castle_holding # formerly empty
 
 	880.1.1 = {
 		holding = castle_holding
@@ -2973,10 +3322,23 @@
 }
 ####b_omis
 3553 = { #OMIS
-	holding = none
+	# culture/faith/rite copied from the capital of c_pagania (barony became its own county)
+	culture = croatian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	870.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = bosnian
+		rite = bosnian_church
+	}
 }
 ####b_hvar
 3556 = { #HVAR
+	# culture/faith/rite copied from the capital of c_pagania (barony became its own county)
+	culture = croatian
+	rite = slavic_pagan
 	holding = city_holding
 
 	867.1.1 = {
@@ -2987,6 +3349,13 @@
 		}
 	}
 
+	870.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = bosnian
+		rite = bosnian_church
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3116,6 +3485,9 @@
 }
 ####b_ston
 3569 = { #STON
+	# culture/faith/rite copied from the capital of c_ragusa (barony became its own county)
+	culture = serbian
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {

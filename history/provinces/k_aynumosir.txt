@@ -55,11 +55,17 @@
 }
 ####b_kusunnay
 12816 = { #KUSUNNAY
-	holding = none
+	# culture/faith/rite copied from the capital of c_kusunkotan (barony became its own county)
+	culture = nivkh
+	rite = shamanism
+	holding = castle_holding # formerly empty
 }
 ####b_pontukes
 12818 = { #PONTUKES
-	holding = none
+	# culture/faith/rite copied from the capital of c_kusunkotan (barony became its own county)
+	culture = nivkh
+	rite = shamanism
+	holding = castle_holding # formerly empty
 }
 ###c_pogibi
 ####b_pogibi
@@ -99,11 +105,17 @@
 }
 ####b_tym_sakhalin
 12815 = { #TYM_SAKHALIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_pogibi (barony became its own county)
+	culture = nivkh
+	rite = shamanism
+	holding = castle_holding # formerly empty
 }
 ####b_idoi
 12813 = { #IDOI
-	holding = none
+	# culture/faith/rite copied from the capital of c_pogibi (barony became its own county)
+	culture = nivkh
+	rite = shamanism
+	holding = castle_holding # formerly empty
 }
 ###c_tarayka
 ####b_tarayka
@@ -160,11 +172,17 @@
 }
 ####b_eusutur
 12811 = { #EUSUTUR
-	holding = none
+	# culture/faith/rite copied from the capital of c_tarayka (barony became its own county)
+	culture = nivkh
+	rite = shamanism
+	holding = castle_holding # formerly empty
 }
 ####b_ketuni
 12812 = { #KETUNI
-	holding = none
+	# culture/faith/rite copied from the capital of c_tarayka (barony became its own county)
+	culture = nivkh
+	rite = shamanism
+	holding = castle_holding # formerly empty
 }
 ##d_menas
 ###c_simenas
@@ -224,15 +242,36 @@
 }
 ####b_cipasir
 10791 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_simenas (barony became its own county)
+	culture = nivkh
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = ainu
+		rite = kamuyism_pagan
+	}
 }
 ####b_nimuoro
 10792 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_simenas (barony became its own county)
+	culture = nivkh
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = ainu
+		rite = kamuyism_pagan
+	}
 }
 ####b_sir_etok
 10793 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_simenas (barony became its own county)
+	culture = nivkh
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = ainu
+		rite = kamuyism_pagan
+	}
 }
 ###c_menas
 ####b_pior
@@ -272,11 +311,17 @@
 }
 ####b_opereperkep
 10788 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_menas (barony became its own county)
+	culture = ainu
+	rite = kamuyism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_tokapusi
 10789 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_menas (barony became its own county)
+	culture = ainu
+	rite = kamuyism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_soya
 ####b_mopet
@@ -318,15 +363,36 @@
 }
 ####b_soya
 10795 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_soya (barony became its own county)
+	culture = nivkh
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = ainu
+		rite = kamuyism_pagan
+	}
 }
 ####b_nay_or
 10796 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_soya (barony became its own county)
+	culture = nivkh
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = ainu
+		rite = kamuyism_pagan
+	}
 }
 ####b_tes_uni
 10797 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_soya (barony became its own county)
+	culture = nivkh
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = ainu
+		rite = kamuyism_pagan
+	}
 }
 ###c_chupka
 ####b_kinasir
@@ -385,7 +451,14 @@
 }
 ####b_etuworop_sir
 12820 = { #ETUWOROP_SIR
-	holding = none
+	# culture/faith/rite copied from the capital of c_chupka (barony became its own county)
+	culture = nivkh
+	rite = shamanism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = ainu
+		rite = kamuyism_pagan
+	}
 }
 ##d_sum
 ###c_uskes
@@ -426,15 +499,24 @@
 }
 ####b_uskes
 10775 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_uskes (barony became its own county)
+	culture = ainu
+	rite = kamuyism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_kayaunpesh
 10782 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_uskes (barony became its own county)
+	culture = ainu
+	rite = kamuyism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_kumausi
 10776 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_uskes (barony became its own county)
+	culture = ainu
+	rite = kamuyism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_ioci
 ####b_ioci
@@ -491,15 +573,24 @@
 }
 ####b_setanay
 10780 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_ioci (barony became its own county)
+	culture = ainu
+	rite = kamuyism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_otarunay
 10779 = { #OTARUNAY
-	holding = none
+	# culture/faith/rite copied from the capital of c_ioci (barony became its own county)
+	culture = ainu
+	rite = kamuyism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_aptapet_ainu
 10781 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_ioci (barony became its own county)
+	culture = ainu
+	rite = kamuyism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_iskar
 ####b_iskar_hokkaido
@@ -556,15 +647,24 @@
 }
 ####b_rurmo_otpe
 10798 = { #RURMO_OTPE
-	holding = none
+	# culture/faith/rite copied from the capital of c_iskar (barony became its own county)
+	culture = ainu
+	rite = kamuyism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_cup_pet
 10799 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_iskar (barony became its own county)
+	culture = ainu
+	rite = kamuyism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_sorapci
 10800 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_iskar (barony became its own county)
+	culture = ainu
+	rite = kamuyism_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_sum
 ####b_sar
@@ -604,13 +704,22 @@
 }
 ####b_iput
 10784 = { #IPUT
-	holding = none
+	# culture/faith/rite copied from the capital of c_sum (barony became its own county)
+	culture = ainu
+	rite = kamuyism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_sipicar
 10786 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_sum (barony became its own county)
+	culture = ainu
+	rite = kamuyism_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_moruran
 10783 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_sum (barony became its own county)
+	culture = ainu
+	rite = kamuyism_pagan
+	holding = castle_holding # formerly empty
 }

@@ -3,6 +3,8 @@
 ###c_kataka
 ####b_bhubaneswar
 927 = { #BHUBANESWAR
+	# culture/faith/rite copied from the capital of c_kataka (barony became its own county)
+	culture = oriya
 	rite = mahayana
 
 	# Misc
@@ -66,6 +68,9 @@
 }
 ####b_konarak
 928 = { #KONARAK
+	# culture/faith/rite copied from the capital of c_kataka (barony became its own county)
+	culture = oriya
+	rite = mahayana
 
 	# Misc
 
@@ -130,34 +135,45 @@
 }
 ####b_dhauli
 929 = { #DHAULI
+	# culture/faith/rite copied from the capital of c_kataka (barony became its own county)
+	culture = oriya
+	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_sakshigopal
 930 = { #SAKSHIGOPAL
+	# culture/faith/rite copied from the capital of c_kataka (barony became its own county)
+	culture = oriya
+	rite = mahayana
 
 	# Misc
 
-	holding = none #church_holding
+	holding = castle_holding # formerly empty |church_holding
 
 	# History
 }
 ####b_athgarh
 931 = { #ATHGARH
+	# culture/faith/rite copied from the capital of c_kataka (barony became its own county)
+	culture = oriya
+	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_viraja
 ####b_ratnagiri
 932 = { #RATNAGIRI
+	# culture/faith/rite copied from the capital of c_viraja (barony became its own county)
+	culture = oriya
 	rite = mahayana
 
 	# Misc
@@ -851,6 +867,8 @@
 ###c_vizagipatam
 ####b_nandapur
 1226 = { #NANDAPUR
+	# culture/faith/rite copied from the capital of c_vizagipatam (barony became its own county)
+	culture = telugu
 	rite = mahayana
 
 	# County Title
@@ -1555,6 +1573,8 @@
 ###c_viraja
 ####b_bhadrak
 3980 = { #BHADRAK
+	# culture/faith/rite copied from the capital of c_viraja (barony became its own county)
+	culture = oriya
 	rite = mahayana
 
 	# Misc
@@ -1606,44 +1626,58 @@
 }
 ####b_baleshvara
 3981 = { #BALESHVARA
+	# culture/faith/rite copied from the capital of c_viraja (barony became its own county)
+	culture = oriya
+	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_raibania
 3982 = { #RAIBANIA
+	# culture/faith/rite copied from the capital of c_viraja (barony became its own county)
+	culture = oriya
+	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_khijjingakota
 ####b_asanapat
 3983 = { #ASANAPAT
+	# culture/faith/rite copied from the capital of c_khijjingakota (barony became its own county)
+	culture = oriya
 	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_bahalda
 3984 = { #BAHALDA
+	# culture/faith/rite copied from the capital of c_khijjingakota (barony became its own county)
+	culture = oriya
+	rite = mahayana
 
 	# Misc
 
-	holding = none #city_holding
+	holding = castle_holding # formerly empty |city_holding
 
 	# History
 }
 ####b_ghatagaon
 3985 = { #GHATAGAON
+	# culture/faith/rite copied from the capital of c_khijjingakota (barony became its own county)
+	culture = oriya
+	rite = mahayana
 
 	# Misc
 
@@ -1706,16 +1740,21 @@
 }
 ####b_malayagiri
 3986 = { #MALAYAGIRI
+	# culture/faith/rite copied from the capital of c_khijjingakota (barony became its own county)
+	culture = oriya
+	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_kodalaka_mandala
 ####b_bajrakot
 3987 = { #BAJRAKOT
+	# culture/faith/rite copied from the capital of c_kodalaka_mandala (barony became its own county)
+	culture = oriya
 	rite = mahayana
 
 	# Misc
@@ -1767,16 +1806,21 @@
 }
 ####b_deogarh
 3988 = { #DEOGARH
+	# culture/faith/rite copied from the capital of c_kodalaka_mandala (barony became its own county)
+	culture = oriya
+	rite = mahayana
 
 	# Misc
 
-	holding = none #city_holding
+	holding = castle_holding # formerly empty |city_holding
 
 	# History
 }
 ###c_khinjali_mandala
 ####b_nilamadhav
 3989 = { #NILAMADHAV
+	# culture/faith/rite copied from the capital of c_khinjali_mandala (barony became its own county)
+	culture = oriya
 	rite = mahayana
 
 	# Misc
@@ -1839,10 +1883,13 @@
 }
 ####b_nayagarh
 3990 = { #NAYAGARH
+	# culture/faith/rite copied from the capital of c_khinjali_mandala (barony became its own county)
+	culture = oriya
+	rite = vaishnavism
 
 	# Misc
 
-	holding = none #city_holding
+	holding = castle_holding # formerly empty |city_holding
 
 	# History
 }
@@ -1850,6 +1897,8 @@
 ###c_rayapura
 ####b_shivapura
 3991 = { #SHIVAPURA
+	# culture/faith/rite copied from the capital of c_rayapura (barony became its own county)
+	culture = oriya
 	rite = srikula_shaktism
 
 	# Misc
@@ -1901,16 +1950,21 @@
 }
 ####b_camparanya
 3992 = { #CAMPARANYA
+	# culture/faith/rite copied from the capital of c_rayapura (barony became its own county)
+	culture = oriya
+	rite = vaishnavism
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_sripuri
 ####b_rajiva_lochana
 3993 = { #RAJIVA_LOCHANA
+	# culture/faith/rite copied from the capital of c_sripuri (barony became its own county)
+	culture = oriya
 	rite = srikula_shaktism
 
 	# Misc
@@ -1963,6 +2017,8 @@
 ###c_suvarnapura
 ####b_yajatinagara
 3994 = { #YAJATINAGARA
+	# culture/faith/rite copied from the capital of c_suvarnapura (barony became its own county)
+	culture = oriya
 	rite = srikula_shaktism
 
 	# Misc
@@ -2010,6 +2066,9 @@
 }
 ####b_vinitapura
 3995 = { #VINITAPURA
+	# culture/faith/rite copied from the capital of c_suvarnapura (barony became its own county)
+	culture = oriya
+	rite = vaishnavism
 
 	# Misc
 
@@ -2060,30 +2119,38 @@
 }
 ####b_ranipur
 3996 = { #RANIPUR
+	# culture/faith/rite copied from the capital of c_suvarnapura (barony became its own county)
+	culture = oriya
+	rite = vaishnavism
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_sambalpur
 ####b_rajgangpur
 3997 = { #RAJGANGPUR
+	# culture/faith/rite copied from the capital of c_sambalpur (barony became its own county)
+	culture = oriya
 	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_bikramkhol
 3998 = { #BIKRAMKHOL
+	# culture/faith/rite copied from the capital of c_sambalpur (barony became its own county)
+	culture = oriya
+	rite = vaishnavism
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -2091,11 +2158,13 @@
 ###c_cakrakuta
 ####b_umerkote
 3999 = { #UMERKOTE
+	# culture/faith/rite copied from the capital of c_cakrakuta (barony became its own county)
+	culture = oriya
 	rite = srikula_shaktism
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -2104,6 +2173,8 @@
 ###c_katukuru
 ####b_bhadracala
 7913 = { #BHADRACALA
+	# culture/faith/rite copied from the capital of c_katukuru (barony became its own county)
+	culture = telugu
 	rite = srikula_shaktism
 
 	# County Title
@@ -2167,6 +2238,8 @@
 ###c_barasuru
 ####b_malkangiri
 7914 = { #MALKANGIRI
+	# culture/faith/rite copied from the capital of c_barasuru (barony became its own county)
+	culture = oriya
 	rite = srikula_shaktism
 
 	# County Title
@@ -2181,7 +2254,7 @@
 	# Misc
 
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 	1066.1.1 = {
@@ -2215,6 +2288,9 @@
 }
 ####b_chutur
 7915 = { #CHUTUR
+	# culture/faith/rite copied from the capital of c_barasuru (barony became its own county)
+	culture = oriya
+	rite = vaishnavism
 
 	# County Title
 	#title = c_barasuru
@@ -2228,7 +2304,7 @@
 	# Misc
 
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 	1066.1.1 = {
@@ -2246,13 +2322,15 @@
 
 	}
 	1178.1.1 = {
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 }
 ##d_daksina_kosala
 ###c_kiranapura
 ####b_lanjika
 7932 = { #LANJIKA
+	# culture/faith/rite copied from the capital of c_kiranapura (barony became its own county)
+	culture = gond
 	rite = vaishnavism
 
 	# County Title
@@ -2270,6 +2348,9 @@
 }
 ####b_mungeli
 7933 = { #MUNGELI
+	# culture/faith/rite copied from the capital of c_kiranapura (barony became its own county)
+	culture = gond
+	rite = vaishnavism
 
 	# County Title
 	#title = c_kiranapura
@@ -2286,6 +2367,9 @@
 }
 ####b_nandgram
 7934 = { #NANDGRAM
+	# culture/faith/rite copied from the capital of c_kiranapura (barony became its own county)
+	culture = gond
+	rite = vaishnavism
 
 	# County Title
 	#title = c_kiranapura
@@ -2304,6 +2388,8 @@
 ###c_kalinganagar
 ####b_kalinganagara
 9648 = { #KALINGANAGARA
+	# culture/faith/rite copied from the capital of c_kalinganagar (barony became its own county)
+	culture = oriya
 	rite = mahayana
 
 	# Misc
@@ -2361,6 +2447,9 @@
 }
 ####b_srikakulam
 9649 = { #SRIKAKULAM
+	# culture/faith/rite copied from the capital of c_kalinganagar (barony became its own county)
+	culture = oriya
+	rite = mahayana
 
 	# Misc
 
@@ -2377,6 +2466,7 @@
 	}
 
 	1066.1.1 = {
+		rite = vaishnavism
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -2412,6 +2502,8 @@
 ###c_puri
 ####b_ganjam
 9650 = { #GANJAM
+	# culture/faith/rite copied from the capital of c_puri (barony became its own county)
+	culture = oriya
 	rite = mahayana
 
 	# Misc
@@ -2464,37 +2556,56 @@
 }
 ####b_gopalpur
 9651 = { #GOPALPUR
+	# culture/faith/rite copied from the capital of c_puri (barony became its own county)
+	culture = oriya
+	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
+	1178.1.1 = {
+		rite = vaishnavism
+	}
 }
 ###c_swetaka_mandala
 ####b_rayagada
 9652 = { #RAYAGADA
+	# culture/faith/rite copied from the capital of c_swetaka_mandala (barony became its own county)
+	culture = oriya
 	rite = vaishnavism
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
+	1066.1.1 = {
+		rite = vaishnavism
+	}
 }
 ####b_asurgarh
 9653 = { #ASURGARH
+	# culture/faith/rite copied from the capital of c_swetaka_mandala (barony became its own county)
+	culture = oriya
+	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
+	1066.1.1 = {
+		rite = vaishnavism
+	}
 }
 ##d_dandakaranya
 ###c_cakrakuta
 ####b_kanker
 9659 = { #KANKER
+	# culture/faith/rite copied from the capital of c_cakrakuta (barony became its own county)
+	culture = oriya
 	rite = srikula_shaktism
 
 	# Misc

@@ -21,12 +21,26 @@
 }
 ####b_aksay
 5315 = { #AKSAY
-	holding = none
+	# culture/faith/rite copied from the capital of c_sarkel (barony became its own county)
+	culture = khazar
+	rite = kabarism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
 }
 ####b_semikarakary
 5332 = { #SEMIKARAKARY
+	# culture/faith/rite copied from the capital of c_sarkel (barony became its own county)
+	culture = khazar
+	rite = kabarism
 	#potential Khazar settlement
-	holding = none
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
 }
 ###c_astrakhan
 ####b_astrakhan
@@ -45,12 +59,24 @@
 }
 ####b_sara
 5312 = { #SARA
-	holding = none
+	# culture/faith/rite copied from the capital of c_astrakhan (barony became its own county)
+	culture = khazar
+	rite = kabarism
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = tengri_pagan
+	}
 }
 ####b_khazaran
 604 = { #KHAZARAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_astrakhan (barony became its own county)
+	culture = khazar
+	rite = kabarism
+	holding = castle_holding # formerly empty
 	#holding = city_holding
+	1178.1.1 = {
+		rite = tengri_pagan
+	}
 }
 ###c_beksima
 ####b_beksima
@@ -68,11 +94,25 @@
 }
 ####b_sarepta
 5333 = { #SAREPTA
-	holding = none
+	# culture/faith/rite copied from the capital of c_beksima (barony became its own county)
+	culture = khazar
+	rite = kabarism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
 }
 ####b_yenotayevka
 5334 = { #YENOTAYEVKA
-	holding = none
+	# culture/faith/rite copied from the capital of c_beksima (barony became its own county)
+	culture = khazar
+	rite = kabarism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
 }
 ##d_azov
 ###c_tmutarakan
@@ -148,6 +188,9 @@
 }
 ####b_papagia
 5289 = { #PAPAGIA (old name for the region, also Pagagia)
+	# culture/faith/rite copied from the capital of c_tmutarakan (barony became its own county)
+	culture = radhanite
+	rite = rabbinism
 	holding = city_holding
 
 	867.1.1 = {
@@ -161,16 +204,43 @@
 	}
 
 	990.1.2 = {
-		holding = none
+		holding = castle_holding # formerly empty
+	}
+	1016.1.1 = {
+		culture = russian
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
 	}
 }
 ####b_kuban
 5335 = { #KUBAN (river name)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tmutarakan (barony became its own county)
+	culture = radhanite
+	rite = rabbinism
+	holding = castle_holding # formerly empty
+	1016.1.1 = {
+		culture = russian
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_soleny
 5336 = { #SOLENY (river name)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tmutarakan (barony became its own county)
+	culture = radhanite
+	rite = rabbinism
+	holding = castle_holding # formerly empty
+	1016.1.1 = {
+		culture = russian
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ###c_khumar
 ####b_yaseni
@@ -186,11 +256,25 @@
 }
 ####b_chelbaska
 5337 = { #CHELBASKA (river name)
-	holding = none
+	# culture/faith/rite copied from the capital of c_khumar (barony became its own county)
+	culture = khazar
+	rite = kabarism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
 }
 ####b_tikhon
 5338 = { #TIKHON (river name)
-	holding = none
+	# culture/faith/rite copied from the capital of c_khumar (barony became its own county)
+	culture = khazar
+	rite = kabarism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
 }
 ###c_azov
 ####b_azov
@@ -206,15 +290,36 @@
 }
 ####b_manych
 5288 = { #MANYCH (river name)
-	holding = none
+	# culture/faith/rite copied from the capital of c_azov (barony became its own county)
+	culture = khazar
+	rite = kabarism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
 }
 ####b_chamchev
 5339 = { #CHAMCHEV
-	holding = none
+	# culture/faith/rite copied from the capital of c_azov (barony became its own county)
+	culture = khazar
+	rite = kabarism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
 }
 ####b_yergolyk
 5340 = { #YERGOLYK
-	holding = none
+	# culture/faith/rite copied from the capital of c_azov (barony became its own county)
+	culture = khazar
+	rite = kabarism
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
 }
 ##d_alania
 ###c_maghas
@@ -280,16 +385,34 @@
 }
 ####b_etzeri
 5300 = { #ETZERI
+	# culture/faith/rite copied from the capital of c_maghas (barony became its own county)
+	culture = alan
+	rite = tengri_pagan
 	#old name of a city founnd on XVIIIth maps
-	holding = none
+	holding = castle_holding # formerly empty
 	#1066.1.2 = {
 	#	holding = city_holding
 	#}
+	965.1.2 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_betzini
 5301 = { #BETZINI
+	# culture/faith/rite copied from the capital of c_maghas (barony became its own county)
+	culture = alan
+	rite = tengri_pagan
 	#old name of a city founnd on XVIIIth maps
-	holding = none
+	holding = castle_holding # formerly empty
+	965.1.2 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ###c_cabardinia (old name of the region)
 ####b_cabarda
@@ -341,16 +464,34 @@
 }
 ####b_tatartopa
 5302 = { #TATARTOPA
+	# culture/faith/rite copied from the capital of c_cabardinia (barony became its own county)
+	culture = alan
+	rite = tengri_pagan
 	#old name of a city founnd on XVIIIth maps
-	holding = none
+	holding = castle_holding # formerly empty
+	965.1.2 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_petigoria
 606 = { #PETIGORIA
+	# culture/faith/rite copied from the capital of c_cabardinia (barony became its own county)
+	culture = alan
+	rite = tengri_pagan
 	#city and region according to XVIIIth maps
-	holding = none
+	holding = castle_holding # formerly empty
 	#1066.1.2 = {
 	#	holding = city_holding
 	#}
+	965.1.2 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ###c_besinada
 ####b_besinada
@@ -397,7 +538,16 @@
 }
 ####b_majar
 5344 = { #MAJAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_besinada (barony became its own county)
+	culture = alan
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	965.1.2 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ###c_zichia (old name of the region)
 ####b_bata
@@ -436,16 +586,34 @@
 }
 ####b_zapaxi
 5297 = { #ZAPAXI
+	# culture/faith/rite copied from the capital of c_zichia (barony became its own county)
+	culture = alan
+	rite = tengri_pagan
 	#old city/city name, around where current Maykop is
-	holding = none
+	holding = castle_holding # formerly empty
 	#1066.1.2 = {
 	#	holding = city_holding
 	#}
+	965.1.2 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_ulmi
 5298 = { #ULMI
+	# culture/faith/rite copied from the capital of c_zichia (barony became its own county)
+	culture = alan
+	rite = tengri_pagan
 	#old city/city name, around where current Tuapse is
-	holding = none
+	holding = castle_holding # formerly empty
+	965.1.2 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ##d_ciscaucasia
 ###c_derbent
@@ -555,8 +723,14 @@
 }
 ####b_kumukh
 675 = { #KUMUKH
+	# culture/faith/rite copied from the capital of c_derbent (barony became its own county)
+	culture = khazar
+	rite = tengri_pagan
 	holding = church_holding
 
+	750.1.2 = {
+		rite = kabarism
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -569,6 +743,8 @@
 	}
 
 	1066.1.1 = {
+		culture = persian
+		rite = hanafi
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -610,8 +786,14 @@
 }
 ####b_balanjar
 5304 = { #BALANJAR
+	# culture/faith/rite copied from the capital of c_derbent (barony became its own county)
+	culture = khazar
+	rite = tengri_pagan
 	holding = city_holding
 
+	750.1.2 = {
+		rite = kabarism
+	}
 	867.1.1 = {
 		province_size = 4
 		districts = {
@@ -636,6 +818,8 @@
 
 	}
 	1066.1.1 = {
+		culture = persian
+		rite = hanafi
 		province_size = 2
 		districts = {
 			district = {
@@ -681,9 +865,17 @@
 }
 ####b_kuba
 5341 = { #KUBA
-	holding = none
+	# culture/faith/rite copied from the capital of c_derbent (barony became its own county)
+	culture = khazar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	750.1.2 = {
+		rite = kabarism
+	}
 	1066.1.1 = {
+		culture = persian
+		rite = hanafi
 		holding = city_holding
 		districts = {
 			district = {
@@ -774,16 +966,34 @@
 }
 ####b_durdzukia
 5306 = { #DURDZUKIA
+	# culture/faith/rite copied from the capital of c_samander (barony became its own county)
+	culture = khazar
+	rite = roman_rite
 	#city and region
-	holding = none
+	holding = castle_holding # formerly empty
 	#1066.1.1 = {
 	#	holding = church_holding
 	#}
+	750.1.2 = {
+		rite = kabarism
+	}
+	1178.1.1 = {
+		rite = tengri_pagan
+	}
 }
 ####b_sambalut
 5342 = { #SAMBALUT
-	holding = none
+	# culture/faith/rite copied from the capital of c_samander (barony became its own county)
+	culture = khazar
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#holding = city_holding
+	750.1.2 = {
+		rite = kabarism
+	}
+	1178.1.1 = {
+		rite = tengri_pagan
+	}
 }
 ###c_samiran
 ####b_samiran
@@ -799,12 +1009,26 @@
 }
 ####b_kizlyar
 5307 = { #KIZLYAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_samiran (barony became its own county)
+	culture = khazar
+	rite = kabarism
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
 }
 ####b_cabartei
 5308 = { #CABARTEI
+	# culture/faith/rite copied from the capital of c_samiran (barony became its own county)
+	culture = khazar
+	rite = kabarism
 	#city according to XVIIIth maps
-	holding = none
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
 }
 ###c_anket
 ####b_tserlona
@@ -821,6 +1045,13 @@
 }
 ####b_cisterki
 5310 = { #CISTERKI
+	# culture/faith/rite copied from the capital of c_anket (barony became its own county)
+	culture = khazar
+	rite = kabarism
 	#settlement found on some older maps, unsure of its current name/location
-	holding = none
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
 }

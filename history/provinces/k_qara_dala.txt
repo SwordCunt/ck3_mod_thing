@@ -16,8 +16,11 @@
 }
 ####b_chargaldzin
 7039 = { #CHARGALDZIN
+	# culture/faith/rite copied from the capital of c_atbasar (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
 	#On map DDD, as "Dzargain-agaezj" (rough translation)
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_jangyztau
 ####b_jangyztau
@@ -33,8 +36,11 @@
 }
 ####b_burluk
 7358 = { #BURLUK
+	# culture/faith/rite copied from the capital of c_jangyztau (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
 	#Mostly placeholder
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_kafa
 ####b_kafa
@@ -50,7 +56,10 @@
 }
 ####b_kokchetav
 7037 = { #KOKCHETAV
-	holding = none
+	# culture/faith/rite copied from the capital of c_kafa (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_kurgan
 ###c_kurgan
@@ -66,13 +75,19 @@
 }
 ####b_ukavskaya
 5890 = { #UKAVSKAYA
+	# culture/faith/rite copied from the capital of c_kurgan (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
 	#Mostly placeholder
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_baklansky
 5891 = { #BAKLANSKY
+	# culture/faith/rite copied from the capital of c_kurgan (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
 	#Mostly placeholder
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_sabakyul
 ####b_sabakyul
@@ -88,8 +103,11 @@
 }
 ####b_tobol_bis
 5895 = { #TOBOL_BIS
+	# culture/faith/rite copied from the capital of c_sabakyul (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
 	#Named after Tobol river on map BBB, the river flows through "Koustana�"
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_kostanay
 ####b_kostanay
@@ -107,8 +125,11 @@
 }
 ####b_ore
 5894 = { #ORE
+	# culture/faith/rite copied from the capital of c_kostanay (barony became its own county)
+	culture = bashkir
+	rite = tengri_pagan
 	#Mostly placeholder
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ##d_kush-murun
 ###c_kush-murun
@@ -139,8 +160,11 @@
 }
 ####b_skramlrak
 7022 = { #SKRAMLRAK
+	# culture/faith/rite copied from the capital of c_abugan (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
 	#Mostly placeholder
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_karasu
 ####b_karasu
@@ -155,8 +179,11 @@
 }
 ####b_kak
 7023 = { #KAK
+	# culture/faith/rite copied from the capital of c_karasu (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
 	#Mostly placeholder
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ##d_tobol-ishim
 ###c_petropavl
@@ -169,11 +196,17 @@
 }
 ####b_uktuz
 7019 = { #UKTUZ
-	holding = none
+	# culture/faith/rite copied from the capital of c_petropavl (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_mamlyutka
 7021 = { #MAMLYUTKA
-	holding = none
+	# culture/faith/rite copied from the capital of c_petropavl (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_vargashi
 ####b_vargashi
@@ -191,10 +224,16 @@
 }
 ####b_mostovskoye
 7018 = { #MOSTOVSKOYE
+	# culture/faith/rite copied from the capital of c_vargashi (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
 	#Small settlement north of Vargashi
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_shchuchye
 7058 = { #SHCHUCHYE
-	holding = none
+	# culture/faith/rite copied from the capital of c_vargashi (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }

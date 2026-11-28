@@ -17,17 +17,26 @@
 }
 ####b_altaichei
 7691 = { #ALTAICHEI
-	holding = none
+	# culture/faith/rite copied from the capital of c_ulan_ude (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_khudan_BUR
 7692 = { #KHUDAN_BUR
+	# culture/faith/rite copied from the capital of c_ulan_ude (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local river
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_saranka
 7693 = { #SARANKA
+	# culture/faith/rite copied from the capital of c_ulan_ude (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local river
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_chikoy
 ####b_chikoy
@@ -40,13 +49,19 @@
 }
 ####b_khilok
 7695 = { #KHILOK
+	# culture/faith/rite copied from the capital of c_chikoy (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local river
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_oungo
 7696 = { #OUNGO
+	# culture/faith/rite copied from the capital of c_chikoy (barony became its own county)
+	culture = mongol
+	rite = tengri_pagan
 	#Named after local river
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ##d_dauria
 ###c_bargajan
@@ -62,13 +77,19 @@
 }
 ####b_khilem_khamar
 1460 = { #KHILEM_KHAMAR
+	# culture/faith/rite copied from the capital of c_bargajan (barony became its own county)
+	culture = buryat
+	rite = tengri_pagan
 	#local settlement
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_frolikha
 7705 = { #FROLIKHA
+	# culture/faith/rite copied from the capital of c_bargajan (barony became its own county)
+	culture = buryat
+	rite = tengri_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_muya
 ####b_muya
@@ -81,12 +102,18 @@
 }
 ####b_jergin
 7706 = { #JERGIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_muya (barony became its own county)
+	culture = buryat
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_vitimkan
 7703 = { #VITIMKAN
+	# culture/faith/rite copied from the capital of c_muya (barony became its own county)
+	culture = buryat
+	rite = tengri_pagan
 	#Named after local river
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_kotokel
 ####b_kotokel
@@ -99,13 +126,19 @@
 }
 ####b_kabans
 7697 = { #KABANS
+	# culture/faith/rite copied from the capital of c_kotokel (barony became its own county)
+	culture = buryat
+	rite = tengri_pagan
 	#Entirely fictional
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_itantsa
 7698 = { #ITANTSA
+	# culture/faith/rite copied from the capital of c_kotokel (barony became its own county)
+	culture = buryat
+	rite = tengri_pagan
 	#Named after local river
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_yera
 ####b_yera
@@ -118,13 +151,19 @@
 }
 ####b_shilmuustoi
 7701 = { #SHILMUUSTOI
+	# culture/faith/rite copied from the capital of c_yera (barony became its own county)
+	culture = buryat
+	rite = tengri_pagan
 	#Entirely fictional
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_zuunbaykal
 7702 = { #ZUUNBAYKAL
+	# culture/faith/rite copied from the capital of c_yera (barony became its own county)
+	culture = buryat
+	rite = tengri_pagan
 	#Entirely fictional
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ##d_bargujin_tukum (Bargujin Tukum means "End of the world", the northern "edge" of the world according to local people at the time)
 ###c_kotera
@@ -138,18 +177,27 @@
 }
 ####b_gants_khondii
 7709 = { #GANTS_KHONDII
+	# culture/faith/rite copied from the capital of c_kotera (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Entirely fictional
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_mamakhondii
 7710 = { #MAMAKHONDII
+	# culture/faith/rite copied from the capital of c_kotera (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Entirely fictional
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_shugel_ondor
 7711 = { #SHUGEL_ONDOR
+	# culture/faith/rite copied from the capital of c_kotera (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Entirely fictional
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_vitim
 ####b_vitim
@@ -164,13 +212,19 @@
 }
 ####b_vitimkhad
 7712 = { #VITIMKHAD
+	# culture/faith/rite copied from the capital of c_vitim (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Entirely fictional
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_karamuya
 7713 = { #KARAMUYA
+	# culture/faith/rite copied from the capital of c_vitim (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Entirely fictional
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_karabaigal
 ####b_chuulunuruu
@@ -189,13 +243,19 @@
 }
 ####b_chonoshud
 7716 = { #CHONOSHUD
+	# culture/faith/rite copied from the capital of c_karabaigal (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Entirely fictional
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_karaoi
 7717 = { #KARAOI
+	# culture/faith/rite copied from the capital of c_karabaigal (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Entirely fictional
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_chuya
 ####b_chuya
@@ -211,8 +271,11 @@
 }
 ####b_alsholoi
 7718 = { #ALSHOLOI
+	# culture/faith/rite copied from the capital of c_chuya (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Entirely fictional
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ##d_baigaluuls
 ###c_baigaluuls
@@ -232,13 +295,19 @@
 }
 ####b_cherskogo
 7722 = { #CHERSKOGO
+	# culture/faith/rite copied from the capital of c_baigaluuls (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Named after local mountain
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_baigalan_chaya
 7723 = { #BAIGALAN_CHAYA
+	# culture/faith/rite copied from the capital of c_baigaluuls (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Based on local river & mountain
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_uulynkhol
 ####b_nogoon_naluu
@@ -254,18 +323,27 @@
 }
 ####b_daoroouul
 7724 = { #DAOROOUUL
+	# culture/faith/rite copied from the capital of c_uulynkhol (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Entirely fictional
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_khilgazar
 7725 = { #KHILGAZAR
+	# culture/faith/rite copied from the capital of c_uulynkhol (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Entirely fictional
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_khuldursgal
 7726 = { #KHULDURSGAL
+	# culture/faith/rite copied from the capital of c_uulynkhol (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Entirely fictional
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ##d_tsagaanbaigal (Fictional name, can be translated to "White Baikal" to mean "Western Baikal")
 ###c_olkhon
@@ -282,13 +360,19 @@
 }
 ####b_bugulde
 7779 = { #BUGULDE
+	# culture/faith/rite copied from the capital of c_olkhon (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Named after local river
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_manzurka
 7777 = { #MANZURKA
+	# culture/faith/rite copied from the capital of c_olkhon (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Named after local river
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_irkutsk
 ####b_irkutsk
@@ -303,13 +387,25 @@
 }
 ####b_osa_MON
 7775 = { #OSA_MON
+	# culture/faith/rite copied from the capital of c_irkutsk (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Named after local river
-	holding = none
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = tengri_pagan
+	}
 }
 ####b_KUDA_MON
 7776 = { #KUDA_MON
+	# culture/faith/rite copied from the capital of c_irkutsk (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Named after local river
-	holding = none
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = tengri_pagan
+	}
 }
 ###c_ryty
 ####b_ryty
@@ -330,11 +426,17 @@
 }
 ####b_berikul
 7728 = { #BERIKUL
+	# culture/faith/rite copied from the capital of c_ryty (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Named after local lake
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_chikan
 7729 = { #CHIKAN
+	# culture/faith/rite copied from the capital of c_ryty (barony became its own county)
+	culture = buryat
+	rite = siberian_pagan
 	#Named after local river
-	holding = none
+	holding = castle_holding # formerly empty
 }

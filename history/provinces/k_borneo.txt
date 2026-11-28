@@ -57,6 +57,9 @@
 }
 ####b_BOR_Landak
 11121 = { #BOR_LANDAK
+	# culture/faith/rite copied from the capital of c_BOR_sambas (barony became its own county)
+	culture = malay
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -97,10 +100,16 @@
 }
 ####b_BOR_Mempawah
 11122 = { #BOR_MEMPAWAH
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_sambas (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_BOR_Sanggau
 11120 = { #BOR_SANGGAU
+	# culture/faith/rite copied from the capital of c_BOR_sambas (barony became its own county)
+	culture = malay
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -194,6 +203,9 @@
 }
 ####b_BOR_Samedang
 11123 = { #BOR_SAMEDANG
+	# culture/faith/rite copied from the capital of c_BOR_sukadana (barony became its own county)
+	culture = malay
+	rite = shaivism
 	holding = city_holding
 
 	867.1.1 = {
@@ -229,7 +241,10 @@
 }
 ####b_BOR_Sekadao
 11124 = { #BOR_SEKADAO
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_sukadana (barony became its own county)
+	culture = malay
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ###c_BOR_sintang
 ####b_BOR_Sintang
@@ -294,7 +309,10 @@
 }
 ####b_BOR_Teinangga
 11116 = { #BOR_TEINANGGA
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_sintang (barony became its own county)
+	culture = dayak
+	rite = mahayana
+	holding = castle_holding # formerly empty
 
 	1178.1.1 = {
 		holding = church_holding
@@ -364,6 +382,9 @@
 }
 ####b_BOR_Warau
 11126 = { #BOR_WARAU
+	# culture/faith/rite copied from the capital of c_BOR_waringin (barony became its own county)
+	culture = malay
+	rite = shaivism
 	holding = church_holding
 
 	867.1.1 = {
@@ -410,7 +431,10 @@
 }
 ####b_BOR_Seruyan
 11127 = { #BOR_SERUYAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_waringin (barony became its own county)
+	culture = malay
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ##d_BOR_barune
 ###c_BOR_brunei
@@ -480,6 +504,9 @@
 }
 ####b_BOR_Papar
 11101 = { #BOR_PAPAR
+	# culture/faith/rite copied from the capital of c_BOR_brunei (barony became its own county)
+	culture = dayak
+	rite = shaivism
 	holding = city_holding
 
 	867.1.1 = {
@@ -511,11 +538,17 @@
 }
 ####b_BOR_Seria
 11103 = { #BOR_SERIA
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_brunei (barony became its own county)
+	culture = dayak
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ####b_BOR_Punan
 11104 = { #BOR_PUNAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_brunei (barony became its own county)
+	culture = dayak
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ###c_BOR_kudat
 ####b_BOR_Kudat
@@ -573,15 +606,24 @@
 }
 ####b_BOR_Marudu
 11161 = { #BOR_MARUDU
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_kudat (barony became its own county)
+	culture = dayak
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ####b_BOR_Kinabatangan
 11160 = { #BOR_KINABATANGAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_kudat (barony became its own county)
+	culture = dayak
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ####b_BOR_Ranau
 11162 = { #BOR_RANAU
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_kudat (barony became its own county)
+	culture = dayak
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ###c_BOR_lahad_datu
 ####b_BOR_Lahad_Datu
@@ -639,11 +681,17 @@
 }
 ####b_BOR_Tawau
 11156 = { #BOR_TAWAU
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_lahad_datu (barony became its own county)
+	culture = dayak
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ####b_BOR_Sibutu
 11157 = { #BOR_SIBUTU
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_lahad_datu (barony became its own county)
+	culture = dayak
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ###c_BOR_menjelutung
 ####b_BOR_Tarakan
@@ -683,7 +731,10 @@
 }
 ####b_BOR_Kadazan
 11159 = { #BOR_KADAZAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_menjelutung (barony became its own county)
+	culture = dayak
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ###c_BOR_nabawan
 ####b_BOR_Dusun
@@ -723,7 +774,10 @@
 }
 ####b_BOR_Selamban
 11154 = { #BOR_SELAMBAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_nabawan (barony became its own county)
+	culture = dayak
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ##d_BOR_santubong
 ###c_BOR_santubong
@@ -785,7 +839,10 @@
 }
 ####b_BOR_Sedu
 11117 = { #BOR_SEDU
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_santubong (barony became its own county)
+	culture = dayak
+	rite = mahayana
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
 		holding = church_holding
@@ -809,11 +866,17 @@
 }
 ####b_BOR_Sigalang
 11111 = { #BOR_SIGALANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_santubong (barony became its own county)
+	culture = dayak
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_BOR_Kanowit
 11112 = { #BOR_KANOWIT
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_santubong (barony became its own county)
+	culture = dayak
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_BOR_iban
 ####b_BOR_Sibu
@@ -875,11 +938,17 @@
 }
 ####b_BOR_Melano
 11109 = { #BOR_MELANO
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_iban (barony became its own county)
+	culture = dayak
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_BOR_Bintulu
 11106 = { #BOR_BINTULU
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_iban (barony became its own county)
+	culture = dayak
+	rite = mahayana
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
 		holding = church_holding
@@ -899,7 +968,10 @@
 }
 ####b_BOR_Miri
 11105 = { #BOR_MIRI
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_iban (barony became its own county)
+	culture = dayak
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_BOR_rajang
 ####b_BOR_Long
@@ -943,7 +1015,10 @@
 }
 ####b_BOR_Rajang_Atas
 11107 = { #BOR_RAJANG_ATAS
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_rajang (barony became its own county)
+	culture = dayak
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ###c_BOR_tanah_taman
 ####b_BOR_Tanah_Taman
@@ -984,7 +1059,10 @@
 }
 ####b_BOR_Malu
 11113 = { #BOR_MALU
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_tanah_taman (barony became its own county)
+	culture = dayak
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ##d_BOR_nan_sarunai
 ###c_BOR_banjar
@@ -1048,15 +1126,24 @@
 }
 ####b_BOR_Katingan
 11132 = { #BOR_KATINGAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_banjar (barony became its own county)
+	culture = dayak
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ####b_BOR_Kota_Raden
 11139 = { #BOR_KOTA_RADEN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_banjar (barony became its own county)
+	culture = dayak
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ####b_BOR_Kapuas
 11133 = { #BOR_KAPUAS
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_banjar (barony became its own county)
+	culture = dayak
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ###c_BOR_tabalung
 ####b_BOR_Pasir
@@ -1119,9 +1206,13 @@
 }
 ####b_BOR_Sepunang
 11141 = { #BOR_SEPUNANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_tabalung (barony became its own county)
+	culture = dayak
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
+		rite = shaivism
 		holding = city_holding
 		districts = {
 		}
@@ -1139,7 +1230,13 @@
 }
 ####b_BOR_Tunkaren
 11140 = { #BOR_TUNKAREN
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_tabalung (barony became its own county)
+	culture = dayak
+	rite = kaharingan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = shaivism
+	}
 }
 ###c_BOR_taiao
 ####b_BOR_Taiao
@@ -1197,9 +1294,13 @@
 }
 ####b_BOR_Kaburo
 11137 = { #BOR_KABURO
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_taiao (barony became its own county)
+	culture = dayak
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
+		rite = shaivism
 		holding = church_holding
 		districts = {
 		}
@@ -1213,7 +1314,13 @@
 }
 ####b_BOR_Laut
 11136 = { #BOR_LAUT
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_taiao (barony became its own county)
+	culture = dayak
+	rite = kaharingan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = shaivism
+	}
 }
 ###c_BOR_sampit
 ####b_BOR_Sampit
@@ -1255,11 +1362,17 @@
 }
 ####b_BOR_Pembuang
 11130 = { #BOR_PEMBUANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_sampit (barony became its own county)
+	culture = dayak
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ####b_BOR_Sebangau
 11131 = { #BOR_SEBANGAU
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_sampit (barony became its own county)
+	culture = dayak
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ##d_BOR_kutai
 ###c_BOR_martapura
@@ -1322,6 +1435,9 @@
 }
 ####b_BOR_Pemarangan
 11143 = { #BOR_PEMARANGAN
+	# culture/faith/rite copied from the capital of c_BOR_martapura (barony became its own county)
+	culture = dayak
+	rite = shaivism
 	holding = church_holding
 
 	867.1.1 = {
@@ -1358,6 +1474,9 @@
 }
 ####b_BOR_Kutai_Loman
 11144 = { #BOR_KUTAI_LOMAN
+	# culture/faith/rite copied from the capital of c_BOR_martapura (barony became its own county)
+	culture = dayak
+	rite = shaivism
 
 	holding = church_holding
 
@@ -1386,7 +1505,10 @@
 }
 ####b_BOR_Bontang
 11145 = { #BOR_BONTANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_martapura (barony became its own county)
+	culture = dayak
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ###c_BOR_kutai_utara
 ####b_BOR_Sangkulirang
@@ -1443,11 +1565,17 @@
 }
 ####b_BOR_Sangkira
 11149 = { #BOR_SANGKIRA
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_kutai_utara (barony became its own county)
+	culture = dayak
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ####b_BOR_Muara_Wehea
 11148 = { #BOR_MUARA_WEHEA
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_kutai_utara (barony became its own county)
+	culture = dayak
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ###c_BOR_berau
 ####b_BOR_Tapean
@@ -1508,11 +1636,17 @@
 }
 ####b_BOR_Sambiliong
 11151 = { #BOR_SAMBILIONG
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_berau (barony became its own county)
+	culture = dayak
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ####b_BOR_Tanjung_Selor
 11153 = { #BOR_TANJUNG_SELOR
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_berau (barony became its own county)
+	culture = dayak
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ###c_BOR_kutai_jauh
 ####b_BOR_Badak
@@ -1552,5 +1686,8 @@
 }
 ####b_BOR_Melak
 11147 = { #BOR_MELAK
-	holding = none
+	# culture/faith/rite copied from the capital of c_BOR_kutai_jauh (barony became its own county)
+	culture = dayak
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }

@@ -3,6 +3,8 @@
 ###c_kamru
 ####b_nako
 9044 = {
+	# culture/faith/rite copied from the capital of c_kamru (barony became its own county)
+	culture = zhangzhung
 	rite = old_bon
 	# Misc
 
@@ -19,6 +21,7 @@
 		rite = lamaism
 	}
 	1066.1.1 = {
+		rite = lamaism
 		districts = {
 			district = {
 				type = villages_district
@@ -44,6 +47,8 @@
 ###c_dhankar
 ####b_tabo
 9045 = {
+	# culture/faith/rite copied from the capital of c_dhankar (barony became its own county)
+	culture = zhangzhung
 	rite = old_bon
 	# Misc
 
@@ -57,9 +62,11 @@
 	}
 
 	975.1.1 = {
+		culture = bodpa
 		rite = lamaism
 	}
 	1066.1.1 = {
+		rite = lamaism
 		districts = {
 		}
 	}
@@ -141,6 +148,9 @@
 }
 ####b_kardang
 9047 = {
+	# culture/faith/rite copied from the capital of c_dhankar (barony became its own county)
+	culture = zhangzhung
+	rite = bon
 	# Misc
 
 	holding = city_holding
@@ -153,7 +163,12 @@
 		}
 	}
 
+	975.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
 	1066.1.1 = {
+		rite = lamaism
 		districts = {
 		}
 	}
@@ -171,6 +186,8 @@
 ###c_kamru
 ####b_poo
 9048 = {
+	# culture/faith/rite copied from the capital of c_kamru (barony became its own county)
+	culture = zhangzhung
 	rite = old_bon
 	# Misc
 
@@ -188,6 +205,7 @@
 		rite = lamaism
 	}
 	1066.1.1 = {
+		rite = lamaism
 		districts = {
 		}
 	}
@@ -211,6 +229,9 @@
 }
 ####b_kalpa
 9049 = {
+	# culture/faith/rite copied from the capital of c_kamru (barony became its own county)
+	culture = zhangzhung
+	rite = shaivism
 	# Misc
 
 	holding = church_holding
@@ -224,6 +245,7 @@
 	}
 
 	1066.1.1 = {
+		rite = lamaism
 		districts = {
 		}
 	}
@@ -321,6 +343,8 @@
 ###c_tsaparang
 ####b_trashigang
 9051 = {
+	# culture/faith/rite copied from the capital of c_tsaparang (barony became its own county)
+	culture = zhangzhung
 	rite = old_bon
 	# Misc
 
@@ -334,10 +358,15 @@
 		}
 	}
 
+	912.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
 	975.1.1 = {
 		rite = lamaism
 	}
 	1066.1.1 = {
+		rite = lamaism
 		districts = {
 		}
 	}
@@ -418,6 +447,9 @@
 }
 ####b_tholing
 9053 = {
+	# culture/faith/rite copied from the capital of c_tsaparang (barony became its own county)
+	culture = zhangzhung
+	rite = bon
 	# Misc
 
 	holding = church_holding
@@ -430,7 +462,12 @@
 		}
 	}
 
+	912.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
 	1066.1.1 = {
+		rite = lamaism
 		districts = {
 		}
 	}
@@ -457,6 +494,9 @@
 }
 ####b_busin
 9054 = {
+	# culture/faith/rite copied from the capital of c_tsaparang (barony became its own county)
+	culture = zhangzhung
+	rite = bon
 	# Misc
 
 	holding = castle_holding
@@ -469,7 +509,12 @@
 		}
 	}
 
+	912.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
 	1066.1.1 = {
+		rite = lamaism
 		districts = {
 		}
 	}
@@ -601,12 +646,22 @@
 }
 ####b_zoco
 9057 = {
+	# culture/faith/rite copied from the capital of c_gar (barony became its own county)
+	culture = zhangzhung
+	rite = bon
 	# Misc
 
-	holding = none #nomad
+	holding = castle_holding # formerly empty |nomad
 
 	# History
 
+	975.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
+	1066.1.1 = {
+		rite = lamaism
+	}
 }
 ###c_gegyai
 ####b_gegyai
@@ -660,21 +715,35 @@
 }
 ####b_xungba
 9059 = {
+	# culture/faith/rite copied from the capital of c_gegyai (barony became its own county)
+	culture = zhangzhung
+	rite = bon
 	# Misc
 
-	holding = none #nomad
+	holding = castle_holding # formerly empty |nomad
 
 	# History
 
+	1250.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
 }
 ####b_chaka
 9060 = {
+	# culture/faith/rite copied from the capital of c_gegyai (barony became its own county)
+	culture = zhangzhung
+	rite = bon
 	# Misc
 
-	holding = none #nomad
+	holding = castle_holding # formerly empty |nomad
 
 	# History
 
+	1250.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
 }
 ###c_gerze
 ####b_gerze
@@ -727,12 +796,19 @@
 }
 ####b_dongco
 9062 = {
+	# culture/faith/rite copied from the capital of c_gerze (barony became its own county)
+	culture = zhangzhung
+	rite = bon
 	# Misc
 
-	holding = none #nomad
+	holding = castle_holding # formerly empty |nomad
 
 	# History
 
+	1250.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
 }
 ###c_gomoco
 ####b_gomoco
@@ -786,13 +862,19 @@
 ###c_gerze
 ####b_chagboco
 9064 = {
+	# culture/faith/rite copied from the capital of c_gerze (barony became its own county)
+	culture = zhangzhung
 	rite = old_bon
 	# Misc
 
-	holding = none #nomad
+	holding = castle_holding # formerly empty |nomad
 
 	# History
 
+	1250.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
 	1300.1.1 = {
 		rite = lamaism
 	}
@@ -800,14 +882,17 @@
 ###c_gomoco
 ####b_burogco
 9065 = {
+	# culture/faith/rite copied from the capital of c_gomoco (barony became its own county)
+	culture = zhangzhung
 	rite = old_bon
 	# Misc
 
-	holding = none #nomad
+	holding = castle_holding # formerly empty |nomad
 
 	# History
 
 	1300.1.1 = {
+		culture = bodpa
 		rite = lamaism
 	}
 }
@@ -878,6 +963,8 @@
 ###c_purang
 ####b_simbiling
 9067 = {
+	# culture/faith/rite copied from the capital of c_purang (barony became its own county)
+	culture = zhangzhung
 	rite = old_bon
 	# Misc
 
@@ -892,9 +979,11 @@
 	}
 
 	912.1.1 = {
+		culture = bodpa
 		rite = lamaism
 	}
 	1066.1.1 = {
+		rite = lamaism
 		districts = {
 		}
 	}
@@ -972,6 +1061,9 @@
 }
 ####b_hor
 9069 = {
+	# culture/faith/rite copied from the capital of c_purang (barony became its own county)
+	culture = zhangzhung
+	rite = bon
 	# Misc
 
 	holding = city_holding
@@ -983,7 +1075,12 @@
 		}
 	}
 
+	912.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
 	1066.1.1 = {
+		rite = lamaism
 		districts = {
 			district = {
 				type = villages_district
@@ -1058,16 +1155,34 @@
 }
 ####b_argogco
 9071 = {
+	# culture/faith/rite copied from the capital of c_cuonaco (barony became its own county)
+	culture = zhangzhung
+	rite = bon
 	# Misc
 
-	holding = none #nomad
+	holding = castle_holding # formerly empty |nomad
 
 	# History
 
+	1050.1.1 = {
+		rite = bon
+	}
+	1066.1.1 = {
+		rite = bon
+	}
+	1100.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
+	1178.1.1 = {
+		rite = lamaism
+	}
 }
 ###c_lunggar
 ####b_ringtor
 9072 = {
+	# culture/faith/rite copied from the capital of c_lunggar (barony became its own county)
+	culture = zhangzhung
 	rite = old_bon
 	# Misc
 
@@ -1087,6 +1202,7 @@
 		rite = bon
 	}
 	1066.1.1 = {
+		rite = bon
 		districts = {
 		}
 	}
@@ -1103,11 +1219,15 @@
 	}
 
 	1250.1.1 = {
+		culture = bodpa
 		rite = lamaism
 	}
 }
 ####b_barma
 9073 = {
+	# culture/faith/rite copied from the capital of c_lunggar (barony became its own county)
+	culture = zhangzhung
+	rite = bon
 	# Misc
 
 	holding = church_holding
@@ -1119,7 +1239,11 @@
 		}
 	}
 
+	1050.1.1 = {
+		rite = bon
+	}
 	1066.1.1 = {
+		rite = bon
 		districts = {
 		}
 	}
@@ -1144,6 +1268,10 @@
 		}
 	}
 
+	1250.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
 }
 ####b_lunggar
 9074 = {
@@ -1275,6 +1403,9 @@
 }
 ####b_baryang
 9076 = {
+	# culture/faith/rite copied from the capital of c_zhongba (barony became its own county)
+	culture = zhangzhung
+	rite = bon
 	# Misc
 
 	holding = city_holding
@@ -1287,7 +1418,12 @@
 		}
 	}
 
+	912.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
 	1066.1.1 = {
+		rite = lamaism
 		districts = {
 		}
 	}
@@ -1307,6 +1443,9 @@
 }
 ####b_penchi
 9077 = {
+	# culture/faith/rite copied from the capital of c_zhongba (barony became its own county)
+	culture = zhangzhung
+	rite = bon
 	# Misc
 
 	holding = church_holding
@@ -1319,7 +1458,12 @@
 		}
 	}
 
+	912.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
 	1066.1.1 = {
+		rite = lamaism
 		districts = {
 		}
 	}
@@ -1340,6 +1484,9 @@
 }
 ####b_yagra
 9078 = {
+	# culture/faith/rite copied from the capital of c_zhongba (barony became its own county)
+	culture = zhangzhung
+	rite = bon
 	# Misc
 
 	holding = castle_holding
@@ -1352,7 +1499,12 @@
 		}
 	}
 
+	912.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
 	1066.1.1 = {
+		rite = lamaism
 		districts = {
 		}
 	}
@@ -1425,6 +1577,9 @@
 }
 ####b_muktinath
 9080 = {
+	# culture/faith/rite copied from the capital of c_manthang (barony became its own county)
+	culture = tsangpa
+	rite = bon
 	# Misc
 
 	holding = church_holding
@@ -1462,10 +1617,12 @@
 ###c_coqen
 ####b_gyesarco
 9084 = {
+	# culture/faith/rite copied from the capital of c_coqen (barony became its own county)
+	culture = zhangzhung
 	rite = old_bon
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -1473,6 +1630,7 @@
 		rite = bon
 	}
 	1066.1.1 = {
+		rite = bon
 		holding = city_holding
 		districts = {
 			district = {
@@ -1494,12 +1652,15 @@
 	}
 
 	1250.1.1 = {
+		culture = bodpa
 		rite = lamaism
 	}
 }
 ###c_manthang
 ####b_dolpo
 9085 = {
+	# culture/faith/rite copied from the capital of c_manthang (barony became its own county)
+	culture = tsangpa
 	rite = old_bon
 	# Misc
 
@@ -1535,6 +1696,8 @@
 ###c_kyunglung
 ####b_monicer
 9086 = {
+	# culture/faith/rite copied from the capital of c_kyunglung (barony became its own county)
+	culture = zhangzhung
 	rite = old_bon
 	# Misc
 
@@ -1547,10 +1710,17 @@
 		}
 	}
 
+	912.1.1 = {
+		culture = bodpa
+	}
 	975.1.1 = {
 		rite = lamaism
 	}
+	1050.1.1 = {
+		rite = bon
+	}
 	1066.1.1 = {
+		rite = bon
 		districts = {
 		}
 	}
@@ -1580,6 +1750,8 @@
 ###c_coqen
 ####b_qulho
 9202 = {
+	# culture/faith/rite copied from the capital of c_coqen (barony became its own county)
+	culture = zhangzhung
 	rite = old_bon
 	# Misc
 
@@ -1596,6 +1768,7 @@
 		rite = bon
 	}
 	1066.1.1 = {
+		rite = bon
 		districts = {
 		}
 	}
@@ -1617,6 +1790,7 @@
 	}
 
 	1250.1.1 = {
+		culture = bodpa
 		rite = lamaism
 	}
 }

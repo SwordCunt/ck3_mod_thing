@@ -57,15 +57,24 @@
 }
 ####b_terom
 5889 = { #TEROM (Can be found on XIIth map of Muscovy, more or less north and/or east of Tyumen)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tyumen (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_turinsk
 5888 = { #TURINSK
-	holding = none
+	# culture/faith/rite copied from the capital of c_tyumen (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_shantoskoye
 5887 = { #SHANTOSKOYE (mostly placeholder)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tyumen (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_laia
 ####b_laia
@@ -105,11 +114,17 @@
 }
 ####b_tagil
 5884 = { #TAGIL
-	holding = none
+	# culture/faith/rite copied from the capital of c_laia (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_deriabinskoye
 5886 = { #DERIABINSKOYE (Can be found on XIXth Russian Empire maps, province of Perm, east of "Werkhotourie")
-	holding = none
+	# culture/faith/rite copied from the capital of c_laia (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_tabary
 ####b_tabary
@@ -166,11 +181,17 @@
 }
 ####b_tura_kala
 5881 = { #TURA_KALA (mostly placeholder)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tabary (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_oblacas
 5883 = { #OBLACAS (Can be found on XIIth map of Muscovy, more or less at the confuluence of Ob and Sossa (probably Sosva) rivers)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tabary (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_neramkary
 ####b_neramkary
@@ -210,7 +231,10 @@
 }
 ####b_verkhoturye
 5880 = { #VERKHOTURYE
-	holding = none
+	# culture/faith/rite copied from the capital of c_neramkary (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_konda
 ###c_tselym_dalyn
@@ -252,11 +276,17 @@
 }
 ####b_chukas_vosh
 5877 = { #CHUKAS_VOSH (Can be found as a settlement in the east of Konda province of Yugra)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tselym_dalyn (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_topar_vosh
 5878 = { #TOPAR_VOSH (Can be found as a settlement in the east of Konda province of Yugra)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tselym_dalyn (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_kharam-vosh
 ####b_kharam-vosh
@@ -346,7 +376,10 @@
 }
 ####b_kandiskaya
 5869 = { #KANDISKAYA (ficitonal, named after lake of the same name)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kartauzh (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_pelym
 ###c_pelym
@@ -387,11 +420,17 @@
 }
 ####b_sosva
 5872 = { #SOSVA (ficitonal, named after river of the same name)
-	holding = none
+	# culture/faith/rite copied from the capital of c_pelym (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_totkarak
 5873 = { #TOTKARAK
-	holding = none
+	# culture/faith/rite copied from the capital of c_pelym (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_koshuki
 ####b_koshuki
@@ -431,11 +470,17 @@
 }
 ####b_alymka
 5875 = { #ALYMKA (ficitonal, named after lake of the same name)
-	holding = none
+	# culture/faith/rite copied from the capital of c_koshuki (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_chalbych
 5876 = { #CHALBYCH (ficitonal, named after lake of the same name)
-	holding = none
+	# culture/faith/rite copied from the capital of c_koshuki (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_kazym
 ###c_kazym
@@ -481,7 +526,10 @@
 }
 ####b_yugan
 5896 = { #YUGAN (River of the same name (Bolshoy Yugan), east of Surgut)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kazym (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_sosva
 ####b_sukhorukova
@@ -538,7 +586,10 @@
 }
 ####b_belogorye
 5866 = { #BELOGORYE (Mostly placeholder)
-	holding = none
+	# culture/faith/rite copied from the capital of c_sosva (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_koda
 ####b_nizyani
@@ -578,9 +629,15 @@
 }
 ####b_atlym
 5898 = { #ATLYM (Can be found as several settlements (Big and Little Atlym) in the east of Koda province of Yugra)
-	holding = none
+	# culture/faith/rite copied from the capital of c_koda (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_karymkary
 5899 = { #KARYMKARY
-	holding = none
+	# culture/faith/rite copied from the capital of c_koda (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }

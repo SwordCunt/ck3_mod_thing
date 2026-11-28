@@ -313,7 +313,301 @@ c_zadar = {
 	}
 }
 
+# c_nin FORMERLY IN c_zadar (barony b_nin became its own county; history copied from c_zadar)
+c_nin = {
+	536.7.1 = {
+		liege = "d_dalmatia"
+	}
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		holder = 145120
+	}
+	1066.1.2 = {
+		holder = 32591
+	}
+	1089.1.1 = {
+		holder = 32592
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		liege = "k_hungary"
+	}
+	1171.1.1 = {
+		holder = 182013
+		liege = k_venice
+		government = republic_government
+	}
+	1183.9.24 = {
+		liege = "d_dalmatia"
+	}
+	1184.1.1 = {
+		holder = 220002
+	}
+	1185.1.1 = {
+		holder = 32597
+	}
+	1197.1.1 = {
+		holder = 32605
+	}
+	1202.1.1 = {
+		liege = "k_venice"
+	}
+	1238.1.1 = {
+		holder = 32610
+	}
+	1274.1.1 = {
+		holder = 32618
+	}
+	1302.1.1 = {
+		holder = 470003
+	}
+}
+
+# c_biograd FORMERLY IN c_zadar (barony b_biograd became its own county; history copied from c_zadar)
+c_biograd = {
+	536.7.1 = {
+		liege = "d_dalmatia"
+	}
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		holder = 145120
+	}
+	1066.1.2 = {
+		holder = 32591
+	}
+	1089.1.1 = {
+		holder = 32592
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		liege = "k_hungary"
+	}
+	1171.1.1 = {
+		holder = 182013
+		liege = k_venice
+		government = republic_government
+	}
+	1183.9.24 = {
+		liege = "d_dalmatia"
+	}
+	1184.1.1 = {
+		holder = 220002
+	}
+	1185.1.1 = {
+		holder = 32597
+	}
+	1197.1.1 = {
+		holder = 32605
+	}
+	1202.1.1 = {
+		liege = "k_venice"
+	}
+	1238.1.1 = {
+		holder = 32610
+	}
+	1274.1.1 = {
+		holder = 32618
+	}
+	1302.1.1 = {
+		holder = 470003
+	}
+}
+
+# c_obrovac FORMERLY IN c_zadar (barony b_obrovac became its own county; history copied from c_zadar)
+c_obrovac = {
+	536.7.1 = {
+		liege = "d_dalmatia"
+	}
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		holder = 145120
+	}
+	1066.1.2 = {
+		holder = 32591
+	}
+	1089.1.1 = {
+		holder = 32592
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		liege = "k_hungary"
+	}
+	1171.1.1 = {
+		holder = 182013
+		liege = k_venice
+		government = republic_government
+	}
+	1183.9.24 = {
+		liege = "d_dalmatia"
+	}
+	1184.1.1 = {
+		holder = 220002
+	}
+	1185.1.1 = {
+		holder = 32597
+	}
+	1197.1.1 = {
+		holder = 32605
+	}
+	1202.1.1 = {
+		liege = "k_venice"
+	}
+	1238.1.1 = {
+		holder = 32610
+	}
+	1274.1.1 = {
+		holder = 32618
+	}
+	1302.1.1 = {
+		holder = 470003
+	}
+}
+
 c_knin = {
+	536.7.1 = {
+		liege = "d_dalmatia"
+	}
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		#holder = 145120
+		holder = 167855
+	}
+	1066.1.2 = {
+		holder = 32591
+	}
+	1089.1.1 = {
+		holder = 32592
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		liege = k_hungary
+	}
+	1183.9.24 = {
+		liege = "d_dalmatia"
+	}
+	1184.1.1 = {
+		holder = 220002
+	}
+	1185.1.1 = {
+		holder = 32597
+	}
+	1197.1.1 = {
+		holder = 32605
+	}
+	1202.1.1 = {
+		liege = "k_venice"
+	}
+	1238.1.1 = {
+		holder = 32610
+	}
+	1274.1.1 = {
+		holder = 32618
+	}
+	1302.1.1 = {
+		holder = 470003
+	}
+
+}
+
+# c_bribir FORMERLY IN c_knin (barony b_bribir became its own county; history copied from c_knin)
+c_bribir = {
+	536.7.1 = {
+		liege = "d_dalmatia"
+	}
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		#holder = 145120
+		holder = 167855
+	}
+	1066.1.2 = {
+		holder = 32591
+	}
+	1089.1.1 = {
+		holder = 32592
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		liege = k_hungary
+	}
+	1183.9.24 = {
+		liege = "d_dalmatia"
+	}
+	1184.1.1 = {
+		holder = 220002
+	}
+	1185.1.1 = {
+		holder = 32597
+	}
+	1197.1.1 = {
+		holder = 32605
+	}
+	1202.1.1 = {
+		liege = "k_venice"
+	}
+	1238.1.1 = {
+		holder = 32610
+	}
+	1274.1.1 = {
+		holder = 32618
+	}
+	1302.1.1 = {
+		holder = 470003
+	}
+
+}
+
+# c_sibenik FORMERLY IN c_knin (barony b_sibenik became its own county; history copied from c_knin)
+c_sibenik = {
 	536.7.1 = {
 		liege = "d_dalmatia"
 	}
@@ -460,7 +754,339 @@ c_cetina = {
 	}
 }
 
+# c_split FORMERLY IN c_cetina (barony b_split became its own county; history copied from c_cetina)
+c_split = {
+	536.7.1 = {
+		liege = "d_dalmatia"
+	}
+	
+	
+	760.1.1 = {
+		holder = 145850
+	}
+	
+	
+	857.1.1 = {
+		holder = 145199
+	}
+	
+	
+	1066.1.1 = {
+		holder = 8622
+	}
+	
+	
+	1075.1.1 = {
+		holder = 8628
+	}
+	
+	
+	1089.1.1 = {
+		holder = 8626
+	}
+	
+	
+	1090.1.1 = {
+		holder = 475
+	}
+	
+	
+	1091.1.1 = {
+		holder = 474
+	}
+	
+	
+	1093.1.1 = {
+		holder = 20381
+	}
+	
+	
+	1097.1.1 = {
+		holder = 480
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1172.3.4 = {
+		holder = doukas_2 # Konstantinos Doukas
+	}
+	# Subic dynasty
+	
+	1183.9.24 = {
+		holder = 32596
+	}
+	1224.1.1 = {
+		holder = 32604
+	}
+	1235.1.1 = {
+		holder = 32608
+	}
+	1300.1.1 = {
+		holder = 32619
+	}
+	1304.1.1 = {
+		holder = 470002
+	}
+	1327.1.1 = {
+		liege = "k_venice"
+	}
+	
+	1330.1.1 = {
+		holder = 470004
+	}
+}
+
+# c_solin FORMERLY IN c_cetina (barony b_solin became its own county; history copied from c_cetina)
+c_solin = {
+	536.7.1 = {
+		liege = "d_dalmatia"
+	}
+	
+	
+	760.1.1 = {
+		holder = 145850
+	}
+	
+	
+	857.1.1 = {
+		holder = 145199
+	}
+	
+	
+	1066.1.1 = {
+		holder = 8622
+	}
+	
+	
+	1075.1.1 = {
+		holder = 8628
+	}
+	
+	
+	1089.1.1 = {
+		holder = 8626
+	}
+	
+	
+	1090.1.1 = {
+		holder = 475
+	}
+	
+	
+	1091.1.1 = {
+		holder = 474
+	}
+	
+	
+	1093.1.1 = {
+		holder = 20381
+	}
+	
+	
+	1097.1.1 = {
+		holder = 480
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1172.3.4 = {
+		holder = doukas_2 # Konstantinos Doukas
+	}
+	# Subic dynasty
+	
+	1183.9.24 = {
+		holder = 32596
+	}
+	1224.1.1 = {
+		holder = 32604
+	}
+	1235.1.1 = {
+		holder = 32608
+	}
+	1300.1.1 = {
+		holder = 32619
+	}
+	1304.1.1 = {
+		holder = 470002
+	}
+	1327.1.1 = {
+		liege = "k_venice"
+	}
+	
+	1330.1.1 = {
+		holder = 470004
+	}
+}
+
 c_pagania = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	867.1.1 = {
+		liege = 0
+		holder = 303448	#Fictional Gjin
+	}
+	1066.1.1 = {
+		liege = "d_dalmatia"
+	}
+	1066.1.1 = {
+		holder = 8622
+	}
+	1075.1.1 = {
+		holder = 8628
+	}
+	1089.1.1 = {
+		holder = 8626
+	}
+	1090.1.1 = {
+		holder = 475
+	}
+	1091.1.1 = {
+		holder = 474
+	}
+	1093.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 480
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1172.3.4 = {
+		holder = doukas_2 # Konstantinos Doukas
+	}
+	1183.9.24 = {
+		holder = 32595
+	}
+	1229.1.1 = {
+		holder = 32611
+	}
+	1270.1.1 = {
+		holder = 470001
+	}
+	1299.1.1 = {
+		holder = 470000
+	}
+	1304.1.1 = {
+		holder = 470001
+	}
+	1312.5.1 = {
+		holder = 32625
+	}
+	1322.1.1 = {
+		liege = "d_bosna"
+	}
+	1322.1.1 = {
+		holder = 468800
+	}
+}
+
+# c_omis FORMERLY IN c_pagania (barony b_omis became its own county; history copied from c_pagania)
+c_omis = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	867.1.1 = {
+		liege = 0
+		holder = 303448	#Fictional Gjin
+	}
+	1066.1.1 = {
+		liege = "d_dalmatia"
+	}
+	1066.1.1 = {
+		holder = 8622
+	}
+	1075.1.1 = {
+		holder = 8628
+	}
+	1089.1.1 = {
+		holder = 8626
+	}
+	1090.1.1 = {
+		holder = 475
+	}
+	1091.1.1 = {
+		holder = 474
+	}
+	1093.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 480
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1172.3.4 = {
+		holder = doukas_2 # Konstantinos Doukas
+	}
+	1183.9.24 = {
+		holder = 32595
+	}
+	1229.1.1 = {
+		holder = 32611
+	}
+	1270.1.1 = {
+		holder = 470001
+	}
+	1299.1.1 = {
+		holder = 470000
+	}
+	1304.1.1 = {
+		holder = 470001
+	}
+	1312.5.1 = {
+		holder = 32625
+	}
+	1322.1.1 = {
+		liege = "d_bosna"
+	}
+	1322.1.1 = {
+		holder = 468800
+	}
+}
+
+# c_hvar FORMERLY IN c_pagania (barony b_hvar became its own county; history copied from c_pagania)
+c_hvar = {
 	867.1.1 = { change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 11 }
 	1178.1.1 = { change_prosperity_level = 24 }
@@ -754,6 +1380,124 @@ c_gacka = {
 	}
 }
 
+# c_brinje FORMERLY IN c_gacka (barony b_brinje became its own county; history copied from c_gacka)
+c_brinje = {
+	536.7.1 = {
+		liege = "d_croatia"
+	}
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		#holder = 145120
+		holder = 167856
+	}
+	1066.1.2 = {
+		holder = 32590
+	}
+	1070.1.1 = {
+		holder = 32591
+	}
+	1089.1.1 = {
+		holder = 32592
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		liege = "k_venice"
+	}
+	1183.9.24 = {
+		liege = "d_dalmatia"
+	}
+	1184.1.1 = {
+		holder = 220002
+	}
+	1185.1.1 = {
+		holder = 32597
+	}
+	1197.1.1 = {
+		holder = 32605
+	}
+	1202.1.1 = {
+		liege = "k_venice"
+	}
+	1238.1.1 = {
+		holder = 32610
+	}
+	1274.1.1 = {
+		holder = 32618
+	}
+	1302.1.1 = {
+		holder = 470003
+	}
+}
+
+# c_rijeka FORMERLY IN c_gacka (barony b_rijeka became its own county; history copied from c_gacka)
+c_rijeka = {
+	536.7.1 = {
+		liege = "d_croatia"
+	}
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		#holder = 145120
+		holder = 167856
+	}
+	1066.1.2 = {
+		holder = 32590
+	}
+	1070.1.1 = {
+		holder = 32591
+	}
+	1089.1.1 = {
+		holder = 32592
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		liege = "k_venice"
+	}
+	1183.9.24 = {
+		liege = "d_dalmatia"
+	}
+	1184.1.1 = {
+		holder = 220002
+	}
+	1185.1.1 = {
+		holder = 32597
+	}
+	1197.1.1 = {
+		holder = 32605
+	}
+	1202.1.1 = {
+		liege = "k_venice"
+	}
+	1238.1.1 = {
+		holder = 32610
+	}
+	1274.1.1 = {
+		holder = 32618
+	}
+	1302.1.1 = {
+		holder = 470003
+	}
+}
+
 
 c_lika = {
 	536.7.1 = {
@@ -813,8 +1557,282 @@ c_lika = {
 	}
 }
 
+# c_bag FORMERLY IN c_lika (barony b_bag became its own county; history copied from c_lika)
+c_bag = {
+	536.7.1 = {
+		liege = "d_dalmatia"
+	}
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		#holder = 145120
+		holder = 167855
+	}
+	1066.1.2 = {
+		holder = 32590
+	}
+	1070.1.1 = {
+		holder = 32591
+	}
+	1089.1.1 = {
+		holder = 32592
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		liege = "k_venice"
+	}
+	1183.9.24 = {
+		liege = "d_dalmatia"
+	}
+	1184.1.1 = {
+		holder = 220002
+	}
+	1185.1.1 = {
+		holder = 32597
+	}
+	1197.1.1 = {
+		holder = 32605
+	}
+	1202.1.1 = {
+		liege = "k_venice"
+	}
+	1238.1.1 = {
+		holder = 32610
+	}
+	1274.1.1 = {
+		holder = 32618
+	}
+	1302.1.1 = {
+		holder = 470003
+	}
+}
+
+# c_udbina FORMERLY IN c_lika (barony b_udbina became its own county; history copied from c_lika)
+c_udbina = {
+	536.7.1 = {
+		liege = "d_dalmatia"
+	}
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		#holder = 145120
+		holder = 167855
+	}
+	1066.1.2 = {
+		holder = 32590
+	}
+	1070.1.1 = {
+		holder = 32591
+	}
+	1089.1.1 = {
+		holder = 32592
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		liege = "k_venice"
+	}
+	1183.9.24 = {
+		liege = "d_dalmatia"
+	}
+	1184.1.1 = {
+		holder = 220002
+	}
+	1185.1.1 = {
+		holder = 32597
+	}
+	1197.1.1 = {
+		holder = 32605
+	}
+	1202.1.1 = {
+		liege = "k_venice"
+	}
+	1238.1.1 = {
+		holder = 32610
+	}
+	1274.1.1 = {
+		holder = 32618
+	}
+	1302.1.1 = {
+		holder = 470003
+	}
+}
+
+# c_dreznik FORMERLY IN c_lika (barony b_dreznik became its own county; history copied from c_lika)
+c_dreznik = {
+	536.7.1 = {
+		liege = "d_dalmatia"
+	}
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		#holder = 145120
+		holder = 167855
+	}
+	1066.1.2 = {
+		holder = 32590
+	}
+	1070.1.1 = {
+		holder = 32591
+	}
+	1089.1.1 = {
+		holder = 32592
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		liege = "k_venice"
+	}
+	1183.9.24 = {
+		liege = "d_dalmatia"
+	}
+	1184.1.1 = {
+		holder = 220002
+	}
+	1185.1.1 = {
+		holder = 32597
+	}
+	1197.1.1 = {
+		holder = 32605
+	}
+	1202.1.1 = {
+		liege = "k_venice"
+	}
+	1238.1.1 = {
+		holder = 32610
+	}
+	1274.1.1 = {
+		holder = 32618
+	}
+	1302.1.1 = {
+		holder = 470003
+	}
+}
+
 
 c_cherso = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	536.7.1 = {
+		liege = "d_dalmatia"
+	}
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		holder = 145120
+	}
+	1060.1.1 = {
+		holder = 7800
+	}
+	
+	1066.1.1 = {
+		holder = 8626
+	}
+	1075.1.1 = {
+		holder = 8628
+	}
+	1089.1.1 = {
+		holder = 8626
+	}
+	1090.1.1 = {
+		holder = 475
+	}
+	1091.1.1 = {
+		holder = 474
+	}
+	1093.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 93539
+	}
+	1104.1.1 = {
+		holder = 93540
+	}
+	1106.1.1 = {
+		holder = 93541
+	}
+	1107.1.1 = {
+		holder = 93542
+	}
+	1117.1.1 = {
+		holder = 93543
+	}
+	
+	#Frankopan dynasty
+	1131.4.2 = {
+		holder = 219990
+		liege = k_venice
+	}
+	1163.1.1 = {
+		holder = 219991
+	}
+
+	# Michele
+	1172.1.1 = {
+		holder = michele_5 # Leonardo
+		liege = k_venice
+		government = republic_government
+	}
+
+	#Frankopan dynasty
+	1182.1.1 = {
+		holder = 219991
+	}
+	1198.1.1 = {
+		holder = 219992
+	}
+	1209.1.1 = {
+		holder = 32631
+	}
+	1232.1.1 = {
+		holder = 32634
+	}
+	1260.1.1 = {
+		holder = 32635
+	}
+	1262.1.1 = {
+		holder = 32636
+	}
+	1316.1.1 = {
+		holder = 470020
+	}
+	1322.1.1 = {
+		holder = 470021
+	}
+
+}
+
+# c_krk FORMERLY IN c_cherso (barony b_krk became its own county; history copied from c_cherso)
+c_krk = {
 	867.1.1 = { change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 11 }
 	1178.1.1 = { change_prosperity_level = 24 }
@@ -1024,8 +2042,413 @@ c_pset = {
 
 }
 
+# c_krupa FORMERLY IN c_pset (barony b_krupa became its own county; history copied from c_pset)
+c_krupa = {
+	757.1.1 = {
+		liege = "d_croatia"
+		holder = 146008
+	}
+	792.1.1 = {
+		holder = 146007
+	}
+	818.1.1 = {
+		holder = 146006
+	}
+	845.1.1 = {
+		holder = 167855
+	}
+	864.1.1 = {
+		holder = 167857
+	}
+	1066.1.1 = {
+		holder = 8622
+	}
+	1075.1.1 = {
+		holder = 8628
+	}
+	1089.1.1 = {
+		holder = 8626
+	}
+	1090.1.1 = {
+		holder = 475
+	}
+	1091.1.1 = {
+		holder = 474
+	}
+	1093.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 480
+	}
+	1101.1.1 = {
+		holder = 93539
+	}
+	1104.1.1 = {
+		holder = 93540
+	}
+	1106.1.1 = {
+		holder = 93541
+	}
+	1107.1.1 = {
+		holder = 93542
+	}
+	1117.1.1 = {
+		holder = 93543
+	}
+	1141.1.1 = {
+		holder = 34072
+	}
+	1161.1.1 = {
+		holder = 93544
+	}
+	1180.1.1 = {
+		holder = 93545
+	}
+	1183.1.1 = {
+		holder = 93546
+	}
+	1185.1.1 = {
+		holder = 93547
+	}
+	1193.1.1 = {
+		holder = 93548
+	}
+	1195.1.1 = {
+		holder = 93549
+	}
+	1199.1.1 = {
+		holder = 93550
+	}
+	1200.1.1 = {
+		holder = 93552
+	}
+	1203.1.1 = {
+		holder = 93553
+	}
+	1206.1.1 = {
+		holder = 93554
+	}
+	1208.1.1 = {
+		holder = 93555
+	}
+	1209.1.1 = {
+		holder = 70834
+	}
+	1218.1.1 = {
+		holder = 32631
+	}
+	1232.1.1 = {
+		holder = 32634
+	}
+	1260.1.1 = {
+		holder = 32635
+	}
+	1262.1.1 = {
+		holder = 32636
+	}
+	1316.1.1 = {
+		holder = 470020
+	}
+	1322.1.1 = {
+		holder = 32625
+	}
+
+}
+
+# c_pset_barony FORMERLY IN c_pset (barony b_pset became its own county; history copied from c_pset)
+c_pset_barony = {
+	757.1.1 = {
+		liege = "d_croatia"
+		holder = 146008
+	}
+	792.1.1 = {
+		holder = 146007
+	}
+	818.1.1 = {
+		holder = 146006
+	}
+	845.1.1 = {
+		holder = 167855
+	}
+	864.1.1 = {
+		holder = 167857
+	}
+	1066.1.1 = {
+		holder = 8622
+	}
+	1075.1.1 = {
+		holder = 8628
+	}
+	1089.1.1 = {
+		holder = 8626
+	}
+	1090.1.1 = {
+		holder = 475
+	}
+	1091.1.1 = {
+		holder = 474
+	}
+	1093.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 480
+	}
+	1101.1.1 = {
+		holder = 93539
+	}
+	1104.1.1 = {
+		holder = 93540
+	}
+	1106.1.1 = {
+		holder = 93541
+	}
+	1107.1.1 = {
+		holder = 93542
+	}
+	1117.1.1 = {
+		holder = 93543
+	}
+	1141.1.1 = {
+		holder = 34072
+	}
+	1161.1.1 = {
+		holder = 93544
+	}
+	1180.1.1 = {
+		holder = 93545
+	}
+	1183.1.1 = {
+		holder = 93546
+	}
+	1185.1.1 = {
+		holder = 93547
+	}
+	1193.1.1 = {
+		holder = 93548
+	}
+	1195.1.1 = {
+		holder = 93549
+	}
+	1199.1.1 = {
+		holder = 93550
+	}
+	1200.1.1 = {
+		holder = 93552
+	}
+	1203.1.1 = {
+		holder = 93553
+	}
+	1206.1.1 = {
+		holder = 93554
+	}
+	1208.1.1 = {
+		holder = 93555
+	}
+	1209.1.1 = {
+		holder = 70834
+	}
+	1218.1.1 = {
+		holder = 32631
+	}
+	1232.1.1 = {
+		holder = 32634
+	}
+	1260.1.1 = {
+		holder = 32635
+	}
+	1262.1.1 = {
+		holder = 32636
+	}
+	1316.1.1 = {
+		holder = 470020
+	}
+	1322.1.1 = {
+		holder = 32625
+	}
+
+}
+
 
 c_modrus = {
+	536.7.1 = {
+		liege = "d_croatia"
+	}
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		#holder = 145120
+		holder = 167856
+	}
+	1066.1.2 = {
+		holder = 32590
+	}
+	1070.1.1 = {
+		holder = 32591
+	}
+	1089.1.1 = {
+		holder = 32592
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		liege = "k_venice"
+	}
+	1183.9.24 = {
+		liege = "d_dalmatia"
+	}
+	1184.1.1 = {
+		holder = 220002
+	}
+	1185.1.1 = {
+		holder = 32597
+	}
+	1197.1.1 = {
+		holder = 32605
+	}
+	1202.1.1 = {
+		liege = "k_venice"
+	}
+	1238.1.1 = {
+		holder = 32610
+	}
+	1274.1.1 = {
+		holder = 32618
+	}
+	1302.1.1 = {
+		holder = 470003
+	}
+}
+
+# c_okic FORMERLY IN c_modrus (barony b_okic became its own county; history copied from c_modrus)
+c_okic = {
+	536.7.1 = {
+		liege = "d_croatia"
+	}
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		#holder = 145120
+		holder = 167856
+	}
+	1066.1.2 = {
+		holder = 32590
+	}
+	1070.1.1 = {
+		holder = 32591
+	}
+	1089.1.1 = {
+		holder = 32592
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		liege = "k_venice"
+	}
+	1183.9.24 = {
+		liege = "d_dalmatia"
+	}
+	1184.1.1 = {
+		holder = 220002
+	}
+	1185.1.1 = {
+		holder = 32597
+	}
+	1197.1.1 = {
+		holder = 32605
+	}
+	1202.1.1 = {
+		liege = "k_venice"
+	}
+	1238.1.1 = {
+		holder = 32610
+	}
+	1274.1.1 = {
+		holder = 32618
+	}
+	1302.1.1 = {
+		holder = 470003
+	}
+}
+
+# c_dubovac FORMERLY IN c_modrus (barony b_dubovac became its own county; history copied from c_modrus)
+c_dubovac = {
+	536.7.1 = {
+		liege = "d_croatia"
+	}
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		#holder = 145120
+		holder = 167856
+	}
+	1066.1.2 = {
+		holder = 32590
+	}
+	1070.1.1 = {
+		holder = 32591
+	}
+	1089.1.1 = {
+		holder = 32592
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		liege = "k_venice"
+	}
+	1183.9.24 = {
+		liege = "d_dalmatia"
+	}
+	1184.1.1 = {
+		holder = 220002
+	}
+	1185.1.1 = {
+		holder = 32597
+	}
+	1197.1.1 = {
+		holder = 32605
+	}
+	1202.1.1 = {
+		liege = "k_venice"
+	}
+	1238.1.1 = {
+		holder = 32610
+	}
+	1274.1.1 = {
+		holder = 32618
+	}
+	1302.1.1 = {
+		holder = 470003
+	}
+}
+
+# c_topusko FORMERLY IN c_modrus (barony b_topusko became its own county; history copied from c_modrus)
+c_topusko = {
 	536.7.1 = {
 		liege = "d_croatia"
 	}
@@ -1319,8 +2742,971 @@ c_zagreb = {
 
 }
 
+# c_cazma FORMERLY IN c_zagreb (barony b_cazma became its own county; history copied from c_zagreb)
+c_cazma = {
+	760.1.1 = {
+		liege = "d_slavonia"
+	holder = 168292
+	}
+	790.1.1 = {
+		holder = 168293
+	}
+	796.1.1 = {
+		holder = 168294
+	}
+	810.1.1 = {
+		holder = 168295
+	}
+	823.1.1 = {
+		holder = 168296
+	}
+	829.1.1 = {
+		holder = 168298
+	}
+	838.1.1 = {
+		holder = 168299
+	}
+	1066.1.1 = {
+		liege = "d_slavonia"
+	}
+	1066.1.1 = {
+		holder = 8628
+	}
+	1089.1.1 = {
+		holder = 8626
+	}
+	1090.1.1 = {
+		holder = 475
+	}
+	1091.1.1 = {
+		holder = 474
+	}
+	1093.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 480
+	}
+	1101.1.1 = {
+		holder = 93539
+	}
+	1104.1.1 = {
+		holder = 93540
+	}
+	1106.1.1 = {
+		holder = 93541
+	}
+	1107.1.1 = {
+		holder = 93542
+	}
+	1117.1.1 = {
+		holder = 93543
+	}
+	1141.1.1 = {
+		holder = 34072
+	}
+	1161.1.1 = {
+		holder = 93544
+	}
+	1180.1.1 = {
+		holder = 93545
+	}
+	1183.1.1 = {
+		holder = 93546
+	}
+	1185.1.1 = {
+		holder = 93547
+	}
+	1193.1.1 = {
+		holder = 93548
+	}
+	1195.1.1 = {
+		holder = 93549
+	}
+	1199.1.1 = {
+		holder = 93550
+	}
+	1200.1.1 = {
+		holder = 93552
+	}
+	1203.1.1 = {
+		holder = 93553
+	}
+	1206.1.1 = {
+		holder = 93554
+	}
+	1208.1.1 = {
+		holder = 93555
+	}
+	1209.1.1 = {
+		holder = 70834
+	}
+	1218.1.1 = {
+		holder = 32637
+	}
+	1255.1.1 = {
+		holder = 32638
+	}
+	1280.1.1 = {
+		holder = 32639
+	}
+	1316.1.1 = {
+		holder = 32650
+	}
+	1336.1.1 = {
+		holder = 32652
+	}
+
+}
+
+# c_samobor FORMERLY IN c_zagreb (barony b_samobor became its own county; history copied from c_zagreb)
+c_samobor = {
+	760.1.1 = {
+		liege = "d_slavonia"
+	holder = 168292
+	}
+	790.1.1 = {
+		holder = 168293
+	}
+	796.1.1 = {
+		holder = 168294
+	}
+	810.1.1 = {
+		holder = 168295
+	}
+	823.1.1 = {
+		holder = 168296
+	}
+	829.1.1 = {
+		holder = 168298
+	}
+	838.1.1 = {
+		holder = 168299
+	}
+	1066.1.1 = {
+		liege = "d_slavonia"
+	}
+	1066.1.1 = {
+		holder = 8628
+	}
+	1089.1.1 = {
+		holder = 8626
+	}
+	1090.1.1 = {
+		holder = 475
+	}
+	1091.1.1 = {
+		holder = 474
+	}
+	1093.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 480
+	}
+	1101.1.1 = {
+		holder = 93539
+	}
+	1104.1.1 = {
+		holder = 93540
+	}
+	1106.1.1 = {
+		holder = 93541
+	}
+	1107.1.1 = {
+		holder = 93542
+	}
+	1117.1.1 = {
+		holder = 93543
+	}
+	1141.1.1 = {
+		holder = 34072
+	}
+	1161.1.1 = {
+		holder = 93544
+	}
+	1180.1.1 = {
+		holder = 93545
+	}
+	1183.1.1 = {
+		holder = 93546
+	}
+	1185.1.1 = {
+		holder = 93547
+	}
+	1193.1.1 = {
+		holder = 93548
+	}
+	1195.1.1 = {
+		holder = 93549
+	}
+	1199.1.1 = {
+		holder = 93550
+	}
+	1200.1.1 = {
+		holder = 93552
+	}
+	1203.1.1 = {
+		holder = 93553
+	}
+	1206.1.1 = {
+		holder = 93554
+	}
+	1208.1.1 = {
+		holder = 93555
+	}
+	1209.1.1 = {
+		holder = 70834
+	}
+	1218.1.1 = {
+		holder = 32637
+	}
+	1255.1.1 = {
+		holder = 32638
+	}
+	1280.1.1 = {
+		holder = 32639
+	}
+	1316.1.1 = {
+		holder = 32650
+	}
+	1336.1.1 = {
+		holder = 32652
+	}
+
+}
+
+# c_sisak FORMERLY IN c_zagreb (barony b_sisak became its own county; history copied from c_zagreb)
+c_sisak = {
+	760.1.1 = {
+		liege = "d_slavonia"
+	holder = 168292
+	}
+	790.1.1 = {
+		holder = 168293
+	}
+	796.1.1 = {
+		holder = 168294
+	}
+	810.1.1 = {
+		holder = 168295
+	}
+	823.1.1 = {
+		holder = 168296
+	}
+	829.1.1 = {
+		holder = 168298
+	}
+	838.1.1 = {
+		holder = 168299
+	}
+	1066.1.1 = {
+		liege = "d_slavonia"
+	}
+	1066.1.1 = {
+		holder = 8628
+	}
+	1089.1.1 = {
+		holder = 8626
+	}
+	1090.1.1 = {
+		holder = 475
+	}
+	1091.1.1 = {
+		holder = 474
+	}
+	1093.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 480
+	}
+	1101.1.1 = {
+		holder = 93539
+	}
+	1104.1.1 = {
+		holder = 93540
+	}
+	1106.1.1 = {
+		holder = 93541
+	}
+	1107.1.1 = {
+		holder = 93542
+	}
+	1117.1.1 = {
+		holder = 93543
+	}
+	1141.1.1 = {
+		holder = 34072
+	}
+	1161.1.1 = {
+		holder = 93544
+	}
+	1180.1.1 = {
+		holder = 93545
+	}
+	1183.1.1 = {
+		holder = 93546
+	}
+	1185.1.1 = {
+		holder = 93547
+	}
+	1193.1.1 = {
+		holder = 93548
+	}
+	1195.1.1 = {
+		holder = 93549
+	}
+	1199.1.1 = {
+		holder = 93550
+	}
+	1200.1.1 = {
+		holder = 93552
+	}
+	1203.1.1 = {
+		holder = 93553
+	}
+	1206.1.1 = {
+		holder = 93554
+	}
+	1208.1.1 = {
+		holder = 93555
+	}
+	1209.1.1 = {
+		holder = 70834
+	}
+	1218.1.1 = {
+		holder = 32637
+	}
+	1255.1.1 = {
+		holder = 32638
+	}
+	1280.1.1 = {
+		holder = 32639
+	}
+	1316.1.1 = {
+		holder = 32650
+	}
+	1336.1.1 = {
+		holder = 32652
+	}
+
+}
+
 
 c_zagorje = {
+	760.1.1 = {
+		liege = "d_slavonia"
+	holder = 168292
+	}
+	
+	768.1.1 = {
+		holder = 168294
+	}
+	
+	796.1.1 = {
+		holder = 168295
+	}
+	
+	810.1.1 = {
+		holder = 168297
+	}
+	
+	825.1.1 = {
+		holder = 168298
+	}
+	
+	838.1.1 = {
+		holder = 168299
+	}
+	
+	1060.1.1 = {
+		holder = 8628
+	}
+	
+	1066.1.1 = {
+		liege = "d_slavonia"
+	}
+	
+	1066.1.1 = {
+		holder = 8628
+	}
+	
+	1089.1.1 = {
+		holder = 8626
+	}
+	
+	1090.1.1 = {
+		holder = 475
+	}
+	
+	1091.1.1 = {
+		holder = 474
+	}
+	
+	1093.1.1 = {
+		holder = 20381
+	}
+	
+	1097.1.1 = {
+		holder = 480
+	}
+	
+	1101.1.1 = {
+		holder = 93539
+	}
+	
+	1104.1.1 = {
+		holder = 93540
+	}
+	
+	1106.1.1 = {
+		holder = 93541
+	}
+	
+	1107.1.1 = {
+		holder = 93542
+	}
+	
+	1117.1.1 = {
+		holder = 93543
+	}
+	
+	1141.1.1 = {
+		holder = 34072
+	}
+	
+	1161.1.1 = {
+		holder = 93544
+	}
+	
+	1180.1.1 = {
+		holder = 93545
+	}
+	
+	1183.1.1 = {
+		holder = 93546
+	}
+	
+	1185.1.1 = {
+		holder = 93547
+	}
+	
+	1193.1.1 = {
+		holder = 93548
+	}
+	
+	1195.1.1 = {
+		holder = 93549
+	}
+	
+	1199.1.1 = {
+		holder = 93550
+	}
+	
+	1200.1.1 = {
+		holder = 93552
+	}
+	
+	1203.1.1 = {
+		holder = 93553
+	}
+	
+	1206.1.1 = {
+		holder = 93554
+	}
+	
+	1208.1.1 = {
+		holder = 93555
+	}
+	
+	1209.1.1 = {
+		holder = 70834
+	}
+	
+	1218.1.1 = {
+		holder = 32637
+	}
+	
+	1255.1.1 = {
+		holder = 32638
+	}
+	
+	1280.1.1 = {
+		holder = 32645
+	}
+	
+	1316.1.1 = {
+		holder = 32651
+	}
+	
+	1328.1.1 = {
+		holder = 32653
+	}
+
+}
+
+# c_garestin FORMERLY IN c_zagorje (barony b_garestin became its own county; history copied from c_zagorje)
+c_garestin = {
+	760.1.1 = {
+		liege = "d_slavonia"
+	holder = 168292
+	}
+	
+	768.1.1 = {
+		holder = 168294
+	}
+	
+	796.1.1 = {
+		holder = 168295
+	}
+	
+	810.1.1 = {
+		holder = 168297
+	}
+	
+	825.1.1 = {
+		holder = 168298
+	}
+	
+	838.1.1 = {
+		holder = 168299
+	}
+	
+	1060.1.1 = {
+		holder = 8628
+	}
+	
+	1066.1.1 = {
+		liege = "d_slavonia"
+	}
+	
+	1066.1.1 = {
+		holder = 8628
+	}
+	
+	1089.1.1 = {
+		holder = 8626
+	}
+	
+	1090.1.1 = {
+		holder = 475
+	}
+	
+	1091.1.1 = {
+		holder = 474
+	}
+	
+	1093.1.1 = {
+		holder = 20381
+	}
+	
+	1097.1.1 = {
+		holder = 480
+	}
+	
+	1101.1.1 = {
+		holder = 93539
+	}
+	
+	1104.1.1 = {
+		holder = 93540
+	}
+	
+	1106.1.1 = {
+		holder = 93541
+	}
+	
+	1107.1.1 = {
+		holder = 93542
+	}
+	
+	1117.1.1 = {
+		holder = 93543
+	}
+	
+	1141.1.1 = {
+		holder = 34072
+	}
+	
+	1161.1.1 = {
+		holder = 93544
+	}
+	
+	1180.1.1 = {
+		holder = 93545
+	}
+	
+	1183.1.1 = {
+		holder = 93546
+	}
+	
+	1185.1.1 = {
+		holder = 93547
+	}
+	
+	1193.1.1 = {
+		holder = 93548
+	}
+	
+	1195.1.1 = {
+		holder = 93549
+	}
+	
+	1199.1.1 = {
+		holder = 93550
+	}
+	
+	1200.1.1 = {
+		holder = 93552
+	}
+	
+	1203.1.1 = {
+		holder = 93553
+	}
+	
+	1206.1.1 = {
+		holder = 93554
+	}
+	
+	1208.1.1 = {
+		holder = 93555
+	}
+	
+	1209.1.1 = {
+		holder = 70834
+	}
+	
+	1218.1.1 = {
+		holder = 32637
+	}
+	
+	1255.1.1 = {
+		holder = 32638
+	}
+	
+	1280.1.1 = {
+		holder = 32645
+	}
+	
+	1316.1.1 = {
+		holder = 32651
+	}
+	
+	1328.1.1 = {
+		holder = 32653
+	}
+
+}
+
+# c_krizevci FORMERLY IN c_zagorje (barony b_krizevci became its own county; history copied from c_zagorje)
+c_krizevci = {
+	760.1.1 = {
+		liege = "d_slavonia"
+	holder = 168292
+	}
+	
+	768.1.1 = {
+		holder = 168294
+	}
+	
+	796.1.1 = {
+		holder = 168295
+	}
+	
+	810.1.1 = {
+		holder = 168297
+	}
+	
+	825.1.1 = {
+		holder = 168298
+	}
+	
+	838.1.1 = {
+		holder = 168299
+	}
+	
+	1060.1.1 = {
+		holder = 8628
+	}
+	
+	1066.1.1 = {
+		liege = "d_slavonia"
+	}
+	
+	1066.1.1 = {
+		holder = 8628
+	}
+	
+	1089.1.1 = {
+		holder = 8626
+	}
+	
+	1090.1.1 = {
+		holder = 475
+	}
+	
+	1091.1.1 = {
+		holder = 474
+	}
+	
+	1093.1.1 = {
+		holder = 20381
+	}
+	
+	1097.1.1 = {
+		holder = 480
+	}
+	
+	1101.1.1 = {
+		holder = 93539
+	}
+	
+	1104.1.1 = {
+		holder = 93540
+	}
+	
+	1106.1.1 = {
+		holder = 93541
+	}
+	
+	1107.1.1 = {
+		holder = 93542
+	}
+	
+	1117.1.1 = {
+		holder = 93543
+	}
+	
+	1141.1.1 = {
+		holder = 34072
+	}
+	
+	1161.1.1 = {
+		holder = 93544
+	}
+	
+	1180.1.1 = {
+		holder = 93545
+	}
+	
+	1183.1.1 = {
+		holder = 93546
+	}
+	
+	1185.1.1 = {
+		holder = 93547
+	}
+	
+	1193.1.1 = {
+		holder = 93548
+	}
+	
+	1195.1.1 = {
+		holder = 93549
+	}
+	
+	1199.1.1 = {
+		holder = 93550
+	}
+	
+	1200.1.1 = {
+		holder = 93552
+	}
+	
+	1203.1.1 = {
+		holder = 93553
+	}
+	
+	1206.1.1 = {
+		holder = 93554
+	}
+	
+	1208.1.1 = {
+		holder = 93555
+	}
+	
+	1209.1.1 = {
+		holder = 70834
+	}
+	
+	1218.1.1 = {
+		holder = 32637
+	}
+	
+	1255.1.1 = {
+		holder = 32638
+	}
+	
+	1280.1.1 = {
+		holder = 32645
+	}
+	
+	1316.1.1 = {
+		holder = 32651
+	}
+	
+	1328.1.1 = {
+		holder = 32653
+	}
+
+}
+
+# c_koprivnica FORMERLY IN c_zagorje (barony b_koprivnica became its own county; history copied from c_zagorje)
+c_koprivnica = {
+	760.1.1 = {
+		liege = "d_slavonia"
+	holder = 168292
+	}
+	
+	768.1.1 = {
+		holder = 168294
+	}
+	
+	796.1.1 = {
+		holder = 168295
+	}
+	
+	810.1.1 = {
+		holder = 168297
+	}
+	
+	825.1.1 = {
+		holder = 168298
+	}
+	
+	838.1.1 = {
+		holder = 168299
+	}
+	
+	1060.1.1 = {
+		holder = 8628
+	}
+	
+	1066.1.1 = {
+		liege = "d_slavonia"
+	}
+	
+	1066.1.1 = {
+		holder = 8628
+	}
+	
+	1089.1.1 = {
+		holder = 8626
+	}
+	
+	1090.1.1 = {
+		holder = 475
+	}
+	
+	1091.1.1 = {
+		holder = 474
+	}
+	
+	1093.1.1 = {
+		holder = 20381
+	}
+	
+	1097.1.1 = {
+		holder = 480
+	}
+	
+	1101.1.1 = {
+		holder = 93539
+	}
+	
+	1104.1.1 = {
+		holder = 93540
+	}
+	
+	1106.1.1 = {
+		holder = 93541
+	}
+	
+	1107.1.1 = {
+		holder = 93542
+	}
+	
+	1117.1.1 = {
+		holder = 93543
+	}
+	
+	1141.1.1 = {
+		holder = 34072
+	}
+	
+	1161.1.1 = {
+		holder = 93544
+	}
+	
+	1180.1.1 = {
+		holder = 93545
+	}
+	
+	1183.1.1 = {
+		holder = 93546
+	}
+	
+	1185.1.1 = {
+		holder = 93547
+	}
+	
+	1193.1.1 = {
+		holder = 93548
+	}
+	
+	1195.1.1 = {
+		holder = 93549
+	}
+	
+	1199.1.1 = {
+		holder = 93550
+	}
+	
+	1200.1.1 = {
+		holder = 93552
+	}
+	
+	1203.1.1 = {
+		holder = 93553
+	}
+	
+	1206.1.1 = {
+		holder = 93554
+	}
+	
+	1208.1.1 = {
+		holder = 93555
+	}
+	
+	1209.1.1 = {
+		holder = 70834
+	}
+	
+	1218.1.1 = {
+		holder = 32637
+	}
+	
+	1255.1.1 = {
+		holder = 32638
+	}
+	
+	1280.1.1 = {
+		holder = 32645
+	}
+	
+	1316.1.1 = {
+		holder = 32651
+	}
+	
+	1328.1.1 = {
+		holder = 32653
+	}
+
+}
+
+# c_verevce FORMERLY IN c_zagorje (barony b_verevce became its own county; history copied from c_zagorje)
+c_verevce = {
 	760.1.1 = {
 		liege = "d_slavonia"
 	holder = 168292
@@ -1614,8 +4000,408 @@ c_pozega = {
 	}
 }
 
+# c_kutina FORMERLY IN c_pozega (barony b_kutina became its own county; history copied from c_pozega)
+c_kutina = {
+	760.1.1 = {
+		liege = "d_slavonia"
+		holder = 168292
+	}
+	
+	766.1.1 = {
+		holder = 168293
+	}
+	
+	796.1.1 = {
+		holder = 168296
+	}
+	
+	829.1.1 = {
+		holder = 168299
+	}
+	
+	1060.1.1 = {
+		holder = 8628
+	}
+	
+	1066.1.1 = {
+		liege = "d_slavonia"
+	}
+	
+	1066.1.1 = {
+		holder = 8628
+	}
+	
+	1089.1.1 = {
+		holder = 8626
+	}
+	
+	1090.1.1 = {
+		holder = 475
+	}
+	
+	1091.1.1 = {
+		holder = 474
+	}
+	
+	1093.1.1 = {
+		holder = 20381
+	}
+	
+	1097.1.1 = {
+		holder = 480
+	}
+	
+	1101.1.1 = {
+		holder = 93539
+	}
+	
+	1104.1.1 = {
+		holder = 93540
+	}
+	
+	1106.1.1 = {
+		holder = 93541
+	}
+	
+	1107.1.1 = {
+		holder = 93542
+	}
+	
+	1117.1.1 = {
+		holder = 93543
+	}
+	1141.1.1 = {
+		holder = 34072
+	}
+	
+	1161.1.1 = {
+		holder = 93544
+	}
+	1165.1.1 = {
+		holder = boricevic_2
+		liege = d_bosna
+	}
+	1183.9.24 = {
+		liege = "d_slavonia"
+	}
+	
+	1183.9.24 = {
+		holder = 93546
+	}
+	
+	1185.1.1 = {
+		holder = 93547
+	}
+	
+	1193.1.1 = {
+		holder = 93548
+	}
+	
+	1195.1.1 = {
+		holder = 93549
+	}
+	
+	1199.1.1 = {
+		holder = 93550
+	}
+	
+	1200.1.1 = {
+		holder = 93552
+	}
+	
+	1203.1.1 = {
+		holder = 93553
+	}
+	
+	1206.1.1 = {
+		holder = 93554
+	}
+	
+	1208.1.1 = {
+		holder = 93555
+	}
+	
+	1209.1.1 = {
+		holder = 70834
+	}
+	
+	1218.1.1 = {
+		holder = 32637
+	}
+	
+	1255.1.1 = {
+		holder = 32640
+	}
+	
+	1282.1.1 = {
+		holder = 32641
+	}
+	
+	1300.1.1 = {
+		holder = 32644
+	}
+}
+
+# c_brod FORMERLY IN c_pozega (barony b_brod became its own county; history copied from c_pozega)
+c_brod = {
+	760.1.1 = {
+		liege = "d_slavonia"
+		holder = 168292
+	}
+	
+	766.1.1 = {
+		holder = 168293
+	}
+	
+	796.1.1 = {
+		holder = 168296
+	}
+	
+	829.1.1 = {
+		holder = 168299
+	}
+	
+	1060.1.1 = {
+		holder = 8628
+	}
+	
+	1066.1.1 = {
+		liege = "d_slavonia"
+	}
+	
+	1066.1.1 = {
+		holder = 8628
+	}
+	
+	1089.1.1 = {
+		holder = 8626
+	}
+	
+	1090.1.1 = {
+		holder = 475
+	}
+	
+	1091.1.1 = {
+		holder = 474
+	}
+	
+	1093.1.1 = {
+		holder = 20381
+	}
+	
+	1097.1.1 = {
+		holder = 480
+	}
+	
+	1101.1.1 = {
+		holder = 93539
+	}
+	
+	1104.1.1 = {
+		holder = 93540
+	}
+	
+	1106.1.1 = {
+		holder = 93541
+	}
+	
+	1107.1.1 = {
+		holder = 93542
+	}
+	
+	1117.1.1 = {
+		holder = 93543
+	}
+	1141.1.1 = {
+		holder = 34072
+	}
+	
+	1161.1.1 = {
+		holder = 93544
+	}
+	1165.1.1 = {
+		holder = boricevic_2
+		liege = d_bosna
+	}
+	1183.9.24 = {
+		liege = "d_slavonia"
+	}
+	
+	1183.9.24 = {
+		holder = 93546
+	}
+	
+	1185.1.1 = {
+		holder = 93547
+	}
+	
+	1193.1.1 = {
+		holder = 93548
+	}
+	
+	1195.1.1 = {
+		holder = 93549
+	}
+	
+	1199.1.1 = {
+		holder = 93550
+	}
+	
+	1200.1.1 = {
+		holder = 93552
+	}
+	
+	1203.1.1 = {
+		holder = 93553
+	}
+	
+	1206.1.1 = {
+		holder = 93554
+	}
+	
+	1208.1.1 = {
+		holder = 93555
+	}
+	
+	1209.1.1 = {
+		holder = 70834
+	}
+	
+	1218.1.1 = {
+		holder = 32637
+	}
+	
+	1255.1.1 = {
+		holder = 32640
+	}
+	
+	1282.1.1 = {
+		holder = 32641
+	}
+	
+	1300.1.1 = {
+		holder = 32644
+	}
+}
+
 
 c_vodica = {
+	760.1.1 = {
+		liege = "d_slavonia"
+	holder = 168292
+	}
+	790.1.1 = {
+		holder = 168293
+	}
+	796.1.1 = {
+		holder = 168294
+	}
+	810.1.1 = {
+		holder = 168295
+	}
+	823.1.1 = {
+		holder = 168296
+	}
+	829.1.1 = {
+		holder = 168298
+	}
+	838.1.1 = {
+		holder = 168299
+	}
+	1066.1.1 = {
+		liege = "d_slavonia"
+	}
+	1066.1.1 = {
+		holder = 8628
+	}
+	1089.1.1 = {
+		holder = 8626
+	}
+	1090.1.1 = {
+		holder = 475
+	}
+	1091.1.1 = {
+		holder = 474
+	}
+	1093.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 480
+	}
+	1101.1.1 = {
+		holder = 93539
+	}
+	1104.1.1 = {
+		holder = 93540
+	}
+	1106.1.1 = {
+		holder = 93541
+	}
+	1107.1.1 = {
+		holder = 93542
+	}
+	1117.1.1 = {
+		holder = 93543
+	}
+	1141.1.1 = {
+		holder = 34072
+	}
+	1161.1.1 = {
+		holder = 93544
+	}
+	1180.1.1 = {
+		holder = 93545
+	}
+	1183.1.1 = {
+		holder = 93546
+	}
+	1185.1.1 = {
+		holder = 93547
+	}
+	1193.1.1 = {
+		holder = 93548
+	}
+	1195.1.1 = {
+		holder = 93549
+	}
+	1199.1.1 = {
+		holder = 93550
+	}
+	1200.1.1 = {
+		holder = 93552
+	}
+	1203.1.1 = {
+		holder = 93553
+	}
+	1206.1.1 = {
+		holder = 93554
+	}
+	1208.1.1 = {
+		holder = 93555
+	}
+	1209.1.1 = {
+		holder = 70834
+	}
+	1218.1.1 = {
+		holder = 32637
+	}
+	1255.1.1 = {
+		holder = 32638
+	}
+	1280.1.1 = {
+		holder = 32639
+	}
+	1316.1.1 = {
+		holder = 32650
+	}
+	1336.1.1 = {
+		holder = 32652
+	}
+}
+
+# c_dubica FORMERLY IN c_vodica (barony b_dubica became its own county; history copied from c_vodica)
+c_dubica = {
 	760.1.1 = {
 		liege = "d_slavonia"
 	holder = 168292
@@ -1846,6 +4632,238 @@ c_vrbas = {
 	}
 }
 
+# c_gradiska FORMERLY IN c_vrbas (barony b_gradiska became its own county; history copied from c_vrbas)
+c_gradiska = {
+	760.1.1 = {
+		liege = "d_slavonia"
+		holder = 168292
+	}
+	766.1.1 = {
+		holder = 168293
+	}
+	796.1.1 = {
+		holder = 168296
+	}
+	829.1.1 = {
+		holder = 168299
+	}
+	1060.1.1 = {
+		holder = 8628
+	}
+	1066.1.1 = {
+		liege = "d_slavonia"
+	}
+	1066.1.1 = {
+		holder = 8628
+	}
+	1089.1.1 = {
+		holder = 8626
+	}
+	1090.1.1 = {
+		holder = 475
+	}
+	1091.1.1 = {
+		holder = 474
+	}
+	1093.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 480
+	}
+	1101.1.1 = {
+		holder = 93539
+	}
+	1104.1.1 = {
+		holder = 93540
+	}
+	1106.1.1 = {
+		holder = 93541
+	}
+	1107.1.1 = {
+		holder = 93542
+	}
+	1117.1.1 = {
+		holder = 93543
+	}
+	1141.1.1 = {
+		holder = 34072
+	}
+	1161.1.1 = {
+		holder = 93544
+	}
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1172.3.4 = {
+		holder = 218800
+	}
+	1183.9.24 = {
+		liege = "d_slavonia"
+	}
+	1183.9.24 = {
+		holder = 93546
+	}
+	1185.1.1 = {
+		holder = 93547
+	}
+	1193.1.1 = {
+		holder = 93548
+	}
+	1195.1.1 = {
+		holder = 93549
+	}
+	1199.1.1 = {
+		holder = 93550
+	}
+	1200.1.1 = {
+		holder = 93552
+	}
+	1203.1.1 = {
+		holder = 93553
+	}
+	1206.1.1 = {
+		holder = 93554
+	}
+	1208.1.1 = {
+		holder = 93555
+	}
+	1209.1.1 = {
+		holder = 70834
+	}
+	1218.1.1 = {
+		holder = 32637
+	}
+	1255.1.1 = {
+		holder = 32640
+	}
+	1282.1.1 = {
+		holder = 32641
+	}
+	1300.1.1 = {
+		holder = 32644
+	}
+}
+
+# c_glaz FORMERLY IN c_vrbas (barony b_glaz became its own county; history copied from c_vrbas)
+c_glaz = {
+	760.1.1 = {
+		liege = "d_slavonia"
+		holder = 168292
+	}
+	766.1.1 = {
+		holder = 168293
+	}
+	796.1.1 = {
+		holder = 168296
+	}
+	829.1.1 = {
+		holder = 168299
+	}
+	1060.1.1 = {
+		holder = 8628
+	}
+	1066.1.1 = {
+		liege = "d_slavonia"
+	}
+	1066.1.1 = {
+		holder = 8628
+	}
+	1089.1.1 = {
+		holder = 8626
+	}
+	1090.1.1 = {
+		holder = 475
+	}
+	1091.1.1 = {
+		holder = 474
+	}
+	1093.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 480
+	}
+	1101.1.1 = {
+		holder = 93539
+	}
+	1104.1.1 = {
+		holder = 93540
+	}
+	1106.1.1 = {
+		holder = 93541
+	}
+	1107.1.1 = {
+		holder = 93542
+	}
+	1117.1.1 = {
+		holder = 93543
+	}
+	1141.1.1 = {
+		holder = 34072
+	}
+	1161.1.1 = {
+		holder = 93544
+	}
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1172.3.4 = {
+		holder = 218800
+	}
+	1183.9.24 = {
+		liege = "d_slavonia"
+	}
+	1183.9.24 = {
+		holder = 93546
+	}
+	1185.1.1 = {
+		holder = 93547
+	}
+	1193.1.1 = {
+		holder = 93548
+	}
+	1195.1.1 = {
+		holder = 93549
+	}
+	1199.1.1 = {
+		holder = 93550
+	}
+	1200.1.1 = {
+		holder = 93552
+	}
+	1203.1.1 = {
+		holder = 93553
+	}
+	1206.1.1 = {
+		holder = 93554
+	}
+	1208.1.1 = {
+		holder = 93555
+	}
+	1209.1.1 = {
+		holder = 70834
+	}
+	1218.1.1 = {
+		holder = 32637
+	}
+	1255.1.1 = {
+		holder = 32640
+	}
+	1282.1.1 = {
+		holder = 32641
+	}
+	1300.1.1 = {
+		holder = 32644
+	}
+}
+
 d_bosna = {
 	1165.1.1 = {
 		liege = 0
@@ -1938,8 +4956,391 @@ c_rama = {
 	}
 }
 
+# c_prozor FORMERLY IN c_rama (barony b_prozor became its own county; history copied from c_rama)
+c_prozor = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	865.1.1 = {
+		holder = 303449
+	}
+	1066.1.1 = {
+		liege = "k_croatia"
+	}
+	1066.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 93556
+	}
+	1130.1.1 = {
+		holder = 93557
+	}
+	1150.1.1 = {
+		holder = 93558
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1172.3.4 = {
+		holder = 218800
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
+# c_vranduk FORMERLY IN c_rama (barony b_vranduk became its own county; history copied from c_rama)
+c_vranduk = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	865.1.1 = {
+		holder = 303449
+	}
+	1066.1.1 = {
+		liege = "k_croatia"
+	}
+	1066.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 93556
+	}
+	1130.1.1 = {
+		holder = 93557
+	}
+	1150.1.1 = {
+		holder = 93558
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1172.3.4 = {
+		holder = 218800
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
+# c_bobovac FORMERLY IN c_rama (barony b_bobovac became its own county; history copied from c_rama)
+c_bobovac = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	865.1.1 = {
+		holder = 303449
+	}
+	1066.1.1 = {
+		liege = "k_croatia"
+	}
+	1066.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 93556
+	}
+	1130.1.1 = {
+		holder = 93557
+	}
+	1150.1.1 = {
+		holder = 93558
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1172.3.4 = {
+		holder = 218800
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
+# c_travnik FORMERLY IN c_rama (barony b_travnik became its own county; history copied from c_rama)
+c_travnik = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	865.1.1 = {
+		holder = 303449
+	}
+	1066.1.1 = {
+		liege = "k_croatia"
+	}
+	1066.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 93556
+	}
+	1130.1.1 = {
+		holder = 93557
+	}
+	1150.1.1 = {
+		holder = 93558
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1172.3.4 = {
+		holder = 218800
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
 
 c_zavrsje = {
+	536.7.1 = {
+		liege = "d_dalmatia"
+	}
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		#holder = 145120
+		holder = 167855
+	}
+	1066.1.1 = {
+		liege = "k_croatia"
+	}
+	1066.1.1 = {
+		holder = 70362
+	}
+	1097.1.1 = {
+		holder = 93556
+	}
+	1130.1.1 = {
+		holder = 93557
+	}
+	1150.1.1 = {
+		holder = 93558
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1172.3.4 = {
+		holder = 218800
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
+# c_glamoc FORMERLY IN c_zavrsje (barony b_glamoc became its own county; history copied from c_zavrsje)
+c_glamoc = {
+	536.7.1 = {
+		liege = "d_dalmatia"
+	}
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		#holder = 145120
+		holder = 167855
+	}
+	1066.1.1 = {
+		liege = "k_croatia"
+	}
+	1066.1.1 = {
+		holder = 70362
+	}
+	1097.1.1 = {
+		holder = 93556
+	}
+	1130.1.1 = {
+		holder = 93557
+	}
+	1150.1.1 = {
+		holder = 93558
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1172.3.4 = {
+		holder = 218800
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
+# c_duvno FORMERLY IN c_zavrsje (barony b_duvno became its own county; history copied from c_zavrsje)
+c_duvno = {
+	536.7.1 = {
+		liege = "d_dalmatia"
+	}
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		#holder = 145120
+		holder = 167855
+	}
+	1066.1.1 = {
+		liege = "k_croatia"
+	}
+	1066.1.1 = {
+		holder = 70362
+	}
+	1097.1.1 = {
+		holder = 93556
+	}
+	1130.1.1 = {
+		holder = 93557
+	}
+	1150.1.1 = {
+		holder = 93558
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1172.3.4 = {
+		holder = 218800
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
+# c_imotski FORMERLY IN c_zavrsje (barony b_imotski became its own county; history copied from c_zavrsje)
+c_imotski = {
 	536.7.1 = {
 		liege = "d_dalmatia"
 	}
@@ -2058,6 +5459,258 @@ c_donjikraji = {
 	}
 }
 
+# c_kljucnasani FORMERLY IN c_donjikraji (barony b_kljucnasani became its own county; history copied from c_donjikraji)
+c_kljucnasani = {
+	757.1.1 = {
+		liege = "d_croatia"
+		holder = 146008
+	}
+	792.1.1 = {
+		holder = 146007
+	}
+	818.1.1 = {
+		holder = 146006
+	}
+	845.1.1 = {
+		holder = 167855
+	}
+	864.1.1 = {
+		holder = 167857
+	}
+	1066.1.1 = {
+		liege = "k_croatia"
+	}
+	1066.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 93556
+	}
+	1130.1.1 = {
+		holder = 93557
+	}
+	1150.1.1 = {
+		holder = 93558
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1172.3.4 = {
+		holder = 218800
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
+# c_greben FORMERLY IN c_donjikraji (barony b_greben became its own county; history copied from c_donjikraji)
+c_greben = {
+	757.1.1 = {
+		liege = "d_croatia"
+		holder = 146008
+	}
+	792.1.1 = {
+		holder = 146007
+	}
+	818.1.1 = {
+		holder = 146006
+	}
+	845.1.1 = {
+		holder = 167855
+	}
+	864.1.1 = {
+		holder = 167857
+	}
+	1066.1.1 = {
+		liege = "k_croatia"
+	}
+	1066.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 93556
+	}
+	1130.1.1 = {
+		holder = 93557
+	}
+	1150.1.1 = {
+		holder = 93558
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1172.3.4 = {
+		holder = 218800
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
+# c_kotorvaros FORMERLY IN c_donjikraji (barony b_kotorvaros became its own county; history copied from c_donjikraji)
+c_kotorvaros = {
+	757.1.1 = {
+		liege = "d_croatia"
+		holder = 146008
+	}
+	792.1.1 = {
+		holder = 146007
+	}
+	818.1.1 = {
+		holder = 146006
+	}
+	845.1.1 = {
+		holder = 167855
+	}
+	864.1.1 = {
+		holder = 167857
+	}
+	1066.1.1 = {
+		liege = "k_croatia"
+	}
+	1066.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 93556
+	}
+	1130.1.1 = {
+		holder = 93557
+	}
+	1150.1.1 = {
+		holder = 93558
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1172.3.4 = {
+		holder = 218800
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
+# c_sokol FORMERLY IN c_donjikraji (barony b_sokol became its own county; history copied from c_donjikraji)
+c_sokol = {
+	757.1.1 = {
+		liege = "d_croatia"
+		holder = 146008
+	}
+	792.1.1 = {
+		holder = 146007
+	}
+	818.1.1 = {
+		holder = 146006
+	}
+	845.1.1 = {
+		holder = 167855
+	}
+	864.1.1 = {
+		holder = 167857
+	}
+	1066.1.1 = {
+		liege = "k_croatia"
+	}
+	1066.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 93556
+	}
+	1130.1.1 = {
+		holder = 93557
+	}
+	1150.1.1 = {
+		holder = 93558
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1172.3.4 = {
+		holder = 218800
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
 
 c_vhrbosna = {
 	539.1.1 = {
@@ -2104,8 +5757,476 @@ c_vhrbosna = {
 	}
 }
 
+# c_olovo FORMERLY IN c_vhrbosna (barony b_olovo became its own county; history copied from c_vhrbosna)
+c_olovo = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	865.1.1 = {
+		holder = 303449
+	}
+	1066.1.1 = {
+		holder = 20381
+		liege = k_croatia
+	}
+	1097.1.1 = {
+		holder = 93556
+	}
+	1130.1.1 = {
+		holder = 93557
+	}
+	1150.1.1 = {
+		holder = 93558
+	}
+	1151.1.1 = {
+		holder = bishop_milovan
+		liege = d_bosna
+		government = ecclesiastical_government
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
+# c_kuclat FORMERLY IN c_vhrbosna (barony b_kuclat became its own county; history copied from c_vhrbosna)
+c_kuclat = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	865.1.1 = {
+		holder = 303449
+	}
+	1066.1.1 = {
+		holder = 20381
+		liege = k_croatia
+	}
+	1097.1.1 = {
+		holder = 93556
+	}
+	1130.1.1 = {
+		holder = 93557
+	}
+	1150.1.1 = {
+		holder = 93558
+	}
+	1151.1.1 = {
+		holder = bishop_milovan
+		liege = d_bosna
+		government = ecclesiastical_government
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
+# c_srebrenica FORMERLY IN c_vhrbosna (barony b_srebrenica became its own county; history copied from c_vhrbosna)
+c_srebrenica = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	865.1.1 = {
+		holder = 303449
+	}
+	1066.1.1 = {
+		holder = 20381
+		liege = k_croatia
+	}
+	1097.1.1 = {
+		holder = 93556
+	}
+	1130.1.1 = {
+		holder = 93557
+	}
+	1150.1.1 = {
+		holder = 93558
+	}
+	1151.1.1 = {
+		holder = bishop_milovan
+		liege = d_bosna
+		government = ecclesiastical_government
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
+# c_rogatica FORMERLY IN c_vhrbosna (barony b_rogatica became its own county; history copied from c_vhrbosna)
+c_rogatica = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	865.1.1 = {
+		holder = 303449
+	}
+	1066.1.1 = {
+		holder = 20381
+		liege = k_croatia
+	}
+	1097.1.1 = {
+		holder = 93556
+	}
+	1130.1.1 = {
+		holder = 93557
+	}
+	1150.1.1 = {
+		holder = 93558
+	}
+	1151.1.1 = {
+		holder = bishop_milovan
+		liege = d_bosna
+		government = ecclesiastical_government
+	}
+	1204.1.1 = {
+		holder = 218801
+	}
+	1232.1.1 = {
+		holder = 34145
+	}
+	1249.3.1 = {
+		holder = 34148
+	}
+	1287.1.1 = {
+		holder = 34149
+	}
+	1295.1.1 = {
+		holder = 468810
+	}
+	1314.1.13 = {
+		holder = 468800
+	}
+}
+
 
 c_zachlumia = {
+	867.1.1 = {
+		liege = 0
+		holder = 303447	#Fictional Pavel
+	}
+	
+	1042.1.1 = {
+		holder = 20490	#Stefan Voislav
+		liege = d_duklja
+		#Captured by Stefan Voislav
+	}
+	1046.1.1 = {
+		holder = 20491	#Mihailo, son of Stefan Voislav
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	
+	1091.1.1 = {
+		holder = 474
+		liege = d_dalmatia
+	}
+	1093.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 480
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1166.1.1 = {
+		holder = 34075 # Miroslav
+		liege = d_rashka
+	}
+	1183.9.24 = {
+		holder = 32595
+	}
+	1229.1.1 = {
+		holder = 32611
+	}
+	1270.1.1 = {
+		holder = 470001
+	}
+	1299.1.1 = {
+		holder = 470000
+	}
+	1304.1.1 = {
+		holder = 470001
+	}
+	1312.5.1 = {
+		holder = 32625
+	}
+	1322.1.1 = {
+		liege = "d_bosna"
+	}
+	1322.1.1 = {
+		holder = 468800
+	}
+}
+
+# c_nevesinje FORMERLY IN c_zachlumia (barony b_nevesinje became its own county; history copied from c_zachlumia)
+c_nevesinje = {
+	867.1.1 = {
+		liege = 0
+		holder = 303447	#Fictional Pavel
+	}
+	
+	1042.1.1 = {
+		holder = 20490	#Stefan Voislav
+		liege = d_duklja
+		#Captured by Stefan Voislav
+	}
+	1046.1.1 = {
+		holder = 20491	#Mihailo, son of Stefan Voislav
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	
+	1091.1.1 = {
+		holder = 474
+		liege = d_dalmatia
+	}
+	1093.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 480
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1166.1.1 = {
+		holder = 34075 # Miroslav
+		liege = d_rashka
+	}
+	1183.9.24 = {
+		holder = 32595
+	}
+	1229.1.1 = {
+		holder = 32611
+	}
+	1270.1.1 = {
+		holder = 470001
+	}
+	1299.1.1 = {
+		holder = 470000
+	}
+	1304.1.1 = {
+		holder = 470001
+	}
+	1312.5.1 = {
+		holder = 32625
+	}
+	1322.1.1 = {
+		liege = "d_bosna"
+	}
+	1322.1.1 = {
+		holder = 468800
+	}
+}
+
+# c_drijeva FORMERLY IN c_zachlumia (barony b_drijeva became its own county; history copied from c_zachlumia)
+c_drijeva = {
+	867.1.1 = {
+		liege = 0
+		holder = 303447	#Fictional Pavel
+	}
+	
+	1042.1.1 = {
+		holder = 20490	#Stefan Voislav
+		liege = d_duklja
+		#Captured by Stefan Voislav
+	}
+	1046.1.1 = {
+		holder = 20491	#Mihailo, son of Stefan Voislav
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	
+	1091.1.1 = {
+		holder = 474
+		liege = d_dalmatia
+	}
+	1093.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 480
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1166.1.1 = {
+		holder = 34075 # Miroslav
+		liege = d_rashka
+	}
+	1183.9.24 = {
+		holder = 32595
+	}
+	1229.1.1 = {
+		holder = 32611
+	}
+	1270.1.1 = {
+		holder = 470001
+	}
+	1299.1.1 = {
+		holder = 470000
+	}
+	1304.1.1 = {
+		holder = 470001
+	}
+	1312.5.1 = {
+		holder = 32625
+	}
+	1322.1.1 = {
+		liege = "d_bosna"
+	}
+	1322.1.1 = {
+		holder = 468800
+	}
+}
+
+# c_kljuc FORMERLY IN c_zachlumia (barony b_kljuc became its own county; history copied from c_zachlumia)
+c_kljuc = {
+	867.1.1 = {
+		liege = 0
+		holder = 303447	#Fictional Pavel
+	}
+	
+	1042.1.1 = {
+		holder = 20490	#Stefan Voislav
+		liege = d_duklja
+		#Captured by Stefan Voislav
+	}
+	1046.1.1 = {
+		holder = 20491	#Mihailo, son of Stefan Voislav
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	
+	1091.1.1 = {
+		holder = 474
+		liege = d_dalmatia
+	}
+	1093.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 480
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1166.1.1 = {
+		holder = 34075 # Miroslav
+		liege = d_rashka
+	}
+	1183.9.24 = {
+		holder = 32595
+	}
+	1229.1.1 = {
+		holder = 32611
+	}
+	1270.1.1 = {
+		holder = 470001
+	}
+	1299.1.1 = {
+		holder = 470000
+	}
+	1304.1.1 = {
+		holder = 470001
+	}
+	1312.5.1 = {
+		holder = 32625
+	}
+	1322.1.1 = {
+		liege = "d_bosna"
+	}
+	1322.1.1 = {
+		holder = 468800
+	}
+}
+
+# c_mostar FORMERLY IN c_zachlumia (barony b_mostar became its own county; history copied from c_zachlumia)
+c_mostar = {
 	867.1.1 = {
 		liege = 0
 		holder = 303447	#Fictional Pavel
@@ -2244,6 +6365,146 @@ c_zelengora = {
 	}
 }
 
+# c_konjic FORMERLY IN c_zelengora (barony b_konjic became its own county; history copied from c_zelengora)
+c_konjic = {
+	867.1.1 = {
+		liege = 0
+		holder = 303447	#Fictional Pavel
+	}
+	
+	1042.1.1 = {
+		holder = 20490	#Stefan Voislav
+		liege = d_duklja
+		#Captured by Stefan Voislav
+	}
+	1046.1.1 = {
+		holder = 20491	#Mihailo, son of Stefan Voislav
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	
+	1091.1.1 = {
+		holder = 474
+		liege = d_dalmatia
+	}
+	1093.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 480
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1166.1.1 = {
+		holder = 34075 # Miroslav
+	}
+	1183.9.24 = {
+		holder = 32595
+	}
+	1229.1.1 = {
+		holder = 32611
+	}
+	1270.1.1 = {
+		holder = 470001
+	}
+	1299.1.1 = {
+		holder = 470000
+	}
+	1304.1.1 = {
+		holder = 470001
+	}
+	1312.5.1 = {
+		holder = 32625
+	}
+	1322.1.1 = {
+		liege = "d_bosna"
+	}
+	1322.1.1 = {
+		holder = 468800
+	}
+}
+
+# c_obalj FORMERLY IN c_zelengora (barony b_obalj became its own county; history copied from c_zelengora)
+c_obalj = {
+	867.1.1 = {
+		liege = 0
+		holder = 303447	#Fictional Pavel
+	}
+	
+	1042.1.1 = {
+		holder = 20490	#Stefan Voislav
+		liege = d_duklja
+		#Captured by Stefan Voislav
+	}
+	1046.1.1 = {
+		holder = 20491	#Mihailo, son of Stefan Voislav
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	
+	1091.1.1 = {
+		holder = 474
+		liege = d_dalmatia
+	}
+	1093.1.1 = {
+		holder = 20381
+	}
+	1097.1.1 = {
+		holder = 480
+	}
+	1100.1.1 = {
+		holder = 32593
+	}
+	1102.1.1 = {
+		holder = 32594
+	}
+	1164.1.1 = {
+		holder = 219999
+	}
+	1165.1.1 = {
+		holder = 219500
+	}
+	1166.1.1 = {
+		holder = 34075 # Miroslav
+	}
+	1183.9.24 = {
+		holder = 32595
+	}
+	1229.1.1 = {
+		holder = 32611
+	}
+	1270.1.1 = {
+		holder = 470001
+	}
+	1299.1.1 = {
+		holder = 470000
+	}
+	1304.1.1 = {
+		holder = 470001
+	}
+	1312.5.1 = {
+		holder = 32625
+	}
+	1322.1.1 = {
+		liege = "d_bosna"
+	}
+	1322.1.1 = {
+		holder = 468800
+	}
+}
+
 
 #d_usora = {
 #
@@ -2251,6 +6512,429 @@ c_zelengora = {
 
 
 c_usora = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	865.1.1 = {
+		holder = 303449
+	}
+	
+	1066.1.1 = {
+		liege = "d_slavonia"
+	}
+	
+	1066.1.1 = {
+		holder = 93539
+	}
+	
+	1089.1.1 = {
+		holder = 8626
+	}
+	
+	1090.1.1 = {
+		holder = 475
+	}
+	
+	1091.1.1 = {
+		holder = 474
+	}
+	
+	1093.1.1 = {
+		holder = 20381
+	}
+	
+	1097.1.1 = {
+		holder = 480
+	}
+	
+	1101.1.1 = {
+		holder = 93539
+	}
+	
+	1104.1.1 = {
+		holder = 93540
+	}
+	
+	1106.1.1 = {
+		holder = 93541
+	}
+	
+	1107.1.1 = {
+		holder = 93542
+	}
+	
+	1117.1.1 = {
+		holder = 93543
+	}
+	
+	1141.1.1 = {
+		holder = 34072
+	}
+	
+	1161.1.1 = {
+		holder = 93544
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	
+	1165.1.1 = {
+		holder = 219500
+	}
+	
+	1172.3.4 = {
+		holder = 218800
+	}
+	
+	1183.9.24 = {
+		liege = "d_slavonia"
+	}
+	
+	1183.9.24 = {
+		holder = 93546
+	}
+	
+	1185.1.1 = {
+		holder = 93547
+	}
+	
+	1193.1.1 = {
+		holder = 93548
+	}
+	
+	1195.1.1 = {
+		holder = 93549
+	}
+	
+	1199.1.1 = {
+		holder = 93550
+	}
+	
+	1200.1.1 = {
+		holder = 93552
+	}
+	
+	1203.1.1 = {
+		holder = 93553
+	}
+	
+	1206.1.1 = {
+		holder = 93554
+	}
+	
+	1208.1.1 = {
+		holder = 93555
+	}
+	
+	1209.1.1 = {
+		holder = 70834
+	}
+	
+	1218.1.1 = {
+		holder = 32637
+	}
+	
+	1255.1.1 = {
+		holder = 32640
+	}
+	
+	1282.1.1 = {
+		holder = 32641
+	}
+	
+	1300.1.1 = {
+		holder = 32644
+	}
+	
+	
+
+}
+
+# c_usora_barony FORMERLY IN c_usora (barony b_usora became its own county; history copied from c_usora)
+c_usora_barony = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	865.1.1 = {
+		holder = 303449
+	}
+	
+	1066.1.1 = {
+		liege = "d_slavonia"
+	}
+	
+	1066.1.1 = {
+		holder = 93539
+	}
+	
+	1089.1.1 = {
+		holder = 8626
+	}
+	
+	1090.1.1 = {
+		holder = 475
+	}
+	
+	1091.1.1 = {
+		holder = 474
+	}
+	
+	1093.1.1 = {
+		holder = 20381
+	}
+	
+	1097.1.1 = {
+		holder = 480
+	}
+	
+	1101.1.1 = {
+		holder = 93539
+	}
+	
+	1104.1.1 = {
+		holder = 93540
+	}
+	
+	1106.1.1 = {
+		holder = 93541
+	}
+	
+	1107.1.1 = {
+		holder = 93542
+	}
+	
+	1117.1.1 = {
+		holder = 93543
+	}
+	
+	1141.1.1 = {
+		holder = 34072
+	}
+	
+	1161.1.1 = {
+		holder = 93544
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	
+	1165.1.1 = {
+		holder = 219500
+	}
+	
+	1172.3.4 = {
+		holder = 218800
+	}
+	
+	1183.9.24 = {
+		liege = "d_slavonia"
+	}
+	
+	1183.9.24 = {
+		holder = 93546
+	}
+	
+	1185.1.1 = {
+		holder = 93547
+	}
+	
+	1193.1.1 = {
+		holder = 93548
+	}
+	
+	1195.1.1 = {
+		holder = 93549
+	}
+	
+	1199.1.1 = {
+		holder = 93550
+	}
+	
+	1200.1.1 = {
+		holder = 93552
+	}
+	
+	1203.1.1 = {
+		holder = 93553
+	}
+	
+	1206.1.1 = {
+		holder = 93554
+	}
+	
+	1208.1.1 = {
+		holder = 93555
+	}
+	
+	1209.1.1 = {
+		holder = 70834
+	}
+	
+	1218.1.1 = {
+		holder = 32637
+	}
+	
+	1255.1.1 = {
+		holder = 32640
+	}
+	
+	1282.1.1 = {
+		holder = 32641
+	}
+	
+	1300.1.1 = {
+		holder = 32644
+	}
+	
+	
+
+}
+
+# c_maglaj FORMERLY IN c_usora (barony b_maglaj became its own county; history copied from c_usora)
+c_maglaj = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	865.1.1 = {
+		holder = 303449
+	}
+	
+	1066.1.1 = {
+		liege = "d_slavonia"
+	}
+	
+	1066.1.1 = {
+		holder = 93539
+	}
+	
+	1089.1.1 = {
+		holder = 8626
+	}
+	
+	1090.1.1 = {
+		holder = 475
+	}
+	
+	1091.1.1 = {
+		holder = 474
+	}
+	
+	1093.1.1 = {
+		holder = 20381
+	}
+	
+	1097.1.1 = {
+		holder = 480
+	}
+	
+	1101.1.1 = {
+		holder = 93539
+	}
+	
+	1104.1.1 = {
+		holder = 93540
+	}
+	
+	1106.1.1 = {
+		holder = 93541
+	}
+	
+	1107.1.1 = {
+		holder = 93542
+	}
+	
+	1117.1.1 = {
+		holder = 93543
+	}
+	
+	1141.1.1 = {
+		holder = 34072
+	}
+	
+	1161.1.1 = {
+		holder = 93544
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	
+	1165.1.1 = {
+		holder = 219500
+	}
+	
+	1172.3.4 = {
+		holder = 218800
+	}
+	
+	1183.9.24 = {
+		liege = "d_slavonia"
+	}
+	
+	1183.9.24 = {
+		holder = 93546
+	}
+	
+	1185.1.1 = {
+		holder = 93547
+	}
+	
+	1193.1.1 = {
+		holder = 93548
+	}
+	
+	1195.1.1 = {
+		holder = 93549
+	}
+	
+	1199.1.1 = {
+		holder = 93550
+	}
+	
+	1200.1.1 = {
+		holder = 93552
+	}
+	
+	1203.1.1 = {
+		holder = 93553
+	}
+	
+	1206.1.1 = {
+		holder = 93554
+	}
+	
+	1208.1.1 = {
+		holder = 93555
+	}
+	
+	1209.1.1 = {
+		holder = 70834
+	}
+	
+	1218.1.1 = {
+		holder = 32637
+	}
+	
+	1255.1.1 = {
+		holder = 32640
+	}
+	
+	1282.1.1 = {
+		holder = 32641
+	}
+	
+	1300.1.1 = {
+		holder = 32644
+	}
+	
+	
+
+}
+
+# c_tolisa FORMERLY IN c_usora (barony b_tolisa became its own county; history copied from c_usora)
+c_tolisa = {
 	539.1.1 = {
 		liege = "d_rashka"
 	}
@@ -2532,6 +7216,290 @@ c_soli = {
 	}
 }
 
+# c_bijeljina FORMERLY IN c_soli (barony b_bijeljina became its own county; history copied from c_soli)
+c_bijeljina = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	865.1.1 = {
+		holder = 303449
+	}
+	
+	1060.1.1 = {
+		holder = 8628
+	}
+	
+	1066.1.1 = {
+		liege = "d_slavonia"
+	}
+	
+	1066.1.1 = {
+		holder = 93539
+	}
+	
+	1089.1.1 = {
+		holder = 8626
+	}
+	
+	1090.1.1 = {
+		holder = 475
+	}
+	
+	1091.1.1 = {
+		holder = 474
+	}
+	
+	1093.1.1 = {
+		holder = 20381
+	}
+	
+	1097.1.1 = {
+		holder = 480
+	}
+	
+	1101.1.1 = {
+		holder = 93539
+	}
+	
+	1104.1.1 = {
+		holder = 93540
+	}
+	
+	1106.1.1 = {
+		holder = 93541
+	}
+	
+	1107.1.1 = {
+		holder = 93542
+	}
+	
+	1117.1.1 = {
+		holder = 93543
+	}
+	
+	1141.1.1 = {
+		holder = 34072
+	}
+	
+	1161.1.1 = {
+		holder = 93544
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	
+	1165.1.1 = {
+		holder = 219500
+	}
+	
+	1172.3.4 = {
+		holder = 218800
+	}
+	
+	1183.9.24 = {
+		liege = "d_slavonia"
+	}
+	
+	1183.9.24 = {
+		holder = 93546
+	}
+	
+	1185.1.1 = {
+		holder = 93547
+	}
+	
+	1193.1.1 = {
+		holder = 93548
+	}
+	
+	1195.1.1 = {
+		holder = 93549
+	}
+	
+	1199.1.1 = {
+		holder = 93550
+	}
+	
+	1200.1.1 = {
+		holder = 93552
+	}
+	
+	1203.1.1 = {
+		holder = 93553
+	}
+	
+	1206.1.1 = {
+		holder = 93554
+	}
+	
+	1208.1.1 = {
+		holder = 93555
+	}
+	
+	1209.1.1 = {
+		holder = 70834
+	}
+	
+	1218.1.1 = {
+		holder = 32637
+	}
+	
+	1255.1.1 = {
+		holder = 32640
+	}
+	
+	1282.1.1 = {
+		holder = 32641
+	}
+	
+	1300.1.1 = {
+		holder = 32644
+	}
+}
+
+# c_zvornik FORMERLY IN c_soli (barony b_zvornik became its own county; history copied from c_soli)
+c_zvornik = {
+	539.1.1 = {
+		liege = "d_rashka"
+	}
+	865.1.1 = {
+		holder = 303449
+	}
+	
+	1060.1.1 = {
+		holder = 8628
+	}
+	
+	1066.1.1 = {
+		liege = "d_slavonia"
+	}
+	
+	1066.1.1 = {
+		holder = 93539
+	}
+	
+	1089.1.1 = {
+		holder = 8626
+	}
+	
+	1090.1.1 = {
+		holder = 475
+	}
+	
+	1091.1.1 = {
+		holder = 474
+	}
+	
+	1093.1.1 = {
+		holder = 20381
+	}
+	
+	1097.1.1 = {
+		holder = 480
+	}
+	
+	1101.1.1 = {
+		holder = 93539
+	}
+	
+	1104.1.1 = {
+		holder = 93540
+	}
+	
+	1106.1.1 = {
+		holder = 93541
+	}
+	
+	1107.1.1 = {
+		holder = 93542
+	}
+	
+	1117.1.1 = {
+		holder = 93543
+	}
+	
+	1141.1.1 = {
+		holder = 34072
+	}
+	
+	1161.1.1 = {
+		holder = 93544
+	}
+	
+	1165.1.1 = {
+		liege = "d_bosna"
+	}
+	
+	1165.1.1 = {
+		holder = 219500
+	}
+	
+	1172.3.4 = {
+		holder = 218800
+	}
+	
+	1183.9.24 = {
+		liege = "d_slavonia"
+	}
+	
+	1183.9.24 = {
+		holder = 93546
+	}
+	
+	1185.1.1 = {
+		holder = 93547
+	}
+	
+	1193.1.1 = {
+		holder = 93548
+	}
+	
+	1195.1.1 = {
+		holder = 93549
+	}
+	
+	1199.1.1 = {
+		holder = 93550
+	}
+	
+	1200.1.1 = {
+		holder = 93552
+	}
+	
+	1203.1.1 = {
+		holder = 93553
+	}
+	
+	1206.1.1 = {
+		holder = 93554
+	}
+	
+	1208.1.1 = {
+		holder = 93555
+	}
+	
+	1209.1.1 = {
+		holder = 70834
+	}
+	
+	1218.1.1 = {
+		holder = 32637
+	}
+	
+	1255.1.1 = {
+		holder = 32640
+	}
+	
+	1282.1.1 = {
+		holder = 32641
+	}
+	
+	1300.1.1 = {
+		holder = 32644
+	}
+}
+
 d_ragusa = {
 	867.1.1 = { change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 11 }
@@ -2543,6 +7511,57 @@ d_ragusa = {
 }
 
 c_ragusa = {
+	867.1.1 = {
+		liege = 0
+		holder = 303447	#Fictional Pavel
+	}
+	1060.1.1 = {
+		holder = 20491
+	}
+	1082.1.1 = {
+		holder = 20493
+	}
+	1101.1.1 = {
+		holder = 70356
+	}
+	1102.1.1 = {
+		holder = 70360
+	}
+	1103.1.1 = {
+		holder = 70350
+	}
+	1113.1.1 = {
+		holder = 34124
+	}
+	1118.1.1 = {
+		holder = 34131
+	}
+	1125.1.1 = {
+		holder = 34124
+	}
+	1131.1.1 = {
+		holder = 34132
+	}
+	1146.1.1 = {
+		holder = 34140
+	}
+	1148.1.1 = {
+		holder = 34071
+	}
+	1162.1.1 = {
+		holder = 34141
+	}
+	1166.1.1 = {
+		holder = 34075 # Miroslav
+	}
+	1178.1.1 = {
+		holder = gundulic_1
+		liege = 0
+	}
+}
+
+# c_ston FORMERLY IN c_ragusa (barony b_ston became its own county; history copied from c_ragusa)
+c_ston = {
 	867.1.1 = {
 		liege = 0
 		holder = 303447	#Fictional Pavel

@@ -3,11 +3,13 @@
 ###c_khachen
 ####b_gandzasar
 670 = { #GANDZASAR
+	# culture/faith/rite copied from the capital of c_khachen (barony became its own county)
+	culture = armenian
 	rite = armenian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -525,6 +527,8 @@
 ###c_apahunik
 ####b_manzikert
 701 = { #MANZIKERT
+	# culture/faith/rite copied from the capital of c_apahunik (barony became its own county)
+	culture = armenian
 	rite = armenian_rite
 
 	# Misc
@@ -659,11 +663,13 @@
 ###c_theodosiopolis
 ####b_martyropolis
 703 = { #MARTYROPOLIS
+	# culture/faith/rite copied from the capital of c_theodosiopolis (barony became its own county)
+	culture = armenian
 	rite = armenian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -860,13 +866,19 @@
 }
 ####b_arguvan
 5706 = { #ARGUVAN
+	# culture/faith/rite copied from the capital of c_melitene (barony became its own county)
+	culture = armenian
+	rite = byzantine_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -907,16 +919,25 @@
 }
 ####b_arsamosata
 5707 = { #ARSAMOSATA
+	# culture/faith/rite copied from the capital of c_melitene (barony became its own county)
+	culture = armenian
+	rite = byzantine_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_arca
 5708 = { #ARCA
+	# culture/faith/rite copied from the capital of c_melitene (barony became its own county)
+	culture = armenian
+	rite = byzantine_rite
 
 	# Misc
 
@@ -929,6 +950,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -969,17 +993,21 @@
 ###c_theodosiopolis
 ####b_speri
 5709 = { #SPERI
+	# culture/faith/rite copied from the capital of c_theodosiopolis (barony became its own county)
+	culture = armenian
 	rite = armenian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_mesopotamia
 ####b_camacha
 5710 = { #CAMACHA
+	# culture/faith/rite copied from the capital of c_mesopotamia (barony became its own county)
+	culture = armenian
 	rite = armenian_rite
 
 	# Misc
@@ -1036,19 +1064,25 @@
 }
 ####b_koloberd
 5711 = { #KOLOBERD
+	# culture/faith/rite copied from the capital of c_mesopotamia (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_balu
 5712 = { #BALU
+	# culture/faith/rite copied from the capital of c_mesopotamia (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -1056,6 +1090,8 @@
 ###c_turuberan
 ####b_mardali
 5713 = { #MARDALI
+	# culture/faith/rite copied from the capital of c_turuberan (barony became its own county)
+	culture = armenian
 	rite = armenian_rite
 
 	# Misc
@@ -1109,10 +1145,13 @@
 }
 ####b_khinisi
 5714 = { #KHINISI
+	# culture/faith/rite copied from the capital of c_turuberan (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -1260,15 +1299,21 @@
 }
 ####b_tatvan
 5717 = { #TATVAN
+	# culture/faith/rite copied from the capital of c_apahunik (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_khlat
 5718 = { #KHLAT
+	# culture/faith/rite copied from the capital of c_apahunik (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
@@ -1320,6 +1365,9 @@
 }
 ####b_arjesh
 5719 = { #ARJESH
+	# culture/faith/rite copied from the capital of c_apahunik (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
@@ -1374,6 +1422,8 @@
 ###c_bagrewand
 ####b_bagavan
 5720 = { #BAGAVAN
+	# culture/faith/rite copied from the capital of c_bagrewand (barony became its own county)
+	culture = armenian
 	rite = armenian_rite
 
 	# Misc
@@ -1425,6 +1475,8 @@
 ###c_vaspurakan
 ####b_berkri
 5721 = { #BERKRI
+	# culture/faith/rite copied from the capital of c_vaspurakan (barony became its own county)
+	culture = armenian
 	rite = armenian_rite
 
 	# Misc
@@ -1470,15 +1522,21 @@
 }
 ####b_maku
 5722 = { #MAKU
+	# culture/faith/rite copied from the capital of c_vaspurakan (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_akhtamar
 5723 = { #AKHTAMAR
+	# culture/faith/rite copied from the capital of c_vaspurakan (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
@@ -1524,6 +1582,9 @@
 }
 ####b_hadamakert
 5724 = { #HADAMAKERT
+	# culture/faith/rite copied from the capital of c_vaspurakan (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
@@ -1535,17 +1596,26 @@
 ###c_hayk
 ####b_dlim
 5725 = { #DLIM
+	# culture/faith/rite copied from the capital of c_hayk (barony became its own county)
+	culture = armenian
 	rite = armenian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1219.1.1 = {
+		culture = armenian
+		rite = coptic_rite
+	}
 }
 ####b_bagaran
 5726 = { #BAGARAN
+	# culture/faith/rite copied from the capital of c_hayk (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
@@ -1594,9 +1664,16 @@
 		}
 	}
 
+	1219.1.1 = {
+		culture = armenian
+		rite = coptic_rite
+	}
 }
 ####b_kumayri
 5727 = { #KUMAYRI
+	# culture/faith/rite copied from the capital of c_hayk (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
@@ -1659,9 +1736,16 @@
 		}
 	}
 
+	1219.1.1 = {
+		culture = armenian
+		rite = coptic_rite
+	}
 }
 ####b_yerevan
 5728 = { #YEREVAN
+	# culture/faith/rite copied from the capital of c_hayk (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
@@ -1715,26 +1799,38 @@
 		}
 	}
 
+	1219.1.1 = {
+		culture = armenian
+		rite = coptic_rite
+	}
 }
 ###c_dvin
 ####b_garni
 5729 = { #GARNI
+	# culture/faith/rite copied from the capital of c_dvin (barony became its own county)
+	culture = armenian
 	rite = armenian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
+	1219.1.1 = {
+		culture = armenian
+		rite = coptic_rite
+	}
 }
 ###c_bagrewand
 ####b_tsalakert
 5730 = { #TSALAKERT
+	# culture/faith/rite copied from the capital of c_bagrewand (barony became its own county)
+	culture = armenian
 	rite = armenian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -1823,6 +1919,9 @@
 }
 ####b_patnos
 5732 = { #PATNOS
+	# culture/faith/rite copied from the capital of c_bagrewand (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
@@ -1871,11 +1970,13 @@
 ###c_vanand
 ####b_zariskat
 5733 = { #ZARISKAT
+	# culture/faith/rite copied from the capital of c_vanand (barony became its own county)
+	culture = armenian
 	rite = armenian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -1954,26 +2055,34 @@
 }
 ####b_sevuki
 5735 = { #SEVUKI
+	# culture/faith/rite copied from the capital of c_vanand (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_khachen
 ####b_tovuz
 5780 = { #TOVUZ
+	# culture/faith/rite copied from the capital of c_khachen (barony became its own county)
+	culture = armenian
 	rite = armenian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_shamkur
 5781 = { #SHAMKUR
+	# culture/faith/rite copied from the capital of c_khachen (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
@@ -2019,6 +2128,9 @@
 }
 ####b_gardman
 5782 = { #GARDMAN
+	# culture/faith/rite copied from the capital of c_khachen (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
@@ -2147,16 +2259,21 @@
 }
 ####b_ktis
 5784 = { #KTIS
+	# culture/faith/rite copied from the capital of c_khachen (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_dvin
 ####b_naxcivan
 5785 = { #NAXCIVAN
+	# culture/faith/rite copied from the capital of c_dvin (barony became its own county)
+	culture = armenian
 	rite = armenian_rite
 
 	# Misc
@@ -2212,20 +2329,33 @@
 		}
 	}
 
+	1219.1.1 = {
+		culture = armenian
+		rite = coptic_rite
+	}
 }
 ###c_suenik
 ####b_goris
 5786 = { #GORIS
+	# culture/faith/rite copied from the capital of c_suenik (barony became its own county)
+	culture = armenian
 	rite = armenian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
+	1219.1.1 = {
+		culture = armenian
+		rite = coptic_rite
+	}
 }
 ####b_jugha
 5787 = { #JUGHA
+	# culture/faith/rite copied from the capital of c_suenik (barony became its own county)
+	culture = armenian
+	rite = coptic_rite
 
 	# Misc
 
@@ -2267,4 +2397,8 @@
 		}
 	}
 
+	1219.1.1 = {
+		culture = armenian
+		rite = coptic_rite
+	}
 }

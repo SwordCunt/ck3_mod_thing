@@ -121,6 +121,114 @@ c_BAL_yongcheon = {
 	}
 }
 
+# c_Liao_Bozhou FORMERLY IN c_BAL_yongcheon (barony b_Liao_Bozhou became its own county; history copied from c_BAL_yongcheon)
+c_Liao_Bozhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+	
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_dae_12 # King Geon_hwang
+	}	
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_wanyan_6 # Wugunai
+		liege = d_BAL_moe_su
+	}
+	
+	#JIN dynasty
+	1150.1.1 = {
+		holder = jurchen_jiagu_20_fic	#fictional
+		liege = d_BAL_parhae
+	}
+	1176.1.1 = {
+		government = tribal_government
+		holder = jurchen_jiagu_21_fic	#fictional
+	}
+}
+
+# c_FIC_Liao_Daguokuishan FORMERLY IN c_BAL_yongcheon (barony b_FIC_Liao_Daguokuishan became its own county; history copied from c_BAL_yongcheon)
+c_FIC_Liao_Daguokuishan = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+	
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_dae_12 # King Geon_hwang
+	}	
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_wanyan_6 # Wugunai
+		liege = d_BAL_moe_su
+	}
+	
+	#JIN dynasty
+	1150.1.1 = {
+		holder = jurchen_jiagu_20_fic	#fictional
+		liege = d_BAL_parhae
+	}
+	1176.1.1 = {
+		government = tribal_government
+		holder = jurchen_jiagu_21_fic	#fictional
+	}
+}
+
+# c_FIC_Liao_Mudanjiang FORMERLY IN c_BAL_yongcheon (barony b_FIC_Liao_Mudanjiang became its own county; history copied from c_BAL_yongcheon)
+c_FIC_Liao_Mudanjiang = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+	
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_dae_12 # King Geon_hwang
+	}	
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_wanyan_6 # Wugunai
+		liege = d_BAL_moe_su
+	}
+	
+	#JIN dynasty
+	1150.1.1 = {
+		holder = jurchen_jiagu_20_fic	#fictional
+		liege = d_BAL_parhae
+	}
+	1176.1.1 = {
+		government = tribal_government
+		holder = jurchen_jiagu_21_fic	#fictional
+	}
+}
+
+# c_FIC_Liao_Qingquan FORMERLY IN c_BAL_yongcheon (barony b_FIC_Liao_Qingquan became its own county; history copied from c_BAL_yongcheon)
+c_FIC_Liao_Qingquan = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+	
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_dae_12 # King Geon_hwang
+	}	
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_wanyan_6 # Wugunai
+		liege = d_BAL_moe_su
+	}
+	
+	#JIN dynasty
+	1150.1.1 = {
+		holder = jurchen_jiagu_20_fic	#fictional
+		liege = d_BAL_parhae
+	}
+	1176.1.1 = {
+		government = tribal_government
+		holder = jurchen_jiagu_21_fic	#fictional
+	}
+}
+
 c_BAL_west_hyeondeok = {
 	867.1.1 = { change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 11 }
@@ -147,7 +255,148 @@ c_BAL_west_hyeondeok = {
 	}
 }
 
+# c_Liao_Tangzhou2 FORMERLY IN c_BAL_west_hyeondeok (barony b_Liao_Tangzhou2 became its own county; history copied from c_BAL_west_hyeondeok)
+c_Liao_Tangzhou2 = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+	
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_dongseong_1
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_jiagu_10_fic	#fic character, Jiagu tribe
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1150.1.1 = {
+		holder = jurchen_jiagu_20_fic	#fictional
+		liege = d_BAL_parhae
+	}
+	1176.1.1 = {
+		holder = jurchen_jiagu_22_fic	#fictional
+	}
+}
+
+# c_FIC_Liao_Nansuan FORMERLY IN c_BAL_west_hyeondeok (barony b_FIC_Liao_Nansuan became its own county; history copied from c_BAL_west_hyeondeok)
+c_FIC_Liao_Nansuan = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+	
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_dongseong_1
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_jiagu_10_fic	#fic character, Jiagu tribe
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1150.1.1 = {
+		holder = jurchen_jiagu_20_fic	#fictional
+		liege = d_BAL_parhae
+	}
+	1176.1.1 = {
+		holder = jurchen_jiagu_22_fic	#fictional
+	}
+}
+
+# c_FIC_Liao_Erdaojiang FORMERLY IN c_BAL_west_hyeondeok (barony b_FIC_Liao_Erdaojiang became its own county; history copied from c_BAL_west_hyeondeok)
+c_FIC_Liao_Erdaojiang = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+	
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_dongseong_1
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_jiagu_10_fic	#fic character, Jiagu tribe
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1150.1.1 = {
+		holder = jurchen_jiagu_20_fic	#fictional
+		liege = d_BAL_parhae
+	}
+	1176.1.1 = {
+		holder = jurchen_jiagu_22_fic	#fictional
+	}
+}
+
 c_BAL_east_hyeondeok = {
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_dongseong_1
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_tangkuo_10_fic	#fictional
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_tangkuo_20_fic	#fictional
+		liege = e_jin
+	}
+}
+
+# c_Liao_Xingzhou FORMERLY IN c_BAL_east_hyeondeok (barony b_Liao_Xingzhou became its own county; history copied from c_BAL_east_hyeondeok)
+c_Liao_Xingzhou = {
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_dongseong_1
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_tangkuo_10_fic	#fictional
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_tangkuo_20_fic	#fictional
+		liege = e_jin
+	}
+}
+
+# c_FIC_Liao_Yanji FORMERLY IN c_BAL_east_hyeondeok (barony b_FIC_Liao_Yanji became its own county; history copied from c_BAL_east_hyeondeok)
+c_FIC_Liao_Yanji = {
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_dongseong_1
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_tangkuo_10_fic	#fictional
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_tangkuo_20_fic	#fictional
+		liege = e_jin
+	}
+}
+
+# c_Liao_Luzhou FORMERLY IN c_BAL_east_hyeondeok (barony b_Liao_Luzhou became its own county; history copied from c_BAL_east_hyeondeok)
+c_Liao_Luzhou = {
 	867.1.1 = {
 		government = meritocratic_government
 		holder = balhae_dongseong_1
@@ -193,7 +442,81 @@ c_BAL_dongju = {
 	}
 }
 
+# c_FIC_Liao_Tongan FORMERLY IN c_BAL_dongju (barony b_FIC_Liao_Tongan became its own county; history copied from c_BAL_dongju)
+c_FIC_Liao_Tongan = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+	
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_mok_1
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_nipanggu_10_fic	#fictional
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1150.1.1 = {
+		holder = jurchen_jiagu_20_fic	#fictional
+		liege = d_BAL_parhae
+	}
+	1176.1.1 = {
+		government = tribal_government
+		holder = jurchen_jiagu_21_fic	#fictional
+	}
+}
+
+# c_Liao_Sushen FORMERLY IN c_BAL_dongju (barony b_Liao_Sushen became its own county; history copied from c_BAL_dongju)
+c_Liao_Sushen = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+	
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_mok_1
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_nipanggu_10_fic	#fictional
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1150.1.1 = {
+		holder = jurchen_jiagu_20_fic	#fictional
+		liege = d_BAL_parhae
+	}
+	1176.1.1 = {
+		government = tribal_government
+		holder = jurchen_jiagu_21_fic	#fictional
+	}
+}
+
 c_BAL_yeongju = {
+	867.1.1 = {
+		government = tribal_government
+		holder = jurchen_odoli_01_fic
+		liege = 0	#Balhae trib
+	}
+	1066.1.1 = {
+		holder = jurchen_yueliji_10_fic	#fictional, 5 Nations Tribe
+		liege = d_BAL_moe_su	#Wanyan Wugunai
+	}	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_yueliji_20_fic	#fictional
+		liege = d_BAL_moe_su
+	}
+}
+
+# c_FIC_Liao_Yingan FORMERLY IN c_BAL_yeongju (barony b_FIC_Liao_Yingan became its own county; history copied from c_BAL_yeongju)
+c_FIC_Liao_Yingan = {
 	867.1.1 = {
 		government = tribal_government
 		holder = jurchen_odoli_01_fic
@@ -291,7 +614,222 @@ c_BAL_makhil = {
 	}
 }
 
+# c_Liao_Gaozhou2 FORMERLY IN c_BAL_makhil (barony b_Liao_Gaozhou2 became its own county; history copied from c_BAL_makhil)
+c_Liao_Gaozhou2 = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		holder = mohe_boduo_1 #
+		liege = k_balhae
+	}
+	
+	#Wanyan Jurchens
+	#Wanyan clan arrived here before, but timeline very unsure
+	1023.1.1 = {	#unsure when reign started
+		government = tribal_government
+		holder = jurchen_wanyan_5	#Wanyan Shilu = Zhaozu
+		liege = d_BAL_moe_su
+	}
+	1055.1.1 = {	#unsure when reign started
+		holder = jurchen_wanyan_6	#Wanyan Wugunai = Jingzu
+	}
+	1074.1.1 = {
+		holder = jurchen_wanyan_7	#Wanyan Helibo = Shizu
+	}
+	1092.1.1 = {
+		holder = jurchen_wanyan_22 #Wanyan Polashu = Suzong
+	}
+	1094.1.1 = {
+		holder = jurchen_wanyan_23 #Wanyan Yingge = Muzong
+	}
+	
+	#JIN dynasty
+	1113.1.1 = {
+		holder = jurchen_wanyan_8	#Wanyan Aguda = JIN Taizu
+	}
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_huilan_fic_1
+		liege = e_jin
+	}
+}
+
+# c_FIC_Liao_Nanmoan FORMERLY IN c_BAL_makhil (barony b_FIC_Liao_Nanmoan became its own county; history copied from c_BAL_makhil)
+c_FIC_Liao_Nanmoan = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		holder = mohe_boduo_1 #
+		liege = k_balhae
+	}
+	
+	#Wanyan Jurchens
+	#Wanyan clan arrived here before, but timeline very unsure
+	1023.1.1 = {	#unsure when reign started
+		government = tribal_government
+		holder = jurchen_wanyan_5	#Wanyan Shilu = Zhaozu
+		liege = d_BAL_moe_su
+	}
+	1055.1.1 = {	#unsure when reign started
+		holder = jurchen_wanyan_6	#Wanyan Wugunai = Jingzu
+	}
+	1074.1.1 = {
+		holder = jurchen_wanyan_7	#Wanyan Helibo = Shizu
+	}
+	1092.1.1 = {
+		holder = jurchen_wanyan_22 #Wanyan Polashu = Suzong
+	}
+	1094.1.1 = {
+		holder = jurchen_wanyan_23 #Wanyan Yingge = Muzong
+	}
+	
+	#JIN dynasty
+	1113.1.1 = {
+		holder = jurchen_wanyan_8	#Wanyan Aguda = JIN Taizu
+	}
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_huilan_fic_1
+		liege = e_jin
+	}
+}
+
+# c_FIC_Liao_Longfengshan FORMERLY IN c_BAL_makhil (barony b_FIC_Liao_Longfengshan became its own county; history copied from c_BAL_makhil)
+c_FIC_Liao_Longfengshan = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		holder = mohe_boduo_1 #
+		liege = k_balhae
+	}
+	
+	#Wanyan Jurchens
+	#Wanyan clan arrived here before, but timeline very unsure
+	1023.1.1 = {	#unsure when reign started
+		government = tribal_government
+		holder = jurchen_wanyan_5	#Wanyan Shilu = Zhaozu
+		liege = d_BAL_moe_su
+	}
+	1055.1.1 = {	#unsure when reign started
+		holder = jurchen_wanyan_6	#Wanyan Wugunai = Jingzu
+	}
+	1074.1.1 = {
+		holder = jurchen_wanyan_7	#Wanyan Helibo = Shizu
+	}
+	1092.1.1 = {
+		holder = jurchen_wanyan_22 #Wanyan Polashu = Suzong
+	}
+	1094.1.1 = {
+		holder = jurchen_wanyan_23 #Wanyan Yingge = Muzong
+	}
+	
+	#JIN dynasty
+	1113.1.1 = {
+		holder = jurchen_wanyan_8	#Wanyan Aguda = JIN Taizu
+	}
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_huilan_fic_1
+		liege = e_jin
+	}
+}
+
 c_BAL_west_makhil = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		holder = mohe_boduo_1 # 
+		liege = k_balhae
+	}
+	
+	#Wanyan Jurchens
+	#Wanyan clan arrived here before, but timeline very unsure
+	1023.1.1 = {	#unsure when reign started
+		government = tribal_government
+		holder = jurchen_wanyan_5	#Wanyan Shilu = Zhaozu
+		liege = d_BAL_moe_su
+	}
+	1055.1.1 = {	#unsure when reign started
+		holder = jurchen_wanyan_6	#Wanyan Wugunai = Jingzu
+	}
+	1074.1.1 = {
+		holder = jurchen_wanyan_7	#Wanyan Helibo = Shizu
+	}
+	1092.1.1 = {
+		holder = jurchen_wanyan_22 #Wanyan Polashu = Suzong
+	}
+	1094.1.1 = {
+		holder = jurchen_wanyan_23 #Wanyan Yingge = Muzong
+	}
+	
+	#JIN dynasty
+	1113.1.1 = {
+		holder = jurchen_wanyan_8	#Wanyan Aguda = JIN Taizu
+	}
+	1178.1.1 = {
+		holder = jurchen_huilan_fic_1
+		government = steppe_admin_government
+		liege = e_jin
+	}
+}
+
+# c_FIC_Liao_Moedu FORMERLY IN c_BAL_west_makhil (barony b_FIC_Liao_Moedu became its own county; history copied from c_BAL_west_makhil)
+c_FIC_Liao_Moedu = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		holder = mohe_boduo_1 # 
+		liege = k_balhae
+	}
+	
+	#Wanyan Jurchens
+	#Wanyan clan arrived here before, but timeline very unsure
+	1023.1.1 = {	#unsure when reign started
+		government = tribal_government
+		holder = jurchen_wanyan_5	#Wanyan Shilu = Zhaozu
+		liege = d_BAL_moe_su
+	}
+	1055.1.1 = {	#unsure when reign started
+		holder = jurchen_wanyan_6	#Wanyan Wugunai = Jingzu
+	}
+	1074.1.1 = {
+		holder = jurchen_wanyan_7	#Wanyan Helibo = Shizu
+	}
+	1092.1.1 = {
+		holder = jurchen_wanyan_22 #Wanyan Polashu = Suzong
+	}
+	1094.1.1 = {
+		holder = jurchen_wanyan_23 #Wanyan Yingge = Muzong
+	}
+	
+	#JIN dynasty
+	1113.1.1 = {
+		holder = jurchen_wanyan_8	#Wanyan Aguda = JIN Taizu
+	}
+	1178.1.1 = {
+		holder = jurchen_huilan_fic_1
+		government = steppe_admin_government
+		liege = e_jin
+	}
+}
+
+# c_FIC_Liao_Ximoan FORMERLY IN c_BAL_west_makhil (barony b_FIC_Liao_Ximoan became its own county; history copied from c_BAL_west_makhil)
+c_FIC_Liao_Ximoan = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 8 }
@@ -360,6 +898,62 @@ c_BAL_sokju = {
 	}
 }
 
+# c_FIC_Liao_Suping FORMERLY IN c_BAL_sokju (barony b_FIC_Liao_Suping became its own county; history copied from c_BAL_sokju)
+c_FIC_Liao_Suping = {
+	867.1.1 = {
+		government = meritocratic_government
+		holder = mohe_sumo_1
+		liege = k_balhae
+	}	
+	
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_jiagu_10_fic	#fic character, Jiagu tribe
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1113.1.1 = {
+		holder = jurchen_wanyan_8	#Wanyan Aguda = JIN Taizu
+	}
+	1150.1.1 = {
+		holder = jurchen_jiagu_20_fic	#fictional
+		liege = d_BAL_parhae
+	}
+	1176.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_jiagu_22_fic	#fictional
+	}
+}
+
+# c_Liao_Yongji FORMERLY IN c_BAL_sokju (barony b_Liao_Yongji became its own county; history copied from c_BAL_sokju)
+c_Liao_Yongji = {
+	867.1.1 = {
+		government = meritocratic_government
+		holder = mohe_sumo_1
+		liege = k_balhae
+	}	
+	
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_jiagu_10_fic	#fic character, Jiagu tribe
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1113.1.1 = {
+		holder = jurchen_wanyan_8	#Wanyan Aguda = JIN Taizu
+	}
+	1150.1.1 = {
+		holder = jurchen_jiagu_20_fic	#fictional
+		liege = d_BAL_parhae
+	}
+	1176.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_jiagu_22_fic	#fictional
+	}
+}
+
 d_BAL_buyeo = {
 	867.1.1 = {
 		holder = balhae_o_1 # Heung
@@ -394,7 +988,124 @@ c_BAL_fuzhou = {
 	}
 }
 
+# c_Liao_Suzhou FORMERLY IN c_BAL_fuzhou (barony b_Liao_Suzhou became its own county; history copied from c_BAL_fuzhou)
+c_Liao_Suzhou = {
+	867.1.1 = {
+		liege = d_BAL_buyeo
+		holder = balhae_o_1 # Heung
+		government = meritocratic_government
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = khitan_balfuzhou_10_fic
+		liege = k_balhae	#Liao eastern circuit
+	}
+	1178.1.1 = {
+		holder = jurchen_bilan_fic_1 
+		government = steppe_admin_government
+		liege = e_jin
+	}
+}
+
+# c_Liao_Tonghua FORMERLY IN c_BAL_fuzhou (barony b_Liao_Tonghua became its own county; history copied from c_BAL_fuzhou)
+c_Liao_Tonghua = {
+	867.1.1 = {
+		liege = d_BAL_buyeo
+		holder = balhae_o_1 # Heung
+		government = meritocratic_government
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = khitan_balfuzhou_10_fic
+		liege = k_balhae	#Liao eastern circuit
+	}
+	1178.1.1 = {
+		holder = jurchen_bilan_fic_1 
+		government = steppe_admin_government
+		liege = e_jin
+	}
+}
+
+# c_Liao_Xianzhou2 FORMERLY IN c_BAL_fuzhou (barony b_Liao_Xianzhou2 became its own county; history copied from c_BAL_fuzhou)
+c_Liao_Xianzhou2 = {
+	867.1.1 = {
+		liege = d_BAL_buyeo
+		holder = balhae_o_1 # Heung
+		government = meritocratic_government
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = khitan_balfuzhou_10_fic
+		liege = k_balhae	#Liao eastern circuit
+	}
+	1178.1.1 = {
+		holder = jurchen_bilan_fic_1 
+		government = steppe_admin_government
+		liege = e_jin
+	}
+}
+
 c_BAL_changchun = {
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_o_1 # Heung
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_adian_10_fic	#fic character, maybe Adian tribe
+		liege = e_great_liao
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_adian_20_fic	#fictional
+		liege = d_BAL_buyeo
+	}
+}
+
+# c_Liao_Weizhou FORMERLY IN c_BAL_changchun (barony b_Liao_Weizhou became its own county; history copied from c_BAL_changchun)
+c_Liao_Weizhou = {
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_o_1 # Heung
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_adian_10_fic	#fic character, maybe Adian tribe
+		liege = e_great_liao
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_adian_20_fic	#fictional
+		liege = d_BAL_buyeo
+	}
+}
+
+# c_Liao_Binzhou FORMERLY IN c_BAL_changchun (barony b_Liao_Binzhou became its own county; history copied from c_BAL_changchun)
+c_Liao_Binzhou = {
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_o_1 # Heung
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_adian_10_fic	#fic character, maybe Adian tribe
+		liege = e_great_liao
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_adian_20_fic	#fictional
+		liege = d_BAL_buyeo
+	}
+}
+
+# c_Liao_Xiangzhou FORMERLY IN c_BAL_changchun (barony b_Liao_Xiangzhou became its own county; history copied from c_BAL_changchun)
+c_Liao_Xiangzhou = {
 	867.1.1 = {
 		government = meritocratic_government
 		holder = balhae_o_1 # Heung
@@ -432,7 +1143,70 @@ c_BAL_yizhou = {
 	}
 }
 
+# c_Liao_Fengzhou3 FORMERLY IN c_BAL_yizhou (barony b_Liao_Fengzhou3 became its own county; history copied from c_BAL_yizhou)
+c_Liao_Fengzhou3 = {
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_o_1 # Heung
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_adian_10_fic	#fic character, Adian tribe
+		liege = e_great_liao
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_adian_20_fic	#fictional
+		liege = d_BAL_buyeo
+	}
+}
+
+# c_Liao_Jizhou FORMERLY IN c_BAL_yizhou (barony b_Liao_Jizhou became its own county; history copied from c_BAL_yizhou)
+c_Liao_Jizhou = {
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_o_1 # Heung
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_adian_10_fic	#fic character, Adian tribe
+		liege = e_great_liao
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_adian_20_fic	#fictional
+		liege = d_BAL_buyeo
+	}
+}
+
 c_BAL_xinzhou = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		liege = d_BAL_buyeo
+		holder = balhae_o_1 # Heung
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = khitan_balfuzhou_10_fic
+		liege = k_balhae	#Liao eastern circuit
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_adian_20_fic	#fictional
+		liege = d_BAL_buyeo
+	}
+}
+
+# c_FIC_Liao_Fuyunan FORMERLY IN c_BAL_xinzhou (barony b_FIC_Liao_Fuyunan became its own county; history copied from c_BAL_xinzhou)
+c_FIC_Liao_Fuyunan = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 8 }
@@ -491,7 +1265,147 @@ c_BAL_east_amnok = {
 	}
 }
 
+# c_Liao_Luzhou2 FORMERLY IN c_BAL_east_amnok (barony b_Liao_Luzhou2 became its own county; history copied from c_BAL_east_amnok)
+c_Liao_Luzhou2 = {
+	867.1.1 = {
+		holder = balhae_yang_2 # Seong_gyu
+		government = meritocratic_government
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_tangguo_10_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_tangguo_20_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+}
+
+# c_Liao_Fusong FORMERLY IN c_BAL_east_amnok (barony b_Liao_Fusong became its own county; history copied from c_BAL_east_amnok)
+c_Liao_Fusong = {
+	867.1.1 = {
+		holder = balhae_yang_2 # Seong_gyu
+		government = meritocratic_government
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_tangguo_10_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_tangguo_20_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+}
+
+# c_FIC_Liao_Changbaishan FORMERLY IN c_BAL_east_amnok (barony b_FIC_Liao_Changbaishan became its own county; history copied from c_BAL_east_amnok)
+c_FIC_Liao_Changbaishan = {
+	867.1.1 = {
+		holder = balhae_yang_2 # Seong_gyu
+		government = meritocratic_government
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_tangguo_10_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_tangguo_20_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+}
+
+# c_FIC_Liao_Tianchi FORMERLY IN c_BAL_east_amnok (barony b_FIC_Liao_Tianchi became its own county; history copied from c_BAL_east_amnok)
+c_FIC_Liao_Tianchi = {
+	867.1.1 = {
+		holder = balhae_yang_2 # Seong_gyu
+		government = meritocratic_government
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_tangguo_10_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_tangguo_20_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+}
+
 c_BAL_west_amnok = {
+	867.1.1 = {
+		holder = balhae_yang_2 # Seong_gyu
+		government = meritocratic_government
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_yalu_10_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_tangguo_20_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+}
+
+# c_Liao_Kuandianzi FORMERLY IN c_BAL_west_amnok (barony b_Liao_Kuandianzi became its own county; history copied from c_BAL_west_amnok)
+c_Liao_Kuandianzi = {
+	867.1.1 = {
+		holder = balhae_yang_2 # Seong_gyu
+		government = meritocratic_government
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_yalu_10_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_tangguo_20_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+}
+
+# c_Liao_Huanzhou FORMERLY IN c_BAL_west_amnok (barony b_Liao_Huanzhou became its own county; history copied from c_BAL_west_amnok)
+c_Liao_Huanzhou = {
+	867.1.1 = {
+		holder = balhae_yang_2 # Seong_gyu
+		government = meritocratic_government
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_yalu_10_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_tangguo_20_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+}
+
+# c_FIC_Liao_Yaluan FORMERLY IN c_BAL_west_amnok (barony b_FIC_Liao_Yaluan became its own county; history copied from c_BAL_west_amnok)
+c_FIC_Liao_Yaluan = {
 	867.1.1 = {
 		holder = balhae_yang_2 # Seong_gyu
 		government = meritocratic_government
@@ -533,7 +1447,93 @@ c_BAL_east_jangryeong = {
 	}
 }
 
+# c_FIC_Liao_Quliuan FORMERLY IN c_BAL_east_jangryeong (barony b_FIC_Liao_Quliuan became its own county; history copied from c_BAL_east_jangryeong)
+c_FIC_Liao_Quliuan = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_yeon_1
+		liege = d_BAL_amnok_jangryeong
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = khitan_jangryeong_10_fic
+		liege = k_balhae	#Liao eastern circuit
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_tangguo_20_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+}
+
+# c_FIC_Liao_Beichang FORMERLY IN c_BAL_east_jangryeong (barony b_FIC_Liao_Beichang became its own county; history copied from c_BAL_east_jangryeong)
+c_FIC_Liao_Beichang = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_yeon_1
+		liege = d_BAL_amnok_jangryeong
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = khitan_jangryeong_10_fic
+		liege = k_balhae	#Liao eastern circuit
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		government = steppe_admin_government
+		holder = jurchen_tangguo_20_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+}
+
 c_BAL_west_jangryeong = {
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_yeon_1
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = khitan_jangryeong_10_fic
+		liege = k_balhae	#Liao eastern circuit
+	}
+	1178.1.1 = {
+		holder = jurchen_bilan_fic_1 
+		government = steppe_admin_government
+		liege = e_jin
+	}
+}
+
+# c_FIC_Liao_Hongfucun FORMERLY IN c_BAL_west_jangryeong (barony b_FIC_Liao_Hongfucun became its own county; history copied from c_BAL_west_jangryeong)
+c_FIC_Liao_Hongfucun = {
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_yeon_1
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = steppe_admin_government
+		holder = khitan_jangryeong_10_fic
+		liege = k_balhae	#Liao eastern circuit
+	}
+	1178.1.1 = {
+		holder = jurchen_bilan_fic_1 
+		government = steppe_admin_government
+		liege = e_jin
+	}
+}
+
+# c_FIC_Liao_Baichang FORMERLY IN c_BAL_west_jangryeong (barony b_FIC_Liao_Baichang became its own county; history copied from c_BAL_west_jangryeong)
+c_FIC_Liao_Baichang = {
 	867.1.1 = {
 		government = meritocratic_government
 		holder = balhae_yeon_1
@@ -582,7 +1582,70 @@ c_BAL_namhae = {
 	}
 }
 
+# c_Liao_Tianqing FORMERLY IN c_BAL_namhae (barony b_Liao_Tianqing became its own county; history copied from c_BAL_namhae)
+c_Liao_Tianqing = {
+	867.1.1 = {
+		liege = k_balhae
+		holder = balhae_yeol_1 # 
+		government = meritocratic_government
+		#succession_laws = { noble_family_succession_law }
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_helandian_11_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_helandian_20_fic
+		liege = e_jin
+	}
+}
+
+# c_FIC_Liao_Nanhaikou FORMERLY IN c_BAL_namhae (barony b_FIC_Liao_Nanhaikou became its own county; history copied from c_BAL_namhae)
+c_FIC_Liao_Nanhaikou = {
+	867.1.1 = {
+		liege = k_balhae
+		holder = balhae_yeol_1 # 
+		government = meritocratic_government
+		#succession_laws = { noble_family_succession_law }
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_helandian_11_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_helandian_20_fic
+		liege = e_jin
+	}
+}
+
 c_BAL_fengzhou = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	
+	867.1.1 = {
+		holder = balhae_yeol_1 # 
+		government = meritocratic_government
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_helandian_12_fic
+		liege = d_BAL_amnok_jangryeong
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_helandian_20_fic
+		liege = e_jin
+	}
+}
+
+# c_FIC_Liao_Nandongkou FORMERLY IN c_BAL_fengzhou (barony b_FIC_Liao_Nandongkou became its own county; history copied from c_BAL_fengzhou)
+c_FIC_Liao_Nandongkou = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 8 }
@@ -623,7 +1686,95 @@ c_BAL_southyongwon = {
 	}
 }
 
+# c_Liao_Helan FORMERLY IN c_BAL_southyongwon (barony b_Liao_Helan became its own county; history copied from c_BAL_southyongwon)
+c_Liao_Helan = {	
+	867.1.1 = {
+		government = meritocratic_government
+		liege = k_balhae
+		holder = balhae_yeol_1 # 
+	}	
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_tangkuo_10_fic	#fictional
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_tangkuo_20_fic	#fictional
+		liege = e_jin
+	}
+}
+
+# c_Liao_Wanhaifu FORMERLY IN c_BAL_southyongwon (barony b_Liao_Wanhaifu became its own county; history copied from c_BAL_southyongwon)
+c_Liao_Wanhaifu = {	
+	867.1.1 = {
+		government = meritocratic_government
+		liege = k_balhae
+		holder = balhae_yeol_1 # 
+	}	
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_tangkuo_10_fic	#fictional
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_tangkuo_20_fic	#fictional
+		liege = e_jin
+	}
+}
+
 c_BAL_northyongwon = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		liege = k_balhae
+		holder = balhae_yeol_1 # 
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_nipanggu_10_fic	#fictional
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_tangkuo_20_fic	#fictional
+		liege = e_jin
+	}
+}
+
+# c_FIC_Liao_Huanghekou FORMERLY IN c_BAL_northyongwon (barony b_FIC_Liao_Huanghekou became its own county; history copied from c_BAL_northyongwon)
+c_FIC_Liao_Huanghekou = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		liege = k_balhae
+		holder = balhae_yeol_1 # 
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_nipanggu_10_fic	#fictional
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_tangkuo_20_fic	#fictional
+		liege = e_jin
+	}
+}
+
+# c_FIC_Liao_Tumen FORMERLY IN c_BAL_northyongwon (barony b_FIC_Liao_Tumen became its own county; history copied from c_BAL_northyongwon)
+c_FIC_Liao_Tumen = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 8 }

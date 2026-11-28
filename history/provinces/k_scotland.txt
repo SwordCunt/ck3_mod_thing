@@ -71,8 +71,17 @@
 }
 ####b_coupar_angus
 1742 = { #COUPAR_ANGUS
-	holding = none
+	# culture/faith/rite copied from the capital of c_gowrie (barony became its own county)
+	culture = pictish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
+	900.1.1 = {
+		culture = gaelic
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -112,7 +121,16 @@
 }
 ####b_crieff
 1745 = { #CRIEFF
-	holding = none
+	# culture/faith/rite copied from the capital of c_gowrie (barony became its own county)
+	culture = pictish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		culture = gaelic
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_fife
 ####b_dunfermline
@@ -189,8 +207,17 @@
 }
 ####b_kircaldy
 1725 = { #KIRCALDY
-	holding = none
+	# culture/faith/rite copied from the capital of c_fife (barony became its own county)
+	culture = pictish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
+	950.1.1 = {
+		culture = gaelic
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		#First official mention in 1075
@@ -201,6 +228,9 @@
 			}
 		}
 
+	}
+	1130.1.1 = {
+		culture = scottish
 	}
 	1178.1.1 = {
 		districts = {
@@ -221,6 +251,9 @@
 }
 ####b_st_andrews
 1726 = { #ST_ANDREWS (important church since 747 and bishopric since XIth)
+	# culture/faith/rite copied from the capital of c_fife (barony became its own county)
+	culture = pictish
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -228,6 +261,12 @@
 		}
 	}
 
+	950.1.1 = {
+		culture = gaelic
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -241,6 +280,9 @@
 		}
 	}
 
+	1130.1.1 = {
+		culture = scottish
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -344,6 +386,9 @@
 
 ####b_callander
 1735 = { #CALLANDER
+	# culture/faith/rite copied from the capital of c_strathearn (barony became its own county)
+	culture = cumbrian
+	rite = roman_rite
 	holding = church_holding
 	#Unclear, but potentially
 
@@ -352,6 +397,12 @@
 		}
 	}
 
+	900.1.1 = {
+		culture = gaelic
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -365,6 +416,9 @@
 		}
 	}
 
+	1113.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -384,7 +438,19 @@
 }
 ####b_clackmannan
 1736 = { #CLACKMANNAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_strathearn (barony became its own county)
+	culture = cumbrian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		culture = gaelic
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1113.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_atholl
 ####b_dunkeld
@@ -459,7 +525,13 @@
 }
 ####b_aberfeldy
 1744 = { #ABERFELDY
-	holding = none
+	# culture/faith/rite copied from the capital of c_atholl (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_angus
 ####b_dundee
@@ -537,6 +609,9 @@
 }
 ####b_kirriemuir
 1721 = { #KIRRIEMUIR (Potentially a rather ancient place with spitirual importance)
+	# culture/faith/rite copied from the capital of c_angus (barony became its own county)
+	culture = pictish
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -544,6 +619,12 @@
 		}
 	}
 
+	950.1.1 = {
+		culture = gaelic
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -560,6 +641,9 @@
 		}
 	}
 
+	1153.1.1 = {
+		culture = scottish
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -582,7 +666,19 @@
 }
 ####b_mar
 1723 = { #MAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_angus (barony became its own county)
+	culture = pictish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	950.1.1 = {
+		culture = gaelic
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1153.1.1 = {
+		culture = scottish
+	}
 }
 ###c_mearns
 ####b_aberdeen
@@ -651,11 +747,35 @@
 }
 ####b_kincardine
 1719 = { #KINCARDINE
-	holding = none
+	# culture/faith/rite copied from the capital of c_mearns (barony became its own county)
+	culture = pictish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = gaelic
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1153.1.1 = {
+		culture = scottish
+	}
 }
 ####b_ballater
 1722 = { #BALLATER
-	holding = none
+	# culture/faith/rite copied from the capital of c_mearns (barony became its own county)
+	culture = pictish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = gaelic
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1153.1.1 = {
+		culture = scottish
+	}
 }
 ##d_the_isles
 ###c_isle_of_man
@@ -735,7 +855,16 @@
 }
 ####b_ramsey
 1699 = { #RAMSEY
-	holding = none
+	# culture/faith/rite copied from the capital of c_isle_of_man (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	950.1.1 = {
+		culture = norse_gael
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_galloway
 ###c_lennox
@@ -818,6 +947,9 @@
 }
 ####b_glasgow
 1696 = { #GLASGOW (Potentially built in the XIth century, around a church)
+	# culture/faith/rite copied from the capital of c_lennox (barony became its own county)
+	culture = cumbrian
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -825,6 +957,12 @@
 		}
 	}
 
+	900.1.1 = {
+		culture = gaelic
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -838,6 +976,9 @@
 		}
 	}
 
+	1113.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -854,10 +995,28 @@
 		}
 	}
 
+	1222.1.1 = {
+		culture = scottish
+	}
 }
 ####b_meneith
 1697 = { #MENEITH
-	holding = none
+	# culture/faith/rite copied from the capital of c_lennox (barony became its own county)
+	culture = cumbrian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		culture = gaelic
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1113.1.1 = {
+		rite = roman_rite
+	}
+	1222.1.1 = {
+		culture = scottish
+	}
 }
 ###c_galloway
 ####b_kilcudbrite
@@ -943,6 +1102,9 @@
 }
 ####b_sanquhar
 1683 = { #SANQUHAR (Unclear, but apparently already popular in ancient times, and received waves of settlers in the XIIIth)
+	# culture/faith/rite copied from the capital of c_galloway (barony became its own county)
+	culture = cumbrian
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -950,6 +1112,12 @@
 		}
 	}
 
+	950.1.1 = {
+		culture = norse_gael
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -963,6 +1131,9 @@
 		}
 	}
 
+	1113.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -982,7 +1153,19 @@
 }
 ####b_wigtown
 1684 = { #WIGTOWN
-	holding = none
+	# culture/faith/rite copied from the capital of c_galloway (barony became its own county)
+	culture = cumbrian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	950.1.1 = {
+		culture = norse_gael
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1113.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_carrick
 ####b_maybole
@@ -1072,7 +1255,19 @@
 }
 ####b_girvan
 1685 = { #GIRVAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_carrick (barony became its own county)
+	culture = cumbrian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	950.1.1 = {
+		culture = norse_gael
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1113.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_ayrshire
 ####b_kyle
@@ -1151,11 +1346,35 @@
 }
 ####b_strathgryte
 1687 = { #STRATHGRYTE
-	holding = none
+	# culture/faith/rite copied from the capital of c_ayrshire (barony became its own county)
+	culture = cumbrian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = gaelic
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1113.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_cunningham
 1688 = { #CUNNINGHAM
-	holding = none
+	# culture/faith/rite copied from the capital of c_ayrshire (barony became its own county)
+	culture = cumbrian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = gaelic
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1113.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_annandale
 ####b_annan
@@ -1238,6 +1457,9 @@
 
 ####b_dumfries
 1681 = { #DUMFRIES
+	# culture/faith/rite copied from the capital of c_annandale (barony became its own county)
+	culture = cumbrian
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1245,6 +1467,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1258,6 +1483,12 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = scottish
+	}
+	1113.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1358,10 +1589,22 @@
 }
 ####b_arran
 1690 = { #ARRAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_inner_hebrides (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
+	895.1.1 = {
+		rite = roman_rite
+	}
 	935.1.1 = {
 		holding = city_holding
+	}
+	950.1.1 = {
+		culture = norse_gael
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -1401,6 +1644,9 @@
 }
 ####b_mull
 1691 = { #MULL (settled by irish catholics before CK timeframe)
+	# culture/faith/rite copied from the capital of c_inner_hebrides (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -1408,6 +1654,15 @@
 		}
 	}
 
+	895.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = norse_gael
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1527,10 +1782,22 @@
 }
 ####b_lewis
 1693 = { #LEWIS (Settled before the vikings who then came there, settled and intermarried)
-	holding = none
+	# culture/faith/rite copied from the capital of c_outer_hebrides (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
 	935.1.1 = {
 		holding = city_holding
+	}
+	950.1.1 = {
+		culture = norse_gael
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -1564,7 +1831,19 @@
 }
 ####b_the_uists
 1694 = { #THE_UISTS
-	holding = none
+	# culture/faith/rite copied from the capital of c_outer_hebrides (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = norse_gael
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_argyll
 ####b_kilmarten
@@ -1641,18 +1920,45 @@
 }
 ####b_glencoe
 1701 = { #GLENCOE
-	holding = none
+	# culture/faith/rite copied from the capital of c_argyll (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_lomond
 1702 = { #LOMOND
-	holding = none
+	# culture/faith/rite copied from the capital of c_argyll (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_ardnamurchon
 35 = { #ARDNAMURCHON (Apparently already populated pre CK timeframe)
-	holding = none
+	# culture/faith/rite copied from the capital of c_argyll (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
 	935.1.1 = {
 		holding = city_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -1770,10 +2076,22 @@
 }
 ####b_haddington
 1728 = { #HADDINGTON
-	holding = none
+	# culture/faith/rite copied from the capital of c_lothian (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = scottish
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_galashiels
 1729 = { #GALASHIELS
+	# culture/faith/rite copied from the capital of c_lothian (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1786,6 +2104,12 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = scottish
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1825,7 +2149,16 @@
 }
 ####b_penicuick
 1730 = { #PENICUICK
-	holding = none
+	# culture/faith/rite copied from the capital of c_lothian (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = scottish
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_dunbar
 ####b_dunbar
@@ -1913,6 +2246,9 @@
 }
 ####b_berwick
 1675 = { #BERWICK
+	# culture/faith/rite copied from the capital of c_dunbar (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1925,6 +2261,12 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = scottish
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2044,6 +2386,9 @@
 }
 ####b_jedburgh
 1678 = { #JEDBURGH
+	# culture/faith/rite copied from the capital of c_teviotdale (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 	#Church built in the IXth
 
@@ -2052,6 +2397,12 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = scottish
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2084,7 +2435,16 @@
 }
 ####b_selkirk
 1740 = { #SELKIRK
-	holding = none
+	# culture/faith/rite copied from the capital of c_teviotdale (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = scottish
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_linlithgowshire
 ####b_linlithgow
@@ -2161,8 +2521,17 @@
 }
 ####b_queensferry
 1732 = { #QUEENSFERRY
-	holding = none
+	# culture/faith/rite copied from the capital of c_linlithgowshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
+	1000.1.1 = {
+		culture = scottish
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		#Apparently founded around 1068
@@ -2203,6 +2572,9 @@
 }
 ####b_falkirk
 1733 = { #FALKIRK
+	# culture/faith/rite copied from the capital of c_linlithgowshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -2210,6 +2582,12 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = scottish
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2330,10 +2708,25 @@
 
 ####b_cadyou
 1738 = { #CADYOU
-	holding = none
+	# culture/faith/rite copied from the capital of c_lanarkshire (barony became its own county)
+	culture = cumbrian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = scottish
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1113.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_biggar
 1739 = { #BIGGAR
+	# culture/faith/rite copied from the capital of c_lanarkshire (barony became its own county)
+	culture = cumbrian
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -2341,6 +2734,12 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = scottish
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2354,6 +2753,9 @@
 		}
 	}
 
+	1113.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2447,11 +2849,29 @@
 }
 ####b_keith
 1716 = { #KEITH (Oldest part apparently dates back to 1180)
-	holding = none
+	# culture/faith/rite copied from the capital of c_moray (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1153.1.1 = {
+		culture = scottish
+	}
 }
 ####b_garioch
 1717 = { #GARIOCH
-	holding = none
+	# culture/faith/rite copied from the capital of c_moray (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1153.1.1 = {
+		culture = scottish
+	}
 }
 ###c_ross
 ####b_dingwall
@@ -2530,12 +2950,30 @@
 }
 ####b_gairloch
 1704 = { #GAIRLOCH
-	holding = none
+	# culture/faith/rite copied from the capital of c_ross (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_tain
 8777 = { #TAIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_ross (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		#Town charters in 1066
@@ -2566,6 +3004,9 @@
 }
 ####b_applecross
 8778 = { #APPLECROSS (Very old monastery in the area)
+	# culture/faith/rite copied from the capital of c_ross (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
 	holding = church_holding
 
 	#Very old monastery in the area... destroyed before 1066
@@ -2574,8 +3015,14 @@
 		}
 	}
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 	#Re-add for 1178
 	1178.1.1 = {
@@ -2676,11 +3123,35 @@
 }
 ####b_mortlach
 1713 = { #MORTLACH (Something around the XIIth century ?)
-	holding = none
+	# culture/faith/rite copied from the capital of c_buchan (barony became its own county)
+	culture = pictish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	950.1.1 = {
+		culture = gaelic
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1153.1.1 = {
+		culture = scottish
+	}
 }
 ####b_peterhead
 1714 = { #PETERHEAD
-	holding = none
+	# culture/faith/rite copied from the capital of c_buchan (barony became its own county)
+	culture = pictish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	950.1.1 = {
+		culture = gaelic
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1153.1.1 = {
+		culture = scottish
+	}
 }
 ###c_sutherland
 ####b_dornoch
@@ -2753,11 +3224,29 @@
 }
 ####b_durness
 1706 = { #DURNESS
-	holding = none
+	# culture/faith/rite copied from the capital of c_sutherland (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_assynt
 8779 = { #ASSYNT
-	holding = none
+	# culture/faith/rite copied from the capital of c_sutherland (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_caithness
 ####b_thurso
@@ -2837,6 +3326,9 @@
 }
 ####b_wick
 1708 = { #WICK (Irish patron of Wick lived in the area during the VIIIth, must have been settled by then)
+	# culture/faith/rite copied from the capital of c_caithness (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -2844,6 +3336,12 @@
 		}
 	}
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2941,17 +3439,53 @@
 }
 ####b_badenoch
 1710 = { #BADENOCH
-	holding = none
+	# culture/faith/rite copied from the capital of c_inverness (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_glenfinnan
 1711 = { #GLENFINNAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_inverness (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_urquhart
 8775 = { #URQUHART (Castle built in the XIIIth century)
-	holding = none
+	# culture/faith/rite copied from the capital of c_inverness (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_glenelg
 8776 = { #GLENELG
-	holding = none
+	# culture/faith/rite copied from the capital of c_inverness (barony became its own county)
+	culture = gaelic
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }

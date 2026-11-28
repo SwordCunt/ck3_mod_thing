@@ -165,6 +165,9 @@
 }
 ####b_imola
 2549 = { #IMOLA
+	# culture/faith/rite copied from the capital of c_ravenna (barony became its own county)
+	culture = cisalpine
+	rite = roman_rite
 	holding = castle_holding
 
 	867.1.1 = {
@@ -177,6 +180,12 @@
 		}
 	}
 
+	900.1.1 = {
+		culture = italian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -216,6 +225,9 @@
 }
 ####b_forli
 2548 = { #FORLI
+	# culture/faith/rite copied from the capital of c_ravenna (barony became its own county)
+	culture = cisalpine
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -232,6 +244,12 @@
 		}
 	}
 
+	900.1.1 = {
+		culture = italian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -512,11 +530,23 @@
 }
 ####b_cona
 2529 = { #CONA
-	holding = none
+	# culture/faith/rite copied from the capital of c_bologna (barony became its own county)
+	culture = cisalpine
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_monte_sole
 2550 = { #MONTE_SOLE
-	holding = none
+	# culture/faith/rite copied from the capital of c_bologna (barony became its own county)
+	culture = cisalpine
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_ferrara
 ####b_ferrara
@@ -616,6 +646,9 @@
 }
 ####b_pomposa
 2526 = { #POMPOSA
+	# culture/faith/rite copied from the capital of c_ferrara (barony became its own county)
+	culture = cisalpine
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -630,6 +663,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -673,6 +709,9 @@
 }
 ####b_comacchio
 2528 = { #COMACCHIO
+	# culture/faith/rite copied from the capital of c_ferrara (barony became its own county)
+	culture = cisalpine
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -683,6 +722,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -804,7 +846,16 @@
 }
 ####b_dovadola
 2553 = { #DOVADOLA
+	# culture/faith/rite copied from the capital of c_casentino (barony became its own county)
+	culture = cisalpine
+	rite = roman_rite
 	holding = church_holding
+	900.1.1 = {
+		culture = italian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -832,7 +883,13 @@
 ###c_urbino
 ####b_montefeltro
 2552 = { #MONTEFELTRO
-	holding = none
+	# culture/faith/rite copied from the capital of c_urbino (barony became its own county)
+	culture = italian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_ancona
 ###c_ancona
@@ -951,6 +1008,9 @@
 ###c_urbino
 ####b_cagli
 2583 = { #CAGLI
+	# culture/faith/rite copied from the capital of c_urbino (barony became its own county)
+	culture = italian
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -961,6 +1021,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -997,6 +1060,9 @@
 ###c_civitas_castelli
 ####b_gubbio
 2582 = { #GUBBIO
+	# culture/faith/rite copied from the capital of c_civitas_castelli (barony became its own county)
+	culture = italian
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1007,6 +1073,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1043,7 +1112,13 @@
 ###c_ancona
 ####b_camerino
 2587 = { #CAMERINO
-	holding = none
+	# culture/faith/rite copied from the capital of c_ancona (barony became its own county)
+	culture = italian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_urbino
 ####b_urbino
@@ -1191,7 +1266,16 @@
 ###c_rimini
 ####b_pesaro
 2556 = { #PESARO
-	holding = none
+	# culture/faith/rite copied from the capital of c_rimini (barony became its own county)
+	culture = cisalpine
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		culture = italian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_fermo
 ####b_fermo
@@ -1261,6 +1345,9 @@
 }
 ####b_ascoli_piceno
 2597 = { #ASCOLI_PICENO
+	# culture/faith/rite copied from the capital of c_fermo (barony became its own county)
+	culture = italian
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -1271,6 +1358,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1307,7 +1397,13 @@
 ###c_ancona
 ####b_macerata
 2599 = { #MACERATA
-	holding = none
+	# culture/faith/rite copied from the capital of c_ancona (barony became its own county)
+	culture = italian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_spoleto
 ###c_spoleto
@@ -1411,10 +1507,22 @@
 }
 ####b_assissi
 2581 = { #ASSISSI
-	holding = none
+	# culture/faith/rite copied from the capital of c_spoleto (barony became its own county)
+	culture = lombard
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1022.1.1 = {
+		culture = italian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_terni
 2586 = { #TERNI
+	# culture/faith/rite copied from the capital of c_spoleto (barony became its own county)
+	culture = lombard
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1427,6 +1535,12 @@
 		}
 	}
 
+	1022.1.1 = {
+		culture = italian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1550,6 +1664,9 @@
 }
 ####b_perugia
 2566 = { #PERUGIA
+	# culture/faith/rite copied from the capital of c_orvieto (barony became its own county)
+	culture = lombard
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -1560,6 +1677,12 @@
 		}
 	}
 
+	1022.1.1 = {
+		culture = italian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1673,6 +1796,9 @@
 ###c_abruzzi
 ####b_rieti
 2588 = { #RIETI
+	# culture/faith/rite copied from the capital of c_abruzzi (barony became its own county)
+	culture = lombard
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1683,6 +1809,12 @@
 		}
 	}
 
+	1022.1.1 = {
+		culture = sicilian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1790,10 +1922,22 @@
 }
 ####b_cluieli
 2603 = { #CLUIELI
-	holding = none
+	# culture/faith/rite copied from the capital of c_teate (barony became its own county)
+	culture = lombard
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1022.1.1 = {
+		culture = sicilian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_agnone
 8759 = { #AGNONE
+	# culture/faith/rite copied from the capital of c_teate (barony became its own county)
+	culture = lombard
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1807,6 +1951,12 @@
 		}
 	}
 
+	1022.1.1 = {
+		culture = sicilian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1920,6 +2070,9 @@
 ###c_teramo
 ####b_atri
 2595 = { #ATRI
+	# culture/faith/rite copied from the capital of c_teramo (barony became its own county)
+	culture = lombard
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -1933,6 +2086,12 @@
 		}
 	}
 
+	1022.1.1 = {
+		culture = italian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2156,6 +2315,9 @@
 }
 ####b_ostia
 2576 = { #OSTIA
+	# culture/faith/rite copied from the capital of c_roma_urbs (barony became its own county)
+	culture = italian
+	rite = roman_rite
 	holding = church_holding
 	special_district_slot = pam_lateran_basilica_01_district
 
@@ -2167,6 +2329,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2379,6 +2544,9 @@
 }
 ####b_palo
 2578 = { #PALO
+	# culture/faith/rite copied from the capital of c_roma_urbs (barony became its own county)
+	culture = italian
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -2396,6 +2564,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2433,6 +2604,9 @@
 }
 ####b_paterno
 2574 = { #PATERNO
+	# culture/faith/rite copied from the capital of c_roma (barony became its own county)
+	culture = italian
+	rite = roman_rite
 	holding = castle_holding
 
 	867.1.1 = {
@@ -2445,6 +2619,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2486,6 +2663,9 @@
 ###c_roma_urbs
 ####b_farfa
 2579 = { #FARFA
+	# culture/faith/rite copied from the capital of c_roma (barony became its own county)
+	culture = italian
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -2496,6 +2676,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2614,6 +2797,9 @@
 ###c_roma
 ####b_sutri
 2573 = { #SUTRI
+	# culture/faith/rite copied from the capital of c_roma (barony became its own county)
+	culture = italian
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -2627,6 +2813,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2670,6 +2859,9 @@
 ###c_viterbo
 ####b_civitavecchia
 2571 = { #CIVITAVECCHIA
+	# culture/faith/rite copied from the capital of c_viterbo (barony became its own county)
+	culture = italian
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -2689,6 +2881,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2730,6 +2925,8 @@
 ###c_segni
 ####b_palestrina
 2589 = { #PALESTRINA
+	# culture/faith/rite copied from the capital of c_segni (barony became its own county)
+	culture = italian
 	rite = roman_rite
 	holding = castle_holding
 
@@ -2937,6 +3134,9 @@
 ###c_gaeta
 ####b_fondi
 2592 = { #FONDI
+	# culture/faith/rite copied from the capital of c_gaeta (barony became its own county)
+	culture = lombard
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -2947,6 +3147,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2963,6 +3166,9 @@
 		}
 	}
 
+	1098.1.1 = {
+		culture = sicilian
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2985,6 +3191,9 @@
 ###c_spoleto
 ####b_narni
 13295 = {
+	# culture/faith/rite copied from the capital of c_spoleto (barony became its own county)
+	culture = lombard
+	rite = roman_rite
 	holding = church_holding
 	867.1.1 = {
 		districts = {
@@ -2994,6 +3203,12 @@
 		}
 	}
 
+	1022.1.1 = {
+		culture = italian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3030,6 +3245,9 @@
 ###c_teramo
 ####b_aquila
 13296 = {
+	# culture/faith/rite copied from the capital of c_teramo (barony became its own county)
+	culture = lombard
+	rite = roman_rite
 	holding = city_holding
 	867.1.1 = {
 		districts = {
@@ -3039,6 +3257,12 @@
 		}
 	}
 
+	1022.1.1 = {
+		culture = italian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3081,6 +3305,9 @@
 ###c_abruzzi
 ####b_subiaco
 13297 = {
+	# culture/faith/rite copied from the capital of c_abruzzi (barony became its own county)
+	culture = lombard
+	rite = roman_rite
 	holding = church_holding
 	867.1.1 = {
 		districts = {
@@ -3090,6 +3317,12 @@
 		}
 	}
 
+	1022.1.1 = {
+		culture = sicilian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3127,6 +3360,9 @@
 ###c_tuscolo
 ####b_terracina
 13298 = {
+	# culture/faith/rite copied from the capital of c_tuscolo (barony became its own county)
+	culture = italian
+	rite = roman_rite
 	holding = city_holding
 	867.1.1 = {
 		districts = {
@@ -3143,6 +3379,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3183,6 +3422,9 @@
 ###c_segni
 ####b_frosinone
 13299 = {
+	# culture/faith/rite copied from the capital of c_segni (barony became its own county)
+	culture = italian
+	rite = roman_rite
 	holding = church_holding
 	867.1.1 = {
 		province_size = 2
@@ -3196,6 +3438,9 @@
 			}
 		}
 
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		holding = city_holding
@@ -3250,6 +3495,9 @@
 ###c_tuscolo
 ####b_sermoneta
 13300 = {
+	# culture/faith/rite copied from the capital of c_tuscolo (barony became its own county)
+	culture = italian
+	rite = roman_rite
 	holding = church_holding
 	867.1.1 = {
 		districts = {
@@ -3262,6 +3510,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {

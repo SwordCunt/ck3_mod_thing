@@ -116,6 +116,9 @@
 }
 ####b_samyere
 6676 = { #SAMYERE
+	# culture/faith/rite copied from the capital of c_gondo (barony became its own county)
+	culture = marka
+	rite = west_african_pagan
 
 	# Misc
 
@@ -136,6 +139,8 @@
 ###c_oudalan
 ####b_dinde
 6678 = { #DINDE
+	# culture/faith/rite copied from the capital of c_oudalan (barony became its own county)
+	culture = sorko
 	rite = west_african_pagan
 
 	# Misc
@@ -145,6 +150,9 @@
 }
 ####b_oursi
 6679 = { #OURSI
+	# culture/faith/rite copied from the capital of c_oudalan (barony became its own county)
+	culture = sorko
+	rite = west_african_bidu_pagan
 
 	# Misc
 
@@ -194,6 +202,9 @@
 }
 ####b_saouga
 6681 = { #SAOUGA
+	# culture/faith/rite copied from the capital of c_oudalan (barony became its own county)
+	culture = sorko
+	rite = west_african_bidu_pagan
 
 	# Misc
 
@@ -202,6 +213,9 @@
 }
 ####b_dori
 6682 = { #DORI
+	# culture/faith/rite copied from the capital of c_oudalan (barony became its own county)
+	culture = sorko
+	rite = west_african_bidu_pagan
 
 	# Misc
 
@@ -212,6 +226,8 @@
 ###c_bura
 ####b_gabou_bura
 6683 = { #GABOU_BURA
+	# culture/faith/rite copied from the capital of c_bura (barony became its own county)
+	culture = sorko
 	rite = west_african_bidu_pagan
 
 	# Misc
@@ -324,6 +340,8 @@
 ###c_gurma
 ####b_sirba
 6686 = { #SIRBA
+	# culture/faith/rite copied from the capital of c_gurma (barony became its own county)
+	culture = gur
 	rite = west_african_pagan
 
 	# Misc
@@ -332,6 +350,9 @@
 }
 ####b_tondikwarey
 6687 = { #TONDIKWAREY
+	# culture/faith/rite copied from the capital of c_gurma (barony became its own county)
+	culture = gur
+	rite = west_african_pagan
 
 	# Misc
 
@@ -449,6 +470,9 @@
 }
 ####b_nungu
 6691 = { #NUNGU
+	# culture/faith/rite copied from the capital of c_gurma (barony became its own county)
+	culture = gur
+	rite = west_african_pagan
 
 	# Misc
 
@@ -456,6 +480,9 @@
 }
 ####b_tenkudugo
 6692 = { #TENKUDUGO
+	# culture/faith/rite copied from the capital of c_gurma (barony became its own county)
+	culture = gur
+	rite = west_african_pagan
 
 	# Misc
 
@@ -465,6 +492,8 @@
 ###c_kurumba
 ####b_burzanga
 6693 = { #BURZANGA
+	# culture/faith/rite copied from the capital of c_kurumba (barony became its own county)
+	culture = marka
 	rite = west_african_pagan
 
 	# Misc
@@ -524,6 +553,8 @@
 ###c_kurumba
 ####b_mergao
 6695 = { #MERGAO
+	# culture/faith/rite copied from the capital of c_kurumba (barony became its own county)
+	culture = marka
 	rite = west_african_pagan
 
 	# Misc
@@ -535,6 +566,8 @@
 ###c_yatenga
 ####b_walguyo
 6696 = { #WALGUYO
+	# culture/faith/rite copied from the capital of c_yatenga (barony became its own county)
+	culture = gur
 	rite = west_african_pagan
 
 	# Misc
@@ -544,6 +577,9 @@
 }
 ####b_zondoma
 6697 = { #ZONDOMA
+	# culture/faith/rite copied from the capital of c_yatenga (barony became its own county)
+	culture = gur
+	rite = west_african_pagan
 
 	# Misc
 
@@ -552,6 +588,9 @@
 }
 ####b_gursi
 6698 = { #GURSI
+	# culture/faith/rite copied from the capital of c_yatenga (barony became its own county)
+	culture = gur
+	rite = west_african_pagan
 
 	# Misc
 
@@ -561,6 +600,8 @@
 ###c_seno
 ####b_douna
 6701 = { #DOUNA
+	# culture/faith/rite copied from the capital of c_seno (barony became its own county)
+	culture = marka
 	rite = west_african_pagan
 
 	# Misc
@@ -571,6 +612,8 @@
 ###c_yatenga
 ####b_rim
 6702 = { #RIM
+	# culture/faith/rite copied from the capital of c_yatenga (barony became its own county)
+	culture = gur
 	rite = west_african_pagan
 
 	# Misc
@@ -580,6 +623,9 @@
 }
 ####b_sanga
 6703 = { #SANGA
+	# culture/faith/rite copied from the capital of c_yatenga (barony became its own county)
+	culture = gur
+	rite = west_african_pagan
 
 	# Misc
 
@@ -589,6 +635,8 @@
 ###c_bandiagara
 ####b_ounjougou
 6704 = { #OUNJOUGOU
+	# culture/faith/rite copied from the capital of c_bandiagara (barony became its own county)
+	culture = marka
 	rite = west_african_pagan
 
 	# Misc
@@ -702,6 +750,8 @@
 ###c_say
 ####b_burunfongo
 6713 = { #BURUNFONGO
+	# culture/faith/rite copied from the capital of c_say (barony became its own county)
+	culture = sorko
 	rite = west_african_bidu_pagan
 
 	# Misc
@@ -711,6 +761,8 @@
 ###c_biun
 ####b_gobnangou
 6719 = { #GOBNANGOU
+	# culture/faith/rite copied from the capital of c_biun (barony became its own county)
+	culture = gur
 	rite = west_african_pagan
 
 	# Misc
@@ -719,6 +771,9 @@
 }
 ####b_pentenga
 6720 = { #PENTENGA
+	# culture/faith/rite copied from the capital of c_biun (barony became its own county)
+	culture = gur
+	rite = west_african_pagan
 
 	# Misc
 

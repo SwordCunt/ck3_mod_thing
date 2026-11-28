@@ -353,8 +353,698 @@ c_tigre = {
 	}
 }
 
+# c_south_seraye FORMERLY IN c_tigre (barony b_south_seraye became its own county; history copied from c_tigre)
+c_south_seraye = {
+	656.1.1 = {
+		liege = "d_aksum"
+	}
+	
+	# Solomonid
+	
+	656.1.1 = {
+		holder = 145983
+	}
+	677.1.1 = {
+		holder = 145984
+	}
+	696.1.1 = {
+		holder = 145985
+	}
+	720.1.1 = {
+		holder = 145986
+	}
+	725.1.1 = {
+		holder = 145987
+	}
+	741.1.1 = {
+		holder = 145988
+	}
+	762.1.1 = {
+		holder = 145989
+	}
+	775.1.1 = {
+		holder = 145990
+	}
+	775.1.2 = {
+		holder = 145991
+	}
+	780.1.1 = {
+		holder = 145992
+	}
+	790.1.1 = {
+		holder = 145993
+	}
+	820.1.1 = {
+		holder = 145994
+	}
+	825.1.1 = {
+		holder = 167707
+	}
+	860.1.1 = {
+		holder = 167708
+	}
+	867.1.1 = {
+		holder = 32225
+	}
+	916.1.1 = {
+		holder = 32238
+	}
+	
+	# Solomonid
+	
+	960.1.1 = {
+		liege = "k_abyssinia"
+		holder = 32239
+	}
+	1000.1.1 = {
+		holder = 32240
+	}
+	1040.1.1 = {
+		holder = 32241
+	}
+	1070.1.1 = {
+		holder = 32242
+	}
+	1100.1.1 = {
+		holder = 32243
+	}
+	1130.1.1 = {
+		holder = 32244
+	}
+	1137.1.1 = {
+		liege = "d_aksum"
+	}
+	1160.1.1 = {
+		holder = 32245
+	}
+	1200.1.1 = {
+		holder = 32246
+	}
+	1240.1.1 = {
+		holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32263
+	}
+	1298.1.1 = {
+		holder = 32255
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
+# c_tigre_barony FORMERLY IN c_tigre (barony b_tigre became its own county; history copied from c_tigre)
+c_tigre_barony = {
+	656.1.1 = {
+		liege = "d_aksum"
+	}
+	
+	# Solomonid
+	
+	656.1.1 = {
+		holder = 145983
+	}
+	677.1.1 = {
+		holder = 145984
+	}
+	696.1.1 = {
+		holder = 145985
+	}
+	720.1.1 = {
+		holder = 145986
+	}
+	725.1.1 = {
+		holder = 145987
+	}
+	741.1.1 = {
+		holder = 145988
+	}
+	762.1.1 = {
+		holder = 145989
+	}
+	775.1.1 = {
+		holder = 145990
+	}
+	775.1.2 = {
+		holder = 145991
+	}
+	780.1.1 = {
+		holder = 145992
+	}
+	790.1.1 = {
+		holder = 145993
+	}
+	820.1.1 = {
+		holder = 145994
+	}
+	825.1.1 = {
+		holder = 167707
+	}
+	860.1.1 = {
+		holder = 167708
+	}
+	867.1.1 = {
+		holder = 32225
+	}
+	916.1.1 = {
+		holder = 32238
+	}
+	
+	# Solomonid
+	
+	960.1.1 = {
+		liege = "k_abyssinia"
+		holder = 32239
+	}
+	1000.1.1 = {
+		holder = 32240
+	}
+	1040.1.1 = {
+		holder = 32241
+	}
+	1070.1.1 = {
+		holder = 32242
+	}
+	1100.1.1 = {
+		holder = 32243
+	}
+	1130.1.1 = {
+		holder = 32244
+	}
+	1137.1.1 = {
+		liege = "d_aksum"
+	}
+	1160.1.1 = {
+		holder = 32245
+	}
+	1200.1.1 = {
+		holder = 32246
+	}
+	1240.1.1 = {
+		holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32263
+	}
+	1298.1.1 = {
+		holder = 32255
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
+# c_waldabba FORMERLY IN c_tigre (barony b_waldabba became its own county; history copied from c_tigre)
+c_waldabba = {
+	656.1.1 = {
+		liege = "d_aksum"
+	}
+	
+	# Solomonid
+	
+	656.1.1 = {
+		holder = 145983
+	}
+	677.1.1 = {
+		holder = 145984
+	}
+	696.1.1 = {
+		holder = 145985
+	}
+	720.1.1 = {
+		holder = 145986
+	}
+	725.1.1 = {
+		holder = 145987
+	}
+	741.1.1 = {
+		holder = 145988
+	}
+	762.1.1 = {
+		holder = 145989
+	}
+	775.1.1 = {
+		holder = 145990
+	}
+	775.1.2 = {
+		holder = 145991
+	}
+	780.1.1 = {
+		holder = 145992
+	}
+	790.1.1 = {
+		holder = 145993
+	}
+	820.1.1 = {
+		holder = 145994
+	}
+	825.1.1 = {
+		holder = 167707
+	}
+	860.1.1 = {
+		holder = 167708
+	}
+	867.1.1 = {
+		holder = 32225
+	}
+	916.1.1 = {
+		holder = 32238
+	}
+	
+	# Solomonid
+	
+	960.1.1 = {
+		liege = "k_abyssinia"
+		holder = 32239
+	}
+	1000.1.1 = {
+		holder = 32240
+	}
+	1040.1.1 = {
+		holder = 32241
+	}
+	1070.1.1 = {
+		holder = 32242
+	}
+	1100.1.1 = {
+		holder = 32243
+	}
+	1130.1.1 = {
+		holder = 32244
+	}
+	1137.1.1 = {
+		liege = "d_aksum"
+	}
+	1160.1.1 = {
+		holder = 32245
+	}
+	1200.1.1 = {
+		holder = 32246
+	}
+	1240.1.1 = {
+		holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32263
+	}
+	1298.1.1 = {
+		holder = 32255
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
+# c_joha FORMERLY IN c_tigre (barony b_joha became its own county; history copied from c_tigre)
+c_joha = {
+	656.1.1 = {
+		liege = "d_aksum"
+	}
+	
+	# Solomonid
+	
+	656.1.1 = {
+		holder = 145983
+	}
+	677.1.1 = {
+		holder = 145984
+	}
+	696.1.1 = {
+		holder = 145985
+	}
+	720.1.1 = {
+		holder = 145986
+	}
+	725.1.1 = {
+		holder = 145987
+	}
+	741.1.1 = {
+		holder = 145988
+	}
+	762.1.1 = {
+		holder = 145989
+	}
+	775.1.1 = {
+		holder = 145990
+	}
+	775.1.2 = {
+		holder = 145991
+	}
+	780.1.1 = {
+		holder = 145992
+	}
+	790.1.1 = {
+		holder = 145993
+	}
+	820.1.1 = {
+		holder = 145994
+	}
+	825.1.1 = {
+		holder = 167707
+	}
+	860.1.1 = {
+		holder = 167708
+	}
+	867.1.1 = {
+		holder = 32225
+	}
+	916.1.1 = {
+		holder = 32238
+	}
+	
+	# Solomonid
+	
+	960.1.1 = {
+		liege = "k_abyssinia"
+		holder = 32239
+	}
+	1000.1.1 = {
+		holder = 32240
+	}
+	1040.1.1 = {
+		holder = 32241
+	}
+	1070.1.1 = {
+		holder = 32242
+	}
+	1100.1.1 = {
+		holder = 32243
+	}
+	1130.1.1 = {
+		holder = 32244
+	}
+	1137.1.1 = {
+		liege = "d_aksum"
+	}
+	1160.1.1 = {
+		holder = 32245
+	}
+	1200.1.1 = {
+		holder = 32246
+	}
+	1240.1.1 = {
+		holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32263
+	}
+	1298.1.1 = {
+		holder = 32255
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
 
 c_serae = {
+	656.1.1 = {
+		liege = "d_aksum"
+	}
+	
+	# Solomonid
+	
+	656.1.1 = {
+		holder = 145983
+	}
+	677.1.1 = {
+		holder = 145984
+	}
+	696.1.1 = {
+		holder = 145985
+	}
+	720.1.1 = {
+		holder = 145986
+	}
+	725.1.1 = {
+		holder = 145987
+	}
+	741.1.1 = {
+		holder = 145988
+	}
+	762.1.1 = {
+		holder = 145989
+	}
+	775.1.1 = {
+		holder = 145990
+	}
+	775.1.2 = {
+		holder = 145991
+	}
+	780.1.1 = {
+		holder = 145992
+	}
+	790.1.1 = {
+		holder = 145993
+	}
+	820.1.1 = {
+		holder = 145994
+	}
+	825.1.1 = {
+		holder = 167707
+	}
+	860.1.1 = {
+		holder = 167708
+	}
+	867.1.1 = {
+		holder = 32225
+	}
+	916.1.1 = {
+		holder = 32238
+	}
+	960.1.1 = {
+		liege = "k_abyssinia"
+		holder = 32239
+	}
+	1000.1.1 = {
+		holder = 32240
+	}
+	1040.1.1 = {
+		holder = 32241
+	}
+	1070.1.1 = {
+		holder = 32242
+	}
+	1100.1.1 = {
+		holder = 32243
+	}
+	1130.1.1 = {
+		holder = 32244
+	}
+	1137.1.1 = {
+		liege = "d_aksum"
+	}
+	1160.1.1 = {
+		holder = 32245
+	}
+	1200.1.1 = {
+		holder = 32246
+	}
+	1240.1.1 = {
+		holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32263
+	}
+	1298.1.1 = {
+		holder = 32255
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
+# c_hamasen FORMERLY IN c_serae (barony b_hamasen became its own county; history copied from c_serae)
+c_hamasen = {
+	656.1.1 = {
+		liege = "d_aksum"
+	}
+	
+	# Solomonid
+	
+	656.1.1 = {
+		holder = 145983
+	}
+	677.1.1 = {
+		holder = 145984
+	}
+	696.1.1 = {
+		holder = 145985
+	}
+	720.1.1 = {
+		holder = 145986
+	}
+	725.1.1 = {
+		holder = 145987
+	}
+	741.1.1 = {
+		holder = 145988
+	}
+	762.1.1 = {
+		holder = 145989
+	}
+	775.1.1 = {
+		holder = 145990
+	}
+	775.1.2 = {
+		holder = 145991
+	}
+	780.1.1 = {
+		holder = 145992
+	}
+	790.1.1 = {
+		holder = 145993
+	}
+	820.1.1 = {
+		holder = 145994
+	}
+	825.1.1 = {
+		holder = 167707
+	}
+	860.1.1 = {
+		holder = 167708
+	}
+	867.1.1 = {
+		holder = 32225
+	}
+	916.1.1 = {
+		holder = 32238
+	}
+	960.1.1 = {
+		liege = "k_abyssinia"
+		holder = 32239
+	}
+	1000.1.1 = {
+		holder = 32240
+	}
+	1040.1.1 = {
+		holder = 32241
+	}
+	1070.1.1 = {
+		holder = 32242
+	}
+	1100.1.1 = {
+		holder = 32243
+	}
+	1130.1.1 = {
+		holder = 32244
+	}
+	1137.1.1 = {
+		liege = "d_aksum"
+	}
+	1160.1.1 = {
+		holder = 32245
+	}
+	1200.1.1 = {
+		holder = 32246
+	}
+	1240.1.1 = {
+		holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32263
+	}
+	1298.1.1 = {
+		holder = 32255
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
+# c_shimazana FORMERLY IN c_serae (barony b_shimazana became its own county; history copied from c_serae)
+c_shimazana = {
 	656.1.1 = {
 		liege = "d_aksum"
 	}
@@ -587,6 +1277,490 @@ c_intarta = {
 	}
 }
 
+# c_qohaito FORMERLY IN c_intarta (barony b_qohaito became its own county; history copied from c_intarta)
+c_qohaito = {
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 19 }
+	
+	748.1.1 = {
+		liege = "d_gondar"
+	}
+	
+	#Zagwe
+	
+	748.1.1 = {
+		holder = 145979
+	}
+	783.1.1 = {
+		holder = 145980
+	}
+	801.1.1 = {
+		holder = 145995
+	}
+	
+	# Solomonid
+	
+	808.1.1 = {
+		liege = "k_abyssinia"
+		holder = 145993
+	}
+	820.1.1 = {
+		holder = 145994
+	}
+	825.1.1 = {
+		holder = 167707
+	}
+	860.1.1 = {
+		holder = 167708
+	}
+	900.1.1 = {
+		holder = 32225
+	}
+	
+	#Zagwe
+	
+	916.1.1 = {
+		liege = "d_gondar"
+		holder = 32227
+	}
+	919.1.1 = {
+		holder = 32228
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	959.1.1 = {
+		holder = 32229
+	}
+	
+	# Judith/Gudit
+	
+	960.1.1 = {
+		holder = 145650
+	}
+	
+	#Zagwe
+	
+	1001.1.1 = {
+		holder = 32230
+	}
+	1039.1.1 = {
+		holder = 32231
+	}
+	1079.1.1 = {
+		holder = 32232
+	}
+	1119.1.1 = {
+		holder = 32233
+	}
+	1159.1.1 = {
+		holder = 32234
+	}
+	1207.1.1 = {
+		holder = 32235
+	}
+	1247.1.1 = {
+		holder = 32236
+	}
+	1262.1.1 = {
+		holder = 32237
+	}
+	
+	#Solomonid
+	
+	1268.1.1 = {
+		holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32255
+	}
+	1298.1.1 = {
+		holder = 32256
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
+# c_matara FORMERLY IN c_intarta (barony b_matara became its own county; history copied from c_intarta)
+c_matara = {
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 19 }
+	
+	748.1.1 = {
+		liege = "d_gondar"
+	}
+	
+	#Zagwe
+	
+	748.1.1 = {
+		holder = 145979
+	}
+	783.1.1 = {
+		holder = 145980
+	}
+	801.1.1 = {
+		holder = 145995
+	}
+	
+	# Solomonid
+	
+	808.1.1 = {
+		liege = "k_abyssinia"
+		holder = 145993
+	}
+	820.1.1 = {
+		holder = 145994
+	}
+	825.1.1 = {
+		holder = 167707
+	}
+	860.1.1 = {
+		holder = 167708
+	}
+	900.1.1 = {
+		holder = 32225
+	}
+	
+	#Zagwe
+	
+	916.1.1 = {
+		liege = "d_gondar"
+		holder = 32227
+	}
+	919.1.1 = {
+		holder = 32228
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	959.1.1 = {
+		holder = 32229
+	}
+	
+	# Judith/Gudit
+	
+	960.1.1 = {
+		holder = 145650
+	}
+	
+	#Zagwe
+	
+	1001.1.1 = {
+		holder = 32230
+	}
+	1039.1.1 = {
+		holder = 32231
+	}
+	1079.1.1 = {
+		holder = 32232
+	}
+	1119.1.1 = {
+		holder = 32233
+	}
+	1159.1.1 = {
+		holder = 32234
+	}
+	1207.1.1 = {
+		holder = 32235
+	}
+	1247.1.1 = {
+		holder = 32236
+	}
+	1262.1.1 = {
+		holder = 32237
+	}
+	
+	#Solomonid
+	
+	1268.1.1 = {
+		holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32255
+	}
+	1298.1.1 = {
+		holder = 32256
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
+# c_intarta_barony FORMERLY IN c_intarta (barony b_intarta became its own county; history copied from c_intarta)
+c_intarta_barony = {
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 19 }
+	
+	748.1.1 = {
+		liege = "d_gondar"
+	}
+	
+	#Zagwe
+	
+	748.1.1 = {
+		holder = 145979
+	}
+	783.1.1 = {
+		holder = 145980
+	}
+	801.1.1 = {
+		holder = 145995
+	}
+	
+	# Solomonid
+	
+	808.1.1 = {
+		liege = "k_abyssinia"
+		holder = 145993
+	}
+	820.1.1 = {
+		holder = 145994
+	}
+	825.1.1 = {
+		holder = 167707
+	}
+	860.1.1 = {
+		holder = 167708
+	}
+	900.1.1 = {
+		holder = 32225
+	}
+	
+	#Zagwe
+	
+	916.1.1 = {
+		liege = "d_gondar"
+		holder = 32227
+	}
+	919.1.1 = {
+		holder = 32228
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	959.1.1 = {
+		holder = 32229
+	}
+	
+	# Judith/Gudit
+	
+	960.1.1 = {
+		holder = 145650
+	}
+	
+	#Zagwe
+	
+	1001.1.1 = {
+		holder = 32230
+	}
+	1039.1.1 = {
+		holder = 32231
+	}
+	1079.1.1 = {
+		holder = 32232
+	}
+	1119.1.1 = {
+		holder = 32233
+	}
+	1159.1.1 = {
+		holder = 32234
+	}
+	1207.1.1 = {
+		holder = 32235
+	}
+	1247.1.1 = {
+		holder = 32236
+	}
+	1262.1.1 = {
+		holder = 32237
+	}
+	
+	#Solomonid
+	
+	1268.1.1 = {
+		holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32255
+	}
+	1298.1.1 = {
+		holder = 32256
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
+# c_qiha FORMERLY IN c_intarta (barony b_qiha became its own county; history copied from c_intarta)
+c_qiha = {
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 19 }
+	
+	748.1.1 = {
+		liege = "d_gondar"
+	}
+	
+	#Zagwe
+	
+	748.1.1 = {
+		holder = 145979
+	}
+	783.1.1 = {
+		holder = 145980
+	}
+	801.1.1 = {
+		holder = 145995
+	}
+	
+	# Solomonid
+	
+	808.1.1 = {
+		liege = "k_abyssinia"
+		holder = 145993
+	}
+	820.1.1 = {
+		holder = 145994
+	}
+	825.1.1 = {
+		holder = 167707
+	}
+	860.1.1 = {
+		holder = 167708
+	}
+	900.1.1 = {
+		holder = 32225
+	}
+	
+	#Zagwe
+	
+	916.1.1 = {
+		liege = "d_gondar"
+		holder = 32227
+	}
+	919.1.1 = {
+		holder = 32228
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	959.1.1 = {
+		holder = 32229
+	}
+	
+	# Judith/Gudit
+	
+	960.1.1 = {
+		holder = 145650
+	}
+	
+	#Zagwe
+	
+	1001.1.1 = {
+		holder = 32230
+	}
+	1039.1.1 = {
+		holder = 32231
+	}
+	1079.1.1 = {
+		holder = 32232
+	}
+	1119.1.1 = {
+		holder = 32233
+	}
+	1159.1.1 = {
+		holder = 32234
+	}
+	1207.1.1 = {
+		holder = 32235
+	}
+	1247.1.1 = {
+		holder = 32236
+	}
+	1262.1.1 = {
+		holder = 32237
+	}
+	
+	#Solomonid
+	
+	1268.1.1 = {
+		holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32255
+	}
+	1298.1.1 = {
+		holder = 32256
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
 d_dahlaks = {
 	867.1.1 = {	change_prosperity_level = 7 }
 	1066.1.1 = { change_prosperity_level = 10 }
@@ -594,6 +1768,52 @@ d_dahlaks = {
 }
 
 c_dahlak = {
+	#PLACEHOLDER
+	867.1.1 = {
+		holder = 32225
+	}
+	
+	1062.1.1 = {
+		liege = 0
+		holder = bedouin0001
+	}
+	1093.1.1 = {
+		holder = bedouin0002
+	}
+	1120.1.1 = {
+		holder = bedouin0003
+	}
+	1147.1.1 = {
+		holder = bedouin0004
+	}
+	1163.1.1 = {
+		holder = bedouin0006
+	}
+	1172.1.1 = {
+		holder = bedouin0007
+	}
+	1193.1.1 = {
+		holder = bedouin0009
+	}
+	1209.1.1 = {
+		holder = bedouin0010
+	}
+	1230.1.1 = {
+		holder = bedouin0013
+	}
+	1233.1.1 = {
+		holder = bedouin0014 #usurped
+	}
+	1240.1.1 = {
+		holder = bedouin0013 #again
+	}
+	1247.1.1 = {
+		holder = bedouin0015
+	}
+}
+
+# c_gimhile FORMERLY IN c_dahlak (barony b_gimhile became its own county; history copied from c_dahlak)
+c_gimhile = {
 	#PLACEHOLDER
 	867.1.1 = {
 		holder = 32225
@@ -681,6 +1901,49 @@ c_massawa = {
 	}
 }
 
+# c_dehono FORMERLY IN c_massawa (barony b_dehono became its own county; history copied from c_massawa)
+c_dehono = {
+	656.1.1 = {
+		liege = "d_aksum"
+	}
+	
+	865.1.1 = {
+		government = tribal_government
+		liege = d_bazin
+		holder = beja0002
+	}
+	886.1.1 = {
+		holder = beja0014
+	}
+	913.1.1 = {
+		holder = beja0015
+	}
+	958.1.1 = {
+		holder = beja0016
+	}
+	980.1.1 = {
+		holder = beja0017
+	}
+	1015.1.1 = {
+		holder = beja0018
+	}
+	1058.1.1 = {
+		holder = beja0019
+	}
+	1089.1.1 = {
+		holder = beja0020
+	}
+	1135.1.1 = {
+		holder = beja0021
+	}
+	1164.1.1 = {
+		holder = beja0022
+	}
+	1198.1.1 = {
+		holder = beja0023
+	}
+}
+
 
 c_bur = {
 	866.1.1 = {
@@ -711,7 +1974,551 @@ c_bur = {
 	}
 }
 
+# c_bur_barony FORMERLY IN c_bur (barony b_bur became its own county; history copied from c_bur)
+c_bur_barony = {
+	866.1.1 = {
+		government = tribal_government
+		liege = 0
+		holder = afar0001
+	}
+	1050.1.1 = {
+		holder = afar0002
+	}
+	1086.1.1 = {
+		holder = afar0003
+	}
+	1112.1.1 = {
+		holder = afar0004
+	}
+	1148.1.1 = {
+		holder = afar0005
+	}
+	1166.1.1 = {
+		holder = afar0006
+	}
+	1198.1.1 = {
+		holder = afar0007
+	}
+	1239.1.1 = {
+		holder = afar0008
+	}
+}
+
+# c_saho FORMERLY IN c_bur (barony b_saho became its own county; history copied from c_bur)
+c_saho = {
+	866.1.1 = {
+		government = tribal_government
+		liege = 0
+		holder = afar0001
+	}
+	1050.1.1 = {
+		holder = afar0002
+	}
+	1086.1.1 = {
+		holder = afar0003
+	}
+	1112.1.1 = {
+		holder = afar0004
+	}
+	1148.1.1 = {
+		holder = afar0005
+	}
+	1166.1.1 = {
+		holder = afar0006
+	}
+	1198.1.1 = {
+		holder = afar0007
+	}
+	1239.1.1 = {
+		holder = afar0008
+	}
+}
+
 c_lasta = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	748.1.1 = {
+		liege = "d_gondar"
+	}
+	
+	#Zagwe
+	
+	748.1.1 = {
+		holder = 145979
+	}
+	783.1.1 = {
+		holder = 145980
+	}
+	801.1.1 = {
+		holder = 145995
+	}
+	
+	# Solomonid
+	
+	808.1.1 = {
+		liege = "k_abyssinia"
+		holder = 145993
+	}
+	820.1.1 = {
+		holder = 145994
+	}
+	825.1.1 = {
+		holder = 167707
+	}
+	860.1.1 = {
+		holder = 167708
+	}
+	900.1.1 = {
+		holder = 32225
+	}
+	
+	#Zagwe
+	
+	916.1.1 = {
+		liege = "d_gondar"
+		holder = 32227
+	}
+	919.1.1 = {
+		holder = 32228
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	959.1.1 = {
+		holder = 32229
+	}
+	
+	# Judith/Gudit
+	
+	960.1.1 = {
+		holder = 145650
+	}
+	
+	#Zagwe
+	
+	1001.1.1 = {
+		holder = 32230
+	}
+	1039.1.1 = {
+		holder = 32231
+	}
+	1079.1.1 = {
+		holder = 32232
+	}
+	1119.1.1 = {
+		holder = 32233
+	}
+	1159.1.1 = {
+		holder = 32234
+	}
+	1207.1.1 = {
+		holder = 32235
+	}
+	1247.1.1 = {
+		holder = 32236
+	}
+	1262.1.1 = {
+		holder = 32237
+	}
+	
+	#Solomonid
+	
+	1268.1.1 = {
+		holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32255
+	}
+	1298.1.1 = {
+		holder = 32256
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
+# c_tekeze FORMERLY IN c_lasta (barony b_tekeze became its own county; history copied from c_lasta)
+c_tekeze = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	748.1.1 = {
+		liege = "d_gondar"
+	}
+	
+	#Zagwe
+	
+	748.1.1 = {
+		holder = 145979
+	}
+	783.1.1 = {
+		holder = 145980
+	}
+	801.1.1 = {
+		holder = 145995
+	}
+	
+	# Solomonid
+	
+	808.1.1 = {
+		liege = "k_abyssinia"
+		holder = 145993
+	}
+	820.1.1 = {
+		holder = 145994
+	}
+	825.1.1 = {
+		holder = 167707
+	}
+	860.1.1 = {
+		holder = 167708
+	}
+	900.1.1 = {
+		holder = 32225
+	}
+	
+	#Zagwe
+	
+	916.1.1 = {
+		liege = "d_gondar"
+		holder = 32227
+	}
+	919.1.1 = {
+		holder = 32228
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	959.1.1 = {
+		holder = 32229
+	}
+	
+	# Judith/Gudit
+	
+	960.1.1 = {
+		holder = 145650
+	}
+	
+	#Zagwe
+	
+	1001.1.1 = {
+		holder = 32230
+	}
+	1039.1.1 = {
+		holder = 32231
+	}
+	1079.1.1 = {
+		holder = 32232
+	}
+	1119.1.1 = {
+		holder = 32233
+	}
+	1159.1.1 = {
+		holder = 32234
+	}
+	1207.1.1 = {
+		holder = 32235
+	}
+	1247.1.1 = {
+		holder = 32236
+	}
+	1262.1.1 = {
+		holder = 32237
+	}
+	
+	#Solomonid
+	
+	1268.1.1 = {
+		holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32255
+	}
+	1298.1.1 = {
+		holder = 32256
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
+# c_lasta_barony FORMERLY IN c_lasta (barony b_lasta became its own county; history copied from c_lasta)
+c_lasta_barony = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	748.1.1 = {
+		liege = "d_gondar"
+	}
+	
+	#Zagwe
+	
+	748.1.1 = {
+		holder = 145979
+	}
+	783.1.1 = {
+		holder = 145980
+	}
+	801.1.1 = {
+		holder = 145995
+	}
+	
+	# Solomonid
+	
+	808.1.1 = {
+		liege = "k_abyssinia"
+		holder = 145993
+	}
+	820.1.1 = {
+		holder = 145994
+	}
+	825.1.1 = {
+		holder = 167707
+	}
+	860.1.1 = {
+		holder = 167708
+	}
+	900.1.1 = {
+		holder = 32225
+	}
+	
+	#Zagwe
+	
+	916.1.1 = {
+		liege = "d_gondar"
+		holder = 32227
+	}
+	919.1.1 = {
+		holder = 32228
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	959.1.1 = {
+		holder = 32229
+	}
+	
+	# Judith/Gudit
+	
+	960.1.1 = {
+		holder = 145650
+	}
+	
+	#Zagwe
+	
+	1001.1.1 = {
+		holder = 32230
+	}
+	1039.1.1 = {
+		holder = 32231
+	}
+	1079.1.1 = {
+		holder = 32232
+	}
+	1119.1.1 = {
+		holder = 32233
+	}
+	1159.1.1 = {
+		holder = 32234
+	}
+	1207.1.1 = {
+		holder = 32235
+	}
+	1247.1.1 = {
+		holder = 32236
+	}
+	1262.1.1 = {
+		holder = 32237
+	}
+	
+	#Solomonid
+	
+	1268.1.1 = {
+		holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32255
+	}
+	1298.1.1 = {
+		holder = 32256
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
+# c_adafa FORMERLY IN c_lasta (barony b_adafa became its own county; history copied from c_lasta)
+c_adafa = {
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
+	
+	748.1.1 = {
+		liege = "d_gondar"
+	}
+	
+	#Zagwe
+	
+	748.1.1 = {
+		holder = 145979
+	}
+	783.1.1 = {
+		holder = 145980
+	}
+	801.1.1 = {
+		holder = 145995
+	}
+	
+	# Solomonid
+	
+	808.1.1 = {
+		liege = "k_abyssinia"
+		holder = 145993
+	}
+	820.1.1 = {
+		holder = 145994
+	}
+	825.1.1 = {
+		holder = 167707
+	}
+	860.1.1 = {
+		holder = 167708
+	}
+	900.1.1 = {
+		holder = 32225
+	}
+	
+	#Zagwe
+	
+	916.1.1 = {
+		liege = "d_gondar"
+		holder = 32227
+	}
+	919.1.1 = {
+		holder = 32228
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	959.1.1 = {
+		holder = 32229
+	}
+	
+	# Judith/Gudit
+	
+	960.1.1 = {
+		holder = 145650
+	}
+	
+	#Zagwe
+	
+	1001.1.1 = {
+		holder = 32230
+	}
+	1039.1.1 = {
+		holder = 32231
+	}
+	1079.1.1 = {
+		holder = 32232
+	}
+	1119.1.1 = {
+		holder = 32233
+	}
+	1159.1.1 = {
+		holder = 32234
+	}
+	1207.1.1 = {
+		holder = 32235
+	}
+	1247.1.1 = {
+		holder = 32236
+	}
+	1262.1.1 = {
+		holder = 32237
+	}
+	
+	#Solomonid
+	
+	1268.1.1 = {
+		holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32255
+	}
+	1298.1.1 = {
+		holder = 32256
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
+# c_doba FORMERLY IN c_lasta (barony b_doba became its own county; history copied from c_lasta)
+c_doba = {
 	867.1.1 = {	change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 12 }
 	1178.1.1 = { change_prosperity_level = 14 }
@@ -873,6 +2680,48 @@ c_hayq = {
 	}
 }
 
+# c_dabahu FORMERLY IN c_hayq (barony b_dabahu became its own county; history copied from c_hayq)
+c_dabahu = {
+	866.1.1 = {
+		government = tribal_government
+		liege = 0
+		holder = 145665
+	}
+	1065.1.1 = {
+		holder = 145666
+	}
+	1085.1.1 = {
+		holder = 145667
+	}
+	1101.1.1 = {
+		holder = 145668
+	}
+	1153.1.1 = {
+		holder = 145669
+	}
+	1177.1.1 = {
+		holder = 145670
+	}
+	1212.1.1 = {
+		holder = 145671
+	}
+	1247.1.1 = {
+		holder = 145672
+	}
+	1254.1.1 = {
+		holder = 145673
+	}
+	1276.1.1 = {
+		holder = 145674
+	}
+	1287.1.1 = {
+		holder = 145675
+	}
+	1298.1.1 = {
+		holder = 145676
+	}
+}
+
 
 c_angot = {
 	656.1.1 = {
@@ -953,8 +2802,408 @@ c_angot = {
 	}
 }
 
+# c_bashila FORMERLY IN c_angot (barony b_bashila became its own county; history copied from c_angot)
+c_bashila = {
+	656.1.1 = {
+		liege = "d_lasta"
+	}
+	762.1.1 = {
+		holder = 145990
+	}
+	775.1.1 = {
+		holder = 145994
+	}
+	820.1.1 = {
+		holder = 167707
+	}
+	845.1.1 = {
+		holder = 167708
+	}
+	860.1.1 = {
+		holder = 183508
+	}
+	
+	#Zagwe
+	
+	916.1.1 = {
+		liege = "d_gondar"
+		holder = 32227
+	}
+	919.1.1 = {
+		holder = 32228
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	959.1.1 = {
+		holder = 32229
+	}
+	
+	# Judith/Gudit
+	
+	960.1.1 = {
+		holder = 145650
+	}
+	
+	#Zagwe
+	
+	1001.1.1 = {
+		holder = 32230
+	}
+	1039.1.1 = {
+		holder = 32231
+	}
+	1079.1.1 = {
+		holder = 32232
+	}
+	1119.1.1 = {
+		holder = 32233
+	}
+	1159.1.1 = {
+		holder = 32234
+	}
+	1207.1.1 = {
+		holder = 32235
+	}
+	1247.1.1 = {
+		holder = 32236
+	}
+	1262.1.1 = {
+		holder = 32237
+	}
+	
+	#Zagwe
+	
+	1270.1.1 = {
+		holder = 145764
+	}
+	1308.1.1 = {
+		holder = 145765
+	}
+}
+
+# c_gishe FORMERLY IN c_angot (barony b_gishe became its own county; history copied from c_angot)
+c_gishe = {
+	656.1.1 = {
+		liege = "d_lasta"
+	}
+	762.1.1 = {
+		holder = 145990
+	}
+	775.1.1 = {
+		holder = 145994
+	}
+	820.1.1 = {
+		holder = 167707
+	}
+	845.1.1 = {
+		holder = 167708
+	}
+	860.1.1 = {
+		holder = 183508
+	}
+	
+	#Zagwe
+	
+	916.1.1 = {
+		liege = "d_gondar"
+		holder = 32227
+	}
+	919.1.1 = {
+		holder = 32228
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	959.1.1 = {
+		holder = 32229
+	}
+	
+	# Judith/Gudit
+	
+	960.1.1 = {
+		holder = 145650
+	}
+	
+	#Zagwe
+	
+	1001.1.1 = {
+		holder = 32230
+	}
+	1039.1.1 = {
+		holder = 32231
+	}
+	1079.1.1 = {
+		holder = 32232
+	}
+	1119.1.1 = {
+		holder = 32233
+	}
+	1159.1.1 = {
+		holder = 32234
+	}
+	1207.1.1 = {
+		holder = 32235
+	}
+	1247.1.1 = {
+		holder = 32236
+	}
+	1262.1.1 = {
+		holder = 32237
+	}
+	
+	#Zagwe
+	
+	1270.1.1 = {
+		holder = 145764
+	}
+	1308.1.1 = {
+		holder = 145765
+	}
+}
+
 
 c_amhara = {
+	656.1.1 = {
+		liege = "d_lasta"
+	}
+	762.1.1 = {
+		holder = 145990
+	}
+	775.1.1 = {
+		holder = 145994
+	}
+	820.1.1 = {
+		holder = 167707
+	}
+	845.1.1 = {
+		holder = 167708
+	}
+	860.1.1 = {
+		holder = 183508
+	}
+	
+	#Zagwe
+	
+	916.1.1 = {
+		liege = "d_gondar"
+		holder = 32227
+	}
+	919.1.1 = {
+		holder = 32228
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	959.1.1 = {
+		holder = 32229
+	}
+	
+	# Judith/Gudit
+	
+	960.1.1 = {
+		holder = 145650
+	}
+	
+	#Zagwe
+	
+	1001.1.1 = {
+		holder = 32230
+	}
+	1039.1.1 = {
+		holder = 32231
+	}
+	1079.1.1 = {
+		holder = 32232
+	}
+	1119.1.1 = {
+		holder = 32233
+	}
+	1159.1.1 = {
+		holder = 32234
+	}
+	1207.1.1 = {
+		holder = 32235
+	}
+	1247.1.1 = {
+		holder = 32236
+	}
+	1262.1.1 = {
+		holder = 32237
+	}
+	
+	#Zagwe
+	
+	1270.1.1 = {
+		holder = 145764
+	}
+	1308.1.1 = {
+		holder = 145765
+	}
+}
+
+# c_east_amhara FORMERLY IN c_amhara (barony b_east_amhara became its own county; history copied from c_amhara)
+c_east_amhara = {
+	656.1.1 = {
+		liege = "d_lasta"
+	}
+	762.1.1 = {
+		holder = 145990
+	}
+	775.1.1 = {
+		holder = 145994
+	}
+	820.1.1 = {
+		holder = 167707
+	}
+	845.1.1 = {
+		holder = 167708
+	}
+	860.1.1 = {
+		holder = 183508
+	}
+	
+	#Zagwe
+	
+	916.1.1 = {
+		liege = "d_gondar"
+		holder = 32227
+	}
+	919.1.1 = {
+		holder = 32228
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	959.1.1 = {
+		holder = 32229
+	}
+	
+	# Judith/Gudit
+	
+	960.1.1 = {
+		holder = 145650
+	}
+	
+	#Zagwe
+	
+	1001.1.1 = {
+		holder = 32230
+	}
+	1039.1.1 = {
+		holder = 32231
+	}
+	1079.1.1 = {
+		holder = 32232
+	}
+	1119.1.1 = {
+		holder = 32233
+	}
+	1159.1.1 = {
+		holder = 32234
+	}
+	1207.1.1 = {
+		holder = 32235
+	}
+	1247.1.1 = {
+		holder = 32236
+	}
+	1262.1.1 = {
+		holder = 32237
+	}
+	
+	#Zagwe
+	
+	1270.1.1 = {
+		holder = 145764
+	}
+	1308.1.1 = {
+		holder = 145765
+	}
+}
+
+# c_wagda FORMERLY IN c_amhara (barony b_wagda became its own county; history copied from c_amhara)
+c_wagda = {
+	656.1.1 = {
+		liege = "d_lasta"
+	}
+	762.1.1 = {
+		holder = 145990
+	}
+	775.1.1 = {
+		holder = 145994
+	}
+	820.1.1 = {
+		holder = 167707
+	}
+	845.1.1 = {
+		holder = 167708
+	}
+	860.1.1 = {
+		holder = 183508
+	}
+	
+	#Zagwe
+	
+	916.1.1 = {
+		liege = "d_gondar"
+		holder = 32227
+	}
+	919.1.1 = {
+		holder = 32228
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	959.1.1 = {
+		holder = 32229
+	}
+	
+	# Judith/Gudit
+	
+	960.1.1 = {
+		holder = 145650
+	}
+	
+	#Zagwe
+	
+	1001.1.1 = {
+		holder = 32230
+	}
+	1039.1.1 = {
+		holder = 32231
+	}
+	1079.1.1 = {
+		holder = 32232
+	}
+	1119.1.1 = {
+		holder = 32233
+	}
+	1159.1.1 = {
+		holder = 32234
+	}
+	1207.1.1 = {
+		holder = 32235
+	}
+	1247.1.1 = {
+		holder = 32236
+	}
+	1262.1.1 = {
+		holder = 32237
+	}
+	
+	#Zagwe
+	
+	1270.1.1 = {
+		holder = 145764
+	}
+	1308.1.1 = {
+		holder = 145765
+	}
+}
+
+# c_walaqa FORMERLY IN c_amhara (barony b_walaqa became its own county; history copied from c_amhara)
+c_walaqa = {
 	656.1.1 = {
 		liege = "d_lasta"
 	}
@@ -1209,6 +3458,148 @@ c_dembiya = {
 	}
 }
 
+# c_dembiya_barony FORMERLY IN c_dembiya (barony b_dembiya became its own county; history copied from c_dembiya)
+c_dembiya_barony = {
+	745.1.1 = {
+		liege = "d_aksum"
+	holder = 145642
+	}
+	774.1.1 = {
+		holder = 145643
+	}
+	817.1.1 = {
+		holder = 145644
+	}
+	831.1.1 = {
+		holder = 145645
+	}
+	857.1.1 = {
+		holder = 145646
+	}
+	889.1.1 = {
+		holder = 145647
+	}
+	918.1.1 = {
+		holder = 145648
+	}
+	949.1.1 = {
+		holder = 145649
+	}
+	953.1.1 = {
+		holder = 145650
+	}
+	1001.1.1 = {
+		holder = 145651
+	}
+	1008.1.1 = {
+		holder = 145652
+	}
+	1019.1.1 = {
+		holder = 145653
+	}
+	1046.1.1 = {
+		holder = 145654
+	}
+	1053.1.1 = {
+		holder = 145655
+	}
+	1102.1.1 = {
+		holder = 145656
+	}
+	1125.1.1 = {
+		holder = 145657
+	}
+	1166.1.1 = {
+		holder = 145658
+	}
+	1201.1.1 = {
+		holder = 145659
+	}
+	1237.1.1 = {
+		holder = 145660
+	}
+	1268.1.1 = {
+		holder = 145661
+	}
+	1299.1.1 = {
+		holder = 145662
+	}
+	1321.1.1 = {
+		holder = 145663
+	}
+}
+
+# c_galila FORMERLY IN c_dembiya (barony b_galila became its own county; history copied from c_dembiya)
+c_galila = {
+	745.1.1 = {
+		liege = "d_aksum"
+	holder = 145642
+	}
+	774.1.1 = {
+		holder = 145643
+	}
+	817.1.1 = {
+		holder = 145644
+	}
+	831.1.1 = {
+		holder = 145645
+	}
+	857.1.1 = {
+		holder = 145646
+	}
+	889.1.1 = {
+		holder = 145647
+	}
+	918.1.1 = {
+		holder = 145648
+	}
+	949.1.1 = {
+		holder = 145649
+	}
+	953.1.1 = {
+		holder = 145650
+	}
+	1001.1.1 = {
+		holder = 145651
+	}
+	1008.1.1 = {
+		holder = 145652
+	}
+	1019.1.1 = {
+		holder = 145653
+	}
+	1046.1.1 = {
+		holder = 145654
+	}
+	1053.1.1 = {
+		holder = 145655
+	}
+	1102.1.1 = {
+		holder = 145656
+	}
+	1125.1.1 = {
+		holder = 145657
+	}
+	1166.1.1 = {
+		holder = 145658
+	}
+	1201.1.1 = {
+		holder = 145659
+	}
+	1237.1.1 = {
+		holder = 145660
+	}
+	1268.1.1 = {
+		holder = 145661
+	}
+	1299.1.1 = {
+		holder = 145662
+	}
+	1321.1.1 = {
+		holder = 145663
+	}
+}
+
 
 c_begemder = {
 	748.1.1 = {
@@ -1314,8 +3705,570 @@ c_begemder = {
 	}
 }
 
+# c_belasa FORMERLY IN c_begemder (barony b_belasa became its own county; history copied from c_begemder)
+c_belasa = {
+	748.1.1 = {
+		liege = "d_gondar"
+	}
+	
+	#Zagwe
+	
+	748.1.1 = {
+		holder = 145979
+	}
+	783.1.1 = {
+		holder = 145980
+	}
+	801.1.1 = {
+		holder = 145995
+	}
+	808.1.1 = {
+		holder = 145981
+	}
+	853.1.1 = {
+		holder = 145982
+	}
+	895.1.1 = {
+		holder = 32227
+	}
+	919.1.1 = {
+		holder = 32228
+	}
+	959.1.1 = {
+		holder = 32229
+	}
+	
+	# Gideon
+	
+	960.1.1 = {
+		holder = 145650
+	}
+	1001.1.1 = {
+		liege = "d_aksum"
+	holder = 145651
+	}
+	1008.1.1 = {
+		holder = 145652
+	}
+	1019.1.1 = {
+		holder = 145653
+	}
+	1046.1.1 = {
+		holder = 145654
+	}
+	1053.1.1 = {
+		holder = 145655
+	}
+	1102.1.1 = {
+		holder = 145656
+	}
+	1125.1.1 = {
+		holder = 145657
+	}
+	1166.1.1 = {
+		holder = 145658
+	}
+	1201.1.1 = {
+		holder = 145659
+	}
+	1237.1.1 = {
+		holder = 145660
+	}
+	1268.1.1 = {
+		holder = 145661
+	}
+	
+	#Solomonid
+	
+	1270.1.1 = {
+		liege = "d_gondar"
+	holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32255
+	}
+	1298.1.1 = {
+		holder = 32256
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
+# c_sana FORMERLY IN c_begemder (barony b_sana became its own county; history copied from c_begemder)
+c_sana = {
+	748.1.1 = {
+		liege = "d_gondar"
+	}
+	
+	#Zagwe
+	
+	748.1.1 = {
+		holder = 145979
+	}
+	783.1.1 = {
+		holder = 145980
+	}
+	801.1.1 = {
+		holder = 145995
+	}
+	808.1.1 = {
+		holder = 145981
+	}
+	853.1.1 = {
+		holder = 145982
+	}
+	895.1.1 = {
+		holder = 32227
+	}
+	919.1.1 = {
+		holder = 32228
+	}
+	959.1.1 = {
+		holder = 32229
+	}
+	
+	# Gideon
+	
+	960.1.1 = {
+		holder = 145650
+	}
+	1001.1.1 = {
+		liege = "d_aksum"
+	holder = 145651
+	}
+	1008.1.1 = {
+		holder = 145652
+	}
+	1019.1.1 = {
+		holder = 145653
+	}
+	1046.1.1 = {
+		holder = 145654
+	}
+	1053.1.1 = {
+		holder = 145655
+	}
+	1102.1.1 = {
+		holder = 145656
+	}
+	1125.1.1 = {
+		holder = 145657
+	}
+	1166.1.1 = {
+		holder = 145658
+	}
+	1201.1.1 = {
+		holder = 145659
+	}
+	1237.1.1 = {
+		holder = 145660
+	}
+	1268.1.1 = {
+		holder = 145661
+	}
+	
+	#Solomonid
+	
+	1270.1.1 = {
+		liege = "d_gondar"
+	holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32255
+	}
+	1298.1.1 = {
+		holder = 32256
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
+# c_gouzara FORMERLY IN c_begemder (barony b_gouzara became its own county; history copied from c_begemder)
+c_gouzara = {
+	748.1.1 = {
+		liege = "d_gondar"
+	}
+	
+	#Zagwe
+	
+	748.1.1 = {
+		holder = 145979
+	}
+	783.1.1 = {
+		holder = 145980
+	}
+	801.1.1 = {
+		holder = 145995
+	}
+	808.1.1 = {
+		holder = 145981
+	}
+	853.1.1 = {
+		holder = 145982
+	}
+	895.1.1 = {
+		holder = 32227
+	}
+	919.1.1 = {
+		holder = 32228
+	}
+	959.1.1 = {
+		holder = 32229
+	}
+	
+	# Gideon
+	
+	960.1.1 = {
+		holder = 145650
+	}
+	1001.1.1 = {
+		liege = "d_aksum"
+	holder = 145651
+	}
+	1008.1.1 = {
+		holder = 145652
+	}
+	1019.1.1 = {
+		holder = 145653
+	}
+	1046.1.1 = {
+		holder = 145654
+	}
+	1053.1.1 = {
+		holder = 145655
+	}
+	1102.1.1 = {
+		holder = 145656
+	}
+	1125.1.1 = {
+		holder = 145657
+	}
+	1166.1.1 = {
+		holder = 145658
+	}
+	1201.1.1 = {
+		holder = 145659
+	}
+	1237.1.1 = {
+		holder = 145660
+	}
+	1268.1.1 = {
+		holder = 145661
+	}
+	
+	#Solomonid
+	
+	1270.1.1 = {
+		liege = "d_gondar"
+	holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32255
+	}
+	1298.1.1 = {
+		holder = 32256
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
+# c_kibran FORMERLY IN c_begemder (barony b_kibran became its own county; history copied from c_begemder)
+c_kibran = {
+	748.1.1 = {
+		liege = "d_gondar"
+	}
+	
+	#Zagwe
+	
+	748.1.1 = {
+		holder = 145979
+	}
+	783.1.1 = {
+		holder = 145980
+	}
+	801.1.1 = {
+		holder = 145995
+	}
+	808.1.1 = {
+		holder = 145981
+	}
+	853.1.1 = {
+		holder = 145982
+	}
+	895.1.1 = {
+		holder = 32227
+	}
+	919.1.1 = {
+		holder = 32228
+	}
+	959.1.1 = {
+		holder = 32229
+	}
+	
+	# Gideon
+	
+	960.1.1 = {
+		holder = 145650
+	}
+	1001.1.1 = {
+		liege = "d_aksum"
+	holder = 145651
+	}
+	1008.1.1 = {
+		holder = 145652
+	}
+	1019.1.1 = {
+		holder = 145653
+	}
+	1046.1.1 = {
+		holder = 145654
+	}
+	1053.1.1 = {
+		holder = 145655
+	}
+	1102.1.1 = {
+		holder = 145656
+	}
+	1125.1.1 = {
+		holder = 145657
+	}
+	1166.1.1 = {
+		holder = 145658
+	}
+	1201.1.1 = {
+		holder = 145659
+	}
+	1237.1.1 = {
+		holder = 145660
+	}
+	1268.1.1 = {
+		holder = 145661
+	}
+	
+	#Solomonid
+	
+	1270.1.1 = {
+		liege = "d_gondar"
+	holder = 32247
+	}
+	1285.1.1 = {
+		holder = 32248
+	}
+	1294.1.1 = {
+		holder = 32252
+	}
+	1295.1.1 = {
+		holder = 32253
+	}
+	1296.1.1 = {
+		holder = 32254
+	}
+	1297.1.1 = {
+		holder = 32255
+	}
+	1298.1.1 = {
+		holder = 32256
+	}
+	1299.1.1 = {
+		holder = 32249
+	}
+	1314.1.1 = {
+		holder = 32251
+	}
+}
+
 
 c_semien = {
+	745.1.1 = {
+		liege = "d_aksum"
+		holder = 145642
+	}
+	774.1.1 = {
+		holder = 145643
+	}
+	817.1.1 = {
+		holder = 145644
+	}
+	831.1.1 = {
+		holder = 145645
+	}
+	857.1.1 = {
+		holder = 145646
+	}
+	889.1.1 = {
+		holder = 145647
+	}
+	918.1.1 = {
+		holder = 145648
+	}
+	949.1.1 = {
+		holder = 145649
+	}
+	953.1.1 = {
+		holder = 145650
+	}
+	1001.1.1 = {
+		holder = 145651
+	}
+	1008.1.1 = {
+		holder = 145652
+	}
+	1019.1.1 = {
+		holder = 145653
+	}
+	1046.1.1 = {
+		holder = 145654
+	}
+	1053.1.1 = {
+		holder = 145655
+	}
+	1102.1.1 = {
+		holder = 145656
+	}
+	1125.1.1 = {
+		holder = 145657
+	}
+	1166.1.1 = {
+		holder = 145658
+	}
+	1201.1.1 = {
+		holder = 145659
+	}
+	1237.1.1 = {
+		holder = 145660
+	}
+	1268.1.1 = {
+		holder = 145661
+	}
+	1299.1.1 = {
+		holder = 145662
+	}
+	1321.1.1 = {
+		holder = 145663
+	}
+}
+
+# c_semien_barony FORMERLY IN c_semien (barony b_semien became its own county; history copied from c_semien)
+c_semien_barony = {
+	745.1.1 = {
+		liege = "d_aksum"
+		holder = 145642
+	}
+	774.1.1 = {
+		holder = 145643
+	}
+	817.1.1 = {
+		holder = 145644
+	}
+	831.1.1 = {
+		holder = 145645
+	}
+	857.1.1 = {
+		holder = 145646
+	}
+	889.1.1 = {
+		holder = 145647
+	}
+	918.1.1 = {
+		holder = 145648
+	}
+	949.1.1 = {
+		holder = 145649
+	}
+	953.1.1 = {
+		holder = 145650
+	}
+	1001.1.1 = {
+		holder = 145651
+	}
+	1008.1.1 = {
+		holder = 145652
+	}
+	1019.1.1 = {
+		holder = 145653
+	}
+	1046.1.1 = {
+		holder = 145654
+	}
+	1053.1.1 = {
+		holder = 145655
+	}
+	1102.1.1 = {
+		holder = 145656
+	}
+	1125.1.1 = {
+		holder = 145657
+	}
+	1166.1.1 = {
+		holder = 145658
+	}
+	1201.1.1 = {
+		holder = 145659
+	}
+	1237.1.1 = {
+		holder = 145660
+	}
+	1268.1.1 = {
+		holder = 145661
+	}
+	1299.1.1 = {
+		holder = 145662
+	}
+	1321.1.1 = {
+		holder = 145663
+	}
+}
+
+# c_falasha FORMERLY IN c_semien (barony b_falasha became its own county; history copied from c_semien)
+c_falasha = {
 	745.1.1 = {
 		liege = "d_aksum"
 		holder = 145642
@@ -1492,8 +4445,263 @@ c_gojjam = {
 	}
 }
 
+# c_bad FORMERLY IN c_gojjam (barony b_bad became its own county; history copied from c_gojjam)
+c_bad = {
+	753.1.1 = {
+		liege = "d_gojjam"
+		holder = 145976
+		government = tribal_government
+	}
+	788.1.1 = {
+		holder = 145977
+	}
+	813.1.1 = {
+		holder = 145978
+	}
+	858.1.1 = {
+		holder = 183510
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1043.1.1 = {
+		holder = 145746
+	}
+	1074.1.1 = {
+		holder = 145747
+	}
+	1096.1.1 = {
+		holder = 145748
+	}
+	1116.1.1 = {
+		holder = 145749
+	}
+	1159.1.1 = {
+		holder = 145750
+	}
+	1177.1.1 = {
+		holder = 145751
+	}
+	1223.1.1 = {
+		holder = 145752
+	}
+	1244.1.1 = {
+		holder = 145753
+	}
+	1276.1.1 = {
+		holder = 145754
+	}
+	1335.1.1 = {
+		holder = 145755
+	}
+}
+
+# c_bahir_giyorgis FORMERLY IN c_gojjam (barony b_bahir_giyorgis became its own county; history copied from c_gojjam)
+c_bahir_giyorgis = {
+	753.1.1 = {
+		liege = "d_gojjam"
+		holder = 145976
+		government = tribal_government
+	}
+	788.1.1 = {
+		holder = 145977
+	}
+	813.1.1 = {
+		holder = 145978
+	}
+	858.1.1 = {
+		holder = 183510
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1043.1.1 = {
+		holder = 145746
+	}
+	1074.1.1 = {
+		holder = 145747
+	}
+	1096.1.1 = {
+		holder = 145748
+	}
+	1116.1.1 = {
+		holder = 145749
+	}
+	1159.1.1 = {
+		holder = 145750
+	}
+	1177.1.1 = {
+		holder = 145751
+	}
+	1223.1.1 = {
+		holder = 145752
+	}
+	1244.1.1 = {
+		holder = 145753
+	}
+	1276.1.1 = {
+		holder = 145754
+	}
+	1335.1.1 = {
+		holder = 145755
+	}
+}
+
+# c_warq FORMERLY IN c_gojjam (barony b_warq became its own county; history copied from c_gojjam)
+c_warq = {
+	753.1.1 = {
+		liege = "d_gojjam"
+		holder = 145976
+		government = tribal_government
+	}
+	788.1.1 = {
+		holder = 145977
+	}
+	813.1.1 = {
+		holder = 145978
+	}
+	858.1.1 = {
+		holder = 183510
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1043.1.1 = {
+		holder = 145746
+	}
+	1074.1.1 = {
+		holder = 145747
+	}
+	1096.1.1 = {
+		holder = 145748
+	}
+	1116.1.1 = {
+		holder = 145749
+	}
+	1159.1.1 = {
+		holder = 145750
+	}
+	1177.1.1 = {
+		holder = 145751
+	}
+	1223.1.1 = {
+		holder = 145752
+	}
+	1244.1.1 = {
+		holder = 145753
+	}
+	1276.1.1 = {
+		holder = 145754
+	}
+	1335.1.1 = {
+		holder = 145755
+	}
+}
+
+# c_dima FORMERLY IN c_gojjam (barony b_dima became its own county; history copied from c_gojjam)
+c_dima = {
+	753.1.1 = {
+		liege = "d_gojjam"
+		holder = 145976
+		government = tribal_government
+	}
+	788.1.1 = {
+		holder = 145977
+	}
+	813.1.1 = {
+		holder = 145978
+	}
+	858.1.1 = {
+		holder = 183510
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1043.1.1 = {
+		holder = 145746
+	}
+	1074.1.1 = {
+		holder = 145747
+	}
+	1096.1.1 = {
+		holder = 145748
+	}
+	1116.1.1 = {
+		holder = 145749
+	}
+	1159.1.1 = {
+		holder = 145750
+	}
+	1177.1.1 = {
+		holder = 145751
+	}
+	1223.1.1 = {
+		holder = 145752
+	}
+	1244.1.1 = {
+		holder = 145753
+	}
+	1276.1.1 = {
+		holder = 145754
+	}
+	1335.1.1 = {
+		holder = 145755
+	}
+}
+
 
 c_gafat = {
+	753.1.1 = {
+		liege = "d_gojjam"
+		holder = 145976
+		government = tribal_government
+	}
+	788.1.1 = {
+		holder = 145977
+	}
+	813.1.1 = {
+		holder = 145978
+	}
+	858.1.1 = {
+		holder = 183510
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1043.1.1 = {
+		holder = 145746
+	}
+	1074.1.1 = {
+		holder = 145747
+	}
+	1096.1.1 = {
+		holder = 145748
+	}
+	1116.1.1 = {
+		holder = 145749
+	}
+	1159.1.1 = {
+		holder = 145750
+	}
+	1177.1.1 = {
+		holder = 145751
+	}
+	1223.1.1 = {
+		holder = 145752
+	}
+	1244.1.1 = {
+		holder = 145753
+	}
+	1276.1.1 = {
+		holder = 145754
+	}
+	1335.1.1 = {
+		holder = 145755
+	}
+}
+
+# c_west_gojjam FORMERLY IN c_gafat (barony b_west_gojjam became its own county; history copied from c_gafat)
+c_west_gojjam = {
 	753.1.1 = {
 		liege = "d_gojjam"
 		holder = 145976
@@ -1594,6 +4802,108 @@ c_agaw_meder = {
 	}
 }
 
+# c_upper_dinder FORMERLY IN c_agaw_meder (barony b_upper_dinder became its own county; history copied from c_agaw_meder)
+c_upper_dinder = {
+	753.1.1 = {
+		liege = "d_gojjam"
+		holder = 145976
+		government = tribal_government
+	}
+	788.1.1 = {
+		holder = 145977
+	}
+	813.1.1 = {
+		holder = 145978
+	}
+	858.1.1 = {
+		holder = 183510
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1043.1.1 = {
+		holder = 145746
+	}
+	1074.1.1 = {
+		holder = 145747
+	}
+	1096.1.1 = {
+		holder = 145748
+	}
+	1116.1.1 = {
+		holder = 145749
+	}
+	1159.1.1 = {
+		holder = 145750
+	}
+	1177.1.1 = {
+		holder = 145751
+	}
+	1223.1.1 = {
+		holder = 145752
+	}
+	1244.1.1 = {
+		holder = 145753
+	}
+	1276.1.1 = {
+		holder = 145754
+	}
+	1335.1.1 = {
+		holder = 145755
+	}
+}
+
+# c_dinder FORMERLY IN c_agaw_meder (barony b_dinder became its own county; history copied from c_agaw_meder)
+c_dinder = {
+	753.1.1 = {
+		liege = "d_gojjam"
+		holder = 145976
+		government = tribal_government
+	}
+	788.1.1 = {
+		holder = 145977
+	}
+	813.1.1 = {
+		holder = 145978
+	}
+	858.1.1 = {
+		holder = 183510
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1043.1.1 = {
+		holder = 145746
+	}
+	1074.1.1 = {
+		holder = 145747
+	}
+	1096.1.1 = {
+		holder = 145748
+	}
+	1116.1.1 = {
+		holder = 145749
+	}
+	1159.1.1 = {
+		holder = 145750
+	}
+	1177.1.1 = {
+		holder = 145751
+	}
+	1223.1.1 = {
+		holder = 145752
+	}
+	1244.1.1 = {
+		holder = 145753
+	}
+	1276.1.1 = {
+		holder = 145754
+	}
+	1335.1.1 = {
+		holder = 145755
+	}
+}
+
 d_showa = {
 	867.1.1 = {	change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 6 }
@@ -1601,6 +4911,242 @@ d_showa = {
 }
 
 c_showa = {
+	656.1.1 = {
+		liege = "d_lasta"
+	}
+	762.1.1 = {
+		holder = 145990
+	}
+	775.1.1 = {
+		holder = 145994
+	}
+	820.1.1 = {
+		holder = 167707
+	}
+	845.1.1 = {
+		holder = 167708
+	}
+	860.1.1 = {
+		holder = 183507
+	}
+	1065.1.1 = {
+		holder = 145756
+	}
+	1116.1.1 = {
+		liege = "k_abyssinia"
+		holder = 145757
+	}
+	1137.1.1 = {
+		liege = "d_lasta"
+	}
+	1149.1.1 = {
+		holder = 145758
+	}
+	1201.1.1 = {
+		holder = 145759
+	}
+	1212.1.1 = {
+		holder = 145760
+	}
+	1224.1.1 = {
+		holder = 145761
+	}
+	1229.1.1 = {
+		holder = 145762
+	}
+	1245.1.1 = {
+		holder = 145763
+	}
+	
+	#Zagwe
+	
+	1289.1.1 = {
+		holder = 145764
+	}
+	1308.1.1 = {
+		holder = 145765
+	}
+}
+
+# c_debre_libanos FORMERLY IN c_showa (barony b_debre_libanos became its own county; history copied from c_showa)
+c_debre_libanos = {
+	656.1.1 = {
+		liege = "d_lasta"
+	}
+	762.1.1 = {
+		holder = 145990
+	}
+	775.1.1 = {
+		holder = 145994
+	}
+	820.1.1 = {
+		holder = 167707
+	}
+	845.1.1 = {
+		holder = 167708
+	}
+	860.1.1 = {
+		holder = 183507
+	}
+	1065.1.1 = {
+		holder = 145756
+	}
+	1116.1.1 = {
+		liege = "k_abyssinia"
+		holder = 145757
+	}
+	1137.1.1 = {
+		liege = "d_lasta"
+	}
+	1149.1.1 = {
+		holder = 145758
+	}
+	1201.1.1 = {
+		holder = 145759
+	}
+	1212.1.1 = {
+		holder = 145760
+	}
+	1224.1.1 = {
+		holder = 145761
+	}
+	1229.1.1 = {
+		holder = 145762
+	}
+	1245.1.1 = {
+		holder = 145763
+	}
+	
+	#Zagwe
+	
+	1289.1.1 = {
+		holder = 145764
+	}
+	1308.1.1 = {
+		holder = 145765
+	}
+}
+
+# c_warab FORMERLY IN c_showa (barony b_warab became its own county; history copied from c_showa)
+c_warab = {
+	656.1.1 = {
+		liege = "d_lasta"
+	}
+	762.1.1 = {
+		holder = 145990
+	}
+	775.1.1 = {
+		holder = 145994
+	}
+	820.1.1 = {
+		holder = 167707
+	}
+	845.1.1 = {
+		holder = 167708
+	}
+	860.1.1 = {
+		holder = 183507
+	}
+	1065.1.1 = {
+		holder = 145756
+	}
+	1116.1.1 = {
+		liege = "k_abyssinia"
+		holder = 145757
+	}
+	1137.1.1 = {
+		liege = "d_lasta"
+	}
+	1149.1.1 = {
+		holder = 145758
+	}
+	1201.1.1 = {
+		holder = 145759
+	}
+	1212.1.1 = {
+		holder = 145760
+	}
+	1224.1.1 = {
+		holder = 145761
+	}
+	1229.1.1 = {
+		holder = 145762
+	}
+	1245.1.1 = {
+		holder = 145763
+	}
+	
+	#Zagwe
+	
+	1289.1.1 = {
+		holder = 145764
+	}
+	1308.1.1 = {
+		holder = 145765
+	}
+}
+
+# c_mugar FORMERLY IN c_showa (barony b_mugar became its own county; history copied from c_showa)
+c_mugar = {
+	656.1.1 = {
+		liege = "d_lasta"
+	}
+	762.1.1 = {
+		holder = 145990
+	}
+	775.1.1 = {
+		holder = 145994
+	}
+	820.1.1 = {
+		holder = 167707
+	}
+	845.1.1 = {
+		holder = 167708
+	}
+	860.1.1 = {
+		holder = 183507
+	}
+	1065.1.1 = {
+		holder = 145756
+	}
+	1116.1.1 = {
+		liege = "k_abyssinia"
+		holder = 145757
+	}
+	1137.1.1 = {
+		liege = "d_lasta"
+	}
+	1149.1.1 = {
+		holder = 145758
+	}
+	1201.1.1 = {
+		holder = 145759
+	}
+	1212.1.1 = {
+		holder = 145760
+	}
+	1224.1.1 = {
+		holder = 145761
+	}
+	1229.1.1 = {
+		holder = 145762
+	}
+	1245.1.1 = {
+		holder = 145763
+	}
+	
+	#Zagwe
+	
+	1289.1.1 = {
+		holder = 145764
+	}
+	1308.1.1 = {
+		holder = 145765
+	}
+}
+
+# c_indegabtan FORMERLY IN c_showa (barony b_indegabtan became its own county; history copied from c_showa)
+c_indegabtan = {
 	656.1.1 = {
 		liege = "d_lasta"
 	}
@@ -1717,6 +5263,124 @@ c_fetegar = {
 	}
 }
 
+# c_sarmat FORMERLY IN c_fetegar (barony b_sarmat became its own county; history copied from c_fetegar)
+c_sarmat = {
+	656.1.1 = {
+		liege = d_lasta
+	}
+	762.1.1 = {
+		holder = 145990
+	}
+	775.1.1 = {
+		holder = 145994
+	}
+	820.1.1 = {
+		holder = 167707
+	}
+	845.1.1 = {
+		holder = 167708
+	}
+	860.1.1 = {
+		holder = 183507
+	}
+	1065.1.1 = {
+		holder = 145756
+	}
+	1116.1.1 = {
+		liege = "k_abyssinia"
+		holder = 145757
+	}
+	1137.1.1 = {
+		liege = d_lasta
+	}
+	1149.1.1 = {
+		holder = 145758
+	}
+	1201.1.1 = {
+		holder = 145759
+	}
+	1212.1.1 = {
+		holder = 145760
+	}
+	1224.1.1 = {
+		holder = 145761
+	}
+	1229.1.1 = {
+		holder = 145762
+	}
+	1245.1.1 = {
+		holder = 145763
+	}
+	
+	#Zagwe
+	
+	1289.1.1 = {
+		holder = 145764
+	}
+	1308.1.1 = {
+		holder = 145765
+	}
+}
+
+# c_silalish FORMERLY IN c_fetegar (barony b_silalish became its own county; history copied from c_fetegar)
+c_silalish = {
+	656.1.1 = {
+		liege = d_lasta
+	}
+	762.1.1 = {
+		holder = 145990
+	}
+	775.1.1 = {
+		holder = 145994
+	}
+	820.1.1 = {
+		holder = 167707
+	}
+	845.1.1 = {
+		holder = 167708
+	}
+	860.1.1 = {
+		holder = 183507
+	}
+	1065.1.1 = {
+		holder = 145756
+	}
+	1116.1.1 = {
+		liege = "k_abyssinia"
+		holder = 145757
+	}
+	1137.1.1 = {
+		liege = d_lasta
+	}
+	1149.1.1 = {
+		holder = 145758
+	}
+	1201.1.1 = {
+		holder = 145759
+	}
+	1212.1.1 = {
+		holder = 145760
+	}
+	1224.1.1 = {
+		holder = 145761
+	}
+	1229.1.1 = {
+		holder = 145762
+	}
+	1245.1.1 = {
+		holder = 145763
+	}
+	
+	#Zagwe
+	
+	1289.1.1 = {
+		holder = 145764
+	}
+	1308.1.1 = {
+		holder = 145765
+	}
+}
+
 
 c_waj = {
 	656.1.1 = {
@@ -1776,8 +5440,185 @@ c_waj = {
 	}
 }
 
+# c_geberge FORMERLY IN c_waj (barony b_geberge became its own county; history copied from c_waj)
+c_geberge = {
+	656.1.1 = {
+		liege = d_lasta
+	}
+	762.1.1 = {
+		holder = 145990
+	}
+	775.1.1 = {
+		holder = 145994
+	}
+	820.1.1 = {
+		holder = 167707
+	}
+	845.1.1 = {
+		holder = 167708
+	}
+	860.1.1 = {
+		holder = 183507
+	}
+	1065.1.1 = {
+		holder = 145756
+	}
+	1116.1.1 = {
+		liege = "k_abyssinia"
+		holder = 145757
+	}
+	1137.1.1 = {
+		liege = d_lasta
+	}
+	1149.1.1 = {
+		holder = 145758
+	}
+	1201.1.1 = {
+		holder = 145759
+	}
+	1212.1.1 = {
+		holder = 145760
+	}
+	1224.1.1 = {
+		holder = 145761
+	}
+	1229.1.1 = {
+		holder = 145762
+	}
+	1245.1.1 = {
+		holder = 145763
+	}
+	
+	#Zagwe
+	
+	1289.1.1 = {
+		holder = 145764
+	}
+	1308.1.1 = {
+		holder = 145765
+	}
+}
+
 
 c_ifat = {
+	656.1.1 = {
+		liege = d_lasta
+	}
+	762.1.1 = {
+		holder = 145990
+	}
+	775.1.1 = {
+		holder = 145994
+	}
+	820.1.1 = {
+		holder = 167707
+	}
+	845.1.1 = {
+		holder = 167708
+	}
+	860.1.1 = {
+		holder = 183507
+	}
+	1065.1.1 = {
+		holder = 145756
+	}
+	1116.1.1 = {
+		liege = "k_abyssinia"
+		holder = 145757
+	}
+	1137.1.1 = {
+		liege = d_lasta
+	}
+	1149.1.1 = {
+		holder = 145758
+	}
+	1201.1.1 = {
+		holder = 145759
+	}
+	1212.1.1 = {
+		holder = 145760
+	}
+	1224.1.1 = {
+		holder = 145761
+	}
+	1229.1.1 = {
+		holder = 145762
+	}
+	1245.1.1 = {
+		holder = 145763
+	}
+	
+	#Zagwe
+	
+	1289.1.1 = {
+		holder = 145764
+	}
+	1308.1.1 = {
+		holder = 145765
+	}
+}
+
+# c_warjih FORMERLY IN c_ifat (barony b_warjih became its own county; history copied from c_ifat)
+c_warjih = {
+	656.1.1 = {
+		liege = d_lasta
+	}
+	762.1.1 = {
+		holder = 145990
+	}
+	775.1.1 = {
+		holder = 145994
+	}
+	820.1.1 = {
+		holder = 167707
+	}
+	845.1.1 = {
+		holder = 167708
+	}
+	860.1.1 = {
+		holder = 183507
+	}
+	1065.1.1 = {
+		holder = 145756
+	}
+	1116.1.1 = {
+		liege = "k_abyssinia"
+		holder = 145757
+	}
+	1137.1.1 = {
+		liege = d_lasta
+	}
+	1149.1.1 = {
+		holder = 145758
+	}
+	1201.1.1 = {
+		holder = 145759
+	}
+	1212.1.1 = {
+		holder = 145760
+	}
+	1224.1.1 = {
+		holder = 145761
+	}
+	1229.1.1 = {
+		holder = 145762
+	}
+	1245.1.1 = {
+		holder = 145763
+	}
+	
+	#Zagwe
+	
+	1289.1.1 = {
+		holder = 145764
+	}
+	1308.1.1 = {
+		holder = 145765
+	}
+}
+
+# c_gidim FORMERLY IN c_ifat (barony b_gidim became its own county; history copied from c_ifat)
+c_gidim = {
 	656.1.1 = {
 		liege = d_lasta
 	}

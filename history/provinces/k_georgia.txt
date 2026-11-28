@@ -3,6 +3,8 @@
 ###c_abkhazia
 ####b_nicopsia
 600 = { #NICOPSIA
+	# culture/faith/rite copied from the capital of c_abkhazia (barony became its own county)
+	culture = georgian
 	rite = georgian_rite
 
 	# Misc
@@ -159,6 +161,8 @@
 ###c_hereti
 ####b_nukhpata
 673 = { #NUKHPATA
+	# culture/faith/rite copied from the capital of c_hereti (barony became its own county)
+	culture = georgian
 	rite = georgian_rite
 
 	# Misc
@@ -400,6 +404,8 @@
 ###c_kartli
 ####b_gori
 679 = { #GORI
+	# culture/faith/rite copied from the capital of c_kartli (barony became its own county)
+	culture = georgian
 	rite = georgian_rite
 
 	# Misc
@@ -460,6 +466,8 @@
 ###c_tao
 ####b_oltisi
 680 = { #OLTISI
+	# culture/faith/rite copied from the capital of c_tao (barony became its own county)
+	culture = georgian
 	rite = georgian_rite
 
 	# Misc
@@ -692,6 +700,9 @@
 }
 ####b_petra
 5697 = { #PETRA
+	# culture/faith/rite copied from the capital of c_acampse (barony became its own county)
+	culture = georgian
+	rite = byzantine_rite
 
 	# Misc
 
@@ -704,6 +715,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -743,11 +757,13 @@
 ###c_tao
 ####b_taoskari
 5736 = { #TAOSKARI
+	# culture/faith/rite copied from the capital of c_tao (barony became its own county)
+	culture = georgian
 	rite = georgian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 	963.1.1 = {
@@ -880,6 +896,8 @@
 ###c_klarjeti
 ####b_tmogvi
 5738 = { #TMOGVI
+	# culture/faith/rite copied from the capital of c_klarjeti (barony became its own county)
+	culture = georgian
 	rite = georgian_rite
 
 	# Misc
@@ -938,13 +956,19 @@
 }
 ####b_akhaltsikhe
 5739 = { #AKHALTSIKHE
+	# culture/faith/rite copied from the capital of c_klarjeti (barony became its own county)
+	culture = georgian
+	rite = georgian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1054.7.16 = {
+		rite = georgian_rite
+	}
 	1187.1.1 = {
 		holding = city_holding
 	}
@@ -1031,6 +1055,9 @@
 }
 ####b_artaani
 5741 = { #ARTAANI
+	# culture/faith/rite copied from the capital of c_klarjeti (barony became its own county)
+	culture = georgian
+	rite = georgian_rite
 
 	# Misc
 
@@ -1043,6 +1070,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = georgian_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1079,11 +1109,13 @@
 ###c_kartli
 ####b_tskhinvali
 5742 = { #TSKHINVALI
+	# culture/faith/rite copied from the capital of c_kartli (barony became its own county)
+	culture = georgian
 	rite = georgian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -1205,6 +1237,8 @@
 ###c_abkhazia
 ####b_bichvinta
 5744 = { #BICHVINTA
+	# culture/faith/rite copied from the capital of c_abkhazia (barony became its own county)
+	culture = georgian
 	rite = georgian_rite
 
 	# Misc
@@ -1259,13 +1293,19 @@
 }
 ####b_anacopia
 5745 = { #ANACOPIA
+	# culture/faith/rite copied from the capital of c_abkhazia (barony became its own county)
+	culture = georgian
+	rite = georgian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1054.7.16 = {
+		rite = georgian_rite
+	}
 }
 ####b_tskhumi
 5746 = { #TSKHUMI
@@ -1349,11 +1389,13 @@
 ###c_odishi
 ####b_gudakva
 5747 = { #GUDAKVA
+	# culture/faith/rite copied from the capital of c_odishi (barony became its own county)
+	culture = georgian
 	rite = georgian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -1363,6 +1405,9 @@
 }
 ####b_seti
 5748 = { #SETI
+	# culture/faith/rite copied from the capital of c_odishi (barony became its own county)
+	culture = georgian
+	rite = georgian_rite
 
 	# Misc
 
@@ -1375,6 +1420,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = georgian_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1415,16 +1463,25 @@
 }
 ####b_zugdidi
 5749 = { #ZUGDIDI
+	# culture/faith/rite copied from the capital of c_odishi (barony became its own county)
+	culture = georgian
+	rite = georgian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1054.7.16 = {
+		rite = georgian_rite
+	}
 }
 ####b_tsageri
 5750 = { #TSAGERI
+	# culture/faith/rite copied from the capital of c_odishi (barony became its own county)
+	culture = georgian
+	rite = georgian_rite
 
 	# Misc
 
@@ -1437,6 +1494,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = georgian_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1476,11 +1536,13 @@
 ###c_svaneti
 ####b_ambrolauri
 5751 = { #AMBROLAURI
+	# culture/faith/rite copied from the capital of c_svaneti (barony became its own county)
+	culture = georgian
 	rite = georgian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -1590,13 +1652,19 @@
 }
 ####b_kvara
 5753 = { #KVARA
+	# culture/faith/rite copied from the capital of c_svaneti (barony became its own county)
+	culture = georgian
+	rite = georgian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1054.7.16 = {
+		rite = georgian_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -1639,6 +1707,8 @@
 ###c_guria
 ####b_poti
 5754 = { #POTI
+	# culture/faith/rite copied from the capital of c_guria (barony became its own county)
+	culture = georgian
 	rite = georgian_rite
 
 	# Misc
@@ -1710,6 +1780,9 @@
 }
 ####b_vartsikhe
 5756 = { #VARTSIKHE
+	# culture/faith/rite copied from the capital of c_guria (barony became its own county)
+	culture = georgian
+	rite = georgian_rite
 
 	# Misc
 
@@ -1725,6 +1798,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = georgian_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1760,18 +1836,26 @@
 }
 ####b_shorapann
 5757 = { #SHORAPANN
+	# culture/faith/rite copied from the capital of c_guria (barony became its own county)
+	culture = georgian
+	rite = georgian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1054.7.16 = {
+		rite = georgian_rite
+	}
 }
 ##d_georgia
 ###c_tbilisi
 ####b_dmanisi
 5758 = { #DMANISI
+	# culture/faith/rite copied from the capital of c_tbilisi (barony became its own county)
+	culture = georgian
 	rite = roman_rite
 
 	# Misc
@@ -1781,6 +1865,7 @@
 	# History
 
 	867.1.1 = {
+		culture = armenian
 		rite = armenian_rite
 
 		districts = {
@@ -1812,9 +1897,11 @@
 	}
 
 	1084.1.1 = {
+		culture = kurdish
 		rite = shafii
 	}
 	1124.1.1 = {
+		culture = georgian
 		rite = georgian_rite
 	}
 	1178.1.1 = {
@@ -1992,6 +2079,9 @@
 }
 ####b_rustavi
 5760 = { #RUSTAVI
+	# culture/faith/rite copied from the capital of c_tbilisi (barony became its own county)
+	culture = georgian
+	rite = roman_rite
 
 	# Misc
 
@@ -2000,6 +2090,8 @@
 	# History
 
 	867.1.1 = {
+		culture = armenian
+		rite = coptic_rite
 
 		districts = {
 			district = {
@@ -2027,6 +2119,14 @@
 		}
 	}
 
+	1084.1.1 = {
+		culture = kurdish
+		rite = hanafi
+	}
+	1124.1.1 = {
+		culture = georgian
+		rite = georgian_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2051,6 +2151,8 @@
 ###c_lori
 ####b_bolnisi
 5761 = { #BOLNISI
+	# culture/faith/rite copied from the capital of c_lori (barony became its own county)
+	culture = georgian
 	rite = roman_rite
 
 	# Misc
@@ -2060,6 +2162,7 @@
 	# History
 
 	867.1.1 = {
+		culture = armenian
 		rite = armenian_rite
 		districts = {
 			district = {
@@ -2084,9 +2187,11 @@
 	}
 
 	1084.1.1 = {
+		culture = kurdish
 		rite = shafii
 	}
 	1124.1.1 = {
+		culture = georgian
 		rite = georgian_rite
 	}
 	1178.1.1 = {
@@ -2112,6 +2217,9 @@
 }
 ####b_kayan
 5762 = { #KAYAN
+	# culture/faith/rite copied from the capital of c_lori (barony became its own county)
+	culture = georgian
+	rite = roman_rite
 
 	# Misc
 
@@ -2120,6 +2228,8 @@
 	# History
 
 	867.1.1 = {
+		culture = armenian
+		rite = coptic_rite
 		districts = {
 			district = {
 				type = villages_district
@@ -2140,6 +2250,14 @@
 		}
 	}
 
+	1084.1.1 = {
+		culture = kurdish
+		rite = hanafi
+	}
+	1124.1.1 = {
+		culture = georgian
+		rite = georgian_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2160,11 +2278,13 @@
 ###c_kakheti
 ####b_nektesi
 5763 = { #NEKTESI
+	# culture/faith/rite copied from the capital of c_kakheti (barony became its own county)
+	culture = georgian
 	rite = georgian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -2174,6 +2294,9 @@
 }
 ####b_mtskheta
 5764 = { #MTSKHETA
+	# culture/faith/rite copied from the capital of c_kakheti (barony became its own county)
+	culture = georgian
+	rite = georgian_rite
 
 	# Misc
 	
@@ -2203,6 +2326,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = georgian_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2243,16 +2369,25 @@
 }
 ####b_gavazi
 5765 = { #GAVAZI
+	# culture/faith/rite copied from the capital of c_kakheti (barony became its own county)
+	culture = georgian
+	rite = georgian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1054.7.16 = {
+		rite = georgian_rite
+	}
 }
 ####b_kharnabuji
 5766 = { #KHARNABUJI
+	# culture/faith/rite copied from the capital of c_kakheti (barony became its own county)
+	culture = georgian
+	rite = georgian_rite
 
 	# Misc
 
@@ -2270,6 +2405,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = georgian_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2309,13 +2447,19 @@
 }
 ####b_ujarma
 5767 = { #UJARMA
+	# culture/faith/rite copied from the capital of c_kakheti (barony became its own county)
+	culture = georgian
+	rite = georgian_rite
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1054.7.16 = {
+		rite = georgian_rite
+	}
 }
 ###c_hereti
 ####b_zaqatala
@@ -2396,6 +2540,9 @@
 }
 ####b_ghisi
 5769 = { #GHISI
+	# culture/faith/rite copied from the capital of c_hereti (barony became its own county)
+	culture = georgian
+	rite = georgian_rite
 
 	# Misc
 
@@ -2414,6 +2561,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = georgian_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2453,6 +2603,9 @@
 }
 ####b_dedoplitskhara
 5770 = { #DEDOPLITSKHARA
+	# culture/faith/rite copied from the capital of c_hereti (barony became its own county)
+	culture = georgian
+	rite = georgian_rite
 
 	# Misc
 
@@ -2468,6 +2621,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = georgian_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {

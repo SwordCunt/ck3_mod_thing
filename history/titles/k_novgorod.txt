@@ -310,6 +310,731 @@ c_novgorod = {
 	}
 }
 
+# c_ladoga FORMERLY IN c_novgorod (barony b_ladoga became its own county; history copied from c_novgorod)
+c_ladoga = {
+	1178.1.1 = { change_prosperity_level = 31 }
+
+	###Pre Kievan Rus
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = d_novgorod
+		government = tribal_government
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 125232 # Zavid Nerevinich
+	}
+	1179.1.2 = {
+		holder = 222582	#Mstislav V the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_lyuban FORMERLY IN c_novgorod (barony b_lyuban became its own county; history copied from c_novgorod)
+c_lyuban = {
+	1178.1.1 = { change_prosperity_level = 31 }
+
+	###Pre Kievan Rus
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = d_novgorod
+		government = tribal_government
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 125232 # Zavid Nerevinich
+	}
+	1179.1.2 = {
+		holder = 222582	#Mstislav V the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_soltsy FORMERLY IN c_novgorod (barony b_soltsy became its own county; history copied from c_novgorod)
+c_soltsy = {
+	1178.1.1 = { change_prosperity_level = 31 }
+
+	###Pre Kievan Rus
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = d_novgorod
+		government = tribal_government
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 125232 # Zavid Nerevinich
+	}
+	1179.1.2 = {
+		holder = 222582	#Mstislav V the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_luga FORMERLY IN c_novgorod (barony b_luga became its own county; history copied from c_novgorod)
+c_luga = {
+	1178.1.1 = { change_prosperity_level = 31 }
+
+	###Pre Kievan Rus
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = d_novgorod
+		government = tribal_government
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 125232 # Zavid Nerevinich
+	}
+	1179.1.2 = {
+		holder = 222582	#Mstislav V the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_pushkin FORMERLY IN c_novgorod (barony b_pushkin became its own county; history copied from c_novgorod)
+c_pushkin = {
+	1178.1.1 = { change_prosperity_level = 31 }
+
+	###Pre Kievan Rus
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = d_novgorod
+		government = tribal_government
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 125232 # Zavid Nerevinich
+	}
+	1179.1.2 = {
+		holder = 222582	#Mstislav V the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
 
 c_rusa = {
 	###Pre Kievan Rus
@@ -457,8 +1182,902 @@ c_rusa = {
 	}
 }
 
+# c_dedovichi FORMERLY IN c_rusa (barony b_dedovichi became its own county; history copied from c_rusa)
+c_dedovichi = {
+	###Pre Kievan Rus
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = d_novgorod
+		government = tribal_government
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	#1066.2.20 = {
+	#	holder = 652
+	#}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 125233 # Mikhail Stepanovich, technically of Novgorod
+		government = republic_government
+	}
+	1179.1.2 = {
+		holder = 222582	#Mstislav V the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_loknya FORMERLY IN c_rusa (barony b_loknya became its own county; history copied from c_rusa)
+c_loknya = {
+	###Pre Kievan Rus
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = d_novgorod
+		government = tribal_government
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	#1066.2.20 = {
+	#	holder = 652
+	#}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 125233 # Mikhail Stepanovich, technically of Novgorod
+		government = republic_government
+	}
+	1179.1.2 = {
+		holder = 222582	#Mstislav V the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_porkhov FORMERLY IN c_rusa (barony b_porkhov became its own county; history copied from c_rusa)
+c_porkhov = {
+	###Pre Kievan Rus
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = d_novgorod
+		government = tribal_government
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	#1066.2.20 = {
+	#	holder = 652
+	#}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 125233 # Mikhail Stepanovich, technically of Novgorod
+		government = republic_government
+	}
+	1179.1.2 = {
+		holder = 222582	#Mstislav V the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
 
 c_pskov = {
+	###Pre Kievan Rus
+	860.1.2 = {
+		holder = 302222	#Truvor
+		liege = 0
+		government = tribal_government
+	}
+	862.1.2 = {
+		holder = 302219	#fictional Ingvar Pskovych
+		liege = d_novgorod
+	}
+	
+	###Added to Rus
+	882.4.10 = {
+		holder = 40606	#Oleg the Seer
+	}
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.1.1 = {
+		holder = novgorod_vassal_1	#fictional Radoslav
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1177.1.2 = {
+		holder = 125233 # Mikhail Stepanovich, technically of Novgorod
+		government = republic_government
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_izborsk FORMERLY IN c_pskov (barony b_izborsk became its own county; history copied from c_pskov)
+c_izborsk = {
+	###Pre Kievan Rus
+	860.1.2 = {
+		holder = 302222	#Truvor
+		liege = 0
+		government = tribal_government
+	}
+	862.1.2 = {
+		holder = 302219	#fictional Ingvar Pskovych
+		liege = d_novgorod
+	}
+	
+	###Added to Rus
+	882.4.10 = {
+		holder = 40606	#Oleg the Seer
+	}
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.1.1 = {
+		holder = novgorod_vassal_1	#fictional Radoslav
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1177.1.2 = {
+		holder = 125233 # Mikhail Stepanovich, technically of Novgorod
+		government = republic_government
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_ostrov FORMERLY IN c_pskov (barony b_ostrov became its own county; history copied from c_pskov)
+c_ostrov = {
+	###Pre Kievan Rus
+	860.1.2 = {
+		holder = 302222	#Truvor
+		liege = 0
+		government = tribal_government
+	}
+	862.1.2 = {
+		holder = 302219	#fictional Ingvar Pskovych
+		liege = d_novgorod
+	}
+	
+	###Added to Rus
+	882.4.10 = {
+		holder = 40606	#Oleg the Seer
+	}
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.1.1 = {
+		holder = novgorod_vassal_1	#fictional Radoslav
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1177.1.2 = {
+		holder = 125233 # Mikhail Stepanovich, technically of Novgorod
+		government = republic_government
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_gdov FORMERLY IN c_pskov (barony b_gdov became its own county; history copied from c_pskov)
+c_gdov = {
 	###Pre Kievan Rus
 	860.1.2 = {
 		holder = 302222	#Truvor
@@ -756,8 +2375,673 @@ c_sebezh = {
 	}
 }
 
+# c_nevel FORMERLY IN c_sebezh (barony b_nevel became its own county; history copied from c_sebezh)
+c_nevel = {
+	###Pre Kievan Rus
+	860.1.2 = {
+		holder = 302222	#Truvor
+		liege = 0
+		government = tribal_government
+	}
+	862.1.2 = {
+		holder = 302219	#fictional Ingvar Pskovych
+		liege = d_novgorod
+	}
+	
+	###Added to Rus
+	882.4.10 = {
+		holder = 40606	#Oleg the Seer
+	}
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.1.1 = {
+		holder = novgorod_vassal_2	#fictional Svetozar
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 125233 # Mikhail Stepanovich, technically of Novgorod
+		government = republic_government
+	}
+	1179.1.2 = {
+		holder = 222582	#Mstislav V the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_novorzhev FORMERLY IN c_sebezh (barony b_novorzhev became its own county; history copied from c_sebezh)
+c_novorzhev = {
+	###Pre Kievan Rus
+	860.1.2 = {
+		holder = 302222	#Truvor
+		liege = 0
+		government = tribal_government
+	}
+	862.1.2 = {
+		holder = 302219	#fictional Ingvar Pskovych
+		liege = d_novgorod
+	}
+	
+	###Added to Rus
+	882.4.10 = {
+		holder = 40606	#Oleg the Seer
+	}
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.1.1 = {
+		holder = novgorod_vassal_2	#fictional Svetozar
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 125233 # Mikhail Stepanovich, technically of Novgorod
+		government = republic_government
+	}
+	1179.1.2 = {
+		holder = 222582	#Mstislav V the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
 
 c_vodi = {
+	###Pre-Kievan Rus
+	764.1.1 = {
+		holder = 170338
+		liege = 0
+		government = tribal_government
+	}
+	860.1.1 = {
+		holder = 6830
+	}
+	
+	###Kievan Rus'
+	882.1.2 = {
+		liege = d_novgorod
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		holder = 28007
+	}
+	1120.1.1 = {
+		holder = 144638
+	}
+	1170.1.1 = {
+		holder = 228007
+	}
+	1177.1.2 = {
+		holder = 125232 # Zavid Nerevinich
+		government = republic_government
+		liege = d_novgorod
+	}
+	1220.1.1 = {
+		holder = 144639
+	}
+	1249.1.1 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+	1328.1.2 = {
+		holder = 125258
+	}
+	1330.1.2 = {
+		holder = 125256
+	}
+	1332.1.2 = {
+		holder = 125258
+	}
+	1333.1.2 = {
+		holder = 125259
+	}
+	1334.1.2 = {
+		holder = 125258
+	}
+	1335.1.2 = {
+		holder = 125260
+	}
+
+}
+
+# c_noteborg FORMERLY IN c_vodi (barony b_noteborg became its own county; history copied from c_vodi)
+c_noteborg = {
+	###Pre-Kievan Rus
+	764.1.1 = {
+		holder = 170338
+		liege = 0
+		government = tribal_government
+	}
+	860.1.1 = {
+		holder = 6830
+	}
+	
+	###Kievan Rus'
+	882.1.2 = {
+		liege = d_novgorod
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		holder = 28007
+	}
+	1120.1.1 = {
+		holder = 144638
+	}
+	1170.1.1 = {
+		holder = 228007
+	}
+	1177.1.2 = {
+		holder = 125232 # Zavid Nerevinich
+		government = republic_government
+		liege = d_novgorod
+	}
+	1220.1.1 = {
+		holder = 144639
+	}
+	1249.1.1 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+	1328.1.2 = {
+		holder = 125258
+	}
+	1330.1.2 = {
+		holder = 125256
+	}
+	1332.1.2 = {
+		holder = 125258
+	}
+	1333.1.2 = {
+		holder = 125259
+	}
+	1334.1.2 = {
+		holder = 125258
+	}
+	1335.1.2 = {
+		holder = 125260
+	}
+
+}
+
+# c_koporye FORMERLY IN c_vodi (barony b_koporye became its own county; history copied from c_vodi)
+c_koporye = {
+	###Pre-Kievan Rus
+	764.1.1 = {
+		holder = 170338
+		liege = 0
+		government = tribal_government
+	}
+	860.1.1 = {
+		holder = 6830
+	}
+	
+	###Kievan Rus'
+	882.1.2 = {
+		liege = d_novgorod
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		holder = 28007
+	}
+	1120.1.1 = {
+		holder = 144638
+	}
+	1170.1.1 = {
+		holder = 228007
+	}
+	1177.1.2 = {
+		holder = 125232 # Zavid Nerevinich
+		government = republic_government
+		liege = d_novgorod
+	}
+	1220.1.1 = {
+		holder = 144639
+	}
+	1249.1.1 = {
+		holder = 125245
+	}
+	1250.1.2 = {
+		holder = 125246
+	}
+	1255.1.2 = {
+		holder = 125247
+	}
+	1258.1.2 = {
+		holder = 125248
+	}
+	1268.1.2 = {
+		holder = 125249
+	}
+	1274.1.2 = {
+		holder = 125250
+	}
+	1280.1.2 = {
+		holder = 125251
+	}
+	1286.1.2 = {
+		holder = 125252
+	}
+	1290.1.2 = {
+		holder = 125253
+	}
+	1292.1.2 = {
+		holder = 125254
+	}
+	1294.1.2 = {
+		holder = 125252
+	}
+	1297.1.2 = {
+		holder = 125253
+	}
+	1298.1.2 = {
+		holder = 125254
+	}
+	1299.1.2 = {
+		holder = 125252
+	}
+	1301.1.2 = {
+		holder = 125254
+	}
+	1302.1.2 = {
+		holder = 125252
+	}
+	1303.1.2 = {
+		holder = 125254
+	}
+	1305.1.2 = {
+		holder = 125253
+	}
+	1306.1.2 = {
+		holder = 125255
+	}
+	1312.1.2 = {
+		holder = 125254
+	}
+	1317.1.2 = {
+		holder = 125256
+	}
+	1324.1.2 = {
+		holder = 125257
+	}
+	1328.1.2 = {
+		holder = 125258
+	}
+	1330.1.2 = {
+		holder = 125256
+	}
+	1332.1.2 = {
+		holder = 125258
+	}
+	1333.1.2 = {
+		holder = 125259
+	}
+	1334.1.2 = {
+		holder = 125258
+	}
+	1335.1.2 = {
+		holder = 125260
+	}
+
+}
+
+# c_yama FORMERLY IN c_vodi (barony b_yama became its own county; history copied from c_vodi)
+c_yama = {
 	###Pre-Kievan Rus
 	764.1.1 = {
 		holder = 170338
@@ -901,6 +3185,308 @@ d_vepsia = {
 
 
 c_beloozero = {
+	###Pre Kievan Rus
+	860.1.2 = {
+		holder = 302221	#Sineus
+		liege = 0
+		government = tribal_government
+	}
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = d_novgorod
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.2.20 = {
+		holder = 652
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1178.7.2 = {
+		holder = 125231 # Ivanko, placeholder
+		government = republic_government
+	}
+	1179.1.2 = {
+		holder = 222582	#Mstislav V the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_cherepovets FORMERLY IN c_beloozero (barony b_cherepovets became its own county; history copied from c_beloozero)
+c_cherepovets = {
+	###Pre Kievan Rus
+	860.1.2 = {
+		holder = 302221	#Sineus
+		liege = 0
+		government = tribal_government
+	}
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = d_novgorod
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.2.20 = {
+		holder = 652
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1178.7.2 = {
+		holder = 125231 # Ivanko, placeholder
+		government = republic_government
+	}
+	1179.1.2 = {
+		holder = 222582	#Mstislav V the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_ves_yogonska FORMERLY IN c_beloozero (barony b_ves_yogonska became its own county; history copied from c_beloozero)
+c_ves_yogonska = {
 	###Pre Kievan Rus
 	860.1.2 = {
 		holder = 302221	#Sineus
@@ -1202,8 +3788,764 @@ c_tikhvin = {
 	}
 }
 
+# c_kirishi FORMERLY IN c_tikhvin (barony b_kirishi became its own county; history copied from c_tikhvin)
+c_kirishi = {
+	###Pre Kievan Rus
+	860.1.2 = {
+		holder = 159715	#assumed fictional Karhu Vepsä
+		liege = d_vepsia
+		government = tribal_government
+	}
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = 0
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+		liege = d_novgorod
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.2.20 = {
+		holder = 122503
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1178.7.2 = {
+		holder = 125231 # Ivanko, placeholder
+		government = republic_government
+	}
+	1179.1.2 = {
+		holder = 222582	#Mstislav V the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_borovichi FORMERLY IN c_tikhvin (barony b_borovichi became its own county; history copied from c_tikhvin)
+c_borovichi = {
+	###Pre Kievan Rus
+	860.1.2 = {
+		holder = 159715	#assumed fictional Karhu Vepsä
+		liege = d_vepsia
+		government = tribal_government
+	}
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = 0
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+		liege = d_novgorod
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.2.20 = {
+		holder = 122503
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1178.7.2 = {
+		holder = 125231 # Ivanko, placeholder
+		government = republic_government
+	}
+	1179.1.2 = {
+		holder = 222582	#Mstislav V the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_svolensk FORMERLY IN c_tikhvin (barony b_svolensk became its own county; history copied from c_tikhvin)
+c_svolensk = {
+	###Pre Kievan Rus
+	860.1.2 = {
+		holder = 159715	#assumed fictional Karhu Vepsä
+		liege = d_vepsia
+		government = tribal_government
+	}
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = 0
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+		liege = d_novgorod
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.2.20 = {
+		holder = 122503
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1178.7.2 = {
+		holder = 125231 # Ivanko, placeholder
+		government = republic_government
+	}
+	1179.1.2 = {
+		holder = 222582	#Mstislav V the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_pikalyovo FORMERLY IN c_tikhvin (barony b_pikalyovo became its own county; history copied from c_tikhvin)
+c_pikalyovo = {
+	###Pre Kievan Rus
+	860.1.2 = {
+		holder = 159715	#assumed fictional Karhu Vepsä
+		liege = d_vepsia
+		government = tribal_government
+	}
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = 0
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+		liege = d_novgorod
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.2.20 = {
+		holder = 122503
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1178.7.2 = {
+		holder = 125231 # Ivanko, placeholder
+		government = republic_government
+	}
+	1179.1.2 = {
+		holder = 222582	#Mstislav V the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
 
 c_vyangi = {
+	###Pre Kievan Rus
+	860.1.2 = {
+		holder = 159715	#assumed fictional Karhu Vepsä
+		liege = d_vepsia
+		government = tribal_government
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+		liege = d_novgorod
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.2.20 = {
+		holder = 122503
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1160.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1161.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1168.1.2 = {
+		holder = 222520	#Roman I the Great
+	}
+	1170.1.2 = {
+		holder = 222579	#Rurik II
+	}
+	1171.1.2 = {
+		holder = 222828	#Yuri I Bogolyubsky
+	}
+	1175.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1176.1.2 = {
+		holder = 222710	#Yaroslav III the Red
+	}
+	1177.1.2 = {
+		holder = 222722	#Mstislav IV the Eyeless
+	}
+	1178.7.2 = {
+		holder = 125231 # Ivanko, placeholder
+		government = republic_government
+	}
+	1179.1.2 = {
+		holder = 222582	#Mstislav V the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_podporozhye FORMERLY IN c_vyangi (barony b_podporozhye became its own county; history copied from c_vyangi)
+c_podporozhye = {
 	###Pre Kievan Rus
 	860.1.2 = {
 		holder = 159715	#assumed fictional Karhu Vepsä
@@ -1470,6 +4812,246 @@ c_luki = {
 	}
 }
 
+# c_kholm_NOV FORMERLY IN c_luki (barony b_kholm_NOV became its own county; history copied from c_luki)
+c_kholm_NOV = {
+	###Pre Kievan Rus
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = d_novgorod
+		government = tribal_government
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.2.20 = {
+		holder = 122503
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1159.1.2 = {
+		holder = 222582	#Mstislav the Brave
+		liege = d_smolensk
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_seltsa_u_nishi FORMERLY IN c_luki (barony b_seltsa_u_nishi became its own county; history copied from c_luki)
+c_seltsa_u_nishi = {
+	###Pre Kievan Rus
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = d_novgorod
+		government = tribal_government
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.2.20 = {
+		holder = 122503
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1159.1.2 = {
+		holder = 222582	#Mstislav the Brave
+		liege = d_smolensk
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
 
 c_valdai = {
 	###Pre Kievan Rus
@@ -1595,8 +5177,508 @@ c_valdai = {
 	}
 }
 
+# c_klichen FORMERLY IN c_valdai (barony b_klichen became its own county; history copied from c_valdai)
+c_klichen = {
+	###Pre Kievan Rus
+	865.1.2 = {
+		holder = 302223	#fictional Kyyrö Valdii
+		liege = d_vepsia
+		government = tribal_government
+	}
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = 0
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+		liege = d_novgorod
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+		liege = d_novgorod
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.1.1 = {
+		holder = 40600
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1159.1.2 = {
+		holder = 222582	#Mstislav the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_valday FORMERLY IN c_valdai (barony b_valday became its own county; history copied from c_valdai)
+c_valday = {
+	###Pre Kievan Rus
+	865.1.2 = {
+		holder = 302223	#fictional Kyyrö Valdii
+		liege = d_vepsia
+		government = tribal_government
+	}
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = 0
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+		liege = d_novgorod
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+		liege = d_novgorod
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.1.1 = {
+		holder = 40600
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1159.1.2 = {
+		holder = 222582	#Mstislav the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_vyshny_volochyok FORMERLY IN c_valdai (barony b_vyshny_volochyok became its own county; history copied from c_valdai)
+c_vyshny_volochyok = {
+	###Pre Kievan Rus
+	865.1.2 = {
+		holder = 302223	#fictional Kyyrö Valdii
+		liege = d_vepsia
+		government = tribal_government
+	}
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = 0
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+		liege = d_novgorod
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+		liege = d_novgorod
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.1.1 = {
+		holder = 40600
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1159.1.2 = {
+		holder = 222582	#Mstislav the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
 
 c_bezichi = {
+	###Pre Kievan Rus
+	865.1.2 = {
+		holder = 302223	#fictional Kyyrö Valdii
+		liege = d_vepsia
+		government = tribal_government
+	}
+	862.1.2 = {
+		holder = 40605	#Rurik
+		liege = 0
+	}
+	879.1.2 = {
+		holder = 40606	#Oleg the Seer
+		liege = d_novgorod
+	}
+	
+	##Kievan Rus in 882
+	912.1.1 = {
+		holder = 600	#Igor I the Old
+		liege = d_novgorod
+	}
+	945.1.1 = {
+		holder = 601	#Olga of Kiev
+	}
+	962.1.2 = {
+		holder = 602	#Sviatoslav I the Brave
+	}
+	969.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	977.1.2 = {
+		holder = 604	#Yaropolk I Sviatoslavich
+	}
+	978.1.2 = {
+		holder = 608	#Vladimir the Great
+	}
+	1010.1.2 = {
+		holder = 612	#Yaroslav the Wise
+	}
+	1034.1.2 = {
+		holder = 634	#Vladimir II Yaroslavich
+	}
+	1052.10.4 = {
+		holder = 626	#Iziaslav I Yaroslavich
+	}
+	1054.2.20 = {
+		holder = 686	#Mstislav I Iziaslavich
+	}
+	1066.2.20 = {
+		holder = 652
+	}
+	1067.1.2 = {
+		holder = 654	#Gleb I Sviatoslavich
+	}
+	1078.5.30 = {
+		holder = 652	#Sviatopolk I Iziaslavich
+	}
+	1088.1.2 = {
+		holder = 222574	#Mstislav II the Great Vladimirovich
+	}
+	1117.1.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1132.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1132.7.2 = {
+		holder = 222822	#Vsevolod I Mstislavich
+	}
+	1136.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	
+	#Novgorod Republic
+	1138.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1138.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1140.1.2 = {
+		holder = 222632	#Sviatoslav II Olgovich
+	}
+	1141.1.2 = {
+		holder = 222650	#Sviatoslav III Vsevolodovich
+	}
+	1141.7.2 = {
+		holder = 222675	#Rostislav I Yuryevich
+	}
+	1142.1.2 = {
+		holder = 125113	#Sviatopolk II
+	}
+	1148.1.2 = {
+		holder = 222622	#Yaroslav II Iziaslavich
+	}
+	1154.1.2 = {
+		holder = 222572	#Rostislav II Mstislavich
+	}
+	1154.7.2 = {
+		holder = 222570	#David II Rostislavich
+	}
+	1155.1.2 = {
+		holder = 222681	#Mstislav III
+	}
+	1158.1.2 = {
+		holder = 125142	#Sviatoslav IV
+	}
+	1159.1.2 = {
+		holder = 222582	#Mstislav the Brave
+	}
+	1180.1.2 = {
+		holder = 125233
+	}
+	1184.1.2 = {
+		holder = 125231
+	}
+	1186.1.2 = {
+		holder = 125233
+	}
+	1189.1.2 = {
+		holder = 125234
+	}
+}
+
+# c_zhelezny_ustyug FORMERLY IN c_bezichi (barony b_zhelezny_ustyug became its own county; history copied from c_bezichi)
+c_zhelezny_ustyug = {
 	###Pre Kievan Rus
 	865.1.2 = {
 		holder = 302223	#fictional Kyyrö Valdii

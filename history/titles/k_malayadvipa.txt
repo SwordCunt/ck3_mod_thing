@@ -252,7 +252,347 @@ c_SUM_palembang = {
 	}
 }
 
+# c_SUM_Minanga_Tamwan FORMERLY IN c_SUM_palembang (barony b_SUM_Minanga_Tamwan became its own county; history copied from c_SUM_palembang)
+c_SUM_Minanga_Tamwan = {
+	867.1.1 = { change_prosperity_level = 13 }
+	1066.1.1 = { change_prosperity_level = 24 }
+	1178.1.1 = { change_prosperity_level = 44 }
+
+	671.1.1 = {
+		government = mandala_government
+		holder = malay_oldsrivijaya_01	#Dapunta Hyang aka Sri Jayanasa
+		liege = d_SUM_palembang
+	}
+	702.1.1 = {
+		holder = malay_oldsrivijaya_02	#Sri Indravarman
+	}
+	728.1.1 = {
+		holder = malay_oldsrivijaya_03	#Rudra Vikrama
+	}
+	#742.1.1 = {
+	#	holder = unknown
+	#}
+	775.1.1 = {
+		holder = javanese_sailendra_05	#Dharanindra
+	}
+	782.1.1 = {
+		holder = javanese_sailendra_06	#Samaratungga, possibly = Samaragrawira ?
+	}
+	#Situation starting in ~835 is unclear
+	840.1.1 = {
+		holder = javanese_sanjaya_06	#Rakai Pikatan
+	}
+	842.1.1 = {
+		holder = malay_soma_02	#Devi Tara
+	}
+	856.1.1 = {
+		holder = javanese_sailendra_07	#Balaputradewa
+	}
+	#Balaputradewa is mechanically ruler in 867, which may not be historically accurate
+	#861-959 - unknown
+	
+	960.1.1 = {
+		holder = javanese_sailendra_20	#Sri Udayaditya
+	}
+	980.1.1 = {
+		holder = javanese_sailendra_21	#"Haji"
+	}
+	988.1.1 = {
+		holder = javanese_sailendra_22	#Sri Cudamani Warmadewa
+	}
+	1008.1.1 = {
+		holder = javanese_sailendra_23	#Sri Maravijayottunggavarman
+	}
+	1017.1.1 = {
+		holder = javanese_sailendra_24	#Haji Sumatrabhumi
+	}
+	1025.1.1 = {
+		holder = javanese_sailendra_25	#Sangrama Vijayottunggavarman
+	}
+	1028.1.1 = {
+		holder = javanese_sailendra_26	#Sri Deva
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = malay_palembang_20_fic #fictional
+	}
+}
+
+# c_SUM_Baros FORMERLY IN c_SUM_palembang (barony b_SUM_Baros became its own county; history copied from c_SUM_palembang)
+c_SUM_Baros = {
+	867.1.1 = { change_prosperity_level = 13 }
+	1066.1.1 = { change_prosperity_level = 24 }
+	1178.1.1 = { change_prosperity_level = 44 }
+
+	671.1.1 = {
+		government = mandala_government
+		holder = malay_oldsrivijaya_01	#Dapunta Hyang aka Sri Jayanasa
+		liege = d_SUM_palembang
+	}
+	702.1.1 = {
+		holder = malay_oldsrivijaya_02	#Sri Indravarman
+	}
+	728.1.1 = {
+		holder = malay_oldsrivijaya_03	#Rudra Vikrama
+	}
+	#742.1.1 = {
+	#	holder = unknown
+	#}
+	775.1.1 = {
+		holder = javanese_sailendra_05	#Dharanindra
+	}
+	782.1.1 = {
+		holder = javanese_sailendra_06	#Samaratungga, possibly = Samaragrawira ?
+	}
+	#Situation starting in ~835 is unclear
+	840.1.1 = {
+		holder = javanese_sanjaya_06	#Rakai Pikatan
+	}
+	842.1.1 = {
+		holder = malay_soma_02	#Devi Tara
+	}
+	856.1.1 = {
+		holder = javanese_sailendra_07	#Balaputradewa
+	}
+	#Balaputradewa is mechanically ruler in 867, which may not be historically accurate
+	#861-959 - unknown
+	
+	960.1.1 = {
+		holder = javanese_sailendra_20	#Sri Udayaditya
+	}
+	980.1.1 = {
+		holder = javanese_sailendra_21	#"Haji"
+	}
+	988.1.1 = {
+		holder = javanese_sailendra_22	#Sri Cudamani Warmadewa
+	}
+	1008.1.1 = {
+		holder = javanese_sailendra_23	#Sri Maravijayottunggavarman
+	}
+	1017.1.1 = {
+		holder = javanese_sailendra_24	#Haji Sumatrabhumi
+	}
+	1025.1.1 = {
+		holder = javanese_sailendra_25	#Sangrama Vijayottunggavarman
+	}
+	1028.1.1 = {
+		holder = javanese_sailendra_26	#Sri Deva
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = malay_palembang_20_fic #fictional
+	}
+}
+
+# c_SUM_Salekar FORMERLY IN c_SUM_palembang (barony b_SUM_Salekar became its own county; history copied from c_SUM_palembang)
+c_SUM_Salekar = {
+	867.1.1 = { change_prosperity_level = 13 }
+	1066.1.1 = { change_prosperity_level = 24 }
+	1178.1.1 = { change_prosperity_level = 44 }
+
+	671.1.1 = {
+		government = mandala_government
+		holder = malay_oldsrivijaya_01	#Dapunta Hyang aka Sri Jayanasa
+		liege = d_SUM_palembang
+	}
+	702.1.1 = {
+		holder = malay_oldsrivijaya_02	#Sri Indravarman
+	}
+	728.1.1 = {
+		holder = malay_oldsrivijaya_03	#Rudra Vikrama
+	}
+	#742.1.1 = {
+	#	holder = unknown
+	#}
+	775.1.1 = {
+		holder = javanese_sailendra_05	#Dharanindra
+	}
+	782.1.1 = {
+		holder = javanese_sailendra_06	#Samaratungga, possibly = Samaragrawira ?
+	}
+	#Situation starting in ~835 is unclear
+	840.1.1 = {
+		holder = javanese_sanjaya_06	#Rakai Pikatan
+	}
+	842.1.1 = {
+		holder = malay_soma_02	#Devi Tara
+	}
+	856.1.1 = {
+		holder = javanese_sailendra_07	#Balaputradewa
+	}
+	#Balaputradewa is mechanically ruler in 867, which may not be historically accurate
+	#861-959 - unknown
+	
+	960.1.1 = {
+		holder = javanese_sailendra_20	#Sri Udayaditya
+	}
+	980.1.1 = {
+		holder = javanese_sailendra_21	#"Haji"
+	}
+	988.1.1 = {
+		holder = javanese_sailendra_22	#Sri Cudamani Warmadewa
+	}
+	1008.1.1 = {
+		holder = javanese_sailendra_23	#Sri Maravijayottunggavarman
+	}
+	1017.1.1 = {
+		holder = javanese_sailendra_24	#Haji Sumatrabhumi
+	}
+	1025.1.1 = {
+		holder = javanese_sailendra_25	#Sangrama Vijayottunggavarman
+	}
+	1028.1.1 = {
+		holder = javanese_sailendra_26	#Sri Deva
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = malay_palembang_20_fic #fictional
+	}
+}
+
+# c_SUM_Musi FORMERLY IN c_SUM_palembang (barony b_SUM_Musi became its own county; history copied from c_SUM_palembang)
+c_SUM_Musi = {
+	867.1.1 = { change_prosperity_level = 13 }
+	1066.1.1 = { change_prosperity_level = 24 }
+	1178.1.1 = { change_prosperity_level = 44 }
+
+	671.1.1 = {
+		government = mandala_government
+		holder = malay_oldsrivijaya_01	#Dapunta Hyang aka Sri Jayanasa
+		liege = d_SUM_palembang
+	}
+	702.1.1 = {
+		holder = malay_oldsrivijaya_02	#Sri Indravarman
+	}
+	728.1.1 = {
+		holder = malay_oldsrivijaya_03	#Rudra Vikrama
+	}
+	#742.1.1 = {
+	#	holder = unknown
+	#}
+	775.1.1 = {
+		holder = javanese_sailendra_05	#Dharanindra
+	}
+	782.1.1 = {
+		holder = javanese_sailendra_06	#Samaratungga, possibly = Samaragrawira ?
+	}
+	#Situation starting in ~835 is unclear
+	840.1.1 = {
+		holder = javanese_sanjaya_06	#Rakai Pikatan
+	}
+	842.1.1 = {
+		holder = malay_soma_02	#Devi Tara
+	}
+	856.1.1 = {
+		holder = javanese_sailendra_07	#Balaputradewa
+	}
+	#Balaputradewa is mechanically ruler in 867, which may not be historically accurate
+	#861-959 - unknown
+	
+	960.1.1 = {
+		holder = javanese_sailendra_20	#Sri Udayaditya
+	}
+	980.1.1 = {
+		holder = javanese_sailendra_21	#"Haji"
+	}
+	988.1.1 = {
+		holder = javanese_sailendra_22	#Sri Cudamani Warmadewa
+	}
+	1008.1.1 = {
+		holder = javanese_sailendra_23	#Sri Maravijayottunggavarman
+	}
+	1017.1.1 = {
+		holder = javanese_sailendra_24	#Haji Sumatrabhumi
+	}
+	1025.1.1 = {
+		holder = javanese_sailendra_25	#Sangrama Vijayottunggavarman
+	}
+	1028.1.1 = {
+		holder = javanese_sailendra_26	#Sri Deva
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = malay_palembang_20_fic #fictional
+	}
+}
+
 c_SUM_lampung = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	863.1.1 = {
+		government = mandala_government
+		holder = malay_lampung_01_fic	#fictional
+	}
+	1065.1.1 = {
+		holder = malay_lampung_10_fic	#ficitonal
+	}
+	1169.1.1 = {
+		holder = malay_lampung_20_fic	#ficitonal
+	}
+}
+
+# c_SUM_Menggala FORMERLY IN c_SUM_lampung (barony b_SUM_Menggala became its own county; history copied from c_SUM_lampung)
+c_SUM_Menggala = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	863.1.1 = {
+		government = mandala_government
+		holder = malay_lampung_01_fic	#fictional
+	}
+	1065.1.1 = {
+		holder = malay_lampung_10_fic	#ficitonal
+	}
+	1169.1.1 = {
+		holder = malay_lampung_20_fic	#ficitonal
+	}
+}
+
+# c_SUM_Palas_Pasemah FORMERLY IN c_SUM_lampung (barony b_SUM_Palas_Pasemah became its own county; history copied from c_SUM_lampung)
+c_SUM_Palas_Pasemah = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	863.1.1 = {
+		government = mandala_government
+		holder = malay_lampung_01_fic	#fictional
+	}
+	1065.1.1 = {
+		holder = malay_lampung_10_fic	#ficitonal
+	}
+	1169.1.1 = {
+		holder = malay_lampung_20_fic	#ficitonal
+	}
+}
+
+# c_SUM_Batu_Betil FORMERLY IN c_SUM_lampung (barony b_SUM_Batu_Betil became its own county; history copied from c_SUM_lampung)
+c_SUM_Batu_Betil = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	863.1.1 = {
+		government = mandala_government
+		holder = malay_lampung_01_fic	#fictional
+	}
+	1065.1.1 = {
+		holder = malay_lampung_10_fic	#ficitonal
+	}
+	1169.1.1 = {
+		holder = malay_lampung_20_fic	#ficitonal
+	}
+}
+
+# c_SUM_Pugong FORMERLY IN c_SUM_lampung (barony b_SUM_Pugong became its own county; history copied from c_SUM_lampung)
+c_SUM_Pugong = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 7 }
 	1178.1.1 = { change_prosperity_level = 12 }
@@ -304,7 +644,84 @@ c_SUM_pasemah = {
 	}
 }
 
+# c_SUM_Tanah_Abang FORMERLY IN c_SUM_pasemah (barony b_SUM_Tanah_Abang became its own county; history copied from c_SUM_pasemah)
+c_SUM_Tanah_Abang = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = malay_pasemah_01_fic	#fictional
+	}
+	1065.1.1 = {
+		government = wanua_government
+		holder = malay_lampung_10_fic	#ficitonal
+	}
+	1169.1.1 = {
+		holder = malay_lampung_20_fic	#ficitonal
+	}
+}
+
+# c_SUM_Pedamaran FORMERLY IN c_SUM_pasemah (barony b_SUM_Pedamaran became its own county; history copied from c_SUM_pasemah)
+c_SUM_Pedamaran = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = malay_pasemah_01_fic	#fictional
+	}
+	1065.1.1 = {
+		government = wanua_government
+		holder = malay_lampung_10_fic	#ficitonal
+	}
+	1169.1.1 = {
+		holder = malay_lampung_20_fic	#ficitonal
+	}
+}
+
 c_SUM_east_sumatra = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 14 }
+
+	860.1.1 = {
+		government = wanua_government
+		holder = malay_eastsumatra_01_fic	#fictional
+	}
+	960.1.1 = {
+		holder = javanese_sailendra_20	#Sri Udayaditya
+		liege = d_SUM_palembang
+	}
+	980.1.1 = {
+		holder = javanese_sailendra_21	#"Haji"
+	}
+	988.1.1 = {
+		holder = javanese_sailendra_22	#Sri Cudamani Warmadewa
+	}
+	1008.1.1 = {
+		holder = javanese_sailendra_23	#Sri Maravijayottunggavarman
+	}
+	1017.1.1 = {
+		holder = javanese_sailendra_24	#Haji Sumatrabhumi
+	}
+	1025.1.1 = {
+		holder = javanese_sailendra_25	#Sangrama Vijayottunggavarman
+	}
+	1028.1.1 = {
+		holder = javanese_sailendra_26	#Sri Deva
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = malay_palembang_20_fic #fictional
+	}
+}
+
+# c_SUM_FIC_Rawatimur FORMERLY IN c_SUM_east_sumatra (barony b_SUM_FIC_Rawatimur became its own county; history copied from c_SUM_east_sumatra)
+c_SUM_FIC_Rawatimur = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 8 }
 	1178.1.1 = { change_prosperity_level = 14 }
@@ -411,7 +828,263 @@ c_SUM_jambi = {
 	}
 }
 
+# c_SUM_Votabura FORMERLY IN c_SUM_jambi (barony b_SUM_Votabura became its own county; history copied from c_SUM_jambi)
+c_SUM_Votabura = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 13 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	671.1.1 = {
+		government = mandala_government
+		holder = malay_oldsrivijaya_01	#Dapunta Hyang aka Sri Jayanasa
+		liege = d_SUM_palembang
+	}
+	702.1.1 = {
+		holder = malay_oldsrivijaya_02	#Sri Indravarman
+	}
+	728.1.1 = {
+		holder = malay_oldsrivijaya_03	#Rudra Vikrama
+	}
+	#742.1.1 = {
+	#	holder = unknown
+	#}
+	775.1.1 = {
+		holder = javanese_sailendra_05	#Dharanindra
+	}
+	782.1.1 = {
+		holder = javanese_sailendra_06	#Samaratungga, possibly = Samaragrawira ?
+	}
+	#Situation starting in ~835 is unclear
+	840.1.1 = {
+		holder = javanese_sanjaya_06	#Rakai Pikatan
+	}
+	842.1.1 = {
+		holder = malay_soma_02	#Devi Tara
+	}
+	856.1.1 = {
+		holder = javanese_sailendra_07	#Balaputradewa
+	}
+	#Balaputradewa is mechanically ruler in 867, which may not be historically accurate
+	#861-959 - unknown
+	
+	1059.1.1 = {
+		holder = malay_jambi_10_fic	#fictional
+	}
+	
+	#1178
+	1167.1.1 = {
+		holder = malay_melayu_20_fic	#fictional
+		liege = d_SUM_jambi
+	}
+	1183.1.1 = {
+		holder = malay_melayu_21
+	}
+}
+
+# c_SUM_Tungkal FORMERLY IN c_SUM_jambi (barony b_SUM_Tungkal became its own county; history copied from c_SUM_jambi)
+c_SUM_Tungkal = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 13 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	671.1.1 = {
+		government = mandala_government
+		holder = malay_oldsrivijaya_01	#Dapunta Hyang aka Sri Jayanasa
+		liege = d_SUM_palembang
+	}
+	702.1.1 = {
+		holder = malay_oldsrivijaya_02	#Sri Indravarman
+	}
+	728.1.1 = {
+		holder = malay_oldsrivijaya_03	#Rudra Vikrama
+	}
+	#742.1.1 = {
+	#	holder = unknown
+	#}
+	775.1.1 = {
+		holder = javanese_sailendra_05	#Dharanindra
+	}
+	782.1.1 = {
+		holder = javanese_sailendra_06	#Samaratungga, possibly = Samaragrawira ?
+	}
+	#Situation starting in ~835 is unclear
+	840.1.1 = {
+		holder = javanese_sanjaya_06	#Rakai Pikatan
+	}
+	842.1.1 = {
+		holder = malay_soma_02	#Devi Tara
+	}
+	856.1.1 = {
+		holder = javanese_sailendra_07	#Balaputradewa
+	}
+	#Balaputradewa is mechanically ruler in 867, which may not be historically accurate
+	#861-959 - unknown
+	
+	1059.1.1 = {
+		holder = malay_jambi_10_fic	#fictional
+	}
+	
+	#1178
+	1167.1.1 = {
+		holder = malay_melayu_20_fic	#fictional
+		liege = d_SUM_jambi
+	}
+	1183.1.1 = {
+		holder = malay_melayu_21
+	}
+}
+
+# c_SUM_Tumbesi FORMERLY IN c_SUM_jambi (barony b_SUM_Tumbesi became its own county; history copied from c_SUM_jambi)
+c_SUM_Tumbesi = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 13 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	671.1.1 = {
+		government = mandala_government
+		holder = malay_oldsrivijaya_01	#Dapunta Hyang aka Sri Jayanasa
+		liege = d_SUM_palembang
+	}
+	702.1.1 = {
+		holder = malay_oldsrivijaya_02	#Sri Indravarman
+	}
+	728.1.1 = {
+		holder = malay_oldsrivijaya_03	#Rudra Vikrama
+	}
+	#742.1.1 = {
+	#	holder = unknown
+	#}
+	775.1.1 = {
+		holder = javanese_sailendra_05	#Dharanindra
+	}
+	782.1.1 = {
+		holder = javanese_sailendra_06	#Samaratungga, possibly = Samaragrawira ?
+	}
+	#Situation starting in ~835 is unclear
+	840.1.1 = {
+		holder = javanese_sanjaya_06	#Rakai Pikatan
+	}
+	842.1.1 = {
+		holder = malay_soma_02	#Devi Tara
+	}
+	856.1.1 = {
+		holder = javanese_sailendra_07	#Balaputradewa
+	}
+	#Balaputradewa is mechanically ruler in 867, which may not be historically accurate
+	#861-959 - unknown
+	
+	1059.1.1 = {
+		holder = malay_jambi_10_fic	#fictional
+	}
+	
+	#1178
+	1167.1.1 = {
+		holder = malay_melayu_20_fic	#fictional
+		liege = d_SUM_jambi
+	}
+	1183.1.1 = {
+		holder = malay_melayu_21
+	}
+}
+
+# c_SUM_Jamongas FORMERLY IN c_SUM_jambi (barony b_SUM_Jamongas became its own county; history copied from c_SUM_jambi)
+c_SUM_Jamongas = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 13 }
+	1178.1.1 = { change_prosperity_level = 24 }
+
+	671.1.1 = {
+		government = mandala_government
+		holder = malay_oldsrivijaya_01	#Dapunta Hyang aka Sri Jayanasa
+		liege = d_SUM_palembang
+	}
+	702.1.1 = {
+		holder = malay_oldsrivijaya_02	#Sri Indravarman
+	}
+	728.1.1 = {
+		holder = malay_oldsrivijaya_03	#Rudra Vikrama
+	}
+	#742.1.1 = {
+	#	holder = unknown
+	#}
+	775.1.1 = {
+		holder = javanese_sailendra_05	#Dharanindra
+	}
+	782.1.1 = {
+		holder = javanese_sailendra_06	#Samaratungga, possibly = Samaragrawira ?
+	}
+	#Situation starting in ~835 is unclear
+	840.1.1 = {
+		holder = javanese_sanjaya_06	#Rakai Pikatan
+	}
+	842.1.1 = {
+		holder = malay_soma_02	#Devi Tara
+	}
+	856.1.1 = {
+		holder = javanese_sailendra_07	#Balaputradewa
+	}
+	#Balaputradewa is mechanically ruler in 867, which may not be historically accurate
+	#861-959 - unknown
+	
+	1059.1.1 = {
+		holder = malay_jambi_10_fic	#fictional
+	}
+	
+	#1178
+	1167.1.1 = {
+		holder = malay_melayu_20_fic	#fictional
+		liege = d_SUM_jambi
+	}
+	1183.1.1 = {
+		holder = malay_melayu_21
+	}
+}
+
 c_SUM_dharmasraya = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	859.1.1 = {
+		government = mandala_government
+		holder = malay_dharmasraya_01_fic	#fictional
+	}
+	1057.1.1 = {
+		holder = malay_melayu_10_fic	#fictional
+		liege = d_SUM_jambi
+	}
+	1167.1.1 = {
+		holder = malay_melayu_20_fic	#fictional
+	}
+	1183.1.1 = {
+		holder = malay_melayu_21
+	}
+}
+
+# c_SUM_Gudahiri FORMERLY IN c_SUM_dharmasraya (barony b_SUM_Gudahiri became its own county; history copied from c_SUM_dharmasraya)
+c_SUM_Gudahiri = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	859.1.1 = {
+		government = mandala_government
+		holder = malay_dharmasraya_01_fic	#fictional
+	}
+	1057.1.1 = {
+		holder = malay_melayu_10_fic	#fictional
+		liege = d_SUM_jambi
+	}
+	1167.1.1 = {
+		holder = malay_melayu_20_fic	#fictional
+	}
+	1183.1.1 = {
+		holder = malay_melayu_21
+	}
+}
+
+# c_SUM_Kuala_Kuantan FORMERLY IN c_SUM_dharmasraya (barony b_SUM_Kuala_Kuantan became its own county; history copied from c_SUM_dharmasraya)
+c_SUM_Kuala_Kuantan = {
 	867.1.1 = { change_prosperity_level = 6 }
 	1066.1.1 = { change_prosperity_level = 11 }
 	1178.1.1 = { change_prosperity_level = 20 }
@@ -449,6 +1122,42 @@ c_SUM_indragiri = {
 	}
 }
 
+# c_SUM_Karitang FORMERLY IN c_SUM_indragiri (barony b_SUM_Karitang became its own county; history copied from c_SUM_indragiri)
+c_SUM_Karitang = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	858.1.1 = {
+		government = mandala_government
+		holder = malay_indragiri_01_fic
+	}
+	1065.1.1 = {
+		holder = malay_indragiri_10_fic	#fictional
+	}
+	1177.1.1 = {
+		holder = malay_indragiri_20_fic	#fictional
+	}
+}
+
+# c_SUM_Rengat FORMERLY IN c_SUM_indragiri (barony b_SUM_Rengat became its own county; history copied from c_SUM_indragiri)
+c_SUM_Rengat = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	858.1.1 = {
+		government = mandala_government
+		holder = malay_indragiri_01_fic
+	}
+	1065.1.1 = {
+		holder = malay_indragiri_10_fic	#fictional
+	}
+	1177.1.1 = {
+		holder = malay_indragiri_20_fic	#fictional
+	}
+}
+
 c_SUM_lingga = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 6 }
@@ -466,7 +1175,149 @@ c_SUM_lingga = {
 	}
 }
 
+# c_SUM_Kampe FORMERLY IN c_SUM_lingga (barony b_SUM_Kampe became its own county; history copied from c_SUM_lingga)
+c_SUM_Kampe = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	864.1.1 = {
+		government = mandala_government
+		holder = malay_lingga_01_fic	#fictional
+	}
+	1062.1.1 = {
+		holder = malay_lingga_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = malay_lingga_20_fic	#fictional
+	}
+}
+
+# c_SUM_Tanjungpinang FORMERLY IN c_SUM_lingga (barony b_SUM_Tanjungpinang became its own county; history copied from c_SUM_lingga)
+c_SUM_Tanjungpinang = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	864.1.1 = {
+		government = mandala_government
+		holder = malay_lingga_01_fic	#fictional
+	}
+	1062.1.1 = {
+		holder = malay_lingga_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = malay_lingga_20_fic	#fictional
+	}
+}
+
 c_SUM_karang_brahi = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+
+	671.1.1 = {
+		government = mandala_government
+		holder = malay_oldsrivijaya_01	#Dapunta Hyang aka Sri Jayanasa
+		liege = d_SUM_palembang
+	}
+	702.1.1 = {
+		holder = malay_oldsrivijaya_02	#Sri Indravarman
+	}
+	728.1.1 = {
+		holder = malay_oldsrivijaya_03	#Rudra Vikrama
+	}
+	#742.1.1 = {
+	#	holder = unknown
+	#}
+	775.1.1 = {
+		holder = javanese_sailendra_05	#Dharanindra
+	}
+	782.1.1 = {
+		holder = javanese_sailendra_06	#Samaratungga, possibly = Samaragrawira ?
+	}
+	#Situation starting in ~835 is unclear
+	840.1.1 = {
+		holder = javanese_sanjaya_06	#Rakai Pikatan
+	}
+	842.1.1 = {
+		holder = malay_soma_02	#Devi Tara
+	}
+	856.1.1 = {
+		holder = javanese_sailendra_07	#Balaputradewa
+	}
+	#Balaputradewa is mechanically ruler in 867, which may not be historically accurate
+	#861-959 - unknown
+	
+	1059.1.1 = {
+		holder = malay_jambi_10_fic	#fictional
+	}
+	
+	#1178
+	1167.1.1 = {
+		holder = malay_melayu_20_fic	#fictional
+		liege = d_SUM_jambi
+	}
+	1183.1.1 = {
+		holder = malay_melayu_21
+	}
+}
+
+# c_SUM_Teba FORMERLY IN c_SUM_karang_brahi (barony b_SUM_Teba became its own county; history copied from c_SUM_karang_brahi)
+c_SUM_Teba = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+
+	671.1.1 = {
+		government = mandala_government
+		holder = malay_oldsrivijaya_01	#Dapunta Hyang aka Sri Jayanasa
+		liege = d_SUM_palembang
+	}
+	702.1.1 = {
+		holder = malay_oldsrivijaya_02	#Sri Indravarman
+	}
+	728.1.1 = {
+		holder = malay_oldsrivijaya_03	#Rudra Vikrama
+	}
+	#742.1.1 = {
+	#	holder = unknown
+	#}
+	775.1.1 = {
+		holder = javanese_sailendra_05	#Dharanindra
+	}
+	782.1.1 = {
+		holder = javanese_sailendra_06	#Samaratungga, possibly = Samaragrawira ?
+	}
+	#Situation starting in ~835 is unclear
+	840.1.1 = {
+		holder = javanese_sanjaya_06	#Rakai Pikatan
+	}
+	842.1.1 = {
+		holder = malay_soma_02	#Devi Tara
+	}
+	856.1.1 = {
+		holder = javanese_sailendra_07	#Balaputradewa
+	}
+	#Balaputradewa is mechanically ruler in 867, which may not be historically accurate
+	#861-959 - unknown
+	
+	1059.1.1 = {
+		holder = malay_jambi_10_fic	#fictional
+	}
+	
+	#1178
+	1167.1.1 = {
+		holder = malay_melayu_20_fic	#fictional
+		liege = d_SUM_jambi
+	}
+	1183.1.1 = {
+		holder = malay_melayu_21
+	}
+}
+
+# c_SUM_Lahat FORMERLY IN c_SUM_karang_brahi (barony b_SUM_Lahat became its own county; history copied from c_SUM_karang_brahi)
+c_SUM_Lahat = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 4 }
 	1178.1.1 = { change_prosperity_level = 7 }
@@ -552,7 +1403,116 @@ c_SUM_muara_takus = {
 	}
 }
 
+# c_SUM_Pagaruyung FORMERLY IN c_SUM_muara_takus (barony b_SUM_Pagaruyung became its own county; history copied from c_SUM_muara_takus)
+c_SUM_Pagaruyung = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	833.1.1 = {
+		government = mandala_government
+		holder = malay_muaratakus_01_fic	#fictional
+	}
+	
+	1057.1.1 = {
+		holder = malay_melayu_10_fic	#fictional
+		liege = d_SUM_jambi
+	}
+	1167.1.1 = {
+		holder = malay_melayu_20_fic	#fictional
+	}
+	1183.1.1 = {
+		holder = malay_melayu_21
+	}
+}
+
+# c_SUM_Kahwas FORMERLY IN c_SUM_muara_takus (barony b_SUM_Kahwas became its own county; history copied from c_SUM_muara_takus)
+c_SUM_Kahwas = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	833.1.1 = {
+		government = mandala_government
+		holder = malay_muaratakus_01_fic	#fictional
+	}
+	
+	1057.1.1 = {
+		holder = malay_melayu_10_fic	#fictional
+		liege = d_SUM_jambi
+	}
+	1167.1.1 = {
+		holder = malay_melayu_20_fic	#fictional
+	}
+	1183.1.1 = {
+		holder = malay_melayu_21
+	}
+}
+
+# c_SUM_Kuntu FORMERLY IN c_SUM_muara_takus (barony b_SUM_Kuntu became its own county; history copied from c_SUM_muara_takus)
+c_SUM_Kuntu = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	833.1.1 = {
+		government = mandala_government
+		holder = malay_muaratakus_01_fic	#fictional
+	}
+	
+	1057.1.1 = {
+		holder = malay_melayu_10_fic	#fictional
+		liege = d_SUM_jambi
+	}
+	1167.1.1 = {
+		holder = malay_melayu_20_fic	#fictional
+	}
+	1183.1.1 = {
+		holder = malay_melayu_21
+	}
+}
+
 c_SUM_kampar = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = malay_kampar_01_fic	#fictional
+	}
+	1063.1.1 = {
+		government = mandala_government
+		holder = malay_kampar_10_fic	#fictional
+		liege = d_SUM_riau
+	}
+	1168.1.1 = {
+		holder = malay_kampar_20_fic	#fictional
+	}
+}
+
+# c_SUM_Siak FORMERLY IN c_SUM_kampar (barony b_SUM_Siak became its own county; history copied from c_SUM_kampar)
+c_SUM_Siak = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = malay_kampar_01_fic	#fictional
+	}
+	1063.1.1 = {
+		government = mandala_government
+		holder = malay_kampar_10_fic	#fictional
+		liege = d_SUM_riau
+	}
+	1168.1.1 = {
+		holder = malay_kampar_20_fic	#fictional
+	}
+}
+
+# c_SUM_Boron FORMERLY IN c_SUM_kampar (barony b_SUM_Boron became its own county; history copied from c_SUM_kampar)
+c_SUM_Boron = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 7 }
 	1178.1.1 = { change_prosperity_level = 12 }
@@ -588,6 +1548,42 @@ c_SUM_rokan = {
 	}
 }
 
+# c_SUM_Bengkalis FORMERLY IN c_SUM_rokan (barony b_SUM_Bengkalis became its own county; history copied from c_SUM_rokan)
+c_SUM_Bengkalis = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+
+	860.1.1 = {
+		government = wanua_government
+		holder = malay_rokan_01_fic	#fictional
+	}
+	1045.1.1 = {
+		holder = malay_panai_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = malay_panai_20_fic	#fictional
+	}
+}
+
+# c_SUM_Kalowang FORMERLY IN c_SUM_rokan (barony b_SUM_Kalowang became its own county; history copied from c_SUM_rokan)
+c_SUM_Kalowang = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+
+	860.1.1 = {
+		government = wanua_government
+		holder = malay_rokan_01_fic	#fictional
+	}
+	1045.1.1 = {
+		holder = malay_panai_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = malay_panai_20_fic	#fictional
+	}
+}
+
 c_SUM_pekanbaru = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 6 }
@@ -605,7 +1601,45 @@ c_SUM_pekanbaru = {
 	}
 }
 
+# c_SUM_Rokan_Hilir FORMERLY IN c_SUM_pekanbaru (barony b_SUM_Rokan_Hilir became its own county; history copied from c_SUM_pekanbaru)
+c_SUM_Rokan_Hilir = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	847.1.1 = {
+		government = wanua_government
+		holder = malay_pekanbaru_01_fic #ficitonal
+	}
+	1063.1.1 = {
+		holder = malay_pekanbaru_10_fic #ficitonal
+	}
+	1176.1.1 = {
+		holder = malay_pekanbaru_20_fic #ficitonal
+	}
+}
+
 c_SUM_meranti = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	865.1.1 = {
+		government = wanua_government
+		holder = malay_meranti_01_fic	#fictional
+	}
+	1063.1.1 = {
+		government = mandala_government
+		holder = malay_kampar_10_fic	#fictional
+		liege = d_SUM_riau
+	}
+	1168.1.1 = {
+		holder = malay_kampar_20_fic	#fictional
+	}
+}
+
+# c_SUM_Selat_Panjang FORMERLY IN c_SUM_meranti (barony b_SUM_Selat_Panjang became its own county; history copied from c_SUM_meranti)
+c_SUM_Selat_Panjang = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 3 }
 	1178.1.1 = { change_prosperity_level = 5 }
@@ -642,7 +1676,118 @@ c_SUM_lambri = {
 	}
 }
 
+# c_SUM_Barat FORMERLY IN c_SUM_lambri (barony b_SUM_Barat became its own county; history copied from c_SUM_lambri)
+c_SUM_Barat = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 18 }
+
+	860.1.1 = {
+		government = mandala_government
+		holder = malay_lambri_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = malay_lambri_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = malay_lambri_20_fic	#fictional
+	}
+}
+
+# c_SUM_Samudra FORMERLY IN c_SUM_lambri (barony b_SUM_Samudra became its own county; history copied from c_SUM_lambri)
+c_SUM_Samudra = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 18 }
+
+	860.1.1 = {
+		government = mandala_government
+		holder = malay_lambri_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = malay_lambri_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = malay_lambri_20_fic	#fictional
+	}
+}
+
+# c_SUM_Pasai FORMERLY IN c_SUM_lambri (barony b_SUM_Pasai became its own county; history copied from c_SUM_lambri)
+c_SUM_Pasai = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 18 }
+
+	860.1.1 = {
+		government = mandala_government
+		holder = malay_lambri_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = malay_lambri_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = malay_lambri_20_fic	#fictional
+	}
+}
+
 c_SUM_barus = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	861.1.1 = {
+		government = mandala_government
+		holder = malay_barus_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = malay_barus_10_fic	#fictional
+	}
+	1149.1.1 = {
+		holder = malay_barus_20_fic	#fictional
+	}
+}
+
+# c_SUM_Singkil FORMERLY IN c_SUM_barus (barony b_SUM_Singkil became its own county; history copied from c_SUM_barus)
+c_SUM_Singkil = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	861.1.1 = {
+		government = mandala_government
+		holder = malay_barus_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = malay_barus_10_fic	#fictional
+	}
+	1149.1.1 = {
+		holder = malay_barus_20_fic	#fictional
+	}
+}
+
+# c_SUM_Tripa FORMERLY IN c_SUM_barus (barony b_SUM_Tripa became its own county; history copied from c_SUM_barus)
+c_SUM_Tripa = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	861.1.1 = {
+		government = mandala_government
+		holder = malay_barus_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = malay_barus_10_fic	#fictional
+	}
+	1149.1.1 = {
+		holder = malay_barus_20_fic	#fictional
+	}
+}
+
+# c_SUM_Calang FORMERLY IN c_SUM_barus (barony b_SUM_Calang became its own county; history copied from c_SUM_barus)
+c_SUM_Calang = {
 	867.1.1 = { change_prosperity_level = 6 }
 	1066.1.1 = { change_prosperity_level = 11 }
 	1178.1.1 = { change_prosperity_level = 20 }
@@ -677,7 +1822,118 @@ c_SUM_panai = {
 	}
 }
 
+# c_SUM_Kemang FORMERLY IN c_SUM_panai (barony b_SUM_Kemang became its own county; history copied from c_SUM_panai)
+c_SUM_Kemang = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	865.1.1 = {
+		government = mandala_government
+		holder = malay_panai_01_fic	#fictional
+	}
+	1045.1.1 = {
+		holder = malay_panai_10_fic	#fictional
+	}
+	1163.1.1 = {
+		holder = malay_panai_20_fic	#fictional
+	}
+}
+
+# c_SUM_Bahal FORMERLY IN c_SUM_panai (barony b_SUM_Bahal became its own county; history copied from c_SUM_panai)
+c_SUM_Bahal = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	865.1.1 = {
+		government = mandala_government
+		holder = malay_panai_01_fic	#fictional
+	}
+	1045.1.1 = {
+		holder = malay_panai_10_fic	#fictional
+	}
+	1163.1.1 = {
+		holder = malay_panai_20_fic	#fictional
+	}
+}
+
+# c_SUM_Tanjung FORMERLY IN c_SUM_panai (barony b_SUM_Tanjung became its own county; history copied from c_SUM_panai)
+c_SUM_Tanjung = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	865.1.1 = {
+		government = mandala_government
+		holder = malay_panai_01_fic	#fictional
+	}
+	1045.1.1 = {
+		holder = malay_panai_10_fic	#fictional
+	}
+	1163.1.1 = {
+		holder = malay_panai_20_fic	#fictional
+	}
+}
+
 c_SUM_perlak = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 22 }
+
+	860.1.1 = {
+		government = mandala_government
+		holder = malay_perlak_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = malay_perlak_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = malay_perlak_20_fic	#fictional
+	}
+}
+
+# c_SUM_Medan FORMERLY IN c_SUM_perlak (barony b_SUM_Medan became its own county; history copied from c_SUM_perlak)
+c_SUM_Medan = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 22 }
+
+	860.1.1 = {
+		government = mandala_government
+		holder = malay_perlak_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = malay_perlak_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = malay_perlak_20_fic	#fictional
+	}
+}
+
+# c_SUM_Aru FORMERLY IN c_SUM_perlak (barony b_SUM_Aru became its own county; history copied from c_SUM_perlak)
+c_SUM_Aru = {
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 22 }
+
+	860.1.1 = {
+		government = mandala_government
+		holder = malay_perlak_01_fic	#fictional
+		liege = 0
+	}
+	1066.1.1 = {
+		holder = malay_perlak_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = malay_perlak_20_fic	#fictional
+	}
+}
+
+# c_SUM_Tamiang FORMERLY IN c_SUM_perlak (barony b_SUM_Tamiang became its own county; history copied from c_SUM_perlak)
+c_SUM_Tamiang = {
 	867.1.1 = { change_prosperity_level = 7 }
 	1066.1.1 = { change_prosperity_level = 12 }
 	1178.1.1 = { change_prosperity_level = 22 }
@@ -714,7 +1970,81 @@ c_SUM_minangkabau = {
 	}
 }
 
+# c_SUM_Batan FORMERLY IN c_SUM_minangkabau (barony b_SUM_Batan became its own county; history copied from c_SUM_minangkabau)
+c_SUM_Batan = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 17 }
+
+	862.1.1 = {
+		government = wanua_government
+		holder = malay_minangkabau_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = malay_minangkabau_10_fic	#fictional
+	}
+	1178.1.1 = {
+		government = mandala_government
+		holder = malay_minangkabau_20_fic	#fictional
+	}
+}
+
+# c_SUM_Tiku FORMERLY IN c_SUM_minangkabau (barony b_SUM_Tiku became its own county; history copied from c_SUM_minangkabau)
+c_SUM_Tiku = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 17 }
+
+	862.1.1 = {
+		government = wanua_government
+		holder = malay_minangkabau_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = malay_minangkabau_10_fic	#fictional
+	}
+	1178.1.1 = {
+		government = mandala_government
+		holder = malay_minangkabau_20_fic	#fictional
+	}
+}
+
 c_mentawai = {
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 3 }
+
+	860.1.1 = {
+		government = wanua_government
+		holder = mentawai_1
+	}
+	1066.1.1 = {
+		holder = mentawai_2
+	}
+	1178.1.1 = {
+		holder = mentawai_3
+	}
+}
+
+# c_sipura FORMERLY IN c_mentawai (barony b_sipura became its own county; history copied from c_mentawai)
+c_sipura = {
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 3 }
+
+	860.1.1 = {
+		government = wanua_government
+		holder = mentawai_1
+	}
+	1066.1.1 = {
+		holder = mentawai_2
+	}
+	1178.1.1 = {
+		holder = mentawai_3
+	}
+}
+
+# c_batu FORMERLY IN c_mentawai (barony b_batu became its own county; history copied from c_mentawai)
+c_batu = {
 	867.1.1 = { change_prosperity_level = 1 }
 	1066.1.1 = { change_prosperity_level = 2 }
 	1178.1.1 = { change_prosperity_level = 3 }
@@ -748,7 +2078,43 @@ c_nias = {
 	}
 }
 
+# c_simeulue FORMERLY IN c_nias (barony b_simeulue became its own county; history copied from c_nias)
+c_simeulue = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+
+	860.1.1 = {
+		government = wanua_government
+		holder = malay_nias_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = malay_nias_02_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = malay_nias_03_fic	#fictional
+	}
+}
+
 c_SUM_bengkulu = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	865.1.1 = {
+		government = wanua_government
+		holder = malay_bengkulu_01_fic	#fictional
+	}
+	1053.1.1 = {
+		holder = malay_bengkulu_10_fic	#fictional
+	}
+	1176.1.1 = {
+		holder = malay_bengkulu_20_fic	#fictional
+	}
+}
+
+# c_SUM_Andalas FORMERLY IN c_SUM_bengkulu (barony b_SUM_Andalas became its own county; history copied from c_SUM_bengkulu)
+c_SUM_Andalas = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 6 }
 	1178.1.1 = { change_prosperity_level = 10 }
@@ -782,6 +2148,24 @@ c_SUM_riak_nan_berbedur = {
 	}
 }
 
+# c_SUM_Muko_Muko FORMERLY IN c_SUM_riak_nan_berbedur (barony b_SUM_Muko_Muko became its own county; history copied from c_SUM_riak_nan_berbedur)
+c_SUM_Muko_Muko = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	860.1.1 = {
+		government = wanua_government
+		holder = malay_rnberbedur_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = malay_rnberbedur_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = malay_rnberbedur_20_fic	#fictional
+	}
+}
+
 c_andamans = {
 	867.1.1 = { change_prosperity_level = 0 }
 	1066.1.1 = { change_prosperity_level = 1 }
@@ -798,7 +2182,58 @@ c_andamans = {
 	}
 }
 
+# c_onge FORMERLY IN c_andamans (barony b_onge became its own county; history copied from c_andamans)
+c_onge = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 1 }
+	1178.1.1 = { change_prosperity_level = 1 }
+
+	860.1.1 = {
+		holder = andaman_1
+	}
+	1066.1.1 = {
+		holder = andaman_2
+	}
+	1178.1.1 = {
+		holder = andaman_3
+	}
+}
+
+# c_diglipur FORMERLY IN c_andamans (barony b_diglipur became its own county; history copied from c_andamans)
+c_diglipur = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 1 }
+	1178.1.1 = { change_prosperity_level = 1 }
+
+	860.1.1 = {
+		holder = andaman_1
+	}
+	1066.1.1 = {
+		holder = andaman_2
+	}
+	1178.1.1 = {
+		holder = andaman_3
+	}
+}
+
 c_nakkavaram = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	860.1.1 = {
+		holder = andaman_5
+	}
+	1066.1.1 = {
+		holder = andaman_6
+	}
+	1178.1.1 = {
+		holder = andaman_4
+	}
+}
+
+# c_muot FORMERLY IN c_nakkavaram (barony b_muot became its own county; history copied from c_nakkavaram)
+c_muot = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 9 }

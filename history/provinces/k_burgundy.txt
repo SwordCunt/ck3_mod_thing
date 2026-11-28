@@ -101,6 +101,9 @@
 }
 ####b_les_baux
 13405 = { #LES_BAUX
+	# culture/faith/rite copied from the capital of c_arles (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
 	holding = castle_holding
 
 	867.1.1 = {
@@ -108,6 +111,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -148,6 +154,9 @@
 }
 ####b_orange
 2062 = { #ORANGE
+	# culture/faith/rite copied from the capital of c_venaissin (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -158,6 +167,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -275,6 +287,9 @@
 }
 ####b_carpentras
 13406 = { #CARPENTRAS
+	# culture/faith/rite copied from the capital of c_venaissin (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -285,6 +300,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -324,8 +342,14 @@
 }
 ####b_vaison
 2067 = { #VAISON
-	holding = none
+	# culture/faith/rite copied from the capital of c_venaissin (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1125.1.1 = {
 		holding = city_holding
 	}
@@ -350,6 +374,9 @@
 ###c_provence
 ####b_toulon
 2019 = { #TOULON
+	# culture/faith/rite copied from the capital of c_provence (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
 	holding = castle_holding
 
 	867.1.1 = {
@@ -360,6 +387,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -401,7 +431,13 @@
 }
 ####b_dragugnian
 2024 = { #DRAGUGNIAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_provence (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_castellane
 ####b_castellane
@@ -596,6 +632,9 @@
 }
 ####b_aix
 2023 = { #AIX
+	# culture/faith/rite copied from the capital of c_provence (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -613,6 +652,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -664,7 +706,13 @@
 }
 ####b_salon
 13407 = { #SALON
-	holding = none
+	# culture/faith/rite copied from the capital of c_arles (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_nice
 ####b_nice
@@ -744,6 +792,9 @@
 }
 ####b_grasse
 2020 = { #GRASSE
+	# culture/faith/rite copied from the capital of c_nice (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -751,6 +802,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -785,6 +839,9 @@
 ###c_castellane
 ####b_barcelonnette
 8720 = { #BARCELONNETTE
+	# culture/faith/rite copied from the capital of c_castellane (barony became its own county)
+	culture = occitan
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -795,6 +852,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -835,12 +895,21 @@
 ###c_nice
 ####b_puget
 8721 = { #PUGET
-	holding = none
+	# culture/faith/rite copied from the capital of c_nice (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 	#1257
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_castellane
 ####b_digne
 2026 = { #DIGNE
+	# culture/faith/rite copied from the capital of c_castellane (barony became its own county)
+	culture = occitan
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -851,6 +920,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -961,16 +1033,34 @@
 }
 ####b_sisteron
 13398 = { #SISTERON
-	holding = none
+	# culture/faith/rite copied from the capital of c_forcalquier (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_buis
 13399 = { #BUIS
-	holding = none
+	# culture/faith/rite copied from the capital of c_forcalquier (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_apt
 2060 = { #APT
+	# culture/faith/rite copied from the capital of c_forcalquier (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
 	holding = city_holding
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1077,10 +1167,16 @@
 }
 ####b_gap
 2028 = { #GAP
-	holding = none
+	# culture/faith/rite copied from the capital of c_embrunais (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	1050.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -1115,8 +1211,14 @@
 }
 ####b_briancon
 8718 = { #BRIANCON
+	# culture/faith/rite copied from the capital of c_embrunais (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
 	holding = church_holding
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1222,11 +1324,23 @@
 }
 ####b_saint_michel_de_maurienne
 2029 = { #SAINT_MICHEL_DE_MAURIENNE
-	holding = none
+	# culture/faith/rite copied from the capital of c_maurienne (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_saint_jean_de_maurienne
 13338 = { #SAINT_JEAN_DE_MAURIENNE
-	holding = none
+	# culture/faith/rite copied from the capital of c_maurienne (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_chambery
 2455 = { #CHAMBERY
@@ -1295,6 +1409,9 @@
 }
 ####b_montmelian
 13339 = { #MONTMELIAN
+	# culture/faith/rite copied from the capital of c_savoie (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -1310,6 +1427,9 @@
 		holding = city_holding
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1348,6 +1468,9 @@
 }
 ####b_belley
 2069 = { #BELLEY
+	# culture/faith/rite copied from the capital of c_savoie (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -1360,6 +1483,9 @@
 
 	1050.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -1472,6 +1598,9 @@
 }
 ####b_martigny
 2038 = { #MARTIGNY
+	# culture/faith/rite copied from the capital of c_aosta (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -1484,6 +1613,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1598,6 +1730,9 @@
 }
 ####b_annecy
 2034 = { #ANNECY
+	# culture/faith/rite copied from the capital of c_geneva (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -1608,6 +1743,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1640,12 +1778,24 @@
 }
 ####b_rumilly
 13341 = { #RUMILLY
-	holding = none
+	# culture/faith/rite copied from the capital of c_geneva (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_thonon_les_bains
 2036 = { #THONON_LES_BAINS
-	holding = none
+	# culture/faith/rite copied from the capital of c_faucigny (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 	#1270
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_faucigny
 8719 = { #FAUCIGNY
@@ -1714,6 +1864,9 @@
 }
 ####b_bonneville
 13340 = { #BONNEVILLE
+	# culture/faith/rite copied from the capital of c_faucigny (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -1727,6 +1880,9 @@
 		holding = castle_holding
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1831,6 +1987,9 @@
 }
 ####b_pinerolo
 2042 = { #PINEROLO
+	# culture/faith/rite copied from the capital of c_canavese (barony became its own county)
+	culture = cisalpine
+	rite = ambrosian_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -1843,6 +2002,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = ambrosian_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1889,6 +2051,9 @@
 }
 ####b_canavese
 2456 = { #CANAVESE (Susa)
+	# culture/faith/rite copied from the capital of c_canavese (barony became its own county)
+	culture = cisalpine
+	rite = ambrosian_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1899,6 +2064,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = ambrosian_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2050,6 +2218,9 @@
 }
 ####b_villars
 2070 = { #VILLARS (Villars-les-Dombes)
+	# culture/faith/rite copied from the capital of c_lyon (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -2065,6 +2236,9 @@
 
 	920.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -2107,14 +2281,29 @@
 }
 ####b_trevoux
 13389 = { #TREVOUX
-	holding = none
+	# culture/faith/rite copied from the capital of c_lyon (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_pont_d_ain
 13390 = { #PONT_D_AIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_bresse (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_beaujeu
 2301 = { #BEAUJEU
+	# culture/faith/rite copied from the capital of c_lyon (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -2127,6 +2316,9 @@
 
 	1000.1.1 = {
 		holding = city_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -2163,7 +2355,13 @@
 }
 ####b_villefranchesursaone
 13391 = { #VILLEFRANCHESURSAONE
-	holding = none
+	# culture/faith/rite copied from the capital of c_lyon (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_forez
 ####b_feurs
@@ -2240,10 +2438,19 @@
 }
 ####b_montbrison
 2298 = { #MONTBRISON
-	holding = none
+	# culture/faith/rite copied from the capital of c_forez (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_roanne
 2305 = { #ROANNE
+	# culture/faith/rite copied from the capital of c_forez (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -2253,6 +2460,9 @@
 
 	1050.1.1 = {
 		holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -2361,16 +2571,34 @@
 }
 ####b_privas
 13400 = { #PRIVAS
-	holding = none
+	# culture/faith/rite copied from the capital of c_viviers (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_pont_saint_esprit
 13401 = { #PONT_SAINT_ESPRIT
-	holding = none
+	# culture/faith/rite copied from the capital of c_uses (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_annonay
 3258 = { #ANNONAY
+	# culture/faith/rite copied from the capital of c_viviers (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
 	holding = church_holding
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2482,7 +2710,13 @@
 }
 ####b_vizille
 13394 = { #VIZILLE
-	holding = none
+	# culture/faith/rite copied from the capital of c_graisivaudan (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_vienne
 2033 = { #VIENNE
@@ -2555,8 +2789,14 @@
 }
 ####b_la_tour_du_pin
 13392 = { #LA_TOUR_DU_PIN
+	# culture/faith/rite copied from the capital of c_viennois (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
 	holding = city_holding
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2595,10 +2835,16 @@
 }
 ####b_chartreuse
 2032 = { #CHARTREUSE (Paladru)
+	# culture/faith/rite copied from the capital of c_graisivaudan (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
 	holding = church_holding
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 	1100.1.1 = {
 		holding = castle_holding
@@ -2626,10 +2872,16 @@
 }
 ####b_romans
 2068 = { #ROMANS
-	holding = none
+	# culture/faith/rite copied from the capital of c_viennois (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
 
 	917.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -2664,7 +2916,13 @@
 }
 ####b_saint_marcellin
 13393 = { #SAINT_MARCELLIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_diois (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_valentinois
 ####b_monteil
@@ -2709,7 +2967,13 @@
 }
 ####b_crest
 13395 = { #CREST
-	holding = none
+	# culture/faith/rite copied from the capital of c_valentinois (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_die
 2066 = { #DIE
@@ -2779,7 +3043,13 @@
 }
 ####b_nyons
 13397 = { #NYONS
-	holding = none
+	# culture/faith/rite copied from the capital of c_diois (barony became its own county)
+	culture = occitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_valence
 2064 = { #VALENCE
@@ -2936,6 +3206,9 @@
 }
 ####b_vesoul
 2077 = { #VESOUL
+	# culture/faith/rite copied from the capital of c_luxeuil (barony became its own county)
+	culture = french
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -2950,6 +3223,9 @@
 
 	890.1.1 = {
 		holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -2988,10 +3264,19 @@
 }
 ####b_morteau
 2075 = { #MORTEAU
-	holding = none
+	# culture/faith/rite copied from the capital of c_besancon (barony became its own county)
+	culture = french
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_ornans
 2459 = { #ORNANS
+	# culture/faith/rite copied from the capital of c_besancon (barony became its own county)
+	culture = french
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -3002,6 +3287,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -3036,7 +3324,13 @@
 }
 ####b_gy
 2383 = { #GY
-	holding = none
+	# culture/faith/rite copied from the capital of c_besancon (barony became its own county)
+	culture = french
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_bresse
 ####b_bourg
@@ -3114,18 +3408,36 @@
 }
 ####b_bage
 13387 = { #BAGE
-	holding = none
+	# culture/faith/rite copied from the capital of c_bresse (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_coligny
 13388 = { #COLIGNY
-	holding = none
+	# culture/faith/rite copied from the capital of c_bresse (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_champagnole
 2457 = { #CHAMPAGNOLE
+	# culture/faith/rite copied from the capital of c_salins (barony became its own county)
+	culture = french
+	rite = carolingian_christianity
 	holding = city_holding
 
 	950.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -3166,7 +3478,13 @@
 }
 ####b_saint_claude
 13386 = { #SAINT_CLAUDE
-	holding = none
+	# culture/faith/rite copied from the capital of c_salins (barony became its own county)
+	culture = french
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_dole
 ####b_dole
@@ -3237,12 +3555,24 @@
 }
 ####b_quingey
 2191 = { #QUINGEY
-	holding = none
+	# culture/faith/rite copied from the capital of c_dole (barony became its own county)
+	culture = french
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_lons_le_saunier
 2073 = { #LONS_LE_SAUNIER
+	# culture/faith/rite copied from the capital of c_dole (barony became its own county)
+	culture = french
+	rite = carolingian_christianity
 	holding = city_holding
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3355,7 +3685,13 @@
 }
 ####b_arbois
 13385 = { #ARBOIS
-	holding = none
+	# culture/faith/rite copied from the capital of c_salins (barony became its own county)
+	culture = french
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_transjurania
 ###c_bern
@@ -3436,6 +3772,9 @@
 }
 ####b_lausanne
 2037 = { #LAUSANNE
+	# culture/faith/rite copied from the capital of c_bern (barony became its own county)
+	culture = swabian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -3443,6 +3782,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3482,7 +3824,13 @@
 }
 ####b_thun
 2047 = { #THUN
-	holding = none
+	# culture/faith/rite copied from the capital of c_bern (barony became its own county)
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_aargau
 ####b_biel
@@ -3571,6 +3919,9 @@
 }
 ####b_lucerne
 2048 = { #LUCERNE
+	# culture/faith/rite copied from the capital of c_aargau (barony became its own county)
+	culture = swabian
+	rite = carolingian_christianity
 	holding = church_holding
 
 	867.1.1 = {
@@ -3578,6 +3929,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3687,6 +4041,9 @@
 }
 ####b_pontarlier
 2074 = { #PONTARLIER
+	# culture/faith/rite copied from the capital of c_neuchatel (barony became its own county)
+	culture = arpitan
+	rite = carolingian_christianity
 	holding = city_holding
 
 	867.1.1 = {
@@ -3694,6 +4051,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {

@@ -982,7 +982,10 @@
 }
 ####b_sadhaura
 7944 = { #SADHAURA
-	holding = none
+	# culture/faith/rite copied from the capital of c_sthanisvara (barony became its own county)
+	culture = hindustani
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ###c_hastinapura
 ####b_hastinapura
@@ -1067,6 +1070,8 @@
 ###c_delhi
 ####b_dhilika
 3447 = { #DHILIKA
+	# culture/faith/rite copied from the capital of c_delhi (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
@@ -1135,6 +1140,9 @@
 }
 ####b_jahanpanah
 3448 = { #JAHANPANAH
+	# culture/faith/rite copied from the capital of c_delhi (barony became its own county)
+	culture = hindustani
+	rite = vajrayana
 
 	# Misc
 
@@ -1191,6 +1199,8 @@
 ###c_hastinapura
 ####b_mirath
 3449 = { #MIRATH
+	# culture/faith/rite copied from the capital of c_hastinapura (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
@@ -1241,6 +1251,9 @@
 }
 ####b_indrasthana
 3450 = { #INDRASTHANA
+	# culture/faith/rite copied from the capital of c_hastinapura (barony became its own county)
+	culture = hindustani
+	rite = vajrayana
 
 	# Misc
 
@@ -1299,6 +1312,9 @@
 }
 ####b_hapur
 3451 = { #HAPUR
+	# culture/faith/rite copied from the capital of c_hastinapura (barony became its own county)
+	culture = hindustani
+	rite = vajrayana
 
 	# Misc
 
@@ -1307,6 +1323,8 @@
 ###c_sthanisvara
 ####b_sirhind
 3452 = { #SIRHIND
+	# culture/faith/rite copied from the capital of c_sthanisvara (barony became its own county)
+	culture = hindustani
 	rite = shaivism
 
 	# Misc
@@ -1357,6 +1375,9 @@
 }
 ####b_sthanisvara
 3453 = { #STHANISVARA
+	# culture/faith/rite copied from the capital of c_sthanisvara (barony became its own county)
+	culture = hindustani
+	rite = shaivism
 
 	# Misc
 
@@ -1406,6 +1427,9 @@
 }
 ####b_samana
 3454 = { #SAMANA
+	# culture/faith/rite copied from the capital of c_sthanisvara (barony became its own county)
+	culture = hindustani
+	rite = shaivism
 
 	# Misc
 
@@ -1415,6 +1439,8 @@
 ###c_hisar
 ####b_asika
 3455 = { #ASIKA
+	# culture/faith/rite copied from the capital of c_hisar (barony became its own county)
+	culture = hindustani
 	rite = svetambara
 
 	# Misc
@@ -1462,6 +1488,9 @@
 }
 ####b_narabhata
 3456 = { #NARABHATA
+	# culture/faith/rite copied from the capital of c_hisar (barony became its own county)
+	culture = hindustani
+	rite = digambara
 
 	# Misc
 
@@ -1506,6 +1535,8 @@
 ###c_tribandapura
 ####b_sunam
 3457 = { #SUNAM
+	# culture/faith/rite copied from the capital of c_tribandapura (barony became its own county)
+	culture = hindustani
 	rite = kalikula_shaktism
 
 	# Misc
@@ -1550,6 +1581,9 @@
 }
 ####b_jajjanir
 3458 = { #JAJJANIR
+	# culture/faith/rite copied from the capital of c_tribandapura (barony became its own county)
+	culture = hindustani
+	rite = srikula_shaktism
 
 	# Misc
 
@@ -1600,6 +1634,8 @@
 ###c_sarasvati
 ####b_bhatnir
 3459 = { #BHATNIR
+	# culture/faith/rite copied from the capital of c_sarasvati (barony became its own county)
+	culture = hindustani
 	rite = kalikula_shaktism
 
 	# Misc
@@ -1660,6 +1696,8 @@
 ###c_mathura
 ####b_krishnajanmabhoomi
 3460 = { #KRISHNAJANMABHOOMI
+	# culture/faith/rite copied from the capital of c_mathura (barony became its own county)
+	culture = hindustani
 	rite = krishnaism
 
 	# Misc
@@ -1723,6 +1761,9 @@
 }
 ####b_govardhan
 3461 = { #GOVARDHAN
+	# culture/faith/rite copied from the capital of c_mathura (barony became its own county)
+	culture = hindustani
+	rite = krishnaism
 
 	# Misc
 
@@ -1776,6 +1817,9 @@
 }
 ####b_agra
 3462 = { #AGRA
+	# culture/faith/rite copied from the capital of c_mathura (barony became its own county)
+	culture = hindustani
+	rite = krishnaism
 
 	# Misc
 
@@ -1784,6 +1828,8 @@
 ###c_kol
 ####b_soron
 3463 = { #SORON
+	# culture/faith/rite copied from the capital of c_kol (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
@@ -1840,6 +1886,9 @@
 }
 ####b_etah
 3464 = { #ETAH
+	# culture/faith/rite copied from the capital of c_kol (barony became its own county)
+	culture = hindustani
+	rite = vajrayana
 
 	# Misc
 
@@ -1890,6 +1939,8 @@
 ###c_sripatha
 ####b_dhavalapuri
 3465 = { #DHAVALAPURI
+	# culture/faith/rite copied from the capital of c_sripatha (barony became its own county)
+	culture = hindustani
 	rite = svetambara
 
 	# Misc
@@ -1940,6 +1991,9 @@
 }
 ####b_bayana
 3466 = { #BAYANA
+	# culture/faith/rite copied from the capital of c_sripatha (barony became its own county)
+	culture = hindustani
+	rite = digambara
 
 	# Misc
 
@@ -2015,6 +2069,8 @@
 ###c_vodamayutja
 ####b_bareily
 3467 = { #BAREILY
+	# culture/faith/rite copied from the capital of c_vodamayutja (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
@@ -2077,6 +2133,9 @@
 }
 ####b_tilokpur
 3468 = { #TILOKPUR
+	# culture/faith/rite copied from the capital of c_vodamayutja (barony became its own county)
+	culture = hindustani
+	rite = vajrayana
 
 	# Misc
 
@@ -2126,6 +2185,9 @@
 }
 ####b_ahichatra
 3469 = { #AHICHATRA
+	# culture/faith/rite copied from the capital of c_vodamayutja (barony became its own county)
+	culture = hindustani
+	rite = vajrayana
 
 	# Misc
 
@@ -2134,6 +2196,8 @@
 ###c_sambhal
 ####b_ujhani
 3470 = { #UJHANI
+	# culture/faith/rite copied from the capital of c_sambhal (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
@@ -2188,6 +2252,9 @@
 }
 ####b_amroha
 3471 = { #AMROHA
+	# culture/faith/rite copied from the capital of c_sambhal (barony became its own county)
+	culture = hindustani
+	rite = vajrayana
 
 	# Misc
 
@@ -2237,6 +2304,9 @@
 }
 ####b_bachhraon
 3472 = { #BACHHRAON
+	# culture/faith/rite copied from the capital of c_sambhal (barony became its own county)
+	culture = hindustani
+	rite = vajrayana
 
 	# Misc
 
@@ -2245,6 +2315,8 @@
 ###c_katehar
 ####b_gangadvara
 3473 = { #GANGADVARA
+	# culture/faith/rite copied from the capital of c_katehar (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
@@ -2298,6 +2370,9 @@
 }
 ####b_bijnor
 3474 = { #BIJNOR
+	# culture/faith/rite copied from the capital of c_katehar (barony became its own county)
+	culture = hindustani
+	rite = vajrayana
 
 	# Misc
 
@@ -2349,6 +2424,8 @@
 ###c_delhi
 ####b_rohtak
 3475 = { #ROHTAK
+	# culture/faith/rite copied from the capital of c_delhi (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc

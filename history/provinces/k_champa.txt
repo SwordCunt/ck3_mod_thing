@@ -87,6 +87,9 @@
 }
 ####b_my_son
 10831 = { #MY_SON
+	# culture/faith/rite copied from the capital of c_indrapura (barony became its own county)
+	culture = cham
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -153,7 +156,10 @@
 }
 ####b_quang_ngai
 10829 = { #QUANG_NGAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_indrapura (barony became its own county)
+	culture = cham
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_simhapura
 ####b_simhapura
@@ -245,6 +251,9 @@
 }
 ####b_tan_xuyen
 11464 = { #TAN_XUYEN
+	# culture/faith/rite copied from the capital of c_simhapura (barony became its own county)
+	culture = cham
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -290,6 +299,9 @@
 }
 ####b_hve
 10833 = { #HVE
+	# culture/faith/rite copied from the capital of c_simhapura (barony became its own county)
+	culture = cham
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -400,6 +412,9 @@
 }
 ####b_dia_ly
 10837 = { #DIA_LY
+	# culture/faith/rite copied from the capital of c_ma_linh (barony became its own county)
+	culture = cham
+	rite = shaivism
 	holding = church_holding
 
 	867.1.1 = {
@@ -432,6 +447,9 @@
 }
 ####b_bo_chinh
 10838 = { #BO_CHINH
+	# culture/faith/rite copied from the capital of c_ma_linh (barony became its own county)
+	culture = cham
+	rite = shaivism
 	holding = city_holding
 
 	867.1.1 = {
@@ -577,10 +595,16 @@
 }
 ####b_tay_son
 12880 = { #TAY_SON
-	holding = none
+	# culture/faith/rite copied from the capital of c_vijaya (barony became its own county)
+	culture = cham
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ####b_banh_it
 12510 = { #BANH_IT
+	# culture/faith/rite copied from the capital of c_vijaya (barony became its own county)
+	culture = cham
+	rite = shaivism
 	holding = church_holding
 
 	867.1.1 = {
@@ -691,10 +715,16 @@
 }
 ####b_aya_ru
 10832 = { #AYA_RU
-	holding = none
+	# culture/faith/rite copied from the capital of c_kauthara (barony became its own county)
+	culture = cham
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ####b_nhan
 11093 = { #NHAN
+	# culture/faith/rite copied from the capital of c_kauthara (barony became its own county)
+	culture = cham
+	rite = shaivism
 	holding = church_holding
 
 	867.1.1 = {
@@ -842,6 +872,9 @@
 }
 ####b_malithit
 10834 = { #MALITHIT
+	# culture/faith/rite copied from the capital of c_panduranga (barony became its own county)
+	culture = cham
+	rite = shaivism
 	holding = city_holding
 
 	867.1.1 = {
@@ -881,5 +914,8 @@
 }
 ####b_binh_tuy
 10921 = { #BINH_TUY
-	holding = none
+	# culture/faith/rite copied from the capital of c_panduranga (barony became its own county)
+	culture = cham
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }

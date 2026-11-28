@@ -54,7 +54,157 @@ c_LIAO_linhuang = {
 	}
 }
 
+# c_Liao_Huaizhou FORMERLY IN c_LIAO_linhuang (barony b_Liao_Huaizhou became its own county; history copied from c_LIAO_linhuang)
+c_Liao_Huaizhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 23 }
+
+	#867
+	867.1.1 = {
+		holder = nn_yaonian_1
+		government = nomad_government
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		government = meritocratic_government
+		holder = 194333
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_nalan_fic_1
+	}
+}
+
+# c_Liao_Songzhanzhou FORMERLY IN c_LIAO_linhuang (barony b_Liao_Songzhanzhou became its own county; history copied from c_LIAO_linhuang)
+c_Liao_Songzhanzhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 23 }
+
+	#867
+	867.1.1 = {
+		holder = nn_yaonian_1
+		government = nomad_government
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		government = meritocratic_government
+		holder = 194333
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_nalan_fic_1
+	}
+}
+
+# c_Liao_Zuzhou FORMERLY IN c_LIAO_linhuang (barony b_Liao_Zuzhou became its own county; history copied from c_LIAO_linhuang)
+c_Liao_Zuzhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 23 }
+
+	#867
+	867.1.1 = {
+		holder = nn_yaonian_1
+		government = nomad_government
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		government = meritocratic_government
+		holder = 194333
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_nalan_fic_1
+	}
+}
+
+# c_Liao_Yungzhou FORMERLY IN c_LIAO_linhuang (barony b_Liao_Yungzhou became its own county; history copied from c_LIAO_linhuang)
+c_Liao_Yungzhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 23 }
+
+	#867
+	867.1.1 = {
+		holder = nn_yaonian_1
+		government = nomad_government
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		government = meritocratic_government
+		holder = 194333
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_nalan_fic_1
+	}
+}
+
 c_LIAO_raozhou = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	#867
+	867.1.1 = {
+		government = nomad_government
+		holder = nn_shulu_pogu
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		government = meritocratic_government
+		holder = 194333
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_nalan_fic_1
+	}
+}
+
+# c_Liao_Qingzhou FORMERLY IN c_LIAO_raozhou (barony b_Liao_Qingzhou became its own county; history copied from c_LIAO_raozhou)
+c_Liao_Qingzhou = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	#867
+	867.1.1 = {
+		government = nomad_government
+		holder = nn_shulu_pogu
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		government = meritocratic_government
+		holder = 194333
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_nalan_fic_1
+	}
+}
+
+# c_FIC_Liao_Xilin FORMERLY IN c_LIAO_raozhou (barony b_FIC_Liao_Xilin became its own county; history copied from c_LIAO_raozhou)
+c_FIC_Liao_Xilin = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 8 }
@@ -101,7 +251,103 @@ c_LIAO_ulagaian = {
 	}
 }
 
+# c_FIC_Liao_Ulanuer FORMERLY IN c_LIAO_ulagaian (barony b_FIC_Liao_Ulanuer became its own county; history copied from c_LIAO_ulagaian)
+c_FIC_Liao_Ulanuer = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	#867
+	867.1.1 = {
+		government = nomad_government
+		holder = nn_wuruomei_1
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_yelu_tieli_LUF
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_nalan_fic_1
+	}
+}
+
+# c_FIC_Liao_Charnoer FORMERLY IN c_LIAO_ulagaian (barony b_FIC_Liao_Charnoer became its own county; history copied from c_LIAO_ulagaian)
+c_FIC_Liao_Charnoer = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	#867
+	867.1.1 = {
+		government = nomad_government
+		holder = nn_wuruomei_1
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_yelu_tieli_LUF
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_nalan_fic_1
+	}
+}
+
 c_LIAO_longhuazhou = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	#867
+	867.1.1 = {
+		holder = nn_yelu_saladi
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		government = meritocratic_government
+		holder = 194333
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_nalan_fic_1
+	}
+}
+
+# c_Liao_Jiangshengzhou FORMERLY IN c_LIAO_longhuazhou (barony b_Liao_Jiangshengzhou became its own county; history copied from c_LIAO_longhuazhou)
+c_Liao_Jiangshengzhou = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	#867
+	867.1.1 = {
+		holder = nn_yelu_saladi
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		government = meritocratic_government
+		holder = 194333
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_nalan_fic_1
+	}
+}
+
+# c_FIC_Liao_Huopingan FORMERLY IN c_LIAO_longhuazhou (barony b_FIC_Liao_Huopingan became its own county; history copied from c_LIAO_longhuazhou)
+c_FIC_Liao_Huopingan = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 8 }
@@ -147,7 +393,80 @@ c_LIAO_heicaoan = {
 	}
 }
 
+# c_FIC_Liao_Baicaoer FORMERLY IN c_LIAO_heicaoan (barony b_FIC_Liao_Baicaoer became its own county; history copied from c_LIAO_heicaoan)
+c_FIC_Liao_Baicaoer = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	#867
+	867.1.1 = {
+		government = nomad_government
+		holder = nn_xar_moron_1
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_yelu_tieli_LUF
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_nalan_fic_1
+	}
+}
+
+# c_FIC_Liao_Caoyuanan FORMERLY IN c_LIAO_heicaoan (barony b_FIC_Liao_Caoyuanan became its own county; history copied from c_LIAO_heicaoan)
+c_FIC_Liao_Caoyuanan = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	#867
+	867.1.1 = {
+		government = nomad_government
+		holder = nn_xar_moron_1
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_yelu_tieli_LUF
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_nalan_fic_1
+	}
+}
+
 c_LIAO_dalian = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	#867
+	867.1.1 = {
+		government = nomad_government
+		holder = khitan_qudug_1
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		government = meritocratic_government
+		holder = 194333
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_nalan_fic_1
+	}
+}
+
+# c_FIC_Liao_Hongdali FORMERLY IN c_LIAO_dalian (barony b_FIC_Liao_Hongdali became its own county; history copied from c_LIAO_dalian)
+c_FIC_Liao_Hongdali = {
 	867.1.1 = { change_prosperity_level = 0 }
 	1066.1.1 = { change_prosperity_level = 2 }
 	1178.1.1 = { change_prosperity_level = 5 }
@@ -208,6 +527,75 @@ c_LIAO_dading = {
 	}
 }
 
+# c_Liao_Enzhou FORMERLY IN c_LIAO_dading (barony b_Liao_Enzhou became its own county; history copied from c_LIAO_dading)
+c_Liao_Enzhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 23 }
+
+	#867
+	867.1.1 = {
+		holder = nn_qay_1
+		government = tribal_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_yelu_liang
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_administrator_4
+	}
+}
+
+# c_Liao_Songshanzhou FORMERLY IN c_LIAO_dading (barony b_Liao_Songshanzhou became its own county; history copied from c_LIAO_dading)
+c_Liao_Songshanzhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 23 }
+
+	#867
+	867.1.1 = {
+		holder = nn_qay_1
+		government = tribal_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_yelu_liang
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_administrator_4
+	}
+}
+
+# c_cirlzj_jianting FORMERLY IN c_LIAO_dading (barony b_cirlzj_jianting became its own county; history copied from c_LIAO_dading)
+c_cirlzj_jianting = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 23 }
+
+	#867
+	867.1.1 = {
+		holder = nn_qay_1
+		government = tribal_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_yelu_liang
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_administrator_4
+	}
+}
+
 c_liao_fengzhou = {
 	867.1.1 = { change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 11 }
@@ -231,7 +619,139 @@ c_liao_fengzhou = {
 	}
 }
 
+# c_Liao_Yikunzhou FORMERLY IN c_liao_fengzhou (barony b_Liao_Yikunzhou became its own county; history copied from c_liao_fengzhou)
+c_Liao_Yikunzhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	#867
+	867.1.1 = {
+		holder = nn_pin_1
+		government = nomad_government
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_yelu_liang
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_administrator_4
+	}
+}
+
 c_LIAO_chaoyang = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	436.1.1 = {
+		effect = { set_title_name = dynn_title_yingzhou_liaoxi }
+	}
+	742.1.1 = {
+		effect = { set_title_name = dynn_title_liucheng }
+	}
+	758.1.1 = {
+		effect = { set_title_name = dynn_title_yingzhou_liaoxi }
+	}
+	#867
+	867.1.1 = {
+		holder = nn_yelu_saladi
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = khitan_magistrate_fic_39
+		government = steppe_admin_government
+		liege = d_liaoxi
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_magistrate_fic_105
+		government = steppe_admin_government
+	}
+
+}
+
+# c_Liao_Chuanzhou FORMERLY IN c_LIAO_chaoyang (barony b_Liao_Chuanzhou became its own county; history copied from c_LIAO_chaoyang)
+c_Liao_Chuanzhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	436.1.1 = {
+		effect = { set_title_name = dynn_title_yingzhou_liaoxi }
+	}
+	742.1.1 = {
+		effect = { set_title_name = dynn_title_liucheng }
+	}
+	758.1.1 = {
+		effect = { set_title_name = dynn_title_yingzhou_liaoxi }
+	}
+	#867
+	867.1.1 = {
+		holder = nn_yelu_saladi
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = khitan_magistrate_fic_39
+		government = steppe_admin_government
+		liege = d_liaoxi
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_magistrate_fic_105
+		government = steppe_admin_government
+	}
+
+}
+
+# c_Liao_Qianzhou2 FORMERLY IN c_LIAO_chaoyang (barony b_Liao_Qianzhou2 became its own county; history copied from c_LIAO_chaoyang)
+c_Liao_Qianzhou2 = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	436.1.1 = {
+		effect = { set_title_name = dynn_title_yingzhou_liaoxi }
+	}
+	742.1.1 = {
+		effect = { set_title_name = dynn_title_liucheng }
+	}
+	758.1.1 = {
+		effect = { set_title_name = dynn_title_yingzhou_liaoxi }
+	}
+	#867
+	867.1.1 = {
+		holder = nn_yelu_saladi
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = khitan_magistrate_fic_39
+		government = steppe_admin_government
+		liege = d_liaoxi
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_magistrate_fic_105
+		government = steppe_admin_government
+	}
+
+}
+
+# c_Liao_Chengzhou FORMERLY IN c_LIAO_chaoyang (barony b_Liao_Chengzhou became its own county; history copied from c_LIAO_chaoyang)
+c_Liao_Chengzhou = {
 	867.1.1 = { change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 11 }
 	1178.1.1 = { change_prosperity_level = 15 }
@@ -293,6 +813,62 @@ c_LIAO_jinzhou = {
 	}
 }
 
+# c_Liao_Xizhou FORMERLY IN c_LIAO_jinzhou (barony b_Liao_Xizhou became its own county; history copied from c_LIAO_jinzhou)
+c_Liao_Xizhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	#867
+	867.1.1 = {
+		holder = han_2309
+		liege = h_china
+		government = celestial_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = khitan_magistrate_fic_40
+		government = steppe_admin_government
+		liege = d_liaoxi
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_magistrate_fic_110
+		government = steppe_admin_government
+		liege = d_liaoxi
+	}
+}
+
+# c_Liao_Jinzhou FORMERLY IN c_LIAO_jinzhou (barony b_Liao_Jinzhou became its own county; history copied from c_LIAO_jinzhou)
+c_Liao_Jinzhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	#867
+	867.1.1 = {
+		holder = han_2309
+		liege = h_china
+		government = celestial_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = khitan_magistrate_fic_40
+		government = steppe_admin_government
+		liege = d_liaoxi
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_magistrate_fic_110
+		government = steppe_admin_government
+		liege = d_liaoxi
+	}
+}
+
 c_LIAO_liaozhou = {
 	867.1.1 = { change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 11 }
@@ -319,7 +895,117 @@ c_LIAO_liaozhou = {
 	}
 }
 
+# c_Liao_Suizhou FORMERLY IN c_LIAO_liaozhou (barony b_Liao_Suizhou became its own county; history copied from c_LIAO_liaozhou)
+c_Liao_Suizhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	#867
+	867.1.1 = {
+		holder = nn_yelu_saladi
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = khitan_magistrate_fic_40
+		government = steppe_admin_government
+		liege = d_liaoxi
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_magistrate_fic_110
+		government = steppe_admin_government
+		liege = d_liaoxi
+	}
+}
+
+# c_Liao_Shuangzhou FORMERLY IN c_LIAO_liaozhou (barony b_Liao_Shuangzhou became its own county; history copied from c_LIAO_liaozhou)
+c_Liao_Shuangzhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	#867
+	867.1.1 = {
+		holder = nn_yelu_saladi
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = khitan_magistrate_fic_40
+		government = steppe_admin_government
+		liege = d_liaoxi
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_magistrate_fic_110
+		government = steppe_admin_government
+		liege = d_liaoxi
+	}
+}
+
 c_LIAO_xianzhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	#867
+	867.1.1 = {
+		holder = han_2309
+		liege = h_china
+		government = celestial_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = khitan_magistrate_fic_40
+		government = steppe_admin_government
+		liege = d_liaoxi
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_magistrate_fic_110
+		government = steppe_admin_government
+		liege = d_liaoxi
+	}
+}
+
+# c_Liao_Haibeizhou FORMERLY IN c_LIAO_xianzhou (barony b_Liao_Haibeizhou became its own county; history copied from c_LIAO_xianzhou)
+c_Liao_Haibeizhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 15 }
+
+	#867
+	867.1.1 = {
+		holder = han_2309
+		liege = h_china
+		government = celestial_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = khitan_magistrate_fic_40
+		government = steppe_admin_government
+		liege = d_liaoxi
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_magistrate_fic_110
+		government = steppe_admin_government
+		liege = d_liaoxi
+	}
+}
+
+# c_Liao_Qianzhou FORMERLY IN c_LIAO_xianzhou (barony b_Liao_Qianzhou became its own county; history copied from c_LIAO_xianzhou)
+c_Liao_Qianzhou = {
 	867.1.1 = { change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 11 }
 	1178.1.1 = { change_prosperity_level = 15 }
@@ -384,6 +1070,102 @@ c_LIAO_wuzhou = {
 	}
 }
 
+# c_Liao_Weizhou2 FORMERLY IN c_LIAO_wuzhou (barony b_Liao_Weizhou2 became its own county; history copied from c_LIAO_wuzhou)
+c_Liao_Weizhou2 = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	#867
+	867.1.1 = {
+		holder = nn_wuhuai_1
+		government = nomad_government
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_xiao_yangliu # Yangliu Shulu
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_guangjila_fic_1
+	}
+}
+
+# c_Liao_Fuzhou FORMERLY IN c_LIAO_wuzhou (barony b_Liao_Fuzhou became its own county; history copied from c_LIAO_wuzhou)
+c_Liao_Fuzhou = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	#867
+	867.1.1 = {
+		holder = nn_wuhuai_1
+		government = nomad_government
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_xiao_yangliu # Yangliu Shulu
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_guangjila_fic_1
+	}
+}
+
+# c_Liao_Yuanzhou FORMERLY IN c_LIAO_wuzhou (barony b_Liao_Yuanzhou became its own county; history copied from c_LIAO_wuzhou)
+c_Liao_Yuanzhou = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	#867
+	867.1.1 = {
+		holder = nn_wuhuai_1
+		government = nomad_government
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_xiao_yangliu # Yangliu Shulu
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_guangjila_fic_1
+	}
+}
+
+# c_Liao_Yizhou2 FORMERLY IN c_LIAO_wuzhou (barony b_Liao_Yizhou2 became its own county; history copied from c_LIAO_wuzhou)
+c_Liao_Yizhou2 = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	#867
+	867.1.1 = {
+		holder = nn_wuhuai_1
+		government = nomad_government
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_xiao_yangliu # Yangliu Shulu
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_guangjila_fic_1
+	}
+}
+
 c_LIAO_taizhou = {
 	867.1.1 = { change_prosperity_level = 0 }
 	1066.1.1 = { change_prosperity_level = 2 }
@@ -406,7 +1188,142 @@ c_LIAO_taizhou = {
 	}
 }
 
+# c_FIC_Amur_Jianali FORMERLY IN c_LIAO_taizhou (barony b_FIC_Amur_Jianali became its own county; history copied from c_LIAO_taizhou)
+c_FIC_Amur_Jianali = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	#867
+	867.1.1 = {
+		holder = ruzhe_1
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_xiao_yangliu # Yangliu Shulu
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_guangjila_fic_1
+	}
+}
+
+# c_FIC_Amur_Nalidu FORMERLY IN c_LIAO_taizhou (barony b_FIC_Amur_Nalidu became its own county; history copied from c_LIAO_taizhou)
+c_FIC_Amur_Nalidu = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	#867
+	867.1.1 = {
+		holder = ruzhe_1
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_xiao_yangliu # Yangliu Shulu
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_guangjila_fic_1
+	}
+}
+
+# c_FIC_Amur_Hongan FORMERLY IN c_LIAO_taizhou (barony b_FIC_Amur_Hongan became its own county; history copied from c_LIAO_taizhou)
+c_FIC_Amur_Hongan = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	#867
+	867.1.1 = {
+		holder = ruzhe_1
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_xiao_yangliu # Yangliu Shulu
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_guangjila_fic_1
+	}
+}
+
 c_LIAO_ningzhou = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	#867
+	867.1.1 = {
+		holder = ruzhe_1
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_xiao_yangliu # Yangliu Shulu
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_guangjila_fic_1
+	}
+}
+
+# c_Liao_Fengzhou2 FORMERLY IN c_LIAO_ningzhou (barony b_Liao_Fengzhou2 became its own county; history copied from c_LIAO_ningzhou)
+c_Liao_Fengzhou2 = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	#867
+	867.1.1 = {
+		holder = ruzhe_1
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_xiao_yangliu # Yangliu Shulu
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_guangjila_fic_1
+	}
+}
+
+# c_Liao_Taonan FORMERLY IN c_LIAO_ningzhou (barony b_Liao_Taonan became its own county; history copied from c_LIAO_ningzhou)
+c_Liao_Taonan = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	#867
+	867.1.1 = {
+		holder = ruzhe_1
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_xiao_yangliu # Yangliu Shulu
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_guangjila_fic_1
+	}
+}
+
+# c_Liao_Chunzhou FORMERLY IN c_LIAO_ningzhou (barony b_Liao_Chunzhou became its own county; history copied from c_LIAO_ningzhou)
+c_Liao_Chunzhou = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 8 }
@@ -450,7 +1367,127 @@ c_LIAO_changchun = {
 	}
 }
 
+# c_FIC_Liao_Yumitudi FORMERLY IN c_LIAO_changchun (barony b_FIC_Liao_Yumitudi became its own county; history copied from c_LIAO_changchun)
+c_FIC_Liao_Yumitudi = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	#867
+	867.1.1 = {
+		holder = khitan_taulia_1
+		government = nomad_government
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_xiao_yangliu # Yangliu Shulu
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_guangjila_fic_1
+	}
+}
+
+# c_FIC_Liao_Heihorqin FORMERLY IN c_LIAO_changchun (barony b_FIC_Liao_Heihorqin became its own county; history copied from c_LIAO_changchun)
+c_FIC_Liao_Heihorqin = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	#867
+	867.1.1 = {
+		holder = khitan_taulia_1
+		government = nomad_government
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_xiao_yangliu # Yangliu Shulu
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_guangjila_fic_1
+	}
+}
+
+# c_FIC_Liao_Shuangliao FORMERLY IN c_LIAO_changchun (barony b_FIC_Liao_Shuangliao became its own county; history copied from c_LIAO_changchun)
+c_FIC_Liao_Shuangliao = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
+
+	#867
+	867.1.1 = {
+		holder = khitan_taulia_1
+		government = nomad_government
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_xiao_yangliu # Yangliu Shulu
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_guangjila_fic_1
+	}
+}
+
 c_LIAO_horqinan = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	#867
+	867.1.1 = {
+		holder = khitan_taulia_1
+		government = nomad_government
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_xiao_yangliu # Yangliu Shulu
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_guangjila_fic_1
+	}
+}
+
+# c_FIC_Liao_Bayintailai FORMERLY IN c_LIAO_horqinan (barony b_FIC_Liao_Bayintailai became its own county; history copied from c_LIAO_horqinan)
+c_FIC_Liao_Bayintailai = {
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	#867
+	867.1.1 = {
+		holder = khitan_taulia_1
+		government = nomad_government
+		liege = k_khitan
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = nn_xiao_yangliu # Yangliu Shulu
+	}
+	
+	#1178
+	1178.1.1 = {
+		holder = jurchen_guangjila_fic_1
+	}
+}
+
+# c_FIC_Liao_Zhanyu FORMERLY IN c_LIAO_horqinan (barony b_FIC_Liao_Zhanyu became its own county; history copied from c_LIAO_horqinan)
+c_FIC_Liao_Zhanyu = {
 	867.1.1 = { change_prosperity_level = 0 }
 	1066.1.1 = { change_prosperity_level = 2 }
 	1178.1.1 = { change_prosperity_level = 5 }
@@ -511,6 +1548,82 @@ c_LIAO_shenyang = {
 	}
 }
 
+# c_Liao_Tangzhou FORMERLY IN c_LIAO_shenyang (barony b_Liao_Tangzhou became its own county; history copied from c_LIAO_shenyang)
+c_Liao_Tangzhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 23 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_go_1 #
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		holder = nn_yelu_alian
+	}
+	1178.1.1 = {
+		holder = jurchen_hesujia_fic_1
+	}
+}
+
+# c_Liao_Liaoyang FORMERLY IN c_LIAO_shenyang (barony b_Liao_Liaoyang became its own county; history copied from c_LIAO_shenyang)
+c_Liao_Liaoyang = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 23 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_go_1 #
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		holder = nn_yelu_alian
+	}
+	1178.1.1 = {
+		holder = jurchen_hesujia_fic_1
+	}
+}
+
+# c_Liao_Haizhou FORMERLY IN c_LIAO_shenyang (barony b_Liao_Haizhou became its own county; history copied from c_LIAO_shenyang)
+c_Liao_Haizhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 23 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_go_1 #
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		holder = nn_yelu_alian
+	}
+	1178.1.1 = {
+		holder = jurchen_hesujia_fic_1
+	}
+}
+
+# c_Liao_Yaozhou FORMERLY IN c_LIAO_shenyang (barony b_Liao_Yaozhou became its own county; history copied from c_LIAO_shenyang)
+c_Liao_Yaozhou = {
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 23 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		holder = balhae_go_1 #
+		liege = k_balhae
+	}
+	1066.1.1 = {
+		holder = nn_yelu_alian
+	}
+	1178.1.1 = {
+		holder = jurchen_hesujia_fic_1
+	}
+}
+
 c_LIAO_yinzhou = {
 	867.1.1 = { change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 8 }
@@ -529,7 +1642,124 @@ c_LIAO_yinzhou = {
 	}
 }
 
+# c_Liao_Qizhou FORMERLY IN c_LIAO_yinzhou (barony b_Liao_Qizhou became its own county; history copied from c_LIAO_yinzhou)
+c_Liao_Qizhou = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		liege = d_LIAO_dongjing	#under k_balhae
+		holder = balhae_baek_1	#fic ruler
+	}
+	1066.1.1 = {
+		holder = nn_yelu_alian
+	}
+	1178.1.1 = {
+		holder = jurchen_hesujia_fic_1
+	}
+}
+
+# c_Liao_Guangzhou FORMERLY IN c_LIAO_yinzhou (barony b_Liao_Guangzhou became its own county; history copied from c_LIAO_yinzhou)
+c_Liao_Guangzhou = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		liege = d_LIAO_dongjing	#under k_balhae
+		holder = balhae_baek_1	#fic ruler
+	}
+	1066.1.1 = {
+		holder = nn_yelu_alian
+	}
+	1178.1.1 = {
+		holder = jurchen_hesujia_fic_1
+	}
+}
+
+# c_FIC_Liao_Huangcaocun FORMERLY IN c_LIAO_yinzhou (barony b_FIC_Liao_Huangcaocun became its own county; history copied from c_LIAO_yinzhou)
+c_FIC_Liao_Huangcaocun = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		liege = d_LIAO_dongjing	#under k_balhae
+		holder = balhae_baek_1	#fic ruler
+	}
+	1066.1.1 = {
+		holder = nn_yelu_alian
+	}
+	1178.1.1 = {
+		holder = jurchen_hesujia_fic_1
+	}
+}
+
 c_LIAO_zhenzhou = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		liege = d_LIAO_dongjing	#under k_balhae
+		holder = balhae_ye_2	#fic ruler
+	}
+	1066.1.1 = {
+		holder = balhae_go_8 # Gwan_74D8
+		government = feudal_government
+	}
+	1178.1.1 = {
+		holder = jurchen_hesujia_fic_1
+	}
+}
+
+# c_Liao_Fuping FORMERLY IN c_LIAO_zhenzhou (barony b_Liao_Fuping became its own county; history copied from c_LIAO_zhenzhou)
+c_Liao_Fuping = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		liege = d_LIAO_dongjing	#under k_balhae
+		holder = balhae_ye_2	#fic ruler
+	}
+	1066.1.1 = {
+		holder = balhae_go_8 # Gwan_74D8
+		government = feudal_government
+	}
+	1178.1.1 = {
+		holder = jurchen_hesujia_fic_1
+	}
+}
+
+# c_Liao_Suning FORMERLY IN c_LIAO_zhenzhou (barony b_Liao_Suning became its own county; history copied from c_LIAO_zhenzhou)
+c_Liao_Suning = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		liege = d_LIAO_dongjing	#under k_balhae
+		holder = balhae_ye_2	#fic ruler
+	}
+	1066.1.1 = {
+		holder = balhae_go_8 # Gwan_74D8
+		government = feudal_government
+	}
+	1178.1.1 = {
+		holder = jurchen_hesujia_fic_1
+	}
+}
+
+# c_FIC_Liao_Biliujiang FORMERLY IN c_LIAO_zhenzhou (barony b_FIC_Liao_Biliujiang became its own county; history copied from c_LIAO_zhenzhou)
+c_FIC_Liao_Biliujiang = {
 	867.1.1 = { change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 8 }
 	1178.1.1 = { change_prosperity_level = 12 }
@@ -568,7 +1798,127 @@ c_LIAO_diezhou = {
 	}
 }
 
+# c_Liao_Tongzhou FORMERLY IN c_LIAO_diezhou (barony b_Liao_Tongzhou became its own county; history copied from c_LIAO_diezhou)
+c_Liao_Tongzhou = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		liege = d_LIAO_dongjing	#under k_balhae
+		holder = balhae_nan_1	#fic ruler
+	}
+	1066.1.1 = {
+		holder = balhae_go_8 # Gwan_74D8
+		government = feudal_government
+	}
+	1178.1.1 = {
+		government = nomad_government
+		holder = jurchen_hesujia_fic_1
+	}
+}
+
+# c_Liao_Kaizhou FORMERLY IN c_LIAO_diezhou (barony b_Liao_Kaizhou became its own county; history copied from c_LIAO_diezhou)
+c_Liao_Kaizhou = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		liege = d_LIAO_dongjing	#under k_balhae
+		holder = balhae_nan_1	#fic ruler
+	}
+	1066.1.1 = {
+		holder = balhae_go_8 # Gwan_74D8
+		government = feudal_government
+	}
+	1178.1.1 = {
+		government = nomad_government
+		holder = jurchen_hesujia_fic_1
+	}
+}
+
+# c_Liao_Dandong FORMERLY IN c_LIAO_diezhou (barony b_Liao_Dandong became its own county; history copied from c_LIAO_diezhou)
+c_Liao_Dandong = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		liege = d_LIAO_dongjing	#under k_balhae
+		holder = balhae_nan_1	#fic ruler
+	}
+	1066.1.1 = {
+		holder = balhae_go_8 # Gwan_74D8
+		government = feudal_government
+	}
+	1178.1.1 = {
+		government = nomad_government
+		holder = jurchen_hesujia_fic_1
+	}
+}
+
 c_LIAO_guidezhou = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		liege = d_LIAO_dongjing	#under k_balhae
+		holder = balhae_mun_1	#fic ruler
+	}
+	1066.1.1 = {
+		holder = nn_yelu_alian
+	}
+	1178.1.1 = {
+		holder = jurchen_hesujia_fic_1
+	}
+}
+
+# c_Liao_Xiyuan FORMERLY IN c_LIAO_guidezhou (barony b_Liao_Xiyuan became its own county; history copied from c_LIAO_guidezhou)
+c_Liao_Xiyuan = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		liege = d_LIAO_dongjing	#under k_balhae
+		holder = balhae_mun_1	#fic ruler
+	}
+	1066.1.1 = {
+		holder = nn_yelu_alian
+	}
+	1178.1.1 = {
+		holder = jurchen_hesujia_fic_1
+	}
+}
+
+# c_Liao_Fengcheng FORMERLY IN c_LIAO_guidezhou (barony b_Liao_Fengcheng became its own county; history copied from c_LIAO_guidezhou)
+c_Liao_Fengcheng = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = meritocratic_government
+		liege = d_LIAO_dongjing	#under k_balhae
+		holder = balhae_mun_1	#fic ruler
+	}
+	1066.1.1 = {
+		holder = nn_yelu_alian
+	}
+	1178.1.1 = {
+		holder = jurchen_hesujia_fic_1
+	}
+}
+
+# c_FIC_Liao_Shaozijiang FORMERLY IN c_LIAO_guidezhou (barony b_FIC_Liao_Shaozijiang became its own county; history copied from c_LIAO_guidezhou)
+c_FIC_Liao_Shaozijiang = {
 	867.1.1 = { change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 8 }
 	1178.1.1 = { change_prosperity_level = 12 }

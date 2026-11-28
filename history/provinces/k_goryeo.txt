@@ -78,6 +78,9 @@
 }
 ####b_Goryeo_Donggye_Samcheok
 9859 = { #GORYEO_DONGGYE_SAMCHEOK
+	# culture/faith/rite copied from the capital of c_myeongju (barony became its own county)
+	culture = silla
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -85,6 +88,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -114,6 +120,9 @@
 }
 ####b_Goryeo_Donggye_Ingnyeong
 9860 = { #GORYEO_DONGGYE_INGNYEONG
+	# culture/faith/rite copied from the capital of c_myeongju (barony became its own county)
+	culture = silla
+	rite = mahayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -121,6 +130,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -152,6 +164,9 @@
 ### c_goseong
 
 9861 = { #GORYEO_DONGGYE_GANSEONG
+	# culture/faith/rite copied from the capital of c_goseong (barony became its own county)
+	culture = silla
+	rite = mu
 	holding = church_holding
 
 	867.1.1 = {
@@ -159,6 +174,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 		}
@@ -244,6 +262,9 @@
 }
 ####b_Goryeo_Donggye_Tongcheon
 9863 = { #GORYEO_DONGGYE_TONGCHEON
+	# culture/faith/rite copied from the capital of c_goseong (barony became its own county)
+	culture = silla
+	rite = mu
 	holding = city_holding
 
 	867.1.1 = {
@@ -251,6 +272,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -286,7 +310,13 @@
 }
 ####b_Goryeo_Donggye_Heupgok
 9864 = { #GORYEO_DONGGYE_HEUPGOK
-	holding = none
+	# culture/faith/rite copied from the capital of c_goseong (barony became its own county)
+	culture = silla
+	rite = mu
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ###c_deungju
 ####b_Goryeo_Donggye_Deungju
@@ -353,6 +383,9 @@
 }
 ####b_Goryeo_Donggye_Uiju
 9866 = { #GORYEO_DONGGYE_UIJU
+	# culture/faith/rite copied from the capital of c_deungju (barony became its own county)
+	culture = silla
+	rite = mahayana
 	holding = castle_holding
 
 	867.1.1 = {
@@ -365,6 +398,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -394,10 +430,19 @@
 }
 ####b_Goryeo_Donggye_Hwaju
 9867 = { #GORYEO_DONGGYE_HWAJU
-	holding = none
+	# culture/faith/rite copied from the capital of c_deungju (barony became its own county)
+	culture = silla
+	rite = mahayana
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Donggye_Yeju
 9868 = { #GORYEO_DONGGYE_YEJU
+	# culture/faith/rite copied from the capital of c_deungju (barony became its own county)
+	culture = silla
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -405,6 +450,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -515,9 +563,17 @@
 ### c_gaeseong
 
 9905 = { #GORYEO_GAESEONG_TOSAN
+	# culture/faith/rite copied from the capital of c_gaeseong (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+		rite = yogacara
+	}
 	1066.1.1 = {
+		rite = yogacara
 		districts = {
 			district = {
 				type = city_holding_district
@@ -528,7 +584,14 @@
 			}
 		}
 	}
+	1097.1.1 = {
+		rite = pundarika
+	}
+	1110.1.1 = {
+		rite = avatamsaka
+	}
 	1178.1.1 = {
+		rite = avatamsaka
 		districts = {
 			district = {
 				type = city_holding_district
@@ -572,13 +635,40 @@
 }
 ####b_Goryeo_Gaeseong_Chuiljeon
 9907 = { #GORYEO_GAESEONG_CHUILJEON
-	holding = none
+	# culture/faith/rite copied from the capital of c_gaeseong (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+		rite = yogacara
+	}
+	1066.1.1 = {
+		rite = yogacara
+	}
+	1097.1.1 = {
+		rite = pundarika
+	}
+	1110.1.1 = {
+		rite = avatamsaka
+	}
+	1178.1.1 = {
+		rite = avatamsaka
+	}
 }
 ####b_Goryeo_Yanggwan_Ganghwa
 9945 = { #GORYEO_YANGGWAN_GANGHWA
+	# culture/faith/rite copied from the capital of c_gaeseong (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
 	holding = castle_holding
 
+	1000.1.1 = {
+		culture = goryeo
+		rite = yogacara
+	}
 	1066.1.1 = {
+		rite = yogacara
 		districts = {
 			district = {
 				type = castle_holding_district
@@ -589,7 +679,14 @@
 			}
 		}
 	}
+	1097.1.1 = {
+		rite = pundarika
+	}
+	1110.1.1 = {
+		rite = avatamsaka
+	}
 	1178.1.1 = {
+		rite = avatamsaka
 		districts = {
 			district = {
 				type = castle_holding_district
@@ -610,16 +707,46 @@
 ### c_gokju
 
 9908 = { #GORYEO_SEOHAE_TOSAN
+	# culture/faith/rite copied from the capital of c_gokju (barony became its own county)
+	culture = goguryeo
+	rite = vinaya
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+		rite = avatamsaka
+	}
+	1066.1.1 = {
+		rite = avatamsaka
+	}
 }
 ####b_Goryeo_Seohae_Suan
 9909 = { #GORYEO_SEOHAE_SUAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_gokju (barony became its own county)
+	culture = goguryeo
+	rite = vinaya
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+		rite = avatamsaka
+	}
+	1066.1.1 = {
+		rite = avatamsaka
+	}
 }
 ####b_Goryeo_Seohae_Sineun
 9910 = { #GORYEO_SEOHAE_SINEUN
-	holding = none
+	# culture/faith/rite copied from the capital of c_gokju (barony became its own county)
+	culture = goguryeo
+	rite = vinaya
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+		rite = avatamsaka
+	}
+	1066.1.1 = {
+		rite = avatamsaka
+	}
 }
 ####b_Goryeo_Seohae_Gokju
 9911 = { #GORYEO_SEOHAE_GOKJU
@@ -667,8 +794,14 @@
 }
 ####b_Goryeo_Seohae_Anak
 9913 = { #GORYEO_SEOHAE_ANAK
+	# culture/faith/rite copied from the capital of c_hwangju (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -683,13 +816,25 @@
 }
 ####b_Goryeo_Seohae_Bongju
 9914 = { #GORYEO_SEOHAE_BONGJU
-	holding = none
+	# culture/faith/rite copied from the capital of c_hwangju (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ##d_gaeseong
 ###c_pyeongju
 ####b_Goryeo_Seohae_Dongju
 9915 = { #GORYEO_SEOHAE_DONGJU
-	holding = none
+	# culture/faith/rite copied from the capital of c_pyeongju (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ##d_haeju
 ###c_pungju
@@ -722,8 +867,14 @@
 }
 ####b_Goryeo_Seohae_Jangyeon
 9917 = { #GORYEO_SEOHAE_JANGYEON
+	# culture/faith/rite copied from the capital of c_pungju (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -738,7 +889,13 @@
 }
 ####b_Goryeo_Seohae_Cheongsong
 9918 = { #GORYEO_SEOHAE_CHEONGSONG
-	holding = none
+	# culture/faith/rite copied from the capital of c_pungju (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ###c_haeju
 ####b_Goryeo_Seohae_Haeju
@@ -788,7 +945,19 @@
 }
 ####b_Goryeo_Seohae_Ongjin
 9920 = { #GORYEO_SEOHAE_ONGJIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_haeju (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
+	holding = castle_holding # formerly empty
+	932.1.1 = {
+		rite = dhyana
+	}
+	1000.1.1 = {
+		culture = goryeo
+	}
+	1066.1.1 = {
+		rite = dhyana
+	}
 }
 ####b_Goryeo_Seohae_Yeomju
 
@@ -797,9 +966,19 @@
 ### c_pyeongju
 
 9921 = { #GORYEO_SEOHAE_YEOMJU
+	# culture/faith/rite copied from the capital of c_haeju (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
 	holding = city_holding
 
+	932.1.1 = {
+		rite = dhyana
+	}
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
+		rite = dhyana
 		districts = {
 			district = {
 				type = city_holding_district
@@ -855,8 +1034,14 @@
 ### c_gwangju
 
 9923 = { #GORYEO_YANGGWAN_POJU
+	# culture/faith/rite copied from the capital of c_yangju (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -883,7 +1068,13 @@
 }
 ####b_Goryeo_Yanggwan_Gyeonju
 9924 = { #GORYEO_YANGGWAN_GYEONJU
-	holding = none
+	# culture/faith/rite copied from the capital of c_yangju (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Yanggwan_Yangju
 9925 = { #GORYEO_YANGGWAN_YANGJU
@@ -1036,8 +1227,14 @@
 ###c_gwangju
 ####b_Goryeo_Yanggwan_Yanggeun
 9928 = { #GORYEO_YANGGWAN_YANGGEUN
+	# culture/faith/rite copied from the capital of c_gwangju (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1064,7 +1261,13 @@
 }
 ####b_Goryeo_Yanggwan_Cheonyeong
 9929 = { #GORYEO_YANGGWAN_CHEONYEONG
-	holding = none
+	# culture/faith/rite copied from the capital of c_gwangju (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 #k_silla
 ##d_donggye
@@ -1076,6 +1279,9 @@
 ### c_yeongwol
 
 9930 = { #GORYEO_YANGGWAN_PYEONGCHANG
+	# culture/faith/rite copied from the capital of c_wonju (barony became its own county)
+	culture = goguryeo
+	rite = mu
 	holding = city_holding
 
 	867.1.1 = {
@@ -1086,6 +1292,12 @@
 		}
 	}
 
+	882.1.1 = {
+		rite = dhyana
+	}
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1107,15 +1319,42 @@
 }
 ####b_Goryeo_Yanggwan_Yeongwol
 9931 = { #GORYEO_YANGGWAN_YEONGWOL
-	holding = none
+	# culture/faith/rite copied from the capital of c_wonju (barony became its own county)
+	culture = goguryeo
+	rite = mu
+	holding = castle_holding # formerly empty
+	882.1.1 = {
+		rite = dhyana
+	}
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Yanggwan_Jecheon
 9932 = { #GORYEO_YANGGWAN_JECHEON
-	holding = none
+	# culture/faith/rite copied from the capital of c_wonju (barony became its own county)
+	culture = goguryeo
+	rite = mu
+	holding = castle_holding # formerly empty
+	882.1.1 = {
+		rite = dhyana
+	}
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Gyoju_Girin
 9871 = { #GORYEO_GYOJU_GIRIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_wonju (barony became its own county)
+	culture = goguryeo
+	rite = mu
+	holding = castle_holding # formerly empty
+	882.1.1 = {
+		rite = dhyana
+	}
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 #k_baekje
 ##d_chungju
@@ -1186,17 +1425,44 @@
 }
 ####b_Goryeo_Yanggwan_Goeju
 9934 = { #GORYEO_YANGGWAN_GOEJU
-	holding = none
+	# culture/faith/rite copied from the capital of c_chungju (barony became its own county)
+	culture = baekje
+	rite = avatamsaka
+	holding = castle_holding # formerly empty
+	847.1.1 = {
+		rite = dhyana
+	}
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Yanggwan_Jangyeon
 9935 = { #GORYEO_YANGGWAN_JANGYEON
-	holding = none
+	# culture/faith/rite copied from the capital of c_chungju (barony became its own county)
+	culture = baekje
+	rite = avatamsaka
+	holding = castle_holding # formerly empty
+	847.1.1 = {
+		rite = dhyana
+	}
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ##d_tamna
 ###c_tamna
 ####b_Goryeo_Tamna_WestTamna
 9969 = {
+	# culture/faith/rite copied from the capital of c_tamna (barony became its own county)
+	culture = baekje
+	rite = mu
 	holding = city_holding
+	1000.1.1 = {
+		rite = avatamsaka
+	}
+	1105.1.1 = {
+		culture = goryeo
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1213,8 +1479,17 @@
 ###c_chungju
 ####b_Goryeo_Gyeongsang_Boryeong
 9983 = { #GORYEO_GYEONGSANG_BORYEONG
+	# culture/faith/rite copied from the capital of c_chungju (barony became its own county)
+	culture = baekje
+	rite = avatamsaka
 	holding = city_holding
 
+	847.1.1 = {
+		rite = dhyana
+	}
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1282,8 +1557,14 @@
 }
 ####b_Goryeo_Yanggwan_Yeonsan
 9938 = { #GORYEO_YANGGWAN_YEONSAN
+	# culture/faith/rite copied from the capital of c_cheongju (barony became its own county)
+	culture = baekje
+	rite = avatamsaka
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1310,7 +1591,13 @@
 }
 ####b_Goryeo_Yanggwan_Seorim
 9940 = { #GORYEO_YANGGWAN_SEORIM
-	holding = none
+	# culture/faith/rite copied from the capital of c_cheongju (barony became its own county)
+	culture = baekje
+	rite = avatamsaka
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ###c_hongju
 ####b_Goryeo_Yanggwan_Buseong
@@ -1320,8 +1607,14 @@
 ### c_hongju
 
 9942 = { #GORYEO_YANGGWAN_BUSEONG
+	# culture/faith/rite copied from the capital of c_hongju (barony became its own county)
+	culture = baekje
+	rite = avatamsaka
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Yanggwan_Hongju
 9943 = { #GORYEO_YANGGWAN_HONGJU
@@ -1342,8 +1635,14 @@
 ### c_gongju
 
 9927 = { #GORYEO_YANGGWAN_CHEONAN
+	# culture/faith/rite copied from the capital of c_gongju (barony became its own county)
+	culture = baekje
+	rite = avatamsaka
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Yanggwan_Gongju
 9937 = { #GORYEO_YANGGWAN_GONGJU
@@ -1385,11 +1684,23 @@
 }
 ####b_Goryeo_Yanggwan_Nampo
 9941 = { #GORYEO_YANGGWAN_NAMPO
-	holding = none
+	# culture/faith/rite copied from the capital of c_gongju (barony became its own county)
+	culture = baekje
+	rite = avatamsaka
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Yanggwan_Yesan
 9944 = { #GORYEO_YANGGWAN_YESAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_gongju (barony became its own county)
+	culture = baekje
+	rite = avatamsaka
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 #k_goguryeo
 ##d_gwangju
@@ -1423,8 +1734,14 @@
 }
 ####b_Goryeo_Yanggwan_Jukju
 9947 = { #GORYEO_YANGGWAN_JUKJU
+	# culture/faith/rite copied from the capital of c_dangseong (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1439,7 +1756,13 @@
 }
 ####b_Goryeo_Yanggwan_Anseong
 9948 = { #GORYEO_YANGGWAN_ANSEONG
-	holding = none
+	# culture/faith/rite copied from the capital of c_dangseong (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 #k_baekje
 ##d_naju
@@ -1492,8 +1815,14 @@
 }
 ####b_Goryeo_Jeolla_Yeongam
 9950 = { #GORYEO_JEOLLA_YEONGAM
+	# culture/faith/rite copied from the capital of c_naju (barony became its own county)
+	culture = baekje
+	rite = dhyana
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1540,8 +1869,14 @@
 # c_jeonju
 
 9951 = { #GORYEO_JEOLLA_YEONGGWANG
+	# culture/faith/rite copied from the capital of c_jeonju (barony became its own county)
+	culture = baekje
+	rite = yogacara
 	holding = church_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1568,8 +1903,14 @@
 }
 ####b_Goryeo_Jeolla_Gangseong
 9952 = { #GORYEO_JEOLLA_GANGSEONG
+	# culture/faith/rite copied from the capital of c_jeonju (barony became its own county)
+	culture = baekje
+	rite = yogacara
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1667,12 +2008,24 @@
 }
 ####b_Goryeo_Jeolla_Donggang
 9955 = { #GORYEO_JEOLLA_DONGGANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_jangheung (barony became its own county)
+	culture = baekje
+	rite = dhyana
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Jeolla_Jindo
 9956 = { #GORYEO_JEOLLA_JINDO
+	# culture/faith/rite copied from the capital of c_jangheung (barony became its own county)
+	culture = baekje
+	rite = dhyana
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ##d_jeonju
 ###c_jillye
@@ -1683,7 +2036,13 @@
 ### c_jillye
 
 9957 = { #GORYEO_JEOLLA_JINDONG
-	holding = none
+	# culture/faith/rite copied from the capital of c_jillye (barony became its own county)
+	culture = baekje
+	rite = avatamsaka
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Jeolla_Jillye
 9958 = { #GORYEO_JEOLLA_JILLYE
@@ -1698,8 +2057,14 @@
 }
 ####b_Goryeo_Jeolla_Mupung
 9959 = { #GORYEO_JEOLLA_MUPUNG
+	# culture/faith/rite copied from the capital of c_jillye (barony became its own county)
+	culture = baekje
+	rite = avatamsaka
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ###c_namwon
 ####b_Goryeo_Jeolla_Jinan
@@ -1709,6 +2074,9 @@
 ### c_namwon
 
 9960 = { #GORYEO_JEOLLA_JINAN
+	# culture/faith/rite copied from the capital of c_namwon (barony became its own county)
+	culture = baekje
+	rite = dhyana
 	holding = city_holding
 	867.1.1 = {
 		province_size = 4
@@ -1732,6 +2100,9 @@
 			}
 		}
 
+	}
+	1000.1.1 = {
+		culture = goryeo
 	}
 	1066.1.1 = {
 		province_size = 2
@@ -1782,8 +2153,14 @@
 }
 ####b_Goryeo_Jeolla_Imsil
 9962 = { #GORYEO_JEOLLA_IMSIL
+	# culture/faith/rite copied from the capital of c_namwon (barony became its own county)
+	culture = baekje
+	rite = dhyana
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ##d_naju
 ###c_boseong
@@ -1794,8 +2171,14 @@
 ### c_boseong
 
 9963 = { #GORYEO_JEOLLA_SEUNGPYEONG
+	# culture/faith/rite copied from the capital of c_boseong (barony became its own county)
+	culture = baekje
+	rite = dhyana
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1832,7 +2215,13 @@
 }
 ####b_Goryeo_Jeolla_Namyang
 9965 = { #GORYEO_JEOLLA_NAMYANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_boseong (barony became its own county)
+	culture = baekje
+	rite = dhyana
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ###c_naju
 ####b_Goryeo_Jeolla_Neungseong
@@ -1842,9 +2231,14 @@
 ### c_neungseong
 
 9966 = { #GORYEO_JEOLLA_NEUNGSEONG
+	# culture/faith/rite copied from the capital of c_naju (barony became its own county)
+	culture = baekje
 	rite = avatamsaka
 	holding = castle_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1858,8 +2252,14 @@
 }
 ####b_Goryeo_Jeolla_Haeyang
 9967 = { #GORYEO_JEOLLA_HAEYANG
+	# culture/faith/rite copied from the capital of c_naju (barony became its own county)
+	culture = baekje
+	rite = dhyana
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1882,12 +2282,21 @@
 ### c_gyeongju
 
 9970 = { #GORYEO_GYEONGSANG_JANGGI
-	holding = none
+	# culture/faith/rite copied from the capital of c_gyeongju (barony became its own county)
+	culture = silla
+	rite = mahayana
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ##d_donggye
 ###c_myeongju
 ####b_Goryeo_Gyeongsang_Uljin
 9971 = { #GORYEO_GYEONGSANG_ULJIN
+	# culture/faith/rite copied from the capital of c_myeongju (barony became its own county)
+	culture = silla
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1895,6 +2304,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1928,7 +2340,13 @@
 ###c_gyeongju
 ####b_Goryeo_Gyeongsang_Yeju
 9972 = { #GORYEO_GYEONGSANG_YEJU
-	holding = none
+	# culture/faith/rite copied from the capital of c_gyeongju (barony became its own county)
+	culture = silla
+	rite = mahayana
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Gyeongsang_Gyeongju
 9973 = { #GORYEO_GYEONGSANG_GYEONGJU
@@ -2126,6 +2544,9 @@
 ### c_jinju
 
 9980 = { #GORYEO_GYEONGSANG_HADONG
+	# culture/faith/rite copied from the capital of c_jinju (barony became its own county)
+	culture = silla
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -2138,6 +2559,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2244,7 +2668,13 @@
 }
 ####b_Goryeo_Gyeongsang_Geoje
 9982 = { #GORYEO_GYEONGSANG_GEOJE
-	holding = none
+	# culture/faith/rite copied from the capital of c_jinju (barony became its own county)
+	culture = silla
+	rite = mahayana
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ###c_ulju
 ####b_Goryeo_Gyeongsang_Ulju
@@ -2319,10 +2749,19 @@
 }
 ####b_Goryeo_Gyeongsang_Gijang
 9975 = { #GORYEO_GYEONGSANG_GIJANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_ulju (barony became its own county)
+	culture = silla
+	rite = mahayana
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Gyeongsang_Milseong
 9976 = { #GORYEO_GYEONGSANG_MILSEONG
+	# culture/faith/rite copied from the capital of c_ulju (barony became its own county)
+	culture = silla
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -2333,6 +2772,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2361,10 +2803,19 @@
 ### c_andong
 
 9977 = { #GORYEO_GYEONGSANG_JAESAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_andong (barony became its own county)
+	culture = silla
+	rite = mu
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Gyeongsang_Sunan
 9978 = { #GORYEO_GYEONGSANG_SUNAN
+	# culture/faith/rite copied from the capital of c_andong (barony became its own county)
+	culture = silla
+	rite = mu
 	holding = city_holding
 
 	867.1.1 = {
@@ -2372,6 +2823,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2567,6 +3021,9 @@
 }
 ####b_Goryeo_Gyeongsang_Dain
 9985 = { #GORYEO_GYEONGSANG_DAIN
+	# culture/faith/rite copied from the capital of c_sangju (barony became its own county)
+	culture = silla
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -2580,6 +3037,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2610,7 +3070,13 @@
 }
 ####b_Goryeo_Gyeongsang_Giju
 9986 = { #GORYEO_GYEONGSANG_GIJU
-	holding = none
+	# culture/faith/rite copied from the capital of c_sangju (barony became its own county)
+	culture = silla
+	rite = mahayana
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ##d_jinju
 ###c_hamyang
@@ -2682,10 +3148,19 @@
 }
 ####b_Goryeo_Gyeongsang_Geochang
 9988 = { #GORYEO_GYEONGSANG_GEOCHANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_hamyang (barony became its own county)
+	culture = silla
+	rite = mu
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Gyeongsang_Gyeongsanbu
 9989 = { #GORYEO_GYEONGSANG_GYEONGSANBU
+	# culture/faith/rite copied from the capital of c_hamyang (barony became its own county)
+	culture = silla
+	rite = mu
 	holding = city_holding
 
 	867.1.1 = {
@@ -2693,6 +3168,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2718,6 +3196,9 @@
 }
 ####b_Goryeo_Gyeongsang_Hapcheon
 9990 = { #GORYEO_GYEONGSANG_HAPCHEON
+	# culture/faith/rite copied from the capital of c_hamyang (barony became its own county)
+	culture = silla
+	rite = mu
 	holding = church_holding
 
 	867.1.1 = {
@@ -2725,6 +3206,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2821,6 +3305,9 @@
 }
 ####b_Goryeo_Gyeongsang_Gaeryeong
 9992 = { #GORYEO_GYEONGSANG_GAERYEONG
+	# culture/faith/rite copied from the capital of c_ilseon (barony became its own county)
+	culture = silla
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -2834,6 +3321,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2859,7 +3349,13 @@
 }
 ####b_Goryeo_Gyeongsang_Yeongju
 9993 = { #GORYEO_GYEONGSANG_YEONGJU
-	holding = none
+	# culture/faith/rite copied from the capital of c_ilseon (barony became its own county)
+	culture = silla
+	rite = mahayana
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ##d_jinju
 ###c_guemju
@@ -2870,6 +3366,9 @@
 ### c_guemju
 
 9994 = { #GORYEO_GYEONGSANG_YEONGSAN
+	# culture/faith/rite copied from the capital of c_guemju (barony became its own county)
+	culture = silla
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -2877,6 +3376,9 @@
 		}
 	}
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2999,8 +3501,14 @@
 }
 ####b_Goryeo_Gyoju_Yanggu
 9872 = { #GORYEO_GYOJU_YANGGU
+	# culture/faith/rite copied from the capital of c_inje (barony became its own county)
+	culture = goguryeo
+	rite = mu
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ###c_gyoju
 ####b_Goryeo_Gyoju_Gyoju
@@ -3033,8 +3541,14 @@
 }
 ####b_Goryeo_Gyoju_Geumseong
 9874 = { #GORYEO_GYOJU_GEUMSEONG
+	# culture/faith/rite copied from the capital of c_gyoju (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
 	holding = church_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -3049,8 +3563,14 @@
 }
 ####b_Goryeo_Gyoju_Nangcheon
 9875 = { #GORYEO_GYOJU_NANGCHEON
+	# culture/faith/rite copied from the capital of c_gyoju (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -3071,16 +3591,34 @@
 ### c_dongju
 
 9876 = { #GORYEO_GYOJU_PYEONGGANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_dongju (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Gyoju_Icheon
 9877 = { #GORYEO_GYOJU_ICHEON
-	holding = none
+	# culture/faith/rite copied from the capital of c_dongju (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Gyoju_Anhyeop
 9878 = { #GORYEO_GYOJU_ANHYEOP
+	# culture/faith/rite copied from the capital of c_dongju (barony became its own county)
+	culture = goguryeo
+	rite = avatamsaka
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Gyoju_Dongju
 9879 = { #GORYEO_GYOJU_DONGJU
@@ -3134,8 +3672,14 @@
 }
 ####b_Goryeo_Gyoju_Hoengcheon
 9881 = { #GORYEO_GYOJU_HOENGCHEON
+	# culture/faith/rite copied from the capital of c_chunju (barony became its own county)
+	culture = goguryeo
+	rite = mu
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3162,7 +3706,13 @@
 }
 ####b_Goryeo_Gyoju_Hongcheon
 9882 = { #GORYEO_GYOJU_HONGCHEON
-	holding = none
+	# culture/faith/rite copied from the capital of c_chunju (barony became its own county)
+	culture = goguryeo
+	rite = mu
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ##d_bukgye
 ###c_yeongwon
@@ -3194,7 +3744,13 @@
 }
 ####b_Goryeo_Bukgye_Maengju
 9886 = { #GORYEO_BUKGYE_MAENGJU
-	holding = none
+	# culture/faith/rite copied from the capital of c_yeongwon (barony became its own county)
+	culture = goguryeo
+	rite = mu
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ##d_yukju
 ###c_jangjeong
@@ -3226,8 +3782,14 @@
 }
 ####b_Goryeo_Bukgye_Sakju
 9888 = { #GORYEO_BUKGYE_SAKJU
+	# culture/faith/rite copied from the capital of c_jangjeong (barony became its own county)
+	culture = goguryeo
+	rite = mu
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -3242,7 +3804,13 @@
 }
 ####b_FIC_EMan_Bao
 12454 = { #FIC_EMAN_BAO
-	holding = none
+	# culture/faith/rite copied from the capital of c_jangjeong (barony became its own county)
+	culture = goguryeo
+	rite = mu
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ###c_uiju
 ####b_Goryeo_Bukgye_Uiju
@@ -3288,9 +3856,17 @@
 }
 ####b_Goryeo_Bukgye_Cheolju
 9890 = { #GORYEO_BUKGYE_CHEOLJU
+	# culture/faith/rite copied from the capital of c_uiju (barony became its own county)
+	culture = goguryeo
+	rite = vinaya
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+		rite = avatamsaka
+	}
 	1066.1.1 = {
+		rite = avatamsaka
 		districts = {
 			district = {
 				type = city_holding_district
@@ -3348,8 +3924,18 @@
 }
 ####b_Goryeo_Bukgye_Seonju
 9892 = { #GORYEO_BUKGYE_SEONJU
+	# culture/faith/rite copied from the capital of c_gwiju (barony became its own county)
+	culture = goguryeo
+	rite = vinaya
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+		rite = avatamsaka
+	}
+	1066.1.1 = {
+		rite = avatamsaka
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -3364,7 +3950,17 @@
 }
 ####b_Goryeo_Bukgye_Gaju
 9893 = { #GORYEO_BUKGYE_GAJU
-	holding = none
+	# culture/faith/rite copied from the capital of c_gwiju (barony became its own county)
+	culture = goguryeo
+	rite = vinaya
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+		rite = avatamsaka
+	}
+	1066.1.1 = {
+		rite = avatamsaka
+	}
 }
 ###c_taeju
 ####b_Goryeo_Bukgye_Taeju
@@ -3400,8 +3996,18 @@
 }
 ####b_Goryeo_Bukgye_Sukju
 9895 = { #GORYEO_BUKGYE_SUKJU
+	# culture/faith/rite copied from the capital of c_taeju (barony became its own county)
+	culture = goguryeo
+	rite = vinaya
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+		rite = avatamsaka
+	}
+	1066.1.1 = {
+		rite = avatamsaka
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -3416,7 +4022,17 @@
 }
 ####b_Goryeo_Bukgye_Wiju
 9896 = { #GORYEO_BUKGYE_WIJU
-	holding = none
+	# culture/faith/rite copied from the capital of c_taeju (barony became its own county)
+	culture = goguryeo
+	rite = vinaya
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+		rite = avatamsaka
+	}
+	1066.1.1 = {
+		rite = avatamsaka
+	}
 }
 ##d_bukgye
 ###c_seogyeong
@@ -3427,13 +4043,31 @@
 # c_seogyeong
 
 9897 = { #GORYEO_BUKGYE_SAMHWA
-	holding = none
+	# culture/faith/rite copied from the capital of c_seogyeong (barony became its own county)
+	culture = goguryeo
+	rite = vinaya
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+		rite = avatamsaka
+	}
+	1066.1.1 = {
+		rite = avatamsaka
+	}
 }
 ####b_Goryeo_Bukgye_Yonggang
 9898 = { #GORYEO_BUKGYE_YONGGANG
+	# culture/faith/rite copied from the capital of c_seogyeong (barony became its own county)
+	culture = goguryeo
+	rite = vinaya
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+		rite = avatamsaka
+	}
 	1066.1.1 = {
+		rite = avatamsaka
 		districts = {
 			district = {
 				type = city_holding_district
@@ -3503,7 +4137,17 @@
 }
 ####b_Goryeo_Bukgye_Tonghae
 9900 = { #GORYEO_BUKGYE_TONGHAE
-	holding = none
+	# culture/faith/rite copied from the capital of c_seogyeong (barony became its own county)
+	culture = goguryeo
+	rite = vinaya
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+		rite = avatamsaka
+	}
+	1066.1.1 = {
+		rite = avatamsaka
+	}
 }
 ###c_seongju
 ####b_Goryeo_Bukgye_Jaju
@@ -3513,7 +4157,13 @@
 ### c_seongju
 
 9901 = { #GORYEO_BUKGYE_JAJU
-	holding = none
+	# culture/faith/rite copied from the capital of c_seongju (barony became its own county)
+	culture = goguryeo
+	rite = mu
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }
 ####b_Goryeo_Bukgye_Seongju
 9902 = { #GORYEO_BUKGYE_SEONGJU
@@ -3538,8 +4188,14 @@
 }
 ####b_Goryeo_Bukgye_Yangam
 9903 = { #GORYEO_BUKGYE_YANGAM
+	# culture/faith/rite copied from the capital of c_seongju (barony became its own county)
+	culture = goguryeo
+	rite = mu
 	holding = city_holding
 
+	1000.1.1 = {
+		culture = goryeo
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -3554,5 +4210,11 @@
 }
 ####b_Goryeo_Bukgye_Isan
 9904 = { #GORYEO_BUKGYE_ISAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_seongju (barony became its own county)
+	culture = goguryeo
+	rite = mu
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = goryeo
+	}
 }

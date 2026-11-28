@@ -51,6 +51,8 @@
 ###c_kwararafa
 ####b_wukari
 6523 = { #WUKARI
+	# culture/faith/rite copied from the capital of c_kwararafa (barony became its own county)
+	culture = hausa
 	rite = west_african_bori_pagan
 
 	# Misc
@@ -60,6 +62,8 @@
 ###c_keffi
 ####b_wase
 6524 = { #WASE
+	# culture/faith/rite copied from the capital of c_keffi (barony became its own county)
+	culture = nupe
 	rite = west_african_bori_pagan
 
 	# Misc
@@ -69,6 +73,8 @@
 ###c_kwararafa
 ####b_muri
 6525 = { #MURI
+	# culture/faith/rite copied from the capital of c_kwararafa (barony became its own county)
+	culture = hausa
 	rite = west_african_bori_pagan
 
 	# Misc
@@ -78,6 +84,8 @@
 ###c_bauchi
 ####b_durum
 6530 = { #DURUM
+	# culture/faith/rite copied from the capital of c_bauchi (barony became its own county)
+	culture = hausa
 	rite = west_african_bori_pagan
 
 	# Misc
@@ -86,6 +94,9 @@
 }
 ####b_jos
 6531 = { #JOS
+	# culture/faith/rite copied from the capital of c_bauchi (barony became its own county)
+	culture = hausa
+	rite = west_african_bori_pagan
 
 	# Misc
 
@@ -137,6 +148,8 @@
 ###c_opanda
 ####b_nok
 6546 = { #NOK
+	# culture/faith/rite copied from the capital of c_opanda (barony became its own county)
+	culture = nupe
 	rite = west_african_bori_pagan
 
 	# Misc
@@ -146,6 +159,8 @@
 ###c_nupe
 ####b_bida
 6548 = { #BIDA
+	# culture/faith/rite copied from the capital of c_nupe (barony became its own county)
+	culture = nupe
 	rite = west_african_bori_pagan
 
 	# Misc
@@ -156,6 +171,9 @@
 ###c_igala
 ####b_ibah
 8108 = { #IBAH
+	# culture/faith/rite copied from the capital of c_igala (barony became its own county)
+	culture = igbo
+	rite = west_african_orisha_pagan
 
 
 }
@@ -227,6 +245,9 @@
 ###c_yauri
 ####b_ulaira
 6905 = { #ULAIRA
+	# culture/faith/rite copied from the capital of c_yauri (barony became its own county)
+	culture = hausa
+	rite = west_african_bori_pagan
 
 
 }
@@ -235,11 +256,17 @@
 ###c_nupe
 ####b_kulfo
 6906 = { #KULFO
+	# culture/faith/rite copied from the capital of c_nupe (barony became its own county)
+	culture = nupe
+	rite = west_african_bori_pagan
 
 
 }
 ####b_kutigi
 6907 = { #KUTIGI
+	# culture/faith/rite copied from the capital of c_nupe (barony became its own county)
+	culture = nupe
+	rite = west_african_bori_pagan
 
 
 }
@@ -300,6 +327,9 @@
 }
 ####b_gbajigbo
 6909 = { #GBAJIGBO
+	# culture/faith/rite copied from the capital of c_nupe (barony became its own county)
+	culture = nupe
+	rite = west_african_bori_pagan
 
 
 }
@@ -308,11 +338,17 @@
 ###c_ilorin
 ####b_tada
 6910 = { #TADA
+	# culture/faith/rite copied from the capital of c_ilorin (barony became its own county)
+	culture = yoruba
+	rite = west_african_orisha_pagan
 
 
 }
 ####b_jebba
 6913 = { #JEBBA
+	# culture/faith/rite copied from the capital of c_ilorin (barony became its own county)
+	culture = yoruba
+	rite = west_african_orisha_pagan
 
 
 }
@@ -321,11 +357,17 @@
 ###c_bussa
 ####b_kaiama
 6914 = { #KAIAMA
+	# culture/faith/rite copied from the capital of c_bussa (barony became its own county)
+	culture = sorko
+	rite = west_african_orisha_pagan
 
 
 }
 ####b_moshi
 6927 = { #MOSHI
+	# culture/faith/rite copied from the capital of c_bussa (barony became its own county)
+	culture = sorko
+	rite = west_african_orisha_pagan
 
 
 }
@@ -334,6 +376,9 @@
 ###c_kyadya
 ####b_kakanda
 8078 = { #KAKANDA
+	# culture/faith/rite copied from the capital of c_kyadya (barony became its own county)
+	culture = nupe
+	rite = west_african_bori_pagan
 
 
 }
@@ -342,12 +387,18 @@
 ###c_igbomina
 ####b_giragi
 8083 = { #GIRAGI
+	# culture/faith/rite copied from the capital of c_igbomina (barony became its own county)
+	culture = yoruba
+	rite = west_african_orisha_pagan
 
 
 }
 ###c_yagba
 ####b_yagba
 8084 = { #YAGBA
+	# culture/faith/rite copied from the capital of c_yagba (barony became its own county)
+	culture = yoruba
+	rite = west_african_orisha_pagan
 
 
 }
@@ -395,6 +446,9 @@
 ###c_opanda
 ####b_lower_guara
 8100 = { #LOWER_GUARA
+	# culture/faith/rite copied from the capital of c_opanda (barony became its own county)
+	culture = nupe
+	rite = west_african_bori_pagan
 
 
 }
@@ -455,6 +509,9 @@
 }
 ####b_opanda
 8102 = { #OPANDA
+	# culture/faith/rite copied from the capital of c_opanda (barony became its own county)
+	culture = nupe
+	rite = west_african_bori_pagan
 
 
 }
@@ -499,16 +556,25 @@
 }
 ####b_taruga
 6547 = { #TARUGA
-	holding = none
+	# culture/faith/rite copied from the capital of c_guwari (barony became its own county)
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_minna
 6549 = { #MINNA
-	holding = none
+	# culture/faith/rite copied from the capital of c_guwari (barony became its own county)
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_kwararafa
 ###c_keffi
 ####b_moda
 8104 = { #MODA
+	# culture/faith/rite copied from the capital of c_keffi (barony became its own county)
+	culture = nupe
+	rite = west_african_bori_pagan
 
 
 }
@@ -559,6 +625,9 @@
 ###c_bauchi
 ####b_gbagye
 8106 = { #GBAGYE
+	# culture/faith/rite copied from the capital of c_bauchi (barony became its own county)
+	culture = hausa
+	rite = west_african_bori_pagan
 
 
 }
@@ -616,6 +685,9 @@
 ###c_igala
 ####b_east_igala
 8113 = { #EAST_IGALA
+	# culture/faith/rite copied from the capital of c_igala (barony became its own county)
+	culture = igbo
+	rite = west_african_orisha_pagan
 
 
 }
@@ -628,6 +700,9 @@
 ###c_ijaw
 ####b_okrika
 8116 = { #OKRIKA
+	# culture/faith/rite copied from the capital of c_ijaw (barony became its own county)
+	culture = edo
+	rite = west_african_orisha_pagan
 
 
 }
@@ -689,21 +764,33 @@
 }
 ####b_chukwu
 8118 = { #CHUKWU
+	# culture/faith/rite copied from the capital of c_ibibo (barony became its own county)
+	culture = igbo
+	rite = west_african_orisha_pagan
 
 
 }
 ###c_idoma
 ####b_abakaliki
 8109 = { #ABAKALIKI
-	holding = none
+	# culture/faith/rite copied from the capital of c_idoma (barony became its own county)
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_uburu
 8119 = { #UBURU
+	# culture/faith/rite copied from the capital of c_idoma (barony became its own county)
+	culture = igbo
+	rite = west_african_orisha_pagan
 
 
 }
 ####b_otukpo
 8120 = { #OTUKPO
+	# culture/faith/rite copied from the capital of c_idoma (barony became its own county)
+	culture = igbo
+	rite = west_african_orisha_pagan
 
 
 }
@@ -748,6 +835,9 @@
 ###c_ibibo
 ####b_bende
 8122 = { #BENDE
+	# culture/faith/rite copied from the capital of c_ibibo (barony became its own county)
+	culture = igbo
+	rite = west_african_orisha_pagan
 
 
 }

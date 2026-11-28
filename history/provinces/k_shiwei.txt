@@ -13,15 +13,33 @@
 }
 ####b_FIC_Mong_Xisaiyin
 11571 = { #FIC_MONG_XISAIYIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_zhongcheziguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ####b_FIC_Mong_Beiheisha
 11577 = { #FIC_MONG_BEIHEISHA
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_zhongcheziguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ####b_FIC_Mong_Nanchezi
 11576 = { #FIC_MONG_NANCHEZI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_zhongcheziguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ###c_SW_dongcheziguo
 ####b_FIC_Mong_Jiasaihe
@@ -36,15 +54,33 @@
 }
 ####b_FIC_Mong_Dongheisha
 11573 = { #FIC_MONG_DONGHEISHA
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_dongcheziguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ####b_FIC_Mong_Chezier
 11574 = { #FIC_MONG_CHEZIER
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_dongcheziguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ####b_FIC_Mong_Kharulagai
 11575 = { #FIC_MONG_KHARULAGAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_dongcheziguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ###c_SW_hulunbuir
 ####b_FIC_Mong_Oyuhulun
@@ -59,15 +95,33 @@
 }
 ####b_FIC_Mong_Khailangol
 11624 = { #FIC_MONG_KHAILANGOL
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_hulunbuir (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ####b_FIC_Mong_Kharbuir
 11625 = { #FIC_MONG_KHARBUIR
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_hulunbuir (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ####b_FIC_Mong_Khalkagol
 11626 = { #FIC_MONG_KHALKAGOL
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_hulunbuir (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ###c_SW_hongxingan
 ####b_Liao_Wuzhou
@@ -82,15 +136,33 @@
 }
 ####b_FIC_Liao_Liquan
 11723 = { #FIC_LIAO_LIQUAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_hongxingan (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ####b_FIC_Liao_Wuluan
 11722 = { #FIC_LIAO_WULUAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_hongxingan (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ####b_FIC_Amur_Shangwulu
 11656 = { #FIC_AMUR_SHANGWULU
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_hongxingan (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ##d_SW_dashiweiguo
 ###c_SW_mengwuo
@@ -106,15 +178,33 @@
 }
 ####b_FIC_Mong_Kamaraekh
 11611 = { #FIC_MONG_KAMARAEKH
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_mengwuo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ####b_FIC_Mong_Ilkuriuul
 11612 = { #FIC_MONG_ILKURIUUL
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_mengwuo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ####b_FIC_Mong_Xiailehuli
 11613 = { #FIC_MONG_XIAILEHULI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_mengwuo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ###c_SW_heiergun
 ####b_FIC_Mong_Huraalin
@@ -129,11 +219,23 @@
 }
 ####b_FIC_Mong_Oyuulvzar
 11606 = { #FIC_MONG_OYUULVZAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_heiergun (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ####b_FIC_Mong_Emurgol
 11607 = { #FIC_MONG_EMURGOL
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_heiergun (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ###c_SW_pibeihe
 ####b_Mong_Pibeihe
@@ -148,11 +250,23 @@
 }
 ####b_FIC_Mong_Genhegol
 11620 = { #FIC_MONG_GENHEGOL
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_pibeihe (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ####b_FIC_Mong_Olanuur
 11621 = { #FIC_MONG_OLANUUR
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_pibeihe (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ###c_SW_ergunia
 ####b_FIC_Mong_Telburgol
@@ -167,11 +281,23 @@
 }
 ####b_FIC_Mong_Gangoluul
 11617 = { #FIC_MONG_GANGOLUUL
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_ergunia (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ####b_FIC_Mong_Nyurgol
 11618 = { #FIC_MONG_NYURGOL
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_ergunia (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ###c_SW_hailar
 ####b_FIC_Mong_Hailargol
@@ -186,11 +312,23 @@
 }
 ####b_FIC_Mong_Gaoxuanya
 11614 = { #FIC_MONG_GAOXUANYA
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_hailar (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ####b_FIC_Mong_Hailarekh
 11615 = { #FIC_MONG_HAILAREKH
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_hailar (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = mongol
+	}
 }
 ##d_SW_lingxiguo
 ###c_SW_lingxiguo
@@ -203,11 +341,17 @@
 }
 ####b_FIC_Amur_Yuancao
 11629 = { #FIC_AMUR_YUANCAO
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_lingxiguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Hurka
 11630 = { #FIC_AMUR_HURKA
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_lingxiguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_SW_heiheguo
 ####b_FIC_Amur_Beihelin
@@ -219,11 +363,17 @@
 }
 ####b_FIC_Amur_Humari
 11628 = { #FIC_AMUR_HUMARI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_heiheguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Mong_Banouhe
 11610 = { #FIC_MONG_BANOUHE
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_heiheguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_SW_powoguo
 ####b_FIC_Amur_Jiapowo
@@ -235,15 +385,24 @@
 }
 ####b_FIC_Amur_Iskenhe
 11633 = { #FIC_AMUR_ISKENHE
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_powoguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Ganyijiang
 11634 = { #FIC_AMUR_GANYIJIANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_powoguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Ganhejiang
 11635 = { #FIC_AMUR_GANHEJIANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_powoguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_SW_qingxingan
 ###c_SW_huangtouguo
@@ -256,11 +415,17 @@
 }
 ####b_FIC_Amur_Caoqiu
 11639 = { #FIC_AMUR_CAOQIU
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_huangtouguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Ganheyang
 11637 = { #FIC_AMUR_GANHEYANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_huangtouguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_SW_xinghuangtou
 ####b_FIC_Amur_Xinener
@@ -272,7 +437,10 @@
 }
 ####b_FIC_Amur_Xinganling
 11641 = { #FIC_AMUR_XINGANLING
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_xinghuangtou (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_SW_nabeiguo
 ####b_FIC_Amur_Zhongnenjiang
@@ -284,15 +452,24 @@
 }
 ####b_FIC_Amur_Baihetudi
 11646 = { #FIC_AMUR_BAIHETUDI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_nabeiguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Jindiaotudi
 11645 = { #FIC_AMUR_JINDIAOTUDI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_nabeiguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Bailangtudi
 11644 = { #FIC_AMUR_BAILANGTUDI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_nabeiguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_SW_xingnabei
 ####b_FIC_Amur_Xianbeishan
@@ -304,7 +481,10 @@
 }
 ####b_FIC_Amur_Gaocaoer
 11643 = { #FIC_AMUR_GAOCAOER
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_xingnabei (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_SW_luotuoguo
 ####b_FIC_Amur_Jialuotuo
@@ -316,15 +496,24 @@
 }
 ####b_FIC_Amur_Jinshujiang
 11649 = { #FIC_AMUR_JINSHUJIANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_luotuoguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Yalujiang
 11648 = { #FIC_AMUR_YALUJIANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_luotuoguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Nendadu
 11651 = { #FIC_AMUR_NENDADU
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_luotuoguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_SW_ruzheguo
 ###c_SW_jiqin_hari
@@ -337,15 +526,24 @@
 }
 ####b_FIC_Amur_Jiaruzhe
 11658 = { #FIC_AMUR_JIARUZHE
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_jiqin_hari (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Xuduohubo
 11659 = { #FIC_AMUR_XUDUOHUBO
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_jiqin_hari (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Nenshidi
 11667 = { #FIC_AMUR_NENSHIDI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_jiqin_hari (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_SW_ruzhejiang
 ####b_FIC_Amur_Ruzhejiang
@@ -357,11 +555,17 @@
 }
 ####b_FIC_Amur_Dalukou
 11660 = { #FIC_AMUR_DALUKOU
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_ruzhejiang (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Heyucun
 11662 = { #FIC_AMUR_HEYUCUN
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_ruzhejiang (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_SW_dongruzhe
 ####b_FIC_Amur_Fanlinan
@@ -373,11 +577,17 @@
 }
 ####b_FIC_Amur_Pilutidu
 11663 = { #FIC_AMUR_PILUTIDU
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_dongruzhe (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Nenshuide
 11666 = { #FIC_AMUR_NENSHUIDE
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_dongruzhe (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_SW_puyudao
 ###c_SW_puyuzhou
@@ -390,15 +600,24 @@
 }
 ####b_FIC_Amur_Xipuyu
 11670 = { #FIC_AMUR_XIPUYU
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_puyuzhou (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Fulunshan
 11672 = { #FIC_AMUR_FULUNSHAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_puyuzhou (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Yemaotudi
 11673 = { #FIC_AMUR_YEMAOTUDI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_puyuzhou (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_SW_damoguo
 ####b_Amur_Mergen
@@ -410,15 +629,24 @@
 }
 ####b_FIC_Amur_Xijiadamo
 11678 = { #FIC_AMUR_XIJIADAMO
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_damoguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Xiaoqiu
 11679 = { #FIC_AMUR_XIAOQIU
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_damoguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Luhean
 11677 = { #FIC_AMUR_LUHEAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_damoguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_SW_shanbeiguo
 ####b_FIC_Amur_Jiashanbei
@@ -430,15 +658,24 @@
 }
 ####b_FIC_Amur_Dongweian
 11681 = { #FIC_AMUR_DONGWEIAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_shanbeiguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Nemorjiang
 11668 = { #FIC_AMUR_NEMORJIANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_shanbeiguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Jinshuhe
 11669 = { #FIC_AMUR_JINSHUHE
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_shanbeiguo (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_SW_heilonghean
 ####b_FIC_Amur_Heisenlin
@@ -450,11 +687,17 @@
 }
 ####b_FIC_Amur_Linyuan
 11675 = { #FIC_AMUR_LINYUAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_heilonghean (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_FIC_Amur_Yuanlin
 11676 = { #FIC_AMUR_YUANLIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_heilonghean (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_SW_sushenguo
 ###c_SW_suihua
@@ -471,15 +714,36 @@
 }
 ####b_FIC_Amur_Lindu
 11689 = { #FIC_AMUR_LINDU
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_suihua (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+		rite = shamanism
+	}
 }
 ####b_FIC_Amur_Yingcao
 11698 = { #FIC_AMUR_YINGCAO
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_suihua (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+		rite = shamanism
+	}
 }
 ####b_FIC_Amur_Yingsenlin
 11684 = { #FIC_AMUR_YINGSENLIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_suihua (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+		rite = shamanism
+	}
 }
 ###c_SW_heilonglin
 ####b_FIC_Amur_Heilonglin
@@ -494,7 +758,13 @@
 }
 ####b_FIC_Amur_Longcaoan
 11687 = { #FIC_AMUR_LONGCAOAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_heilonglin (barony became its own county)
+	culture = mohe
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = shiwei
+	}
 }
 ###c_SW_lupingyuan
 ####b_FIC_Amur_Lupingyuan
@@ -511,11 +781,25 @@
 }
 ####b_FIC_Amur_Yemantudi
 11685 = { #FIC_AMUR_YEMANTUDI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_lupingyuan (barony became its own county)
+	culture = mohe
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+		rite = shamanism
+	}
 }
 ####b_FIC_Amur_Yerencao
 11686 = { #FIC_AMUR_YERENCAO
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_lupingyuan (barony became its own county)
+	culture = mohe
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+		rite = shamanism
+	}
 }
 ###c_SW_fancao
 ####b_FIC_Amur_Fancao
@@ -531,11 +815,25 @@
 }
 ####b_FIC_Amur_Erliuyu
 11700 = { #FIC_AMUR_ERLIUYU
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_fancao (barony became its own county)
+	culture = mohe
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+		rite = shamanism
+	}
 }
 ####b_FIC_Amur_Cangcao
 11701 = { #FIC_AMUR_CANGCAO
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_fancao (barony became its own county)
+	culture = mohe
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+		rite = shamanism
+	}
 }
 ###c_SW_gonghejiang
 ####b_FIC_Amur_Gonghejiang
@@ -551,5 +849,12 @@
 }
 ####b_FIC_Amur_Dasenlin
 11664 = { #FIC_AMUR_DASENLIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_SW_gonghejiang (barony became its own county)
+	culture = shiwei
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = jurchen
+		rite = shamanism
+	}
 }

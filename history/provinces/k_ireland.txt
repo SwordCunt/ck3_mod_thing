@@ -115,10 +115,26 @@
 }
 ####b_wicklow
 29 = { #WICKLOW
-	holding = none
+	# culture/faith/rite copied from the capital of c_dublin (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
+	850.1.1 = {
+		culture = norse
+		rite = norse_pagan
+	}
+	950.1.1 = {
+		culture = norse_gael
+	}
 	988.1.1 = {
 		holding = city_holding
+	}
+	1000.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -129,7 +145,11 @@
 		}
 	}
 
+	1169.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
+		culture = norse_gael
 		districts = {
 			district = {
 				type = city_holding_district
@@ -148,13 +168,29 @@
 }
 ####b_kildare
 30 = { #KILDARE
+	# culture/faith/rite copied from the capital of c_dublin (barony became its own county)
+	culture = irish
+	rite = roman_rite
 	holding = church_holding
 
+	850.1.1 = {
+		culture = norse
+		rite = norse_pagan
+	}
 	867.1.1 = {
 		districts = {
 		}
 	}
 
+	950.1.1 = {
+		culture = norse_gael
+	}
+	1000.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -175,7 +211,11 @@
 		}
 	}
 
+	1169.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
+		culture = norse_gael
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -198,14 +238,52 @@
 }
 ####b_trim
 31 = { #TRIM
-	holding = none
+	# culture/faith/rite copied from the capital of c_dublin (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	850.1.1 = {
+		culture = norse
+		rite = norse_pagan
+	}
+	950.1.1 = {
+		culture = norse_gael
+	}
+	1000.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1169.1.1 = {
+		rite = roman_rite
+	}
+	1178.1.1 = {
+		culture = norse_gael
+	}
 }
 ####b_drogheda
 32 = { #DROGHEDA
-	holding = none
+	# culture/faith/rite copied from the capital of c_dublin (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
+	850.1.1 = {
+		culture = norse
+		rite = norse_pagan
+	}
 	910.1.1 = {
 		holding = city_holding
+	}
+	950.1.1 = {
+		culture = norse_gael
+	}
+	1000.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -222,7 +300,11 @@
 		}
 	}
 
+	1169.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
+		culture = norse_gael
 		districts = {
 			district = {
 				type = city_holding_district
@@ -316,6 +398,9 @@
 }
 ####b_birr
 33 = { #BIRR
+	# culture/faith/rite copied from the capital of c_athlone (barony became its own county)
+	culture = irish
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -358,10 +443,19 @@
 		}
 	}
 
+	1185.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_uisneach
 36 = { #UISNEACH
-	holding = none
+	# culture/faith/rite copied from the capital of c_athlone (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1185.1.1 = {
+		rite = roman_rite
+	}
 }
 ##d_ulster
 ###c_ulster
@@ -435,7 +529,10 @@
 }
 ####b_slemish
 13 = { #SLEMISH
-	holding = none
+	# culture/faith/rite copied from the capital of c_ulster (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
 	1000.1.1 = {
 		holding = church_holding
@@ -469,10 +566,16 @@
 		}
 	}
 
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_carrickfergus
 14 = { #CARRICKFERGUS
-	holding = none
+	# culture/faith/rite copied from the capital of c_ulster (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
 	1000.1.1 = {
 		holding = city_holding
@@ -511,9 +614,15 @@
 		}
 	}
 
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_bangor
 8741 = { #BANGOR
+	# culture/faith/rite copied from the capital of c_ulster (barony became its own county)
+	culture = irish
+	rite = roman_rite
 	#Important monastic center
 	holding = church_holding
 
@@ -524,7 +633,10 @@
 	}
 
 	958.1.1 = {
-		holding = none
+		holding = castle_holding # formerly empty
+	}
+	1200.1.1 = {
+		rite = roman_rite
 	}
 }
 ###c_oriel
@@ -605,6 +717,9 @@
 }
 ####b_armagh
 17 = { #ARMAGH
+	# culture/faith/rite copied from the capital of c_oriel (barony became its own county)
+	culture = irish
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -650,10 +765,16 @@
 		}
 	}
 
+	1189.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_ardee
 19 = { #ARDEE
-	holding = none
+	# culture/faith/rite copied from the capital of c_oriel (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
 	1000.1.1 = {
 		holding = city_holding
@@ -692,14 +813,29 @@
 		}
 	}
 
+	1189.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_clogher
 8742 = { #CLOGHER
-	holding = none
+	# culture/faith/rite copied from the capital of c_oriel (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1189.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_dungannon
 8743 = { #DUNGANNON
-	holding = none
+	# culture/faith/rite copied from the capital of c_oriel (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1189.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_ailech
 ####b_donegal
@@ -779,6 +915,9 @@
 }
 ####b_raphoe
 10 = { #RAPHOE
+	# culture/faith/rite copied from the capital of c_ailech (barony became its own county)
+	culture = irish
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -815,10 +954,16 @@
 		}
 	}
 
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_fahan
 11 = { #FAHAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_ailech (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
 	988.1.1 = {
 		holding = church_holding
@@ -860,10 +1005,16 @@
 		}
 	}
 
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_derry
 12 = { #DERRY
-	holding = none
+	# culture/faith/rite copied from the capital of c_ailech (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
 	867.1.1 = {
 		province_size = 1
@@ -909,6 +1060,9 @@
 			}
 		}
 
+	}
+	1200.1.1 = {
+		rite = roman_rite
 	}
 }
 ##d_connacht
@@ -986,11 +1140,20 @@
 }
 ####b_athenry
 23 = { #ATHENRY
-	holding = none
+	# culture/faith/rite copied from the capital of c_connacht (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_tuam
 8746 = { #TUAM
-	holding = none
+	# culture/faith/rite copied from the capital of c_connacht (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
 	988.1.1 = {
 		holding = city_holding
@@ -1027,10 +1190,19 @@
 		}
 	}
 
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_da_chainoc
 8747 = { #DA_CHAINOC (Fortress that can be found on old maps of the region in medieval times)
-	holding = none
+	# culture/faith/rite copied from the capital of c_connacht (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_mayo
 ####b_cruachu
@@ -1102,11 +1274,20 @@
 }
 ####b_castlebar
 21 = { #CASTLEBAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_mayo (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_sligo
 22 = { #SLIGO
-	holding = none
+	# culture/faith/rite copied from the capital of c_mayo (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
 	988.1.1 = {
 		holding = city_holding
@@ -1142,9 +1323,15 @@
 		}
 	}
 
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_killala
 8748 = { #KILLALA (Church founded here in the Vth century)
+	# culture/faith/rite copied from the capital of c_mayo (barony became its own county)
+	culture = irish
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -1181,6 +1368,9 @@
 		}
 	}
 
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_breifne
 ####b_dromahair
@@ -1256,11 +1446,17 @@
 }
 ####b_belcoo
 25 = { #BELCOO
-	holding = none
+	# culture/faith/rite copied from the capital of c_breifne (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 }
 ####b_longford
 26 = { #LONGFORD
-	holding = none
+	# culture/faith/rite copied from the capital of c_breifne (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
 	988.1.1 = {
 		holding = city_holding
@@ -1297,11 +1493,17 @@
 }
 ####b_cavan
 27 = { #CAVAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_breifne (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 }
 ####b_adragh
 8744 = { #ADRAGH
-	holding = none
+	# culture/faith/rite copied from the capital of c_breifne (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 }
 ##d_leinster
 ###c_leinster
@@ -1386,10 +1588,19 @@
 }
 ####b_enniscorthy
 38 = { #ENNISCORTHY
-	holding = none
+	# culture/faith/rite copied from the capital of c_leinster (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1169.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_ferns
 39 = { #FERNS
+	# culture/faith/rite copied from the capital of c_leinster (barony became its own county)
+	culture = irish
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -1413,6 +1624,9 @@
 		}
 	}
 
+	1169.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1435,6 +1649,9 @@
 }
 ####b_carlow
 40 = { #CARLOW
+	# culture/faith/rite copied from the capital of c_leinster (barony became its own county)
+	culture = irish
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -1455,6 +1672,9 @@
 		}
 	}
 
+	1169.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1543,6 +1763,9 @@
 }
 ####b_kilkenny
 41 = { #KILKENNY
+	# culture/faith/rite copied from the capital of c_ossory (barony became its own county)
+	culture = irish
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -1563,6 +1786,9 @@
 		}
 	}
 
+	1169.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1582,7 +1808,10 @@
 }
 ####b_athy
 42 = { #ATHY
-	holding = none
+	# culture/faith/rite copied from the capital of c_ossory (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
 		holding = city_holding
@@ -1597,6 +1826,9 @@
 			}
 		}
 
+	}
+	1169.1.1 = {
+		rite = roman_rite
 	}
 	1178.1.1 = {
 		districts = {
@@ -1621,7 +1853,13 @@
 }
 ####b_carrick
 44 = { #CARRICK
-	holding = none
+	# culture/faith/rite copied from the capital of c_ossory (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1169.1.1 = {
+		rite = roman_rite
+	}
 }
 ##d_munster
 ###c_thomond
@@ -1705,10 +1943,19 @@
 }
 ####b_nenagh
 47 = { #NENAGH
-	holding = none
+	# culture/faith/rite copied from the capital of c_thomond (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_roscrea
 48 = { #ROSCREA
+	# culture/faith/rite copied from the capital of c_thomond (barony became its own county)
+	culture = irish
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -1759,10 +2006,19 @@
 		}
 	}
 
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_kilmallock
 8750 = { #KILMALLOCK
-	holding = none
+	# culture/faith/rite copied from the capital of c_thomond (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_ennis
 ####b_ennis
@@ -1841,7 +2097,13 @@
 }
 ####b_kincora
 8749 = { #KINCORA
-	holding = none
+	# culture/faith/rite copied from the capital of c_ennis (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_ormond
 ####b_waterford
@@ -1920,6 +2182,9 @@
 }
 ####b_emly
 50 = { #EMLY
+	# culture/faith/rite copied from the capital of c_ormond (barony became its own county)
+	culture = irish
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -1956,10 +2221,16 @@
 		}
 	}
 
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_clonmel
 51 = { #CLONMEL
-	holding = none
+	# culture/faith/rite copied from the capital of c_ormond (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
 	1050.1.1 = {
 		holding = city_holding
@@ -1997,6 +2268,9 @@
 		}
 	}
 
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_desmond
 ####b_tralee
@@ -2073,7 +2347,10 @@
 }
 ####b_cork
 53 = { #CORK
-	holding = none
+	# culture/faith/rite copied from the capital of c_desmond (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
 	988.1.1 = {
 		holding = city_holding
@@ -2113,12 +2390,27 @@
 		}
 
 	}
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_kinsale
 54 = { #KINSALE
-	holding = none
+	# culture/faith/rite copied from the capital of c_desmond (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_baltimore
 16 = { #BALTIMORE
-	holding = none
+	# culture/faith/rite copied from the capital of c_desmond (barony became its own county)
+	culture = irish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1200.1.1 = {
+		rite = roman_rite
+	}
 }

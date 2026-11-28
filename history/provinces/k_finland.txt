@@ -3,6 +3,9 @@
 ###c_kakisalmi
 ####b_rautu
 171 = { #RAUTU
+	# culture/faith/rite copied from the capital of c_kakisalmi (barony became its own county)
+	culture = karelian
+	rite = finnish_pagan
 
 	# History
 
@@ -57,9 +60,15 @@
 }
 ####b_koivisto
 173 = { #KOIVISTO
+	# culture/faith/rite copied from the capital of c_kakisalmi (barony became its own county)
+	culture = karelian
+	rite = finnish_pagan
 
 	# History
 
+	1292.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_sortavala
 ####b_sortavala
@@ -164,23 +173,37 @@
 }
 ####b_espoo
 176 = { #ESPOO
+	# culture/faith/rite copied from the capital of c_nyland (barony became its own county)
+	culture = finnish
+	rite = finnish_pagan
 
 	# Misc
 
 	# History
 
+	1158.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_raseborg
 177 = { #RASEBORG
+	# culture/faith/rite copied from the capital of c_nyland (barony became its own county)
+	culture = finnish
+	rite = finnish_pagan
 
 	# Misc
 
 	# History
 
+	1158.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_finland
 ####b_rikala
 178 = { #RIKALA
+	# culture/faith/rite copied from the capital of c_finland (barony became its own county)
+	culture = finnish
 	rite = finnish_pagan
 
 	# Misc
@@ -257,16 +280,25 @@
 }
 ####b_rauma
 180 = { #RAUMA
+	# culture/faith/rite copied from the capital of c_finland (barony became its own county)
+	culture = finnish
+	rite = finnish_pagan
 
 	# Misc
 
 	# History
 
+	1158.1.1 = {
+		rite = roman_rite
+	}
 }
 ##d_karelia
 ###c_viipuri
 ####b_parikkala
 181 = { #PARIKKALA
+	# culture/faith/rite copied from the capital of c_viipuri (barony became its own county)
+	culture = karelian
+	rite = finnish_pagan
 
 	# History
 
@@ -323,6 +355,8 @@
 ###c_satakunta
 ####b_liinmaa
 183 = { #LIINMAA
+	# culture/faith/rite copied from the capital of c_satakunta (barony became its own county)
+	culture = finnish
 	rite = finnish_pagan
 
 	# Misc
@@ -336,12 +370,18 @@
 }
 ####b_telja
 184 = { #TELJA
+	# culture/faith/rite copied from the capital of c_satakunta (barony became its own county)
+	culture = finnish
+	rite = finnish_pagan
 
 	# Misc
 
 
 	# History
 
+	1158.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_ulvila
 185 = { #ULVILA
@@ -392,17 +432,26 @@
 }
 ####b_pirkkala
 186 = { #PIRKKALA
+	# culture/faith/rite copied from the capital of c_satakunta (barony became its own county)
+	culture = finnish
+	rite = finnish_pagan
 
 	# Misc
 
 
 	# History
 
+	1158.1.1 = {
+		rite = roman_rite
+	}
 }
 ##d_karelia
 ###c_viipuri
 ####b_savitaipale
 187 = { #SAVITAIPALE
+	# culture/faith/rite copied from the capital of c_viipuri (barony became its own county)
+	culture = karelian
+	rite = finnish_pagan
 
 	# History
 
@@ -414,6 +463,8 @@
 ###c_olavinlinna
 ####b_mikkeli
 188 = { #MIKKELI
+	# culture/faith/rite copied from the capital of c_olavinlinna (barony became its own county)
+	culture = finnish
 	rite = finnish_pagan
 
 	# Misc
@@ -427,12 +478,18 @@
 }
 ####b_sulkava
 189 = { #SULKAVA
+	# culture/faith/rite copied from the capital of c_olavinlinna (barony became its own county)
+	culture = finnish
+	rite = finnish_pagan
 
 	# Misc
 
 
 	# History
 
+	1292.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_olavinlinna
 190 = { #OLAVINLINNA
@@ -500,6 +557,9 @@
 ###c_sortavala
 ####b_kidila
 191 = { #KIDILA
+	# culture/faith/rite copied from the capital of c_sortavala (barony became its own county)
+	culture = karelian
+	rite = finnish_pagan
 
 	# History
 
@@ -573,6 +633,9 @@
 ###c_onega
 ####b_aunus
 193 = { #AUNUS
+	# culture/faith/rite copied from the capital of c_onega (barony became its own county)
+	culture = karelian
+	rite = finnish_pagan
 
 	# History
 
@@ -583,6 +646,9 @@
 ###c_kontupohja
 ####b_seesjarvi
 194 = { #SEESJARVI
+	# culture/faith/rite copied from the capital of c_kontupohja (barony became its own county)
+	culture = karelian
+	rite = finnish_pagan
 
 	# History
 
@@ -638,14 +704,22 @@
 }
 ####b_soutjarvi
 196 = { #SOUTJARVI
+	# culture/faith/rite copied from the capital of c_onega (barony became its own county)
+	culture = karelian
+	rite = finnish_pagan
 
 	# History
 
+	1150.1.1 = {
+		rite = slavic_rite
+	}
 }
 ##d_finland
 ###c_nyland
 ####b_vehkalahti
 197 = { #VEHKALAHTI
+	# culture/faith/rite copied from the capital of c_nyland (barony became its own county)
+	culture = finnish
 	rite = finnish_pagan
 
 	# Misc
@@ -705,13 +779,22 @@
 }
 ####b_lizmajarvi
 199 = { #LIZMAJARVI
+	# culture/faith/rite copied from the capital of c_kontupohja (barony became its own county)
+	culture = karelian
+	rite = finnish_pagan
 
 	# History
 
+	1150.1.1 = {
+		rite = slavic_rite
+	}
 }
 ###c_sortavala
 ####b_tovajarvi
 200 = { #TOVAJARVI
+	# culture/faith/rite copied from the capital of c_sortavala (barony became its own county)
+	culture = karelian
+	rite = finnish_pagan
 
 	# History
 
@@ -722,6 +805,9 @@
 ###c_salinis
 ####b_suojarvi
 201 = { #SUOJARVI
+	# culture/faith/rite copied from the capital of c_salinis (barony became its own county)
+	culture = karelian
+	rite = finnish_pagan
 
 	# History
 
@@ -732,6 +818,9 @@
 ###c_kontupohja
 ####b_vatselanjarvi
 202 = { #VATSELANJARVI
+	# culture/faith/rite copied from the capital of c_kontupohja (barony became its own county)
+	culture = karelian
+	rite = finnish_pagan
 
 	# History
 
@@ -743,6 +832,8 @@
 ###c_olavinlinna
 ####b_suoparsaari
 203 = { #SUOPARSAARI
+	# culture/faith/rite copied from the capital of c_olavinlinna (barony became its own county)
+	culture = finnish
 	rite = finnish_pagan
 
 	# Misc
@@ -756,12 +847,18 @@
 }
 ####b_tohmajarvi
 204 = { #TOHMAJARVI
+	# culture/faith/rite copied from the capital of c_olavinlinna (barony became its own county)
+	culture = finnish
+	rite = finnish_pagan
 
 	# Misc
 
 
 	# History
 
+	1292.1.1 = {
+		rite = roman_rite
+	}
 }
 ##d_finland
 ###c_tavasts
@@ -812,12 +909,18 @@
 }
 ####b_somero
 206 = { #SOMERO
+	# culture/faith/rite copied from the capital of c_tavasts (barony became its own county)
+	culture = finnish
+	rite = finnish_pagan
 
 	# Misc
 
 
 	# History
 
+	1250.1.1 = {
+		rite = roman_rite
+	}
 }
 ##d_savo
 ###c_sysma
@@ -870,6 +973,8 @@
 ###c_tavasts
 ####b_lahti
 208 = { #LAHTI
+	# culture/faith/rite copied from the capital of c_tavasts (barony became its own county)
+	culture = finnish
 	rite = finnish_pagan
 
 	# Misc
@@ -885,6 +990,8 @@
 ###c_sysma
 ####b_paijala
 209 = { #PAIJALA
+	# culture/faith/rite copied from the capital of c_sysma (barony became its own county)
+	culture = finnish
 	rite = finnish_pagan
 
 	# Misc
@@ -900,12 +1007,14 @@
 ###c_pedersore
 ####b_vuohijarvi
 210 = { #VUOHIJARVI
+	# culture/faith/rite copied from the capital of c_pedersore (barony became its own county)
+	culture = finnish
 	rite = finnish_pagan
 
 	# Misc
 
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -980,12 +1089,18 @@
 }
 ####b_ruovesi
 212 = { #RUOVESI
+	# culture/faith/rite copied from the capital of c_messukyla (barony became its own county)
+	culture = finnish
+	rite = finnish_pagan
 
 	# Misc
 
 
 	# History
 
+	1158.1.1 = {
+		rite = roman_rite
+	}
 }
 ##d_pohjanmaa
 ###c_mustasaari
@@ -1036,11 +1151,14 @@
 }
 ####b_merikarvia
 214 = { #MERIKARVIA
+	# culture/faith/rite copied from the capital of c_mustasaari (barony became its own county)
+	culture = finnish
+	rite = finnish_pagan
 
 	# Misc
 
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -1054,14 +1172,20 @@
 		}
 
 	}
+	1250.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_levanluhta
 215 = { #LEVANLUHTA
+	# culture/faith/rite copied from the capital of c_mustasaari (barony became its own county)
+	culture = finnish
+	rite = finnish_pagan
 
 	# Misc
 
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -1076,6 +1200,9 @@
 			}
 		}
 
+	}
+	1250.1.1 = {
+		rite = roman_rite
 	}
 }
 #k_sweden
@@ -1099,17 +1226,32 @@
 }
 ####b_jomala
 217 = { #JOMALA
+	# culture/faith/rite copied from the capital of c_aland (barony became its own county)
+	culture = norse
+	rite = norse_pagan
 
 	# Misc
 
 	# History
 
+	1066.1.1 = {
+		culture = swedish
+	}
+	1085.1.1 = {
+		rite = roman_rite
+	}
+	1090.1.1 = {
+		rite = roman_rite
+	}
 }
 #k_finland
 ##d_karelia
 ###c_viena
 ####b_soma
 218 = { #SOMA
+	# culture/faith/rite copied from the capital of c_viena (barony became its own county)
+	culture = karelian
+	rite = finnish_pagan
 
 	# History
 
@@ -1225,12 +1367,14 @@
 ###c_oulu
 ####b_veteli
 443 = { #VETELI
+	# culture/faith/rite copied from the capital of c_oulu (barony became its own county)
+	culture = finnish
 	rite = finnish_pagan
 
 	# Misc
 
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -1301,8 +1445,11 @@
 }
 ####b_liminka
 445 = { #LIMINKA
+	# culture/faith/rite copied from the capital of c_oulu (barony became its own county)
+	culture = finnish
+	rite = finnish_pagan
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -1316,14 +1463,20 @@
 		}
 
 	}
+	1250.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_puolanka
 446 = { #PUOLANKA
+	# culture/faith/rite copied from the capital of c_oulu (barony became its own county)
+	culture = finnish
+	rite = finnish_pagan
 
 	# Misc
 
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -1343,11 +1496,16 @@
 		}
 
 	}
+	1250.1.1 = {
+		rite = roman_rite
+	}
 }
 ##d_savo
 ###c_sysma
 ####b_konnevesi
 447 = { #KONNEVESI
+	# culture/faith/rite copied from the capital of c_sysma (barony became its own county)
+	culture = finnish
 	rite = finnish_pagan
 
 	# Misc
@@ -1362,6 +1520,8 @@
 ###c_pielinen
 ####b_keitele
 448 = { #KEITELE
+	# culture/faith/rite copied from the capital of c_pielinen (barony became its own county)
+	culture = finnish
 	rite = finnish_pagan
 
 	# Misc
@@ -1478,11 +1638,14 @@
 }
 ####b_nuokkijarvi
 451 = { #NUOKKIJARVI
+	# culture/faith/rite copied from the capital of c_kainuu (barony became its own county)
+	culture = finnish
+	rite = finnish_pagan
 
 	# Misc
 
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -1502,11 +1665,17 @@
 		}
 
 	}
+	1250.1.1 = {
+		rite = roman_rite
+	}
 }
 ##d_karelia
 ###c_viena
 ####b_tungut
 452 = { #TUNGUT
+	# culture/faith/rite copied from the capital of c_viena (barony became its own county)
+	culture = karelian
+	rite = finnish_pagan
 
 	# History
 
@@ -1516,7 +1685,13 @@
 }
 ####b_kuusema
 453 = { #KUUSEMA
+	# culture/faith/rite copied from the capital of c_viena (barony became its own county)
+	culture = karelian
+	rite = finnish_pagan
 
 	# History
 
+	1150.1.1 = {
+		rite = slavic_rite
+	}
 }

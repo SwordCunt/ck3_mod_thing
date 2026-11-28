@@ -80,10 +80,20 @@
 }
 ####b_austfold
 231 = { #AUSTFOLD
-	holding = none
+	# culture/faith/rite copied from the capital of c_vingulmork (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
 
 	1016.1.1 = {
 		holding = city_holding
+	}
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -125,16 +135,36 @@
 }
 ####b_borgarsyslar
 285 = { #BORGARSYSLAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_vingulmork (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_romerriki
 232 = { #ROMERRIKI (Romerike)
-	holding = none
+	# culture/faith/rite copied from the capital of c_vingulmork (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
 
 	1000.1.1 = {
 		holding = castle_holding
 		#Petty kingdom and important place before norwegian unification
 		#Set as castle when Oslo (234) becomes one as well to illustrate its importance
+	}
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -175,8 +205,18 @@
 }
 ####b_ski
 8768 = { #SKI
-	holding = none
+	# culture/faith/rite copied from the capital of c_vingulmork (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
 
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -289,12 +329,32 @@
 }
 ####b_ranariki
 230 = { #RANARIKI (Ranrike)
-	holding = none
+	# culture/faith/rite copied from the capital of c_raniriki (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_uddevalla
 8770 = { #UDDEVALLA
-	holding = none
+	# culture/faith/rite copied from the capital of c_raniriki (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
 	#Town charter in late XVth century
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_vestfold
 ####b_tunsberg
@@ -384,14 +444,22 @@
 }
 ####b_skiringssal
 287 = { #SKIRINGSSAL
-	holding = none
+	# culture/faith/rite copied from the capital of c_vestfold (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
 
 	#Lended to tunsberg
 	#867.1.1 = {
 	#	province_size = 2
 	#}
 	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
 		holding = city_holding	#important trade center in viking age
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -425,11 +493,31 @@
 }
 ####b_drafn
 246 = { #DRAFN (Drammen)
-	holding = none
+	# culture/faith/rite copied from the capital of c_vestfold (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_ringariki
 233 = { #RINGARIKI (Ringerike)
-	holding = none
+	# culture/faith/rite copied from the capital of c_vestfold (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_telemark
 ####b_telemark
@@ -506,11 +594,31 @@
 }
 ####b_heddall
 288 = { #HEDDALL (aka Heddal, Hitterdal, Heitrardalr)
-	holding = none
+	# culture/faith/rite copied from the capital of c_telemark (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_numedall
 247 = { #NUMEDALL (Numedal Valley)
-	holding = none
+	# culture/faith/rite copied from the capital of c_telemark (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_agder
 ###c_nedenes
@@ -590,11 +698,31 @@
 }
 ####b_raaboigde
 250 = { #RAABOIGDE
-	holding = none
+	# culture/faith/rite copied from the capital of c_nedenes (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_aarak
 292 = { #AARAK
-	holding = none
+	# culture/faith/rite copied from the capital of c_nedenes (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_agdeside
 ####b_ottrunes
@@ -674,11 +802,31 @@
 }
 ####b_norwegian_lister
 251 = { #NORWEGIAN_LISTER (aka Lista)
-	holding = none
+	# culture/faith/rite copied from the capital of c_agdeside (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_heiane
 290 = { #HEIANE
-	holding = none
+	# culture/faith/rite copied from the capital of c_agdeside (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_vestlandi
 ###c_rogalandi
@@ -763,11 +911,31 @@
 }
 ####b_ryfylki
 253 = { #RYFYLKI (aka Ryfylke)
-	holding = none
+	# culture/faith/rite copied from the capital of c_rogalandi (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_haugelandi
 254 = { #HAUGELANDI (aka Haugaland, linked city = Haugesund)
-	holding = none
+	# culture/faith/rite copied from the capital of c_rogalandi (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_hordalandi
 ####b_bjorgvin
@@ -858,19 +1026,59 @@
 }
 ####b_northrihordalandi
 258 = { #NORTHRIHORDALANDI (aka Nordhordland)
-	holding = none
+	# culture/faith/rite copied from the capital of c_hordalandi (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_sunnhordalandi
 256 = { #SUNNHORDALANDI (aka Sunnhordland)
-	holding = none
+	# culture/faith/rite copied from the capital of c_hordalandi (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_hardanger
 255 = { #HARDANGER (linked city Odda)
-	holding = none
+	# culture/faith/rite copied from the capital of c_hordalandi (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_voss
 259 = { #VOSS
-	holding = none
+	# culture/faith/rite copied from the capital of c_hordalandi (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_sogn
 ####b_sognfylki
@@ -948,10 +1156,18 @@
 }
 ####b_stolsheimen
 262 = { #STOLSHEIMEN
-	holding = none
+	# culture/faith/rite copied from the capital of c_sogn (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
 
 	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
 		holding = city_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -985,15 +1201,45 @@
 }
 ####b_bremanger
 261 = { #BREMANGER
-	holding = none
+	# culture/faith/rite copied from the capital of c_sogn (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_dale
 264 = { #DALE
-	holding = none
+	# culture/faith/rite copied from the capital of c_sogn (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_fjarlandi
 263 = { #FJARLANDI
-	holding = none
+	# culture/faith/rite copied from the capital of c_sogn (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_trandalog
 ###c_trandheim
@@ -1081,9 +1327,14 @@
 }
 ####b_eynafylki
 273 = { #EYNAFYLKI
-	holding = none
+	# culture/faith/rite copied from the capital of c_trandheim (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
+		culture = norwegian
+		rite = roman_rite
 		holding = church_holding
 		districts = {
 			district = {
@@ -1124,13 +1375,18 @@
 }
 ####b_verdala
 243 = { #VERDALA (aka Verdal, we're linking it to the old town of Levanger)
-	holding = none
+	# culture/faith/rite copied from the capital of c_trandheim (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
 
 	997.1.1 = {
 		holding = city_holding
 		#Levanger was an old and important trade town
 	}
 	1066.1.1 = {
+		culture = norwegian
+		rite = roman_rite
 		districts = {
 			district = {
 				type = city_holding_district
@@ -1162,7 +1418,14 @@
 }
 ####b_hitrar
 272 = { #HITRAR (aka Hitra)
-	holding = none
+	# culture/faith/rite copied from the capital of c_trandheim (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
 }
 ###c_norwegian_more
 ####b_raumsdali
@@ -1238,8 +1501,18 @@
 }
 ####b_northri_more
 269 = { #NORTHRI_MORE (aka Nordm�re)
-	holding = none
+	# culture/faith/rite copied from the capital of c_norwegian_more (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
 
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		#Kristiansund, the major settlement of the area, was populated and relevant in Viking/Middle Age
@@ -1274,7 +1547,17 @@
 }
 ####b_sunnmore
 267 = { #SUNNMORE (aka Sunnm�re)
-	holding = none
+	# culture/faith/rite copied from the capital of c_norwegian_more (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_firdafylki
 ####b_firdafylki
@@ -1356,7 +1639,17 @@
 }
 ####b_jolster
 266 = { #JOLSTER
-	holding = none
+	# culture/faith/rite copied from the capital of c_firdafylki (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_dalir
 ###c_hedmork
@@ -1434,11 +1727,31 @@
 }
 ####b_valdres
 235 = { #VALDRES
-	holding = none
+	# culture/faith/rite copied from the capital of c_hedmork (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_stange
 8769 = { #STANGE
-	holding = none
+	# culture/faith/rite copied from the capital of c_hedmork (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_gudbrandsdalir
 ####b_suthri_gudbrandsdali
@@ -1516,16 +1829,34 @@
 }
 ####b_northri_gudbrandsdali
 237 = { #NORTHRI_GUDBRANDSDALI
-	holding = none
+	# culture/faith/rite copied from the capital of c_gudbrandsdalir (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_dovre
 293 = { #DOVRE
-	holding = none
+	# culture/faith/rite copied from the capital of c_gudbrandsdalir (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
 
 	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
 		holding = city_holding
 		#There was a viking petty kingdom there
 		#Set as city when county converts to feudal to reflect importance of the place
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -1555,7 +1886,17 @@
 }
 ####b_orkdala
 271 = { #ORKDALA
-	holding = none
+	# culture/faith/rite copied from the capital of c_gudbrandsdalir (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_eystridalir
 ####b_northri_eystridali
@@ -1632,7 +1973,17 @@
 }
 ####b_suthri_eystridali
 240 = { #SUTHRI_EYSTRIDALI
-	holding = none
+	# culture/faith/rite copied from the capital of c_eystridalir (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_gauldala
 ####b_gauldala
@@ -1716,7 +2067,17 @@
 }
 ####b_stjordala
 242 = { #STJORDALA
-	holding = none
+	# culture/faith/rite copied from the capital of c_gauldala (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_halogaland (#The whole duchy is left as tribal & norse pagan to reflect low population & prosperity)
 ###c_vastvag
@@ -1775,11 +2136,29 @@
 }
 ####b_bjarkoy
 279 = { #BJARKOY
-	holding = none
+	# culture/faith/rite copied from the capital of c_vastvag (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+	}
+	1070.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_vagan
 278 = { #VAGAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_vastvag (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+	}
+	1070.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_bothin
 ####b_bothin
@@ -1837,15 +2216,42 @@
 }
 ####b_rodoy
 275 = { #RODOY
-	holding = none
+	# culture/faith/rite copied from the capital of c_bothin (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+	}
+	1070.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_aarborte
 284 = { #AARBORTE
-	holding = none
+	# culture/faith/rite copied from the capital of c_bothin (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+	}
+	1070.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_sandnes
 276 = { #SANDNES
-	holding = none
+	# culture/faith/rite copied from the capital of c_bothin (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+	}
+	1070.1.1 = {
+		rite = roman_rite
+	}
 }
 ###c_namdalfylki
 ####b_utan_namdal
@@ -1896,15 +2302,42 @@
 }
 ####b_innan_namdal
 244 = { #INNAN_NAMDAL
-	holding = none
+	# culture/faith/rite copied from the capital of c_namdalfylki (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+	}
+	1070.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_torgar
 274 = { #TORGAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_namdalfylki (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+	}
+	1070.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_grong
 283 = { #GRONG
-	holding = none
+	# culture/faith/rite copied from the capital of c_namdalfylki (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+	}
+	1070.1.1 = {
+		rite = roman_rite
+	}
 }
 ##d_iceland
 ###c_vestisland
@@ -1981,12 +2414,36 @@
 }
 ####b_vestfirdir
 1 = { #VESTFIRDIR
-	holding = none
+	# culture/faith/rite copied from the capital of c_vestisland (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	930.1.1 = {
+		culture = icelandic
+	}
+	1000.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_olafsvik
 8771 = { #OLAFSVIK
-	holding = none
+	# culture/faith/rite copied from the capital of c_vestisland (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
 
+	930.1.1 = {
+		culture = icelandic
+	}
+	1000.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -2047,8 +2504,20 @@
 }
 ####b_vopnafjordur
 8773 = { #VOPNAFJORDUR
-	holding = none
+	# culture/faith/rite copied from the capital of c_nordrland (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
 
+	930.1.1 = {
+		culture = icelandic
+	}
+	1000.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -2128,7 +2597,19 @@
 }
 ####b_hofn
 8772 = { #HOFN
-	holding = none
+	# culture/faith/rite copied from the capital of c_austisland (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	930.1.1 = {
+		culture = icelandic
+	}
+	1000.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_sudurland
 ####b_stokkseyri
@@ -2178,7 +2659,19 @@
 }
 ####b_klaustur
 8774 = { #KLAUSTUR
-	holding = none
+	# culture/faith/rite copied from the capital of c_sudurland (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	930.1.1 = {
+		culture = icelandic
+	}
+	1000.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_northern_isles
 ###c_orkney
@@ -2538,16 +3031,34 @@
 }
 ####b_graftavallen
 282 = { #GRAFTAVALLEN
-	holding = none
+	# culture/faith/rite copied from the capital of c_jamtfir (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_skalstugan
 296 = { #SKALSTUGAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_jamtfir (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
 
 	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
 		holding = city_holding
 		#Was on the main road to Trondheim from J�mtland
 		#Set as city to reflect the probable relative importance of the place at the time
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -2577,11 +3088,31 @@
 }
 ####b_ardda
 294 = { #ARDDA
-	holding = none
+	# culture/faith/rite copied from the capital of c_jamtfir (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_krokar
 295 = { #KROKAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_jamtfir (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_morarna
 ####b_morarna
@@ -2659,11 +3190,31 @@
 }
 ####b_ostavall
 435 = { #OSTAVALL
-	holding = none
+	# culture/faith/rite copied from the capital of c_morarna (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_ragunda
 436 = { #RAGUNDA
-	holding = none
+	# culture/faith/rite copied from the capital of c_morarna (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_helgum
 ####b_helgum
@@ -2744,15 +3295,45 @@
 }
 ####b_indal
 441 = { #INDAL
-	holding = none
+	# culture/faith/rite copied from the capital of c_helgum (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_finnforsar
 438 = { #FINNFORSAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_helgum (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_follinge
 437 = { #FOLLINGE
-	holding = none
+	# culture/faith/rite copied from the capital of c_helgum (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_harjadalen
 ####b_tanna
@@ -2836,9 +3417,29 @@
 }
 ####b_storsjo
 297 = { #STORSJO
-	holding = none
+	# culture/faith/rite copied from the capital of c_harjadalen (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_sveg
 298 = { #SVEG
-	holding = none
+	# culture/faith/rite copied from the capital of c_harjadalen (barony became its own county)
+	culture = norse
+	rite = norse_pagan
+	holding = castle_holding # formerly empty
+	1020.1.1 = {
+		culture = norwegian
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }

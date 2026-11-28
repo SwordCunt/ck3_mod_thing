@@ -3,6 +3,8 @@
 ###c_tripuri
 ####b_mandla
 914 = { #MANDLA
+	# culture/faith/rite copied from the capital of c_tripuri (barony became its own county)
+	culture = gond
 	rite = vaishnavism
 
 	# Misc
@@ -55,6 +57,9 @@
 }
 ####b_banjar
 915 = { #BANJAR
+	# culture/faith/rite copied from the capital of c_tripuri (barony became its own county)
+	culture = gond
+	rite = vaishnavism
 
 	# Misc
 
@@ -105,16 +110,21 @@
 }
 ####b_bohani
 916 = { #BOHANI
+	# culture/faith/rite copied from the capital of c_tripuri (barony became its own county)
+	culture = gond
+	rite = vaishnavism
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_chauragarh
 ####b_barman
 917 = { #BARMAN
+	# culture/faith/rite copied from the capital of c_chauragarh (barony became its own county)
+	culture = gond
 	rite = vaishnavism
 
 	# Misc
@@ -167,6 +177,9 @@
 }
 ####b_hoshangabad
 918 = { #HOSHANGABAD
+	# culture/faith/rite copied from the capital of c_chauragarh (barony became its own county)
+	culture = gond
+	rite = vaishnavism
 
 	# Misc
 
@@ -218,6 +231,9 @@
 }
 ####b_handia
 919 = { #HANDIA
+	# culture/faith/rite copied from the capital of c_chauragarh (barony became its own county)
+	culture = gond
+	rite = vaishnavism
 
 	# Misc
 
@@ -228,6 +244,8 @@
 ###c_ratanpur
 ####b_savarinarayana
 921 = { #SAVARINARAYANA
+	# culture/faith/rite copied from the capital of c_ratanpur (barony became its own county)
+	culture = gond
 	rite = vaishnavism
 
 	# Misc
@@ -240,6 +258,7 @@
 	}
 
 	1066.1.1 = {
+		rite = srikula_shaktism
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -277,14 +296,18 @@
 }
 ####b_pali
 922 = { #PALI
+	# culture/faith/rite copied from the capital of c_ratanpur (barony became its own county)
+	culture = gond
+	rite = vaishnavism
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
 	1066.1.1 = {
+		rite = srikula_shaktism
 		holding = city_holding
 		districts = {
 			district = {
@@ -328,6 +351,8 @@
 ###c_tummana
 ####b_amarkantak
 923 = { #AMARKANTAK
+	# culture/faith/rite copied from the capital of c_tummana (barony became its own county)
+	culture = gond
 	rite = vaishnavism
 
 	# Misc
@@ -389,11 +414,13 @@
 ###c_tripuri
 ####b_moti_mahal
 924 = { #MOTI_MAHAL
+	# culture/faith/rite copied from the capital of c_tripuri (barony became its own county)
+	culture = gond
 	rite = vaishnavism
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -401,6 +428,8 @@
 ###c_bandhugadha
 ####b_bahoriband
 925 = { #BAHORIBAND
+	# culture/faith/rite copied from the capital of c_bandhugadha (barony became its own county)
+	culture = gond
 	rite = mahayana
 
 	# Misc
@@ -452,10 +481,13 @@
 }
 ####b_soubhagyapura
 926 = { #SOUBHAGYAPURA
+	# culture/faith/rite copied from the capital of c_bandhugadha (barony became its own county)
+	culture = gond
+	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }

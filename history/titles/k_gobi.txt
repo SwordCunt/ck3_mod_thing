@@ -43,7 +43,103 @@ c_em_zhen = {
 	}
 }
 
+# c_fic_mong_ulantolgod FORMERLY IN c_em_zhen (barony b_fic_mong_ulantolgod became its own county; history copied from c_em_zhen)
+c_fic_mong_ulantolgod = {
+	#867
+	867.1.1 = {
+		holder = tutukliud_1
+	}
+	
+	1066.1.1 = {
+		holder = tutukliud_8
+	}
+	
+	1178.1.1 = {
+		holder = tutukliud_11
+	}
+}
+
+# c_fic_mong_ulyntsana FORMERLY IN c_em_zhen (barony b_fic_mong_ulyntsana became its own county; history copied from c_em_zhen)
+c_fic_mong_ulyntsana = {
+	#867
+	867.1.1 = {
+		holder = tutukliud_1
+	}
+	
+	1066.1.1 = {
+		holder = tutukliud_8
+	}
+	
+	1178.1.1 = {
+		holder = tutukliud_11
+	}
+}
+
+# c_fic_mong_herulun FORMERLY IN c_em_zhen (barony b_fic_mong_herulun became its own county; history copied from c_em_zhen)
+c_fic_mong_herulun = {
+	#867
+	867.1.1 = {
+		holder = tutukliud_1
+	}
+	
+	1066.1.1 = {
+		holder = tutukliud_8
+	}
+	
+	1178.1.1 = {
+		holder = tutukliud_11
+	}
+}
+
 c_em_gobidada = {
+	#867
+	867.1.1 = {
+		holder = tutukliud_1
+	}
+	
+	1066.1.1 = {
+		holder = tutukliud_8
+	}
+	
+	1178.1.1 = {
+		holder = tutukliud_11
+	}
+}
+
+# c_fic_mong_chusolalin FORMERLY IN c_em_gobidada (barony b_fic_mong_chusolalin became its own county; history copied from c_em_gobidada)
+c_fic_mong_chusolalin = {
+	#867
+	867.1.1 = {
+		holder = tutukliud_1
+	}
+	
+	1066.1.1 = {
+		holder = tutukliud_8
+	}
+	
+	1178.1.1 = {
+		holder = tutukliud_11
+	}
+}
+
+# c_fic_mong_payenula FORMERLY IN c_em_gobidada (barony b_fic_mong_payenula became its own county; history copied from c_em_gobidada)
+c_fic_mong_payenula = {
+	#867
+	867.1.1 = {
+		holder = tutukliud_1
+	}
+	
+	1066.1.1 = {
+		holder = tutukliud_8
+	}
+	
+	1178.1.1 = {
+		holder = tutukliud_11
+	}
+}
+
+# c_fic_mong_olokuialin FORMERLY IN c_em_gobidada (barony b_fic_mong_olokuialin became its own county; history copied from c_em_gobidada)
+c_fic_mong_olokuialin = {
 	#867
 	867.1.1 = {
 		holder = tutukliud_1
@@ -73,7 +169,73 @@ c_em_dutulun = {
 	}
 }
 
+# c_fic_mong_semkut FORMERLY IN c_em_dutulun (barony b_fic_mong_semkut became its own county; history copied from c_em_dutulun)
+c_fic_mong_semkut = {
+	#867
+	867.1.1 = {
+		holder = tutukliud_1
+	}
+	
+	1066.1.1 = {
+		holder = tutukliud_8
+	}
+	
+	1178.1.1 = {
+		holder = tutukliud_11
+	}
+}
+
+# c_fic_mong_tarkilechi FORMERLY IN c_em_dutulun (barony b_fic_mong_tarkilechi became its own county; history copied from c_em_dutulun)
+c_fic_mong_tarkilechi = {
+	#867
+	867.1.1 = {
+		holder = tutukliud_1
+	}
+	
+	1066.1.1 = {
+		holder = tutukliud_8
+	}
+	
+	1178.1.1 = {
+		holder = tutukliud_11
+	}
+}
+
 c_em_kherulendada = {
+	#867
+	867.1.1 = {
+		holder = mongol_herder_26
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = tutukliud_8
+	}
+	
+	1178.1.1 = {
+		holder = tutukliud_11
+	}
+}
+
+# c_fic_mong_kukuchol FORMERLY IN c_em_kherulendada (barony b_fic_mong_kukuchol became its own county; history copied from c_em_kherulendada)
+c_fic_mong_kukuchol = {
+	#867
+	867.1.1 = {
+		holder = mongol_herder_26
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = tutukliud_8
+	}
+	
+	1178.1.1 = {
+		holder = tutukliud_11
+	}
+}
+
+# c_fic_mong_hinkanalin FORMERLY IN c_em_kherulendada (barony b_fic_mong_hinkanalin became its own county; history copied from c_em_kherulendada)
+c_fic_mong_hinkanalin = {
 	#867
 	867.1.1 = {
 		holder = mongol_herder_26
@@ -122,7 +284,92 @@ c_em_hepung = {
 	}
 }
 
+# c_fic_mong_zovkerulen FORMERLY IN c_em_hepung (barony b_fic_mong_zovkerulen became its own county; history copied from c_em_hepung)
+c_fic_mong_zovkerulen = {
+	#867
+	867.1.1 = {
+		holder = wugu_1
+		government = nomad_government
+	}
+	
+	1066.1.1 = {
+		holder = wugu_8
+	}
+	
+	1178.1.1 = {
+		holder = wugu_11
+	}
+}
+
+# c_fic_mong_kurnuur FORMERLY IN c_em_hepung (barony b_fic_mong_kurnuur became its own county; history copied from c_em_hepung)
+c_fic_mong_kurnuur = {
+	#867
+	867.1.1 = {
+		holder = wugu_1
+		government = nomad_government
+	}
+	
+	1066.1.1 = {
+		holder = wugu_8
+	}
+	
+	1178.1.1 = {
+		holder = wugu_11
+	}
+}
+
+# c_fic_mong_khosoonuud FORMERLY IN c_em_hepung (barony b_fic_mong_khosoonuud became its own county; history copied from c_em_hepung)
+c_fic_mong_khosoonuud = {
+	#867
+	867.1.1 = {
+		holder = wugu_1
+		government = nomad_government
+	}
+	
+	1066.1.1 = {
+		holder = wugu_8
+	}
+	
+	1178.1.1 = {
+		holder = wugu_11
+	}
+}
+
 c_em_karakopi = {
+	#867
+	867.1.1 = {
+		holder = wugu_1
+		government = nomad_government
+	}
+	
+	1066.1.1 = {
+		holder = wugu_8
+	}
+	
+	1178.1.1 = {
+		holder = wugu_11
+	}
+}
+
+# c_fic_mong_usguitalbai FORMERLY IN c_em_karakopi (barony b_fic_mong_usguitalbai became its own county; history copied from c_em_karakopi)
+c_fic_mong_usguitalbai = {
+	#867
+	867.1.1 = {
+		holder = wugu_1
+		government = nomad_government
+	}
+	
+	1066.1.1 = {
+		holder = wugu_8
+	}
+	
+	1178.1.1 = {
+		holder = wugu_11
+	}
+}
+
+# c_fic_mong_tapsunuur FORMERLY IN c_em_karakopi (barony b_fic_mong_tapsunuur became its own county; history copied from c_em_karakopi)
+c_fic_mong_tapsunuur = {
 	#867
 	867.1.1 = {
 		holder = wugu_1
@@ -155,7 +402,77 @@ c_em_akhulun = {
 	}
 }
 
+# c_fic_mong_tsagaanuur FORMERLY IN c_em_akhulun (barony b_fic_mong_tsagaanuur became its own county; history copied from c_em_akhulun)
+c_fic_mong_tsagaanuur = {
+	#867
+	867.1.1 = {
+		holder = mongol_herder_16
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = mongol_herder_11
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = wugu_11
+	}
+}
+
+# c_fic_mong_horobot FORMERLY IN c_em_akhulun (barony b_fic_mong_horobot became its own county; history copied from c_em_akhulun)
+c_fic_mong_horobot = {
+	#867
+	867.1.1 = {
+		holder = mongol_herder_16
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = mongol_herder_11
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = wugu_11
+	}
+}
+
 c_em_khartereg = {
+	#867
+	867.1.1 = {
+		holder = wugu_1
+		government = nomad_government
+	}
+	
+	1066.1.1 = {
+		holder = wugu_8
+	}
+	
+	1178.1.1 = {
+		holder = wugu_11
+	}
+}
+
+# c_fic_mong_tulanhara FORMERLY IN c_em_khartereg (barony b_fic_mong_tulanhara became its own county; history copied from c_em_khartereg)
+c_fic_mong_tulanhara = {
+	#867
+	867.1.1 = {
+		holder = wugu_1
+		government = nomad_government
+	}
+	
+	1066.1.1 = {
+		holder = wugu_8
+	}
+	
+	1178.1.1 = {
+		holder = wugu_11
+	}
+}
+
+# c_fic_mong_khargobi FORMERLY IN c_em_khartereg (barony b_fic_mong_khargobi became its own county; history copied from c_em_khartereg)
+c_fic_mong_khargobi = {
 	#867
 	867.1.1 = {
 		holder = wugu_1
@@ -198,7 +515,59 @@ c_em_dadaels = {
 	}
 }
 
+# c_fic_mong_ichar_ekin FORMERLY IN c_em_dadaels (barony b_fic_mong_ichar_ekin became its own county; history copied from c_em_dadaels)
+c_fic_mong_ichar_ekin = {
+	867.1.1 = {
+		holder = zubu_1
+	}
+	1066.1.1 = {
+		holder = zubu_8
+	}
+	1178.1.1 = {
+		holder = zubu_11
+	}
+}
+
+# c_fic_mong_tarkhaidam FORMERLY IN c_em_dadaels (barony b_fic_mong_tarkhaidam became its own county; history copied from c_em_dadaels)
+c_fic_mong_tarkhaidam = {
+	867.1.1 = {
+		holder = zubu_1
+	}
+	1066.1.1 = {
+		holder = zubu_8
+	}
+	1178.1.1 = {
+		holder = zubu_11
+	}
+}
+
 c_gobi_ulaantatar = {
+	867.1.1 = {
+		holder = zubu_1
+	}
+	1066.1.1 = {
+		holder = zubu_8
+	}
+	1178.1.1 = {
+		holder = zubu_11
+	}
+}
+
+# c_gobi_ikh_nart FORMERLY IN c_gobi_ulaantatar (barony b_gobi_ikh_nart became its own county; history copied from c_gobi_ulaantatar)
+c_gobi_ikh_nart = {
+	867.1.1 = {
+		holder = zubu_1
+	}
+	1066.1.1 = {
+		holder = zubu_8
+	}
+	1178.1.1 = {
+		holder = zubu_11
+	}
+}
+
+# c_gobi_burdene_bulag FORMERLY IN c_gobi_ulaantatar (barony b_gobi_burdene_bulag became its own county; history copied from c_gobi_ulaantatar)
+c_gobi_burdene_bulag = {
 	867.1.1 = {
 		holder = zubu_1
 	}
@@ -223,6 +592,19 @@ c_gobi_dorngovi = {
 	}
 }
 
+# c_gobi_iren FORMERLY IN c_gobi_dorngovi (barony b_gobi_iren became its own county; history copied from c_gobi_dorngovi)
+c_gobi_iren = {
+	867.1.1 = {
+		holder = zubu_1
+	}
+	1066.1.1 = {
+		holder = zubu_8
+	}
+	1178.1.1 = {
+		holder = zubu_11
+	}
+}
+
 c_gobi_sonkhot = {
 	867.1.1 = {
 		holder = mongol_herder_27
@@ -236,7 +618,34 @@ c_gobi_sonkhot = {
 	}
 }
 
+# c_gobi_liaoli FORMERLY IN c_gobi_sonkhot (barony b_gobi_liaoli became its own county; history copied from c_gobi_sonkhot)
+c_gobi_liaoli = {
+	867.1.1 = {
+		holder = mongol_herder_27
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = zubu_8
+	}
+	1178.1.1 = {
+		holder = zubu_11
+	}
+}
+
 c_gobi_maominggan = {
+	867.1.1 = {
+		holder = zubu_1
+	}
+	1066.1.1 = {
+		holder = zubu_8
+	}
+	1178.1.1 = {
+		holder = zubu_11
+	}
+}
+
+# c_gobi_altan_uul FORMERLY IN c_gobi_maominggan (barony b_gobi_altan_uul became its own county; history copied from c_gobi_maominggan)
+c_gobi_altan_uul = {
 	867.1.1 = {
 		holder = zubu_1
 	}
@@ -262,7 +671,37 @@ c_gobi_abga = {
 	}
 }
 
+# c_gobi_elsuul FORMERLY IN c_gobi_abga (barony b_gobi_elsuul became its own county; history copied from c_gobi_abga)
+c_gobi_elsuul = {
+	867.1.1 = {
+		holder = mongol_herder_29
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = zubu_8
+	}
+	1178.1.1 = {
+		holder = mongol_herder_45
+		government = herder_government
+	}
+}
+
 c_gobi_abakhai = {
+	867.1.1 = {
+		holder = mongol_herder_28
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = zubu_8
+	}
+	1178.1.1 = {
+		holder = mongol_herder_44
+		government = herder_government
+	}
+}
+
+# c_gobi_abakhanar FORMERLY IN c_gobi_abakhai (barony b_gobi_abakhanar became its own county; history copied from c_gobi_abakhai)
+c_gobi_abakhanar = {
 	867.1.1 = {
 		holder = mongol_herder_28
 		government = herder_government
@@ -302,6 +741,19 @@ c_gobi_ongi_gol = {
 	}
 }
 
+# c_gobi_dood_ongi FORMERLY IN c_gobi_ongi_gol (barony b_gobi_dood_ongi became its own county; history copied from c_gobi_ongi_gol)
+c_gobi_dood_ongi = {
+	867.1.1 = {
+		holder = kerait_ongi_1
+	}
+	1066.1.1 = {
+		holder = nn_yelu_zongyuan
+	}
+	1178.1.1 = {
+		holder = kerait_ongi_12
+	}
+}
+
 c_gobi_ulaan_nuur = {
 	867.1.1 = {
 		holder = kerait_ongi_1
@@ -314,7 +766,33 @@ c_gobi_ulaan_nuur = {
 	}
 }
 
+# c_gobi_bayanzag FORMERLY IN c_gobi_ulaan_nuur (barony b_gobi_bayanzag became its own county; history copied from c_gobi_ulaan_nuur)
+c_gobi_bayanzag = {
+	867.1.1 = {
+		holder = kerait_ongi_1
+	}
+	1066.1.1 = {
+		holder = kerait_ongi_9
+	}
+	1178.1.1 = {
+		holder = kerait_ongi_12
+	}
+}
+
 c_gobi_ulaan_govi = {
+	867.1.1 = {
+		holder = kerait_ongi_1
+	}
+	1066.1.1 = {
+		holder = kerait_ongi_9
+	}
+	1178.1.1 = {
+		holder = kerait_ongi_12
+	}
+}
+
+# c_gobi_burgasutai FORMERLY IN c_gobi_ulaan_govi (barony b_gobi_burgasutai became its own county; history copied from c_gobi_ulaan_govi)
+c_gobi_burgasutai = {
 	867.1.1 = {
 		holder = kerait_ongi_1
 	}

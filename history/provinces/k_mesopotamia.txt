@@ -3,6 +3,8 @@
 ###c_kurdistan
 ####b_khuftiyan
 4773 = { #KHUFTIYAN
+	# culture/faith/rite copied from the capital of c_kurdistan (barony became its own county)
+	culture = kurdish
 	rite = hanafi
 
 	#Misc
@@ -128,6 +130,9 @@
 }
 ####b_shaqlabadh
 4775 = { #SHAQLABADH
+	# culture/faith/rite copied from the capital of c_kurdistan (barony became its own county)
+	culture = kurdish
+	rite = hanafi
 
 	#Misc
 
@@ -170,14 +175,23 @@
 		}
 	}
 
+	1200.1.1 = {
+		rite = yazidi
+	}
 }
 ####b_bamardani
 4776 = { #BAMARDANI
+	# culture/faith/rite copied from the capital of c_kurdistan (barony became its own county)
+	culture = kurdish
+	rite = hanafi
 
 	#Misc
 
 	# History
 
+	1200.1.1 = {
+		rite = yazidi
+	}
 }
 ###c_irbil
 ####b_irbil
@@ -293,6 +307,8 @@
 ###c_shahrazur
 ####b_khuftidkan
 4778 = { #KHUFTIDKAN
+	# culture/faith/rite copied from the capital of c_shahrazur (barony became its own county)
+	culture = kurdish
 	rite = hanafi
 
 	# Misc
@@ -347,6 +363,9 @@
 }
 ####b_tiranshah
 4779 = { #TIRANSHAH
+	# culture/faith/rite copied from the capital of c_shahrazur (barony became its own county)
+	culture = kurdish
+	rite = hanafi
 
 	# Misc
 
@@ -540,6 +559,9 @@
 }
 ####b_bakusaya
 4789 = { #BAKUSAYA
+	# culture/faith/rite copied from the capital of c_badaraya (barony became its own county)
+	culture = levantine
+	rite = hanafi
 
 	#Misc
 
@@ -593,6 +615,9 @@
 }
 ####b_tarsukh
 4790 = { #TARSUKH
+	# culture/faith/rite copied from the capital of c_badaraya (barony became its own county)
+	culture = levantine
+	rite = hanafi
 
 	#Misc
 
@@ -645,6 +670,8 @@
 ###c_hulwan
 ####b_bandanijan
 4791 = { #BANDANIJAN
+	# culture/faith/rite copied from the capital of c_hulwan (barony became its own county)
+	culture = kurdish
 	rite = hanafi
 
 	# Misc
@@ -764,6 +791,9 @@
 }
 ####b_daskara
 4793 = { #DASKARA
+	# culture/faith/rite copied from the capital of c_hulwan (barony became its own county)
+	culture = kurdish
+	rite = hanafi
 
 	# Misc
 
@@ -773,6 +803,8 @@
 ###c_baghdad
 ####b_baquba
 4794 = { #BAQUBA
+	# culture/faith/rite copied from the capital of c_baghdad (barony became its own county)
+	culture = levantine
 	rite = hanafi
 
 	# Misc
@@ -782,6 +814,7 @@
 	# History
 
 	867.1.1 = {
+		rite = hanbali
 		districts = {
 			district = {
 				type = villages_district
@@ -794,6 +827,7 @@
 	}
 
 	1066.1.1 = {
+		rite = hanbali
 		districts = {
 			district = {
 				type = city_holding_district
@@ -833,11 +867,20 @@
 }
 ####b_ukbara
 4795 = { #UKBARA
+	# culture/faith/rite copied from the capital of c_baghdad (barony became its own county)
+	culture = levantine
+	rite = hanafi
 
 	# Misc
 
 	# History
 
+	867.1.1 = {
+		rite = hanbali
+	}
+	1066.1.1 = {
+		rite = hanbali
+	}
 }
 ####b_an-nahrawan
 4796 = { #AN-NAHRAWAN (old Ctesiphon)
@@ -983,6 +1026,9 @@
 }
 ####b_jabbul
 4798 = { #JABBUL
+	# culture/faith/rite copied from the capital of c_iskaf (barony became its own county)
+	culture = levantine
+	rite = hanafi
 
 	# Misc
 
@@ -1041,6 +1087,8 @@
 ###c_kirkuk
 ####b_khanijar
 4799 = { #KHANIJAR
+	# culture/faith/rite copied from the capital of c_kirkuk (barony became its own county)
+	culture = assyrian
 	rite = hanafi
 
 	# Misc
@@ -1197,6 +1245,8 @@
 ###c_kirkuk
 ####b_raushanqubad
 4801 = { #RAUSHANQUBAD
+	# culture/faith/rite copied from the capital of c_kirkuk (barony became its own county)
+	culture = assyrian
 	rite = hanafi
 
 	# Misc
@@ -1269,6 +1319,9 @@
 }
 ####b_daquqa
 4802 = { #DAQUQA
+	# culture/faith/rite copied from the capital of c_kirkuk (barony became its own county)
+	culture = assyrian
+	rite = nestorian
 
 	# Misc
 
@@ -1390,6 +1443,8 @@
 ###c_samarra
 ####b_balad
 4804 = { #BALAD
+	# culture/faith/rite copied from the capital of c_samarra (barony became its own county)
+	culture = levantine
 	rite = nestorian
 
 	# Misc
@@ -1407,6 +1462,8 @@
 	}
 
 	1066.1.1 = {
+		culture = levantine
+		rite = hanafi
 		districts = {
 			district = {
 				type = city_holding_district
@@ -1598,6 +1655,8 @@
 ###c_takrit
 ####b_jabalta
 4806 = { #JABALTA
+	# culture/faith/rite copied from the capital of c_takrit (barony became its own county)
+	culture = assyrian
 	rite = nestorian
 
 	# Misc
@@ -1661,6 +1720,9 @@
 }
 ####b_barimma
 4807 = { #BARIMMA
+	# culture/faith/rite copied from the capital of c_takrit (barony became its own county)
+	culture = assyrian
+	rite = antiochian_rite
 
 	# Misc
 
@@ -2096,6 +2158,9 @@
 }
 ####b_kaskar
 4822 = { #KASKAR
+	# culture/faith/rite copied from the capital of c_wasit (barony became its own county)
+	culture = levantine
+	rite = hanafi
 
 	# Misc
 
@@ -2215,6 +2280,8 @@
 ###c_iskaf
 ####b_humaniya
 4824 = { #HUMANIYA
+	# culture/faith/rite copied from the capital of c_iskaf (barony became its own county)
+	culture = levantine
 	rite = hanafi
 
 	# Misc
@@ -2370,6 +2437,8 @@
 ###c_baghdad
 ####b_sarsar
 4827 = { #SARSAR
+	# culture/faith/rite copied from the capital of c_baghdad (barony became its own county)
+	culture = levantine
 	rite = hanafi
 
 	holding = church_holding
@@ -2379,6 +2448,7 @@
 	# History
 
 	867.1.1 = {
+		rite = hanbali
 		districts = {
 			district = {
 				type = villages_district
@@ -2387,6 +2457,7 @@
 	}
 
 	1066.1.1 = {
+		rite = hanbali
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -2975,6 +3046,8 @@
 ###c_samarra
 ####b_aiwana
 4832 = { #AIWANA
+	# culture/faith/rite copied from the capital of c_samarra (barony became its own county)
+	culture = levantine
 	rite = nestorian
 
 	# Misc
@@ -3006,6 +3079,8 @@
 	}
 
 	1066.1.1 = {
+		culture = levantine
+		rite = hanafi
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -3060,6 +3135,8 @@
 ###c_karbala
 ####b_hit
 4833 = { #HIT
+	# culture/faith/rite copied from the capital of c_karbala (barony became its own county)
+	culture = levantine
 	rite = hanafi
 
 	# Misc
@@ -3739,6 +3816,8 @@
 ###c_safata
 ####b_khaffan
 5996 = { #KHAFFAN
+	# culture/faith/rite copied from the capital of c_safata (barony became its own county)
+	culture = bedouin
 	rite = hanafi
 
 	# Misc
@@ -4676,6 +4755,8 @@
 ###c_basra
 ####b_basra
 6022 = { #BASRA
+	# culture/faith/rite copied from the capital of c_basra (barony became its own county)
+	culture = levantine
 	rite = hanafi
 
 	# Misc
@@ -4728,6 +4809,7 @@
 
 	}
 	1066.1.1 = {
+		rite = ismaili
 		province_size = 5
 		districts = {
 			district = {
@@ -4944,9 +5026,15 @@
 }
 ####b_hifair
 6025 = { #HIFAIR
+	# culture/faith/rite copied from the capital of c_basra (barony became its own county)
+	culture = levantine
+	rite = hanafi
 
 	# Misc
 
 	# History
 
+	1066.1.1 = {
+		rite = ismaili
+	}
 }

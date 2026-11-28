@@ -19,11 +19,25 @@
 }
 ####b_uba_KAZ
 7347 = { #UBA_KAZ
-	holding = none
+	# culture/faith/rite copied from the capital of c_semey (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1050.1.2 = {
+		culture = naiman
+		rite = nestorian
+	}
 }
 ####b_oskemen
 7348 = { #OSKEMEN (Ust-Kamenogorsk)
-	holding = none
+	# culture/faith/rite copied from the capital of c_semey (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1050.1.2 = {
+		culture = naiman
+		rite = nestorian
+	}
 }
 ###c_koksemey
 ####b_ridder
@@ -39,12 +53,26 @@
 }
 ####b_bukhtarma
 7350 = { #BUKHTARMA
+	# culture/faith/rite copied from the capital of c_koksemey (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
 	#Based on eponymous river
-	holding = none
+	holding = castle_holding # formerly empty
+	1050.1.2 = {
+		culture = naiman
+		rite = nestorian
+	}
 }
 ####b_zyryan
 7351 = { #ZYRYAN (AKA Altai AKA Zyryanovsk)
-	holding = none
+	# culture/faith/rite copied from the capital of c_koksemey (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1050.1.2 = {
+		culture = naiman
+		rite = nestorian
+	}
 }
 ###c_kalbin
 ####b_kalbin
@@ -56,7 +84,10 @@
 }
 ####b_ayrtau
 7341 = { #AYRTAU (As "A�r-Taou" on map BBB, south-east of Semipalatinsk)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kalbin (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_sasyk_kul
 ####b_sasyk_kul
@@ -68,7 +99,10 @@
 }
 ####b_arkalyk_KAZe
 7336 = { #ARKALYK_KAZE ("Mts Arkalyk" on map BBB, south of Semipalatinsk)
-	holding = none
+	# culture/faith/rite copied from the capital of c_sasyk_kul (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_jinghiz
 ###c_jinghiz
@@ -84,7 +118,10 @@
 }
 ####b_aljan
 7345 = { #ALJAN ("Mts Aldjan" on map BBB, between "Cha�ne Tchinghiz" & "Mts Kandygata�")
-	holding = none
+	# culture/faith/rite copied from the capital of c_jinghiz (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_kandygatai
 ####b_kandygatai
@@ -134,7 +171,10 @@
 }
 ####b_dogolan
 7319 = { #DOGOLAN (On map BBB, north of "Cha�ne Tchinghiz")
-	holding = none
+	# culture/faith/rite copied from the capital of c_degelen (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_ak-taylak
 ####b_ak-taylak
@@ -158,7 +198,10 @@
 }
 ####b_urta_tau
 7337 = { #URTA_TAU (As "Ourta Taou" on map BBB, north of "Cha�ne Tchingiz")
-	holding = none
+	# culture/faith/rite copied from the capital of c_arkat (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_kentarlau (Plain of Kentarlau region, can be seen on map BBB)
 ###c_kulan_uynak
@@ -174,11 +217,23 @@
 }
 ####b_serek
 7328 = { #SEREK (On map BBB, just north of Ak-Tchekou)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kulan_uynak (barony became its own county)
+	culture = kipchak
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = kimek
+	}
 }
 ####b_akjeku
 7329 = { #AKJEKU ("Ak-Tchekou" on map BBB, north of lake Balkhash)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kulan_uynak (barony became its own county)
+	culture = kipchak
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = kimek
+	}
 }
 ###c_aigun
 ####b_tulkulam
@@ -193,7 +248,13 @@
 }
 ####b_kyzyl_kusku
 7331 = { #KYZYL_KUSKU (As "Kyxyl K�sk�" on map BBB, north of Tulkoulam)
-	holding = none
+	# culture/faith/rite copied from the capital of c_aigun (barony became its own county)
+	culture = kipchak
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = kimek
+	}
 }
 ###c_jiren_suat
 ####b_jiren_suat
@@ -212,11 +273,23 @@
 }
 ####b_jorga
 7326 = { #JORGA (As "Djorga" on map BBB, north of "Mts Kalmek-Imel")
-	holding = none
+	# culture/faith/rite copied from the capital of c_jiren_suat (barony became its own county)
+	culture = kipchak
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = kimek
+	}
 }
 ####b_kokchetau
 7320 = { #KOKCHETAU ("Koktch�-Taou" on map BBB, north of "Djorga")
-	holding = none
+	# culture/faith/rite copied from the capital of c_jiren_suat (barony became its own county)
+	culture = kipchak
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = kimek
+	}
 }
 ###c_koi-bagar
 ####b_koy-bagar

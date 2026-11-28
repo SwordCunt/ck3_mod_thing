@@ -62,7 +62,85 @@ c_SW_zhongcheziguo = {
 	}
 }
 
+# c_FIC_Mong_Xisaiyin FORMERLY IN c_SW_zhongcheziguo (barony b_FIC_Mong_Xisaiyin became its own county; history copied from c_SW_zhongcheziguo)
+c_FIC_Mong_Xisaiyin = {
+	867.1.1 = {
+		holder = heichezi_1
+	}
+	1066.1.1 = {
+		holder = heichezi_8
+	}
+	1178.1.1 = {
+		holder = heichezi_11
+	}
+}
+
+# c_FIC_Mong_Beiheisha FORMERLY IN c_SW_zhongcheziguo (barony b_FIC_Mong_Beiheisha became its own county; history copied from c_SW_zhongcheziguo)
+c_FIC_Mong_Beiheisha = {
+	867.1.1 = {
+		holder = heichezi_1
+	}
+	1066.1.1 = {
+		holder = heichezi_8
+	}
+	1178.1.1 = {
+		holder = heichezi_11
+	}
+}
+
+# c_FIC_Mong_Nanchezi FORMERLY IN c_SW_zhongcheziguo (barony b_FIC_Mong_Nanchezi became its own county; history copied from c_SW_zhongcheziguo)
+c_FIC_Mong_Nanchezi = {
+	867.1.1 = {
+		holder = heichezi_1
+	}
+	1066.1.1 = {
+		holder = heichezi_8
+	}
+	1178.1.1 = {
+		holder = heichezi_11
+	}
+}
+
 c_SW_dongcheziguo = {
+	867.1.1 = {
+		holder = heichezi_1
+	}
+	1066.1.1 = {
+		holder = heichezi_8
+	}
+	1178.1.1 = {
+		holder = heichezi_11
+	}
+}
+
+# c_FIC_Mong_Dongheisha FORMERLY IN c_SW_dongcheziguo (barony b_FIC_Mong_Dongheisha became its own county; history copied from c_SW_dongcheziguo)
+c_FIC_Mong_Dongheisha = {
+	867.1.1 = {
+		holder = heichezi_1
+	}
+	1066.1.1 = {
+		holder = heichezi_8
+	}
+	1178.1.1 = {
+		holder = heichezi_11
+	}
+}
+
+# c_FIC_Mong_Chezier FORMERLY IN c_SW_dongcheziguo (barony b_FIC_Mong_Chezier became its own county; history copied from c_SW_dongcheziguo)
+c_FIC_Mong_Chezier = {
+	867.1.1 = {
+		holder = heichezi_1
+	}
+	1066.1.1 = {
+		holder = heichezi_8
+	}
+	1178.1.1 = {
+		holder = heichezi_11
+	}
+}
+
+# c_FIC_Mong_Kharulagai FORMERLY IN c_SW_dongcheziguo (barony b_FIC_Mong_Kharulagai became its own county; history copied from c_SW_dongcheziguo)
+c_FIC_Mong_Kharulagai = {
 	867.1.1 = {
 		holder = heichezi_1
 	}
@@ -89,7 +167,103 @@ c_SW_hulunbuir = {
 	}
 }
 
+# c_FIC_Mong_Khailangol FORMERLY IN c_SW_hulunbuir (barony b_FIC_Mong_Khailangol became its own county; history copied from c_SW_hulunbuir)
+c_FIC_Mong_Khailangol = {
+	867.1.1 = {
+		holder = mongol_herder_24
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_3
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_38
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Kharbuir FORMERLY IN c_SW_hulunbuir (barony b_FIC_Mong_Kharbuir became its own county; history copied from c_SW_hulunbuir)
+c_FIC_Mong_Kharbuir = {
+	867.1.1 = {
+		holder = mongol_herder_24
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_3
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_38
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Khalkagol FORMERLY IN c_SW_hulunbuir (barony b_FIC_Mong_Khalkagol became its own county; history copied from c_SW_hulunbuir)
+c_FIC_Mong_Khalkagol = {
+	867.1.1 = {
+		holder = mongol_herder_24
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_3
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_38
+		government = herder_government
+	}
+}
+
 c_SW_hongxingan = {
+	867.1.1 = {
+		holder = mongol_herder_25
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_10
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_39
+		government = herder_government
+	}
+}
+
+# c_FIC_Liao_Liquan FORMERLY IN c_SW_hongxingan (barony b_FIC_Liao_Liquan became its own county; history copied from c_SW_hongxingan)
+c_FIC_Liao_Liquan = {
+	867.1.1 = {
+		holder = mongol_herder_25
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_10
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_39
+		government = herder_government
+	}
+}
+
+# c_FIC_Liao_Wuluan FORMERLY IN c_SW_hongxingan (barony b_FIC_Liao_Wuluan became its own county; history copied from c_SW_hongxingan)
+c_FIC_Liao_Wuluan = {
+	867.1.1 = {
+		holder = mongol_herder_25
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_10
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_39
+		government = herder_government
+	}
+}
+
+# c_FIC_Amur_Shangwulu FORMERLY IN c_SW_hongxingan (barony b_FIC_Amur_Shangwulu became its own county; history copied from c_SW_hongxingan)
+c_FIC_Amur_Shangwulu = {
 	867.1.1 = {
 		holder = mongol_herder_25
 		government = herder_government
@@ -122,7 +296,98 @@ c_SW_mengwuo = {
 	}
 }
 
+# c_FIC_Mong_Kamaraekh FORMERLY IN c_SW_mengwuo (barony b_FIC_Mong_Kamaraekh became its own county; history copied from c_SW_mengwuo)
+c_FIC_Mong_Kamaraekh = {
+	#867
+	867.1.1 = {
+		holder = mongol_herder_25
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = mongol_herder_1
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = mongol_herder_40
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Ilkuriuul FORMERLY IN c_SW_mengwuo (barony b_FIC_Mong_Ilkuriuul became its own county; history copied from c_SW_mengwuo)
+c_FIC_Mong_Ilkuriuul = {
+	#867
+	867.1.1 = {
+		holder = mongol_herder_25
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = mongol_herder_1
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = mongol_herder_40
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Xiailehuli FORMERLY IN c_SW_mengwuo (barony b_FIC_Mong_Xiailehuli became its own county; history copied from c_SW_mengwuo)
+c_FIC_Mong_Xiailehuli = {
+	#867
+	867.1.1 = {
+		holder = mongol_herder_25
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = mongol_herder_1
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = mongol_herder_40
+		government = herder_government
+	}
+}
+
 c_SW_heiergun = {
+	#867
+	867.1.1 = {
+		holder = mengwu_1
+		government = nomad_government
+	}
+	
+	1066.1.1 = {
+		holder = mengwu_9
+	}
+	
+	1178.1.1 = {
+		holder = mengwu_15
+	}
+}
+
+# c_FIC_Mong_Oyuulvzar FORMERLY IN c_SW_heiergun (barony b_FIC_Mong_Oyuulvzar became its own county; history copied from c_SW_heiergun)
+c_FIC_Mong_Oyuulvzar = {
+	#867
+	867.1.1 = {
+		holder = mengwu_1
+		government = nomad_government
+	}
+	
+	1066.1.1 = {
+		holder = mengwu_9
+	}
+	
+	1178.1.1 = {
+		holder = mengwu_15
+	}
+}
+
+# c_FIC_Mong_Emurgol FORMERLY IN c_SW_heiergun (barony b_FIC_Mong_Emurgol became its own county; history copied from c_SW_heiergun)
+c_FIC_Mong_Emurgol = {
 	#867
 	867.1.1 = {
 		holder = mengwu_1
@@ -164,6 +429,32 @@ c_SW_pibeihe = {
 	}
 }
 
+# c_FIC_Mong_Genhegol FORMERLY IN c_SW_pibeihe (barony b_FIC_Mong_Genhegol became its own county; history copied from c_SW_pibeihe)
+c_FIC_Mong_Genhegol = {
+	867.1.1 = {
+		holder = mongol_dashiweiguo_1
+	}
+	1066.1.1 = {
+		holder = mongol_dashiweiguo_7
+	}
+	1178.1.1 = {
+		holder = mongol_dashiweiguo_11
+	}
+}
+
+# c_FIC_Mong_Olanuur FORMERLY IN c_SW_pibeihe (barony b_FIC_Mong_Olanuur became its own county; history copied from c_SW_pibeihe)
+c_FIC_Mong_Olanuur = {
+	867.1.1 = {
+		holder = mongol_dashiweiguo_1
+	}
+	1066.1.1 = {
+		holder = mongol_dashiweiguo_7
+	}
+	1178.1.1 = {
+		holder = mongol_dashiweiguo_11
+	}
+}
+
 c_SW_ergunia = {
 	867.1.1 = {
 		holder = mongol_dashiweiguo_1
@@ -176,7 +467,65 @@ c_SW_ergunia = {
 	}
 }
 
+# c_FIC_Mong_Gangoluul FORMERLY IN c_SW_ergunia (barony b_FIC_Mong_Gangoluul became its own county; history copied from c_SW_ergunia)
+c_FIC_Mong_Gangoluul = {
+	867.1.1 = {
+		holder = mongol_dashiweiguo_1
+	}
+	1066.1.1 = {
+		holder = mongol_dashiweiguo_7
+	}
+	1178.1.1 = {
+		holder = mongol_dashiweiguo_11
+	}
+}
+
+# c_FIC_Mong_Nyurgol FORMERLY IN c_SW_ergunia (barony b_FIC_Mong_Nyurgol became its own county; history copied from c_SW_ergunia)
+c_FIC_Mong_Nyurgol = {
+	867.1.1 = {
+		holder = mongol_dashiweiguo_1
+	}
+	1066.1.1 = {
+		holder = mongol_dashiweiguo_7
+	}
+	1178.1.1 = {
+		holder = mongol_dashiweiguo_11
+	}
+}
+
 c_SW_hailar = {
+	867.1.1 = {
+		holder = mongol_herder_26
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_2
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_41
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Gaoxuanya FORMERLY IN c_SW_hailar (barony b_FIC_Mong_Gaoxuanya became its own county; history copied from c_SW_hailar)
+c_FIC_Mong_Gaoxuanya = {
+	867.1.1 = {
+		holder = mongol_herder_26
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_2
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_41
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Hailarekh FORMERLY IN c_SW_hailar (barony b_FIC_Mong_Hailarekh became its own county; history copied from c_SW_hailar)
+c_FIC_Mong_Hailarekh = {
 	867.1.1 = {
 		holder = mongol_herder_26
 		government = herder_government
@@ -223,6 +572,38 @@ c_SW_lingxiguo = {
 	}
 }
 
+# c_FIC_Amur_Yuancao FORMERLY IN c_SW_lingxiguo (barony b_FIC_Amur_Yuancao became its own county; history copied from c_SW_lingxiguo)
+c_FIC_Amur_Yuancao = {
+	#867
+	867.1.1 = {
+		holder = lingxi_1
+	}
+	
+	1066.1.1 = {
+		holder = lingxi_7
+	}
+	
+	1178.1.1 = {
+		holder = lingxi_11
+	}
+}
+
+# c_FIC_Amur_Hurka FORMERLY IN c_SW_lingxiguo (barony b_FIC_Amur_Hurka became its own county; history copied from c_SW_lingxiguo)
+c_FIC_Amur_Hurka = {
+	#867
+	867.1.1 = {
+		holder = lingxi_1
+	}
+	
+	1066.1.1 = {
+		holder = lingxi_7
+	}
+	
+	1178.1.1 = {
+		holder = lingxi_11
+	}
+}
+
 c_SW_heiheguo = {
 	#867
 	867.1.1 = {
@@ -241,7 +622,93 @@ c_SW_heiheguo = {
 	}
 }
 
+# c_FIC_Amur_Humari FORMERLY IN c_SW_heiheguo (barony b_FIC_Amur_Humari became its own county; history copied from c_SW_heiheguo)
+c_FIC_Amur_Humari = {
+	#867
+	867.1.1 = {
+		holder = shiwei_herder_11
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = shiwei_herder_2
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = shiwei_herder_21
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Banouhe FORMERLY IN c_SW_heiheguo (barony b_FIC_Mong_Banouhe became its own county; history copied from c_SW_heiheguo)
+c_FIC_Mong_Banouhe = {
+	#867
+	867.1.1 = {
+		holder = shiwei_herder_11
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = shiwei_herder_2
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = shiwei_herder_21
+		government = herder_government
+	}
+}
+
 c_SW_powoguo = {
+	#867
+	867.1.1 = {
+		holder = lingxi_1
+	}
+	
+	1066.1.1 = {
+		holder = lingxi_7
+	}
+	
+	1178.1.1 = {
+		holder = lingxi_11
+	}
+}
+
+# c_FIC_Amur_Iskenhe FORMERLY IN c_SW_powoguo (barony b_FIC_Amur_Iskenhe became its own county; history copied from c_SW_powoguo)
+c_FIC_Amur_Iskenhe = {
+	#867
+	867.1.1 = {
+		holder = lingxi_1
+	}
+	
+	1066.1.1 = {
+		holder = lingxi_7
+	}
+	
+	1178.1.1 = {
+		holder = lingxi_11
+	}
+}
+
+# c_FIC_Amur_Ganyijiang FORMERLY IN c_SW_powoguo (barony b_FIC_Amur_Ganyijiang became its own county; history copied from c_SW_powoguo)
+c_FIC_Amur_Ganyijiang = {
+	#867
+	867.1.1 = {
+		holder = lingxi_1
+	}
+	
+	1066.1.1 = {
+		holder = lingxi_7
+	}
+	
+	1178.1.1 = {
+		holder = lingxi_11
+	}
+}
+
+# c_FIC_Amur_Ganhejiang FORMERLY IN c_SW_powoguo (barony b_FIC_Amur_Ganhejiang became its own county; history copied from c_SW_powoguo)
+c_FIC_Amur_Ganhejiang = {
 	#867
 	867.1.1 = {
 		holder = lingxi_1
@@ -289,7 +756,61 @@ c_SW_huangtouguo = {
 	}
 }
 
+# c_FIC_Amur_Caoqiu FORMERLY IN c_SW_huangtouguo (barony b_FIC_Amur_Caoqiu became its own county; history copied from c_SW_huangtouguo)
+c_FIC_Amur_Caoqiu = {
+	867.1.1 = {
+		holder = shiwei_herder_12
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = shiwei_herder_6
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = shiwei_herder_22
+		government = herder_government
+	}
+}
+
+# c_FIC_Amur_Ganheyang FORMERLY IN c_SW_huangtouguo (barony b_FIC_Amur_Ganheyang became its own county; history copied from c_SW_huangtouguo)
+c_FIC_Amur_Ganheyang = {
+	867.1.1 = {
+		holder = shiwei_herder_12
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = shiwei_herder_6
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = shiwei_herder_22
+		government = herder_government
+	}
+}
+
 c_SW_xinghuangtou = {
+	867.1.1 = {
+		holder = shiwei_herder_13
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = shiwei_herder_5
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = shiwei_herder_23
+		government = herder_government
+	}
+}
+
+# c_FIC_Amur_Xinganling FORMERLY IN c_SW_xinghuangtou (barony b_FIC_Amur_Xinganling became its own county; history copied from c_SW_xinghuangtou)
+c_FIC_Amur_Xinganling = {
 	867.1.1 = {
 		holder = shiwei_herder_13
 		government = herder_government
@@ -320,6 +841,51 @@ c_SW_nabeiguo = {
 	}
 }
 
+# c_FIC_Amur_Baihetudi FORMERLY IN c_SW_nabeiguo (barony b_FIC_Amur_Baihetudi became its own county; history copied from c_SW_nabeiguo)
+c_FIC_Amur_Baihetudi = {
+	867.1.1 = {
+		holder = shiwei_qingxingan_1
+	}
+	
+	1066.1.1 = {
+		holder = shiwei_qingxingan_7
+	}
+	
+	1178.1.1 = {
+		holder = shiwei_qingxingan_11
+	}
+}
+
+# c_FIC_Amur_Jindiaotudi FORMERLY IN c_SW_nabeiguo (barony b_FIC_Amur_Jindiaotudi became its own county; history copied from c_SW_nabeiguo)
+c_FIC_Amur_Jindiaotudi = {
+	867.1.1 = {
+		holder = shiwei_qingxingan_1
+	}
+	
+	1066.1.1 = {
+		holder = shiwei_qingxingan_7
+	}
+	
+	1178.1.1 = {
+		holder = shiwei_qingxingan_11
+	}
+}
+
+# c_FIC_Amur_Bailangtudi FORMERLY IN c_SW_nabeiguo (barony b_FIC_Amur_Bailangtudi became its own county; history copied from c_SW_nabeiguo)
+c_FIC_Amur_Bailangtudi = {
+	867.1.1 = {
+		holder = shiwei_qingxingan_1
+	}
+	
+	1066.1.1 = {
+		holder = shiwei_qingxingan_7
+	}
+	
+	1178.1.1 = {
+		holder = shiwei_qingxingan_11
+	}
+}
+
 c_SW_xingnabei = {
 	867.1.1 = {
 		holder = shiwei_qingxingan_1
@@ -334,7 +900,76 @@ c_SW_xingnabei = {
 	}
 }
 
+# c_FIC_Amur_Gaocaoer FORMERLY IN c_SW_xingnabei (barony b_FIC_Amur_Gaocaoer became its own county; history copied from c_SW_xingnabei)
+c_FIC_Amur_Gaocaoer = {
+	867.1.1 = {
+		holder = shiwei_qingxingan_1
+	}
+	
+	1066.1.1 = {
+		holder = shiwei_qingxingan_7
+	}
+	
+	1178.1.1 = {
+		holder = shiwei_qingxingan_11
+	}
+}
+
 c_SW_luotuoguo = {
+	867.1.1 = {
+		holder = shiwei_herder_14
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = shiwei_herder_4
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = shiwei_herder_24
+		government = herder_government
+	}
+}
+
+# c_FIC_Amur_Jinshujiang FORMERLY IN c_SW_luotuoguo (barony b_FIC_Amur_Jinshujiang became its own county; history copied from c_SW_luotuoguo)
+c_FIC_Amur_Jinshujiang = {
+	867.1.1 = {
+		holder = shiwei_herder_14
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = shiwei_herder_4
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = shiwei_herder_24
+		government = herder_government
+	}
+}
+
+# c_FIC_Amur_Yalujiang FORMERLY IN c_SW_luotuoguo (barony b_FIC_Amur_Yalujiang became its own county; history copied from c_SW_luotuoguo)
+c_FIC_Amur_Yalujiang = {
+	867.1.1 = {
+		holder = shiwei_herder_14
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = shiwei_herder_4
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = shiwei_herder_24
+		government = herder_government
+	}
+}
+
+# c_FIC_Amur_Nendadu FORMERLY IN c_SW_luotuoguo (barony b_FIC_Amur_Nendadu became its own county; history copied from c_SW_luotuoguo)
+c_FIC_Amur_Nendadu = {
 	867.1.1 = {
 		holder = shiwei_herder_14
 		government = herder_government
@@ -387,6 +1022,63 @@ c_SW_jiqin_hari = {
 	}
 }
 
+# c_FIC_Amur_Jiaruzhe FORMERLY IN c_SW_jiqin_hari (barony b_FIC_Amur_Jiaruzhe became its own county; history copied from c_SW_jiqin_hari)
+c_FIC_Amur_Jiaruzhe = {
+	#867
+	867.1.1 = {
+		holder = ruzhe_1
+	}
+	
+	1066.1.1 = {
+		holder = ruzhe_8
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		government = nomad_government
+		holder = jurchen_huan_20_fic	#fic character, Wole tribe
+		liege = e_jin
+	}
+}
+
+# c_FIC_Amur_Xuduohubo FORMERLY IN c_SW_jiqin_hari (barony b_FIC_Amur_Xuduohubo became its own county; history copied from c_SW_jiqin_hari)
+c_FIC_Amur_Xuduohubo = {
+	#867
+	867.1.1 = {
+		holder = ruzhe_1
+	}
+	
+	1066.1.1 = {
+		holder = ruzhe_8
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		government = nomad_government
+		holder = jurchen_huan_20_fic	#fic character, Wole tribe
+		liege = e_jin
+	}
+}
+
+# c_FIC_Amur_Nenshidi FORMERLY IN c_SW_jiqin_hari (barony b_FIC_Amur_Nenshidi became its own county; history copied from c_SW_jiqin_hari)
+c_FIC_Amur_Nenshidi = {
+	#867
+	867.1.1 = {
+		holder = ruzhe_1
+	}
+	
+	1066.1.1 = {
+		holder = ruzhe_8
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		government = nomad_government
+		holder = jurchen_huan_20_fic	#fic character, Wole tribe
+		liege = e_jin
+	}
+}
+
 c_SW_ruzhejiang = {
 	#867
 	867.1.1 = {
@@ -406,7 +1098,83 @@ c_SW_ruzhejiang = {
 	}
 }
 
+# c_FIC_Amur_Dalukou FORMERLY IN c_SW_ruzhejiang (barony b_FIC_Amur_Dalukou became its own county; history copied from c_SW_ruzhejiang)
+c_FIC_Amur_Dalukou = {
+	#867
+	867.1.1 = {
+		holder = ruzhe_1
+	}
+	
+	1066.1.1 = {
+		government = nomad_government
+		holder = jurchen_huan_10_fic	#fictional
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_huan_20_fic	#fic character, Wole tribe
+		liege = e_jin
+	}
+}
+
+# c_FIC_Amur_Heyucun FORMERLY IN c_SW_ruzhejiang (barony b_FIC_Amur_Heyucun became its own county; history copied from c_SW_ruzhejiang)
+c_FIC_Amur_Heyucun = {
+	#867
+	867.1.1 = {
+		holder = ruzhe_1
+	}
+	
+	1066.1.1 = {
+		government = nomad_government
+		holder = jurchen_huan_10_fic	#fictional
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_huan_20_fic	#fic character, Wole tribe
+		liege = e_jin
+	}
+}
+
 c_SW_dongruzhe = {
+	#867
+	867.1.1 = {
+		holder = ruzhe_1
+	}	
+	1066.1.1 = {
+		holder = ruzhe_8
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		government = nomad_government
+		holder = jurchen_wole_20_fic	#fic character, Wole tribe
+		liege = e_jin
+	}
+}
+
+# c_FIC_Amur_Pilutidu FORMERLY IN c_SW_dongruzhe (barony b_FIC_Amur_Pilutidu became its own county; history copied from c_SW_dongruzhe)
+c_FIC_Amur_Pilutidu = {
+	#867
+	867.1.1 = {
+		holder = ruzhe_1
+	}	
+	1066.1.1 = {
+		holder = ruzhe_8
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		government = nomad_government
+		holder = jurchen_wole_20_fic	#fic character, Wole tribe
+		liege = e_jin
+	}
+}
+
+# c_FIC_Amur_Nenshuide FORMERLY IN c_SW_dongruzhe (barony b_FIC_Amur_Nenshuide became its own county; history copied from c_SW_dongruzhe)
+c_FIC_Amur_Nenshuide = {
 	#867
 	867.1.1 = {
 		holder = ruzhe_1
@@ -458,7 +1226,112 @@ c_SW_puyuzhou = {
 	}
 }
 
+# c_FIC_Amur_Xipuyu FORMERLY IN c_SW_puyuzhou (barony b_FIC_Amur_Xipuyu became its own county; history copied from c_SW_puyuzhou)
+c_FIC_Amur_Xipuyu = {
+	#867
+	867.1.1 = {
+		holder = shiwei_herder_15
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = shiwei_herder_2
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = shiwei_herder_25
+		government = herder_government
+	}
+}
+
+# c_FIC_Amur_Fulunshan FORMERLY IN c_SW_puyuzhou (barony b_FIC_Amur_Fulunshan became its own county; history copied from c_SW_puyuzhou)
+c_FIC_Amur_Fulunshan = {
+	#867
+	867.1.1 = {
+		holder = shiwei_herder_15
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = shiwei_herder_2
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = shiwei_herder_25
+		government = herder_government
+	}
+}
+
+# c_FIC_Amur_Yemaotudi FORMERLY IN c_SW_puyuzhou (barony b_FIC_Amur_Yemaotudi became its own county; history copied from c_SW_puyuzhou)
+c_FIC_Amur_Yemaotudi = {
+	#867
+	867.1.1 = {
+		holder = shiwei_herder_15
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = shiwei_herder_2
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = shiwei_herder_25
+		government = herder_government
+	}
+}
+
 c_SW_damoguo = {
+	#867
+	867.1.1 = {
+		holder = poho_1
+	}
+	
+	1066.1.1 = {
+		holder = poho_8
+	}
+	
+	1178.1.1 = {
+		holder = poho_12
+	}
+}
+
+# c_FIC_Amur_Xijiadamo FORMERLY IN c_SW_damoguo (barony b_FIC_Amur_Xijiadamo became its own county; history copied from c_SW_damoguo)
+c_FIC_Amur_Xijiadamo = {
+	#867
+	867.1.1 = {
+		holder = poho_1
+	}
+	
+	1066.1.1 = {
+		holder = poho_8
+	}
+	
+	1178.1.1 = {
+		holder = poho_12
+	}
+}
+
+# c_FIC_Amur_Xiaoqiu FORMERLY IN c_SW_damoguo (barony b_FIC_Amur_Xiaoqiu became its own county; history copied from c_SW_damoguo)
+c_FIC_Amur_Xiaoqiu = {
+	#867
+	867.1.1 = {
+		holder = poho_1
+	}
+	
+	1066.1.1 = {
+		holder = poho_8
+	}
+	
+	1178.1.1 = {
+		holder = poho_12
+	}
+}
+
+# c_FIC_Amur_Luhean FORMERLY IN c_SW_damoguo (barony b_FIC_Amur_Luhean became its own county; history copied from c_SW_damoguo)
+c_FIC_Amur_Luhean = {
 	#867
 	867.1.1 = {
 		holder = poho_1
@@ -488,7 +1361,93 @@ c_SW_shanbeiguo = {
 	}
 }
 
+# c_FIC_Amur_Dongweian FORMERLY IN c_SW_shanbeiguo (barony b_FIC_Amur_Dongweian became its own county; history copied from c_SW_shanbeiguo)
+c_FIC_Amur_Dongweian = {
+	#867
+	867.1.1 = {
+		holder = poho_1
+	}
+	
+	1066.1.1 = {
+		holder = poho_8
+	}
+	
+	1178.1.1 = {
+		holder = poho_12
+	}
+}
+
+# c_FIC_Amur_Nemorjiang FORMERLY IN c_SW_shanbeiguo (barony b_FIC_Amur_Nemorjiang became its own county; history copied from c_SW_shanbeiguo)
+c_FIC_Amur_Nemorjiang = {
+	#867
+	867.1.1 = {
+		holder = poho_1
+	}
+	
+	1066.1.1 = {
+		holder = poho_8
+	}
+	
+	1178.1.1 = {
+		holder = poho_12
+	}
+}
+
+# c_FIC_Amur_Jinshuhe FORMERLY IN c_SW_shanbeiguo (barony b_FIC_Amur_Jinshuhe became its own county; history copied from c_SW_shanbeiguo)
+c_FIC_Amur_Jinshuhe = {
+	#867
+	867.1.1 = {
+		holder = poho_1
+	}
+	
+	1066.1.1 = {
+		holder = poho_8
+	}
+	
+	1178.1.1 = {
+		holder = poho_12
+	}
+}
+
 c_SW_heilonghean = {
+	#867
+	867.1.1 = {
+		holder = shiwei_herder_16
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = shiwei_herder_1
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = shiwei_herder_26
+		government = herder_government
+	}
+}
+
+# c_FIC_Amur_Linyuan FORMERLY IN c_SW_heilonghean (barony b_FIC_Amur_Linyuan became its own county; history copied from c_SW_heilonghean)
+c_FIC_Amur_Linyuan = {
+	#867
+	867.1.1 = {
+		holder = shiwei_herder_16
+		government = herder_government
+	}
+	
+	1066.1.1 = {
+		holder = shiwei_herder_1
+		government = herder_government
+	}
+	
+	1178.1.1 = {
+		holder = shiwei_herder_26
+		government = herder_government
+	}
+}
+
+# c_FIC_Amur_Yuanlin FORMERLY IN c_SW_heilonghean (barony b_FIC_Amur_Yuanlin became its own county; history copied from c_SW_heilonghean)
+c_FIC_Amur_Yuanlin = {
 	#867
 	867.1.1 = {
 		holder = shiwei_herder_16
@@ -539,7 +1498,83 @@ c_SW_suihua = {
 	}
 }
 
+# c_FIC_Amur_Lindu FORMERLY IN c_SW_suihua (barony b_FIC_Amur_Lindu became its own county; history copied from c_SW_suihua)
+c_FIC_Amur_Lindu = {
+	867.1.1 = {
+		liege = k_shiwei
+		holder = shiwei_sushen_1
+	}
+	1066.1.1 = {
+		government = nomad_government
+		holder = jurchen_pucha_10_fic	#fic character, Pucha tribe
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_pucha_20_fic	#fictional
+		liege = d_SW_sushenguo
+	}
+}
+
+# c_FIC_Amur_Yingcao FORMERLY IN c_SW_suihua (barony b_FIC_Amur_Yingcao became its own county; history copied from c_SW_suihua)
+c_FIC_Amur_Yingcao = {
+	867.1.1 = {
+		liege = k_shiwei
+		holder = shiwei_sushen_1
+	}
+	1066.1.1 = {
+		government = nomad_government
+		holder = jurchen_pucha_10_fic	#fic character, Pucha tribe
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_pucha_20_fic	#fictional
+		liege = d_SW_sushenguo
+	}
+}
+
+# c_FIC_Amur_Yingsenlin FORMERLY IN c_SW_suihua (barony b_FIC_Amur_Yingsenlin became its own county; history copied from c_SW_suihua)
+c_FIC_Amur_Yingsenlin = {
+	867.1.1 = {
+		liege = k_shiwei
+		holder = shiwei_sushen_1
+	}
+	1066.1.1 = {
+		government = nomad_government
+		holder = jurchen_pucha_10_fic	#fic character, Pucha tribe
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_pucha_20_fic	#fictional
+		liege = d_SW_sushenguo
+	}
+}
+
 c_SW_heilonglin = {
+	867.1.1 = {
+		holder = shiwei_herder_20
+		government = herder_government
+	}
+	1066.1.1 = {
+		government = nomad_government
+		holder = jurchen_ole_10_fic	#fictional
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_pucha_20_fic	#fictional
+		liege = d_SW_sushenguo
+	}
+}
+
+# c_FIC_Amur_Longcaoan FORMERLY IN c_SW_heilonglin (barony b_FIC_Amur_Longcaoan became its own county; history copied from c_SW_heilonglin)
+c_FIC_Amur_Longcaoan = {
 	867.1.1 = {
 		holder = shiwei_herder_20
 		government = herder_government
@@ -575,6 +1610,44 @@ c_SW_lupingyuan = {
 	}
 }
 
+# c_FIC_Amur_Yemantudi FORMERLY IN c_SW_lupingyuan (barony b_FIC_Amur_Yemantudi became its own county; history copied from c_SW_lupingyuan)
+c_FIC_Amur_Yemantudi = {
+	867.1.1 = {
+		holder = shiwei_herder_19
+		government = herder_government
+	}
+	1066.1.1 = {
+		government = nomad_government
+		holder = jurchen_pucha_10_fic	#fic character, Pucha tribe
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_pucha_20_fic	#fictional
+		liege = d_SW_sushenguo
+	}
+}
+
+# c_FIC_Amur_Yerencao FORMERLY IN c_SW_lupingyuan (barony b_FIC_Amur_Yerencao became its own county; history copied from c_SW_lupingyuan)
+c_FIC_Amur_Yerencao = {
+	867.1.1 = {
+		holder = shiwei_herder_19
+		government = herder_government
+	}
+	1066.1.1 = {
+		government = nomad_government
+		holder = jurchen_pucha_10_fic	#fic character, Pucha tribe
+		liege = 0
+	}
+	
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_pucha_20_fic	#fictional
+		liege = d_SW_sushenguo
+	}
+}
+
 c_SW_fancao = {
 	867.1.1 = {
 		liege = k_shiwei
@@ -592,7 +1665,61 @@ c_SW_fancao = {
 	}
 }
 
+# c_FIC_Amur_Erliuyu FORMERLY IN c_SW_fancao (barony b_FIC_Amur_Erliuyu became its own county; history copied from c_SW_fancao)
+c_FIC_Amur_Erliuyu = {
+	867.1.1 = {
+		liege = k_shiwei
+		holder = shiwei_sushen_1
+	}
+	1066.1.1 = {
+		government = nomad_government
+		holder = jurchen_penuli_10_fic	#fictional, 5 Nations Tribe
+		liege = d_BAL_moe_su	#Wanyan Wugunai
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_penuli_20_fic	#fictional
+		liege = d_BAL_moe_su
+	}
+}
+
+# c_FIC_Amur_Cangcao FORMERLY IN c_SW_fancao (barony b_FIC_Amur_Cangcao became its own county; history copied from c_SW_fancao)
+c_FIC_Amur_Cangcao = {
+	867.1.1 = {
+		liege = k_shiwei
+		holder = shiwei_sushen_1
+	}
+	1066.1.1 = {
+		government = nomad_government
+		holder = jurchen_penuli_10_fic	#fictional, 5 Nations Tribe
+		liege = d_BAL_moe_su	#Wanyan Wugunai
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_penuli_20_fic	#fictional
+		liege = d_BAL_moe_su
+	}
+}
+
 c_SW_gonghejiang = {
+	867.1.1 = {
+		liege = k_shiwei
+		holder = shiwei_sushen_1
+	}
+	1066.1.1 = {
+		government = nomad_government
+		holder = jurchen_wole_10_fic	#fic character, Wole tribe
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_wole_20_fic	#fic character, Wole tribe
+		liege = e_jin
+	}
+}
+
+# c_FIC_Amur_Dasenlin FORMERLY IN c_SW_gonghejiang (barony b_FIC_Amur_Dasenlin became its own county; history copied from c_SW_gonghejiang)
+c_FIC_Amur_Dasenlin = {
 	867.1.1 = {
 		liege = k_shiwei
 		holder = shiwei_sushen_1

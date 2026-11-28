@@ -102,13 +102,19 @@
 }
 ####b_tondiaru
 6614 = { #TONDIARU
+	# culture/faith/rite copied from the capital of c_kouga (barony became its own county)
+	culture = bozo
+	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	960.1.1 = {
+		rite = ibadi
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -122,6 +128,9 @@
 			}
 		}
 
+	}
+	1083.1.1 = {
+		rite = hanafi
 	}
 	1178.1.1 = {
 		districts = {
@@ -140,11 +149,13 @@
 ###c_mema
 ####b_akumbu
 6615 = { #AKUMBU
+	# culture/faith/rite copied from the capital of c_mema (barony became its own county)
+	culture = soninke
 	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 	#1176.1.1 = { religion = sunni }
@@ -222,10 +233,13 @@
 }
 ####b_toladie
 6617 = { #TOLADIE
+	# culture/faith/rite copied from the capital of c_mema (barony became its own county)
+	culture = soninke
+	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 	#1176.1.1 = { religion = sunni }
@@ -257,6 +271,9 @@
 }
 ####b_boulel
 6618 = { #BOULEL
+	# culture/faith/rite copied from the capital of c_mema (barony became its own county)
+	culture = soninke
+	rite = west_african_bidu_pagan
 
 	# Misc
 
@@ -343,10 +360,13 @@
 }
 ####b_mara
 6620 = { #MARA
+	# culture/faith/rite copied from the capital of c_massina (barony became its own county)
+	culture = soninke
+	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 	#1176.1.1 = { religion = sunni }
@@ -372,10 +392,13 @@
 }
 ####b_shoma
 6621 = { #SHOMA
+	# culture/faith/rite copied from the capital of c_massina (barony became its own county)
+	culture = soninke
+	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 	#1176.1.1 = { religion = sunni }
@@ -402,6 +425,8 @@
 ###c_mema
 ####b_west_mema
 6622 = { #WEST_MEMA
+	# culture/faith/rite copied from the capital of c_mema (barony became its own county)
+	culture = soninke
 	rite = west_african_bidu_pagan
 
 	# Misc
@@ -413,14 +438,19 @@
 ###c_awkar
 ####b_niara
 6623 = { #NIARA
+	# culture/faith/rite copied from the capital of c_awkar (barony became its own county)
+	culture = soninke
 	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1050.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -438,18 +468,24 @@
 		rite = maliki
 	}
 	1178.1.1 = {
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 }
 ####b_bou_khzama
 6624 = { #BOU_KHZAMA
+	# culture/faith/rite copied from the capital of c_awkar (barony became its own county)
+	culture = soninke
+	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1050.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -461,7 +497,7 @@
 
 	}
 	1178.1.1 = {
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 }
 ###c_walata
@@ -559,14 +595,20 @@
 ###c_masin
 ####b_timbedra
 6626 = { #TIMBEDRA
+	# culture/faith/rite copied from the capital of c_masin (barony became its own county)
+	culture = soninke
 	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	960.1.1 = {
+		culture = butr
+		rite = maliki
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -581,7 +623,7 @@
 		rite = maliki
 	}
 	1178.1.1 = {
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 }
 ###c_awkar
@@ -704,19 +746,27 @@
 }
 ####b_gumbu
 6629 = { #GUMBU
+	# culture/faith/rite copied from the capital of c_awkar (barony became its own county)
+	culture = soninke
+	rite = west_african_bidu_pagan
 
 	# Misc
 
 	# History
 
+	1050.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_walata
 ####b_biru_walata
 6630 = { #BIRU_WALATA
+	# culture/faith/rite copied from the capital of c_walata (barony became its own county)
+	culture = soninke
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -724,6 +774,7 @@
 	rite = west_african_bidu_pagan
 
 	960.1.1 = {
+		culture = butr
 		rite = ibadi
 	}
 	1050.1.1 = {
@@ -754,15 +805,25 @@
 }
 ####b_awgham
 6631 = { #AWGHAM
+	# culture/faith/rite copied from the capital of c_walata (barony became its own county)
+	culture = soninke
+	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
 	#1050.1.1 = { culture = tagelmust }
 
+	960.1.1 = {
+		culture = butr
+		rite = ibadi
+	}
+	1050.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -785,7 +846,7 @@
 
 	}
 	1178.1.1 = {
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 }
 ##d_kaniaga
@@ -845,10 +906,13 @@
 }
 ####b_kolokani
 6636 = { #KOLOKANI
+	# culture/faith/rite copied from the capital of c_soso (barony became its own county)
+	culture = soninke
+	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -873,15 +937,20 @@
 		}
 	}
 
+	1286.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_kita
 ####b_bangasi
 6641 = { #BANGASI
+	# culture/faith/rite copied from the capital of c_kita (barony became its own county)
+	culture = soninke
 	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -909,15 +978,20 @@
 	1276.1.1 = {
 		rite = maliki
 	}
+	1286.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_soso
 ####b_lanba
 6642 = { #LANBA
+	# culture/faith/rite copied from the capital of c_soso (barony became its own county)
+	culture = soninke
 	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -1012,10 +1086,13 @@
 }
 ####b_birgo
 6753 = { #BIRGO
+	# culture/faith/rite copied from the capital of c_kita (barony became its own county)
+	culture = soninke
+	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -1042,15 +1119,20 @@
 		}
 	}
 
+	1286.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_kaarta
 ####b_gemukura
 6754 = { #GEMUKURA
+	# culture/faith/rite copied from the capital of c_kaarta (barony became its own county)
+	culture = soninke
 	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -1145,11 +1227,13 @@
 ###c_yelimane
 ####b_sorma
 6756 = { #SORMA
+	# culture/faith/rite copied from the capital of c_yelimane (barony became its own county)
+	culture = soninke
 	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -1165,6 +1249,9 @@
 			}
 		}
 
+	}
+	1176.1.1 = {
+		rite = hanafi
 	}
 	1178.1.1 = {
 		districts = {
@@ -1186,11 +1273,13 @@
 ###c_kaniaga
 ####b_bakunu
 6757 = { #BAKUNU
+	# culture/faith/rite copied from the capital of c_kaniaga (barony became its own county)
+	culture = soninke
 	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -1203,6 +1292,9 @@
 			}
 		}
 
+	}
+	1076.1.1 = {
+		rite = hanafi
 	}
 	1178.1.1 = {
 		districts = {
@@ -1413,15 +1505,22 @@
 }
 ####b_masin
 6761 = { #MASIN
+	# culture/faith/rite copied from the capital of c_masin (barony became its own county)
+	culture = soninke
+	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
 	#960.1.1 = { culture = tagelmust }
 
+	960.1.1 = {
+		culture = butr
+		rite = maliki
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -1443,17 +1542,19 @@
 
 	}
 	1178.1.1 = {
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 }
 ##d_tagant
 ###c_tichitt
 ####b_akrijit
 6762 = { #AKRIJIT
+	# culture/faith/rite copied from the capital of c_tichitt (barony became its own county)
+	culture = soninke
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -1461,6 +1562,7 @@
 	rite = west_african_bidu_pagan
 
 	960.1.1 = {
+		culture = butr
 		rite = maliki
 	}
 	1066.1.1 = {
@@ -1684,13 +1786,22 @@
 }
 ####b_hodh_south
 6765 = { #HODH_SOUTH
+	# culture/faith/rite copied from the capital of c_hodh (barony became its own county)
+	culture = soninke
+	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	895.1.1 = {
+		culture = butr
+	}
+	960.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -1722,13 +1833,22 @@
 }
 ####b_hodh_west
 6766 = { #HODH_WEST
+	# culture/faith/rite copied from the capital of c_hodh (barony became its own county)
+	culture = soninke
+	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	895.1.1 = {
+		culture = butr
+	}
+	960.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -1847,15 +1967,22 @@
 }
 ####b_tagant_west
 6768 = { #TAGANT_WEST
+	# culture/faith/rite copied from the capital of c_tagant (barony became its own county)
+	culture = soninke
+	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
 	#960.1.1 = { culture = tagelmust }
 
+	960.1.1 = {
+		culture = butr
+		rite = maliki
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -1892,11 +2019,13 @@
 ###c_kaniaga
 ####b_kaniaga
 6769 = { #KANIAGA
+	# culture/faith/rite copied from the capital of c_kaniaga (barony became its own county)
+	culture = soninke
 	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -1992,10 +2121,13 @@
 }
 ####b_sero
 6771 = { #SERO
+	# culture/faith/rite copied from the capital of c_yelimane (barony became its own county)
+	culture = soninke
+	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -2011,6 +2143,9 @@
 			}
 		}
 
+	}
+	1176.1.1 = {
+		rite = hanafi
 	}
 	1178.1.1 = {
 		districts = {
@@ -2088,10 +2223,13 @@
 }
 ####b_diafunu
 6773 = { #DIAFUNU
+	# culture/faith/rite copied from the capital of c_guidimaka (barony became its own county)
+	culture = soninke
+	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -2104,6 +2242,9 @@
 			}
 		}
 
+	}
+	1176.1.1 = {
+		rite = hanafi
 	}
 	1178.1.1 = {
 		districts = {
@@ -2120,10 +2261,13 @@
 }
 ####b_karakoro
 6774 = { #KARAKORO
+	# culture/faith/rite copied from the capital of c_guidimaka (barony became its own county)
+	culture = soninke
+	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -2136,6 +2280,9 @@
 			}
 		}
 
+	}
+	1176.1.1 = {
+		rite = hanafi
 	}
 	1178.1.1 = {
 		districts = {
@@ -2150,11 +2297,13 @@
 ###c_kingui
 ####b_kingui
 6799 = { #KINGUI
+	# culture/faith/rite copied from the capital of c_kingui (barony became its own county)
+	culture = soninke
 	rite = west_african_bidu_pagan
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 

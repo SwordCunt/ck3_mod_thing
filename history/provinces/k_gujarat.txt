@@ -558,6 +558,8 @@
 ###c_navasarika
 ####b_nandurbar
 1264 = { #NANDURBAR
+	# culture/faith/rite copied from the capital of c_navasarika (barony became its own county)
+	culture = gujarati
 	rite = svetambara
 
 	# County Title
@@ -1255,6 +1257,9 @@
 }
 ####b_bhuj
 3350 = { #BHUJ
+	# culture/faith/rite copied from the capital of c_kutch (barony became its own county)
+	culture = gujarati
+	rite = shaivism
 
 	# Misc
 
@@ -1299,16 +1304,21 @@
 }
 ####b_anjar_kutch
 3351 = { #ANJAR_KUTCH
+	# culture/faith/rite copied from the capital of c_kutch (barony became its own county)
+	culture = gujarati
+	rite = shaivism
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_dvaraka
 ####b_lalpur
 3352 = { #LALPUR
+	# culture/faith/rite copied from the capital of c_dvaraka (barony became its own county)
+	culture = gujarati
 	rite = smartism
 
 	# Misc
@@ -1365,6 +1375,9 @@
 }
 ####b_bhanvad
 3353 = { #BHANVAD
+	# culture/faith/rite copied from the capital of c_dvaraka (barony became its own county)
+	culture = gujarati
+	rite = smartism
 
 	# Misc
 
@@ -1410,6 +1423,8 @@
 ###c_dhamalpur
 ####b_lakhota
 3354 = { #LAKHOTA
+	# culture/faith/rite copied from the capital of c_dhamalpur (barony became its own county)
+	culture = gujarati
 	rite = svetambara
 
 	# Misc
@@ -1458,6 +1473,9 @@
 }
 ####b_morvi
 3355 = { #MORVI
+	# culture/faith/rite copied from the capital of c_dhamalpur (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
@@ -1502,6 +1520,9 @@
 }
 ####b_halvad
 3356 = { #HALVAD
+	# culture/faith/rite copied from the capital of c_dhamalpur (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
@@ -1511,6 +1532,8 @@
 ###c_vardhamana
 ####b_ranpur
 3357 = { #RANPUR
+	# culture/faith/rite copied from the capital of c_vardhamana (barony became its own county)
+	culture = gujarati
 	rite = svetambara
 
 	# Misc
@@ -1562,6 +1585,9 @@
 }
 ####b_amarvalli
 3358 = { #AMARVALLI
+	# culture/faith/rite copied from the capital of c_vardhamana (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
@@ -1624,6 +1650,8 @@
 ###c_bhumilka
 ####b_uperkot
 3359 = { #UPERKOT
+	# culture/faith/rite copied from the capital of c_bhumilka (barony became its own county)
+	culture = gujarati
 	rite = svetambara
 
 	# Misc
@@ -1678,6 +1706,9 @@
 }
 ####b_bhumilka
 3360 = { #BHUMILKA
+	# culture/faith/rite copied from the capital of c_bhumilka (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
@@ -1734,6 +1765,9 @@
 }
 ####b_shrinagar
 3361 = { #SHRINAGAR
+	# culture/faith/rite copied from the capital of c_bhumilka (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
@@ -1741,6 +1775,9 @@
 }
 ####b_mangrol
 3362 = { #MANGROL
+	# culture/faith/rite copied from the capital of c_bhumilka (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
@@ -1749,6 +1786,8 @@
 ###c_somnath
 ####b_saymur
 3363 = { #SAYMUR
+	# culture/faith/rite copied from the capital of c_somnath (barony became its own county)
+	culture = gujarati
 	rite = shaivism
 
 	# Misc
@@ -1806,6 +1845,9 @@
 }
 ####b_delvada
 3364 = { #DELVADA
+	# culture/faith/rite copied from the capital of c_somnath (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
@@ -1856,6 +1898,9 @@
 }
 ####b_moherak
 3365 = { #MOHERAK
+	# culture/faith/rite copied from the capital of c_somnath (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
@@ -1864,6 +1909,8 @@
 ###c_valabhi
 ####b_shatrunjaya
 3366 = { #SHATRUNJAYA
+	# culture/faith/rite copied from the capital of c_valabhi (barony became its own county)
+	culture = gujarati
 	rite = shaivism
 
 	# Misc
@@ -1927,6 +1974,9 @@
 }
 ####b_dhandhuka
 3367 = { #DHANDHUKA
+	# culture/faith/rite copied from the capital of c_valabhi (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
@@ -1986,6 +2036,9 @@
 }
 ####b_sihor
 3368 = { #SIHOR
+	# culture/faith/rite copied from the capital of c_valabhi (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
@@ -1995,6 +2048,8 @@
 ###c_sarasvata_mandala
 ####b_kamboika
 3369 = { #KAMBOIKA
+	# culture/faith/rite copied from the capital of c_sarasvata_mandala (barony became its own county)
+	culture = gujarati
 	rite = shaivism
 
 	# Misc
@@ -2046,6 +2101,9 @@
 }
 ####b_modhera
 3370 = { #MODHERA
+	# culture/faith/rite copied from the capital of c_sarasvata_mandala (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
@@ -2096,6 +2154,9 @@
 }
 ####b_vadnagar
 3371 = { #VADNAGAR
+	# culture/faith/rite copied from the capital of c_sarasvata_mandala (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
@@ -2104,6 +2165,9 @@
 }
 ####b_siddhapura
 3372 = { #SIDDHAPURA
+	# culture/faith/rite copied from the capital of c_sarasvata_mandala (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
@@ -2113,6 +2177,8 @@
 ###c_mohadavasaka
 ####b_idar
 3373 = { #IDAR
+	# culture/faith/rite copied from the capital of c_mohadavasaka (barony became its own county)
+	culture = rajput
 	rite = saura
 
 	# Misc
@@ -2182,6 +2248,9 @@
 }
 ####b_jhalod
 3374 = { #JHALOD
+	# culture/faith/rite copied from the capital of c_mohadavasaka (barony became its own county)
+	culture = rajput
+	rite = svetambara
 
 	# Misc
 
@@ -2233,6 +2302,8 @@
 ###c_khetaka
 ####b_khambhat
 3375 = { #KHAMBHAT
+	# culture/faith/rite copied from the capital of c_khetaka (barony became its own county)
+	culture = gujarati
 	rite = svetambara
 
 	# Misc
@@ -2334,6 +2405,9 @@
 }
 ####b_ashaval
 3376 = { #ASHAVAL
+	# culture/faith/rite copied from the capital of c_khetaka (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
@@ -2384,6 +2458,9 @@
 }
 ####b_dholka
 3377 = { #DHOLKA
+	# culture/faith/rite copied from the capital of c_khetaka (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
@@ -2393,16 +2470,21 @@
 ###c_vadodara
 ####b_darbhavati
 3378 = { #DARBHAVATI
+	# culture/faith/rite copied from the capital of c_vadodara (barony became its own county)
+	culture = gujarati
 	rite = digambara
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_kayavarohan
 3379 = { #KAYAVAROHAN
+	# culture/faith/rite copied from the capital of c_vadodara (barony became its own county)
+	culture = gujarati
+	rite = shaivism
 
 	# Misc
 
@@ -2454,6 +2536,8 @@
 ###c_navasarika
 ####b_bharuch
 3380 = { #BHARUCH
+	# culture/faith/rite copied from the capital of c_navasarika (barony became its own county)
+	culture = gujarati
 	rite = shaivism
 
 	# Misc
@@ -2531,25 +2615,34 @@
 }
 ####b_tadkeshwar
 3381 = { #TADKESHWAR
+	# culture/faith/rite copied from the capital of c_navasarika (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
 }
 ####b_rajpipla
 3382 = { #RAJPIPLA
+	# culture/faith/rite copied from the capital of c_navasarika (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_navasarika
 3383 = { #NAVASARIKA
+	# culture/faith/rite copied from the capital of c_navasarika (barony became its own county)
+	culture = gujarati
+	rite = svetambara
 
 	# Misc
 
@@ -2619,6 +2712,8 @@
 ###c_daman
 ####b_sanjan
 3384 = { #SANJAN
+	# culture/faith/rite copied from the capital of c_daman (barony became its own county)
+	culture = gujarati
 	rite = shaivism
 
 	# Misc
@@ -2627,6 +2722,10 @@
 
 	# History
 
+	785.1.1 = {
+		culture = parsi
+		rite = mazdayasna
+	}
 	867.1.1 = {
 		districts = {
 			district = {

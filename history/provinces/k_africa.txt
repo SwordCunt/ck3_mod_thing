@@ -144,6 +144,9 @@
 }
 ####b_jalula
 4592 = { #JALULA
+	# culture/faith/rite copied from the capital of c_kairwan (barony became its own county)
+	culture = maghrebi
+	rite = ibadi
 	holding = city_holding
 
 	867.1.1 = {
@@ -164,6 +167,7 @@
 	}
 
 	1178.1.1 = {
+		rite = masmudi
 		districts = {
 			district = {
 				type = city_holding_district
@@ -182,10 +186,19 @@
 }
 ####b_sabiba
 4593 = { #SABIBA
-	holding = none
+	# culture/faith/rite copied from the capital of c_kairwan (barony became its own county)
+	culture = maghrebi
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = masmudi
+	}
 }
 ####b_raqqada
 4595 = { #RAQQADA
+	# culture/faith/rite copied from the capital of c_kairwan (barony became its own county)
+	culture = maghrebi
+	rite = ibadi
 	holding = castle_holding
 
 	867.1.1 = {
@@ -221,6 +234,7 @@
 	}
 
 	1178.1.1 = {
+		rite = masmudi
 		districts = {
 			district = {
 				type = castle_holding_district
@@ -244,6 +258,9 @@
 }
 ####b_mansuriya
 4596 = { #MANSURIYA
+	# culture/faith/rite copied from the capital of c_kairwan (barony became its own county)
+	culture = maghrebi
+	rite = ibadi
 	holding = church_holding
 
 	867.1.1 = {
@@ -273,6 +290,7 @@
 	}
 
 	1178.1.1 = {
+		rite = masmudi
 		districts = {
 			district = {
 				type = city_holding_district
@@ -295,6 +313,9 @@
 }
 ####b_al_abbasiya
 4597 = { #AL_ABBASIYA
+	# culture/faith/rite copied from the capital of c_kairwan (barony became its own county)
+	culture = maghrebi
+	rite = ibadi
 	holding = castle_holding
 
 	867.1.1 = {
@@ -322,6 +343,7 @@
 	}
 
 	1178.1.1 = {
+		rite = masmudi
 		districts = {
 			district = {
 				type = castle_holding_district
@@ -445,7 +467,7 @@
 
 	1054.1.1 = {
 		#Area conquered by tribals and turned into nomadic pastures
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 }
 ###c_tabassa
@@ -509,6 +531,9 @@
 }
 ####b_madila
 4607 = { #MADILA
+	# culture/faith/rite copied from the capital of c_tabassa (barony became its own county)
+	culture = butr
+	rite = ibadi
 	#holding = none
 	holding = city_holding
 
@@ -524,10 +549,15 @@
 		}
 	}
 
+	1055.1.1 = {
+		culture = maghrebi
+		rite = hanafi
+	}
 	1066.1.1 = {
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 	1178.1.1 = {
+		rite = masmudi
 		holding = castle_holding
 		districts = {
 			district = {
@@ -547,6 +577,9 @@
 }
 ####b_maydara
 4625 = { #MAYDARA
+	# culture/faith/rite copied from the capital of c_tabassa (barony became its own county)
+	culture = butr
+	rite = ibadi
 	#holding = none
 	holding = church_holding
 
@@ -558,10 +591,15 @@
 		}
 	}
 
+	1055.1.1 = {
+		culture = maghrebi
+		rite = hanafi
+	}
 	1066.1.1 = {
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 	1178.1.1 = {
+		rite = masmudi
 		holding = city_holding
 		districts = {
 			district = {
@@ -585,10 +623,18 @@
 }
 ####b_maskiyana
 4626 = { #MASKIYANA
+	# culture/faith/rite copied from the capital of c_tabassa (barony became its own county)
+	culture = butr
+	rite = ibadi
 	#holding = none
-	holding = none
+	holding = castle_holding # formerly empty
 
+	1055.1.1 = {
+		culture = maghrebi
+		rite = hanafi
+	}
 	1178.1.1 = {
+		rite = masmudi
 		holding = church_holding
 		districts = {
 			district = {
@@ -781,9 +827,13 @@
 }
 ####b_zaghwan
 4581 = { #ZAGHWAN
+	# culture/faith/rite copied from the capital of c_tunis (barony became its own county)
+	culture = baranis
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = villages_district
@@ -801,6 +851,7 @@
 	}
 
 	1178.1.1 = {
+		rite = masmudi
 		districts = {
 			district = {
 				type = city_holding_district
@@ -824,9 +875,13 @@
 }
 ####b_qartajana
 4583 = { #QARTAJANA
+	# culture/faith/rite copied from the capital of c_tunis (barony became its own county)
+	culture = baranis
+	rite = roman_rite
 	holding = castle_holding
 
 	867.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = villages_district
@@ -848,6 +903,7 @@
 	}
 
 	1178.1.1 = {
+		rite = masmudi
 		districts = {
 			district = {
 				type = castle_holding_district
@@ -870,9 +926,13 @@
 }
 ####b_nabeul
 4584 = { #NABEUL
+	# culture/faith/rite copied from the capital of c_tunis (barony became its own county)
+	culture = baranis
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
+		rite = hanafi
 		districts = {
 			district = {
 				type = villages_district
@@ -905,6 +965,7 @@
 	}
 
 	1178.1.1 = {
+		rite = masmudi
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -928,7 +989,16 @@
 }
 ####b_silyana
 4753 = { #SILYANA
-	holding = none
+	# culture/faith/rite copied from the capital of c_tunis (barony became its own county)
+	culture = baranis
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	867.1.1 = {
+		rite = hanafi
+	}
+	1178.1.1 = {
+		rite = masmudi
+	}
 }
 ###c_satfura
 ####b_banzart
@@ -999,6 +1069,9 @@
 }
 ####b_tabarqa
 4586 = { #TABARQA
+	# culture/faith/rite copied from the capital of c_satfura (barony became its own county)
+	culture = baranis
+	rite = hanafi
 	holding = church_holding
 
 	867.1.1 = {
@@ -1032,6 +1105,7 @@
 	}
 
 	1178.1.1 = {
+		rite = masmudi
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -1131,6 +1205,9 @@
 }
 ####b_siqqabanariya
 4590 = { #SIQQABANARIYA
+	# culture/faith/rite copied from the capital of c_medjerda (barony became its own county)
+	culture = baranis
+	rite = hanafi
 	#holding = none
 	holding = city_holding
 
@@ -1152,6 +1229,7 @@
 	}
 
 	1178.1.1 = {
+		rite = masmudi
 		districts = {
 			district = {
 				type = city_holding_district
@@ -1174,6 +1252,9 @@
 }
 ####b_al_aribus
 4591 = { #AL_ARIBUS
+	# culture/faith/rite copied from the capital of c_medjerda (barony became its own county)
+	culture = baranis
+	rite = hanafi
 	#holding = none
 	holding = church_holding
 
@@ -1207,6 +1288,7 @@
 	}
 
 	1178.1.1 = {
+		rite = masmudi
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -1354,6 +1436,9 @@
 }
 ####b_monastir
 4579 = { #MONASTIR
+	# culture/faith/rite copied from the capital of c_mahdiya (barony became its own county)
+	culture = maghrebi
+	rite = hanafi
 	holding = church_holding
 
 	867.1.1 = {
@@ -1381,6 +1466,7 @@
 	}
 
 	1178.1.1 = {
+		rite = masmudi
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -1399,6 +1485,9 @@
 }
 ####b_susa
 4580 = { #SUSA
+	# culture/faith/rite copied from the capital of c_mahdiya (barony became its own county)
+	culture = maghrebi
+	rite = hanafi
 	holding = city_holding
 
 	867.1.1 = {
@@ -1436,6 +1525,7 @@
 
 	}
 	1178.1.1 = {
+		rite = masmudi
 		province_size = 4
 		districts = {
 			district = {
@@ -1597,10 +1687,19 @@
 }
 ####b_tijis
 4632 = { #TIJIS
+	# culture/faith/rite copied from the capital of c_constantine (barony became its own county)
+	culture = baranis
+	rite = ibadi
 	#holding = none
+	1178.1.1 = {
+		rite = masmudi
+	}
 }
 ####b_tifash
 4628 = { #TIFASH
+	# culture/faith/rite copied from the capital of c_constantine (barony became its own county)
+	culture = baranis
+	rite = ibadi
 	#holding = none
 	holding = church_holding
 
@@ -1633,6 +1732,7 @@
 	}
 
 	1178.1.1 = {
+		rite = masmudi
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -1652,7 +1752,13 @@
 }
 ####b_taburshiq
 4629 = { #TABURSHIQ
+	# culture/faith/rite copied from the capital of c_constantine (barony became its own county)
+	culture = baranis
+	rite = ibadi
 	#holding = none
+	1178.1.1 = {
+		rite = masmudi
+	}
 }
 ###c_annaba
 ####b_annaba
@@ -1729,6 +1835,9 @@
 }
 ####b_qalama
 4630 = { #QALAMA
+	# culture/faith/rite copied from the capital of c_annaba (barony became its own county)
+	culture = baranis
+	rite = ibadi
 	#holding = none
 	holding = city_holding
 
@@ -1758,6 +1867,7 @@
 	}
 
 	1178.1.1 = {
+		rite = masmudi
 		districts = {
 			district = {
 				type = city_holding_district
@@ -1784,6 +1894,9 @@
 }
 ####b_izan
 4752 = { #IZAN
+	# culture/faith/rite copied from the capital of c_annaba (barony became its own county)
+	culture = baranis
+	rite = ibadi
 	#holding = none
 	holding = church_holding
 
@@ -1812,6 +1925,7 @@
 	}
 
 	1178.1.1 = {
+		rite = masmudi
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -1911,6 +2025,9 @@
 }
 ####b_al_hamma
 4574 = { #AL_HAMMA
+	# culture/faith/rite copied from the capital of c_gabes (barony became its own county)
+	culture = butr
+	rite = ibadi
 	holding = city_holding
 
 	867.1.1 = {
@@ -1937,6 +2054,7 @@
 	}
 
 	1178.1.1 = {
+		rite = masmudi
 		districts = {
 			district = {
 				type = city_holding_district
@@ -2036,6 +2154,9 @@
 }
 ####b_el_jem
 4576 = { #EL_JEM
+	# culture/faith/rite copied from the capital of c_sfax (barony became its own county)
+	culture = baranis
+	rite = hanafi
 	holding = city_holding
 
 	867.1.1 = {
@@ -2058,6 +2179,7 @@
 	}
 
 	1178.1.1 = {
+		rite = masmudi
 		districts = {
 			district = {
 				type = city_holding_district
@@ -2076,7 +2198,13 @@
 }
 ####b_slakta
 4577 = { #SLAKTA
-	holding = none
+	# culture/faith/rite copied from the capital of c_sfax (barony became its own county)
+	culture = baranis
+	rite = hanafi
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = masmudi
+	}
 }
 ##d_jerid
 ###c_qashtiliya
@@ -2134,6 +2262,9 @@
 }
 ####b_taqyus
 4600 = { #TAQYUS
+	# culture/faith/rite copied from the capital of c_qashtiliya (barony became its own county)
+	culture = butr
+	rite = ibadi
 	holding = city_holding
 
 	# History
@@ -2145,15 +2276,21 @@
 
 	1054.1.1 = {
 		#Area conquered by tribals and turned into nomadic pastures
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 }
 ####b_hamma
 4602 = { #HAMMA
-	holding = none
+	# culture/faith/rite copied from the capital of c_qashtiliya (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
 }
 ####b_nafta
 4603 = { #NAFTA
+	# culture/faith/rite copied from the capital of c_qashtiliya (barony became its own county)
+	culture = butr
+	rite = ibadi
 	holding = church_holding
 
 	# History
@@ -2165,12 +2302,15 @@
 
 	1054.1.1 = {
 		#Area conquered by tribals and turned into nomadic pastures
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 }
 ####b_madas
 4606 = { #MADAS
-	holding = none
+	# culture/faith/rite copied from the capital of c_qashtiliya (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
 }
 ###c_souf
 ####b_souf
@@ -2226,7 +2366,10 @@
 }
 ####b_douz
 4605 = { #DOUZ
-	holding = none
+	# culture/faith/rite copied from the capital of c_souf (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
 }
 ###c_bir_amir
 ####b_bir_amir
@@ -2282,7 +2425,10 @@
 }
 ####b_sinawin
 6321 = { #SINAWIN
-	holding = none
+	# culture/faith/rite copied from the capital of c_bir_amir (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
 }
 ###c_ghadames
 ####b_ghadames
@@ -2345,7 +2491,10 @@
 }
 ####b_daradj
 4571 = { #DARADJ
-	holding = none
+	# culture/faith/rite copied from the capital of c_ghadames (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
 }
 ##d_tripolitania
 ###c_tripolitana
@@ -2418,6 +2567,9 @@
 }
 ####b_sabratha
 4568 = { #SABRATHA
+	# culture/faith/rite copied from the capital of c_tripolitana (barony became its own county)
+	culture = butr
+	rite = ibadi
 	holding = city_holding
 
 	867.1.1 = {
@@ -2462,7 +2614,10 @@
 }
 ####b_tamazda
 4569 = { #TAMAZDA
-	holding = none
+	# culture/faith/rite copied from the capital of c_tripolitana (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
 }
 ###c_djerba
 ####b_jerba
@@ -2520,6 +2675,9 @@
 }
 ####b_jarjis
 4565 = { #JARJIS
+	# culture/faith/rite copied from the capital of c_djerba (barony became its own county)
+	culture = butr
+	rite = ibadi
 	holding = church_holding
 
 	# History
@@ -2531,11 +2689,14 @@
 
 	1066.1.1 = {
 		#Area conquered by tribals and turned into nomadic pastures
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 }
 ####b_bughrara
 4566 = { #BUGHRARA
+	# culture/faith/rite copied from the capital of c_djerba (barony became its own county)
+	culture = butr
+	rite = ibadi
 	holding = city_holding
 
 	# History
@@ -2550,7 +2711,7 @@
 
 	1066.1.1 = {
 		#Area conquered by tribals and turned into nomadic pastures
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 }
 ###c_jafara
@@ -2611,10 +2772,16 @@
 }
 ####b_tiri
 4558 = { #TIRI
-	holding = none
+	# culture/faith/rite copied from the capital of c_jafara (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
 }
 ####b_djado_jafara
 4559 = { #DJADO_JAFARA
+	# culture/faith/rite copied from the capital of c_jafara (barony became its own county)
+	culture = butr
+	rite = ibadi
 	holding = church_holding
 
 	# History
@@ -2626,16 +2793,22 @@
 
 	1066.1.1 = {
 		#Area conquered by tribals and turned into nomadic pastures
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 }
 ####b_nalut
 4560 = { #NALUT
-	holding = none
+	# culture/faith/rite copied from the capital of c_jafara (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
 }
 ####b_fursata
 4567 = { #FURSATA
-	holding = none
+	# culture/faith/rite copied from the capital of c_jafara (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
 }
 ##d_syrte
 ###c_syrte
@@ -2711,10 +2884,20 @@
 }
 ####b_al_aghaila
 4550 = { #AL_AGHAILA
-	holding = none
+	# culture/faith/rite copied from the capital of c_syrte (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
+	1055.1.1 = {
+		culture = maghrebi
+		rite = hanafi
+	}
 }
 ####b_ajadabiya
 4551 = { #AJADABIYA
+	# culture/faith/rite copied from the capital of c_syrte (barony became its own county)
+	culture = butr
+	rite = ibadi
 	holding = city_holding
 
 	# History
@@ -2731,7 +2914,11 @@
 
 	1050.1.1 = {
 		#Area conquered by tribals and turned into nomadic pastures
-		holding = none
+		holding = castle_holding # formerly empty
+	}
+	1055.1.1 = {
+		culture = maghrebi
+		rite = hanafi
 	}
 }
 ###c_labda
@@ -2790,6 +2977,9 @@
 }
 ####b_tawurgha
 4554 = { #TAWURGHA
+	# culture/faith/rite copied from the capital of c_labda (barony became its own county)
+	culture = butr
+	rite = ibadi
 	holding = church_holding
 
 	# History
@@ -2801,11 +2991,14 @@
 
 	1050.1.1 = {
 		#Area conquered by tribals and turned into nomadic pastures
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 }
 ####b_misurata
 4555 = { #MISURATA
+	# culture/faith/rite copied from the capital of c_labda (barony became its own county)
+	culture = butr
+	rite = ibadi
 	holding = city_holding
 
 	# History
@@ -2817,7 +3010,7 @@
 
 	1050.1.1 = {
 		#Area conquered by tribals and turned into nomadic pastures
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 }
 ###c_waddan
@@ -2879,9 +3072,15 @@
 }
 ####b_tajrift
 4553 = { #TAJRIFT
-	holding = none
+	# culture/faith/rite copied from the capital of c_waddan (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
 }
 ####b_tinnai
 4564 = { #TINNAI
-	holding = none
+	# culture/faith/rite copied from the capital of c_waddan (barony became its own county)
+	culture = butr
+	rite = ibadi
+	holding = castle_holding # formerly empty
 }

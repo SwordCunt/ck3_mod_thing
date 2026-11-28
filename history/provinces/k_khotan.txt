@@ -959,15 +959,18 @@
 ###c_yarkand
 ####b_yengisar
 7958 = { #YENGISAR
+	# culture/faith/rite copied from the capital of c_yarkand (barony became its own county)
+	culture = saka
 	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
 	1006.1.1 = {
+		culture = uyghur
 		rite = hanafi
 	}
 	1066.1.1 = {
@@ -1005,12 +1008,19 @@
 }
 ####b_makit
 7959 = { #MAKIT
+	# culture/faith/rite copied from the capital of c_yarkand (barony became its own county)
+	culture = saka
+	rite = mahayana
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1006.1.1 = {
+		culture = uyghur
+		rite = hanafi
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -1052,14 +1062,17 @@
 ###c_kashgar
 ####b_yopurga
 7960 = { #YOPURGA
+	# culture/faith/rite copied from the capital of c_kashgar (barony became its own county)
+	culture = saka
 	rite = khurmazta
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
 	1006.1.1 = {
+		culture = uyghur
 		rite = hanafi
 	}
 	1066.1.1 = {
@@ -1098,6 +1111,9 @@
 
 ####b_yengi_xahar
 7961 = {
+	# culture/faith/rite copied from the capital of c_kashgar (barony became its own county)
+	culture = saka
+	rite = khurmazta
 	holding = city_holding
 	867.1.1 = {
 		districts = {
@@ -1109,6 +1125,10 @@
 		}
 	}
 
+	1006.1.1 = {
+		culture = uyghur
+		rite = hanafi
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -1142,9 +1162,18 @@
 		}
 	}
 
+	1233.1.1 = {
+		rite = nestorian
+	}
+	1360.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_kona_xahar
 7962 = {
+	# culture/faith/rite copied from the capital of c_kashgar (barony became its own county)
+	culture = saka
+	rite = khurmazta
 	holding = church_holding
 
 	867.1.1 = {
@@ -1158,32 +1187,58 @@
 		}
 	}
 
+	1006.1.1 = {
+		culture = uyghur
+		rite = hanafi
+	}
 	1066.1.1 = {
-		holding = none
+		holding = castle_holding # formerly empty
+	}
+	1233.1.1 = {
+		rite = nestorian
+	}
+	1360.1.1 = {
+		rite = hanafi
 	}
 }
 ####b_akto
 7963 = { #AKTO
-
-	# Misc
-
-	holding = none
-
-	# History
-
-}
-###c_terek_pass
-####b_ulugqat
-7966 = { #ULUGQAT
+	# culture/faith/rite copied from the capital of c_kashgar (barony became its own county)
+	culture = saka
 	rite = khurmazta
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
 	1006.1.1 = {
+		culture = uyghur
+		rite = hanafi
+	}
+	1233.1.1 = {
+		rite = nestorian
+	}
+	1360.1.1 = {
+		rite = hanafi
+	}
+}
+###c_terek_pass
+####b_ulugqat
+7966 = { #ULUGQAT
+	# culture/faith/rite copied from the capital of c_terek_pass (barony became its own county)
+	culture = saka
+	rite = khurmazta
+
+	# Misc
+
+	holding = castle_holding # formerly empty
+
+	# History
+
+	1006.1.1 = {
+		culture = uyghur
 		rite = hanafi
 	}
 	1066.1.1 = {
@@ -1308,15 +1363,18 @@
 ###c_maralbeshi
 ####b_atus
 7968 = { #ATUS
+	# culture/faith/rite copied from the capital of c_maralbeshi (barony became its own county)
+	culture = saka
 	rite = khurmazta
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
 	1006.1.1 = {
+		culture = uyghur
 		rite = hanafi
 	}
 	1066.1.1 = {
@@ -1447,20 +1505,28 @@
 ###c_aksu
 ####b_barchuk
 7970 = { #BARCHUK
+	# culture/faith/rite copied from the capital of c_aksu (barony became its own county)
+	culture = tocharian
 	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 	1006.1.1 = {
 		rite = hanafi
 	}
 }
 ####b_tumshuk
 7971 = { #TUMSHUK
+	# culture/faith/rite copied from the capital of c_aksu (barony became its own county)
+	culture = tocharian
+	rite = mahayana
 
 	# Misc
 
@@ -1473,6 +1539,12 @@
 		}
 	}
 
+	900.1.1 = {
+		culture = uyghur
+	}
+	1006.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 		}
@@ -1497,6 +1569,9 @@
 }
 ####b_uch_TARIM
 7972 = { #UCH_TARIM
+	# culture/faith/rite copied from the capital of c_aksu (barony became its own county)
+	culture = tocharian
+	rite = mahayana
 
 	# Misc
 
@@ -1509,6 +1584,12 @@
 		}
 	}
 
+	900.1.1 = {
+		culture = uyghur
+	}
+	1006.1.1 = {
+		rite = hanafi
+	}
 	1066.1.1 = {
 		districts = {
 		}
@@ -1533,25 +1614,39 @@
 }
 ####b_stwerap
 7973 = { #STWERAP
+	# culture/faith/rite copied from the capital of c_aksu (barony became its own county)
+	culture = tocharian
+	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
+	1006.1.1 = {
+		rite = hanafi
+	}
 }
 ##d_karashar
 ###c_kucha
 ####b_jigdalik
 7974 = { #JIGDALIK
+	# culture/faith/rite copied from the capital of c_kucha (barony became its own county)
+	culture = tocharian
 	rite = sukhavati
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -1586,13 +1681,19 @@
 }
 ####b_duldulokur
 7975 = { #DULDULOKUR
+	# culture/faith/rite copied from the capital of c_kucha (barony became its own county)
+	culture = tocharian
+	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -1643,6 +1744,9 @@
 }
 ####b_toksu
 7976 = {
+	# culture/faith/rite copied from the capital of c_kucha (barony became its own county)
+	culture = tocharian
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1653,31 +1757,45 @@
 		}
 	}
 
+	900.1.1 = {
+		culture = uyghur
+	}
 	1066.1.1 = {
-		holding = none
+		holding = castle_holding # formerly empty
 	}
 }
 ####b_shayar
 7977 = { #SHAYAR
+	# culture/faith/rite copied from the capital of c_kucha (barony became its own county)
+	culture = tocharian
+	rite = mahayana
 
 	# Misc
 
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 }
 ###c_luntai
 ####b_bugur_TARIM
 7978 = { #BUGUR_TARIM
+	# culture/faith/rite copied from the capital of c_luntai (barony became its own county)
+	culture = tocharian
 	rite = sukhavati
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -1709,13 +1827,19 @@
 }
 ####b_subashi
 7979 = { #SUBASHI
+	# culture/faith/rite copied from the capital of c_luntai (barony became its own county)
+	culture = tocharian
+	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -1839,32 +1963,49 @@
 }
 ####b_shorchuk
 7981 = { #SHORCHUK
+	# culture/faith/rite copied from the capital of c_luntai (barony became its own county)
+	culture = tocharian
+	rite = mahayana
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 }
 ####b_nasi_erkule
 7982 = { #NASI_ERKULE
+	# culture/faith/rite copied from the capital of c_luntai (barony became its own county)
+	culture = tocharian
+	rite = mahayana
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 }
 ###c_karashar
 ####b_bosten
 7983 = { #BOSTEN
+	# culture/faith/rite copied from the capital of c_karashar (barony became its own county)
+	culture = tocharian
 	rite = sukhavati
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -1898,12 +2039,18 @@
 }
 ####b_narinkira
 7984 = { #NARINKIRA
+	# culture/faith/rite copied from the capital of c_karashar (barony became its own county)
+	culture = tocharian
+	rite = mahayana
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -2015,12 +2162,18 @@
 }
 ####b_bezeklik
 7986 = { #BEZEKLIK
+	# culture/faith/rite copied from the capital of c_toksun (barony became its own county)
+	culture = tocharian
+	rite = mahayana
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -2049,12 +2202,18 @@
 }
 ####b_sengim
 7987 = { #SENGIM
+	# culture/faith/rite copied from the capital of c_toksun (barony became its own county)
+	culture = tocharian
+	rite = mahayana
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -2081,47 +2240,68 @@
 ###c_karashar
 ####b_korla
 7988 = { #KORLA
+	# culture/faith/rite copied from the capital of c_karashar (barony became its own county)
+	culture = tocharian
 	rite = sukhavati
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 }
 ####b_kongque
 7989 = { #KONGQUE
+	# culture/faith/rite copied from the capital of c_karashar (barony became its own county)
+	culture = tocharian
+	rite = mahayana
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 }
 ##d_loulan
 ###c_kumtag
 ####b_turin_TARIM
 7990 = { #TURIN_TARIM
+	# culture/faith/rite copied from the capital of c_kumtag (barony became its own county)
+	culture = khitan
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 	#848.1.1 = {		#Gansu Yughur Kingdom
 	#	culture = uyghur
 	rite = sukhavati
 	#}
+	848.1.1 = {
+		culture = uyghur
+	}
 }
 ###c_loulan
 ####b_tikenik
 7991 = { #TIKENIK
+	# culture/faith/rite copied from the capital of c_loulan (barony became its own county)
+	culture = tocharian
 	rite = sukhavati
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -2147,12 +2327,18 @@
 }
 ####b_argan
 7992 = { #ARGAN
+	# culture/faith/rite copied from the capital of c_loulan (barony became its own county)
+	culture = tocharian
+	rite = mahayana
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -2181,12 +2367,18 @@
 }
 ####b_chelik
 7993 = { #CHELIK
+	# culture/faith/rite copied from the capital of c_loulan (barony became its own county)
+	culture = tocharian
+	rite = mahayana
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 }
 ###c_kumtag
 ####b_kumtag
@@ -2259,6 +2451,8 @@
 ###c_dafang
 ####b_shule_river
 7995 = { #SHULE_RIVER
+	# culture/faith/rite copied from the capital of c_dafang (barony became its own county)
+	culture = khitan
 	rite = sukhavati
 
 	# Misc
@@ -2266,6 +2460,9 @@
 	holding = city_holding
 	# History
 
+	848.1.1 = {
+		culture = uyghur
+	}
 	867.1.1 = {
 		districts = {
 		}
@@ -2387,6 +2584,8 @@
 ###c_luobupo
 ####b_nanhu_TARIM
 7997 = { #NANHU_TARIM
+	# culture/faith/rite copied from the capital of c_luobupo (barony became its own county)
+	culture = khitan
 	rite = sukhavati
 
 	# Misc
@@ -2394,6 +2593,9 @@
 	holding = city_holding
 	# History
 
+	848.1.1 = {
+		culture = uyghur
+	}
 	867.1.1 = {
 		districts = {
 			district = {
@@ -2435,15 +2637,20 @@
 ###c_dunhuang
 ####b_omotrunnaisse
 7998 = { #OMOTRUNNAISSE
+	# culture/faith/rite copied from the capital of c_dunhuang (barony became its own county)
+	culture = khitan
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 	#848.1.1 = {		#Gansu Yughur Kingdom
 	#	culture = uyghur
 	rite = sukhavati
 	#}
+	848.1.1 = {
+		culture = uyghur
+	}
 }
 ####b_miran
 7999 = { #MIRAN
@@ -2521,13 +2728,18 @@
 ###c_charkliq
 ####b_bashkoyumal
 9600 = { #BASHKOYUMAL
+	# culture/faith/rite copied from the capital of c_charkliq (barony became its own county)
+	culture = tocharian
 	rite = sukhavati
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -2560,12 +2772,18 @@
 }
 ####b_waxxari
 9601 = { #WAXXARI
+	# culture/faith/rite copied from the capital of c_charkliq (barony became its own county)
+	culture = tocharian
+	rite = mahayana
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	900.1.1 = {
+		culture = uyghur
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -2593,14 +2811,17 @@
 ###c_cherchen
 ####b_saca
 9602 = { #SACA
+	# culture/faith/rite copied from the capital of c_cherchen (barony became its own county)
+	culture = saka
 	rite = avatamsaka
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
 	1006.1.1 = {
+		culture = uyghur
 		rite = hanafi
 	}
 	1066.1.1 = {
@@ -2632,12 +2853,19 @@
 }
 ####b_endere
 9603 = { #ENDERE
+	# culture/faith/rite copied from the capital of c_cherchen (barony became its own county)
+	culture = saka
+	rite = mahayana
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
+	1006.1.1 = {
+		culture = uyghur
+		rite = hanafi
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -2664,20 +2892,31 @@
 ###c_keriya
 ####b_andir
 9604 = { #ANDIR
+	# culture/faith/rite copied from the capital of c_keriya (barony became its own county)
+	culture = saka
 	rite = avatamsaka
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
+	1066.1.1 = {
+		culture = uyghur
+	}
 }
 ####b_niya
 9605 = { #NIYA
+	# culture/faith/rite copied from the capital of c_keriya (barony became its own county)
+	culture = saka
+	rite = mahayana
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
+	1066.1.1 = {
+		culture = uyghur
+	}
 }
 ####b_keriya
 9606 = { #KERIYA
@@ -2766,12 +3005,17 @@
 ###c_khotan
 ####b_lafak
 9607 = { #LAFAK
+	# culture/faith/rite copied from the capital of c_khotan (barony became its own county)
+	culture = saka
 	rite = avatamsaka
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
+	1066.1.1 = {
+		culture = uyghur
+	}
 }
 ###c_dondan_oilik
 ####b_dondan_oilik
@@ -2859,67 +3103,105 @@
 ###c_khotan
 ####b_bugaiwilik
 9609 = { #BUGAIWILIK
+	# culture/faith/rite copied from the capital of c_khotan (barony became its own county)
+	culture = saka
 	rite = avatamsaka
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
+	1066.1.1 = {
+		culture = uyghur
+	}
 }
 ###c_dondan_oilik
 ####b_laodamogou
 9610 = { #LAODAMOGOU
+	# culture/faith/rite copied from the capital of c_dondan_oilik (barony became its own county)
+	culture = saka
 	rite = avatamsaka
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
+	1066.1.1 = {
+		culture = uyghur
+	}
 }
 ####b_mahas
 9611 = { #MAHAS
+	# culture/faith/rite copied from the capital of c_dondan_oilik (barony became its own county)
+	culture = saka
+	rite = mahayana
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
+	1066.1.1 = {
+		culture = uyghur
+	}
 }
 ###c_khotan
 ####b_domoko
 9612 = { #DOMOKO
+	# culture/faith/rite copied from the capital of c_khotan (barony became its own county)
+	culture = saka
 	rite = avatamsaka
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
+	1066.1.1 = {
+		culture = uyghur
+	}
 }
 ####b_yuetgan
 9613 = { #YUETGAN
+	# culture/faith/rite copied from the capital of c_khotan (barony became its own county)
+	culture = saka
+	rite = mahayana
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
+	1066.1.1 = {
+		culture = uyghur
+	}
 }
 ###c_karghalik
 ####b_guma
 9614 = { #GUMA
+	# culture/faith/rite copied from the capital of c_karghalik (barony became its own county)
+	culture = saka
 	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
+	1066.1.1 = {
+		culture = uyghur
+	}
 }
 ####b_kehan
 9615 = { #KEHAN
+	# culture/faith/rite copied from the capital of c_karghalik (barony became its own county)
+	culture = saka
+	rite = mahayana
 
 	# Misc
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
+	1066.1.1 = {
+		culture = uyghur
+	}
 }
 ####b_karghalik
 9616 = { #KARGHALIK

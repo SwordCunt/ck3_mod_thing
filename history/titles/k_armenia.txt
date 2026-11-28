@@ -360,6 +360,261 @@ c_melitene = {
 
 }
 
+# c_arguvan FORMERLY IN c_melitene (barony b_arguvan became its own county; history copied from c_melitene)
+c_arguvan = {
+	714.1.1 = {
+		liege = "d_greater_armenia"
+	}
+	714.1.1 = {
+		holder = 70451
+	}
+	750.1.1 = {
+		holder = 159877
+	}
+	820.1.1 = {
+		liege = "d_mesopotamia"
+	}
+	820.1.1 = {
+		holder = 159723
+	}
+	855.1.1 = {
+		holder = 159724
+	}
+	863.1.1 = {
+		holder = 159725
+	}
+	1060.1.1 = {
+		holder = 85001
+	}
+	1067.1.1 = {
+		holder = 724
+	}
+	1071.8.26 = {
+		holder = 144065
+	}
+	1091.1.1 = {
+		holder = 144067
+	}
+	1103.1.1 = {
+		holder = 144070
+	}
+	1144.1.1 = {
+		holder = 144071
+	}
+	1162.1.1 = {
+		holder = 34217 # Mehmed Danishmend
+		liege = 0
+	}
+	1171.1.1 = {
+		holder = 34219 # Afridun
+	}
+	1175.2.15 = {
+		holder = 34217 # Mehmed Danishmend
+	}
+	1185.1.1 = {
+		holder = 225010
+	}
+	1202.1.1 = {
+		holder = 34242
+	}
+	1204.1.1 = {
+	
+		holder = 34243
+	}
+	1232.1.1 = {
+		holder = 34247
+	}
+	1234.1.1 = {
+		holder = 34255
+	}
+	1245.1.1 = {
+		holder = 34256
+	}
+	1250.1.1 = {
+		holder = 34257
+	}
+	1280.1.1 = {
+		holder = 34258
+	}
+	1290.1.1 = {
+		holder = 34259
+	}
+	1320.1.1 = {
+		holder = 34260
+	}
+
+}
+
+# c_arsamosata FORMERLY IN c_melitene (barony b_arsamosata became its own county; history copied from c_melitene)
+c_arsamosata = {
+	714.1.1 = {
+		liege = "d_greater_armenia"
+	}
+	714.1.1 = {
+		holder = 70451
+	}
+	750.1.1 = {
+		holder = 159877
+	}
+	820.1.1 = {
+		liege = "d_mesopotamia"
+	}
+	820.1.1 = {
+		holder = 159723
+	}
+	855.1.1 = {
+		holder = 159724
+	}
+	863.1.1 = {
+		holder = 159725
+	}
+	1060.1.1 = {
+		holder = 85001
+	}
+	1067.1.1 = {
+		holder = 724
+	}
+	1071.8.26 = {
+		holder = 144065
+	}
+	1091.1.1 = {
+		holder = 144067
+	}
+	1103.1.1 = {
+		holder = 144070
+	}
+	1144.1.1 = {
+		holder = 144071
+	}
+	1162.1.1 = {
+		holder = 34217 # Mehmed Danishmend
+		liege = 0
+	}
+	1171.1.1 = {
+		holder = 34219 # Afridun
+	}
+	1175.2.15 = {
+		holder = 34217 # Mehmed Danishmend
+	}
+	1185.1.1 = {
+		holder = 225010
+	}
+	1202.1.1 = {
+		holder = 34242
+	}
+	1204.1.1 = {
+	
+		holder = 34243
+	}
+	1232.1.1 = {
+		holder = 34247
+	}
+	1234.1.1 = {
+		holder = 34255
+	}
+	1245.1.1 = {
+		holder = 34256
+	}
+	1250.1.1 = {
+		holder = 34257
+	}
+	1280.1.1 = {
+		holder = 34258
+	}
+	1290.1.1 = {
+		holder = 34259
+	}
+	1320.1.1 = {
+		holder = 34260
+	}
+
+}
+
+# c_arca FORMERLY IN c_melitene (barony b_arca became its own county; history copied from c_melitene)
+c_arca = {
+	714.1.1 = {
+		liege = "d_greater_armenia"
+	}
+	714.1.1 = {
+		holder = 70451
+	}
+	750.1.1 = {
+		holder = 159877
+	}
+	820.1.1 = {
+		liege = "d_mesopotamia"
+	}
+	820.1.1 = {
+		holder = 159723
+	}
+	855.1.1 = {
+		holder = 159724
+	}
+	863.1.1 = {
+		holder = 159725
+	}
+	1060.1.1 = {
+		holder = 85001
+	}
+	1067.1.1 = {
+		holder = 724
+	}
+	1071.8.26 = {
+		holder = 144065
+	}
+	1091.1.1 = {
+		holder = 144067
+	}
+	1103.1.1 = {
+		holder = 144070
+	}
+	1144.1.1 = {
+		holder = 144071
+	}
+	1162.1.1 = {
+		holder = 34217 # Mehmed Danishmend
+		liege = 0
+	}
+	1171.1.1 = {
+		holder = 34219 # Afridun
+	}
+	1175.2.15 = {
+		holder = 34217 # Mehmed Danishmend
+	}
+	1185.1.1 = {
+		holder = 225010
+	}
+	1202.1.1 = {
+		holder = 34242
+	}
+	1204.1.1 = {
+	
+		holder = 34243
+	}
+	1232.1.1 = {
+		holder = 34247
+	}
+	1234.1.1 = {
+		holder = 34255
+	}
+	1245.1.1 = {
+		holder = 34256
+	}
+	1250.1.1 = {
+		holder = 34257
+	}
+	1280.1.1 = {
+		holder = 34258
+	}
+	1290.1.1 = {
+		holder = 34259
+	}
+	1320.1.1 = {
+		holder = 34260
+	}
+
+}
+
 
 c_theodosiopolis = {
 	330.1.1 = {
@@ -436,8 +691,394 @@ c_theodosiopolis = {
 
 }
 
+# c_speri FORMERLY IN c_theodosiopolis (barony b_speri became its own county; history copied from c_theodosiopolis)
+c_speri = {
+	330.1.1 = {
+		liege = "d_chaldia"
+	}
+	769.1.1 = {
+		holder = 145845
+	}
+	820.1.1 = {
+		holder = 159723
+	}
+	855.1.1 = {
+		holder = 159724
+	}
+	863.1.1 = {
+		holder = 159725
+	}
+	1060.1.1 = {
+		holder = 20544
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1102.1.1 = {
+		holder = 144045
+	}
+	1124.1.1 = {
+		holder = 144046
+	}
+	1132.1.1 = {
+		holder = 144047
+	}
+	1168.1.1 = {
+		holder = 225025
+	}
+	1191.1.1 = {
+		holder = 34395
+	}
+	1200.1.1 = {
+		holder = 34396
+	}
+	1202.1.1 = {
+		holder = 34397
+	}
+	1202.7.1 = {
+		holder = 34180
+	}
+	1225.1.1 = {
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1250.1.1 = {
+		holder = 34399
+	}
+	1280.1.1 = {
+		holder = 34400
+	}
+	1300.1.1 = {
+		holder = 34401
+	}
+	
+	1335.1.1 = {
+		liege = "k_eretnid"
+	}
+	1335.1.1 = {
+		holder = 476460
+	}
+
+}
+
+# c_martyropolis FORMERLY IN c_theodosiopolis (barony b_martyropolis became its own county; history copied from c_theodosiopolis)
+c_martyropolis = {
+	330.1.1 = {
+		liege = "d_chaldia"
+	}
+	769.1.1 = {
+		holder = 145845
+	}
+	820.1.1 = {
+		holder = 159723
+	}
+	855.1.1 = {
+		holder = 159724
+	}
+	863.1.1 = {
+		holder = 159725
+	}
+	1060.1.1 = {
+		holder = 20544
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1102.1.1 = {
+		holder = 144045
+	}
+	1124.1.1 = {
+		holder = 144046
+	}
+	1132.1.1 = {
+		holder = 144047
+	}
+	1168.1.1 = {
+		holder = 225025
+	}
+	1191.1.1 = {
+		holder = 34395
+	}
+	1200.1.1 = {
+		holder = 34396
+	}
+	1202.1.1 = {
+		holder = 34397
+	}
+	1202.7.1 = {
+		holder = 34180
+	}
+	1225.1.1 = {
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1250.1.1 = {
+		holder = 34399
+	}
+	1280.1.1 = {
+		holder = 34400
+	}
+	1300.1.1 = {
+		holder = 34401
+	}
+	
+	1335.1.1 = {
+		liege = "k_eretnid"
+	}
+	1335.1.1 = {
+		holder = 476460
+	}
+
+}
+
 
 c_mesopotamia = {
+	714.1.1 = {
+		liege = "d_greater_armenia"
+	}
+	714.1.1 = {
+		holder = 70451
+	}
+	750.1.1 = {
+		holder = 159877
+	}
+	820.1.1 = {
+		liege = "d_mesopotamia"
+	}
+	820.1.1 = {
+		holder = 159723
+	}
+	855.1.1 = {
+		holder = 159724
+	}
+	863.1.1 = {
+		holder = 159725
+	}
+	1060.1.1 = {
+		holder = 85001
+	}
+	1067.1.1 = {
+		holder = 724
+	}
+	1071.8.26 = {
+		holder = 144065
+	}
+	1091.1.1 = {
+		holder = 144067
+	}
+	1103.1.1 = {
+		holder = 144070
+	}
+	1144.1.1 = {
+		holder = 144071
+	}
+	1166.1.1 = {
+		holder = 144072
+	}
+	1185.1.1 = {
+		holder = 225010
+	}
+	1202.1.1 = {
+		holder = 34242
+	}
+	1204.1.1 = {
+	
+		holder = 34243
+	}
+	1232.1.1 = {
+		holder = 34247
+	}
+	1234.1.1 = {
+		holder = 34255
+	}
+	1245.1.1 = {
+		holder = 34256
+	}
+	1250.1.1 = {
+		holder = 34257
+	}
+	1280.1.1 = {
+		holder = 34258
+	}
+	1290.1.1 = {
+		holder = 34259
+	}
+	1320.1.1 = {
+		holder = 34260
+	}
+
+}
+
+# c_camacha FORMERLY IN c_mesopotamia (barony b_camacha became its own county; history copied from c_mesopotamia)
+c_camacha = {
+	714.1.1 = {
+		liege = "d_greater_armenia"
+	}
+	714.1.1 = {
+		holder = 70451
+	}
+	750.1.1 = {
+		holder = 159877
+	}
+	820.1.1 = {
+		liege = "d_mesopotamia"
+	}
+	820.1.1 = {
+		holder = 159723
+	}
+	855.1.1 = {
+		holder = 159724
+	}
+	863.1.1 = {
+		holder = 159725
+	}
+	1060.1.1 = {
+		holder = 85001
+	}
+	1067.1.1 = {
+		holder = 724
+	}
+	1071.8.26 = {
+		holder = 144065
+	}
+	1091.1.1 = {
+		holder = 144067
+	}
+	1103.1.1 = {
+		holder = 144070
+	}
+	1144.1.1 = {
+		holder = 144071
+	}
+	1166.1.1 = {
+		holder = 144072
+	}
+	1185.1.1 = {
+		holder = 225010
+	}
+	1202.1.1 = {
+		holder = 34242
+	}
+	1204.1.1 = {
+	
+		holder = 34243
+	}
+	1232.1.1 = {
+		holder = 34247
+	}
+	1234.1.1 = {
+		holder = 34255
+	}
+	1245.1.1 = {
+		holder = 34256
+	}
+	1250.1.1 = {
+		holder = 34257
+	}
+	1280.1.1 = {
+		holder = 34258
+	}
+	1290.1.1 = {
+		holder = 34259
+	}
+	1320.1.1 = {
+		holder = 34260
+	}
+
+}
+
+# c_koloberd FORMERLY IN c_mesopotamia (barony b_koloberd became its own county; history copied from c_mesopotamia)
+c_koloberd = {
+	714.1.1 = {
+		liege = "d_greater_armenia"
+	}
+	714.1.1 = {
+		holder = 70451
+	}
+	750.1.1 = {
+		holder = 159877
+	}
+	820.1.1 = {
+		liege = "d_mesopotamia"
+	}
+	820.1.1 = {
+		holder = 159723
+	}
+	855.1.1 = {
+		holder = 159724
+	}
+	863.1.1 = {
+		holder = 159725
+	}
+	1060.1.1 = {
+		holder = 85001
+	}
+	1067.1.1 = {
+		holder = 724
+	}
+	1071.8.26 = {
+		holder = 144065
+	}
+	1091.1.1 = {
+		holder = 144067
+	}
+	1103.1.1 = {
+		holder = 144070
+	}
+	1144.1.1 = {
+		holder = 144071
+	}
+	1166.1.1 = {
+		holder = 144072
+	}
+	1185.1.1 = {
+		holder = 225010
+	}
+	1202.1.1 = {
+		holder = 34242
+	}
+	1204.1.1 = {
+	
+		holder = 34243
+	}
+	1232.1.1 = {
+		holder = 34247
+	}
+	1234.1.1 = {
+		holder = 34255
+	}
+	1245.1.1 = {
+		holder = 34256
+	}
+	1250.1.1 = {
+		holder = 34257
+	}
+	1280.1.1 = {
+		holder = 34258
+	}
+	1290.1.1 = {
+		holder = 34259
+	}
+	1320.1.1 = {
+		holder = 34260
+	}
+
+}
+
+# c_balu FORMERLY IN c_mesopotamia (barony b_balu became its own county; history copied from c_mesopotamia)
+c_balu = {
 	714.1.1 = {
 		liege = "d_greater_armenia"
 	}
@@ -810,6 +1451,266 @@ c_turuberan = {
 
 }
 
+# c_mardali FORMERLY IN c_turuberan (barony b_mardali became its own county; history copied from c_turuberan)
+c_mardali = {
+	646.1.1 = {
+		liege = d_vaspurakan
+	}
+	646.1.1 = {
+		holder = 159898
+	}
+	647.1.1 = {
+		holder = 159899
+	}
+	693.1.1 = {
+		holder = 159900
+	}
+	705.1.1 = {
+		holder = 159902
+	}
+	708.1.1 = {
+		holder = 159903
+	}
+	748.1.1 = {
+		holder = 159904
+	}
+	762.1.1 = {
+		holder = 159906
+	}
+	772.1.1 = {
+		holder = 159907
+	}
+	785.1.1 = {
+		holder = 160014
+	}
+	830.1.1 = {
+		holder = 41559
+	}
+	836.1.1 = {
+		holder = 41560
+	}
+	863.1.1 = {
+		liege = e_arabia
+		holder = 159722
+	}
+	1021.1.1 = {
+		liege = "e_byzantium"
+	}
+	1045.1.1 = {
+		liege = "d_vaspurakan"
+	}
+	1060.1.1 = {
+		holder = 41585
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1100.1.1 = {
+		holder = 93410
+	}
+	1112.1.1 = {
+		holder = 93411
+	}
+	1126.1.1 = {
+		holder = 93412
+	}
+	1128.1.1 = {
+		holder = 93413
+	}
+	1168.1.1 = {
+		holder = 225025 # Muhammed
+	}
+	1185.1.1 = {
+		holder = 93414
+	}
+	1193.1.1 = {
+		holder = 93415
+	}
+	1197.1.1 = {
+		holder = 93416
+	}
+	1202.7.1 = {
+		holder = 34180
+	}
+	1225.1.1 = {
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1247.1.1 = {
+		liege = "e_ilkhanate"
+	}
+	1247.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1335.12.1 = {
+		holder = 125528
+	}
+	1336.4.10 = {
+		holder = 478030
+	}
+
+}
+
+# c_khinisi FORMERLY IN c_turuberan (barony b_khinisi became its own county; history copied from c_turuberan)
+c_khinisi = {
+	646.1.1 = {
+		liege = d_vaspurakan
+	}
+	646.1.1 = {
+		holder = 159898
+	}
+	647.1.1 = {
+		holder = 159899
+	}
+	693.1.1 = {
+		holder = 159900
+	}
+	705.1.1 = {
+		holder = 159902
+	}
+	708.1.1 = {
+		holder = 159903
+	}
+	748.1.1 = {
+		holder = 159904
+	}
+	762.1.1 = {
+		holder = 159906
+	}
+	772.1.1 = {
+		holder = 159907
+	}
+	785.1.1 = {
+		holder = 160014
+	}
+	830.1.1 = {
+		holder = 41559
+	}
+	836.1.1 = {
+		holder = 41560
+	}
+	863.1.1 = {
+		liege = e_arabia
+		holder = 159722
+	}
+	1021.1.1 = {
+		liege = "e_byzantium"
+	}
+	1045.1.1 = {
+		liege = "d_vaspurakan"
+	}
+	1060.1.1 = {
+		holder = 41585
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1100.1.1 = {
+		holder = 93410
+	}
+	1112.1.1 = {
+		holder = 93411
+	}
+	1126.1.1 = {
+		holder = 93412
+	}
+	1128.1.1 = {
+		holder = 93413
+	}
+	1168.1.1 = {
+		holder = 225025 # Muhammed
+	}
+	1185.1.1 = {
+		holder = 93414
+	}
+	1193.1.1 = {
+		holder = 93415
+	}
+	1197.1.1 = {
+		holder = 93416
+	}
+	1202.7.1 = {
+		holder = 34180
+	}
+	1225.1.1 = {
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1247.1.1 = {
+		liege = "e_ilkhanate"
+	}
+	1247.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1335.12.1 = {
+		holder = 125528
+	}
+	1336.4.10 = {
+		holder = 478030
+	}
+
+}
+
 
 c_apahunik = {
 	646.1.1 = {
@@ -937,8 +1838,1008 @@ c_apahunik = {
 
 }
 
+# c_tatvan FORMERLY IN c_apahunik (barony b_tatvan became its own county; history copied from c_apahunik)
+c_tatvan = {
+	646.1.1 = {
+		liege = d_vaspurakan
+	}
+	646.1.1 = {
+		holder = 159898
+	}
+	647.1.1 = {
+		holder = 159899
+	}
+	693.1.1 = {
+		holder = 159900
+	}
+	705.1.1 = {
+		holder = 159902
+	}
+	708.1.1 = {
+		holder = 159903
+	}
+	748.1.1 = {
+		holder = 159904
+	}
+	762.1.1 = {
+		holder = 159906
+	}
+	772.1.1 = {
+		holder = 159907
+	}
+	785.1.1 = {
+		holder = 160014
+	}
+	830.1.1 = {
+		holder = 41559
+	}
+	836.1.1 = {
+		holder = 41560
+	}
+	863.1.1 = {
+		holder = 159722
+		liege = e_arabia
+	}
+	1021.1.1 = {
+		liege = "e_byzantium"
+	}
+	1045.1.1 = {
+		liege = d_vaspurakan
+	}
+	1060.1.1 = {
+		holder = 159238
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1100.1.1 = {
+		holder = 93410
+	}
+	1112.1.1 = {
+		holder = 93411
+	}
+	1126.1.1 = {
+		holder = 93412
+	}
+	1128.1.1 = {
+		holder = 93413
+	}
+	1185.1.1 = {
+		holder = 93414
+	}
+	1193.1.1 = {
+		holder = 93415
+	}
+	1197.1.1 = {
+		holder = 93416
+	}
+	1202.7.1 = {
+		holder = 34180
+	}
+	1225.1.1 = {
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1247.1.1 = {
+		liege = "e_ilkhanate"
+	}
+	1247.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1335.12.1 = {
+		holder = 125528
+	}
+	1336.4.10 = {
+		holder = 478030
+	}
+
+}
+
+# c_khlat FORMERLY IN c_apahunik (barony b_khlat became its own county; history copied from c_apahunik)
+c_khlat = {
+	646.1.1 = {
+		liege = d_vaspurakan
+	}
+	646.1.1 = {
+		holder = 159898
+	}
+	647.1.1 = {
+		holder = 159899
+	}
+	693.1.1 = {
+		holder = 159900
+	}
+	705.1.1 = {
+		holder = 159902
+	}
+	708.1.1 = {
+		holder = 159903
+	}
+	748.1.1 = {
+		holder = 159904
+	}
+	762.1.1 = {
+		holder = 159906
+	}
+	772.1.1 = {
+		holder = 159907
+	}
+	785.1.1 = {
+		holder = 160014
+	}
+	830.1.1 = {
+		holder = 41559
+	}
+	836.1.1 = {
+		holder = 41560
+	}
+	863.1.1 = {
+		holder = 159722
+		liege = e_arabia
+	}
+	1021.1.1 = {
+		liege = "e_byzantium"
+	}
+	1045.1.1 = {
+		liege = d_vaspurakan
+	}
+	1060.1.1 = {
+		holder = 159238
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1100.1.1 = {
+		holder = 93410
+	}
+	1112.1.1 = {
+		holder = 93411
+	}
+	1126.1.1 = {
+		holder = 93412
+	}
+	1128.1.1 = {
+		holder = 93413
+	}
+	1185.1.1 = {
+		holder = 93414
+	}
+	1193.1.1 = {
+		holder = 93415
+	}
+	1197.1.1 = {
+		holder = 93416
+	}
+	1202.7.1 = {
+		holder = 34180
+	}
+	1225.1.1 = {
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1247.1.1 = {
+		liege = "e_ilkhanate"
+	}
+	1247.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1335.12.1 = {
+		holder = 125528
+	}
+	1336.4.10 = {
+		holder = 478030
+	}
+
+}
+
+# c_manzikert FORMERLY IN c_apahunik (barony b_manzikert became its own county; history copied from c_apahunik)
+c_manzikert = {
+	646.1.1 = {
+		liege = d_vaspurakan
+	}
+	646.1.1 = {
+		holder = 159898
+	}
+	647.1.1 = {
+		holder = 159899
+	}
+	693.1.1 = {
+		holder = 159900
+	}
+	705.1.1 = {
+		holder = 159902
+	}
+	708.1.1 = {
+		holder = 159903
+	}
+	748.1.1 = {
+		holder = 159904
+	}
+	762.1.1 = {
+		holder = 159906
+	}
+	772.1.1 = {
+		holder = 159907
+	}
+	785.1.1 = {
+		holder = 160014
+	}
+	830.1.1 = {
+		holder = 41559
+	}
+	836.1.1 = {
+		holder = 41560
+	}
+	863.1.1 = {
+		holder = 159722
+		liege = e_arabia
+	}
+	1021.1.1 = {
+		liege = "e_byzantium"
+	}
+	1045.1.1 = {
+		liege = d_vaspurakan
+	}
+	1060.1.1 = {
+		holder = 159238
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1100.1.1 = {
+		holder = 93410
+	}
+	1112.1.1 = {
+		holder = 93411
+	}
+	1126.1.1 = {
+		holder = 93412
+	}
+	1128.1.1 = {
+		holder = 93413
+	}
+	1185.1.1 = {
+		holder = 93414
+	}
+	1193.1.1 = {
+		holder = 93415
+	}
+	1197.1.1 = {
+		holder = 93416
+	}
+	1202.7.1 = {
+		holder = 34180
+	}
+	1225.1.1 = {
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1247.1.1 = {
+		liege = "e_ilkhanate"
+	}
+	1247.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1335.12.1 = {
+		holder = 125528
+	}
+	1336.4.10 = {
+		holder = 478030
+	}
+
+}
+
+# c_arjesh FORMERLY IN c_apahunik (barony b_arjesh became its own county; history copied from c_apahunik)
+c_arjesh = {
+	646.1.1 = {
+		liege = d_vaspurakan
+	}
+	646.1.1 = {
+		holder = 159898
+	}
+	647.1.1 = {
+		holder = 159899
+	}
+	693.1.1 = {
+		holder = 159900
+	}
+	705.1.1 = {
+		holder = 159902
+	}
+	708.1.1 = {
+		holder = 159903
+	}
+	748.1.1 = {
+		holder = 159904
+	}
+	762.1.1 = {
+		holder = 159906
+	}
+	772.1.1 = {
+		holder = 159907
+	}
+	785.1.1 = {
+		holder = 160014
+	}
+	830.1.1 = {
+		holder = 41559
+	}
+	836.1.1 = {
+		holder = 41560
+	}
+	863.1.1 = {
+		holder = 159722
+		liege = e_arabia
+	}
+	1021.1.1 = {
+		liege = "e_byzantium"
+	}
+	1045.1.1 = {
+		liege = d_vaspurakan
+	}
+	1060.1.1 = {
+		holder = 159238
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1100.1.1 = {
+		holder = 93410
+	}
+	1112.1.1 = {
+		holder = 93411
+	}
+	1126.1.1 = {
+		holder = 93412
+	}
+	1128.1.1 = {
+		holder = 93413
+	}
+	1185.1.1 = {
+		holder = 93414
+	}
+	1193.1.1 = {
+		holder = 93415
+	}
+	1197.1.1 = {
+		holder = 93416
+	}
+	1202.7.1 = {
+		holder = 34180
+	}
+	1225.1.1 = {
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1247.1.1 = {
+		liege = "e_ilkhanate"
+	}
+	1247.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1335.12.1 = {
+		holder = 125528
+	}
+	1336.4.10 = {
+		holder = 478030
+	}
+
+}
+
 
 c_vaspurakan = {
+	646.1.1 = {
+		liege = d_vaspurakan
+	}
+	646.1.1 = {
+		holder = 159898
+	}
+	647.1.1 = {
+		holder = 159899
+	}
+	693.1.1 = {
+		holder = 159900
+	}
+	705.1.1 = {
+		holder = 159902
+	}
+	708.1.1 = {
+		holder = 159903
+	}
+	748.1.1 = {
+		holder = 159904
+	}
+	762.1.1 = {
+		holder = 159906
+	}
+	772.1.1 = {
+		holder = 159907
+	}
+	785.1.1 = {
+		holder = 160014
+	}
+	830.1.1 = {
+		holder = 41559
+	}
+	836.1.1 = {
+		holder = 41560
+	}
+	1021.1.1 = {
+		liege = "e_byzantium"
+	}
+	1045.1.1 = {
+		liege = d_vaspurakan
+	}
+	1060.1.1 = {
+		holder = 159238
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1100.1.1 = {
+		holder = 93410
+	}
+	1112.1.1 = {
+		holder = 93411
+	}
+	1126.1.1 = {
+		holder = 93412
+	}
+	1128.1.1 = {
+		holder = 93413
+	}
+	1185.1.1 = {
+		holder = 93414
+	}
+	1193.1.1 = {
+		holder = 93415
+	}
+	1197.1.1 = {
+		holder = 93416
+	}
+	1202.7.1 = {
+		holder = 34180
+	}
+	1225.1.1 = {
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1247.1.1 = {
+		liege = "e_ilkhanate"
+	}
+	1247.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1335.12.1 = {
+		holder = 125528
+	}
+	1336.4.10 = {
+		holder = 478030
+	}
+
+}
+
+# c_berkri FORMERLY IN c_vaspurakan (barony b_berkri became its own county; history copied from c_vaspurakan)
+c_berkri = {
+	646.1.1 = {
+		liege = d_vaspurakan
+	}
+	646.1.1 = {
+		holder = 159898
+	}
+	647.1.1 = {
+		holder = 159899
+	}
+	693.1.1 = {
+		holder = 159900
+	}
+	705.1.1 = {
+		holder = 159902
+	}
+	708.1.1 = {
+		holder = 159903
+	}
+	748.1.1 = {
+		holder = 159904
+	}
+	762.1.1 = {
+		holder = 159906
+	}
+	772.1.1 = {
+		holder = 159907
+	}
+	785.1.1 = {
+		holder = 160014
+	}
+	830.1.1 = {
+		holder = 41559
+	}
+	836.1.1 = {
+		holder = 41560
+	}
+	1021.1.1 = {
+		liege = "e_byzantium"
+	}
+	1045.1.1 = {
+		liege = d_vaspurakan
+	}
+	1060.1.1 = {
+		holder = 159238
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1100.1.1 = {
+		holder = 93410
+	}
+	1112.1.1 = {
+		holder = 93411
+	}
+	1126.1.1 = {
+		holder = 93412
+	}
+	1128.1.1 = {
+		holder = 93413
+	}
+	1185.1.1 = {
+		holder = 93414
+	}
+	1193.1.1 = {
+		holder = 93415
+	}
+	1197.1.1 = {
+		holder = 93416
+	}
+	1202.7.1 = {
+		holder = 34180
+	}
+	1225.1.1 = {
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1247.1.1 = {
+		liege = "e_ilkhanate"
+	}
+	1247.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1335.12.1 = {
+		holder = 125528
+	}
+	1336.4.10 = {
+		holder = 478030
+	}
+
+}
+
+# c_maku FORMERLY IN c_vaspurakan (barony b_maku became its own county; history copied from c_vaspurakan)
+c_maku = {
+	646.1.1 = {
+		liege = d_vaspurakan
+	}
+	646.1.1 = {
+		holder = 159898
+	}
+	647.1.1 = {
+		holder = 159899
+	}
+	693.1.1 = {
+		holder = 159900
+	}
+	705.1.1 = {
+		holder = 159902
+	}
+	708.1.1 = {
+		holder = 159903
+	}
+	748.1.1 = {
+		holder = 159904
+	}
+	762.1.1 = {
+		holder = 159906
+	}
+	772.1.1 = {
+		holder = 159907
+	}
+	785.1.1 = {
+		holder = 160014
+	}
+	830.1.1 = {
+		holder = 41559
+	}
+	836.1.1 = {
+		holder = 41560
+	}
+	1021.1.1 = {
+		liege = "e_byzantium"
+	}
+	1045.1.1 = {
+		liege = d_vaspurakan
+	}
+	1060.1.1 = {
+		holder = 159238
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1100.1.1 = {
+		holder = 93410
+	}
+	1112.1.1 = {
+		holder = 93411
+	}
+	1126.1.1 = {
+		holder = 93412
+	}
+	1128.1.1 = {
+		holder = 93413
+	}
+	1185.1.1 = {
+		holder = 93414
+	}
+	1193.1.1 = {
+		holder = 93415
+	}
+	1197.1.1 = {
+		holder = 93416
+	}
+	1202.7.1 = {
+		holder = 34180
+	}
+	1225.1.1 = {
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1247.1.1 = {
+		liege = "e_ilkhanate"
+	}
+	1247.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1335.12.1 = {
+		holder = 125528
+	}
+	1336.4.10 = {
+		holder = 478030
+	}
+
+}
+
+# c_akhtamar FORMERLY IN c_vaspurakan (barony b_akhtamar became its own county; history copied from c_vaspurakan)
+c_akhtamar = {
+	646.1.1 = {
+		liege = d_vaspurakan
+	}
+	646.1.1 = {
+		holder = 159898
+	}
+	647.1.1 = {
+		holder = 159899
+	}
+	693.1.1 = {
+		holder = 159900
+	}
+	705.1.1 = {
+		holder = 159902
+	}
+	708.1.1 = {
+		holder = 159903
+	}
+	748.1.1 = {
+		holder = 159904
+	}
+	762.1.1 = {
+		holder = 159906
+	}
+	772.1.1 = {
+		holder = 159907
+	}
+	785.1.1 = {
+		holder = 160014
+	}
+	830.1.1 = {
+		holder = 41559
+	}
+	836.1.1 = {
+		holder = 41560
+	}
+	1021.1.1 = {
+		liege = "e_byzantium"
+	}
+	1045.1.1 = {
+		liege = d_vaspurakan
+	}
+	1060.1.1 = {
+		holder = 159238
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1100.1.1 = {
+		holder = 93410
+	}
+	1112.1.1 = {
+		holder = 93411
+	}
+	1126.1.1 = {
+		holder = 93412
+	}
+	1128.1.1 = {
+		holder = 93413
+	}
+	1185.1.1 = {
+		holder = 93414
+	}
+	1193.1.1 = {
+		holder = 93415
+	}
+	1197.1.1 = {
+		holder = 93416
+	}
+	1202.7.1 = {
+		holder = 34180
+	}
+	1225.1.1 = {
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1247.1.1 = {
+		liege = "e_ilkhanate"
+	}
+	1247.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1335.12.1 = {
+		holder = 125528
+	}
+	1336.4.10 = {
+		holder = 478030
+	}
+
+}
+
+# c_hadamakert FORMERLY IN c_vaspurakan (barony b_hadamakert became its own county; history copied from c_vaspurakan)
+c_hadamakert = {
 	646.1.1 = {
 		liege = d_vaspurakan
 	}
@@ -1254,8 +3155,550 @@ c_hayk = {
 
 }
 
+# c_dlim FORMERLY IN c_hayk (barony b_dlim became its own county; history copied from c_hayk)
+c_dlim = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 44 }
+	
+	646.1.1 = {
+		liege = d_greater_armenia
+	}
+	714.1.1 = {
+		holder = 159875
+	}
+	744.1.1 = {
+		holder = 159876
+	}
+	785.1.1 = {
+		holder = 159878
+	}
+	862.1.1 = {
+		holder = 41505
+	}
+	1060.1.1 = {
+		holder = 41585
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1102.1.1 = {
+		holder = 144045
+	}
+	
+	#To Georgia
+	1124.4.1 = {
+		holder = 144046
+		liege = k_georgia
+	}
+	1132.1.1 = {
+		holder = 144047
+	}
+	1168.1.1 = {
+		holder = 225025
+	}
+	1178.1.1 = {
+		holder = 232758 # Sargis Zakarian
+	}
+	1191.1.1 = {
+		liege = "k_georgia"
+		holder = 232759
+	}
+	1202.1.1 = {
+		holder = 232760
+	}
+	1202.7.1 = {
+		liege = d_greater_armenia
+		holder = 159207
+	}
+	1225.1.2 = {
+		liege = "d_erzerum"
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1250.1.1 = {
+		holder = 34399
+	}
+	1280.1.1 = {
+		holder = 34400
+	}
+	1300.1.1 = {
+		holder = 34401
+	}
+	
+
+}
+
+# c_bagaran FORMERLY IN c_hayk (barony b_bagaran became its own county; history copied from c_hayk)
+c_bagaran = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 44 }
+	
+	646.1.1 = {
+		liege = d_greater_armenia
+	}
+	714.1.1 = {
+		holder = 159875
+	}
+	744.1.1 = {
+		holder = 159876
+	}
+	785.1.1 = {
+		holder = 159878
+	}
+	862.1.1 = {
+		holder = 41505
+	}
+	1060.1.1 = {
+		holder = 41585
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1102.1.1 = {
+		holder = 144045
+	}
+	
+	#To Georgia
+	1124.4.1 = {
+		holder = 144046
+		liege = k_georgia
+	}
+	1132.1.1 = {
+		holder = 144047
+	}
+	1168.1.1 = {
+		holder = 225025
+	}
+	1178.1.1 = {
+		holder = 232758 # Sargis Zakarian
+	}
+	1191.1.1 = {
+		liege = "k_georgia"
+		holder = 232759
+	}
+	1202.1.1 = {
+		holder = 232760
+	}
+	1202.7.1 = {
+		liege = d_greater_armenia
+		holder = 159207
+	}
+	1225.1.2 = {
+		liege = "d_erzerum"
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1250.1.1 = {
+		holder = 34399
+	}
+	1280.1.1 = {
+		holder = 34400
+	}
+	1300.1.1 = {
+		holder = 34401
+	}
+	
+
+}
+
+# c_kumayri FORMERLY IN c_hayk (barony b_kumayri became its own county; history copied from c_hayk)
+c_kumayri = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 44 }
+	
+	646.1.1 = {
+		liege = d_greater_armenia
+	}
+	714.1.1 = {
+		holder = 159875
+	}
+	744.1.1 = {
+		holder = 159876
+	}
+	785.1.1 = {
+		holder = 159878
+	}
+	862.1.1 = {
+		holder = 41505
+	}
+	1060.1.1 = {
+		holder = 41585
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1102.1.1 = {
+		holder = 144045
+	}
+	
+	#To Georgia
+	1124.4.1 = {
+		holder = 144046
+		liege = k_georgia
+	}
+	1132.1.1 = {
+		holder = 144047
+	}
+	1168.1.1 = {
+		holder = 225025
+	}
+	1178.1.1 = {
+		holder = 232758 # Sargis Zakarian
+	}
+	1191.1.1 = {
+		liege = "k_georgia"
+		holder = 232759
+	}
+	1202.1.1 = {
+		holder = 232760
+	}
+	1202.7.1 = {
+		liege = d_greater_armenia
+		holder = 159207
+	}
+	1225.1.2 = {
+		liege = "d_erzerum"
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1250.1.1 = {
+		holder = 34399
+	}
+	1280.1.1 = {
+		holder = 34400
+	}
+	1300.1.1 = {
+		holder = 34401
+	}
+	
+
+}
+
+# c_yerevan FORMERLY IN c_hayk (barony b_yerevan became its own county; history copied from c_hayk)
+c_yerevan = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 44 }
+	
+	646.1.1 = {
+		liege = d_greater_armenia
+	}
+	714.1.1 = {
+		holder = 159875
+	}
+	744.1.1 = {
+		holder = 159876
+	}
+	785.1.1 = {
+		holder = 159878
+	}
+	862.1.1 = {
+		holder = 41505
+	}
+	1060.1.1 = {
+		holder = 41585
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1102.1.1 = {
+		holder = 144045
+	}
+	
+	#To Georgia
+	1124.4.1 = {
+		holder = 144046
+		liege = k_georgia
+	}
+	1132.1.1 = {
+		holder = 144047
+	}
+	1168.1.1 = {
+		holder = 225025
+	}
+	1178.1.1 = {
+		holder = 232758 # Sargis Zakarian
+	}
+	1191.1.1 = {
+		liege = "k_georgia"
+		holder = 232759
+	}
+	1202.1.1 = {
+		holder = 232760
+	}
+	1202.7.1 = {
+		liege = d_greater_armenia
+		holder = 159207
+	}
+	1225.1.2 = {
+		liege = "d_erzerum"
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1250.1.1 = {
+		holder = 34399
+	}
+	1280.1.1 = {
+		holder = 34400
+	}
+	1300.1.1 = {
+		holder = 34401
+	}
+	
+
+}
+
 
 c_bagrewand = {
+	646.1.1 = {
+		liege = d_greater_armenia
+	}
+	714.1.1 = {
+		holder = 159875
+	}
+	744.1.1 = {
+		holder = 159876
+	}
+	785.1.1 = {
+		holder = 159878
+	}
+	862.1.1 = {
+		holder = 41505
+	}
+	1060.1.1 = {
+		holder = 41585
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1102.1.1 = {
+		holder = 144045
+	}
+	
+	#To Georgia
+	1124.1.1 = {
+		holder = 144046
+	}
+	1132.1.1 = {
+		holder = 144047
+	}
+	1168.1.1 = {
+		holder = 225025
+	}
+	1178.1.1 = {
+		holder = saltukid_1 # Malikshah
+	}
+	1191.1.1 = {
+		liege = "k_georgia"
+		holder = 232759
+	}
+	1202.1.1 = {
+		holder = 232760
+	}
+	1202.7.1 = {
+		liege = d_greater_armenia
+		holder = 159207
+	}
+	1225.1.2 = {
+		liege = "d_erzerum"
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1250.1.1 = {
+		holder = 34399
+	}
+	1280.1.1 = {
+		holder = 34400
+	}
+	1300.1.1 = {
+		holder = 34401
+	}
+
+}
+
+# c_bagavan FORMERLY IN c_bagrewand (barony b_bagavan became its own county; history copied from c_bagrewand)
+c_bagavan = {
+	646.1.1 = {
+		liege = d_greater_armenia
+	}
+	714.1.1 = {
+		holder = 159875
+	}
+	744.1.1 = {
+		holder = 159876
+	}
+	785.1.1 = {
+		holder = 159878
+	}
+	862.1.1 = {
+		holder = 41505
+	}
+	1060.1.1 = {
+		holder = 41585
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1102.1.1 = {
+		holder = 144045
+	}
+	
+	#To Georgia
+	1124.1.1 = {
+		holder = 144046
+	}
+	1132.1.1 = {
+		holder = 144047
+	}
+	1168.1.1 = {
+		holder = 225025
+	}
+	1178.1.1 = {
+		holder = saltukid_1 # Malikshah
+	}
+	1191.1.1 = {
+		liege = "k_georgia"
+		holder = 232759
+	}
+	1202.1.1 = {
+		holder = 232760
+	}
+	1202.7.1 = {
+		liege = d_greater_armenia
+		holder = 159207
+	}
+	1225.1.2 = {
+		liege = "d_erzerum"
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1250.1.1 = {
+		holder = 34399
+	}
+	1280.1.1 = {
+		holder = 34400
+	}
+	1300.1.1 = {
+		holder = 34401
+	}
+
+}
+
+# c_tsalakert FORMERLY IN c_bagrewand (barony b_tsalakert became its own county; history copied from c_bagrewand)
+c_tsalakert = {
+	646.1.1 = {
+		liege = d_greater_armenia
+	}
+	714.1.1 = {
+		holder = 159875
+	}
+	744.1.1 = {
+		holder = 159876
+	}
+	785.1.1 = {
+		holder = 159878
+	}
+	862.1.1 = {
+		holder = 41505
+	}
+	1060.1.1 = {
+		holder = 41585
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1102.1.1 = {
+		holder = 144045
+	}
+	
+	#To Georgia
+	1124.1.1 = {
+		holder = 144046
+	}
+	1132.1.1 = {
+		holder = 144047
+	}
+	1168.1.1 = {
+		holder = 225025
+	}
+	1178.1.1 = {
+		holder = saltukid_1 # Malikshah
+	}
+	1191.1.1 = {
+		liege = "k_georgia"
+		holder = 232759
+	}
+	1202.1.1 = {
+		holder = 232760
+	}
+	1202.7.1 = {
+		liege = d_greater_armenia
+		holder = 159207
+	}
+	1225.1.2 = {
+		liege = "d_erzerum"
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1250.1.1 = {
+		holder = 34399
+	}
+	1280.1.1 = {
+		holder = 34400
+	}
+	1300.1.1 = {
+		holder = 34401
+	}
+
+}
+
+# c_patnos FORMERLY IN c_bagrewand (barony b_patnos became its own county; history copied from c_bagrewand)
+c_patnos = {
 	646.1.1 = {
 		liege = d_greater_armenia
 	}
@@ -1398,7 +3841,492 @@ c_vanand = {
 	}
 }
 
+# c_zariskat FORMERLY IN c_vanand (barony b_zariskat became its own county; history copied from c_vanand)
+c_zariskat = {
+	646.1.1 = {
+		liege = d_greater_armenia
+	}
+	714.1.1 = {
+		holder = 159875
+	}
+	744.1.1 = {
+		holder = 159876
+	}
+	785.1.1 = {
+		holder = 159878
+	}
+	862.1.1 = {
+		holder = 41505
+	}
+	1060.1.1 = {
+		holder = 41585
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1102.1.1 = {
+		holder = 144045
+	}
+	
+	#To Georgia
+	1124.4.1 = {
+		holder = 144046
+		liege = k_georgia
+	}
+	1132.1.1 = {
+		holder = 144047
+	}
+	1168.1.1 = {
+		holder = 225025
+	}
+	1191.1.1 = {
+		holder = 232759
+	}
+	1202.1.1 = {
+		holder = 232760
+	}
+	1202.7.1 = {
+		liege = d_greater_armenia
+		holder = 159207
+	}
+	1225.1.2 = {
+		liege = "d_erzerum"
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1250.1.1 = {
+		holder = 34399
+	}
+	1280.1.1 = {
+		holder = 34400
+	}
+	1300.1.1 = {
+		holder = 34401
+	}
+}
+
+# c_sevuki FORMERLY IN c_vanand (barony b_sevuki became its own county; history copied from c_vanand)
+c_sevuki = {
+	646.1.1 = {
+		liege = d_greater_armenia
+	}
+	714.1.1 = {
+		holder = 159875
+	}
+	744.1.1 = {
+		holder = 159876
+	}
+	785.1.1 = {
+		holder = 159878
+	}
+	862.1.1 = {
+		holder = 41505
+	}
+	1060.1.1 = {
+		holder = 41585
+	}
+	1071.8.26 = {
+		liege = "d_erzerum"
+	}
+	1071.8.26 = {
+		holder = 144044
+	}
+	1102.1.1 = {
+		holder = 144045
+	}
+	
+	#To Georgia
+	1124.4.1 = {
+		holder = 144046
+		liege = k_georgia
+	}
+	1132.1.1 = {
+		holder = 144047
+	}
+	1168.1.1 = {
+		holder = 225025
+	}
+	1191.1.1 = {
+		holder = 232759
+	}
+	1202.1.1 = {
+		holder = 232760
+	}
+	1202.7.1 = {
+		liege = d_greater_armenia
+		holder = 159207
+	}
+	1225.1.2 = {
+		liege = "d_erzerum"
+		holder = 34233
+	}
+	#placeholders
+	1230.1.1 = {
+		holder = 34398
+	}
+	1250.1.1 = {
+		holder = 34399
+	}
+	1280.1.1 = {
+		holder = 34400
+	}
+	1300.1.1 = {
+		holder = 34401
+	}
+}
+
 c_khachen = {
+	#VIIth century onwards : Arab rule
+	654.1.1 = {
+		liege = e_arabia
+	}
+	#821 : Principality of Khachen
+	821.1.1 = {
+		liege = 0
+		holder = 159973	#Sahak Sahl Smbatean
+	}
+	855.1.1 = {
+		holder = 159976 #Smbat, grandson of Sahak Sahl Smbatean
+	}
+	
+	#Vassal state of Bagratid Armenia
+	884.1.1 = {
+		liege = k_armenia
+	}
+	891.1.1 = {
+		holder = 159982	#Sahak, son of Smbat
+	}
+	921.1.1 = {
+		holder = 159983	#Grigor, son of Sahak
+	}
+	956.1.1 = {
+		holder = 159984	#Atrnerseh, son of Grigor
+	}
+	996.1.1 = {
+		holder = 159985	#Sahak, son of Atrnerseh
+	}
+	#1000 : Kingdom of Astrakh
+	1000.1.1 = {
+		holder = 159986	#Smbat, son of Sahak
+	}
+	1030.1.1 = {
+		holder = 159239	#Grigor, son of Smbat
+	}
+	
+	#1045 : Bagratid Armenia dissolution
+	1045.1.1 = {
+		liege = d_greater_armenia
+	}
+	
+	#1064 : Seljuk take Ani/Armenia
+	1064.1.1 = {
+		liege = 0
+	}
+	1080.1.1 = {
+		holder = 159241	#Senekerim, son of Grigor
+	}
+	1094.1.1 = {
+		holder = 159235	#Grigor, son of Senekerim
+	}
+	
+	#1124 : Goes to Georgia
+	1124.1.1 = {
+		liege = k_georgia
+	}
+	1136.1.1 = {
+		holder = 159242	#Senekerim, son of Grigor
+	}
+	1160.1.1 = {
+		holder = 159215	#Mamkan, son of Senekerim
+	}
+	
+	#1261 : End of KoA
+}
+
+# c_tovuz FORMERLY IN c_khachen (barony b_tovuz became its own county; history copied from c_khachen)
+c_tovuz = {
+	#VIIth century onwards : Arab rule
+	654.1.1 = {
+		liege = e_arabia
+	}
+	#821 : Principality of Khachen
+	821.1.1 = {
+		liege = 0
+		holder = 159973	#Sahak Sahl Smbatean
+	}
+	855.1.1 = {
+		holder = 159976 #Smbat, grandson of Sahak Sahl Smbatean
+	}
+	
+	#Vassal state of Bagratid Armenia
+	884.1.1 = {
+		liege = k_armenia
+	}
+	891.1.1 = {
+		holder = 159982	#Sahak, son of Smbat
+	}
+	921.1.1 = {
+		holder = 159983	#Grigor, son of Sahak
+	}
+	956.1.1 = {
+		holder = 159984	#Atrnerseh, son of Grigor
+	}
+	996.1.1 = {
+		holder = 159985	#Sahak, son of Atrnerseh
+	}
+	#1000 : Kingdom of Astrakh
+	1000.1.1 = {
+		holder = 159986	#Smbat, son of Sahak
+	}
+	1030.1.1 = {
+		holder = 159239	#Grigor, son of Smbat
+	}
+	
+	#1045 : Bagratid Armenia dissolution
+	1045.1.1 = {
+		liege = d_greater_armenia
+	}
+	
+	#1064 : Seljuk take Ani/Armenia
+	1064.1.1 = {
+		liege = 0
+	}
+	1080.1.1 = {
+		holder = 159241	#Senekerim, son of Grigor
+	}
+	1094.1.1 = {
+		holder = 159235	#Grigor, son of Senekerim
+	}
+	
+	#1124 : Goes to Georgia
+	1124.1.1 = {
+		liege = k_georgia
+	}
+	1136.1.1 = {
+		holder = 159242	#Senekerim, son of Grigor
+	}
+	1160.1.1 = {
+		holder = 159215	#Mamkan, son of Senekerim
+	}
+	
+	#1261 : End of KoA
+}
+
+# c_shamkur FORMERLY IN c_khachen (barony b_shamkur became its own county; history copied from c_khachen)
+c_shamkur = {
+	#VIIth century onwards : Arab rule
+	654.1.1 = {
+		liege = e_arabia
+	}
+	#821 : Principality of Khachen
+	821.1.1 = {
+		liege = 0
+		holder = 159973	#Sahak Sahl Smbatean
+	}
+	855.1.1 = {
+		holder = 159976 #Smbat, grandson of Sahak Sahl Smbatean
+	}
+	
+	#Vassal state of Bagratid Armenia
+	884.1.1 = {
+		liege = k_armenia
+	}
+	891.1.1 = {
+		holder = 159982	#Sahak, son of Smbat
+	}
+	921.1.1 = {
+		holder = 159983	#Grigor, son of Sahak
+	}
+	956.1.1 = {
+		holder = 159984	#Atrnerseh, son of Grigor
+	}
+	996.1.1 = {
+		holder = 159985	#Sahak, son of Atrnerseh
+	}
+	#1000 : Kingdom of Astrakh
+	1000.1.1 = {
+		holder = 159986	#Smbat, son of Sahak
+	}
+	1030.1.1 = {
+		holder = 159239	#Grigor, son of Smbat
+	}
+	
+	#1045 : Bagratid Armenia dissolution
+	1045.1.1 = {
+		liege = d_greater_armenia
+	}
+	
+	#1064 : Seljuk take Ani/Armenia
+	1064.1.1 = {
+		liege = 0
+	}
+	1080.1.1 = {
+		holder = 159241	#Senekerim, son of Grigor
+	}
+	1094.1.1 = {
+		holder = 159235	#Grigor, son of Senekerim
+	}
+	
+	#1124 : Goes to Georgia
+	1124.1.1 = {
+		liege = k_georgia
+	}
+	1136.1.1 = {
+		holder = 159242	#Senekerim, son of Grigor
+	}
+	1160.1.1 = {
+		holder = 159215	#Mamkan, son of Senekerim
+	}
+	
+	#1261 : End of KoA
+}
+
+# c_gardman FORMERLY IN c_khachen (barony b_gardman became its own county; history copied from c_khachen)
+c_gardman = {
+	#VIIth century onwards : Arab rule
+	654.1.1 = {
+		liege = e_arabia
+	}
+	#821 : Principality of Khachen
+	821.1.1 = {
+		liege = 0
+		holder = 159973	#Sahak Sahl Smbatean
+	}
+	855.1.1 = {
+		holder = 159976 #Smbat, grandson of Sahak Sahl Smbatean
+	}
+	
+	#Vassal state of Bagratid Armenia
+	884.1.1 = {
+		liege = k_armenia
+	}
+	891.1.1 = {
+		holder = 159982	#Sahak, son of Smbat
+	}
+	921.1.1 = {
+		holder = 159983	#Grigor, son of Sahak
+	}
+	956.1.1 = {
+		holder = 159984	#Atrnerseh, son of Grigor
+	}
+	996.1.1 = {
+		holder = 159985	#Sahak, son of Atrnerseh
+	}
+	#1000 : Kingdom of Astrakh
+	1000.1.1 = {
+		holder = 159986	#Smbat, son of Sahak
+	}
+	1030.1.1 = {
+		holder = 159239	#Grigor, son of Smbat
+	}
+	
+	#1045 : Bagratid Armenia dissolution
+	1045.1.1 = {
+		liege = d_greater_armenia
+	}
+	
+	#1064 : Seljuk take Ani/Armenia
+	1064.1.1 = {
+		liege = 0
+	}
+	1080.1.1 = {
+		holder = 159241	#Senekerim, son of Grigor
+	}
+	1094.1.1 = {
+		holder = 159235	#Grigor, son of Senekerim
+	}
+	
+	#1124 : Goes to Georgia
+	1124.1.1 = {
+		liege = k_georgia
+	}
+	1136.1.1 = {
+		holder = 159242	#Senekerim, son of Grigor
+	}
+	1160.1.1 = {
+		holder = 159215	#Mamkan, son of Senekerim
+	}
+	
+	#1261 : End of KoA
+}
+
+# c_gandzasar FORMERLY IN c_khachen (barony b_gandzasar became its own county; history copied from c_khachen)
+c_gandzasar = {
+	#VIIth century onwards : Arab rule
+	654.1.1 = {
+		liege = e_arabia
+	}
+	#821 : Principality of Khachen
+	821.1.1 = {
+		liege = 0
+		holder = 159973	#Sahak Sahl Smbatean
+	}
+	855.1.1 = {
+		holder = 159976 #Smbat, grandson of Sahak Sahl Smbatean
+	}
+	
+	#Vassal state of Bagratid Armenia
+	884.1.1 = {
+		liege = k_armenia
+	}
+	891.1.1 = {
+		holder = 159982	#Sahak, son of Smbat
+	}
+	921.1.1 = {
+		holder = 159983	#Grigor, son of Sahak
+	}
+	956.1.1 = {
+		holder = 159984	#Atrnerseh, son of Grigor
+	}
+	996.1.1 = {
+		holder = 159985	#Sahak, son of Atrnerseh
+	}
+	#1000 : Kingdom of Astrakh
+	1000.1.1 = {
+		holder = 159986	#Smbat, son of Sahak
+	}
+	1030.1.1 = {
+		holder = 159239	#Grigor, son of Smbat
+	}
+	
+	#1045 : Bagratid Armenia dissolution
+	1045.1.1 = {
+		liege = d_greater_armenia
+	}
+	
+	#1064 : Seljuk take Ani/Armenia
+	1064.1.1 = {
+		liege = 0
+	}
+	1080.1.1 = {
+		holder = 159241	#Senekerim, son of Grigor
+	}
+	1094.1.1 = {
+		holder = 159235	#Grigor, son of Senekerim
+	}
+	
+	#1124 : Goes to Georgia
+	1124.1.1 = {
+		liege = k_georgia
+	}
+	1136.1.1 = {
+		holder = 159242	#Senekerim, son of Grigor
+	}
+	1160.1.1 = {
+		holder = 159215	#Mamkan, son of Senekerim
+	}
+	
+	#1261 : End of KoA
+}
+
+# c_ktis FORMERLY IN c_khachen (barony b_ktis became its own county; history copied from c_khachen)
+c_ktis = {
 	#VIIth century onwards : Arab rule
 	654.1.1 = {
 		liege = e_arabia
@@ -1579,8 +4507,596 @@ c_suenik = {
 	}
 }
 
+# c_goris FORMERLY IN c_suenik (barony b_goris became its own county; history copied from c_suenik)
+c_goris = {
+	646.1.1 = {
+		liege = "d_greater_armenia"
+		holder = 160008
+	}
+	652.1.1 = {
+		holder = 160009
+	}
+	679.1.1 = {
+		holder = 160010
+	}
+	698.1.1 = {
+		holder = 160011
+	}
+	741.1.1 = {
+		holder = 160012
+	}
+	750.1.1 = {
+		holder = 160013
+		liege = 0
+	}
+	780.1.1 = {
+		holder = 159243
+	}
+	811.1.1 = {
+		holder = 159244
+	}
+	848.1.1 = {
+		holder = 159264
+	}
+	851.1.1 = {
+		holder = 159251
+	}
+	1045.1.1 = {
+		liege = 0
+	}
+	1060.1.1 = {
+		holder = 41556
+	}
+	1071.8.26 = {
+		liege = "d_azerbaijan"
+	}
+	1071.8.26 = {
+		holder = 3040
+	}
+	1072.11.1 = {
+		holder = 3042
+	}
+	
+	1092.11.1 = {
+		holder = 144012
+	}
+	1094.1.1 = {
+		holder = 144013
+	}
+	1105.3.1 = {
+		holder = 144014
+	}
+	1118.4.18 = {
+		holder = 144015
+	}
+	
+	#To Georgia
+	1124.4.1 = {
+		holder = 159210
+		liege = k_georgia
+	}
+	1149.1.1 = {
+		holder = 159211
+	}
+	1181.1.1 = {
+		holder = 159212
+	}
+	1213.1.1 = {
+		holder = 159214
+	}
+	1260.1.1 = {
+		holder = 159217
+	}
+	1265.2.8 = {
+		liege = "e_ilkhanate"
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1318.1.1 = {
+		holder = 478006
+	}
+	1328.1.1 = {
+		holder = 478033
+	}
+}
+
+# c_jugha FORMERLY IN c_suenik (barony b_jugha became its own county; history copied from c_suenik)
+c_jugha = {
+	646.1.1 = {
+		liege = "d_greater_armenia"
+		holder = 160008
+	}
+	652.1.1 = {
+		holder = 160009
+	}
+	679.1.1 = {
+		holder = 160010
+	}
+	698.1.1 = {
+		holder = 160011
+	}
+	741.1.1 = {
+		holder = 160012
+	}
+	750.1.1 = {
+		holder = 160013
+		liege = 0
+	}
+	780.1.1 = {
+		holder = 159243
+	}
+	811.1.1 = {
+		holder = 159244
+	}
+	848.1.1 = {
+		holder = 159264
+	}
+	851.1.1 = {
+		holder = 159251
+	}
+	1045.1.1 = {
+		liege = 0
+	}
+	1060.1.1 = {
+		holder = 41556
+	}
+	1071.8.26 = {
+		liege = "d_azerbaijan"
+	}
+	1071.8.26 = {
+		holder = 3040
+	}
+	1072.11.1 = {
+		holder = 3042
+	}
+	
+	1092.11.1 = {
+		holder = 144012
+	}
+	1094.1.1 = {
+		holder = 144013
+	}
+	1105.3.1 = {
+		holder = 144014
+	}
+	1118.4.18 = {
+		holder = 144015
+	}
+	
+	#To Georgia
+	1124.4.1 = {
+		holder = 159210
+		liege = k_georgia
+	}
+	1149.1.1 = {
+		holder = 159211
+	}
+	1181.1.1 = {
+		holder = 159212
+	}
+	1213.1.1 = {
+		holder = 159214
+	}
+	1260.1.1 = {
+		holder = 159217
+	}
+	1265.2.8 = {
+		liege = "e_ilkhanate"
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1318.1.1 = {
+		holder = 478006
+	}
+	1328.1.1 = {
+		holder = 478033
+	}
+}
+
 
 c_dvin = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	646.1.1 = {
+		liege = d_greater_armenia
+		holder = 145996
+	}
+	653.1.1 = {
+		holder = 70454
+	}
+	654.1.1 = {
+		holder = 145996
+	}
+	655.1.1 = {
+		holder = 159871
+	}
+	661.1.1 = {
+		holder = 70452
+	}
+	684.1.1 = {
+		holder = 70448
+	}
+	690.1.1 = {
+		holder = 159571
+	}
+	693.8.29 = {
+		holder = 70447
+	}
+	726.1.1 = {
+		holder = 41500
+	}
+	745.1.1 = {
+		holder = 70451
+	}
+	746.1.1 = {
+		holder = 41500
+	}
+	749.1.1 = {
+		holder = 70451
+	}
+	750.1.1 = {
+		holder = 70450
+	}
+	754.1.1 = {
+		holder = 145998
+	}
+	761.1.1 = {
+		holder = 41501
+	}
+	767.1.1 = {
+		liege = d_greater_armenia
+		holder = 146024
+	}
+	769.1.1 = {
+		holder = 146036
+	}
+	770.1.1 = {
+		holder = 188575
+	}
+	774.1.1 = {
+		holder = 146016
+	}
+	778.1.1 = {
+		holder = 146053
+	}
+	785.1.1 = {
+		liege = d_greater_armenia
+		holder = 41502
+	}
+	826.1.1 = {
+		holder = 41530
+	}
+	851.1.1 = {
+		holder = 41504
+	}
+	862.1.1 = {
+		holder = 41505
+	}
+	890.1.1 = {
+		holder = 41506
+	}
+	912.1.1 = {
+		holder = 41507
+	}
+	928.1.1 = {
+		holder = 41508
+	}
+	951.1.1 = {
+		holder = 41509
+	}
+	977.1.1 = {
+		holder = 41510
+	}
+	990.1.1 = {
+		holder = 41519
+	}
+	1020.1.1 = {
+		holder = 41520
+	}
+	1041.1.1 = {
+		holder = 41521
+	}
+	1053.1.1 = {
+		liege = 0
+		holder = shaddadid_1 # Eskender
+	}
+	1067.1.1 = {
+		holder = 41601
+	}
+	1073.1.1 = {
+		holder = 41602
+	}
+	1075.1.1 = {
+		liege = "k_persia"
+		holder = 41603
+	}
+	1118.1.1 = {
+		holder = 41604
+	}
+	
+	#To Georgia
+	1124.1.1 = {
+		liege = "k_georgia"
+	}
+	1173.1.1 = {
+		holder = 232758 # Sargis Zakarian
+	}
+	1184.4.6 = {
+		holder = 232758
+	}
+	1187.1.2 = {
+		holder = 232759
+	}
+	1223.1.1 = {
+		holder = 159206
+	}
+	1247.1.1 = {
+		liege = "e_ilkhanate"
+	}
+	1247.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1335.12.1 = {
+		holder = 125528
+	}
+	1336.4.10 = {
+		holder = 478000
+	}
+	1336.7.24 = {
+		holder = 478030
+	}
+
+}
+
+# c_naxcivan FORMERLY IN c_dvin (barony b_naxcivan became its own county; history copied from c_dvin)
+c_naxcivan = {
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	646.1.1 = {
+		liege = d_greater_armenia
+		holder = 145996
+	}
+	653.1.1 = {
+		holder = 70454
+	}
+	654.1.1 = {
+		holder = 145996
+	}
+	655.1.1 = {
+		holder = 159871
+	}
+	661.1.1 = {
+		holder = 70452
+	}
+	684.1.1 = {
+		holder = 70448
+	}
+	690.1.1 = {
+		holder = 159571
+	}
+	693.8.29 = {
+		holder = 70447
+	}
+	726.1.1 = {
+		holder = 41500
+	}
+	745.1.1 = {
+		holder = 70451
+	}
+	746.1.1 = {
+		holder = 41500
+	}
+	749.1.1 = {
+		holder = 70451
+	}
+	750.1.1 = {
+		holder = 70450
+	}
+	754.1.1 = {
+		holder = 145998
+	}
+	761.1.1 = {
+		holder = 41501
+	}
+	767.1.1 = {
+		liege = d_greater_armenia
+		holder = 146024
+	}
+	769.1.1 = {
+		holder = 146036
+	}
+	770.1.1 = {
+		holder = 188575
+	}
+	774.1.1 = {
+		holder = 146016
+	}
+	778.1.1 = {
+		holder = 146053
+	}
+	785.1.1 = {
+		liege = d_greater_armenia
+		holder = 41502
+	}
+	826.1.1 = {
+		holder = 41530
+	}
+	851.1.1 = {
+		holder = 41504
+	}
+	862.1.1 = {
+		holder = 41505
+	}
+	890.1.1 = {
+		holder = 41506
+	}
+	912.1.1 = {
+		holder = 41507
+	}
+	928.1.1 = {
+		holder = 41508
+	}
+	951.1.1 = {
+		holder = 41509
+	}
+	977.1.1 = {
+		holder = 41510
+	}
+	990.1.1 = {
+		holder = 41519
+	}
+	1020.1.1 = {
+		holder = 41520
+	}
+	1041.1.1 = {
+		holder = 41521
+	}
+	1053.1.1 = {
+		liege = 0
+		holder = shaddadid_1 # Eskender
+	}
+	1067.1.1 = {
+		holder = 41601
+	}
+	1073.1.1 = {
+		holder = 41602
+	}
+	1075.1.1 = {
+		liege = "k_persia"
+		holder = 41603
+	}
+	1118.1.1 = {
+		holder = 41604
+	}
+	
+	#To Georgia
+	1124.1.1 = {
+		liege = "k_georgia"
+	}
+	1173.1.1 = {
+		holder = 232758 # Sargis Zakarian
+	}
+	1184.4.6 = {
+		holder = 232758
+	}
+	1187.1.2 = {
+		holder = 232759
+	}
+	1223.1.1 = {
+		holder = 159206
+	}
+	1247.1.1 = {
+		liege = "e_ilkhanate"
+	}
+	1247.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1335.12.1 = {
+		holder = 125528
+	}
+	1336.4.10 = {
+		holder = 478000
+	}
+	1336.7.24 = {
+		holder = 478030
+	}
+
+}
+
+# c_garni FORMERLY IN c_dvin (barony b_garni became its own county; history copied from c_dvin)
+c_garni = {
 	867.1.1 = {	change_prosperity_level = 7 }
 	1066.1.1 = { change_prosperity_level = 10 }
 	1178.1.1 = { change_prosperity_level = 24 }

@@ -368,8 +368,282 @@ c_qayaliq = {
 	}
 }
 
+# c_ichiwooq FORMERLY IN c_qayaliq (barony b_ichiwooq became its own county; history copied from c_qayaliq)
+c_ichiwooq = {
+	765.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	775.1.1 = {
+		holder = 188769
+	}
+	800.1.1 = {
+		holder = 188770
+	}
+	825.1.1 = {
+		holder = 188771
+	}
+	860.1.1 = {
+		liege = k_zhetysu
+		holder = 188834
+		government = nomad_government
+	}
+	885.1.1 = {
+		holder = 188835
+	}
+	890.1.1 = {
+		holder = 188836
+	}
+	910.1.1 = {
+		holder = 188837
+	}
+	935.1.1 = {
+		holder = 188838
+	}
+	965.1.1 = {
+		holder = 188839
+	}
+	985.1.1 = {
+		holder = 188840
+	}
+	1010.1.1 = {
+		holder = 188841
+	}
+	1035.1.1 = {
+		holder = 188842
+	}
+	
+	#1042 Karakhanid split in western & eastern
+	1060.1.1 = {
+		holder = 188843
+	}
+	1085.1.1 = {
+		holder = 188844
+	}
+	1110.1.1 = {
+		holder = 188845
+	}
+	1135.1.1 = {
+		holder = 188846
+	}
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		government = nomad_government
+		holder = fictional_karluks_21
+	}
+}
+
 
 c_almaty = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	#766.1.1 = {
+	#	holder = 188773 # Yagma
+	#}
+	766.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	
+	860.1.1 = {
+		liege = k_zhetysu
+		holder = 188834
+		government = nomad_government
+	}
+	885.1.1 = {
+		holder = 188835
+	}
+	890.1.1 = {
+		holder = 188836
+	}
+	910.1.1 = {
+		holder = 188837
+	}
+	935.1.1 = {
+		holder = 188838
+	}
+	965.1.1 = {
+		holder = 188839
+	}
+	985.1.1 = {
+		holder = 188840
+	}
+	1010.1.1 = {
+		holder = 188841
+	}
+	1035.1.1 = {
+		holder = 188842
+	}
+	
+	#1042 Karakhanid split in western & eastern
+	1060.1.1 = {
+		holder = fictional_karluks_12
+		government = herder_government
+	}
+	1085.1.1 = {
+		holder = 188844
+		government = nomad_government
+	}
+	1110.1.1 = {
+		holder = 188845
+	}
+	1135.1.1 = {
+		holder = 188846
+	}
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_10
+		government = nomad_government
+		liege = e_kara_khitai
+	}
+}
+
+# c_talgar FORMERLY IN c_almaty (barony b_talgar became its own county; history copied from c_almaty)
+c_talgar = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	#766.1.1 = {
+	#	holder = 188773 # Yagma
+	#}
+	766.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	
+	860.1.1 = {
+		liege = k_zhetysu
+		holder = 188834
+		government = nomad_government
+	}
+	885.1.1 = {
+		holder = 188835
+	}
+	890.1.1 = {
+		holder = 188836
+	}
+	910.1.1 = {
+		holder = 188837
+	}
+	935.1.1 = {
+		holder = 188838
+	}
+	965.1.1 = {
+		holder = 188839
+	}
+	985.1.1 = {
+		holder = 188840
+	}
+	1010.1.1 = {
+		holder = 188841
+	}
+	1035.1.1 = {
+		holder = 188842
+	}
+	
+	#1042 Karakhanid split in western & eastern
+	1060.1.1 = {
+		holder = fictional_karluks_12
+		government = herder_government
+	}
+	1085.1.1 = {
+		holder = 188844
+		government = nomad_government
+	}
+	1110.1.1 = {
+		holder = 188845
+	}
+	1135.1.1 = {
+		holder = 188846
+	}
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_10
+		government = nomad_government
+		liege = e_kara_khitai
+	}
+}
+
+# c_kyzyl_suu FORMERLY IN c_almaty (barony b_kyzyl_suu became its own county; history copied from c_almaty)
+c_kyzyl_suu = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	#766.1.1 = {
+	#	holder = 188773 # Yagma
+	#}
+	766.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	
+	860.1.1 = {
+		liege = k_zhetysu
+		holder = 188834
+		government = nomad_government
+	}
+	885.1.1 = {
+		holder = 188835
+	}
+	890.1.1 = {
+		holder = 188836
+	}
+	910.1.1 = {
+		holder = 188837
+	}
+	935.1.1 = {
+		holder = 188838
+	}
+	965.1.1 = {
+		holder = 188839
+	}
+	985.1.1 = {
+		holder = 188840
+	}
+	1010.1.1 = {
+		holder = 188841
+	}
+	1035.1.1 = {
+		holder = 188842
+	}
+	
+	#1042 Karakhanid split in western & eastern
+	1060.1.1 = {
+		holder = fictional_karluks_12
+		government = herder_government
+	}
+	1085.1.1 = {
+		holder = 188844
+		government = nomad_government
+	}
+	1110.1.1 = {
+		holder = 188845
+	}
+	1135.1.1 = {
+		holder = 188846
+	}
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_10
+		government = nomad_government
+		liege = e_kara_khitai
+	}
+}
+
+# c_kegen FORMERLY IN c_almaty (barony b_kegen became its own county; history copied from c_almaty)
+c_kegen = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 9 }
 	1178.1.1 = { change_prosperity_level = 20 }
@@ -592,8 +866,628 @@ c_kopathal = {
 	}
 }
 
+# c_akzhar FORMERLY IN c_kopathal (barony b_akzhar became its own county; history copied from c_kopathal)
+c_akzhar = {
+	766.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	775.1.1 = {
+		holder = 188769
+	}
+	800.1.1 = {
+		holder = 188770
+	}
+	825.1.1 = {
+		holder = 188771
+	}
+	850.1.1 = {
+		holder = 188778
+		liege = d_zhetysu
+	}
+	893.1.1 = {
+		holder = 188851
+	}
+	920.1.1 = {
+		holder = 188852
+	}
+	940.1.1 = {
+		holder = 188853
+	}
+	958.1.1 = {
+		holder = 188854
+	}
+	970.1.1 = {
+		holder = 3000
+	}
+	998.1.1 = {
+		holder = 3002
+	}
+	1017.1.1 = {
+		holder = 3004
+	}
+	1024.1.1 = {
+		holder = 3010
+	}
+	1033.1.1 = {
+		holder = 144102 # Sulayman II AKA Ebu Shuca
+	}
+	
+	#Split of Karakhanid khanate
+	#Western Karakhanid set to k_transoxiana, eastern Karakhanid set to k_zhetysu
+	1056.1.1 = {
+		holder = 144103	# Muhammad II
+	}
+	1057.1.1 = {
+		holder = 144104	# Ibrahim I
+	}
+	1059.1.1 = {
+		holder = 144107 # Madmud Togrul
+	}
+	1074.1.1 = {
+		holder = 144106 # Umar
+	}
+	1075.1.1 = {
+		holder = extra_karakhanids_20 # Hasan II Bughra
+	}
+	1102.1.1 = {
+		holder = 144114 # Ahmad II
+	}
+	1128.1.1 = {
+		holder = 144115 # Ibrahim II
+	}
+	
+	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = 188856 # Yusuf II
+		liege = e_kara_khitai
+	}
+	1205.1.1 = {
+		holder = 188857 # Muhammad IV 
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug
+	}
+	1218.1.1 = {
+		liege = e_mongol_empire
+		holder = 34852
+	}
+	1227.12.2 = {
+		liege = d_zhetysu
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
+# c_tamgaly FORMERLY IN c_kopathal (barony b_tamgaly became its own county; history copied from c_kopathal)
+c_tamgaly = {
+	766.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	775.1.1 = {
+		holder = 188769
+	}
+	800.1.1 = {
+		holder = 188770
+	}
+	825.1.1 = {
+		holder = 188771
+	}
+	850.1.1 = {
+		holder = 188778
+		liege = d_zhetysu
+	}
+	893.1.1 = {
+		holder = 188851
+	}
+	920.1.1 = {
+		holder = 188852
+	}
+	940.1.1 = {
+		holder = 188853
+	}
+	958.1.1 = {
+		holder = 188854
+	}
+	970.1.1 = {
+		holder = 3000
+	}
+	998.1.1 = {
+		holder = 3002
+	}
+	1017.1.1 = {
+		holder = 3004
+	}
+	1024.1.1 = {
+		holder = 3010
+	}
+	1033.1.1 = {
+		holder = 144102 # Sulayman II AKA Ebu Shuca
+	}
+	
+	#Split of Karakhanid khanate
+	#Western Karakhanid set to k_transoxiana, eastern Karakhanid set to k_zhetysu
+	1056.1.1 = {
+		holder = 144103	# Muhammad II
+	}
+	1057.1.1 = {
+		holder = 144104	# Ibrahim I
+	}
+	1059.1.1 = {
+		holder = 144107 # Madmud Togrul
+	}
+	1074.1.1 = {
+		holder = 144106 # Umar
+	}
+	1075.1.1 = {
+		holder = extra_karakhanids_20 # Hasan II Bughra
+	}
+	1102.1.1 = {
+		holder = 144114 # Ahmad II
+	}
+	1128.1.1 = {
+		holder = 144115 # Ibrahim II
+	}
+	
+	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = 188856 # Yusuf II
+		liege = e_kara_khitai
+	}
+	1205.1.1 = {
+		holder = 188857 # Muhammad IV 
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug
+	}
+	1218.1.1 = {
+		liege = e_mongol_empire
+		holder = 34852
+	}
+	1227.12.2 = {
+		liege = d_zhetysu
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
 
 c_kaskelen = {
+	766.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	775.1.1 = {
+		holder = 188769
+	}
+	800.1.1 = {
+		holder = 188770
+	}
+	825.1.1 = {
+		holder = 188771
+	}
+	850.1.1 = {
+		liege = d_zhetysu
+		holder = 188778
+	}
+	893.1.1 = {
+		holder = 188851
+	}
+	920.1.1 = {
+		holder = 188852
+	}
+	940.1.1 = {
+		holder = 188853
+	}
+	958.1.1 = {
+		holder = 188854
+	}
+	970.1.1 = {
+		holder = 3000
+	}
+	998.1.1 = {
+		holder = 3002
+	}
+	1017.1.1 = {
+		holder = 3004
+	}
+	1024.1.1 = {
+		holder = 3010
+	}
+	1033.1.1 = {
+		holder = 144102 # Sulayman II AKA Ebu Shuca
+	}
+	
+	#Split of Karakhanid khanate
+	#Western Karakhanid set to k_transoxiana, eastern Karakhanid set to k_zhetysu
+	1056.1.1 = {
+		holder = 144103	# Muhammad II
+	}
+	1057.1.1 = {
+		holder = 144104	# Ibrahim I
+	}
+	1059.1.1 = {
+		holder = 144107 # Madmud Togrul
+	}
+	1074.1.1 = {
+		holder = 144106 # Umar
+	}
+	1075.1.1 = {
+		holder = extra_karakhanids_20 # Hasan II Bughra
+	}
+	1102.1.1 = {
+		holder = 144114 # Ahmad II
+	}
+	1128.1.1 = {
+		holder = 144115 # Ibrahim II
+	}
+	
+	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = 188856 # Yusuf II
+		liege = k_khotan
+	}
+	1205.1.1 = {
+		holder = 188857 # Muhammad IV
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug
+	}
+	1218.1.1 = {
+		liege = e_mongol_empire
+		holder = 34852
+	}
+	1227.12.2 = {
+		liege = d_zhetysu
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
+# c_chu FORMERLY IN c_kaskelen (barony b_chu became its own county; history copied from c_kaskelen)
+c_chu = {
+	766.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	775.1.1 = {
+		holder = 188769
+	}
+	800.1.1 = {
+		holder = 188770
+	}
+	825.1.1 = {
+		holder = 188771
+	}
+	850.1.1 = {
+		liege = d_zhetysu
+		holder = 188778
+	}
+	893.1.1 = {
+		holder = 188851
+	}
+	920.1.1 = {
+		holder = 188852
+	}
+	940.1.1 = {
+		holder = 188853
+	}
+	958.1.1 = {
+		holder = 188854
+	}
+	970.1.1 = {
+		holder = 3000
+	}
+	998.1.1 = {
+		holder = 3002
+	}
+	1017.1.1 = {
+		holder = 3004
+	}
+	1024.1.1 = {
+		holder = 3010
+	}
+	1033.1.1 = {
+		holder = 144102 # Sulayman II AKA Ebu Shuca
+	}
+	
+	#Split of Karakhanid khanate
+	#Western Karakhanid set to k_transoxiana, eastern Karakhanid set to k_zhetysu
+	1056.1.1 = {
+		holder = 144103	# Muhammad II
+	}
+	1057.1.1 = {
+		holder = 144104	# Ibrahim I
+	}
+	1059.1.1 = {
+		holder = 144107 # Madmud Togrul
+	}
+	1074.1.1 = {
+		holder = 144106 # Umar
+	}
+	1075.1.1 = {
+		holder = extra_karakhanids_20 # Hasan II Bughra
+	}
+	1102.1.1 = {
+		holder = 144114 # Ahmad II
+	}
+	1128.1.1 = {
+		holder = 144115 # Ibrahim II
+	}
+	
+	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = 188856 # Yusuf II
+		liege = k_khotan
+	}
+	1205.1.1 = {
+		holder = 188857 # Muhammad IV
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug
+	}
+	1218.1.1 = {
+		liege = e_mongol_empire
+		holder = 34852
+	}
+	1227.12.2 = {
+		liege = d_zhetysu
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
+# c_kurdai FORMERLY IN c_kaskelen (barony b_kurdai became its own county; history copied from c_kaskelen)
+c_kurdai = {
 	766.1.1 = {
 		holder = 188768
 		government = nomad_government
@@ -904,8 +1798,526 @@ c_aksuyek = {
 	}
 }
 
+# c_shyganak FORMERLY IN c_aksuyek (barony b_shyganak became its own county; history copied from c_aksuyek)
+c_shyganak = {
+	766.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	775.1.1 = {
+		holder = 188769
+	}
+	800.1.1 = {
+		holder = 188770
+	}
+	825.1.1 = {
+		holder = 188771
+	}
+	850.1.1 = {
+		liege = d_zhetysu
+		holder = 188778
+	}
+	
+	893.1.1 = {
+		holder = 188851
+	}
+	920.1.1 = {
+		holder = 188852
+	}
+	940.1.1 = {
+		holder = 188853
+	}
+	958.1.1 = {
+		holder = 188854
+	}
+	970.1.1 = {
+		holder = 3000
+	}
+	998.1.1 = {
+		holder = 3002
+	}
+	1017.1.1 = {
+		holder = 3004
+	}
+	1024.1.1 = {
+		holder = 3010
+	}
+	1033.1.1 = {
+		holder = 144102 # Sulayman II AKA Ebu Shuca
+	}
+	
+	#Split of Karakhanid khanate
+	#Western Karakhanid set to k_transoxiana, eastern Karakhanid set to k_zhetysu
+	1056.1.1 = {
+		holder = 144103	# Muhammad II
+	}
+	1057.1.1 = {
+		holder = 144104	# Ibrahim I
+	}
+	1059.1.1 = {
+		holder = 144107 # Madmud Togrul
+	}
+	1074.1.1 = {
+		holder = 144106 # Umar
+	}
+	1075.1.1 = {
+		holder = extra_karakhanids_20 # Hasan II Bughra
+	}
+	1102.1.1 = {
+		holder = 144114 # Ahmad II
+	}
+	1128.1.1 = {
+		holder = 144115 # Ibrahim II
+	}
+	
+	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_kimeks_52 # Yusuf II
+		liege = 0
+		government = herder_government
+	}
+	1205.1.1 = {
+		holder = 188857 # Muhammad IV
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug
+	}
+	1218.1.1 = {
+		liege = e_mongol_empire
+		holder = 34852
+	}
+	1227.12.2 = {
+		liege = d_zhetysu
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
+# c_mirnyy FORMERLY IN c_aksuyek (barony b_mirnyy became its own county; history copied from c_aksuyek)
+c_mirnyy = {
+	766.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	775.1.1 = {
+		holder = 188769
+	}
+	800.1.1 = {
+		holder = 188770
+	}
+	825.1.1 = {
+		holder = 188771
+	}
+	850.1.1 = {
+		liege = d_zhetysu
+		holder = 188778
+	}
+	
+	893.1.1 = {
+		holder = 188851
+	}
+	920.1.1 = {
+		holder = 188852
+	}
+	940.1.1 = {
+		holder = 188853
+	}
+	958.1.1 = {
+		holder = 188854
+	}
+	970.1.1 = {
+		holder = 3000
+	}
+	998.1.1 = {
+		holder = 3002
+	}
+	1017.1.1 = {
+		holder = 3004
+	}
+	1024.1.1 = {
+		holder = 3010
+	}
+	1033.1.1 = {
+		holder = 144102 # Sulayman II AKA Ebu Shuca
+	}
+	
+	#Split of Karakhanid khanate
+	#Western Karakhanid set to k_transoxiana, eastern Karakhanid set to k_zhetysu
+	1056.1.1 = {
+		holder = 144103	# Muhammad II
+	}
+	1057.1.1 = {
+		holder = 144104	# Ibrahim I
+	}
+	1059.1.1 = {
+		holder = 144107 # Madmud Togrul
+	}
+	1074.1.1 = {
+		holder = 144106 # Umar
+	}
+	1075.1.1 = {
+		holder = extra_karakhanids_20 # Hasan II Bughra
+	}
+	1102.1.1 = {
+		holder = 144114 # Ahmad II
+	}
+	1128.1.1 = {
+		holder = 144115 # Ibrahim II
+	}
+	
+	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_kimeks_52 # Yusuf II
+		liege = 0
+		government = herder_government
+	}
+	1205.1.1 = {
+		holder = 188857 # Muhammad IV
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug
+	}
+	1218.1.1 = {
+		liege = e_mongol_empire
+		holder = 34852
+	}
+	1227.12.2 = {
+		liege = d_zhetysu
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
 
 c_uchkul = {
+	765.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	775.1.1 = {
+		holder = 188769
+	}
+	800.1.1 = {
+		holder = 188770
+	}
+	825.1.1 = {
+		holder = 188771
+	}
+	860.1.1 = {
+		liege = k_zhetysu
+		holder = 188834
+		government = nomad_government
+	}
+	885.1.1 = {
+		holder = 188835
+	}
+	890.1.1 = {
+		holder = 188836
+	}
+	910.1.1 = {
+		holder = 188837
+	}
+	935.1.1 = {
+		holder = 188838
+	}
+	965.1.1 = {
+		holder = 188839
+	}
+	985.1.1 = {
+		holder = 188840
+	}
+	1010.1.1 = {
+		holder = 188841
+	}
+	1035.1.1 = {
+		holder = 188842
+	}
+	
+	#1042 Karakhanid split in western & eastern
+	1060.1.1 = {
+		holder = 188843
+	}
+	1085.1.1 = {
+		holder = 188844
+	}
+	1110.1.1 = {
+		holder = 188845
+	}
+	1135.1.1 = {
+		holder = 188846
+	}
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_8	#fictional herder
+		government = herder_government
+		liege = e_kara_khitai
+	}
+}
+
+# c_taldiqorgan FORMERLY IN c_uchkul (barony b_taldiqorgan became its own county; history copied from c_uchkul)
+c_taldiqorgan = {
+	765.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	775.1.1 = {
+		holder = 188769
+	}
+	800.1.1 = {
+		holder = 188770
+	}
+	825.1.1 = {
+		holder = 188771
+	}
+	860.1.1 = {
+		liege = k_zhetysu
+		holder = 188834
+		government = nomad_government
+	}
+	885.1.1 = {
+		holder = 188835
+	}
+	890.1.1 = {
+		holder = 188836
+	}
+	910.1.1 = {
+		holder = 188837
+	}
+	935.1.1 = {
+		holder = 188838
+	}
+	965.1.1 = {
+		holder = 188839
+	}
+	985.1.1 = {
+		holder = 188840
+	}
+	1010.1.1 = {
+		holder = 188841
+	}
+	1035.1.1 = {
+		holder = 188842
+	}
+	
+	#1042 Karakhanid split in western & eastern
+	1060.1.1 = {
+		holder = 188843
+	}
+	1085.1.1 = {
+		holder = 188844
+	}
+	1110.1.1 = {
+		holder = 188845
+	}
+	1135.1.1 = {
+		holder = 188846
+	}
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_8	#fictional herder
+		government = herder_government
+		liege = e_kara_khitai
+	}
+}
+
+# c_kopal FORMERLY IN c_uchkul (barony b_kopal became its own county; history copied from c_uchkul)
+c_kopal = {
+	765.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	775.1.1 = {
+		holder = 188769
+	}
+	800.1.1 = {
+		holder = 188770
+	}
+	825.1.1 = {
+		holder = 188771
+	}
+	860.1.1 = {
+		liege = k_zhetysu
+		holder = 188834
+		government = nomad_government
+	}
+	885.1.1 = {
+		holder = 188835
+	}
+	890.1.1 = {
+		holder = 188836
+	}
+	910.1.1 = {
+		holder = 188837
+	}
+	935.1.1 = {
+		holder = 188838
+	}
+	965.1.1 = {
+		holder = 188839
+	}
+	985.1.1 = {
+		holder = 188840
+	}
+	1010.1.1 = {
+		holder = 188841
+	}
+	1035.1.1 = {
+		holder = 188842
+	}
+	
+	#1042 Karakhanid split in western & eastern
+	1060.1.1 = {
+		holder = 188843
+	}
+	1085.1.1 = {
+		holder = 188844
+	}
+	1110.1.1 = {
+		holder = 188845
+	}
+	1135.1.1 = {
+		holder = 188846
+	}
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_8	#fictional herder
+		government = herder_government
+		liege = e_kara_khitai
+	}
+}
+
+# c_lyukum FORMERLY IN c_uchkul (barony b_lyukum became its own county; history copied from c_uchkul)
+c_lyukum = {
 	765.1.1 = {
 		holder = 188768
 		government = nomad_government
@@ -1003,8 +2415,101 @@ c_chuguchak = {
 	}
 }
 
+# c_cherga FORMERLY IN c_chuguchak (barony b_cherga became its own county; history copied from c_chuguchak)
+c_cherga = {
+	#867 - Kimeks
+	867.1.1 = {
+		liege = 0
+		holder = 302657	#fictional TO_rtogul Alakolyuk
+		government = nomad_government
+	}
+	882.6.23 = {
+		holder = 302659	#fictional Sibel Alakolyuk
+	}
+	
+	#1066
+	1061.1.1 = {
+		holder = fictional_karluks_6	#fictional, to add chars and avoid domain overlimit
+	}
+	
+	
+	#1134 - Kara Khitai installed in the region
+	1134.1.1 = {
+		liege = e_kara_khitai
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_24
+		liege = e_kara_khitai
+	}
+	1211.1.1 = {
+		holder = 188914	#Kuchlug
+	}
+}
+
+# c_zatsan FORMERLY IN c_chuguchak (barony b_zatsan became its own county; history copied from c_chuguchak)
+c_zatsan = {
+	#867 - Kimeks
+	867.1.1 = {
+		liege = 0
+		holder = 302657	#fictional TO_rtogul Alakolyuk
+		government = nomad_government
+	}
+	882.6.23 = {
+		holder = 302659	#fictional Sibel Alakolyuk
+	}
+	
+	#1066
+	1061.1.1 = {
+		holder = fictional_karluks_6	#fictional, to add chars and avoid domain overlimit
+	}
+	
+	
+	#1134 - Kara Khitai installed in the region
+	1134.1.1 = {
+		liege = e_kara_khitai
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_24
+		liege = e_kara_khitai
+	}
+	1211.1.1 = {
+		holder = 188914	#Kuchlug
+	}
+}
+
 
 c_kokpekty = {
+	#867 - Kimeks
+	867.1.1 = {
+		liege = 0
+		holder = 302657	#fictional TO_rtogul Alakolyuk
+		government = nomad_government
+	}
+	882.6.23 = {
+		holder = 302659	#fictional Sibel Alakolyuk
+	}
+	
+	#1066
+	1057.1.1 = {
+		holder = fictional_kimeks_14	#fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+	
+	#1134 - Kara Khitai installed in the region
+	1134.1.1 = {
+		liege = e_kara_khitai
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_23
+		liege = e_kara_khitai
+	}
+	1211.1.1 = {
+		holder = 188914	#Kuchlug
+	}
+}
+
+# c_urzhar FORMERLY IN c_kokpekty (barony b_urzhar became its own county; history copied from c_kokpekty)
+c_urzhar = {
 	#867 - Kimeks
 	867.1.1 = {
 		liege = 0
@@ -1066,8 +2571,183 @@ c_bazarka = {
 	}
 }
 
+# c_kokpektinsk FORMERLY IN c_bazarka (barony b_kokpektinsk became its own county; history copied from c_bazarka)
+c_kokpektinsk = {
+	#867 - Kimeks
+	867.1.1 = {
+		liege = 0
+		holder = 302657	#fictional TO_rtogul Alakolyuk
+		government = nomad_government
+	}
+	882.6.23 = {
+		holder = 302659	#fictional Sibel Alakolyuk
+	}
+	
+	#1066
+	1057.1.1 = {
+		holder = fictional_kimeks_14	#fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+	
+	#1134 - Kara Khitai installed in the region
+	1134.1.1 = {
+		liege = e_kara_khitai
+	}
+	1178.1.1 = {
+		holder = fictional_kimeks_48 # fictional herder
+		liege = e_kara_khitai
+		government = herder_government
+	}
+	1211.1.1 = {
+		holder = 188914	#Kuchlug
+		# government = nomad_government
+	}
+}
+
 
 c_guzkol = {
+	765.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	775.1.1 = {
+		holder = 188769
+	}
+	800.1.1 = {
+		holder = 188770
+	}
+	825.1.1 = {
+		holder = 188771
+	}
+	860.1.1 = {
+		liege = k_zhetysu
+		holder = fictional_karluks_16 #fictional herder
+		government = herder_government
+	}
+	885.1.1 = {
+		holder = 188835
+		# government = nomad_government
+	}
+	890.1.1 = {
+		holder = 188836
+	}
+	910.1.1 = {
+		holder = 188837
+	}
+	935.1.1 = {
+		holder = 188838
+	}
+	965.1.1 = {
+		holder = 188839
+	}
+	985.1.1 = {
+		holder = 188840
+	}
+	1010.1.1 = {
+		holder = 188841
+	}
+	1035.1.1 = {
+		holder = 188842
+	}
+	
+	#1042 Karakhanid split in western & eastern
+	1060.1.1 = {
+		holder = 188843
+	}
+	1063.1.1 = {
+		holder = 188844
+	}
+	1085.1.1 = {
+		holder = 188844
+	}
+	1110.1.1 = {
+		holder = 188845
+	}
+	1135.1.1 = {
+		holder = 188846
+	}
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_22
+		liege = 0
+	}
+}
+
+# c_djusagach FORMERLY IN c_guzkol (barony b_djusagach became its own county; history copied from c_guzkol)
+c_djusagach = {
+	765.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	775.1.1 = {
+		holder = 188769
+	}
+	800.1.1 = {
+		holder = 188770
+	}
+	825.1.1 = {
+		holder = 188771
+	}
+	860.1.1 = {
+		liege = k_zhetysu
+		holder = fictional_karluks_16 #fictional herder
+		government = herder_government
+	}
+	885.1.1 = {
+		holder = 188835
+		# government = nomad_government
+	}
+	890.1.1 = {
+		holder = 188836
+	}
+	910.1.1 = {
+		holder = 188837
+	}
+	935.1.1 = {
+		holder = 188838
+	}
+	965.1.1 = {
+		holder = 188839
+	}
+	985.1.1 = {
+		holder = 188840
+	}
+	1010.1.1 = {
+		holder = 188841
+	}
+	1035.1.1 = {
+		holder = 188842
+	}
+	
+	#1042 Karakhanid split in western & eastern
+	1060.1.1 = {
+		holder = 188843
+	}
+	1063.1.1 = {
+		holder = 188844
+	}
+	1085.1.1 = {
+		holder = 188844
+	}
+	1110.1.1 = {
+		holder = 188845
+	}
+	1135.1.1 = {
+		holder = 188846
+	}
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_22
+		liege = 0
+	}
+}
+
+# c_ayagoz FORMERLY IN c_guzkol (barony b_ayagoz became its own county; history copied from c_guzkol)
+c_ayagoz = {
 	765.1.1 = {
 		holder = 188768
 		government = nomad_government
@@ -1295,6 +2975,480 @@ c_lepsink = {
 	}
 }
 
+# c_sarkand FORMERLY IN c_lepsink (barony b_sarkand became its own county; history copied from c_lepsink)
+c_sarkand = {
+	765.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	775.1.1 = {
+		holder = 188769
+	}
+	800.1.1 = {
+		holder = 188770
+	}
+	825.1.1 = {
+		holder = 188771
+	}
+	850.1.1 = {
+		liege = d_zhetysu
+		holder = 34872	#Bilge Khan
+	}
+	867.1.1 = {
+		holder = 188852	#Oghulchak Arslan Khan
+	}
+	940.1.1 = {
+		holder = 188853
+	}
+	958.1.1 = {
+		holder = 188854
+	}
+	970.1.1 = {
+		holder = 3000
+	}
+	998.1.1 = {
+		holder = 3002
+	}
+	1017.1.1 = {
+		holder = 3004
+	}
+	1024.1.1 = {
+		holder = 3010
+	}
+	1033.1.1 = {
+		holder = 144102 # Sulayman II AKA Ebu Shuca
+	}
+	
+	#Split of Karakhanid khanate
+	#Western Karakhanid set to k_transoxiana, eastern Karakhanid set to k_zhetysu
+	1056.1.1 = {
+		holder = 144103	# Muhammad II
+	}
+	1057.1.1 = {
+		holder = 144104	# Ibrahim I
+	}
+	1059.1.1 = {
+		holder = 144107 # Madmud Togrul
+	}
+	1066.1.1 = {
+		holder = fictional_karluks_15 # Kobyak
+	}
+	1074.1.1 = {
+		holder = 144106 # Umar
+	}
+	1075.1.1 = {
+		holder = extra_karakhanids_20 # Hasan II Bughra
+	}
+	1102.1.1 = {
+		holder = 144114 # Ahmad II
+	}
+	1128.1.1 = {
+		holder = 144115 # Ibrahim II
+	}
+	
+	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_21
+		liege = e_kara_khitai
+	}
+	1188.1.1 = {
+		holder = 188856 # Yusuf II
+	}
+	1205.1.1 = {
+		holder = 188857 # Muhammad IV
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug
+	}
+	1218.1.1 = {
+		liege = e_mongol_empire
+		holder = 34852
+	}
+	1227.12.2 = {
+		liege = d_zhetysu
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
+# c_usharal FORMERLY IN c_lepsink (barony b_usharal became its own county; history copied from c_lepsink)
+c_usharal = {
+	765.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	775.1.1 = {
+		holder = 188769
+	}
+	800.1.1 = {
+		holder = 188770
+	}
+	825.1.1 = {
+		holder = 188771
+	}
+	850.1.1 = {
+		liege = d_zhetysu
+		holder = 34872	#Bilge Khan
+	}
+	867.1.1 = {
+		holder = 188852	#Oghulchak Arslan Khan
+	}
+	940.1.1 = {
+		holder = 188853
+	}
+	958.1.1 = {
+		holder = 188854
+	}
+	970.1.1 = {
+		holder = 3000
+	}
+	998.1.1 = {
+		holder = 3002
+	}
+	1017.1.1 = {
+		holder = 3004
+	}
+	1024.1.1 = {
+		holder = 3010
+	}
+	1033.1.1 = {
+		holder = 144102 # Sulayman II AKA Ebu Shuca
+	}
+	
+	#Split of Karakhanid khanate
+	#Western Karakhanid set to k_transoxiana, eastern Karakhanid set to k_zhetysu
+	1056.1.1 = {
+		holder = 144103	# Muhammad II
+	}
+	1057.1.1 = {
+		holder = 144104	# Ibrahim I
+	}
+	1059.1.1 = {
+		holder = 144107 # Madmud Togrul
+	}
+	1066.1.1 = {
+		holder = fictional_karluks_15 # Kobyak
+	}
+	1074.1.1 = {
+		holder = 144106 # Umar
+	}
+	1075.1.1 = {
+		holder = extra_karakhanids_20 # Hasan II Bughra
+	}
+	1102.1.1 = {
+		holder = 144114 # Ahmad II
+	}
+	1128.1.1 = {
+		holder = 144115 # Ibrahim II
+	}
+	
+	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_21
+		liege = e_kara_khitai
+	}
+	1188.1.1 = {
+		holder = 188856 # Yusuf II
+	}
+	1205.1.1 = {
+		holder = 188857 # Muhammad IV
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug
+	}
+	1218.1.1 = {
+		liege = e_mongol_empire
+		holder = 34852
+	}
+	1227.12.2 = {
+		liege = d_zhetysu
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
+# c_bole FORMERLY IN c_lepsink (barony b_bole became its own county; history copied from c_lepsink)
+c_bole = {
+	765.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	775.1.1 = {
+		holder = 188769
+	}
+	800.1.1 = {
+		holder = 188770
+	}
+	825.1.1 = {
+		holder = 188771
+	}
+	850.1.1 = {
+		liege = d_zhetysu
+		holder = 34872	#Bilge Khan
+	}
+	867.1.1 = {
+		holder = 188852	#Oghulchak Arslan Khan
+	}
+	940.1.1 = {
+		holder = 188853
+	}
+	958.1.1 = {
+		holder = 188854
+	}
+	970.1.1 = {
+		holder = 3000
+	}
+	998.1.1 = {
+		holder = 3002
+	}
+	1017.1.1 = {
+		holder = 3004
+	}
+	1024.1.1 = {
+		holder = 3010
+	}
+	1033.1.1 = {
+		holder = 144102 # Sulayman II AKA Ebu Shuca
+	}
+	
+	#Split of Karakhanid khanate
+	#Western Karakhanid set to k_transoxiana, eastern Karakhanid set to k_zhetysu
+	1056.1.1 = {
+		holder = 144103	# Muhammad II
+	}
+	1057.1.1 = {
+		holder = 144104	# Ibrahim I
+	}
+	1059.1.1 = {
+		holder = 144107 # Madmud Togrul
+	}
+	1066.1.1 = {
+		holder = fictional_karluks_15 # Kobyak
+	}
+	1074.1.1 = {
+		holder = 144106 # Umar
+	}
+	1075.1.1 = {
+		holder = extra_karakhanids_20 # Hasan II Bughra
+	}
+	1102.1.1 = {
+		holder = 144114 # Ahmad II
+	}
+	1128.1.1 = {
+		holder = 144115 # Ibrahim II
+	}
+	
+	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_21
+		liege = e_kara_khitai
+	}
+	1188.1.1 = {
+		holder = 188856 # Yusuf II
+	}
+	1205.1.1 = {
+		holder = 188857 # Muhammad IV
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug
+	}
+	1218.1.1 = {
+		liege = e_mongol_empire
+		holder = 34852
+	}
+	1227.12.2 = {
+		liege = d_zhetysu
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
 
 c_emil = {
 	#867
@@ -1335,8 +3489,118 @@ c_emil = {
 	}
 }
 
+# c_sarychulsyn FORMERLY IN c_emil (barony b_sarychulsyn became its own county; history copied from c_emil)
+c_sarychulsyn = {
+	#867
+	843.1.19 = {
+		holder = fictional_karluks_17	#fictional herder
+		liege = 0
+		government = herder_government
+	}
+	870.4.13 = {
+		holder = 302729	#fictional Tolun Jazaiqjürgis
+		government = nomad_government
+	}
+	
+	#1066
+	1060.7.19 = {
+		holder = 302790	#Koza Jaziqjürgis
+		liege = k_zhetysu
+	}
+	1095.8.28 = {
+		holder = 302792 #Gzi Jaziqjürgis
+	}
+	1113.7.18 = {
+		holder = 302793 #Koza Jaziqjürgis
+	}
+	
+	#1134 - Kara Khitai installed in the region
+	1134.1.1 = {
+		liege = e_kara_khitai
+	}
+	1170.1.1 = {
+		holder = 188910	# Duolubu Xiao
+	}
+	1176.1.1 = {
+		holder = 188909 # Wolila
+	}
+	1211.1.1 = {
+		holder = 188914	#Kuchlug
+	}
+}
+
 
 c_jinsko = {
+	#867 - Basmyls
+	867.1.1 = {
+		liege = 0
+		holder = fictional_karluks_19	#fictional herder
+		government = herder_government
+	}
+	875.3.24 = {
+		holder = 302662	#fictional Gzi Basmyl
+		# government = nomad_government
+	}
+	
+	#1066
+	1059.1.1 = {
+		holder = fictional_karluks_5	#fictional, to avoid domain overlimit
+		liege = k_zhetysu
+		government = herder_government
+	}
+	
+	#1134 - Kara Khitai installed in the region
+	1134.1.1 = {
+		liege = e_kara_khitai
+	}
+	1170.1.1 = {
+		holder = 188910	# Duolubu Xiao
+	}
+	1176.1.1 = {
+		holder = 188909 # Wolila
+	}
+	1211.1.1 = {
+		holder = 188914	#Kuchlug
+	}
+}
+
+# c_kuytun FORMERLY IN c_jinsko (barony b_kuytun became its own county; history copied from c_jinsko)
+c_kuytun = {
+	#867 - Basmyls
+	867.1.1 = {
+		liege = 0
+		holder = fictional_karluks_19	#fictional herder
+		government = herder_government
+	}
+	875.3.24 = {
+		holder = 302662	#fictional Gzi Basmyl
+		# government = nomad_government
+	}
+	
+	#1066
+	1059.1.1 = {
+		holder = fictional_karluks_5	#fictional, to avoid domain overlimit
+		liege = k_zhetysu
+		government = herder_government
+	}
+	
+	#1134 - Kara Khitai installed in the region
+	1134.1.1 = {
+		liege = e_kara_khitai
+	}
+	1170.1.1 = {
+		holder = 188910	# Duolubu Xiao
+	}
+	1176.1.1 = {
+		holder = 188909 # Wolila
+	}
+	1211.1.1 = {
+		holder = 188914	#Kuchlug
+	}
+}
+
+# c_koltun FORMERLY IN c_jinsko (barony b_koltun became its own county; history copied from c_jinsko)
+c_koltun = {
 	#867 - Basmyls
 	867.1.1 = {
 		liege = 0
@@ -1445,8 +3709,564 @@ c_karamay = {
 	}
 }
 
+# c_baiyang FORMERLY IN c_karamay (barony b_baiyang became its own county; history copied from c_karamay)
+c_baiyang = {
+	#867
+	843.1.19 = {
+		holder = 302726	#fictional Uzur Jazaiqjürgis
+		liege = 0
+		government = nomad_government
+	}
+	870.4.13 = {
+		holder = 302729	#fictional Tolun Jazaiqjürgis
+	}
+	
+	#1066
+	1060.7.19 = {
+		holder = 302790	#Koza Jaziqjürgis
+		liege = k_zhetysu
+	}
+	1095.8.28 = {
+		holder = 302792 #Gzi Jaziqjürgis
+	}
+	1113.7.18 = {
+		holder = 302793 #Koza Jaziqjürgis
+	}
+	
+	#1134 - Kara Khitai installed in the region
+	1134.1.1 = {
+		liege = e_kara_khitai
+	}
+
+	1170.1.1 = {
+		holder = 188910	# Duolubu Xiao
+		liege = e_kara_khitai
+	}
+	1176.1.1 = {
+		holder = 188909 # Wolila
+	}
+	1211.1.1 = {
+		holder = 188914	#Kuchlug
+	}
+}
+
+# c_toli FORMERLY IN c_karamay (barony b_toli became its own county; history copied from c_karamay)
+c_toli = {
+	#867
+	843.1.19 = {
+		holder = 302726	#fictional Uzur Jazaiqjürgis
+		liege = 0
+		government = nomad_government
+	}
+	870.4.13 = {
+		holder = 302729	#fictional Tolun Jazaiqjürgis
+	}
+	
+	#1066
+	1060.7.19 = {
+		holder = 302790	#Koza Jaziqjürgis
+		liege = k_zhetysu
+	}
+	1095.8.28 = {
+		holder = 302792 #Gzi Jaziqjürgis
+	}
+	1113.7.18 = {
+		holder = 302793 #Koza Jaziqjürgis
+	}
+	
+	#1134 - Kara Khitai installed in the region
+	1134.1.1 = {
+		liege = e_kara_khitai
+	}
+
+	1170.1.1 = {
+		holder = 188910	# Duolubu Xiao
+		liege = e_kara_khitai
+	}
+	1176.1.1 = {
+		holder = 188909 # Wolila
+	}
+	1211.1.1 = {
+		holder = 188914	#Kuchlug
+	}
+}
+
 
 c_iliq = {
+	#766.1.1 = {
+	#	holder = 188773 # Yagma
+	#}
+	766.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	
+	850.1.1 = {
+		liege = d_zhetysu
+		holder = 34872	#Bilge Khan
+	}
+	867.1.1 = {
+		holder = fictional_karluks_18	#fictional nomad
+		government = herder_government
+	}
+	940.1.1 = {
+		holder = 188853
+		government = nomad_government
+	}
+	958.1.1 = {
+		holder = 188854
+	}
+	970.1.1 = {
+		holder = 3000
+	}
+	998.1.1 = {
+		holder = 3002
+	}
+	1017.1.1 = {
+		holder = 3004
+	}
+	1024.1.1 = {
+		holder = 3010
+	}
+	1033.1.1 = {
+		holder = 144102 # Sulayman II AKA Ebu Shuca
+	}
+	
+	#Split of Karakhanid khanate
+	#Western Karakhanid set to k_transoxiana, eastern Karakhanid set to k_zhetysu
+	1056.1.1 = {
+		holder = 144103	# Muhammad II
+	}
+	1057.1.1 = {
+		holder = 144104	# Ibrahim I
+	}
+	1059.1.1 = {
+		holder = 144107 # Mahmud Togrul
+	}
+	1066.1.1 = {
+		holder = 3022 # Yaqub
+		government = nomad_government
+		liege = 0
+	}
+	1074.1.1 = {
+		holder = 144106 # Umar
+	}
+	1075.1.1 = {
+		holder = extra_karakhanids_20 # Hasan II Bughra
+	}
+	1102.1.1 = {
+		holder = 144114 # Ahmad II
+	}
+	1128.1.1 = {
+		holder = 144115 # Ibrahim II
+	}
+	
+	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_10
+		government = nomad_government
+		liege = e_kara_khitai
+	}
+	1188.1.1 = {
+		holder = 188856 # Yusuf II
+	}
+	1205.1.1 = {
+		holder = 188857 # Muhammad IV
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug
+	}
+	1218.1.1 = {
+		liege = e_mongol_empire
+		holder = 34852
+	}
+	1227.12.2 = {
+		liege = d_zhetysu
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
+# c_almaliq FORMERLY IN c_iliq (barony b_almaliq became its own county; history copied from c_iliq)
+c_almaliq = {
+	#766.1.1 = {
+	#	holder = 188773 # Yagma
+	#}
+	766.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	
+	850.1.1 = {
+		liege = d_zhetysu
+		holder = 34872	#Bilge Khan
+	}
+	867.1.1 = {
+		holder = fictional_karluks_18	#fictional nomad
+		government = herder_government
+	}
+	940.1.1 = {
+		holder = 188853
+		government = nomad_government
+	}
+	958.1.1 = {
+		holder = 188854
+	}
+	970.1.1 = {
+		holder = 3000
+	}
+	998.1.1 = {
+		holder = 3002
+	}
+	1017.1.1 = {
+		holder = 3004
+	}
+	1024.1.1 = {
+		holder = 3010
+	}
+	1033.1.1 = {
+		holder = 144102 # Sulayman II AKA Ebu Shuca
+	}
+	
+	#Split of Karakhanid khanate
+	#Western Karakhanid set to k_transoxiana, eastern Karakhanid set to k_zhetysu
+	1056.1.1 = {
+		holder = 144103	# Muhammad II
+	}
+	1057.1.1 = {
+		holder = 144104	# Ibrahim I
+	}
+	1059.1.1 = {
+		holder = 144107 # Mahmud Togrul
+	}
+	1066.1.1 = {
+		holder = 3022 # Yaqub
+		government = nomad_government
+		liege = 0
+	}
+	1074.1.1 = {
+		holder = 144106 # Umar
+	}
+	1075.1.1 = {
+		holder = extra_karakhanids_20 # Hasan II Bughra
+	}
+	1102.1.1 = {
+		holder = 144114 # Ahmad II
+	}
+	1128.1.1 = {
+		holder = 144115 # Ibrahim II
+	}
+	
+	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_10
+		government = nomad_government
+		liege = e_kara_khitai
+	}
+	1188.1.1 = {
+		holder = 188856 # Yusuf II
+	}
+	1205.1.1 = {
+		holder = 188857 # Muhammad IV
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug
+	}
+	1218.1.1 = {
+		liege = e_mongol_empire
+		holder = 34852
+	}
+	1227.12.2 = {
+		liege = d_zhetysu
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
+# c_junzi FORMERLY IN c_iliq (barony b_junzi became its own county; history copied from c_iliq)
+c_junzi = {
+	#766.1.1 = {
+	#	holder = 188773 # Yagma
+	#}
+	766.1.1 = {
+		holder = 188768
+		government = nomad_government
+	}
+	
+	850.1.1 = {
+		liege = d_zhetysu
+		holder = 34872	#Bilge Khan
+	}
+	867.1.1 = {
+		holder = fictional_karluks_18	#fictional nomad
+		government = herder_government
+	}
+	940.1.1 = {
+		holder = 188853
+		government = nomad_government
+	}
+	958.1.1 = {
+		holder = 188854
+	}
+	970.1.1 = {
+		holder = 3000
+	}
+	998.1.1 = {
+		holder = 3002
+	}
+	1017.1.1 = {
+		holder = 3004
+	}
+	1024.1.1 = {
+		holder = 3010
+	}
+	1033.1.1 = {
+		holder = 144102 # Sulayman II AKA Ebu Shuca
+	}
+	
+	#Split of Karakhanid khanate
+	#Western Karakhanid set to k_transoxiana, eastern Karakhanid set to k_zhetysu
+	1056.1.1 = {
+		holder = 144103	# Muhammad II
+	}
+	1057.1.1 = {
+		holder = 144104	# Ibrahim I
+	}
+	1059.1.1 = {
+		holder = 144107 # Mahmud Togrul
+	}
+	1066.1.1 = {
+		holder = 3022 # Yaqub
+		government = nomad_government
+		liege = 0
+	}
+	1074.1.1 = {
+		holder = 144106 # Umar
+	}
+	1075.1.1 = {
+		holder = extra_karakhanids_20 # Hasan II Bughra
+	}
+	1102.1.1 = {
+		holder = 144114 # Ahmad II
+	}
+	1128.1.1 = {
+		holder = 144115 # Ibrahim II
+	}
+	
+	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_10
+		government = nomad_government
+		liege = e_kara_khitai
+	}
+	1188.1.1 = {
+		holder = 188856 # Yusuf II
+	}
+	1205.1.1 = {
+		holder = 188857 # Muhammad IV
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug
+	}
+	1218.1.1 = {
+		liege = e_mongol_empire
+		holder = 34852
+	}
+	1227.12.2 = {
+		liege = d_zhetysu
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+	1307.1.1 = {
+		holder = 93076
+	}
+	1308.1.1 = {
+		holder = 93078
+	}
+	1309.1.1 = {
+		holder = 93079
+	}
+	1310.1.1 = {
+		holder = 93080
+	}
+	1318.1.1 = {
+		holder = 93079
+	}
+	1326.1.1 = {
+		holder = 93081
+	}
+	1329.1.1 = {
+		holder = 93082
+	}
+	1330.1.1 = {
+		holder = 93083
+	}
+	1334.1.1 = {
+		holder = 93084
+	}
+	1335.1.1 = {
+		holder = 93086
+	}
+}
+
+# c_tekes FORMERLY IN c_iliq (barony b_tekes became its own county; history copied from c_iliq)
+c_tekes = {
 	#766.1.1 = {
 	#	holder = 188773 # Yagma
 	#}
@@ -1711,8 +4531,330 @@ c_ghulja = {
 	}
 }
 
+# c_avrautau FORMERLY IN c_ghulja (barony b_avrautau became its own county; history copied from c_ghulja)
+c_avrautau = {
+	#867 - Basmyls
+	867.1.1 = {
+		liege = 0
+		holder = 302661	#fictional Kuntuvdi Basmyl
+		government = nomad_government
+	}
+	875.3.24 = {
+		holder = 302662	#fictional Gzi Basmyl
+	}
+	
+	#1066 - Kara Khanid
+	970.1.1 = {
+		holder = 3000
+		liege = d_zhetysu
+	}
+	998.1.1 = {
+		holder = 3002
+	}
+	1017.1.1 = {
+		holder = 3004
+	}
+	1024.1.1 = {
+		holder = 3010
+	}
+	1034.1.1 = {
+		holder = 144102 # Ebu Shuca
+	}
+	1056.1.1 = {
+		holder = 144103
+	}
+	1057.1.1 = {
+		holder = 144104
+	}
+	1059.1.1 = {
+		holder = 3022 # Yaqub Karakhanid
+		government = nomad_government
+		liege = 0
+	}
+	1095.1.1 = {
+		holder = 302675	#Sotan Karakhanid
+	}
+	1119.12.5 = {
+		holder = 302676	#Togli Karakhanid
+	}
+	
+	#1137 - Kara Khitai
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_7	#fictional herder
+		liege = e_kara_khitai
+		government = herder_government
+	}
+	1188.1.1 = {
+		holder = 188856 # Yusuf II
+		# government = nomad_government
+	}
+	1205.1.1 = {
+		holder = 188857 # Muhammad IV
+	}
+	1211.1.1 = {
+		holder = 188914 # Kuchlug
+	}
+	
+	#Mongols
+	1218.1.1 = {
+		liege = e_mongol_empire
+		holder = 34852
+	}
+	1227.12.2 = {
+		liege = d_zhetysu
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+}
+
 
 c_kash = {
+	#867 - Basmyls
+	867.1.1 = {
+		liege = 0
+		holder = 302661	#fictional Kuntuvdi Basmyl
+		government = nomad_government
+	}
+	875.3.24 = {
+		holder = 302662	#fictional Gzi Basmyl
+	}
+	
+	#1066 - Kara Khanid
+	970.1.1 = {
+		holder = 3000
+		liege = d_zhetysu
+	}
+	998.1.1 = {
+		holder = 3002
+	}
+	1017.1.1 = {
+		holder = 3004
+	}
+	1024.1.1 = {
+		holder = 3010
+	}
+	1034.1.1 = {
+		holder = 144102 # Ebu Shuca
+	}
+	1056.1.1 = {
+		holder = 144103
+	}
+	1057.1.1 = {
+		holder = 144104
+	}
+	1059.1.1 = {
+		holder = fictional_karluks_11 # fictional herder
+		government = herder_government
+	}
+	1095.1.1 = {
+		holder = 302675	#Sotan Karakhanid
+		government = nomad_government
+	}
+	1119.12.5 = {
+		holder = 302676	#Togli Karakhanid
+	}
+	
+	#1137 - Kara Khitai
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_10
+		government = nomad_government
+		liege = e_kara_khitai
+	}
+	#1188.1.1 = {
+	#	holder = 188856 # Yusuf II
+	#}
+	#1205.1.1 = {
+	#	holder = 188857 # Muhammad IV
+	#}
+	#1211.1.1 = {
+	#	holder = 188914 # Kuchlug
+	#}
+	
+	#Mongols
+	1218.1.1 = {
+		liege = e_mongol_empire
+		holder = 34852
+	}
+	1227.12.2 = {
+		liege = d_zhetysu
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+}
+
+# c_musari FORMERLY IN c_kash (barony b_musari became its own county; history copied from c_kash)
+c_musari = {
+	#867 - Basmyls
+	867.1.1 = {
+		liege = 0
+		holder = 302661	#fictional Kuntuvdi Basmyl
+		government = nomad_government
+	}
+	875.3.24 = {
+		holder = 302662	#fictional Gzi Basmyl
+	}
+	
+	#1066 - Kara Khanid
+	970.1.1 = {
+		holder = 3000
+		liege = d_zhetysu
+	}
+	998.1.1 = {
+		holder = 3002
+	}
+	1017.1.1 = {
+		holder = 3004
+	}
+	1024.1.1 = {
+		holder = 3010
+	}
+	1034.1.1 = {
+		holder = 144102 # Ebu Shuca
+	}
+	1056.1.1 = {
+		holder = 144103
+	}
+	1057.1.1 = {
+		holder = 144104
+	}
+	1059.1.1 = {
+		holder = fictional_karluks_11 # fictional herder
+		government = herder_government
+	}
+	1095.1.1 = {
+		holder = 302675	#Sotan Karakhanid
+		government = nomad_government
+	}
+	1119.12.5 = {
+		holder = 302676	#Togli Karakhanid
+	}
+	
+	#1137 - Kara Khitai
+	1158.1.1 = {
+		holder = 188855 # Muhammad III
+	}
+	1178.1.1 = {
+		holder = fictional_karluks_10
+		government = nomad_government
+		liege = e_kara_khitai
+	}
+	#1188.1.1 = {
+	#	holder = 188856 # Yusuf II
+	#}
+	#1205.1.1 = {
+	#	holder = 188857 # Muhammad IV
+	#}
+	#1211.1.1 = {
+	#	holder = 188914 # Kuchlug
+	#}
+	
+	#Mongols
+	1218.1.1 = {
+		liege = e_mongol_empire
+		holder = 34852
+	}
+	1227.12.2 = {
+		liege = d_zhetysu
+		holder = 93062
+	}
+	1242.1.1 = {
+		holder = 93064
+	}
+	1246.1.1 = {
+		holder = 93065
+	}
+	1252.1.1 = {
+		holder = 93064
+	}
+	1253.1.1 = {
+		holder = 93066
+	}
+	1260.1.1 = {
+		holder = 93068
+	}
+	1266.1.1 = {
+		holder = 93066
+	}
+	1266.9.1 = {
+		holder = 93070
+	}
+	1271.1.1 = {
+		holder = 93072
+	}
+	1272.1.1 = {
+		holder = 93074
+	}
+	1282.1.1 = {
+		holder = 93075
+	}
+}
+
+# c_kunges FORMERLY IN c_kash (barony b_kunges became its own county; history copied from c_kash)
+c_kunges = {
 	#867 - Basmyls
 	867.1.1 = {
 		liege = 0

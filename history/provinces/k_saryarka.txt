@@ -15,13 +15,19 @@
 }
 ####b_kent_KAZ
 7307 = { #KENT_KAZ
+	# culture/faith/rite copied from the capital of c_karkaraly (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
 	#As "Mts Kent" on map BBB, between lake Balkhash and "Karkaralinsk"
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_edrei
 7318 = { #EDREI
+	# culture/faith/rite copied from the capital of c_karkaraly (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
 	#As "Mts Edre�" on map BBB, north-east of "Karkaralinsk"
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_uch_katyn
 ####b_uch_katyn
@@ -37,8 +43,11 @@
 }
 ####b_bol_agach
 7296 = { #BOL_AGACH
+	# culture/faith/rite copied from the capital of c_uch_katyn (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
 	#As "Mts Bol Agatch" on map BBB, north-west of "Karkaralinsk"
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_nurtay
 ####b_nurtay
@@ -54,13 +63,25 @@
 }
 ####b_kyzyl_ray
 7306 = { #KYZYL_RAY
+	# culture/faith/rite copied from the capital of c_nurtay (barony became its own county)
+	culture = kipchak
+	rite = tengri_pagan
 	#As "Mts Kyzyl Ra�" on map BBB, north of Balkhash and "Djildy"
-	holding = none
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = kimek
+	}
 }
 ####b_kara_urunkay
 7317 = { #KARA_URUNKAY
+	# culture/faith/rite copied from the capital of c_nurtay (barony became its own county)
+	culture = kipchak
+	rite = tengri_pagan
 	#As "Mts Kara-Ourounka�" on map BBB, north of Balkhash and west of "Sopki Ko�-Bagar"
-	holding = none
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = kimek
+	}
 }
 ##d_tokumbay
 ###c_tokumbay
@@ -80,8 +101,14 @@
 }
 ####b_mautan_tas
 7303 = { #MAUTAN_TAS
+	# culture/faith/rite copied from the capital of c_tokumbay (barony became its own county)
+	culture = kipchak
+	rite = tengri_pagan
 	#As "Maoutan-Tas" on map BBB, south of "Karkaralinsk"
-	holding = none
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = kimek
+	}
 }
 ###c_arkalyk
 ####b_arkalyk
@@ -100,8 +127,14 @@
 }
 ####b_bugaly
 7301 = { #BUGALY
+	# culture/faith/rite copied from the capital of c_arkalyk (barony became its own county)
+	culture = kipchak
+	rite = tengri_pagan
 	#As "Mts Bougaly" on map BBB, coordinates 46�;69�
-	holding = none
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = kimek
+	}
 }
 ###c_kulan_utmas
 ####b_kulan_utmas
@@ -120,8 +153,14 @@
 }
 ####b_sopak_sor
 7286 = { #SOPAK_SOR
+	# culture/faith/rite copied from the capital of c_kulan_utmas (barony became its own county)
+	culture = kipchak
+	rite = tengri_pagan
 	#River "Sopak Sor" on map BBB, west of Karabas
-	holding = none
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = kimek
+	}
 }
 ##d_karabas
 ###c_karabas
@@ -141,13 +180,25 @@
 }
 ####b_sokur
 7298 = { #SOKUR
+	# culture/faith/rite copied from the capital of c_karabas (barony became its own county)
+	culture = kipchak
+	rite = tengri_pagan
 	#River "Sokour" on map BBB, just north of Karabas
-	holding = none
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = kimek
+	}
 }
 ####b_altyn_su
 7302 = { #ALTYN_SU
+	# culture/faith/rite copied from the capital of c_karabas (barony became its own county)
+	culture = kipchak
+	rite = tengri_pagan
 	#River "Altyn Sou" on map BBB, just east of Karabas
-	holding = none
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = kimek
+	}
 }
 ###c_jasky_kart
 ####b_jasky_kart
@@ -163,8 +214,11 @@
 }
 ####b_ak_tasty
 7289 = { #AK_TASTY
+	# culture/faith/rite copied from the capital of c_jasky_kart (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
 	#On map BBB, north-west of Karabas
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_ku_jeku
 ####b_ku_jeku
@@ -177,8 +231,11 @@
 }
 ####b_juzbay
 7291 = { #JUZBAY
+	# culture/faith/rite copied from the capital of c_ku_jeku (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
 	#As "Mts Tchouzba�" on map BBB, north-west of Karabas
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ###c_uliuty
 ####b_uliuty
@@ -191,13 +248,19 @@
 }
 ####b_ulenty
 7292 = { #ULENTY
+	# culture/faith/rite copied from the capital of c_uliuty (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
 	#River "Oulenty" on map BBB", along the green border, west of "Ouliouty"
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_bayan_aulska
 7295 = { #BAYAN_AULSKA
+	# culture/faith/rite copied from the capital of c_uliuty (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
 	#As "Ba�an-Aoulska�a" on map BBB, south of "Ouliouty"
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ##d_betpa
 ###c_betpa
@@ -222,8 +285,14 @@
 }
 ####b_tokobay
 7309 = { #TOKOBAY
+	# culture/faith/rite copied from the capital of c_betpa (barony became its own county)
+	culture = kipchak
+	rite = tengri_pagan
 	#As "Tokoba�" on map BBB, north-west of Betpa
-	holding = none
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = kimek
+	}
 }
 ###c_manaka
 ####b_manaka
@@ -242,8 +311,14 @@
 }
 ####b_kuntun_kul
 7312 = { #KUNTUN_KUL
+	# culture/faith/rite copied from the capital of c_manaka (barony became its own county)
+	culture = kipchak
+	rite = tengri_pagan
 	#Lake "kontoun Koul" on map BBB, north-east of Betpa
-	holding = none
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = kimek
+	}
 }
 ###c_targyl
 ####b_targyl
@@ -259,8 +334,14 @@
 }
 ####b_baykara
 7315 = { #BAYKARA
+	# culture/faith/rite copied from the capital of c_targyl (barony became its own county)
+	culture = kipchak
+	rite = tengri_pagan
 	#As "Ba� Kara" on map BBB, west of lake Balkhash
-	holding = none
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = kimek
+	}
 }
 ###c_bulat
 ####b_bulat
@@ -279,6 +360,12 @@
 }
 ####b_asaybay
 7313 = { #ASAYBAY
+	# culture/faith/rite copied from the capital of c_bulat (barony became its own county)
+	culture = kipchak
+	rite = tengri_pagan
 	#River "Asa�ba�" on map BBB, north-west of lake Balkhash
-	holding = none
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = kimek
+	}
 }

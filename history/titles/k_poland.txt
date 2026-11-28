@@ -250,8 +250,886 @@ c_krakowska = {
 	}
 }
 
+# c_olsztyn FORMERLY IN c_krakowska (barony b_olsztyn became its own county; history copied from c_krakowska)
+c_olsztyn = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	829.5.13 = {
+		holder = 302056
+	}
+	862.3.26 = {
+		holder = 302058
+		liege = 0
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 762	#Boleslaw II the Bold
+		liege = d_lesser_poland
+	}
+	1079.5.1 = {
+		holder = 764	#Wladyslaw I Herman
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+	1177.4.21 = {
+		holder = 221520	# Kazimierz II the Just
+	}
+}
+
+# c_czestochowa FORMERLY IN c_krakowska (barony b_czestochowa became its own county; history copied from c_krakowska)
+c_czestochowa = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	829.5.13 = {
+		holder = 302056
+	}
+	862.3.26 = {
+		holder = 302058
+		liege = 0
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 762	#Boleslaw II the Bold
+		liege = d_lesser_poland
+	}
+	1079.5.1 = {
+		holder = 764	#Wladyslaw I Herman
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+	1177.4.21 = {
+		holder = 221520	# Kazimierz II the Just
+	}
+}
+
+# c_dabrowa_gorn FORMERLY IN c_krakowska (barony b_dabrowa_gorn became its own county; history copied from c_krakowska)
+c_dabrowa_gorn = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	829.5.13 = {
+		holder = 302056
+	}
+	862.3.26 = {
+		holder = 302058
+		liege = 0
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 762	#Boleslaw II the Bold
+		liege = d_lesser_poland
+	}
+	1079.5.1 = {
+		holder = 764	#Wladyslaw I Herman
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+	1177.4.21 = {
+		holder = 221520	# Kazimierz II the Just
+	}
+}
+
+# c_wislica FORMERLY IN c_krakowska (barony b_wislica became its own county; history copied from c_krakowska)
+c_wislica = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	829.5.13 = {
+		holder = 302056
+	}
+	862.3.26 = {
+		holder = 302058
+		liege = 0
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 762	#Boleslaw II the Bold
+		liege = d_lesser_poland
+	}
+	1079.5.1 = {
+		holder = 764	#Wladyslaw I Herman
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+	1177.4.21 = {
+		holder = 221520	# Kazimierz II the Just
+	}
+}
+
+# c_jedrzejow FORMERLY IN c_krakowska (barony b_jedrzejow became its own county; history copied from c_krakowska)
+c_jedrzejow = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	829.5.13 = {
+		holder = 302056
+	}
+	862.3.26 = {
+		holder = 302058
+		liege = 0
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 762	#Boleslaw II the Bold
+		liege = d_lesser_poland
+	}
+	1079.5.1 = {
+		holder = 764	#Wladyslaw I Herman
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+	1177.4.21 = {
+		holder = 221520	# Kazimierz II the Just
+	}
+}
+
 
 c_sacz = {
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	750.1.1 = {
+		holder = 194089
+		liege = d_lesser_poland
+	}
+	799.1.1 = {
+		holder = 194090
+	}
+	822.1.1={
+		holder = 82258
+	}
+	860.1.1={
+		holder = 82262
+	}
+	902.1.1={
+		liege="d_bohemia"
+	}
+	922.1.1={
+		holder = 82263
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	977.1.2={
+		holder = 82264
+	}
+	999.7.1={
+		liege="k_poland"
+	}
+	1033.1.1={
+		holder = 82265
+	}
+	1061.1.1={
+		government = ecclesiastical_government
+		holder=96098
+	}
+	1071.8.22={
+		holder=20388
+	}
+	1079.5.11={
+		holder=96099
+	}
+	1101.1.1={
+		holder=96100
+	}
+	1103.1.1={
+		holder=96101
+	}
+	1109.1.1={
+		holder=96102
+	}
+	1118.3.5={
+		holder=96103
+	}
+	1142.1.19={
+		holder=96104
+	}
+	1143.5.11={
+		holder=96105
+	}
+	1166.10.18={
+		holder=96106
+	}
+	1173.1.5 = {
+		holder = 221560	#Mieszko III the Old
+	}
+	
+	1177.4.21 = {
+		holder = 221520	#Kazimierz II the Just
+	}
+	1185.1.1={
+		holder=96107
+	}
+	1207.9.11={
+		holder=96108
+	}
+	1223.3.8={
+		holder=96109
+	}
+	1229.7.21={
+		holder=96110
+	}
+	1242.3.15={
+		holder=96111
+	}
+	1266.9.20={
+		holder=96112
+	}
+	1292.1.1={
+		holder=96113
+	}
+	1294.1.1={
+		holder=96114
+	}
+	1320.2.7={
+		holder=96115
+	}
+	1326.1.1={
+		holder=96116
+	}
+	829.5.13 = {
+		holder = 302056
+	}
+	862.3.26 = {
+		holder = 302058
+		liege = k_moravia
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 762	#Boleslaw II the Bold
+		liege = d_lesser_poland
+	}
+	1079.5.1 = {
+		holder = 764	#Wladyslaw I Herman
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+}
+
+# c_pilzno FORMERLY IN c_sacz (barony b_pilzno became its own county; history copied from c_sacz)
+c_pilzno = {
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	750.1.1 = {
+		holder = 194089
+		liege = d_lesser_poland
+	}
+	799.1.1 = {
+		holder = 194090
+	}
+	822.1.1={
+		holder = 82258
+	}
+	860.1.1={
+		holder = 82262
+	}
+	902.1.1={
+		liege="d_bohemia"
+	}
+	922.1.1={
+		holder = 82263
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	977.1.2={
+		holder = 82264
+	}
+	999.7.1={
+		liege="k_poland"
+	}
+	1033.1.1={
+		holder = 82265
+	}
+	1061.1.1={
+		government = ecclesiastical_government
+		holder=96098
+	}
+	1071.8.22={
+		holder=20388
+	}
+	1079.5.11={
+		holder=96099
+	}
+	1101.1.1={
+		holder=96100
+	}
+	1103.1.1={
+		holder=96101
+	}
+	1109.1.1={
+		holder=96102
+	}
+	1118.3.5={
+		holder=96103
+	}
+	1142.1.19={
+		holder=96104
+	}
+	1143.5.11={
+		holder=96105
+	}
+	1166.10.18={
+		holder=96106
+	}
+	1173.1.5 = {
+		holder = 221560	#Mieszko III the Old
+	}
+	
+	1177.4.21 = {
+		holder = 221520	#Kazimierz II the Just
+	}
+	1185.1.1={
+		holder=96107
+	}
+	1207.9.11={
+		holder=96108
+	}
+	1223.3.8={
+		holder=96109
+	}
+	1229.7.21={
+		holder=96110
+	}
+	1242.3.15={
+		holder=96111
+	}
+	1266.9.20={
+		holder=96112
+	}
+	1292.1.1={
+		holder=96113
+	}
+	1294.1.1={
+		holder=96114
+	}
+	1320.2.7={
+		holder=96115
+	}
+	1326.1.1={
+		holder=96116
+	}
+	829.5.13 = {
+		holder = 302056
+	}
+	862.3.26 = {
+		holder = 302058
+		liege = k_moravia
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 762	#Boleslaw II the Bold
+		liege = d_lesser_poland
+	}
+	1079.5.1 = {
+		holder = 764	#Wladyslaw I Herman
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+}
+
+# c_nowytarg FORMERLY IN c_sacz (barony b_nowytarg became its own county; history copied from c_sacz)
+c_nowytarg = {
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	750.1.1 = {
+		holder = 194089
+		liege = d_lesser_poland
+	}
+	799.1.1 = {
+		holder = 194090
+	}
+	822.1.1={
+		holder = 82258
+	}
+	860.1.1={
+		holder = 82262
+	}
+	902.1.1={
+		liege="d_bohemia"
+	}
+	922.1.1={
+		holder = 82263
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	977.1.2={
+		holder = 82264
+	}
+	999.7.1={
+		liege="k_poland"
+	}
+	1033.1.1={
+		holder = 82265
+	}
+	1061.1.1={
+		government = ecclesiastical_government
+		holder=96098
+	}
+	1071.8.22={
+		holder=20388
+	}
+	1079.5.11={
+		holder=96099
+	}
+	1101.1.1={
+		holder=96100
+	}
+	1103.1.1={
+		holder=96101
+	}
+	1109.1.1={
+		holder=96102
+	}
+	1118.3.5={
+		holder=96103
+	}
+	1142.1.19={
+		holder=96104
+	}
+	1143.5.11={
+		holder=96105
+	}
+	1166.10.18={
+		holder=96106
+	}
+	1173.1.5 = {
+		holder = 221560	#Mieszko III the Old
+	}
+	
+	1177.4.21 = {
+		holder = 221520	#Kazimierz II the Just
+	}
+	1185.1.1={
+		holder=96107
+	}
+	1207.9.11={
+		holder=96108
+	}
+	1223.3.8={
+		holder=96109
+	}
+	1229.7.21={
+		holder=96110
+	}
+	1242.3.15={
+		holder=96111
+	}
+	1266.9.20={
+		holder=96112
+	}
+	1292.1.1={
+		holder=96113
+	}
+	1294.1.1={
+		holder=96114
+	}
+	1320.2.7={
+		holder=96115
+	}
+	1326.1.1={
+		holder=96116
+	}
+	829.5.13 = {
+		holder = 302056
+	}
+	862.3.26 = {
+		holder = 302058
+		liege = k_moravia
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 762	#Boleslaw II the Bold
+		liege = d_lesser_poland
+	}
+	1079.5.1 = {
+		holder = 764	#Wladyslaw I Herman
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+}
+
+# c_bochnia FORMERLY IN c_sacz (barony b_bochnia became its own county; history copied from c_sacz)
+c_bochnia = {
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	750.1.1 = {
+		holder = 194089
+		liege = d_lesser_poland
+	}
+	799.1.1 = {
+		holder = 194090
+	}
+	822.1.1={
+		holder = 82258
+	}
+	860.1.1={
+		holder = 82262
+	}
+	902.1.1={
+		liege="d_bohemia"
+	}
+	922.1.1={
+		holder = 82263
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	977.1.2={
+		holder = 82264
+	}
+	999.7.1={
+		liege="k_poland"
+	}
+	1033.1.1={
+		holder = 82265
+	}
+	1061.1.1={
+		government = ecclesiastical_government
+		holder=96098
+	}
+	1071.8.22={
+		holder=20388
+	}
+	1079.5.11={
+		holder=96099
+	}
+	1101.1.1={
+		holder=96100
+	}
+	1103.1.1={
+		holder=96101
+	}
+	1109.1.1={
+		holder=96102
+	}
+	1118.3.5={
+		holder=96103
+	}
+	1142.1.19={
+		holder=96104
+	}
+	1143.5.11={
+		holder=96105
+	}
+	1166.10.18={
+		holder=96106
+	}
+	1173.1.5 = {
+		holder = 221560	#Mieszko III the Old
+	}
+	
+	1177.4.21 = {
+		holder = 221520	#Kazimierz II the Just
+	}
+	1185.1.1={
+		holder=96107
+	}
+	1207.9.11={
+		holder=96108
+	}
+	1223.3.8={
+		holder=96109
+	}
+	1229.7.21={
+		holder=96110
+	}
+	1242.3.15={
+		holder=96111
+	}
+	1266.9.20={
+		holder=96112
+	}
+	1292.1.1={
+		holder=96113
+	}
+	1294.1.1={
+		holder=96114
+	}
+	1320.2.7={
+		holder=96115
+	}
+	1326.1.1={
+		holder=96116
+	}
+	829.5.13 = {
+		holder = 302056
+	}
+	862.3.26 = {
+		holder = 302058
+		liege = k_moravia
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 762	#Boleslaw II the Bold
+		liege = d_lesser_poland
+	}
+	1079.5.1 = {
+		holder = 764	#Wladyslaw I Herman
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+}
+
+# c_wieliczka FORMERLY IN c_sacz (barony b_wieliczka became its own county; history copied from c_sacz)
+c_wieliczka = {
 	###Proto-Polish tribes
 	#Krakus and the Lechitic tribes
 	700.1.1 = {
@@ -468,6 +1346,290 @@ c_sandomierska = {
 	}
 }
 
+# c_opatow FORMERLY IN c_sandomierska (barony b_opatow became its own county; history copied from c_sandomierska)
+c_opatow = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	829.5.13 = {
+		holder = 302057
+	}
+	865.9.17 = {
+		holder = 302060
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 762	#Boleslaw II the Bold
+	}
+	1066.1.1 = {
+		holder = 82321
+	}
+	1138.10.28 = {
+		liege = "k_poland"
+	}
+	1178.1.1 = {
+		holder = gryfita_1 # Mikolaj Gryfita, historical figure but placeholder for title
+	}
+	1194.5.5 = {
+		holder = 221524
+	}
+	1227.11.23 = {
+		holder = 221525
+	}
+	1229.1.1 = {
+		holder = 125983 #Boleslaw I
+	}
+	1232.1.1 = {
+		holder = 125982 #Boleslaw V the Chaste
+	}
+	1279.12.7 = {
+		holder = 125984
+	}
+	1288.9.30 = {
+		holder = 471510
+	}
+}
+
+# c_kielce FORMERLY IN c_sandomierska (barony b_kielce became its own county; history copied from c_sandomierska)
+c_kielce = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	829.5.13 = {
+		holder = 302057
+	}
+	865.9.17 = {
+		holder = 302060
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 762	#Boleslaw II the Bold
+	}
+	1066.1.1 = {
+		holder = 82321
+	}
+	1138.10.28 = {
+		liege = "k_poland"
+	}
+	1178.1.1 = {
+		holder = gryfita_1 # Mikolaj Gryfita, historical figure but placeholder for title
+	}
+	1194.5.5 = {
+		holder = 221524
+	}
+	1227.11.23 = {
+		holder = 221525
+	}
+	1229.1.1 = {
+		holder = 125983 #Boleslaw I
+	}
+	1232.1.1 = {
+		holder = 125982 #Boleslaw V the Chaste
+	}
+	1279.12.7 = {
+		holder = 125984
+	}
+	1288.9.30 = {
+		holder = 471510
+	}
+}
+
+# c_olesnica_MPL FORMERLY IN c_sandomierska (barony b_olesnica_MPL became its own county; history copied from c_sandomierska)
+c_olesnica_MPL = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	829.5.13 = {
+		holder = 302057
+	}
+	865.9.17 = {
+		holder = 302060
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 762	#Boleslaw II the Bold
+	}
+	1066.1.1 = {
+		holder = 82321
+	}
+	1138.10.28 = {
+		liege = "k_poland"
+	}
+	1178.1.1 = {
+		holder = gryfita_1 # Mikolaj Gryfita, historical figure but placeholder for title
+	}
+	1194.5.5 = {
+		holder = 221524
+	}
+	1227.11.23 = {
+		holder = 221525
+	}
+	1229.1.1 = {
+		holder = 125983 #Boleslaw I
+	}
+	1232.1.1 = {
+		holder = 125982 #Boleslaw V the Chaste
+	}
+	1279.12.7 = {
+		holder = 125984
+	}
+	1288.9.30 = {
+		holder = 471510
+	}
+}
+
+# c_checiny FORMERLY IN c_sandomierska (barony b_checiny became its own county; history copied from c_sandomierska)
+c_checiny = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	829.5.13 = {
+		holder = 302057
+	}
+	865.9.17 = {
+		holder = 302060
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 762	#Boleslaw II the Bold
+	}
+	1066.1.1 = {
+		holder = 82321
+	}
+	1138.10.28 = {
+		liege = "k_poland"
+	}
+	1178.1.1 = {
+		holder = gryfita_1 # Mikolaj Gryfita, historical figure but placeholder for title
+	}
+	1194.5.5 = {
+		holder = 221524
+	}
+	1227.11.23 = {
+		holder = 221525
+	}
+	1229.1.1 = {
+		holder = 125983 #Boleslaw I
+	}
+	1232.1.1 = {
+		holder = 125982 #Boleslaw V the Chaste
+	}
+	1279.12.7 = {
+		holder = 125984
+	}
+	1288.9.30 = {
+		holder = 471510
+	}
+}
+
 c_stezycka = {
 	###Proto-Polish tribes
 	500.1.1 = {
@@ -503,7 +1665,211 @@ c_stezycka = {
 	}
 }
 
+# c_lukow FORMERLY IN c_stezycka (barony b_lukow became its own county; history copied from c_stezycka)
+c_lukow = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302062
+	}
+	#899.11.16 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302044		#Marian Kurowie, semi-fictional
+		liege = k_poland
+	}
+	1100.12.30 = {
+		holder = 302045		#Stanislaw Kurowie, semi-fictional
+	}
+	1129.5.19 = {
+		holder = 302046		#Henryk Kurowie, semi-fictional
+	}
+	1169.11.13 = {
+		holder = 302047		#Piotr Kurowie, semi-fictional
+	}
+	1188.7.17 = {
+		holder = 302048		#Konrad Kurowie, semi-fictional
+	}
+}
+
 c_radomska = {
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	829.5.13 = {
+		holder = 302057
+	}
+	865.9.17 = {
+		holder = 302060
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 762	#Boleslaw II the Bold
+		liege = k_poland
+	}
+	1066.1.1 = {
+		holder = 82321
+	}
+	1079.5.1 = {
+		holder = 764	#Wladyslaw I Herman
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+	1177.4.21 = {
+		holder = 221520	# Kazimierz II the Just
+	}
+}
+
+# c_opoczno FORMERLY IN c_radomska (barony b_opoczno became its own county; history copied from c_radomska)
+c_opoczno = {
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	829.5.13 = {
+		holder = 302057
+	}
+	865.9.17 = {
+		holder = 302060
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 762	#Boleslaw II the Bold
+		liege = k_poland
+	}
+	1066.1.1 = {
+		holder = 82321
+	}
+	1079.5.1 = {
+		holder = 764	#Wladyslaw I Herman
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+	1177.4.21 = {
+		holder = 221520	# Kazimierz II the Just
+	}
+}
+
+# c_ilza FORMERLY IN c_radomska (barony b_ilza became its own county; history copied from c_radomska)
+c_ilza = {
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	829.5.13 = {
+		holder = 302057
+	}
+	865.9.17 = {
+		holder = 302060
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 762	#Boleslaw II the Bold
+		liege = k_poland
+	}
+	1066.1.1 = {
+		holder = 82321
+	}
+	1079.5.1 = {
+		holder = 764	#Wladyslaw I Herman
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+	1177.4.21 = {
+		holder = 221520	# Kazimierz II the Just
+	}
+}
+
+# c_szydlowiec FORMERLY IN c_radomska (barony b_szydlowiec became its own county; history copied from c_radomska)
+c_szydlowiec = {
 	###Proto-Polish tribes
 	#Krakus and the Lechitic tribes
 	700.1.1 = {
@@ -615,8 +1981,227 @@ c_lubelska = {
 	}
 }
 
+# c_parczew FORMERLY IN c_lubelska (barony b_parczew became its own county; history copied from c_lubelska)
+c_parczew = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	829.5.13 = {
+		holder = 302057
+	}
+	865.9.17 = {
+		holder = 302060
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302044		#Marian Kurowie, semi-fictional
+		liege = k_poland
+	}
+	1100.12.30 = {
+		holder = 302045		#Stanislaw Kurowie, semi-fictional
+	}
+	1129.5.19 = {
+		holder = 302046		#Henryk Kurowie, semi-fictional
+	}
+	1169.11.13 = {
+		holder = 302047		#Piotr Kurowie, semi-fictional
+	}
+	1188.7.17 = {
+		holder = 302048		#Konrad Kurowie, semi-fictional
+	}
+}
+
+# c_goraj FORMERLY IN c_lubelska (barony b_goraj became its own county; history copied from c_lubelska)
+c_goraj = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	829.5.13 = {
+		holder = 302057
+	}
+	865.9.17 = {
+		holder = 302060
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302044		#Marian Kurowie, semi-fictional
+		liege = k_poland
+	}
+	1100.12.30 = {
+		holder = 302045		#Stanislaw Kurowie, semi-fictional
+	}
+	1129.5.19 = {
+		holder = 302046		#Henryk Kurowie, semi-fictional
+	}
+	1169.11.13 = {
+		holder = 302047		#Piotr Kurowie, semi-fictional
+	}
+	1188.7.17 = {
+		holder = 302048		#Konrad Kurowie, semi-fictional
+	}
+}
+
+# c_urzedow FORMERLY IN c_lubelska (barony b_urzedow became its own county; history copied from c_lubelska)
+c_urzedow = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	###Proto-Polish tribes
+	#Krakus and the Lechitic tribes
+	700.1.1 = {
+		holder = 82273		#Krakus I the legendary
+		liege = d_lesser_poland
+		government = tribal_government
+	}
+	725.1.1 = {
+		holder = 82274		#Wanda the legendary
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 302055
+	}
+	829.5.13 = {
+		holder = 302057
+	}
+	865.9.17 = {
+		holder = 302060
+	}
+	#914.9.15 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302044		#Marian Kurowie, semi-fictional
+		liege = k_poland
+	}
+	1100.12.30 = {
+		holder = 302045		#Stanislaw Kurowie, semi-fictional
+	}
+	1129.5.19 = {
+		holder = 302046		#Henryk Kurowie, semi-fictional
+	}
+	1169.11.13 = {
+		holder = 302047		#Piotr Kurowie, semi-fictional
+	}
+	1188.7.17 = {
+		holder = 302048		#Konrad Kurowie, semi-fictional
+	}
+}
+
 
 c_tarnowska = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302061
+	}
+	#892.3.14 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		holder = 96098
+	}
+	1178.1.1 = {
+		holder = gryfita_1 # Mikolaj Gryfita, historical figure but placeholder for title
+	}
+}
+
+# c_mielec FORMERLY IN c_tarnowska (barony b_mielec became its own county; history copied from c_tarnowska)
+c_mielec = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302061
+	}
+	#892.3.14 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	1066.1.1 = {
+		holder = 96098
+	}
+	1178.1.1 = {
+		holder = gryfita_1 # Mikolaj Gryfita, historical figure but placeholder for title
+	}
+}
+
+# c_baranow FORMERLY IN c_tarnowska (barony b_baranow became its own county; history copied from c_tarnowska)
+c_baranow = {
 	###Proto-Polish tribes
 	500.1.1 = {
 		liege = 0
@@ -766,7 +2351,287 @@ c_poznanska = {
 	}
 }
 
+# c_miedzyrzecz FORMERLY IN c_poznanska (barony b_miedzyrzecz became its own county; history copied from c_poznanska)
+c_miedzyrzecz = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	###Piasts
+	800.1.1 = {
+		holder = 82233	#Piast
+		liege = d_wielkopolska
+		government = tribal_government
+	}
+	861.1.1 = {
+		holder = 82235	#Siemowit
+	}
+	880.1.1 = {
+		holder = 82236	#Lestek
+	}
+	930.1.1 = {
+		holder = 752	#Siemomysl
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	960.1.2 = {
+		holder = 754	#Mieszko I of Poland
+	}
+	992.5.25 = {
+		holder = 756	#Boleslaw I the Brave
+	}
+	
+	1025.4.18 = {
+		liege = k_poland
+	}
+	
+	1025.6.17 = {
+		holder = 758	#Mieszko II Lambert
+	}
+	1031.4.1 = {
+		holder = 766	#Bezprym
+	}
+	1032.7.10 = {
+		holder = 758	#Mieszko II Lambert (restored)
+	}
+	
+	###After Polish capital is moved to Krakow
+	1034.5.11 = {
+		holder = 302016	#Pawel Ciolek, mostly fictional
+		liege = k_poland
+	}
+	1063.4.9 = {
+		holder = 302017	#Jan Ciolek, mostly fictional
+	}
+	1103.11.18 = {
+		holder = 302019	#Pawel Ciolek, mostly fictional
+	}
+	1127.3.12 = {
+		holder = 302021	#Jaroslaw Ciolek, mostly fictional
+	}
+	1165.2.22 = {
+		holder = 302022	#Jan Ciolek, mostly fictional
+	}
+	1177.1.1 = {
+		holder = 221561 # Odon of Poznań
+	}
+	1185.12.21 = {
+		holder = 302025 #Jaroslaw Ciolek, mostly ficitonal
+	}
+}
+
+# c_wronki FORMERLY IN c_poznanska (barony b_wronki became its own county; history copied from c_poznanska)
+c_wronki = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	###Piasts
+	800.1.1 = {
+		holder = 82233	#Piast
+		liege = d_wielkopolska
+		government = tribal_government
+	}
+	861.1.1 = {
+		holder = 82235	#Siemowit
+	}
+	880.1.1 = {
+		holder = 82236	#Lestek
+	}
+	930.1.1 = {
+		holder = 752	#Siemomysl
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	960.1.2 = {
+		holder = 754	#Mieszko I of Poland
+	}
+	992.5.25 = {
+		holder = 756	#Boleslaw I the Brave
+	}
+	
+	1025.4.18 = {
+		liege = k_poland
+	}
+	
+	1025.6.17 = {
+		holder = 758	#Mieszko II Lambert
+	}
+	1031.4.1 = {
+		holder = 766	#Bezprym
+	}
+	1032.7.10 = {
+		holder = 758	#Mieszko II Lambert (restored)
+	}
+	
+	###After Polish capital is moved to Krakow
+	1034.5.11 = {
+		holder = 302016	#Pawel Ciolek, mostly fictional
+		liege = k_poland
+	}
+	1063.4.9 = {
+		holder = 302017	#Jan Ciolek, mostly fictional
+	}
+	1103.11.18 = {
+		holder = 302019	#Pawel Ciolek, mostly fictional
+	}
+	1127.3.12 = {
+		holder = 302021	#Jaroslaw Ciolek, mostly fictional
+	}
+	1165.2.22 = {
+		holder = 302022	#Jan Ciolek, mostly fictional
+	}
+	1177.1.1 = {
+		holder = 221561 # Odon of Poznań
+	}
+	1185.12.21 = {
+		holder = 302025 #Jaroslaw Ciolek, mostly ficitonal
+	}
+}
+
+# c_wolsztyn FORMERLY IN c_poznanska (barony b_wolsztyn became its own county; history copied from c_poznanska)
+c_wolsztyn = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	###Piasts
+	800.1.1 = {
+		holder = 82233	#Piast
+		liege = d_wielkopolska
+		government = tribal_government
+	}
+	861.1.1 = {
+		holder = 82235	#Siemowit
+	}
+	880.1.1 = {
+		holder = 82236	#Lestek
+	}
+	930.1.1 = {
+		holder = 752	#Siemomysl
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	960.1.2 = {
+		holder = 754	#Mieszko I of Poland
+	}
+	992.5.25 = {
+		holder = 756	#Boleslaw I the Brave
+	}
+	
+	1025.4.18 = {
+		liege = k_poland
+	}
+	
+	1025.6.17 = {
+		holder = 758	#Mieszko II Lambert
+	}
+	1031.4.1 = {
+		holder = 766	#Bezprym
+	}
+	1032.7.10 = {
+		holder = 758	#Mieszko II Lambert (restored)
+	}
+	
+	###After Polish capital is moved to Krakow
+	1034.5.11 = {
+		holder = 302016	#Pawel Ciolek, mostly fictional
+		liege = k_poland
+	}
+	1063.4.9 = {
+		holder = 302017	#Jan Ciolek, mostly fictional
+	}
+	1103.11.18 = {
+		holder = 302019	#Pawel Ciolek, mostly fictional
+	}
+	1127.3.12 = {
+		holder = 302021	#Jaroslaw Ciolek, mostly fictional
+	}
+	1165.2.22 = {
+		holder = 302022	#Jan Ciolek, mostly fictional
+	}
+	1177.1.1 = {
+		holder = 221561 # Odon of Poznań
+	}
+	1185.12.21 = {
+		holder = 302025 #Jaroslaw Ciolek, mostly ficitonal
+	}
+}
+
 c_czarnkow = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	###Piasts
+	800.1.1 = {
+		holder = 82233	#Piast
+		liege = d_wielkopolska
+		government = tribal_government
+	}
+	861.1.1 = {
+		holder = 82235	#Siemowit
+	}
+	880.1.1 = {
+		holder = 82236	#Lestek
+	}
+	930.1.1 = {
+		holder = 752	#Siemomysl
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	960.1.2 = {
+		holder = 754	#Mieszko I of Poland
+	}
+	992.5.25 = {
+		holder = 756	#Boleslaw I the Brave
+	}
+	
+	1025.4.18 = {
+		liege = k_poland
+	}
+	
+	1025.6.17 = {
+		holder = 758	#Mieszko II Lambert
+	}
+	1031.4.1 = {
+		holder = 766	#Bezprym
+	}
+	1032.7.10 = {
+		holder = 758	#Mieszko II Lambert (restored)
+	}
+	
+	###After Polish capital is moved to Krakow
+	1034.5.11 = {
+		holder = 302016	#Pawel Ciolek, mostly fictional
+		liege = k_poland
+	}
+	1063.4.9 = {
+		holder = 302017	#Jan Ciolek, mostly fictional
+	}
+	1103.11.18 = {
+		holder = 302019	#Pawel Ciolek, mostly fictional
+	}
+	1127.3.12 = {
+		holder = 302021	#Jaroslaw Ciolek, mostly fictional
+	}
+	1165.2.22 = {
+		holder = 302022	#Jan Ciolek, mostly fictional
+	}
+	1177.1.1 = {
+		holder = 221561 # Odon of Poznań
+	}
+	1185.12.21 = {
+		holder = 302025 #Jaroslaw Ciolek, mostly ficitonal
+	}
+}
+
+# c_driesen FORMERLY IN c_czarnkow (barony b_driesen became its own county; history copied from c_czarnkow)
+c_driesen = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 9 }
 	1178.1.1 = { change_prosperity_level = 20 }
@@ -910,8 +2775,362 @@ c_gnieznienska = {
 	}
 }
 
+# c_sroda FORMERLY IN c_gnieznienska (barony b_sroda became its own county; history copied from c_gnieznienska)
+c_sroda = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	###Piasts
+	800.1.1 = {
+		holder = 82233	#Piast
+		liege = d_wielkopolska
+		government = tribal_government
+	}
+	861.1.1 = {
+		holder = 82235	#Siemowit
+	}
+	880.1.1 = {
+		holder = 82236	#Lestek
+	}
+	930.1.1 = {
+		holder = 752	#Siemomysl
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	960.1.2 = {
+		holder = 754	#Mieszko I of Poland
+	}
+	992.5.25 = {
+		holder = 756	#Boleslaw I the Brave
+	}
+	
+	###Archbishops of Gniezno
+	999.1.1 = {
+		holder = 302011	#Radzim Gaudenty
+		government = ecclesiastical_government
+	}
+	1022.1.2 = {
+		holder = 96071	#Hipolit
+	}
+	
+	1025.4.18 = {
+		liege = k_poland
+	}
+	
+	1027.1.1 = {
+		holder = 302012	#Bossuta Stefan
+	}
+	1028.3.7 = {
+		holder = 302013	#Fictional
+	}
+	1059.1.1 = {
+		holder = et_gniezno_1066_1 #Piotr
+	}
+	1075.1.2 = {
+		holder = 20393	#Bogumil
+	}
+	1092.1.1 = {
+		holder = 96075	#Marcin
+	}
+	1112.1.1 = {
+		holder = 302014	#Heinrich
+	}
+	1124.1.1 = {
+		holder = 96076	#Jakub
+	}
+	1148.9.23 = {
+		holder = 96077	#Janislaw
+	}
+	1167.1.1 = {
+		holder = et_gniezno_1178_2
+	}
+	1170.1.1 = {
+		holder = 302015	#Zdzislaw
+	}
+}
+
+# c_pyzdry FORMERLY IN c_gnieznienska (barony b_pyzdry became its own county; history copied from c_gnieznienska)
+c_pyzdry = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	###Piasts
+	800.1.1 = {
+		holder = 82233	#Piast
+		liege = d_wielkopolska
+		government = tribal_government
+	}
+	861.1.1 = {
+		holder = 82235	#Siemowit
+	}
+	880.1.1 = {
+		holder = 82236	#Lestek
+	}
+	930.1.1 = {
+		holder = 752	#Siemomysl
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	960.1.2 = {
+		holder = 754	#Mieszko I of Poland
+	}
+	992.5.25 = {
+		holder = 756	#Boleslaw I the Brave
+	}
+	
+	###Archbishops of Gniezno
+	999.1.1 = {
+		holder = 302011	#Radzim Gaudenty
+		government = ecclesiastical_government
+	}
+	1022.1.2 = {
+		holder = 96071	#Hipolit
+	}
+	
+	1025.4.18 = {
+		liege = k_poland
+	}
+	
+	1027.1.1 = {
+		holder = 302012	#Bossuta Stefan
+	}
+	1028.3.7 = {
+		holder = 302013	#Fictional
+	}
+	1059.1.1 = {
+		holder = et_gniezno_1066_1 #Piotr
+	}
+	1075.1.2 = {
+		holder = 20393	#Bogumil
+	}
+	1092.1.1 = {
+		holder = 96075	#Marcin
+	}
+	1112.1.1 = {
+		holder = 302014	#Heinrich
+	}
+	1124.1.1 = {
+		holder = 96076	#Jakub
+	}
+	1148.9.23 = {
+		holder = 96077	#Janislaw
+	}
+	1167.1.1 = {
+		holder = et_gniezno_1178_2
+	}
+	1170.1.1 = {
+		holder = 302015	#Zdzislaw
+	}
+}
+
+# c_konin FORMERLY IN c_gnieznienska (barony b_konin became its own county; history copied from c_gnieznienska)
+c_konin = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	###Piasts
+	800.1.1 = {
+		holder = 82233	#Piast
+		liege = d_wielkopolska
+		government = tribal_government
+	}
+	861.1.1 = {
+		holder = 82235	#Siemowit
+	}
+	880.1.1 = {
+		holder = 82236	#Lestek
+	}
+	930.1.1 = {
+		holder = 752	#Siemomysl
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	960.1.2 = {
+		holder = 754	#Mieszko I of Poland
+	}
+	992.5.25 = {
+		holder = 756	#Boleslaw I the Brave
+	}
+	
+	###Archbishops of Gniezno
+	999.1.1 = {
+		holder = 302011	#Radzim Gaudenty
+		government = ecclesiastical_government
+	}
+	1022.1.2 = {
+		holder = 96071	#Hipolit
+	}
+	
+	1025.4.18 = {
+		liege = k_poland
+	}
+	
+	1027.1.1 = {
+		holder = 302012	#Bossuta Stefan
+	}
+	1028.3.7 = {
+		holder = 302013	#Fictional
+	}
+	1059.1.1 = {
+		holder = et_gniezno_1066_1 #Piotr
+	}
+	1075.1.2 = {
+		holder = 20393	#Bogumil
+	}
+	1092.1.1 = {
+		holder = 96075	#Marcin
+	}
+	1112.1.1 = {
+		holder = 302014	#Heinrich
+	}
+	1124.1.1 = {
+		holder = 96076	#Jakub
+	}
+	1148.9.23 = {
+		holder = 96077	#Janislaw
+	}
+	1167.1.1 = {
+		holder = et_gniezno_1178_2
+	}
+	1170.1.1 = {
+		holder = 302015	#Zdzislaw
+	}
+}
+
 
 c_kaliska = {
+	###Piasts
+	800.1.1 = {
+		holder = 82233	#Piast
+		liege = d_wielkopolska
+		government = tribal_government
+	}
+	861.1.1 = {
+		holder = 82235	#Siemowit
+	}
+	880.1.1 = {
+		holder = 82236	#Lestek
+	}
+	930.1.1 = {
+		holder = 752	#Siemomysl
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	960.1.2 = {
+		holder = 754	#Mieszko I of Poland
+	}
+	992.5.25 = {
+		holder = 756	#Boleslaw I the Brave
+	}
+	
+	1025.4.18 = {
+		liege = k_poland
+	}
+	
+	1025.6.17 = {
+		holder = 758	#Mieszko II Lambert
+	}
+	1031.4.1 = {
+		holder = 766	#Bezprym
+	}
+	1032.7.10 = {
+		holder = 758	#Mieszko II Lambert (restored)
+	}
+	
+	###After Polish capital is moved to Krakow
+	1034.5.11 = {
+		holder = 302016	#Pawel Ciolek, mostly fictional
+		liege = k_poland
+	}
+	1063.4.9 = {
+		holder = 302017	#Jan Ciolek, mostly fictional
+	}
+	1103.11.18 = {
+		holder = 302019	#Pawel Ciolek, mostly fictional
+	}
+	1127.3.12 = {
+		holder = 302021	#Jaroslaw Ciolek, mostly fictional
+	}
+	1165.2.22 = {
+		holder = 302022	#Jan Ciolek, mostly fictional
+	}
+	1177.1.1 = {
+		holder = 221561 # Odon of Poznań
+	}
+}
+
+# c_kozmin FORMERLY IN c_kaliska (barony b_kozmin became its own county; history copied from c_kaliska)
+c_kozmin = {
+	###Piasts
+	800.1.1 = {
+		holder = 82233	#Piast
+		liege = d_wielkopolska
+		government = tribal_government
+	}
+	861.1.1 = {
+		holder = 82235	#Siemowit
+	}
+	880.1.1 = {
+		holder = 82236	#Lestek
+	}
+	930.1.1 = {
+		holder = 752	#Siemomysl
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	960.1.2 = {
+		holder = 754	#Mieszko I of Poland
+	}
+	992.5.25 = {
+		holder = 756	#Boleslaw I the Brave
+	}
+	
+	1025.4.18 = {
+		liege = k_poland
+	}
+	
+	1025.6.17 = {
+		holder = 758	#Mieszko II Lambert
+	}
+	1031.4.1 = {
+		holder = 766	#Bezprym
+	}
+	1032.7.10 = {
+		holder = 758	#Mieszko II Lambert (restored)
+	}
+	
+	###After Polish capital is moved to Krakow
+	1034.5.11 = {
+		holder = 302016	#Pawel Ciolek, mostly fictional
+		liege = k_poland
+	}
+	1063.4.9 = {
+		holder = 302017	#Jan Ciolek, mostly fictional
+	}
+	1103.11.18 = {
+		holder = 302019	#Pawel Ciolek, mostly fictional
+	}
+	1127.3.12 = {
+		holder = 302021	#Jaroslaw Ciolek, mostly fictional
+	}
+	1165.2.22 = {
+		holder = 302022	#Jan Ciolek, mostly fictional
+	}
+	1177.1.1 = {
+		holder = 221561 # Odon of Poznań
+	}
+}
+
+# c_turek FORMERLY IN c_kaliska (barony b_turek became its own county; history copied from c_kaliska)
+c_turek = {
 	###Piasts
 	800.1.1 = {
 		holder = 82233	#Piast
@@ -1036,6 +3255,132 @@ c_wschowska = {
 	}
 }
 
+# c_koscian FORMERLY IN c_wschowska (barony b_koscian became its own county; history copied from c_wschowska)
+c_koscian = {
+	###Piasts
+	800.1.1 = {
+		holder = 82233	#Piast
+		liege = d_wielkopolska
+		government = tribal_government
+	}
+	861.1.1 = {
+		holder = 82235	#Siemowit
+	}
+	880.1.1 = {
+		holder = 82236	#Lestek
+	}
+	930.1.1 = {
+		holder = 752	#Siemomysl
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	960.1.2 = {
+		holder = 754	#Mieszko I of Poland
+	}
+	992.5.25 = {
+		holder = 756	#Boleslaw I the Brave
+	}
+	
+	1025.4.18 = {
+		liege = k_poland
+	}
+	
+	1025.6.17 = {
+		holder = 758	#Mieszko II Lambert
+	}
+	1031.4.1 = {
+		holder = 766	#Bezprym
+	}
+	1032.7.10 = {
+		holder = 758	#Mieszko II Lambert (restored)
+	}
+	
+	###After Polish capital is moved to Krakow
+	1034.5.11 = {
+		holder = 302016	#Pawel Ciolek, mostly fictional
+		liege = k_poland
+	}
+	1063.4.9 = {
+		holder = 302017	#Jan Ciolek, mostly fictional
+	}
+	1103.11.18 = {
+		holder = 302019	#Pawel Ciolek, mostly fictional
+	}
+	1127.3.12 = {
+		holder = 302021	#Jaroslaw Ciolek, mostly fictional
+	}
+	1165.2.22 = {
+		holder = 302022	#Jan Ciolek, mostly fictional
+	}
+	1177.1.1 = {
+		holder = 221561 # Odon of Poznań
+	}
+}
+
+# c_srem FORMERLY IN c_wschowska (barony b_srem became its own county; history copied from c_wschowska)
+c_srem = {
+	###Piasts
+	800.1.1 = {
+		holder = 82233	#Piast
+		liege = d_wielkopolska
+		government = tribal_government
+	}
+	861.1.1 = {
+		holder = 82235	#Siemowit
+	}
+	880.1.1 = {
+		holder = 82236	#Lestek
+	}
+	930.1.1 = {
+		holder = 752	#Siemomysl
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	960.1.2 = {
+		holder = 754	#Mieszko I of Poland
+	}
+	992.5.25 = {
+		holder = 756	#Boleslaw I the Brave
+	}
+	
+	1025.4.18 = {
+		liege = k_poland
+	}
+	
+	1025.6.17 = {
+		holder = 758	#Mieszko II Lambert
+	}
+	1031.4.1 = {
+		holder = 766	#Bezprym
+	}
+	1032.7.10 = {
+		holder = 758	#Mieszko II Lambert (restored)
+	}
+	
+	###After Polish capital is moved to Krakow
+	1034.5.11 = {
+		holder = 302016	#Pawel Ciolek, mostly fictional
+		liege = k_poland
+	}
+	1063.4.9 = {
+		holder = 302017	#Jan Ciolek, mostly fictional
+	}
+	1103.11.18 = {
+		holder = 302019	#Pawel Ciolek, mostly fictional
+	}
+	1127.3.12 = {
+		holder = 302021	#Jaroslaw Ciolek, mostly fictional
+	}
+	1165.2.22 = {
+		holder = 302022	#Jan Ciolek, mostly fictional
+	}
+	1177.1.1 = {
+		holder = 221561 # Odon of Poznań
+	}
+}
+
 
 c_krajna = {
 	###Proto-Polish tribes
@@ -1079,8 +3424,340 @@ c_krajna = {
 	}
 }
 
+# c_zlotow FORMERLY IN c_krajna (barony b_zlotow became its own county; history copied from c_krajna)
+c_zlotow = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	860.1.1 = {
+		holder = 302068
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Znin included in Gniezno's sphere of influence
+	1030.1.1 = {
+		holder = 302013	#Fictional
+		government = ecclesiastical_government
+		liege = k_poland
+	}
+	1075.1.2 = {
+		holder = 20393	#Bogumil
+	}
+	1092.1.1 = {
+		holder = 96075	#Marcin
+	}
+	1112.1.1 = {
+		holder = 302014	#Heinrich
+	}
+	1124.1.1 = {
+		holder = 96076	#Jakub
+	}
+	1148.9.23 = {
+		holder = 96077	#Janislaw
+	}
+	1168.3.11 = {
+		holder = 302015	#Zdzislaw
+	}
+	1177.1.1 = {
+		holder = 221561 # Odon of Poznań
+	}
+}
+
+# c_znin FORMERLY IN c_krajna (barony b_znin became its own county; history copied from c_krajna)
+c_znin = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	860.1.1 = {
+		holder = 302068
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Znin included in Gniezno's sphere of influence
+	1030.1.1 = {
+		holder = 302013	#Fictional
+		government = ecclesiastical_government
+		liege = k_poland
+	}
+	1075.1.2 = {
+		holder = 20393	#Bogumil
+	}
+	1092.1.1 = {
+		holder = 96075	#Marcin
+	}
+	1112.1.1 = {
+		holder = 302014	#Heinrich
+	}
+	1124.1.1 = {
+		holder = 96076	#Jakub
+	}
+	1148.9.23 = {
+		holder = 96077	#Janislaw
+	}
+	1168.3.11 = {
+		holder = 302015	#Zdzislaw
+	}
+	1177.1.1 = {
+		holder = 221561 # Odon of Poznań
+	}
+}
+
 
 c_lubusz = {
+	###867 Polanian tribes
+	500.1.1 = {
+		liege = 0
+		
+		government = tribal_government
+	}
+	860.1.1 = {
+		holder = 302074		#fictional Jaromir Lusici
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Conquered by Poland
+	960.1.2 = {
+		holder = 754	#Mieszko I of Poland
+		liege = d_wielkopolska
+	}
+	992.5.25 = {
+		holder = 756	#Boleslaw I the Brave
+	}
+	
+	1025.4.18 = {
+		liege = k_poland
+	}
+	
+	1025.6.17 = {
+		holder = 758	#Mieszko II Lambert
+	}
+	1031.4.1 = {
+		holder = 766	#Bezprym
+	}
+	1032.7.10 = {
+		holder = 758	#Mieszko II Lambert (restored)
+	}
+	
+	###After Polish capital is moved to Krakow
+	1034.5.11 = {
+		holder = 302051		#Dobieslaw Licicawski, fictional
+		liege = k_poland
+	}
+	1064.9.12 = {
+		holder = 302052		#Gaudenty Licicawski, fictional
+	}
+	1099.4.25 = {
+		holder = 302054		#Jakub Licicawski, fictional
+	}
+	
+	###Part of the Duchy of Silesia
+	1138.1.1 = {
+		holder = 96094
+		liege = d_upper_silesia
+	}
+	1153.4.16 = {
+		holder = 96096
+	}
+	1163.1.1 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1238.3.19 = {
+		holder = 125905
+	}
+	1241.4.9 = {
+		holder = 471734
+	}
+	1248.1.1 = {
+		holder = 471652
+	}
+	
+	###Switched from Poland to Margraviate of Brandenburg
+	#1249.1.1 =
+	#{
+	#	holder = 0
+	#	liege = 0
+	#}
+}
+
+# c_oderfrankfurt FORMERLY IN c_lubusz (barony b_oderfrankfurt became its own county; history copied from c_lubusz)
+c_oderfrankfurt = {
+	###867 Polanian tribes
+	500.1.1 = {
+		liege = 0
+		
+		government = tribal_government
+	}
+	860.1.1 = {
+		holder = 302074		#fictional Jaromir Lusici
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Conquered by Poland
+	960.1.2 = {
+		holder = 754	#Mieszko I of Poland
+		liege = d_wielkopolska
+	}
+	992.5.25 = {
+		holder = 756	#Boleslaw I the Brave
+	}
+	
+	1025.4.18 = {
+		liege = k_poland
+	}
+	
+	1025.6.17 = {
+		holder = 758	#Mieszko II Lambert
+	}
+	1031.4.1 = {
+		holder = 766	#Bezprym
+	}
+	1032.7.10 = {
+		holder = 758	#Mieszko II Lambert (restored)
+	}
+	
+	###After Polish capital is moved to Krakow
+	1034.5.11 = {
+		holder = 302051		#Dobieslaw Licicawski, fictional
+		liege = k_poland
+	}
+	1064.9.12 = {
+		holder = 302052		#Gaudenty Licicawski, fictional
+	}
+	1099.4.25 = {
+		holder = 302054		#Jakub Licicawski, fictional
+	}
+	
+	###Part of the Duchy of Silesia
+	1138.1.1 = {
+		holder = 96094
+		liege = d_upper_silesia
+	}
+	1153.4.16 = {
+		holder = 96096
+	}
+	1163.1.1 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1238.3.19 = {
+		holder = 125905
+	}
+	1241.4.9 = {
+		holder = 471734
+	}
+	1248.1.1 = {
+		holder = 471652
+	}
+	
+	###Switched from Poland to Margraviate of Brandenburg
+	#1249.1.1 =
+	#{
+	#	holder = 0
+	#	liege = 0
+	#}
+}
+
+# c_sulecin FORMERLY IN c_lubusz (barony b_sulecin became its own county; history copied from c_lubusz)
+c_sulecin = {
+	###867 Polanian tribes
+	500.1.1 = {
+		liege = 0
+		
+		government = tribal_government
+	}
+	860.1.1 = {
+		holder = 302074		#fictional Jaromir Lusici
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Conquered by Poland
+	960.1.2 = {
+		holder = 754	#Mieszko I of Poland
+		liege = d_wielkopolska
+	}
+	992.5.25 = {
+		holder = 756	#Boleslaw I the Brave
+	}
+	
+	1025.4.18 = {
+		liege = k_poland
+	}
+	
+	1025.6.17 = {
+		holder = 758	#Mieszko II Lambert
+	}
+	1031.4.1 = {
+		holder = 766	#Bezprym
+	}
+	1032.7.10 = {
+		holder = 758	#Mieszko II Lambert (restored)
+	}
+	
+	###After Polish capital is moved to Krakow
+	1034.5.11 = {
+		holder = 302051		#Dobieslaw Licicawski, fictional
+		liege = k_poland
+	}
+	1064.9.12 = {
+		holder = 302052		#Gaudenty Licicawski, fictional
+	}
+	1099.4.25 = {
+		holder = 302054		#Jakub Licicawski, fictional
+	}
+	
+	###Part of the Duchy of Silesia
+	1138.1.1 = {
+		holder = 96094
+		liege = d_upper_silesia
+	}
+	1153.4.16 = {
+		holder = 96096
+	}
+	1163.1.1 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1238.3.19 = {
+		holder = 125905
+	}
+	1241.4.9 = {
+		holder = 471734
+	}
+	1248.1.1 = {
+		holder = 471652
+	}
+	
+	###Switched from Poland to Margraviate of Brandenburg
+	#1249.1.1 =
+	#{
+	#	holder = 0
+	#	liege = 0
+	#}
+}
+
+# c_rzepin FORMERLY IN c_lubusz (barony b_rzepin became its own county; history copied from c_lubusz)
+c_rzepin = {
 	###867 Polanian tribes
 	500.1.1 = {
 		liege = 0
@@ -1216,8 +3893,279 @@ c_plocka = {
 	}
 }
 
+# c_wyszgorod FORMERLY IN c_plocka (barony b_wyszgorod became its own county; history copied from c_plocka)
+c_wyszgorod = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	849.6.6 = {
+		holder = 302063
+	}
+	#901.12.12 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302026		#Zygmunt Ossowski, semi-fictional
+		liege = k_poland
+	}
+	1101.2.9 = {
+		holder = 302027		#Marcin Ossowski, semi-fictional
+	}
+	1123.4.3 = {
+		holder = 302030		#Zygmunt Ossowski, semi-fictional
+	}
+	1141.4.22 = {
+		holder = 302031		#Andrzej Ossowski, semi-fictional
+	}
+	1173.1.1 = {
+		holder = 125975 # Leszek, Duke of Masovia
+		liege = "k_poland"
+	}
+	1178.1.1 = {
+		holder = pala_1 # Janusz Wojsławic
+		liege = d_mazovia
+	}
+}
+
+# c_zawkrze FORMERLY IN c_plocka (barony b_zawkrze became its own county; history copied from c_plocka)
+c_zawkrze = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	849.6.6 = {
+		holder = 302063
+	}
+	#901.12.12 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302026		#Zygmunt Ossowski, semi-fictional
+		liege = k_poland
+	}
+	1101.2.9 = {
+		holder = 302027		#Marcin Ossowski, semi-fictional
+	}
+	1123.4.3 = {
+		holder = 302030		#Zygmunt Ossowski, semi-fictional
+	}
+	1141.4.22 = {
+		holder = 302031		#Andrzej Ossowski, semi-fictional
+	}
+	1173.1.1 = {
+		holder = 125975 # Leszek, Duke of Masovia
+		liege = "k_poland"
+	}
+	1178.1.1 = {
+		holder = pala_1 # Janusz Wojsławic
+		liege = d_mazovia
+	}
+}
+
+# c_ciechanow FORMERLY IN c_plocka (barony b_ciechanow became its own county; history copied from c_plocka)
+c_ciechanow = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	849.6.6 = {
+		holder = 302063
+	}
+	#901.12.12 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302026		#Zygmunt Ossowski, semi-fictional
+		liege = k_poland
+	}
+	1101.2.9 = {
+		holder = 302027		#Marcin Ossowski, semi-fictional
+	}
+	1123.4.3 = {
+		holder = 302030		#Zygmunt Ossowski, semi-fictional
+	}
+	1141.4.22 = {
+		holder = 302031		#Andrzej Ossowski, semi-fictional
+	}
+	1173.1.1 = {
+		holder = 125975 # Leszek, Duke of Masovia
+		liege = "k_poland"
+	}
+	1178.1.1 = {
+		holder = pala_1 # Janusz Wojsławic
+		liege = d_mazovia
+	}
+}
+
 
 c_czerska = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302062
+	}
+	#899.11.16 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302036		#Waclaw Lis, semi-fictional
+		liege = k_poland
+	}
+	1092.4.26 = {
+		holder = 302037		#Wincenty Lis, semi-fictional
+	}
+	1121.9.30 = {
+		holder = 302039		#Waclaw Lis, semi-fictional
+	}
+	1166.11.13 = {
+		holder = 302040		#Bogumil Lis, semi-fictional
+	}
+	1173.1.1 = {
+		holder = 125975 # Leszek, Duke of Masovia
+		liege = "k_poland"
+	}
+}
+
+# c_warszawa FORMERLY IN c_czerska (barony b_warszawa became its own county; history copied from c_czerska)
+c_warszawa = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302062
+	}
+	#899.11.16 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302036		#Waclaw Lis, semi-fictional
+		liege = k_poland
+	}
+	1092.4.26 = {
+		holder = 302037		#Wincenty Lis, semi-fictional
+	}
+	1121.9.30 = {
+		holder = 302039		#Waclaw Lis, semi-fictional
+	}
+	1166.11.13 = {
+		holder = 302040		#Bogumil Lis, semi-fictional
+	}
+	1173.1.1 = {
+		holder = 125975 # Leszek, Duke of Masovia
+		liege = "k_poland"
+	}
+}
+
+# c_liw FORMERLY IN c_czerska (barony b_liw became its own county; history copied from c_czerska)
+c_liw = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302062
+	}
+	#899.11.16 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302036		#Waclaw Lis, semi-fictional
+		liege = k_poland
+	}
+	1092.4.26 = {
+		holder = 302037		#Wincenty Lis, semi-fictional
+	}
+	1121.9.30 = {
+		holder = 302039		#Waclaw Lis, semi-fictional
+	}
+	1166.11.13 = {
+		holder = 302040		#Bogumil Lis, semi-fictional
+	}
+	1173.1.1 = {
+		holder = 125975 # Leszek, Duke of Masovia
+		liege = "k_poland"
+	}
+}
+
+# c_brodno FORMERLY IN c_czerska (barony b_brodno became its own county; history copied from c_czerska)
+c_brodno = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302062
+	}
+	#899.11.16 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302036		#Waclaw Lis, semi-fictional
+		liege = k_poland
+	}
+	1092.4.26 = {
+		holder = 302037		#Wincenty Lis, semi-fictional
+	}
+	1121.9.30 = {
+		holder = 302039		#Waclaw Lis, semi-fictional
+	}
+	1166.11.13 = {
+		holder = 302040		#Bogumil Lis, semi-fictional
+	}
+	1173.1.1 = {
+		holder = 125975 # Leszek, Duke of Masovia
+		liege = "k_poland"
+	}
+}
+
+# c_garwolin FORMERLY IN c_czerska (barony b_garwolin became its own county; history copied from c_czerska)
+c_garwolin = {
 	###Proto-Polish tribes
 	500.1.1 = {
 		liege = 0
@@ -1290,6 +4238,117 @@ c_gostyninska = {
 	}
 }
 
+# c_rawa FORMERLY IN c_gostyninska (barony b_rawa became its own county; history copied from c_gostyninska)
+c_rawa = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302062
+	}
+	#899.11.16 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302036		#Waclaw Lis, semi-fictional
+		liege = k_poland
+	}
+	1092.4.26 = {
+		holder = 302037		#Wincenty Lis, semi-fictional
+	}
+	1121.9.30 = {
+		holder = 302039		#Waclaw Lis, semi-fictional
+	}
+	1166.11.13 = {
+		holder = 302040		#Bogumil Lis, semi-fictional
+	}
+	1173.1.1 = {
+		holder = 125975 # Leszek, Duke of Masovia
+		liege = "k_poland"
+	}
+}
+
+# c_sochaczew FORMERLY IN c_gostyninska (barony b_sochaczew became its own county; history copied from c_gostyninska)
+c_sochaczew = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302062
+	}
+	#899.11.16 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302036		#Waclaw Lis, semi-fictional
+		liege = k_poland
+	}
+	1092.4.26 = {
+		holder = 302037		#Wincenty Lis, semi-fictional
+	}
+	1121.9.30 = {
+		holder = 302039		#Waclaw Lis, semi-fictional
+	}
+	1166.11.13 = {
+		holder = 302040		#Bogumil Lis, semi-fictional
+	}
+	1173.1.1 = {
+		holder = 125975 # Leszek, Duke of Masovia
+		liege = "k_poland"
+	}
+}
+
+# c_lowicz FORMERLY IN c_gostyninska (barony b_lowicz became its own county; history copied from c_gostyninska)
+c_lowicz = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302062
+	}
+	#899.11.16 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302036		#Waclaw Lis, semi-fictional
+		liege = k_poland
+	}
+	1092.4.26 = {
+		holder = 302037		#Wincenty Lis, semi-fictional
+	}
+	1121.9.30 = {
+		holder = 302039		#Waclaw Lis, semi-fictional
+	}
+	1166.11.13 = {
+		holder = 302040		#Bogumil Lis, semi-fictional
+	}
+	1173.1.1 = {
+		holder = 125975 # Leszek, Duke of Masovia
+		liege = "k_poland"
+	}
+}
+
 
 c_lomzynska = {
 	###Proto-Polish tribes
@@ -1327,8 +4386,193 @@ c_lomzynska = {
 	}
 }
 
+# c_wizna FORMERLY IN c_lomzynska (barony b_wizna became its own county; history copied from c_lomzynska)
+c_wizna = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	849.6.6 = {
+		holder = 302063
+	}
+	#901.12.12 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302026		#Zygmunt Ossowski, semi-fictional
+		liege = k_poland
+	}
+	1101.2.9 = {
+		holder = 302027		#Marcin Ossowski, semi-fictional
+	}
+	1123.4.3 = {
+		holder = 302030		#Zygmunt Ossowski, semi-fictional
+	}
+	1141.4.22 = {
+		holder = 302031		#Andrzej Ossowski, semi-fictional
+	}
+	1173.1.1 = {
+		holder = 125975 # Leszek, Duke of Masovia
+		liege = "k_poland"
+	}
+}
+
+# c_kolno FORMERLY IN c_lomzynska (barony b_kolno became its own county; history copied from c_lomzynska)
+c_kolno = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	849.6.6 = {
+		holder = 302063
+	}
+	#901.12.12 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302026		#Zygmunt Ossowski, semi-fictional
+		liege = k_poland
+	}
+	1101.2.9 = {
+		holder = 302027		#Marcin Ossowski, semi-fictional
+	}
+	1123.4.3 = {
+		holder = 302030		#Zygmunt Ossowski, semi-fictional
+	}
+	1141.4.22 = {
+		holder = 302031		#Andrzej Ossowski, semi-fictional
+	}
+	1173.1.1 = {
+		holder = 125975 # Leszek, Duke of Masovia
+		liege = "k_poland"
+	}
+}
+
 
 c_zakroczymska = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	849.6.6 = {
+		holder = 302063
+	}
+	#901.12.12 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302026		#Zygmunt Ossowski, semi-fictional
+		liege = k_poland
+	}
+	1101.2.9 = {
+		holder = 302027		#Marcin Ossowski, semi-fictional
+	}
+	1123.4.3 = {
+		holder = 302030		#Zygmunt Ossowski, semi-fictional
+	}
+	1141.4.22 = {
+		holder = 302031		#Andrzej Ossowski, semi-fictional
+	}
+	1173.1.1 = {
+		holder = 125975 # Leszek, Duke of Masovia
+		liege = "k_poland"
+	}
+}
+
+# c_nur FORMERLY IN c_zakroczymska (barony b_nur became its own county; history copied from c_zakroczymska)
+c_nur = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	849.6.6 = {
+		holder = 302063
+	}
+	#901.12.12 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302026		#Zygmunt Ossowski, semi-fictional
+		liege = k_poland
+	}
+	1101.2.9 = {
+		holder = 302027		#Marcin Ossowski, semi-fictional
+	}
+	1123.4.3 = {
+		holder = 302030		#Zygmunt Ossowski, semi-fictional
+	}
+	1141.4.22 = {
+		holder = 302031		#Andrzej Ossowski, semi-fictional
+	}
+	1173.1.1 = {
+		holder = 125975 # Leszek, Duke of Masovia
+		liege = "k_poland"
+	}
+}
+
+# c_wyszkow FORMERLY IN c_zakroczymska (barony b_wyszkow became its own county; history copied from c_zakroczymska)
+c_wyszkow = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	849.6.6 = {
+		holder = 302063
+	}
+	#901.12.12 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###After Kazimierz I's death
+	1058.11.28 = {
+		holder = 302026		#Zygmunt Ossowski, semi-fictional
+		liege = k_poland
+	}
+	1101.2.9 = {
+		holder = 302027		#Marcin Ossowski, semi-fictional
+	}
+	1123.4.3 = {
+		holder = 302030		#Zygmunt Ossowski, semi-fictional
+	}
+	1141.4.22 = {
+		holder = 302031		#Andrzej Ossowski, semi-fictional
+	}
+	1173.1.1 = {
+		holder = 125975 # Leszek, Duke of Masovia
+		liege = "k_poland"
+	}
+}
+
+# c_rozan FORMERLY IN c_zakroczymska (barony b_rozan became its own county; history copied from c_zakroczymska)
+c_rozan = {
 	###Proto-Polish tribes
 	500.1.1 = {
 		liege = 0
@@ -1531,8 +4775,342 @@ c_opole = {
 
 }
 
+# c_kreuzburg FORMERLY IN c_opole (barony b_kreuzburg became its own county; history copied from c_opole)
+c_kreuzburg = {
+	750.1.1 = {
+		holder = 194084
+		liege = d_upper_silesia
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	830.1.1 = {
+		liege = "k_moravia"
+	}
+	830.1.1 = {
+		holder = 82313
+	}
+	859.1.1 = {
+		holder = 82304
+	}
+	902.1.1 = {
+		holder = 82315
+	}
+	907.7.4 = {
+		liege = "d_bohemia"
+	}
+	932.1.1 = {
+		holder = 82316
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82317
+	}
+	970.1.1 = {
+		holder = 82318
+	}
+	985.1.1 = {
+		liege = "k_poland"
+	}
+	1000.1.1 = {
+		holder = 82319
+	}
+	1020.1.1 = {
+		holder = 82320
+	}
+	1050.1.1 = {
+		holder = 82321
+	}
+	1058.11.28 = {
+		holder = 762
+	}
+	1066.1.1 = {
+		holder = 20395
+	}
+	1173.1.1 = {
+		holder = 221532
+	}
+	1201.3.22 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1202.1.1 = {
+		holder = 221550
+	}
+	1211.5.16 = {
+		holder = 221555
+	}
+	1230.5.13 = {
+		holder = 125944
+	}
+	1246.10.22 = {
+		holder = 471724
+	}
+	1282.8.27 = {
+		holder = 471722
+	}
+	1313.5.14 = {
+		holder = 471720
+	}
+
+}
+
+# c_strehlitz FORMERLY IN c_opole (barony b_strehlitz became its own county; history copied from c_opole)
+c_strehlitz = {
+	750.1.1 = {
+		holder = 194084
+		liege = d_upper_silesia
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	830.1.1 = {
+		liege = "k_moravia"
+	}
+	830.1.1 = {
+		holder = 82313
+	}
+	859.1.1 = {
+		holder = 82304
+	}
+	902.1.1 = {
+		holder = 82315
+	}
+	907.7.4 = {
+		liege = "d_bohemia"
+	}
+	932.1.1 = {
+		holder = 82316
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82317
+	}
+	970.1.1 = {
+		holder = 82318
+	}
+	985.1.1 = {
+		liege = "k_poland"
+	}
+	1000.1.1 = {
+		holder = 82319
+	}
+	1020.1.1 = {
+		holder = 82320
+	}
+	1050.1.1 = {
+		holder = 82321
+	}
+	1058.11.28 = {
+		holder = 762
+	}
+	1066.1.1 = {
+		holder = 20395
+	}
+	1173.1.1 = {
+		holder = 221532
+	}
+	1201.3.22 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1202.1.1 = {
+		holder = 221550
+	}
+	1211.5.16 = {
+		holder = 221555
+	}
+	1230.5.13 = {
+		holder = 125944
+	}
+	1246.10.22 = {
+		holder = 471724
+	}
+	1282.8.27 = {
+		holder = 471722
+	}
+	1313.5.14 = {
+		holder = 471720
+	}
+
+}
+
 
 c_brzeg = {
+	750.1.1 = {
+		holder = 194084
+		liege = d_upper_silesia
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	830.1.1 = {
+		liege = "k_moravia"
+	}
+	830.1.1 = {
+		holder = 82313
+	}
+	902.1.1 = {
+		holder = 82315
+	}
+	907.7.4 = {
+		liege = "d_bohemia"
+	}
+	932.1.1 = {
+		holder = 82316
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82317
+	}
+	970.1.1 = {
+		holder = 82318
+	}
+	985.1.1 = {
+		liege = "k_poland"
+	}
+	1000.1.1 = {
+		holder = 82319
+	}
+	1020.1.1 = {
+		holder = 82320
+	}
+	1050.1.1 = {
+		holder = 82321
+	}
+	1058.11.28 = {
+		holder = 762
+	}
+	1066.1.1 = {
+		holder = 20396
+	}
+	1173.1.1 = {
+		holder = 221532
+	}
+	1201.3.22 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1202.1.1 = {
+		holder = 221550
+	}
+	1211.5.16 = {
+		holder = 221555
+	}
+	1230.5.13 = {
+		holder = 125944
+	}
+	1246.10.22 = {
+		holder = 471724
+	}
+	1282.8.27 = {
+		holder = 471722
+	}
+	1313.5.14 = {
+		holder = 471720
+	}
+
+}
+
+# c_olawa FORMERLY IN c_brzeg (barony b_olawa became its own county; history copied from c_brzeg)
+c_olawa = {
+	750.1.1 = {
+		holder = 194084
+		liege = d_upper_silesia
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	830.1.1 = {
+		liege = "k_moravia"
+	}
+	830.1.1 = {
+		holder = 82313
+	}
+	902.1.1 = {
+		holder = 82315
+	}
+	907.7.4 = {
+		liege = "d_bohemia"
+	}
+	932.1.1 = {
+		holder = 82316
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82317
+	}
+	970.1.1 = {
+		holder = 82318
+	}
+	985.1.1 = {
+		liege = "k_poland"
+	}
+	1000.1.1 = {
+		holder = 82319
+	}
+	1020.1.1 = {
+		holder = 82320
+	}
+	1050.1.1 = {
+		holder = 82321
+	}
+	1058.11.28 = {
+		holder = 762
+	}
+	1066.1.1 = {
+		holder = 20396
+	}
+	1173.1.1 = {
+		holder = 221532
+	}
+	1201.3.22 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1202.1.1 = {
+		holder = 221550
+	}
+	1211.5.16 = {
+		holder = 221555
+	}
+	1230.5.13 = {
+		holder = 125944
+	}
+	1246.10.22 = {
+		holder = 471724
+	}
+	1282.8.27 = {
+		holder = 471722
+	}
+	1313.5.14 = {
+		holder = 471720
+	}
+
+}
+
+# c_otmunchow FORMERLY IN c_brzeg (barony b_otmunchow became its own county; history copied from c_brzeg)
+c_otmunchow = {
 	750.1.1 = {
 		holder = 194084
 		liege = d_upper_silesia
@@ -1694,7 +5272,251 @@ c_nysa = {
 	}
 }
 
+# c_glogowek FORMERLY IN c_nysa (barony b_glogowek became its own county; history copied from c_nysa)
+c_glogowek = {
+	750.1.1 = {
+		holder = 194084
+		liege = d_upper_silesia
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	830.1.1 = {
+		liege = "k_moravia"
+	}
+	830.1.1 = {
+		holder = 82313
+	}
+	902.1.1 = {
+		holder = 82315
+	}
+	907.7.4 = {
+		liege = "d_bohemia"
+	}
+	932.1.1 = {
+		holder = 82316
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82317
+	}
+	970.1.1 = {
+		holder = 82318
+	}
+	985.1.1 = {
+		liege = "k_poland"
+	}
+	1000.1.1 = {
+		holder = 82319
+	}
+	1020.1.1 = {
+		holder = 82320
+	}
+	1050.1.1 = {
+		holder = 82321
+	}
+	1058.11.28 = {
+		holder = 762
+	}
+	1066.1.1 = {
+		holder = 20396
+	}
+	1173.1.1 = {
+		holder = 221532
+	}
+	1201.3.22 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1202.1.1 = {
+		holder = 221550
+	}
+	1211.5.16 = {
+		holder = 221555
+	}
+	1230.5.13 = {
+		holder = 125944
+	}
+	1246.10.22 = {
+		holder = 471724
+	}
+	1282.8.27 = {
+		holder = 471722
+	}
+	1313.5.14 = {
+		holder = 471720
+	}
+}
+
+# c_frankenstein FORMERLY IN c_nysa (barony b_frankenstein became its own county; history copied from c_nysa)
+c_frankenstein = {
+	750.1.1 = {
+		holder = 194084
+		liege = d_upper_silesia
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	830.1.1 = {
+		liege = "k_moravia"
+	}
+	830.1.1 = {
+		holder = 82313
+	}
+	902.1.1 = {
+		holder = 82315
+	}
+	907.7.4 = {
+		liege = "d_bohemia"
+	}
+	932.1.1 = {
+		holder = 82316
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82317
+	}
+	970.1.1 = {
+		holder = 82318
+	}
+	985.1.1 = {
+		liege = "k_poland"
+	}
+	1000.1.1 = {
+		holder = 82319
+	}
+	1020.1.1 = {
+		holder = 82320
+	}
+	1050.1.1 = {
+		holder = 82321
+	}
+	1058.11.28 = {
+		holder = 762
+	}
+	1066.1.1 = {
+		holder = 20396
+	}
+	1173.1.1 = {
+		holder = 221532
+	}
+	1201.3.22 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1202.1.1 = {
+		holder = 221550
+	}
+	1211.5.16 = {
+		holder = 221555
+	}
+	1230.5.13 = {
+		holder = 125944
+	}
+	1246.10.22 = {
+		holder = 471724
+	}
+	1282.8.27 = {
+		holder = 471722
+	}
+	1313.5.14 = {
+		holder = 471720
+	}
+}
+
 c_cieszyn = {
+	750.1.1 = {
+		holder = 194084
+		liege = d_upper_silesia
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	830.1.1 = {
+		liege = "k_moravia"
+	}
+	830.1.1 = {
+		holder = 82313
+	}
+	859.1.1 = {
+		holder = 82304
+	}
+	902.1.1 = {
+		holder = 82315
+	}
+	907.7.4 = {
+		liege = "d_bohemia"
+	}
+	932.1.1 = {
+		holder = 82316
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82317
+	}
+	970.1.1 = {
+		holder = 82318
+	}
+	985.1.1 = {
+		liege = "k_poland"
+	}
+	1000.1.1 = {
+		holder = 82319
+	}
+	1020.1.1 = {
+		holder = 82320
+	}
+	1050.1.1 = {
+		holder = 82321
+	}
+	1058.11.28 = {
+		holder = 762
+	}
+	1163.1.1 = {
+		holder = 221550 # Mieszko IV Tanglefoot
+	}
+	1201.3.22 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1202.1.1 = {
+		holder = 221550
+	}
+	1211.5.16 = {
+		holder = 221555
+	}
+	1230.5.13 = {
+		holder = 125944
+	}
+	1246.10.22 = {
+		holder = 471724
+	}
+	1282.8.27 = {
+		holder = 471722
+	}
+	1313.5.14 = {
+		holder = 471720
+	}
+
+}
+
+# c_bielsko FORMERLY IN c_cieszyn (barony b_bielsko became its own county; history copied from c_cieszyn)
+c_bielsko = {
 	750.1.1 = {
 		holder = 194084
 		liege = d_upper_silesia
@@ -1857,8 +5679,172 @@ c_ratibor = {
 
 }
 
+# c_rybnik FORMERLY IN c_ratibor (barony b_rybnik became its own county; history copied from c_ratibor)
+c_rybnik = {
+	750.1.1 = {
+		holder = 194084
+		liege = d_upper_silesia
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	830.1.1 = {
+		liege = "k_moravia"
+	}
+	830.1.1 = {
+		holder = 82313
+	}
+	859.1.1 = {
+		holder = 82304
+	}
+	902.1.1 = {
+		holder = 82315
+	}
+	907.7.4 = {
+		liege = "d_bohemia"
+	}
+	932.1.1 = {
+		holder = 82316
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82317
+	}
+	970.1.1 = {
+		holder = 82318
+	}
+	985.1.1 = {
+		liege = "k_poland"
+	}
+	1000.1.1 = {
+		holder = 82319
+	}
+	1020.1.1 = {
+		holder = 82320
+	}
+	1050.1.1 = {
+		holder = 82321
+	}
+	1058.11.28 = {
+		holder = 762
+	}
+	1163.1.1 = {
+		holder = 221550 # Mieszko IV Tanglefoot
+	}
+	1201.3.22 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1202.1.1 = {
+		holder = 221550
+	}
+	1211.5.16 = {
+		holder = 221555
+	}
+	1230.5.13 = {
+		holder = 125944
+	}
+	1246.10.22 = {
+		holder = 471724
+	}
+	1282.8.27 = {
+		holder = 471722
+	}
+	1313.5.14 = {
+		holder = 471720
+	}
+
+}
+
 
 c_bethen = {
+	750.1.1 = {
+		holder = 194084
+		liege = d_upper_silesia
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	830.1.1 = {
+		liege = "k_moravia"
+	}
+	830.1.1 = {
+		holder = 82313
+	}
+	859.1.1 = {
+		holder = 82304
+	}
+	902.1.1 = {
+		holder = 82315
+	}
+	907.7.4 = {
+		liege = "d_bohemia"
+	}
+	932.1.1 = {
+		holder = 82316
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82317
+	}
+	970.1.1 = {
+		holder = 82318
+	}
+	985.1.1 = {
+		liege = "k_poland"
+	}
+	1000.1.1 = {
+		holder = 82319
+	}
+	1020.1.1 = {
+		holder = 82320
+	}
+	1050.1.1 = {
+		holder = 82321
+	}
+	1058.11.28 = {
+		holder = 762
+	}
+	1173.1.1 = {
+		holder = 221532
+	}
+	1201.3.22 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1202.1.1 = {
+		holder = 221550
+	}
+	1211.5.16 = {
+		holder = 221555
+	}
+	1230.5.13 = {
+		holder = 125944
+	}
+	1246.10.22 = {
+		holder = 471724
+	}
+	1282.8.27 = {
+		holder = 471722
+	}
+	1313.5.14 = {
+		holder = 471720
+	}
+
+}
+
+# c_lubliniec FORMERLY IN c_bethen (barony b_lubliniec became its own county; history copied from c_bethen)
+c_lubliniec = {
 	750.1.1 = {
 		holder = 194084
 		liege = d_upper_silesia
@@ -2092,6 +6078,83 @@ c_breslau = {
 
 }
 
+# c_bardo FORMERLY IN c_breslau (barony b_bardo became its own county; history copied from c_breslau)
+c_bardo = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
+	
+	750.1.1 = {
+		holder = 194084
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	822.1.1 = {
+		holder = 82291
+	}
+	864.1.1 = {
+		holder = 82293
+		liege = d_lower_silesia
+	}
+	912.1.1 = {
+		holder = 82294
+	}
+	914.1.1 = {
+		holder = 82297
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82300
+	}
+	965.1.1 = {
+		holder = 82301
+	}
+	985.1.1 = {
+		holder = 82302
+	}
+	1020.1.1 = {
+		holder = 82303
+	}
+	1060.11.28 = {
+		holder = 96093
+	}
+	1116.1.1 = {
+		holder = 96094
+	}
+	1153.4.16 = {
+		holder = 96096
+	}
+	1163.1.1 = {
+		holder = 221530
+	}
+	1190.1.1 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1238.3.19 = {
+		holder = 125905
+	}
+	1241.4.9 = {
+		holder = 471734
+	}
+	1248.1.1 = {
+		holder = 125910
+	}
+	1274.8.6 = {
+		holder = 125912
+	}
+	1309.12.3 = {
+		holder = 125913
+	}
+
+}
+
 
 c_miliez = {
 	750.1.1 = {
@@ -2164,8 +6227,226 @@ c_miliez = {
 
 }
 
+# c_olesnica FORMERLY IN c_miliez (barony b_olesnica became its own county; history copied from c_miliez)
+c_olesnica = {
+	750.1.1 = {
+		holder = 194084
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	822.1.1 = {
+		holder = 82291
+	}
+	864.1.1 = {
+		holder = 82293
+	}
+	912.1.1 = {
+		holder = 82294
+	}
+	914.1.1 = {
+		holder = 82297
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82300
+	}
+	965.1.1 = {
+		holder = 82301
+	}
+	985.1.1 = {
+		holder = 82302
+	}
+	1020.1.1 = {
+		holder = 82303
+	}
+	1060.11.28 = {
+		holder = 96093
+	}
+	1116.1.1 = {
+		holder = 96094
+	}
+	1153.4.16 = {
+		holder = 96096
+	}
+	1163.1.1 = {
+		holder = 221530
+	}
+	1190.1.1 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1238.3.19 = {
+		holder = 125905
+	}
+	1241.4.9 = {
+		holder = 471734
+	}
+	1248.1.1 = {
+		holder = 125910
+	}
+	1274.8.6 = {
+		holder = 125912
+	}
+	1309.12.3 = {
+		holder = 125913
+	}
+
+}
+
 
 c_schweibus = {
+	750.1.1 = {
+		holder = 194084
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	822.1.1 = {
+		holder = 82291
+	}
+	864.1.1 = {
+		holder = 82293
+	}
+	912.1.1 = {
+		holder = 82294
+	}
+	914.1.1 = {
+		holder = 82297
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82300
+	}
+	965.1.1 = {
+		holder = 82301
+	}
+	985.1.1 = {
+		holder = 82302
+	}
+	1020.1.1 = {
+		holder = 82303
+	}
+	1060.11.28 = {
+		liege = d_lower_silesia
+		holder = 302018
+	}
+	1116.1.1 = {
+		holder = 96094
+	}
+	1153.4.16 = {
+		holder = 96096
+	}
+	1163.1.1 = {
+		holder = 221530
+	}
+	1190.1.1 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1238.3.19 = {
+		holder = 125905
+	}
+	1241.4.9 = {
+		holder = 471734
+	}
+	1248.1.1 = {
+		holder = 125910
+	}
+	1274.8.6 = {
+		holder = 125912
+	}
+	1309.12.3 = {
+		holder = 125913
+	}
+
+}
+
+# c_siedlischo FORMERLY IN c_schweibus (barony b_siedlischo became its own county; history copied from c_schweibus)
+c_siedlischo = {
+	750.1.1 = {
+		holder = 194084
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	822.1.1 = {
+		holder = 82291
+	}
+	864.1.1 = {
+		holder = 82293
+	}
+	912.1.1 = {
+		holder = 82294
+	}
+	914.1.1 = {
+		holder = 82297
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82300
+	}
+	965.1.1 = {
+		holder = 82301
+	}
+	985.1.1 = {
+		holder = 82302
+	}
+	1020.1.1 = {
+		holder = 82303
+	}
+	1060.11.28 = {
+		liege = d_lower_silesia
+		holder = 302018
+	}
+	1116.1.1 = {
+		holder = 96094
+	}
+	1153.4.16 = {
+		holder = 96096
+	}
+	1163.1.1 = {
+		holder = 221530
+	}
+	1190.1.1 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1238.3.19 = {
+		holder = 125905
+	}
+	1241.4.9 = {
+		holder = 471734
+	}
+	1248.1.1 = {
+		holder = 125910
+	}
+	1274.8.6 = {
+		holder = 125912
+	}
+	1309.12.3 = {
+		holder = 125913
+	}
+
+}
+
+# c_bytom FORMERLY IN c_schweibus (barony b_bytom became its own county; history copied from c_schweibus)
+c_bytom = {
 	750.1.1 = {
 		holder = 194084
 		government = tribal_government
@@ -2310,6 +6591,152 @@ c_grunberg = {
 
 }
 
+# c_gubin FORMERLY IN c_grunberg (barony b_gubin became its own county; history copied from c_grunberg)
+c_gubin = {
+	750.1.1 = {
+		holder = 194084
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	822.1.1 = {
+		holder = 82291
+	}
+	864.1.1 = {
+		holder = 82293
+	}
+	912.1.1 = {
+		holder = 82294
+	}
+	914.1.1 = {
+		holder = 82297
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82300
+	}
+	965.1.1 = {
+		holder = 82301
+	}
+	985.1.1 = {
+		holder = 82302
+	}
+	1020.1.1 = {
+		holder = 82303
+	}
+	1060.11.28 = {
+		liege = d_upper_silesia
+		holder = 767
+	}
+	1116.1.1 = {
+		holder = 96094
+	}
+	1153.4.16 = {
+		holder = 96096
+	}
+	1163.1.1 = {
+		holder = 221530
+	}
+	1190.1.1 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1238.3.19 = {
+		holder = 125905
+	}
+	1241.4.9 = {
+		holder = 471734
+	}
+	1248.1.1 = {
+		holder = 125910
+	}
+	1274.8.6 = {
+		holder = 125912
+	}
+	1309.12.3 = {
+		holder = 125913
+	}
+
+}
+
+# c_crossen FORMERLY IN c_grunberg (barony b_crossen became its own county; history copied from c_grunberg)
+c_crossen = {
+	750.1.1 = {
+		holder = 194084
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	822.1.1 = {
+		holder = 82291
+	}
+	864.1.1 = {
+		holder = 82293
+	}
+	912.1.1 = {
+		holder = 82294
+	}
+	914.1.1 = {
+		holder = 82297
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82300
+	}
+	965.1.1 = {
+		holder = 82301
+	}
+	985.1.1 = {
+		holder = 82302
+	}
+	1020.1.1 = {
+		holder = 82303
+	}
+	1060.11.28 = {
+		liege = d_upper_silesia
+		holder = 767
+	}
+	1116.1.1 = {
+		holder = 96094
+	}
+	1153.4.16 = {
+		holder = 96096
+	}
+	1163.1.1 = {
+		holder = 221530
+	}
+	1190.1.1 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1238.3.19 = {
+		holder = 125905
+	}
+	1241.4.9 = {
+		holder = 471734
+	}
+	1248.1.1 = {
+		holder = 125910
+	}
+	1274.8.6 = {
+		holder = 125912
+	}
+	1309.12.3 = {
+		holder = 125913
+	}
+
+}
+
 
 c_sprottau = {
 	750.1.1 = {
@@ -2382,8 +6809,298 @@ c_sprottau = {
 
 }
 
+# c_zagan FORMERLY IN c_sprottau (barony b_zagan became its own county; history copied from c_sprottau)
+c_zagan = {
+	750.1.1 = {
+		holder = 194084
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	822.1.1 = {
+		holder = 82291
+	}
+	864.1.1 = {
+		holder = 82293
+	}
+	912.1.1 = {
+		holder = 82294
+	}
+	914.1.1 = {
+		holder = 82297
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82300
+	}
+	965.1.1 = {
+		holder = 82301
+	}
+	985.1.1 = {
+		holder = 82302
+	}
+	1020.1.1 = {
+		holder = 82303
+	}
+	1060.11.28 = {
+		holder = 767
+	}
+	1116.1.1 = {
+		holder = 96094
+	}
+	1153.4.16 = {
+		holder = 96096
+	}
+	1163.1.1 = {
+		holder = 221530
+	}
+	1190.1.1 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1238.3.19 = {
+		holder = 125905
+	}
+	1241.4.9 = {
+		holder = 471734
+	}
+	1248.1.1 = {
+		holder = 125910
+	}
+	1274.8.6 = {
+		holder = 125912
+	}
+	1309.12.3 = {
+		holder = 125913
+	}
+
+}
+
+# c_nowogrodziec FORMERLY IN c_sprottau (barony b_nowogrodziec became its own county; history copied from c_sprottau)
+c_nowogrodziec = {
+	750.1.1 = {
+		holder = 194084
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	822.1.1 = {
+		holder = 82291
+	}
+	864.1.1 = {
+		holder = 82293
+	}
+	912.1.1 = {
+		holder = 82294
+	}
+	914.1.1 = {
+		holder = 82297
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82300
+	}
+	965.1.1 = {
+		holder = 82301
+	}
+	985.1.1 = {
+		holder = 82302
+	}
+	1020.1.1 = {
+		holder = 82303
+	}
+	1060.11.28 = {
+		holder = 767
+	}
+	1116.1.1 = {
+		holder = 96094
+	}
+	1153.4.16 = {
+		holder = 96096
+	}
+	1163.1.1 = {
+		holder = 221530
+	}
+	1190.1.1 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1238.3.19 = {
+		holder = 125905
+	}
+	1241.4.9 = {
+		holder = 471734
+	}
+	1248.1.1 = {
+		holder = 125910
+	}
+	1274.8.6 = {
+		holder = 125912
+	}
+	1309.12.3 = {
+		holder = 125913
+	}
+
+}
+
 
 c_przemkow = {
+	750.1.1 = {
+		holder = 194084
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	822.1.1 = {
+		holder = 82291
+	}
+	864.1.1 = {
+		holder = 82293
+	}
+	912.1.1 = {
+		holder = 82294
+	}
+	914.1.1 = {
+		holder = 82297
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82300
+	}
+	965.1.1 = {
+		holder = 82301
+	}
+	985.1.1 = {
+		holder = 82302
+	}
+	1020.1.1 = {
+		holder = 82303
+	}
+	1060.11.28 = {
+		liege = d_upper_silesia
+		holder = 82312
+	}
+	1116.1.1 = {
+		holder = 96094
+	}
+	1153.4.16 = {
+		holder = 96096
+	}
+	1163.1.1 = {
+		holder = 221530
+	}
+	1190.1.1 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1238.3.19 = {
+		holder = 125905
+	}
+	1241.4.9 = {
+		holder = 471734
+	}
+	1248.1.1 = {
+		holder = 125910
+	}
+	1274.8.6 = {
+		holder = 125912
+	}
+	1309.12.3 = {
+		holder = 125913
+	}
+
+}
+
+# c_wlen FORMERLY IN c_przemkow (barony b_wlen became its own county; history copied from c_przemkow)
+c_wlen = {
+	750.1.1 = {
+		holder = 194084
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	822.1.1 = {
+		holder = 82291
+	}
+	864.1.1 = {
+		holder = 82293
+	}
+	912.1.1 = {
+		holder = 82294
+	}
+	914.1.1 = {
+		holder = 82297
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82300
+	}
+	965.1.1 = {
+		holder = 82301
+	}
+	985.1.1 = {
+		holder = 82302
+	}
+	1020.1.1 = {
+		holder = 82303
+	}
+	1060.11.28 = {
+		liege = d_upper_silesia
+		holder = 82312
+	}
+	1116.1.1 = {
+		holder = 96094
+	}
+	1153.4.16 = {
+		holder = 96096
+	}
+	1163.1.1 = {
+		holder = 221530
+	}
+	1190.1.1 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1238.3.19 = {
+		holder = 125905
+	}
+	1241.4.9 = {
+		holder = 471734
+	}
+	1248.1.1 = {
+		holder = 125910
+	}
+	1274.8.6 = {
+		holder = 125912
+	}
+	1309.12.3 = {
+		holder = 125913
+	}
+
+}
+
+# c_swiny FORMERLY IN c_przemkow (barony b_swiny became its own county; history copied from c_przemkow)
+c_swiny = {
 	750.1.1 = {
 		holder = 194084
 		government = tribal_government
@@ -2531,6 +7248,158 @@ c_legnica = {
 
 }
 
+# c_glogow FORMERLY IN c_legnica (barony b_glogow became its own county; history copied from c_legnica)
+c_glogow = {
+	750.1.1 = {
+		holder = 194084
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	822.1.1 = {
+		holder = 82291
+	}
+	864.1.1 = {
+		holder = 82293
+	}
+	912.1.1 = {
+		holder = 82294
+	}
+	914.1.1 = {
+		holder = 82297
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82300
+	}
+	965.1.1 = {
+		holder = 82301
+	}
+	985.1.1 = {
+		holder = 82302
+	}
+	1020.1.1 = {
+		holder = 82303
+	}
+	1060.11.28 = {
+		holder = 96093
+	}
+	1116.1.1 = {
+		holder = 96094
+	}
+	1153.4.16 = {
+		holder = 96096
+	}
+	1163.1.1 = {
+		holder = 221530
+	}
+	1177.1.1 = {
+		holder = 125943 # Konrad Laskonogi, duke of Glogow
+		liege = "d_lower_silesia" # granted by his brother
+	}
+	1190.1.1 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1238.3.19 = {
+		holder = 125905
+	}
+	1241.4.9 = {
+		holder = 471734
+	}
+	1248.1.1 = {
+		holder = 125910
+	}
+	1274.8.6 = {
+		holder = 125912
+	}
+	1309.12.3 = {
+		holder = 125913
+	}
+
+}
+
+# c_sadowel FORMERLY IN c_legnica (barony b_sadowel became its own county; history copied from c_legnica)
+c_sadowel = {
+	750.1.1 = {
+		holder = 194084
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	822.1.1 = {
+		holder = 82291
+	}
+	864.1.1 = {
+		holder = 82293
+	}
+	912.1.1 = {
+		holder = 82294
+	}
+	914.1.1 = {
+		holder = 82297
+	}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	942.1.1 = {
+		holder = 82300
+	}
+	965.1.1 = {
+		holder = 82301
+	}
+	985.1.1 = {
+		holder = 82302
+	}
+	1020.1.1 = {
+		holder = 82303
+	}
+	1060.11.28 = {
+		holder = 96093
+	}
+	1116.1.1 = {
+		holder = 96094
+	}
+	1153.4.16 = {
+		holder = 96096
+	}
+	1163.1.1 = {
+		holder = 221530
+	}
+	1177.1.1 = {
+		holder = 125943 # Konrad Laskonogi, duke of Glogow
+		liege = "d_lower_silesia" # granted by his brother
+	}
+	1190.1.1 = {
+		holder = 221530
+	}
+	1201.12.7 = {
+		holder = 221537
+	}
+	1238.3.19 = {
+		holder = 125905
+	}
+	1241.4.9 = {
+		holder = 471734
+	}
+	1248.1.1 = {
+		holder = 125910
+	}
+	1274.8.6 = {
+		holder = 125912
+	}
+	1309.12.3 = {
+		holder = 125913
+	}
+
+}
+
 
 d_kuyavia = {
 	###Proto-Polish tribes
@@ -2603,6 +7472,120 @@ c_kujawy = {
 	}
 }
 
+# c_wloclawek FORMERLY IN c_kujawy (barony b_wloclawek became its own county; history copied from c_kujawy)
+c_wloclawek = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302064
+	}
+	#888.12.26 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 764	#Wladyslaw I Herman
+		liege = d_kuyavia
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+	1177.4.21 = {
+		holder = 221520	# Kazimierz II the Just
+	}
+}
+
+# c_inowroclaw FORMERLY IN c_kujawy (barony b_inowroclaw became its own county; history copied from c_kujawy)
+c_inowroclaw = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302064
+	}
+	#888.12.26 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 764	#Wladyslaw I Herman
+		liege = d_kuyavia
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+	1177.4.21 = {
+		holder = 221520	# Kazimierz II the Just
+	}
+}
+
+# c_bydgoszcz FORMERLY IN c_kujawy (barony b_bydgoszcz became its own county; history copied from c_kujawy)
+c_bydgoszcz = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302064
+	}
+	#888.12.26 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 764	#Wladyslaw I Herman
+		liege = d_kuyavia
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+	1177.4.21 = {
+		holder = 221520	# Kazimierz II the Just
+	}
+}
+
 c_dobrzynska = {
 	###Proto-Polish tribes
 	500.1.1 = {
@@ -2633,7 +7616,106 @@ c_dobrzynska = {
 	}
 }
 
+# c_michalowo FORMERLY IN c_dobrzynska (barony b_michalowo became its own county; history copied from c_dobrzynska)
+c_michalowo = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302064
+	}
+	#888.12.26 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 302004	#Mieszko, Boleslaw & Wladyslaw's brother
+		liege = k_poland
+	}
+	1065.1.28 = {
+		holder = 764	#Wladyslaw I Herman
+		liege = d_kuyavia
+	}
+	1173.1.1 = {
+		holder = 125975 # Leszek, Duke of Masovia
+	}
+}
+
 c_leczycka = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302065
+	}
+	#912.8.23 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 764	#Wladyslaw I Herman
+		liege = d_kuyavia
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+	1177.4.21 = {
+		holder = 221520	# Kazimierz II the Just
+	}
+}
+
+# c_lodz FORMERLY IN c_leczycka (barony b_lodz became its own county; history copied from c_leczycka)
+c_lodz = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302065
+	}
+	#912.8.23 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 764	#Wladyslaw I Herman
+		liege = d_kuyavia
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+	1177.4.21 = {
+		holder = 221520	# Kazimierz II the Just
+	}
+}
+
+# c_klodawa FORMERLY IN c_leczycka (barony b_klodawa became its own county; history copied from c_leczycka)
+c_klodawa = {
 	###Proto-Polish tribes
 	500.1.1 = {
 		liege = 0
@@ -2700,8 +7782,177 @@ c_sieradzka = {
 	}
 }
 
+# c_piotrkow FORMERLY IN c_sieradzka (barony b_piotrkow became its own county; history copied from c_sieradzka)
+c_piotrkow = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302065
+	}
+	#912.8.23 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 764	#Wladyslaw I Herman
+		liege = d_kuyavia
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+	1177.4.21 = {
+		holder = 221520	# Kazimierz II the Just
+	}
+}
+
+# c_przedborz FORMERLY IN c_sieradzka (barony b_przedborz became its own county; history copied from c_sieradzka)
+c_przedborz = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302065
+	}
+	#912.8.23 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 764	#Wladyslaw I Herman
+		liege = d_kuyavia
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+	1177.4.21 = {
+		holder = 221520	# Kazimierz II the Just
+	}
+}
+
+# c_radomsko FORMERLY IN c_sieradzka (barony b_radomsko became its own county; history copied from c_sieradzka)
+c_radomsko = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302065
+	}
+	#912.8.23 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 764	#Wladyslaw I Herman
+		liege = d_kuyavia
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+	1177.4.21 = {
+		holder = 221520	# Kazimierz II the Just
+	}
+}
+
+# c_uniejow FORMERLY IN c_sieradzka (barony b_uniejow became its own county; history copied from c_sieradzka)
+c_uniejow = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302065
+	}
+	#912.8.23 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 764	#Wladyslaw I Herman
+		liege = d_kuyavia
+	}
+	1102.6.4 = {
+		holder = 170108	#Zbigniew
+	}
+	
+	1107.4.1 = {
+		holder = 221515	#Boleslaw III Wrymouth
+	}
+	1177.4.21 = {
+		holder = 221520	# Kazimierz II the Just
+	}
+}
+
 
 c_wielunska = {
+	###Proto-Polish tribes
+	500.1.1 = {
+		liege = 0
+		government = tribal_government
+	}
+	867.1.1 = {
+		holder = 302065
+	}
+	#912.8.23 = {
+	#	holder = 0
+	#}
+	935.1.1 = {
+		government = feudal_government	#Ahistorical, just for ease of bookmarks.
+	}
+	
+	###Kazimierz I's succession
+	1058.11.28 = {
+		holder = 302004	#Mieszko, Boleslaw & Wladyslaw's brother
+		liege = k_poland
+	}
+	1065.1.28 = {
+		holder = 762	#Boleslaw II the Bold
+	}
+	1066.1.1 = {
+		holder = 82257
+	}
+	1163.1.1 = {
+		holder = 221530 # Boleslaw the Tall
+	}
+}
+
+# c_grabow FORMERLY IN c_wielunska (barony b_grabow became its own county; history copied from c_wielunska)
+c_grabow = {
 	###Proto-Polish tribes
 	500.1.1 = {
 		liege = 0

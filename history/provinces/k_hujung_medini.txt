@@ -65,10 +65,16 @@
 }
 ####b_MAL_Saiburi
 11415 = { #MAL_SAIBURI
-	holding = none
+	# culture/faith/rite copied from the capital of c_MAL_patani (barony became its own county)
+	culture = malay
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ####b_MAL_Menara
 11413 = { #MAL_MENARA
+	# culture/faith/rite copied from the capital of c_MAL_patani (barony became its own county)
+	culture = malay
+	rite = shaivism
 	holding = city_holding
 
 	867.1.1 = {
@@ -182,6 +188,9 @@
 }
 ####b_MAL_Dungun
 11411 = { #MAL_DUNGUN
+	# culture/faith/rite copied from the capital of c_MAL_kelantan (barony became its own county)
+	culture = senoi
+	rite = shaivism
 	holding = city_holding
 
 	867.1.1 = {
@@ -225,7 +234,10 @@
 }
 ####b_MAL_Tinggano
 11410 = { #MAL_TINGGANO
-	holding = none
+	# culture/faith/rite copied from the capital of c_MAL_kelantan (barony became its own county)
+	culture = senoi
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ###c_MAL_kedah
 ####b_MAL_Kedah
@@ -337,10 +349,16 @@
 }
 ####b_MAL_Terang
 11416 = { #MAL_TERANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_MAL_kedah (barony became its own county)
+	culture = malay
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ####b_MAL_Bujang
 11418 = { #MAL_BUJANG
+	# culture/faith/rite copied from the capital of c_MAL_kedah (barony became its own county)
+	culture = malay
+	rite = shaivism
 	holding = city_holding
 
 	867.1.1 = {
@@ -386,6 +404,9 @@
 }
 ####b_MAL_Bukit_Batu_Pahat
 11419 = { #MAL_BUKIT_BATU_PAHAT
+	# culture/faith/rite copied from the capital of c_MAL_kedah (barony became its own county)
+	culture = malay
+	rite = shaivism
 	holding = church_holding
 
 	867.1.1 = {
@@ -546,11 +567,17 @@
 }
 ####b_THAI_Kanchanadit
 11425 = { #THAI_KANCHANADIT
-	holding = none
+	# culture/faith/rite copied from the capital of c_THAI_tambralinga (barony became its own county)
+	culture = malay
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ####b_THAI_Mardelang
 11423 = { #THAI_MARDELANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_THAI_tambralinga (barony became its own county)
+	culture = malay
+	rite = shaivism
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
 		holding = church_holding
@@ -594,6 +621,9 @@
 }
 ####b_THAI_Trang
 11426 = { #THAI_TRANG
+	# culture/faith/rite copied from the capital of c_THAI_tambralinga (barony became its own county)
+	culture = malay
+	rite = shaivism
 	holding = city_holding
 
 	867.1.1 = {
@@ -760,6 +790,9 @@
 }
 ####b_THAI_Takua_Pa
 11428 = { #THAI_TAKUA_PA
+	# culture/faith/rite copied from the capital of c_THAI_takua_pa (barony became its own county)
+	culture = malay
+	rite = shaivism
 	holding = city_holding
 
 	867.1.1 = {
@@ -813,11 +846,17 @@
 }
 ####b_THAI_Ranang
 11430 = { #THAI_RANANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_THAI_takua_pa (barony became its own county)
+	culture = malay
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ####b_THAI_Gerbi
 11427 = { #THAI_GERBI
-	holding = none
+	# culture/faith/rite copied from the capital of c_THAI_takua_pa (barony became its own county)
+	culture = malay
+	rite = shaivism
+	holding = castle_holding # formerly empty
 
 	1066.1.1 = {
 		holding = church_holding
@@ -915,15 +954,24 @@
 }
 ####b_MAL_Inderapura
 11407 = { #MAL_INDERAPURA
-	holding = none
+	# culture/faith/rite copied from the capital of c_MAL_pahang (barony became its own county)
+	culture = senoi
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_MAL_Kiuli
 11405 = { #MAL_KIULI
-	holding = none
+	# culture/faith/rite copied from the capital of c_MAL_pahang (barony became its own county)
+	culture = senoi
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_MAL_Saimwang
 11409 = { #MAL_SAIMWANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_MAL_pahang (barony became its own county)
+	culture = senoi
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_MAL_gelanggi
 ####b_MAL_Gelanggi
@@ -980,6 +1028,9 @@
 }
 ####b_MAL_Muar
 11403 = { #MAL_MUAR
+	# culture/faith/rite copied from the capital of c_MAL_gelanggi (barony became its own county)
+	culture = senoi
+	rite = mahayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1018,11 +1069,17 @@
 }
 ####b_MAL_Endau
 11400 = { #MAL_ENDAU
-	holding = none
+	# culture/faith/rite copied from the capital of c_MAL_gelanggi (barony became its own county)
+	culture = senoi
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_MAL_Kundur
 11401 = { #MAL_KUNDUR
-	holding = none
+	# culture/faith/rite copied from the capital of c_MAL_gelanggi (barony became its own county)
+	culture = senoi
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_MAL_johor
 ####b_MAL_Tumasik
@@ -1074,11 +1131,17 @@
 }
 ####b_MAL_Johor
 11398 = { #MAL_JOHOR
-	holding = none
+	# culture/faith/rite copied from the capital of c_MAL_johor (barony became its own county)
+	culture = senoi
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ####b_MAL_Penawar
 11399 = { #MAL_PENAWAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_MAL_johor (barony became its own county)
+	culture = senoi
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_riau
 ####b_riau
@@ -1142,7 +1205,10 @@
 }
 ####b_siantan
 9681 = { #SIANTAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_riau (barony became its own county)
+	culture = malay
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 ###c_MAL_gangganegara
 ####b_MAL_Beruas
@@ -1204,11 +1270,17 @@
 }
 ####b_MAL_Kelang
 11421 = { #MAL_KELANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_MAL_gangganegara (barony became its own county)
+	culture = malay
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ####b_MAL_Sungei_Ujong
 11422 = { #MAL_SUNGEI_UJONG
-	holding = none
+	# culture/faith/rite copied from the capital of c_MAL_gangganegara (barony became its own county)
+	culture = malay
+	rite = shaivism
+	holding = castle_holding # formerly empty
 }
 ###c_MAL_semantan
 ####b_MAL_Semantan
@@ -1268,7 +1340,10 @@
 }
 ####b_MAL_Segamat
 11404 = { #MAL_SEGAMAT
-	holding = none
+	# culture/faith/rite copied from the capital of c_MAL_semantan (barony became its own county)
+	culture = senoi
+	rite = mahayana
+	holding = castle_holding # formerly empty
 }
 #k_malayadvipa
 ##d_handumans
@@ -1331,7 +1406,10 @@
 }
 ####b_muot
 9676 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_nakkavaram (barony became its own county)
+	culture = nakkavaram
+	rite = bilikuism
+	holding = castle_holding # formerly empty
 }
 ###c_andamans
 ####b_marakele
@@ -1373,9 +1451,15 @@
 }
 ####b_onge
 1468 = {
-	holding = none
+	# culture/faith/rite copied from the capital of c_andamans (barony became its own county)
+	culture = nakkavaram
+	rite = bilikuism
+	holding = castle_holding # formerly empty
 }
 ####b_diglipur
 12848 = {
-		holding = none
+	# culture/faith/rite copied from the capital of c_andamans (barony became its own county)
+	culture = nakkavaram
+	rite = bilikuism
+		holding = castle_holding # formerly empty
 }

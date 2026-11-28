@@ -442,6 +442,9 @@
 }
 ####b_bidar
 1158 = { #BIDAR
+	# culture/faith/rite copied from the capital of c_kalyani (barony became its own county)
+	culture = kannada
+	rite = digambara
 
 	# County Title
 	#title = c_bidar
@@ -475,6 +478,7 @@
 	}
 
 	1066.1.1 = {
+		rite = shaivism
 		districts = {
 			district = {
 				type = city_holding_district
@@ -522,6 +526,8 @@
 ###c_srirangapatna
 ####b_srirangapatna
 1196 = { #SRIRANGAPATNA
+	# culture/faith/rite copied from the capital of c_srirangapatna (barony became its own county)
+	culture = kannada
 	rite = yapaniya
 
 	# County Title
@@ -815,6 +821,9 @@
 }
 ####b_kudalasangama
 1202 = { #KUDALASANGAMA
+	# culture/faith/rite copied from the capital of c_vatapi (barony became its own county)
+	culture = kannada
+	rite = shaivism
 
 	# County Title
 	#title = c_kudalasangama
@@ -977,6 +986,8 @@
 ###c_kalyani
 ####b_manyakheta
 1210 = { #MANYAKHETA
+	# culture/faith/rite copied from the capital of c_kalyani (barony became its own county)
+	culture = kannada
 	rite = digambara
 
 	# County Title
@@ -1188,11 +1199,16 @@
 }
 ####b_seringapatam
 7849 = { #SERINGAPATAM
-	holding = none
+	# culture/faith/rite copied from the capital of c_talakad (barony became its own county)
+	culture = kannada
+	rite = digambara
+	holding = castle_holding # formerly empty
 }
 ###c_srirangapatna
 ####b_nandagiri
 1217 = { #NANDAGIRI
+	# culture/faith/rite copied from the capital of c_srirangapatna (barony became its own county)
+	culture = kannada
 	rite = yapaniya
 
 	# County Title
@@ -1266,6 +1282,8 @@
 ###c_idatarainadu
 ####b_alampur
 1218 = { #ALAMPUR
+	# culture/faith/rite copied from the capital of c_idatarainadu (barony became its own county)
+	culture = kannada
 	rite = shaivism
 
 	# County Title
@@ -1439,6 +1457,8 @@
 ###c_talakad
 ####b_mercara
 7847 = { #MERCARA
+	# culture/faith/rite copied from the capital of c_talakad (barony became its own county)
+	culture = kannada
 	rite = yapaniya
 
 	# County Title
@@ -1510,6 +1530,9 @@
 }
 ####b_moyar
 7848 = { #MOYAR
+	# culture/faith/rite copied from the capital of c_talakad (barony became its own county)
+	culture = kannada
+	rite = digambara
 
 	# County Title
 	#title = c_talakad
@@ -1666,6 +1689,9 @@
 }
 ####b_shringeri
 7851 = { #SHRINGERI
+	# culture/faith/rite copied from the capital of c_banavasi (barony became its own county)
+	culture = kannada
+	rite = shaivism
 
 	# County Title
 	#title = c_uchangidurga
@@ -1738,6 +1764,9 @@
 }
 ####b_arka
 7852 = { #ARKA
+	# culture/faith/rite copied from the capital of c_banavasi (barony became its own county)
+	culture = kannada
+	rite = shaivism
 
 	# County Title
 	#title = c_uchangidurga
@@ -1804,6 +1833,9 @@
 }
 ####b_kudala
 7853 = { #KUDALA
+	# culture/faith/rite copied from the capital of c_banavasi (barony became its own county)
+	culture = kannada
+	rite = shaivism
 
 	# County Title
 	#title = c_uchangidurga
@@ -1825,6 +1857,8 @@
 ###c_gutti
 ####b_kandanavolu
 7854 = { #KANDANAVOLU
+	# culture/faith/rite copied from the capital of c_gutti (barony became its own county)
+	culture = telugu
 	rite = shaivism
 
 	# County Title
@@ -1979,6 +2013,8 @@
 ###c_gutti
 ####b_adavani
 7856 = { #ADAVANI
+	# culture/faith/rite copied from the capital of c_gutti (barony became its own county)
+	culture = telugu
 	rite = shaivism
 
 	# County Title
@@ -2126,6 +2162,8 @@
 ###c_adoni
 ####b_vijayanagara
 7858 = { #VIJAYANAGARA
+	# culture/faith/rite copied from the capital of c_adoni (barony became its own county)
+	culture = kannada
 	rite = shaivism
 
 	# County Title
@@ -2213,6 +2251,9 @@
 }
 ####b_kampili
 7859 = { #KAMPILI
+	# culture/faith/rite copied from the capital of c_adoni (barony became its own county)
+	culture = kannada
+	rite = shaivism
 
 	# County Title
 	#title = c_uchangidurga
@@ -2277,6 +2318,8 @@
 ###c_parivi
 ####b_nidugallu
 7860 = { #NIDUGALLU
+	# culture/faith/rite copied from the capital of c_parivi (barony became its own county)
+	culture = kannada
 	rite = shaivism
 
 	# County Title
@@ -2323,6 +2366,7 @@
 	}
 
 	1178.1.1 = {
+		rite = shaivism
 		districts = {
 			district = {
 				type = city_holding_district
@@ -2342,6 +2386,8 @@
 ###c_uchangidurga
 ####b_basavapattana
 7861 = { #BASAVAPATTANA
+	# culture/faith/rite copied from the capital of c_uchangidurga (barony became its own county)
+	culture = kannada
 	rite = shaivism
 
 	# County Title
@@ -2407,6 +2453,8 @@
 ###c_parivi
 ####b_hemavati
 7862 = { #HEMAVATI
+	# culture/faith/rite copied from the capital of c_parivi (barony became its own county)
+	culture = kannada
 	rite = shaivism
 
 	# County Title
@@ -2456,6 +2504,7 @@
 	}
 
 	1178.1.1 = {
+		rite = shaivism
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -2478,6 +2527,8 @@
 ###c_uchangidurga
 ####b_honnavalli
 7863 = { #HONNAVALLI
+	# culture/faith/rite copied from the capital of c_uchangidurga (barony became its own county)
+	culture = kannada
 	rite = digambara
 
 	# County Title
@@ -2647,6 +2698,8 @@
 ###c_srirangapatna
 ####b_belapura
 7865 = { #BELAPURA
+	# culture/faith/rite copied from the capital of c_srirangapatna (barony became its own county)
+	culture = kannada
 	rite = yapaniya
 
 	# County Title
@@ -2670,6 +2723,8 @@
 ###c_mahishaka
 ####b_shravana_belgola
 7866 = { #SHRAVANA_BELGOLA
+	# culture/faith/rite copied from the capital of c_mahishaka (barony became its own county)
+	culture = kannada
 	rite = yapaniya
 
 	# County Title
@@ -2739,6 +2794,9 @@
 }
 ####b_sosavur
 7867 = { #SOSAVUR
+	# culture/faith/rite copied from the capital of c_mahishaka (barony became its own county)
+	culture = kannada
+	rite = digambara
 
 	# County Title
 	#title = c_dwarasamudra
@@ -2800,6 +2858,7 @@
 	}
 
 	1178.1.1 = {
+		rite = shaivism
 		districts = {
 			district = {
 				type = temple_holding_district
@@ -2824,6 +2883,8 @@
 ###c_vatapi
 ####b_belgaum
 7870 = { #BELGAUM
+	# culture/faith/rite copied from the capital of c_vatapi (barony became its own county)
+	culture = kannada
 	rite = digambara
 
 	# County Title
@@ -2902,6 +2963,9 @@
 }
 ####b_keladi
 7871 = { #KELADI
+	# culture/faith/rite copied from the capital of c_vatapi (barony became its own county)
+	culture = kannada
+	rite = shaivism
 
 	# County Title
 	#title = c_vatapi
@@ -2924,6 +2988,8 @@
 ###c_vaijayanti
 ####b_hubli
 7872 = { #HUBLI
+	# culture/faith/rite copied from the capital of c_vaijayanti (barony became its own county)
+	culture = kannada
 	rite = shaivism
 
 	# County Title
@@ -2994,6 +3060,9 @@
 }
 ####b_hangal
 7873 = { #HANGAL
+	# culture/faith/rite copied from the capital of c_vaijayanti (barony became its own county)
+	culture = kannada
+	rite = shaivism
 
 	# County Title
 	#title = c_banavasi
@@ -3159,6 +3228,9 @@
 }
 ####b_vankapura
 7875 = { #VANKAPURA
+	# culture/faith/rite copied from the capital of c_koppam (barony became its own county)
+	culture = kannada
+	rite = shaivism
 
 	# County Title
 	#title = c_banavasi
@@ -3227,6 +3299,9 @@
 }
 ####b_anegandi
 7876 = { #ANEGANDI
+	# culture/faith/rite copied from the capital of c_koppam (barony became its own county)
+	culture = kannada
+	rite = shaivism
 
 	# County Title
 	#title = c_banavasi
@@ -3310,6 +3385,8 @@
 ###c_idatarainadu
 ####b_mushangi
 7877 = { #MUSHANGI
+	# culture/faith/rite copied from the capital of c_idatarainadu (barony became its own county)
+	culture = kannada
 	rite = digambara
 
 	# County Title
@@ -3381,6 +3458,9 @@
 }
 ####b_raichur
 7878 = { #RAICHUR
+	# culture/faith/rite copied from the capital of c_idatarainadu (barony became its own county)
+	culture = kannada
+	rite = shaivism
 
 	# County Title
 	#title = c_idatarainadu
@@ -3404,6 +3484,8 @@
 ###c_taradavadi
 ####b_vijayapura_bis
 7885 = { #VIJAYAPURA_BIS
+	# culture/faith/rite copied from the capital of c_taradavadi (barony became its own county)
+	culture = kannada
 	rite = shaivism
 
 	# County Title
@@ -3486,6 +3568,9 @@
 ###c_sagar
 ####b_bagavi
 7886 = {
+	# culture/faith/rite copied from the capital of c_sagar (barony became its own county)
+	culture = kannada
+	rite = smartism
 	holding = city_holding
 	867.1.1 = {
 		districts = {
@@ -3533,6 +3618,9 @@
 }
 ####b_kembavi
 7887 = { #KEMBAVI
+	# culture/faith/rite copied from the capital of c_sagar (barony became its own county)
+	culture = kannada
+	rite = smartism
 
 	# County Title
 	#title = c_sagar
@@ -3616,6 +3704,8 @@
 ###c_kalyani
 ####b_gulbarga
 7901 = { #GULBARGA
+	# culture/faith/rite copied from the capital of c_kalyani (barony became its own county)
+	culture = kannada
 	rite = digambara
 
 	# County Title

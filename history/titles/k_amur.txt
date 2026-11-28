@@ -29,7 +29,97 @@ c_eman_boli = {
 	}
 }
 
+# c_fic_eman_nanshuian FORMERLY IN c_eman_boli (barony b_fic_eman_nanshuian became its own county; history copied from c_eman_boli)
+c_fic_eman_nanshuian = {
+	867.1.1 = {
+		holder = mohe_boli_01_fic	#fictional
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_boli_10_fic	#fictional
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_boli_20_fic	#fictional
+		liege = d_eman_boli
+	}
+}
+
+# c_fic_eman_alimenan FORMERLY IN c_eman_boli (barony b_fic_eman_alimenan became its own county; history copied from c_eman_boli)
+c_fic_eman_alimenan = {
+	867.1.1 = {
+		holder = mohe_boli_01_fic	#fictional
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_boli_10_fic	#fictional
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_boli_20_fic	#fictional
+		liege = d_eman_boli
+	}
+}
+
+# c_fic_eman_khorhe FORMERLY IN c_eman_boli (barony b_fic_eman_khorhe became its own county; history copied from c_eman_boli)
+c_fic_eman_khorhe = {
+	867.1.1 = {
+		holder = mohe_boli_01_fic	#fictional
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_boli_10_fic	#fictional
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_boli_20_fic	#fictional
+		liege = d_eman_boli
+	}
+}
+
 c_eman_molihewen = {
+	867.1.1 = {
+		holder = mohe_molihewen_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_molihewen_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_molihewen_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_shangkhor FORMERLY IN c_eman_molihewen (barony b_fic_eman_shangkhor became its own county; history copied from c_eman_molihewen)
+c_fic_eman_shangkhor = {
+	867.1.1 = {
+		holder = mohe_molihewen_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_molihewen_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_molihewen_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_heishanan FORMERLY IN c_eman_molihewen (barony b_fic_eman_heishanan became its own county; history copied from c_eman_molihewen)
+c_fic_eman_heishanan = {
+	867.1.1 = {
+		holder = mohe_molihewen_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_molihewen_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_molihewen_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_bolon FORMERLY IN c_eman_molihewen (barony b_fic_eman_bolon became its own county; history copied from c_eman_molihewen)
+c_fic_eman_bolon = {
 	867.1.1 = {
 		holder = mohe_molihewen_01_fic	#fictional
 	}
@@ -57,7 +147,67 @@ c_eman_mohean = {
 	}
 }
 
+# c_fic_eman_wuguijiang FORMERLY IN c_eman_mohean (barony b_fic_eman_wuguijiang became its own county; history copied from c_eman_mohean)
+c_fic_eman_wuguijiang = {
+	867.1.1 = {
+		holder = mohe_mohewan_01_fic	#fictional
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_boli_12_fic	#fictional
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_boli_20_fic	#fictional
+		liege = d_eman_boli
+	}
+}
+
+# c_fic_eman_yemanshui FORMERLY IN c_eman_mohean (barony b_fic_eman_yemanshui became its own county; history copied from c_eman_mohean)
+c_fic_eman_yemanshui = {
+	867.1.1 = {
+		holder = mohe_mohewan_01_fic	#fictional
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_boli_12_fic	#fictional
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_boli_20_fic	#fictional
+		liege = d_eman_boli
+	}
+}
+
 c_eman_choripi = {
+	867.1.1 = {
+		holder = mohe_choripi_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_choripi_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_choripi_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_uada_alin FORMERLY IN c_eman_choripi (barony b_fic_eman_uada_alin became its own county; history copied from c_eman_choripi)
+c_fic_eman_uada_alin = {
+	867.1.1 = {
+		holder = mohe_choripi_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_choripi_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_choripi_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_kuru FORMERLY IN c_eman_choripi (barony b_fic_eman_kuru became its own county; history copied from c_eman_choripi)
+c_fic_eman_kuru = {
 	867.1.1 = {
 		holder = mohe_choripi_01_fic	#fictional
 	}
@@ -85,7 +235,65 @@ c_eman_yerenhe = {
 	}
 }
 
+# c_fic_eman_elejiang FORMERLY IN c_eman_yerenhe (barony b_fic_eman_elejiang became its own county; history copied from c_eman_yerenhe)
+c_fic_eman_elejiang = {
+	867.1.1 = {
+		holder = mohe_yerenhe_01_fic	#fictional
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_hailanshui_10_fic	#fictional
+		liege = 0
+	}
+	1178.1.1 = {
+		holder = jurchen_hailanshui_20_fic	#fictional
+		liege = e_jin
+	}
+}
+
+# c_fic_eman_bixinshang FORMERLY IN c_eman_yerenhe (barony b_fic_eman_bixinshang became its own county; history copied from c_eman_yerenhe)
+c_fic_eman_bixinshang = {
+	867.1.1 = {
+		holder = mohe_yerenhe_01_fic	#fictional
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_hailanshui_10_fic	#fictional
+		liege = 0
+	}
+	1178.1.1 = {
+		holder = jurchen_hailanshui_20_fic	#fictional
+		liege = e_jin
+	}
+}
+
 c_eman_wuguihai = {
+	867.1.1 = {
+		holder = mohe_wuguihai_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_wuguihai_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_wuguihai_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_shuishanpu FORMERLY IN c_eman_wuguihai (barony b_fic_eman_shuishanpu became its own county; history copied from c_eman_wuguihai)
+c_fic_eman_shuishanpu = {
+	867.1.1 = {
+		holder = mohe_wuguihai_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_wuguihai_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_wuguihai_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_xiaoheijiang FORMERLY IN c_eman_wuguihai (barony b_fic_eman_xiaoheijiang became its own county; history copied from c_eman_wuguihai)
+c_fic_eman_xiaoheijiang = {
 	867.1.1 = {
 		holder = mohe_wuguihai_01_fic	#fictional
 	}
@@ -109,7 +317,46 @@ c_eman_heishuiyang = {
 	}
 }
 
+# c_fic_eman_senkele FORMERLY IN c_eman_heishuiyang (barony b_fic_eman_senkele became its own county; history copied from c_eman_heishuiyang)
+c_fic_eman_senkele = {
+	867.1.1 = {
+		holder = mohe_heishuiyang_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_heishuiyang_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_heishuiyang_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_melersuki FORMERLY IN c_eman_heishuiyang (barony b_fic_eman_melersuki became its own county; history copied from c_eman_heishuiyang)
+c_fic_eman_melersuki = {
+	867.1.1 = {
+		holder = mohe_heishuiyang_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_heishuiyang_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_heishuiyang_20_fic	#fictional
+	}
+}
+
 c_eman_beihean = {
+	867.1.1 = {
+		holder = mohe_beihean_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_beihean_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_beihean_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_silbaki FORMERLY IN c_eman_beihean (barony b_fic_eman_silbaki became its own county; history copied from c_eman_beihean)
+c_fic_eman_silbaki = {
 	867.1.1 = {
 		holder = mohe_beihean_01_fic	#fictional
 	}
@@ -135,7 +382,63 @@ c_eman_tudali = {
 	}
 }
 
+# c_fic_eman_evoron FORMERLY IN c_eman_tudali (barony b_fic_eman_evoron became its own county; history copied from c_eman_tudali)
+c_fic_eman_evoron = {
+	867.1.1 = {
+		government = tribal_government
+		holder = nivkh_tudali_01_fic	#fictional
+	}	
+	1066.1.1 = {
+		holder = nivkh_tudali_10_fic	#fictional
+	}	
+	1178.1.1 = {
+		holder = nivkh_tudali_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_bureya FORMERLY IN c_eman_tudali (barony b_fic_eman_bureya became its own county; history copied from c_eman_tudali)
+c_fic_eman_bureya = {
+	867.1.1 = {
+		government = tribal_government
+		holder = nivkh_tudali_01_fic	#fictional
+	}	
+	1066.1.1 = {
+		holder = nivkh_tudali_10_fic	#fictional
+	}	
+	1178.1.1 = {
+		holder = nivkh_tudali_20_fic	#fictional
+	}
+}
+
 c_eman_yam_alin = {
+	867.1.1 = {
+		government = tribal_government
+		holder = nivkh_yamalin_01_fic	#fictional
+	}	
+	1066.1.1 = {
+		holder = nivkh_yamalin_10_fic	#fictional
+	}	
+	1178.1.1 = {
+		holder = nivkh_yamalin_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_imelen FORMERLY IN c_eman_yam_alin (barony b_fic_eman_imelen became its own county; history copied from c_eman_yam_alin)
+c_fic_eman_imelen = {
+	867.1.1 = {
+		government = tribal_government
+		holder = nivkh_yamalin_01_fic	#fictional
+	}	
+	1066.1.1 = {
+		holder = nivkh_yamalin_10_fic	#fictional
+	}	
+	1178.1.1 = {
+		holder = nivkh_yamalin_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_dusse_alin FORMERLY IN c_eman_yam_alin (barony b_fic_eman_dusse_alin became its own county; history copied from c_eman_yam_alin)
+c_fic_eman_dusse_alin = {
 	867.1.1 = {
 		government = tribal_government
 		holder = nivkh_yamalin_01_fic	#fictional
@@ -161,7 +464,49 @@ c_eman_khadul = {
 	}
 }
 
+# c_fic_eman_chayatin FORMERLY IN c_eman_khadul (barony b_fic_eman_chayatin became its own county; history copied from c_eman_khadul)
+c_fic_eman_chayatin = {
+	867.1.1 = {
+		government = tribal_government
+		holder = nivkh_khadul_01_fic	#fictional
+	}	
+	1066.1.1 = {
+		holder = nivkh_khadul_10_fic	#fictional
+	}	
+	1178.1.1 = {
+		holder = nivkh_khadul_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_henkon FORMERLY IN c_eman_khadul (barony b_fic_eman_henkon became its own county; history copied from c_eman_khadul)
+c_fic_eman_henkon = {
+	867.1.1 = {
+		government = tribal_government
+		holder = nivkh_khadul_01_fic	#fictional
+	}	
+	1066.1.1 = {
+		holder = nivkh_khadul_10_fic	#fictional
+	}	
+	1178.1.1 = {
+		holder = nivkh_khadul_20_fic	#fictional
+	}
+}
+
 c_eman_kerin = {
+	867.1.1 = {
+		government = tribal_government
+		holder = nivkh_kerin_01_fic	#fictional
+	}	
+	1066.1.1 = {
+		holder = nivkh_kerin_10_fic	#fictional
+	}	
+	1178.1.1 = {
+		holder = nivkh_kerin_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_pilda FORMERLY IN c_eman_kerin (barony b_fic_eman_pilda became its own county; history copied from c_eman_kerin)
+c_fic_eman_pilda = {
 	867.1.1 = {
 		government = tribal_government
 		holder = nivkh_kerin_01_fic	#fictional
@@ -188,6 +533,48 @@ c_eman_nurgan = {
 	}
 }
 
+# c_fic_eman_kamer FORMERLY IN c_eman_nurgan (barony b_fic_eman_kamer became its own county; history copied from c_eman_nurgan)
+c_fic_eman_kamer = {
+	867.1.1 = {
+		government = tribal_government
+		holder = nivkh_nurgan_01_fic	#fictional
+	}	
+	1066.1.1 = {
+		holder = nivkh_nurgan_10_fic	#fictional
+	}	
+	1178.1.1 = {
+		holder = nivkh_nurgan_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_ekiti FORMERLY IN c_eman_nurgan (barony b_fic_eman_ekiti became its own county; history copied from c_eman_nurgan)
+c_fic_eman_ekiti = {
+	867.1.1 = {
+		government = tribal_government
+		holder = nivkh_nurgan_01_fic	#fictional
+	}	
+	1066.1.1 = {
+		holder = nivkh_nurgan_10_fic	#fictional
+	}	
+	1178.1.1 = {
+		holder = nivkh_nurgan_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_chagal FORMERLY IN c_eman_nurgan (barony b_fic_eman_chagal became its own county; history copied from c_eman_nurgan)
+c_fic_eman_chagal = {
+	867.1.1 = {
+		government = tribal_government
+		holder = nivkh_nurgan_01_fic	#fictional
+	}	
+	1066.1.1 = {
+		holder = nivkh_nurgan_10_fic	#fictional
+	}	
+	1178.1.1 = {
+		holder = nivkh_nurgan_20_fic	#fictional
+	}
+}
+
 c_eman_amgun = {
 	867.1.1 = {
 		government = tribal_government
@@ -201,7 +588,63 @@ c_eman_amgun = {
 	}
 }
 
+# c_fic_eman_chlya FORMERLY IN c_eman_amgun (barony b_fic_eman_chlya became its own county; history copied from c_eman_amgun)
+c_fic_eman_chlya = {
+	867.1.1 = {
+		government = tribal_government
+		holder = nivkh_amgun_01_fic	#fictional
+	}	
+	1066.1.1 = {
+		holder = nivkh_amgun_10_fic	#fictional
+	}	
+	1178.1.1 = {
+		holder = nivkh_amgun_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_orel FORMERLY IN c_eman_amgun (barony b_fic_eman_orel became its own county; history copied from c_eman_amgun)
+c_fic_eman_orel = {
+	867.1.1 = {
+		government = tribal_government
+		holder = nivkh_amgun_01_fic	#fictional
+	}	
+	1066.1.1 = {
+		holder = nivkh_amgun_10_fic	#fictional
+	}	
+	1178.1.1 = {
+		holder = nivkh_amgun_20_fic	#fictional
+	}
+}
+
 c_eman_tugur = {
+	867.1.1 = {
+		government = tribal_government
+		holder = nivkh_tugur_01_fic	#fictional
+	}	
+	1066.1.1 = {
+		holder = nivkh_tugur_10_fic	#fictional
+	}	
+	1178.1.1 = {
+		holder = nivkh_tugur_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_usalgin FORMERLY IN c_eman_tugur (barony b_fic_eman_usalgin became its own county; history copied from c_eman_tugur)
+c_fic_eman_usalgin = {
+	867.1.1 = {
+		government = tribal_government
+		holder = nivkh_tugur_01_fic	#fictional
+	}	
+	1066.1.1 = {
+		holder = nivkh_tugur_10_fic	#fictional
+	}	
+	1178.1.1 = {
+		holder = nivkh_tugur_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_ymila FORMERLY IN c_eman_tugur (barony b_fic_eman_ymila became its own county; history copied from c_eman_tugur)
+c_fic_eman_ymila = {
 	867.1.1 = {
 		government = tribal_government
 		holder = nivkh_tugur_01_fic	#fictional
@@ -231,7 +674,71 @@ c_eman_murkonno = {
 	}
 }
 
+# c_fic_eman_pichan FORMERLY IN c_eman_murkonno (barony b_fic_eman_pichan became its own county; history copied from c_eman_murkonno)
+c_fic_eman_pichan = {	
+	867.1.1 = {
+		holder = mohe_murkonno_01_fic	#fictional
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_boli_11_fic	#fictional
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_boli_20_fic	#fictional
+		liege = d_eman_boli
+	}
+}
+
+# c_fic_eman_khimin FORMERLY IN c_eman_murkonno (barony b_fic_eman_khimin became its own county; history copied from c_eman_murkonno)
+c_fic_eman_khimin = {	
+	867.1.1 = {
+		holder = mohe_murkonno_01_fic	#fictional
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_boli_11_fic	#fictional
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_boli_20_fic	#fictional
+		liege = d_eman_boli
+	}
+}
+
+# c_fic_eman_chulabira FORMERLY IN c_eman_murkonno (barony b_fic_eman_chulabira became its own county; history copied from c_eman_murkonno)
+c_fic_eman_chulabira = {	
+	867.1.1 = {
+		holder = mohe_murkonno_01_fic	#fictional
+	}
+	1066.1.1 = {
+		government = tribal_government
+		holder = jurchen_boli_11_fic	#fictional
+		liege = 0
+	}
+	#JIN dynasty
+	1178.1.1 = {
+		holder = jurchen_boli_20_fic	#fictional
+		liege = d_eman_boli
+	}
+}
+
 c_eman_urmi = {
+	867.1.1 = {
+		holder = mohe_urmi_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_urmi_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_urmi_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_kirga FORMERLY IN c_eman_urmi (barony b_fic_eman_kirga became its own county; history copied from c_eman_urmi)
+c_fic_eman_kirga = {
 	867.1.1 = {
 		holder = mohe_urmi_01_fic	#fictional
 	}
@@ -255,7 +762,59 @@ c_eman_vanda = {
 	}
 }
 
+# c_fic_eman_konnovanda FORMERLY IN c_eman_vanda (barony b_fic_eman_konnovanda became its own county; history copied from c_eman_vanda)
+c_fic_eman_konnovanda = {
+	867.1.1 = {
+		holder = mohe_vanda_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_vanda_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_vanda_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_hulavanda FORMERLY IN c_eman_vanda (barony b_fic_eman_hulavanda became its own county; history copied from c_eman_vanda)
+c_fic_eman_hulavanda = {
+	867.1.1 = {
+		holder = mohe_vanda_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_vanda_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_vanda_20_fic	#fictional
+	}
+}
+
 c_eman_nimen = {
+	867.1.1 = {
+		holder = mohe_nimen_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_nimen_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_nimen_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_hara FORMERLY IN c_eman_nimen (barony b_fic_eman_hara became its own county; history copied from c_eman_nimen)
+c_fic_eman_hara = {
+	867.1.1 = {
+		holder = mohe_nimen_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_nimen_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_nimen_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_oronmu FORMERLY IN c_eman_nimen (barony b_fic_eman_oronmu became its own county; history copied from c_eman_nimen)
+c_fic_eman_oronmu = {
 	867.1.1 = {
 		holder = mohe_nimen_01_fic	#fictional
 	}
@@ -281,6 +840,32 @@ c_eman_turma = {
 	}
 }
 
+# c_fic_eman_uroure FORMERLY IN c_eman_turma (barony b_fic_eman_uroure became its own county; history copied from c_eman_turma)
+c_fic_eman_uroure = {	
+	867.1.1 = {
+		holder = mohe_bureya_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_bureya_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_bureya_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_molamu FORMERLY IN c_eman_turma (barony b_fic_eman_molamu became its own county; history copied from c_eman_turma)
+c_fic_eman_molamu = {	
+	867.1.1 = {
+		holder = mohe_bureya_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_bureya_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_bureya_20_fic	#fictional
+	}
+}
+
 c_eman_birija = {
 	867.1.1 = {
 		holder = mohe_birija_01_fic	#fictional
@@ -293,7 +878,33 @@ c_eman_birija = {
 	}
 }
 
+# c_fic_eman_birigugda FORMERLY IN c_eman_birija (barony b_fic_eman_birigugda became its own county; history copied from c_eman_birija)
+c_fic_eman_birigugda = {
+	867.1.1 = {
+		holder = mohe_birija_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_birija_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_birija_20_fic	#fictional
+	}
+}
+
 c_eman_urehokto = {
+	867.1.1 = {
+		holder = mohe_urehokto_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = mohe_urehokto_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = mohe_urehokto_20_fic	#fictional
+	}
+}
+
+# c_fic_eman_kulikansiggu FORMERLY IN c_eman_urehokto (barony b_fic_eman_kulikansiggu became its own county; history copied from c_eman_urehokto)
+c_fic_eman_kulikansiggu = {
 	867.1.1 = {
 		holder = mohe_urehokto_01_fic	#fictional
 	}

@@ -16,15 +16,24 @@
 }
 ####b_obchikanak
 7430 = { #OBCHIKANAK (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_ob (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_berd
 7428 = { #BERD (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_ob (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_inia
 7429 = { #INIA (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_ob (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_biia
 ####b_biia
@@ -40,11 +49,25 @@
 }
 ####b_chumych
 7413 = { #CHUMYCH (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_biia (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1227.1.1 = {
+		culture = mongol
+		rite = tengri_pagan
+	}
 }
 ####b_yeshil_chumych
 7414 = { #YESHIL_CHUMYCH (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_biia (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1227.1.1 = {
+		culture = mongol
+		rite = tengri_pagan
+	}
 }
 ###c_torema
 ####b_torema
@@ -56,11 +79,17 @@
 }
 ####b_iaya
 7425 = { #IAYA (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_torema (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_kalym
 7424 = { #KALYM (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_torema (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_sorok
 ####b_sorok
@@ -78,11 +107,17 @@
 }
 ####b_our
 7423 = { #OUR (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_sorok (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_kara_chumych
 7420 = { #KARA_CHUMYCH (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_sorok (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_kyin
 ####b_kyin
@@ -94,11 +129,17 @@
 }
 ####b_mus_tagh
 7418 = { #MUS_TAGH (Fictional, based on local mountain)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kyin (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_bilbe
 7417 = { #BILBE (Fictional, based on local mountain)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kyin (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_aley
 ###c_aley
@@ -111,15 +152,24 @@
 }
 ####b_poperech
 7403 = { #POPERECH (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_aley (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_charych
 7407 = { #CHARYCH (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_aley (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_anyu
 7408 = { #ANYU (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_aley (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_kondoma
 ####b_kondoma
@@ -131,11 +181,17 @@
 }
 ####b_sary_chumych
 7415 = { #SARY_CHUMYCH (Fictional, based on river Chumych)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kondoma (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_ojin
 7416 = { #OJIN (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kondoma (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_korgon
 ####b_korgon
@@ -150,11 +206,17 @@
 }
 ####b_korginia
 7404 = { #KORGINIA (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_korgon (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_anuy
 7409 = { #ANUY (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_korgon (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_altaishan
 ###c_terektai
@@ -173,11 +235,17 @@
 }
 ####b_ongutai
 7411 = { #ONGUTAI (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_terektai (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_katun
 7410 = { #KATUN (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_terektai (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_tavan_bogd
 ####b_khuiten
@@ -192,11 +260,23 @@
 }
 ####b_khoton
 7515 = { #KHOTON (Fictional, based on local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tavan_bogd (barony became its own county)
+	culture = naiman
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1050.1.2 = {
+		rite = nestorian
+	}
 }
 ####b_dayan
 7516 = { #DAYAN (Fictional, based on local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tavan_bogd (barony became its own county)
+	culture = naiman
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1050.1.2 = {
+		rite = nestorian
+	}
 }
 ##d_ala_tau
 ###c_tomsk
@@ -219,15 +299,36 @@
 }
 ####b_ket
 1329 = { #KET (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tomsk (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1227.1.1 = {
+		culture = mongol
+		rite = tengri_pagan
+	}
 }
 ####b_salim
 7431 = { #SALIM (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tomsk (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1227.1.1 = {
+		culture = mongol
+		rite = tengri_pagan
+	}
 }
 ####b_yaia
 7433 = { #YAIA (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tomsk (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1227.1.1 = {
+		culture = mongol
+		rite = tengri_pagan
+	}
 }
 ###c_kiia
 ####b_kiia
@@ -239,11 +340,17 @@
 }
 ####b_krolu
 7434 = { #KROLU (Fictional, based on local mountain)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kiia (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_kitat
 7438 = { #KITAT (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kiia (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_taskyl
 ####b_taskyl
@@ -264,11 +371,17 @@
 }
 ####b_perasku
 7435 = { #PERASKU (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_taskyl (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_yogoran
 7437 = { #YOGORAN (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_taskyl (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_kojuk
 ####b_kojuk
@@ -286,7 +399,10 @@
 }
 ####b_biriku
 7441 = { #BIRIKU (AKA Birikoulskoie)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kojuk (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_chulym
 ####b_chulym_bis
@@ -298,11 +414,17 @@
 }
 ####b_chet
 7440 = { #CHET (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_chulym (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_shurysh
 7442 = { #SHURYSH (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_chulym (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_narim
 ####b_narim
@@ -320,15 +442,24 @@
 }
 ####b_tym
 7444 = { #TYM (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_narim (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_keljiga
 7445 = { #KELJIGA (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_narim (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_yutur
 7446 = { #YUTUR (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_narim (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_sochur
 ####b_sochur
@@ -340,7 +471,10 @@
 }
 ####b_jorugul
 7447 = { #JORUGUL (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_sochur (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_yenisei
 ####b_yenisei
@@ -355,11 +489,17 @@
 }
 ####b_yahtin
 7450 = { #YAHTIN (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_yenisei (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_belska
 7451 = { #BELSKA (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_yenisei (barony became its own county)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_vasyugan_mire
 ###c_vasyugan
@@ -417,15 +557,24 @@
 }
 ####b_parabel
 7372 = { #PARABEL (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_vasyugan (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_yonoir
 7371 = { #YONOIR (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_vasyugan (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_yugar
 7369 = { #YUGAR (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_vasyugan (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_umiai
 ####b_umiai
@@ -467,11 +616,17 @@
 }
 ####b_sayak
 7366 = { #SAYAK (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_umiai (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_chergana
 7370 = { #CHERGANA (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_umiai (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_tartas_SIB
 ####b_tartas_SIB
@@ -528,11 +683,17 @@
 }
 ####b_om
 7365 = { #OM (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tartas_SIB (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_gulyus
 7364 = { #GULYUS (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tartas_SIB (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_chich
 ####b_chich
@@ -572,11 +733,17 @@
 }
 ####b_olyn
 7361 = { #OLYN (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_chich (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_kargalin
 7362 = { #KARGALIN (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_chich (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_baraba_steppe
 ###c_kolyvan
@@ -595,15 +762,24 @@
 }
 ####b_chik
 7382 = { #CHIK (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kolyvan (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_kayask
 7383 = { #KAYASK (Fictional, based on local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kolyvan (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_karas_SIB
 7384 = { #KARAS_SIB (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kolyvan (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_sartlan
 ####b_sartlan
@@ -618,11 +794,17 @@
 }
 ####b_bagan
 7387 = { #BAGAN	(#AKA "Bagan'" on map of Turkestan by Vivien of Saint-Martin & Fr.Schrader)
-	holding = none
+	# culture/faith/rite copied from the capital of c_sartlan (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_chulym
 7385 = { #CHULYM (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_sartlan (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_ubins
 ####b_ubins
@@ -640,11 +822,17 @@
 }
 ####b_kargat
 7374 = { #KARGAT (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_ubins (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_baksa
 7380 = { #BAKSA (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_ubins (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_igaran
 ####b_igaran
@@ -662,11 +850,17 @@
 }
 ####b_iau
 7376 = { #IAU (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_igaran (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_chegarka
 7377 = { #CHEGARKA (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_igaran (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_konda_ob
 ####b_konda_ob
@@ -678,7 +872,10 @@
 }
 ####b_toya
 7379 = { #TOYA (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_konda_ob (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ##d_kulyndy_steppe
 ###c_kulunda
@@ -694,15 +891,24 @@
 }
 ####b_kuria
 7394 = { #KURIA (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kulunda (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_gorko
 7395 = { #GORKO (Fictional, based on local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kulunda (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_dolgo
 7392 = { #DOLGO (Fictional, based on local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kulunda (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_barnaul
 ####b_barnaul
@@ -720,15 +926,24 @@
 }
 ####b_kasmala
 7396 = { #KASMALA (Fictional, based on local river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_barnaul (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_barnaii
 7398 = { #BARNAII (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_barnaul (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_gorkoalei
 7399 = { #GORKOALEI (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_barnaul (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_kachu
 ####b_kachu
@@ -740,12 +955,18 @@
 }
 ####b_dolons
 7401 = { #DOLONS
+	# culture/faith/rite copied from the capital of c_kachu (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
 	#AKA "Dolonska�a" on map of Turkestan by Vivien of Saint-Martin & Fr.Schrader
-	holding = none
+	holding = castle_holding # formerly empty
 }
 ####b_molibay
 7402 = { #MOLIBAY (Fictional, based on local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kachu (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_kuchuk
 ####b_kuchuk
@@ -757,13 +978,22 @@
 }
 ####b_lamych
 7390 = { #LAMYCH (Fictional, based on local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kuchuk (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_kacharsku
 7389 = { #KACHARSKU (Fictional)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kuchuk (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }
 ####b_topolno
 7388 = { #TOPOLNO (Fictional, based on local lake)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kuchuk (barony became its own county)
+	culture = khanty
+	rite = siberian_pagan
+	holding = castle_holding # formerly empty
 }

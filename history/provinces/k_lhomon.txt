@@ -62,6 +62,9 @@
 }
 ####b_lhuentse
 9146 = { #LHUENTSE
+	# culture/faith/rite copied from the capital of c_bumthang (barony became its own county)
+	culture = lhomon
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -89,6 +92,9 @@
 }
 ####b_kurtoed
 9179 = { #KURTOED
+	# culture/faith/rite copied from the capital of c_bumthang (barony became its own county)
+	culture = lhomon
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -171,6 +177,9 @@
 }
 ####b_pemagatsel
 9148 = { #PEMAGATSEL
+	# culture/faith/rite copied from the capital of c_kurmaed (barony became its own county)
+	culture = lhomon
+	rite = bon
 	holding = city_holding
 
 	867.1.1 = {
@@ -195,6 +204,9 @@
 }
 ####b_mongar
 9147 = { #MONGAR
+	# culture/faith/rite copied from the capital of c_kurmaed (barony became its own county)
+	culture = lhomon
+	rite = bon
 	holding = church_holding
 
 	867.1.1 = {
@@ -281,6 +293,9 @@
 }
 ####b_zhemgang
 9144 = { #ZHEMGANG
+	# culture/faith/rite copied from the capital of c_trongsa (barony became its own county)
+	culture = lhomon
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -358,6 +373,9 @@
 }
 ####b_thimpu
 9138 = { #THIMPU
+	# culture/faith/rite copied from the capital of c_paro (barony became its own county)
+	culture = lhomon
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -382,11 +400,17 @@
 }
 ####b_daga
 9139 = { #DAGA
-	holding = none
+	# culture/faith/rite copied from the capital of c_paro (barony became its own county)
+	culture = lhomon
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 }
 ####b_sarpang
 9142 = { #SARPANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_paro (barony became its own county)
+	culture = lhomon
+	rite = vajrayana
+	holding = castle_holding # formerly empty
 }
 ###c_punakha
 ####b_punakha
@@ -442,6 +466,9 @@
 }
 ####b_gasa
 9141 = { #GASA
+	# culture/faith/rite copied from the capital of c_punakha (barony became its own county)
+	culture = lhomon
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -535,6 +562,9 @@
 }
 ####b_darjeeling
 9128 = { #DARJEELING
+	# culture/faith/rite copied from the capital of c_daramdin (barony became its own county)
+	culture = kirati
+	rite = yumaism
 	holding = city_holding
 
 	867.1.1 = {
@@ -626,6 +656,9 @@
 }
 ####b_kalimpong
 9134 = { #KALIMPONG
+	# culture/faith/rite copied from the capital of c_chungthang (barony became its own county)
+	culture = lhomon
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -660,7 +693,10 @@
 }
 ####b_dromo
 9135 = { #DROMO
-	holding = none #tribal_holding
+	# culture/faith/rite copied from the capital of c_chungthang (barony became its own county)
+	culture = lhomon
+	rite = vajrayana
+	holding = castle_holding # formerly empty |tribal_holding
 }
 ##d_monyul
 ###c_tawang
@@ -733,6 +769,9 @@
 }
 ####b_morshing
 9155 = { #MORSHING
+	# culture/faith/rite copied from the capital of c_tawang (barony became its own county)
+	culture = lhomon
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -761,6 +800,9 @@
 }
 ####b_sepla
 9156 = { #SEPLA
+	# culture/faith/rite copied from the capital of c_tawang (barony became its own county)
+	culture = lhomon
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -864,6 +906,9 @@
 }
 ####b_nariyong
 9151 = { #NARIYONG
+	# culture/faith/rite copied from the capital of c_cona (barony became its own county)
+	culture = lhomon
+	rite = bon
 	holding = church_holding
 
 	867.1.1 = {
@@ -946,6 +991,9 @@
 }
 ####b_yumai
 9153 = { #YUMAI
+	# culture/faith/rite copied from the capital of c_lhunze (barony became its own county)
+	culture = lhomon
+	rite = bon
 	holding = church_holding
 
 	867.1.1 = {
@@ -1032,6 +1080,9 @@
 }
 ####b_ziro
 9158 = { #ZIRO
+	# culture/faith/rite copied from the capital of c_itanagar (barony became its own county)
+	culture = lhomon
+	rite = vaishnavism
 	holding = city_holding
 
 	867.1.1 = {
@@ -1062,6 +1113,9 @@
 }
 ####b_daporijo
 9159 = { #DAPORIJO
+	# culture/faith/rite copied from the capital of c_itanagar (barony became its own county)
+	culture = lhomon
+	rite = vaishnavism
 	holding = church_holding
 
 	867.1.1 = {
@@ -1146,6 +1200,9 @@
 }
 ####b_mechuka
 9161 = { #MECHUKA
+	# culture/faith/rite copied from the capital of c_along (barony became its own county)
+	culture = lhomon
+	rite = donyipoloism
 	holding = church_holding
 
 	867.1.1 = {
@@ -1177,7 +1234,10 @@
 }
 ####b_tuting
 9162 = { #TUTING
-	holding = none
+	# culture/faith/rite copied from the capital of c_along (barony became its own county)
+	culture = lhomon
+	rite = donyipoloism
+	holding = castle_holding # formerly empty
 }
 ###c_mainling
 ####b_mainling
@@ -1223,7 +1283,10 @@
 }
 ####b_wolong
 9169 = { #WOLONG
-	holding = none #church_holding
+	# culture/faith/rite copied from the capital of c_mainling (barony became its own county)
+	culture = lhomon
+	rite = bon
+	holding = castle_holding # formerly empty |church_holding
 }
 ###c_pemako
 ####b_medog
@@ -1285,6 +1348,9 @@
 }
 ####b_bokthang
 9171 = { #BOKTHANG
+	# culture/faith/rite copied from the capital of c_pemako (barony became its own county)
+	culture = lhomon
+	rite = vajrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1313,6 +1379,9 @@
 }
 ####b_yingkiong
 9163 = { #YINGKIONG
+	# culture/faith/rite copied from the capital of c_pemako (barony became its own county)
+	culture = lhomon
+	rite = vajrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1403,11 +1472,17 @@
 }
 ####b_dzayul
 9173 = { #DZAYUL
-	holding = none #nomad
+	# culture/faith/rite copied from the capital of c_rima (barony became its own county)
+	culture = lhomon
+	rite = donyipoloism
+	holding = castle_holding # formerly empty |nomad
 }
 ####b_zayu
 9174 = { #ZAYU
-	holding = none #nomad
+	# culture/faith/rite copied from the capital of c_rima (barony became its own county)
+	culture = lhomon
+	rite = donyipoloism
+	holding = castle_holding # formerly empty |nomad
 }
 ###c_golag
 ####b_golag
@@ -1452,11 +1527,17 @@
 }
 ####b_cawarong
 9177 = { #CAWARONG
-	holding = none #city_holding
+	# culture/faith/rite copied from the capital of c_golag (barony became its own county)
+	culture = lhomon
+	rite = donyipoloism
+	holding = castle_holding # formerly empty |city_holding
 }
 ####b_goyu
 9178 = { #GOYU
-	holding = none #church_holding
+	# culture/faith/rite copied from the capital of c_golag (barony became its own county)
+	culture = lhomon
+	rite = donyipoloism
+	holding = castle_holding # formerly empty |church_holding
 }
 ###c_roing
 ####b_roing
@@ -1506,7 +1587,10 @@
 }
 ####b_anini
 9164 = { #ANINI
-	holding = none #church_holding
+	# culture/faith/rite copied from the capital of c_roing (barony became its own county)
+	culture = lhomon
+	rite = donyipoloism
+	holding = castle_holding # formerly empty |church_holding
 }
 ###c_tezu
 ####b_tezu
@@ -1551,9 +1635,15 @@
 }
 ####b_kibithu
 9167 = { #KIBITHU
-	holding = none #church_holding
+	# culture/faith/rite copied from the capital of c_tezu (barony became its own county)
+	culture = lhomon
+	rite = donyipoloism
+	holding = castle_holding # formerly empty |church_holding
 }
 ####b_hawai
 9168 = { #HAWAI
-	holding = none #city_holding
+	# culture/faith/rite copied from the capital of c_tezu (barony became its own county)
+	culture = lhomon
+	rite = donyipoloism
+	holding = castle_holding # formerly empty |city_holding
 }

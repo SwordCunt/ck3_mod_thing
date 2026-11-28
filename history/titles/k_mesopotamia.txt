@@ -147,8 +147,416 @@ c_samarra = {
 
 }
 
+# c_balad FORMERLY IN c_samarra (barony b_balad became its own county; history copied from c_samarra)
+c_balad = {
+	#Bagdad
+	750.1.1 = {
+		liege = "d_baghdad"
+		holder = 34001
+	}
+	754.6.10 = {
+		holder = 34002
+	}
+	775.1.1 = {
+		holder = 34003
+	}
+	785.1.1 = {
+		holder = 34004
+	}
+	786.1.1 = {
+		holder = 34005
+	}
+	809.1.1 = {
+		holder = 34006
+	}
+	813.1.1 = {
+		holder = 34007
+	}
+	833.8.9 = {
+		holder = 34008
+	}
+	842.1.5 = {
+		holder = 34009
+	}
+	847.1.1 = {
+		holder = 34010
+	}
+	861.12.1 = {
+		holder = 34012
+	}
+	862.6.7 = {
+		holder = 34013
+	}
+	866.1.1 = {
+		holder = 34014
+	}
+	869.1.1 = {
+		holder = 34015
+	}
+	870.6.1 = {
+		holder = 34016
+	}
+	892.10.1 = {
+		holder = 34018
+	}
+	902.1.1 = {
+		holder = 34019
+	}
+	908.1.1 = {
+		holder = 34021
+	}
+	932.1.1 = {
+		holder = 34020
+	}
+	934.1.1 = {
+		holder = 34022
+	}
+	940.1.1 = {
+		holder = 34023
+	}
+	944.1.1 = {
+		holder = 34024
+	}
+	946.1.1 = {
+		holder = 34025
+	}
+	974.1.1 = {
+		holder = 3080
+	}
+	991.1.1 = {
+		holder = 3082
+	}
+	1031.1.1 = {
+		holder = 3084
+	}
+	1066.1.1 = {
+		holder = 20818
+	}
+	1178.1.1 = {
+		holder = al_attar_1 # ibn al-Attar
+	}
+	1180.1.1 = {
+		holder = 227000
+	}
+	1225.1.1 = {
+		holder = 34027
+	}
+	1226.1.1 = {
+		holder = 34028
+	}
+	1242.1.1 = {
+		holder = 34029
+	}
+	1258.2.20 = {
+		holder = 93328
+	}
+	1262.1.1 = {
+		holder = 93329
+	}
+	1283.1.1 = {
+		holder = 125522
+	}
+	1295.8.2 = {
+		holder = 93330
+	}
+	1317.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+
+}
+
+# c_aiwana FORMERLY IN c_samarra (barony b_aiwana became its own county; history copied from c_samarra)
+c_aiwana = {
+	#Bagdad
+	750.1.1 = {
+		liege = "d_baghdad"
+		holder = 34001
+	}
+	754.6.10 = {
+		holder = 34002
+	}
+	775.1.1 = {
+		holder = 34003
+	}
+	785.1.1 = {
+		holder = 34004
+	}
+	786.1.1 = {
+		holder = 34005
+	}
+	809.1.1 = {
+		holder = 34006
+	}
+	813.1.1 = {
+		holder = 34007
+	}
+	833.8.9 = {
+		holder = 34008
+	}
+	842.1.5 = {
+		holder = 34009
+	}
+	847.1.1 = {
+		holder = 34010
+	}
+	861.12.1 = {
+		holder = 34012
+	}
+	862.6.7 = {
+		holder = 34013
+	}
+	866.1.1 = {
+		holder = 34014
+	}
+	869.1.1 = {
+		holder = 34015
+	}
+	870.6.1 = {
+		holder = 34016
+	}
+	892.10.1 = {
+		holder = 34018
+	}
+	902.1.1 = {
+		holder = 34019
+	}
+	908.1.1 = {
+		holder = 34021
+	}
+	932.1.1 = {
+		holder = 34020
+	}
+	934.1.1 = {
+		holder = 34022
+	}
+	940.1.1 = {
+		holder = 34023
+	}
+	944.1.1 = {
+		holder = 34024
+	}
+	946.1.1 = {
+		holder = 34025
+	}
+	974.1.1 = {
+		holder = 3080
+	}
+	991.1.1 = {
+		holder = 3082
+	}
+	1031.1.1 = {
+		holder = 3084
+	}
+	1066.1.1 = {
+		holder = 20818
+	}
+	1178.1.1 = {
+		holder = al_attar_1 # ibn al-Attar
+	}
+	1180.1.1 = {
+		holder = 227000
+	}
+	1225.1.1 = {
+		holder = 34027
+	}
+	1226.1.1 = {
+		holder = 34028
+	}
+	1242.1.1 = {
+		holder = 34029
+	}
+	1258.2.20 = {
+		holder = 93328
+	}
+	1262.1.1 = {
+		holder = 93329
+	}
+	1283.1.1 = {
+		holder = 125522
+	}
+	1295.8.2 = {
+		holder = 93330
+	}
+	1317.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+
+}
+
 
 c_hulwan = {
+	765.1.1 = {
+		liege = d_azerbaijan
+		holder = 188659
+	}
+	866.1.1 = {
+		holder = 34016
+		liege = e_arabia
+	}
+	
+	1066.1.1 = {
+		liege = k_persia
+		holder = 3040 # Alp Arslan
+	}
+	1072.11.1 = {
+		liege = "d_diyarbakr"
+	}
+	1167.1.1 = {
+		holder = begteginid_2 # Ali
+	}
+	1168.8.1 = {
+		holder = begteginid_1 # Muzaffar ad-Din Gokbori
+	}
+	1178.1.1 = {
+		holder = begteginid_5 # Yusuf
+	}
+	1193.1.1 = {
+		holder = 93311
+	}
+	1211.1.1 = {
+		holder = 93312
+	}
+	1218.1.1 = {
+		holder = 93313
+	}
+	1219.1.1 = {
+		holder = 93314
+	}
+	1222.1.1 = {
+		holder = 93315
+	}
+	1259.1.1 = {
+		holder = 93316
+	}
+	1260.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1320.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+	1337.1.1 = {
+		holder = 93310
+	}
+}
+
+# c_bandanijan FORMERLY IN c_hulwan (barony b_bandanijan became its own county; history copied from c_hulwan)
+c_bandanijan = {
+	765.1.1 = {
+		liege = d_azerbaijan
+		holder = 188659
+	}
+	866.1.1 = {
+		holder = 34016
+		liege = e_arabia
+	}
+	
+	1066.1.1 = {
+		liege = k_persia
+		holder = 3040 # Alp Arslan
+	}
+	1072.11.1 = {
+		liege = "d_diyarbakr"
+	}
+	1167.1.1 = {
+		holder = begteginid_2 # Ali
+	}
+	1168.8.1 = {
+		holder = begteginid_1 # Muzaffar ad-Din Gokbori
+	}
+	1178.1.1 = {
+		holder = begteginid_5 # Yusuf
+	}
+	1193.1.1 = {
+		holder = 93311
+	}
+	1211.1.1 = {
+		holder = 93312
+	}
+	1218.1.1 = {
+		holder = 93313
+	}
+	1219.1.1 = {
+		holder = 93314
+	}
+	1222.1.1 = {
+		holder = 93315
+	}
+	1259.1.1 = {
+		holder = 93316
+	}
+	1260.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1320.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+	1337.1.1 = {
+		holder = 93310
+	}
+}
+
+# c_daskara FORMERLY IN c_hulwan (barony b_daskara became its own county; history copied from c_hulwan)
+c_daskara = {
 	765.1.1 = {
 		liege = d_azerbaijan
 		holder = 188659
@@ -313,7 +721,423 @@ c_kirkuk = {
 	}
 }
 
+# c_khanijar FORMERLY IN c_kirkuk (barony b_khanijar became its own county; history copied from c_kirkuk)
+c_khanijar = {
+	765.1.1 = {
+		liege = d_azerbaijan
+		holder = 188659
+	}
+	
+	866.1.1 = {
+		liege = e_arabia
+		holder = levantine000009
+	}
+	
+	1066.1.1 = {
+		liege = k_persia
+		holder = 3040 # Alp Arslan
+	}
+	1072.11.1 = {
+		liege = "d_diyarbakr"
+	}
+	1167.1.1 = {
+		holder = begteginid_2 # Ali
+	}
+	1168.8.1 = {
+		holder = begteginid_1 # Muzaffar ad-Din Gokbori
+	}
+	1178.1.1 = {
+		holder = begteginid_5 # Yusuf
+	}
+	1193.1.1 = {
+		holder = 93311
+	}
+	1211.1.1 = {
+		holder = 93312
+	}
+	1218.1.1 = {
+		holder = 93313
+	}
+	1219.1.1 = {
+		holder = 93314
+	}
+	1222.1.1 = {
+		holder = 93315
+	}
+	1259.1.1 = {
+		holder = 93316
+	}
+	1260.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1320.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+	1337.1.1 = {
+		holder = 93310
+	}
+}
+
+# c_raushanqubad FORMERLY IN c_kirkuk (barony b_raushanqubad became its own county; history copied from c_kirkuk)
+c_raushanqubad = {
+	765.1.1 = {
+		liege = d_azerbaijan
+		holder = 188659
+	}
+	
+	866.1.1 = {
+		liege = e_arabia
+		holder = levantine000009
+	}
+	
+	1066.1.1 = {
+		liege = k_persia
+		holder = 3040 # Alp Arslan
+	}
+	1072.11.1 = {
+		liege = "d_diyarbakr"
+	}
+	1167.1.1 = {
+		holder = begteginid_2 # Ali
+	}
+	1168.8.1 = {
+		holder = begteginid_1 # Muzaffar ad-Din Gokbori
+	}
+	1178.1.1 = {
+		holder = begteginid_5 # Yusuf
+	}
+	1193.1.1 = {
+		holder = 93311
+	}
+	1211.1.1 = {
+		holder = 93312
+	}
+	1218.1.1 = {
+		holder = 93313
+	}
+	1219.1.1 = {
+		holder = 93314
+	}
+	1222.1.1 = {
+		holder = 93315
+	}
+	1259.1.1 = {
+		holder = 93316
+	}
+	1260.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1320.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+	1337.1.1 = {
+		holder = 93310
+	}
+}
+
+# c_daquqa FORMERLY IN c_kirkuk (barony b_daquqa became its own county; history copied from c_kirkuk)
+c_daquqa = {
+	765.1.1 = {
+		liege = d_azerbaijan
+		holder = 188659
+	}
+	
+	866.1.1 = {
+		liege = e_arabia
+		holder = levantine000009
+	}
+	
+	1066.1.1 = {
+		liege = k_persia
+		holder = 3040 # Alp Arslan
+	}
+	1072.11.1 = {
+		liege = "d_diyarbakr"
+	}
+	1167.1.1 = {
+		holder = begteginid_2 # Ali
+	}
+	1168.8.1 = {
+		holder = begteginid_1 # Muzaffar ad-Din Gokbori
+	}
+	1178.1.1 = {
+		holder = begteginid_5 # Yusuf
+	}
+	1193.1.1 = {
+		holder = 93311
+	}
+	1211.1.1 = {
+		holder = 93312
+	}
+	1218.1.1 = {
+		holder = 93313
+	}
+	1219.1.1 = {
+		holder = 93314
+	}
+	1222.1.1 = {
+		holder = 93315
+	}
+	1259.1.1 = {
+		holder = 93316
+	}
+	1260.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1320.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+	1337.1.1 = {
+		holder = 93310
+	}
+}
+
 c_takrit = {
+	765.1.1 = {
+		liege = d_diyarrabia
+		holder = 188643 # Khalid Barmakid
+	}
+	862.1.1 = {
+		liege = e_arabia
+		holder = turkish000007
+	}
+	867.10.29 = {
+		holder = turkish000008
+	}
+	1066.1.1 = {
+		liege = k_persia
+		holder = 3040 # Alp Arslan
+	}
+	1072.11.1 = {
+		liege = "d_diyarrabia"
+	}
+	1167.1.1 = {
+		holder = begteginid_2 # Ali
+	}
+	1168.8.1 = {
+		holder = begteginid_1 # Muzaffar ad-Din Gokbori
+	}
+	1178.1.1 = {
+		holder = begteginid_5 # Yusuf
+	}
+	1193.1.1 = {
+		holder = 93311
+	}
+	1211.1.1 = {
+		holder = 93312
+	}
+	1218.1.1 = {
+		holder = 93313
+	}
+	1219.1.1 = {
+		holder = 93314
+	}
+	1222.1.1 = {
+		holder = 93315
+	}
+	1259.1.1 = {
+		holder = 93316
+	}
+	1260.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1320.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+}
+
+# c_jabalta FORMERLY IN c_takrit (barony b_jabalta became its own county; history copied from c_takrit)
+c_jabalta = {
+	765.1.1 = {
+		liege = d_diyarrabia
+		holder = 188643 # Khalid Barmakid
+	}
+	862.1.1 = {
+		liege = e_arabia
+		holder = turkish000007
+	}
+	867.10.29 = {
+		holder = turkish000008
+	}
+	1066.1.1 = {
+		liege = k_persia
+		holder = 3040 # Alp Arslan
+	}
+	1072.11.1 = {
+		liege = "d_diyarrabia"
+	}
+	1167.1.1 = {
+		holder = begteginid_2 # Ali
+	}
+	1168.8.1 = {
+		holder = begteginid_1 # Muzaffar ad-Din Gokbori
+	}
+	1178.1.1 = {
+		holder = begteginid_5 # Yusuf
+	}
+	1193.1.1 = {
+		holder = 93311
+	}
+	1211.1.1 = {
+		holder = 93312
+	}
+	1218.1.1 = {
+		holder = 93313
+	}
+	1219.1.1 = {
+		holder = 93314
+	}
+	1222.1.1 = {
+		holder = 93315
+	}
+	1259.1.1 = {
+		holder = 93316
+	}
+	1260.1.1 = {
+		holder = 478011
+	}
+	1265.2.8 = {
+		holder = 478010
+	}
+	1282.1.1 = {
+		holder = 125523
+	}
+	1284.1.1 = {
+		holder = 478008
+	}
+	1291.1.1 = {
+		holder = 125525
+	}
+	1295.1.1 = {
+		holder = 125522
+	}
+	1295.8.1 = {
+		holder = 125524
+	}
+	1304.5.11 = {
+		holder = 478007
+	}
+	1316.12.16 = {
+		holder = 478006
+	}	
+	1320.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+}
+
+# c_barimma FORMERLY IN c_takrit (barony b_barimma became its own county; history copied from c_takrit)
+c_barimma = {
 	765.1.1 = {
 		liege = d_diyarrabia
 		holder = 188643 # Khalid Barmakid
@@ -418,6 +1242,58 @@ d_wasit = {
 
 
 c_wasit = {
+	765.1.1 = {
+		liege = e_arabia
+		holder = 188609 # Muhammad b Sulayman b Ali
+	}
+	866.1.1 = {
+		liege = d_wasit
+		holder = 34015
+	}
+	1066.1.1 = {
+		liege = d_baghdad
+		holder = 20712
+	}
+	1178.1.1 = {
+		holder = al_sahib_1 # ibn al-Sahib
+	}
+	1180.1.1 = {
+		holder = 227000
+	}
+	1220.1.1 = {
+		holder = 34027
+	}
+	1225.1.1 = {
+		holder = 34027
+	}
+	1226.1.1 = {
+		holder = 34028
+	}
+	1242.1.1 = {
+		holder = 34029
+	}
+	1258.2.20 = {
+		holder = 93328
+	}
+	1262.1.1 = {
+		holder = 93329
+	}
+	1283.1.1 = {
+		holder = 125522
+	}
+	1295.8.2 = {
+		holder = 93330
+	}
+	1317.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+}
+
+# c_kaskar FORMERLY IN c_wasit (barony b_kaskar became its own county; history copied from c_wasit)
+c_kaskar = {
 	765.1.1 = {
 		liege = e_arabia
 		holder = 188609 # Muhammad b Sulayman b Ali
@@ -627,6 +1503,68 @@ c_kufa = {
 
 
 c_safata = {
+	765.1.1 = {
+		liege = e_arabia
+		holder = 188609 # Muhammad b Sulayman b Ali
+	}
+	866.1.1 = {
+		liege = e_arabia
+		holder = 34017
+	}
+	1012.1.1 = {
+		liege = d_kufa
+		holder = 159482 # Ali Mayzadid
+	}
+	1017.1.1 = {
+		holder = 159483 # Dubays Mayzadid
+	}
+	1081.1.1 = {
+		holder = 159484 # Mansur Mayzadid
+	}
+	1086.1.1 = {
+		holder = 159485 # Sadaka Mayzadid
+	}
+	1175.1.1 = {
+		holder = 227000 # al-Nasir
+		liege = k_mesopotamia
+	}
+	1180.1.1 = {
+		holder = 227000
+	}
+	1220.1.1 = {
+		holder = 34027
+	}
+	1225.1.1 = {
+		holder = 34027
+	}
+	1226.1.1 = {
+		holder = 34028
+	}
+	1242.1.1 = {
+		holder = 34029
+	}
+	1258.2.20 = {
+		holder = 93328
+	}
+	1262.1.1 = {
+		holder = 93329
+	}
+	1283.1.1 = {
+		holder = 125522
+	}
+	1295.8.2 = {
+		holder = 93330
+	}
+	1317.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+}
+
+# c_khaffan FORMERLY IN c_safata (barony b_khaffan became its own county; history copied from c_safata)
+c_khaffan = {
 	765.1.1 = {
 		liege = e_arabia
 		holder = 188609 # Muhammad b Sulayman b Ali
@@ -1006,6 +1944,184 @@ d_basra = {
 
 
 c_basra = {
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 39 }
+	
+	764.1.1 = {
+		liege = e_arabia
+		holder = 188608 # Jabir b Tubah al-Kibani
+	}
+	
+	866.1.1 = {
+		liege = d_basra
+		holder = 34017
+	}
+	1066.1.1 = {
+		holder = 93319
+	}
+	1072.1.1 = {
+		holder = 93320
+	}
+	1074.1.1 = {
+		holder = 93321
+	}
+	1093.1.1 = {
+		holder = 93322
+	}
+	1102.1.1 = {
+		holder = 93323
+	}
+	1105.1.1 = {
+		holder = 93324
+	}
+	1130.1.1 = {
+		holder = 93325
+	}
+	1135.1.1 = {
+		holder = 93323
+	}
+	1142.1.1 = {
+		holder = 93326
+	}
+	1152.1.1 = {
+		holder = 93327
+	}
+	1157.5.8 = {
+		holder = 144062
+	}
+	1160.1.1 = {
+		holder = 144063
+	}
+	1170.1.1 = {
+		holder = 144064
+	}
+	1180.1.1 = {
+		holder = 227000
+	}
+	1220.1.1 = {
+		holder = 34027
+	}
+	1225.1.1 = {
+		holder = 34027
+	}
+	1226.1.1 = {
+		holder = 34028
+	}
+	1242.1.1 = {
+		holder = 34029
+	}
+	1258.2.20 = {
+		holder = 93328
+	}
+	1262.1.1 = {
+		holder = 93329
+	}
+	1283.1.1 = {
+		holder = 125522
+	}
+	1295.8.2 = {
+		holder = 93330
+	}
+	1317.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+}
+
+# c_basra_barony FORMERLY IN c_basra (barony b_basra became its own county; history copied from c_basra)
+c_basra_barony = {
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 39 }
+	
+	764.1.1 = {
+		liege = e_arabia
+		holder = 188608 # Jabir b Tubah al-Kibani
+	}
+	
+	866.1.1 = {
+		liege = d_basra
+		holder = 34017
+	}
+	1066.1.1 = {
+		holder = 93319
+	}
+	1072.1.1 = {
+		holder = 93320
+	}
+	1074.1.1 = {
+		holder = 93321
+	}
+	1093.1.1 = {
+		holder = 93322
+	}
+	1102.1.1 = {
+		holder = 93323
+	}
+	1105.1.1 = {
+		holder = 93324
+	}
+	1130.1.1 = {
+		holder = 93325
+	}
+	1135.1.1 = {
+		holder = 93323
+	}
+	1142.1.1 = {
+		holder = 93326
+	}
+	1152.1.1 = {
+		holder = 93327
+	}
+	1157.5.8 = {
+		holder = 144062
+	}
+	1160.1.1 = {
+		holder = 144063
+	}
+	1170.1.1 = {
+		holder = 144064
+	}
+	1180.1.1 = {
+		holder = 227000
+	}
+	1220.1.1 = {
+		holder = 34027
+	}
+	1225.1.1 = {
+		holder = 34027
+	}
+	1226.1.1 = {
+		holder = 34028
+	}
+	1242.1.1 = {
+		holder = 34029
+	}
+	1258.2.20 = {
+		holder = 93328
+	}
+	1262.1.1 = {
+		holder = 93329
+	}
+	1283.1.1 = {
+		holder = 125522
+	}
+	1295.8.2 = {
+		holder = 93330
+	}
+	1317.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+}
+
+# c_hifair FORMERLY IN c_basra (barony b_hifair became its own county; history copied from c_basra)
+c_hifair = {
 	867.1.1 = {	change_prosperity_level = 12 }
 	1066.1.1 = { change_prosperity_level = 18 }
 	1178.1.1 = { change_prosperity_level = 39 }
@@ -1575,8 +2691,691 @@ c_baghdad = {
 
 }
 
+# c_baquba FORMERLY IN c_baghdad (barony b_baquba became its own county; history copied from c_baghdad)
+c_baquba = {
+	#Bagdad
+	867.1.1 = {	change_prosperity_level = 20 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 53 }
+	
+	801.1.1 = {
+		change_prosperity_level = 14
+	}
+	1001.1.1 = {
+		change_prosperity_level = 22
+	}
+	1101.1.1 = {
+		change_prosperity_level = 26
+	}
+	
+	750.1.1 = {
+		liege = "d_baghdad"
+		holder = 34001
+	}
+	754.6.10 = {
+		holder = 34002
+	}
+	775.1.1 = {
+		holder = 34003
+	}
+	785.1.1 = {
+		holder = 34004
+	}
+	786.1.1 = {
+		holder = 34005
+	}
+	809.1.1 = {
+		holder = 34006
+	}
+	813.1.1 = {
+		holder = 34007
+	}
+	833.8.9 = {
+		holder = 34008
+	}
+	842.1.5 = {
+		holder = 34009
+	}
+	847.1.1 = {
+		holder = 34010
+	}
+	861.12.1 = {
+		holder = 34012
+	}
+	862.6.7 = {
+		holder = 34013
+	}
+	866.1.1 = {
+		holder = 34014
+	}
+	869.1.1 = {
+		holder = 34015
+	}
+	870.6.1 = {
+		holder = 34016
+	}
+	892.10.1 = {
+		holder = 34018
+	}
+	902.1.1 = {
+		holder = 34019
+	}
+	908.1.1 = {
+		holder = 34021
+	}
+	932.1.1 = {
+		holder = 34020
+	}
+	934.1.1 = {
+		holder = 34022
+	}
+	940.1.1 = {
+		holder = 34023
+	}
+	944.1.1 = {
+		holder = 34024
+	}
+	946.1.1 = {
+		holder = 34025
+	}
+	974.1.1 = {
+		holder = 3080
+	}
+	991.1.1 = {
+		holder = 3082
+	}
+	1031.1.1 = {
+		holder = 3084
+	}
+	
+	1075.1.1 = {
+		holder = 3086
+	}
+	1094.1.1 = {
+		holder = 3088
+	}
+	1118.1.1 = {
+		holder = 144060
+	}
+	1135.1.1 = {
+		holder = 144061
+	}
+	1136.1.1 = {
+		holder = 144062
+	}
+	1160.1.1 = {
+		holder = 144063
+	}
+	1170.1.1 = {
+		holder = 144064
+	}
+	1180.1.1 = {
+		holder = 227000
+	}
+	1225.1.1 = {
+		holder = 34027
+	}
+	1226.1.1 = {
+		holder = 34028
+	}
+	1242.1.1 = {
+		holder = 34029
+	}
+	1258.2.20 = {
+		holder = 93328
+	}
+	1262.1.1 = {
+		holder = 93329
+	}
+	1283.1.1 = {
+		holder = 125522
+	}
+	1295.8.2 = {
+		holder = 93330
+	}
+	1317.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+
+}
+
+# c_ukbara FORMERLY IN c_baghdad (barony b_ukbara became its own county; history copied from c_baghdad)
+c_ukbara = {
+	#Bagdad
+	867.1.1 = {	change_prosperity_level = 20 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 53 }
+	
+	801.1.1 = {
+		change_prosperity_level = 14
+	}
+	1001.1.1 = {
+		change_prosperity_level = 22
+	}
+	1101.1.1 = {
+		change_prosperity_level = 26
+	}
+	
+	750.1.1 = {
+		liege = "d_baghdad"
+		holder = 34001
+	}
+	754.6.10 = {
+		holder = 34002
+	}
+	775.1.1 = {
+		holder = 34003
+	}
+	785.1.1 = {
+		holder = 34004
+	}
+	786.1.1 = {
+		holder = 34005
+	}
+	809.1.1 = {
+		holder = 34006
+	}
+	813.1.1 = {
+		holder = 34007
+	}
+	833.8.9 = {
+		holder = 34008
+	}
+	842.1.5 = {
+		holder = 34009
+	}
+	847.1.1 = {
+		holder = 34010
+	}
+	861.12.1 = {
+		holder = 34012
+	}
+	862.6.7 = {
+		holder = 34013
+	}
+	866.1.1 = {
+		holder = 34014
+	}
+	869.1.1 = {
+		holder = 34015
+	}
+	870.6.1 = {
+		holder = 34016
+	}
+	892.10.1 = {
+		holder = 34018
+	}
+	902.1.1 = {
+		holder = 34019
+	}
+	908.1.1 = {
+		holder = 34021
+	}
+	932.1.1 = {
+		holder = 34020
+	}
+	934.1.1 = {
+		holder = 34022
+	}
+	940.1.1 = {
+		holder = 34023
+	}
+	944.1.1 = {
+		holder = 34024
+	}
+	946.1.1 = {
+		holder = 34025
+	}
+	974.1.1 = {
+		holder = 3080
+	}
+	991.1.1 = {
+		holder = 3082
+	}
+	1031.1.1 = {
+		holder = 3084
+	}
+	
+	1075.1.1 = {
+		holder = 3086
+	}
+	1094.1.1 = {
+		holder = 3088
+	}
+	1118.1.1 = {
+		holder = 144060
+	}
+	1135.1.1 = {
+		holder = 144061
+	}
+	1136.1.1 = {
+		holder = 144062
+	}
+	1160.1.1 = {
+		holder = 144063
+	}
+	1170.1.1 = {
+		holder = 144064
+	}
+	1180.1.1 = {
+		holder = 227000
+	}
+	1225.1.1 = {
+		holder = 34027
+	}
+	1226.1.1 = {
+		holder = 34028
+	}
+	1242.1.1 = {
+		holder = 34029
+	}
+	1258.2.20 = {
+		holder = 93328
+	}
+	1262.1.1 = {
+		holder = 93329
+	}
+	1283.1.1 = {
+		holder = 125522
+	}
+	1295.8.2 = {
+		holder = 93330
+	}
+	1317.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+
+}
+
+# c_sarsar FORMERLY IN c_baghdad (barony b_sarsar became its own county; history copied from c_baghdad)
+c_sarsar = {
+	#Bagdad
+	867.1.1 = {	change_prosperity_level = 20 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 53 }
+	
+	801.1.1 = {
+		change_prosperity_level = 14
+	}
+	1001.1.1 = {
+		change_prosperity_level = 22
+	}
+	1101.1.1 = {
+		change_prosperity_level = 26
+	}
+	
+	750.1.1 = {
+		liege = "d_baghdad"
+		holder = 34001
+	}
+	754.6.10 = {
+		holder = 34002
+	}
+	775.1.1 = {
+		holder = 34003
+	}
+	785.1.1 = {
+		holder = 34004
+	}
+	786.1.1 = {
+		holder = 34005
+	}
+	809.1.1 = {
+		holder = 34006
+	}
+	813.1.1 = {
+		holder = 34007
+	}
+	833.8.9 = {
+		holder = 34008
+	}
+	842.1.5 = {
+		holder = 34009
+	}
+	847.1.1 = {
+		holder = 34010
+	}
+	861.12.1 = {
+		holder = 34012
+	}
+	862.6.7 = {
+		holder = 34013
+	}
+	866.1.1 = {
+		holder = 34014
+	}
+	869.1.1 = {
+		holder = 34015
+	}
+	870.6.1 = {
+		holder = 34016
+	}
+	892.10.1 = {
+		holder = 34018
+	}
+	902.1.1 = {
+		holder = 34019
+	}
+	908.1.1 = {
+		holder = 34021
+	}
+	932.1.1 = {
+		holder = 34020
+	}
+	934.1.1 = {
+		holder = 34022
+	}
+	940.1.1 = {
+		holder = 34023
+	}
+	944.1.1 = {
+		holder = 34024
+	}
+	946.1.1 = {
+		holder = 34025
+	}
+	974.1.1 = {
+		holder = 3080
+	}
+	991.1.1 = {
+		holder = 3082
+	}
+	1031.1.1 = {
+		holder = 3084
+	}
+	
+	1075.1.1 = {
+		holder = 3086
+	}
+	1094.1.1 = {
+		holder = 3088
+	}
+	1118.1.1 = {
+		holder = 144060
+	}
+	1135.1.1 = {
+		holder = 144061
+	}
+	1136.1.1 = {
+		holder = 144062
+	}
+	1160.1.1 = {
+		holder = 144063
+	}
+	1170.1.1 = {
+		holder = 144064
+	}
+	1180.1.1 = {
+		holder = 227000
+	}
+	1225.1.1 = {
+		holder = 34027
+	}
+	1226.1.1 = {
+		holder = 34028
+	}
+	1242.1.1 = {
+		holder = 34029
+	}
+	1258.2.20 = {
+		holder = 93328
+	}
+	1262.1.1 = {
+		holder = 93329
+	}
+	1283.1.1 = {
+		holder = 125522
+	}
+	1295.8.2 = {
+		holder = 93330
+	}
+	1317.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+
+}
+
 
 c_iskaf = {
+	#Bagdad
+	750.1.1 = {
+		liege = "d_baghdad"
+		holder = 34001
+	}
+	754.6.10 = {
+		holder = 34002
+	}
+	775.1.1 = {
+		holder = 34003
+	}
+	785.1.1 = {
+		holder = 34004
+	}
+	786.1.1 = {
+		holder = 34005
+	}
+	809.1.1 = {
+		holder = 34006
+	}
+	813.1.1 = {
+		holder = 34007
+	}
+	833.8.9 = {
+		holder = 34008
+	}
+	842.1.5 = {
+		holder = 34009
+	}
+	847.1.1 = {
+		holder = 34010
+	}
+	861.12.1 = {
+		holder = 34012
+	}
+	862.6.7 = {
+		holder = 34013
+	}
+	866.1.1 = {
+		holder = 34016
+	}
+	892.10.1 = {
+		holder = 34018
+	}
+	902.1.1 = {
+		holder = 34019
+	}
+	908.1.1 = {
+		holder = 34021
+	}
+	932.1.1 = {
+		holder = 34020
+	}
+	934.1.1 = {
+		holder = 34022
+	}
+	940.1.1 = {
+		holder = 34023
+	}
+	944.1.1 = {
+		holder = 34024
+	}
+	946.1.1 = {
+		holder = 34025
+	}
+	974.1.1 = {
+		holder = 3080
+	}
+	991.1.1 = {
+		holder = 3082
+	}
+	1031.1.1 = {
+		holder = 3084
+	}
+	1066.1.1 = {
+		holder = 20740
+	}
+	1178.1.1 = {
+		holder = al_sahib_1 # ibn al-Sahib
+	}
+	1180.1.1 = {
+		holder = 227000
+	}
+	1225.1.1 = {
+		holder = 34027
+	}
+	1226.1.1 = {
+		holder = 34028
+	}
+	1242.1.1 = {
+		holder = 34029
+	}
+	1258.2.20 = {
+		holder = 93328
+	}
+	1262.1.1 = {
+		holder = 93329
+	}
+	1283.1.1 = {
+		holder = 125522
+	}
+	1295.8.2 = {
+		holder = 93330
+	}
+	1317.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+
+}
+
+# c_jabbul FORMERLY IN c_iskaf (barony b_jabbul became its own county; history copied from c_iskaf)
+c_jabbul = {
+	#Bagdad
+	750.1.1 = {
+		liege = "d_baghdad"
+		holder = 34001
+	}
+	754.6.10 = {
+		holder = 34002
+	}
+	775.1.1 = {
+		holder = 34003
+	}
+	785.1.1 = {
+		holder = 34004
+	}
+	786.1.1 = {
+		holder = 34005
+	}
+	809.1.1 = {
+		holder = 34006
+	}
+	813.1.1 = {
+		holder = 34007
+	}
+	833.8.9 = {
+		holder = 34008
+	}
+	842.1.5 = {
+		holder = 34009
+	}
+	847.1.1 = {
+		holder = 34010
+	}
+	861.12.1 = {
+		holder = 34012
+	}
+	862.6.7 = {
+		holder = 34013
+	}
+	866.1.1 = {
+		holder = 34016
+	}
+	892.10.1 = {
+		holder = 34018
+	}
+	902.1.1 = {
+		holder = 34019
+	}
+	908.1.1 = {
+		holder = 34021
+	}
+	932.1.1 = {
+		holder = 34020
+	}
+	934.1.1 = {
+		holder = 34022
+	}
+	940.1.1 = {
+		holder = 34023
+	}
+	944.1.1 = {
+		holder = 34024
+	}
+	946.1.1 = {
+		holder = 34025
+	}
+	974.1.1 = {
+		holder = 3080
+	}
+	991.1.1 = {
+		holder = 3082
+	}
+	1031.1.1 = {
+		holder = 3084
+	}
+	1066.1.1 = {
+		holder = 20740
+	}
+	1178.1.1 = {
+		holder = al_sahib_1 # ibn al-Sahib
+	}
+	1180.1.1 = {
+		holder = 227000
+	}
+	1225.1.1 = {
+		holder = 34027
+	}
+	1226.1.1 = {
+		holder = 34028
+	}
+	1242.1.1 = {
+		holder = 34029
+	}
+	1258.2.20 = {
+		holder = 93328
+	}
+	1262.1.1 = {
+		holder = 93329
+	}
+	1283.1.1 = {
+		holder = 125522
+	}
+	1295.8.2 = {
+		holder = 93330
+	}
+	1317.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+
+}
+
+# c_humaniya FORMERLY IN c_iskaf (barony b_humaniya became its own county; history copied from c_iskaf)
+c_humaniya = {
 	#Bagdad
 	750.1.1 = {
 		liege = "d_baghdad"
@@ -1936,8 +3735,366 @@ c_karbala = {
 
 }
 
+# c_hit FORMERLY IN c_karbala (barony b_hit became its own county; history copied from c_karbala)
+c_hit = {
+	#Bagdad
+	750.1.1 = {
+		liege = "d_baghdad"
+		holder = 34001
+	}
+	754.6.10 = {
+		holder = 34002
+	}
+	775.1.1 = {
+		holder = 34003
+	}
+	785.1.1 = {
+		holder = 34004
+	}
+	786.1.1 = {
+		holder = 34005
+	}
+	809.1.1 = {
+		holder = 34006
+	}
+	813.1.1 = {
+		holder = 34007
+	}
+	833.8.9 = {
+		holder = 34008
+	}
+	842.1.5 = {
+		holder = 34009
+	}
+	847.1.1 = {
+		holder = 34010
+	}
+	861.12.1 = {
+		holder = 34012
+	}
+	862.6.7 = {
+		holder = 34013
+	}
+	866.1.1 = {
+		holder = 34014
+	}
+	869.1.1 = {
+		holder = 34015
+	}
+	870.6.1 = {
+		holder = 34016
+	}
+	892.10.1 = {
+		holder = 34018
+	}
+	902.1.1 = {
+		holder = 34019
+	}
+	908.1.1 = {
+		holder = 34021
+	}
+	932.1.1 = {
+		holder = 34020
+	}
+	934.1.1 = {
+		holder = 34022
+	}
+	940.1.1 = {
+		holder = 34023
+	}
+	944.1.1 = {
+		holder = 34024
+	}
+	946.1.1 = {
+		holder = 34025
+	}
+	974.1.1 = {
+		holder = 3080
+	}
+	991.1.1 = {
+		holder = 3082
+	}
+	1012.1.1 = {
+		liege = d_kufa
+		holder = 159482 # Ali Mayzadid
+	}
+	1017.1.1 = {
+		holder = 159483 # Dubays Mayzadid
+	}
+	1081.1.1 = {
+		holder = 159484 # Mansur Mayzadid
+	}
+	1086.1.1 = {
+		holder = 159485 # Sadaka Mayzadid
+	}
+	1178.1.1 = {
+		holder = al_attar_1 # ibn al-Attar
+	}
+	1180.1.1 = {
+		holder = 227000
+	}
+	1225.1.1 = {
+		holder = 34027
+	}
+	1226.1.1 = {
+		holder = 34028
+	}
+	1242.1.1 = {
+		holder = 34029
+	}
+	1258.2.20 = {
+		holder = 93328
+	}
+	1262.1.1 = {
+		holder = 93329
+	}
+	1283.1.1 = {
+		holder = 125522
+	}
+	1295.8.2 = {
+		holder = 93330
+	}
+	1317.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+
+}
+
 
 c_badaraya = {
+	#Bagdad
+	750.1.1 = {
+		liege = "d_baghdad"
+		holder = 34001
+	}
+	754.6.10 = {
+		holder = 34002
+	}
+	775.1.1 = {
+		holder = 34003
+	}
+	785.1.1 = {
+		holder = 34004
+	}
+	786.1.1 = {
+		holder = 34005
+	}
+	809.1.1 = {
+		holder = 34006
+	}
+	813.1.1 = {
+		holder = 34007
+	}
+	833.8.9 = {
+		holder = 34008
+	}
+	842.1.5 = {
+		holder = 34009
+	}
+	847.1.1 = {
+		holder = 34010
+	}
+	861.12.1 = {
+		holder = 34012
+	}
+	862.6.7 = {
+		holder = 34013
+	}
+	866.1.1 = {
+		holder = 34016
+	}
+	892.10.1 = {
+		holder = 34018
+	}
+	902.1.1 = {
+		holder = 34019
+	}
+	908.1.1 = {
+		holder = 34021
+	}
+	932.1.1 = {
+		holder = 34020
+	}
+	934.1.1 = {
+		holder = 34022
+	}
+	940.1.1 = {
+		holder = 34023
+	}
+	944.1.1 = {
+		holder = 34024
+	}
+	946.1.1 = {
+		holder = 34025
+	}
+	974.1.1 = {
+		holder = 3080
+	}
+	991.1.1 = {
+		holder = 3082
+	}
+	1031.1.1 = {
+		holder = 3084
+	}
+	1066.1.1 = {
+		holder = 20740
+	}
+	1178.1.1 = {
+		holder = al_sahib_1 # ibn al-Sahib
+	}
+	1180.1.1 = {
+		holder = 227000
+	}
+	1225.1.1 = {
+		holder = 34027
+	}
+	1226.1.1 = {
+		holder = 34028
+	}
+	1242.1.1 = {
+		holder = 34029
+	}
+	1258.2.20 = {
+		holder = 93328
+	}
+	1262.1.1 = {
+		holder = 93329
+	}
+	1283.1.1 = {
+		holder = 125522
+	}
+	1295.8.2 = {
+		holder = 93330
+	}
+	1317.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+
+}
+
+# c_bakusaya FORMERLY IN c_badaraya (barony b_bakusaya became its own county; history copied from c_badaraya)
+c_bakusaya = {
+	#Bagdad
+	750.1.1 = {
+		liege = "d_baghdad"
+		holder = 34001
+	}
+	754.6.10 = {
+		holder = 34002
+	}
+	775.1.1 = {
+		holder = 34003
+	}
+	785.1.1 = {
+		holder = 34004
+	}
+	786.1.1 = {
+		holder = 34005
+	}
+	809.1.1 = {
+		holder = 34006
+	}
+	813.1.1 = {
+		holder = 34007
+	}
+	833.8.9 = {
+		holder = 34008
+	}
+	842.1.5 = {
+		holder = 34009
+	}
+	847.1.1 = {
+		holder = 34010
+	}
+	861.12.1 = {
+		holder = 34012
+	}
+	862.6.7 = {
+		holder = 34013
+	}
+	866.1.1 = {
+		holder = 34016
+	}
+	892.10.1 = {
+		holder = 34018
+	}
+	902.1.1 = {
+		holder = 34019
+	}
+	908.1.1 = {
+		holder = 34021
+	}
+	932.1.1 = {
+		holder = 34020
+	}
+	934.1.1 = {
+		holder = 34022
+	}
+	940.1.1 = {
+		holder = 34023
+	}
+	944.1.1 = {
+		holder = 34024
+	}
+	946.1.1 = {
+		holder = 34025
+	}
+	974.1.1 = {
+		holder = 3080
+	}
+	991.1.1 = {
+		holder = 3082
+	}
+	1031.1.1 = {
+		holder = 3084
+	}
+	1066.1.1 = {
+		holder = 20740
+	}
+	1178.1.1 = {
+		holder = al_sahib_1 # ibn al-Sahib
+	}
+	1180.1.1 = {
+		holder = 227000
+	}
+	1225.1.1 = {
+		holder = 34027
+	}
+	1226.1.1 = {
+		holder = 34028
+	}
+	1242.1.1 = {
+		holder = 34029
+	}
+	1258.2.20 = {
+		holder = 93328
+	}
+	1262.1.1 = {
+		holder = 93329
+	}
+	1283.1.1 = {
+		holder = 125522
+	}
+	1295.8.2 = {
+		holder = 93330
+	}
+	1317.1.1 = {
+		holder = 93307
+	}
+	1330.1.1 = {
+		holder = 478040
+	}
+
+}
+
+# c_tarsukh FORMERLY IN c_badaraya (barony b_tarsukh became its own county; history copied from c_badaraya)
+c_tarsukh = {
 	#Bagdad
 	750.1.1 = {
 		liege = "d_baghdad"

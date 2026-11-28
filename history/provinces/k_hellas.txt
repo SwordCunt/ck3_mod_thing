@@ -135,6 +135,9 @@
 }
 ####b_thebeshellas
 3730 = { #THEBESHELLAS
+	# culture/faith/rite copied from the capital of c_attica (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -153,6 +156,9 @@
 			}
 		}
 
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
 	}
 	1066.1.1 = {
 		province_size = 4
@@ -214,6 +220,9 @@
 }
 ####b_megara
 3731 = { #MEGARA
+	# culture/faith/rite copied from the capital of c_attica (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = church_holding
 	#Set as church_holding to have all 3 holding types
 
@@ -225,6 +234,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -337,10 +349,19 @@
 }
 ####b_boudounitsa
 3727 = { #BOUDOUNITSA
-	holding = none
+	# culture/faith/rite copied from the capital of c_boeotia (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_amfissa
 3729 = { #AMFISSA
+	# culture/faith/rite copied from the capital of c_boeotia (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = city_holding
 
 	866.1.1 = {
@@ -367,6 +388,9 @@
 	}
 	1000.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -503,6 +527,9 @@
 }
 ####b_skopelos
 3725 = { #SKOPELOS
+	# culture/faith/rite copied from the capital of c_euboea (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -513,6 +540,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -555,7 +585,13 @@
 }
 ####b_oreoi
 3726 = { #OREOI
-	holding = none
+	# culture/faith/rite copied from the capital of c_euboea (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ##d_achaia
 ###c_achaia
@@ -683,6 +719,9 @@
 }
 ####b_vostitsa
 3801 = { #VOSTITSA (Aigio)
+	# culture/faith/rite copied from the capital of c_achaia (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -695,6 +734,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -738,11 +780,20 @@
 }
 ####b_andravida
 3737 = { #ANDRAVIDA
-	holding = none
+	# culture/faith/rite copied from the capital of c_achaia (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
 	#Unmentionned before 1205
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_kalavryta
 3738 = { #KALAVRYTA
+	# culture/faith/rite copied from the capital of c_achaia (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -757,6 +808,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		#Existed some time in the Middle Age (unsure when exactly)
 		#Set as church_holding to have all 3 holding types
@@ -915,6 +969,9 @@
 }
 ####b_nikli
 3732 = { #NIKLI (Tegea)
+	# culture/faith/rite copied from the capital of c_korinthos (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -927,6 +984,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -967,6 +1027,9 @@
 }
 ####b_argos
 3798 = { #ARGOS
+	# culture/faith/rite copied from the capital of c_korinthos (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = castle_holding
 
 	867.1.1 = {
@@ -977,6 +1040,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1009,6 +1075,9 @@
 }
 ####b_damala
 3799 = { #DAMALA (Troezen)
+	# culture/faith/rite copied from the capital of c_korinthos (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = church_holding
 	#Set as church_holding to have all 3 holding types
 
@@ -1020,6 +1089,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1132,6 +1204,9 @@
 }
 ####b_arcadia
 3734 = { #ARCADIA
+	# culture/faith/rite copied from the capital of c_messenia (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1142,6 +1217,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1185,6 +1263,9 @@
 }
 ####b_kalamata
 3800 = { #KALAMATA
+	# culture/faith/rite copied from the capital of c_messenia (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -1195,6 +1276,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1245,6 +1329,9 @@
 }
 ####b_modon
 477 = { #MODON
+	# culture/faith/rite copied from the capital of c_messenia (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1255,6 +1342,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1381,6 +1471,9 @@
 }
 ####b_monemvasia
 478 = { #MONEMVASIA
+	# culture/faith/rite copied from the capital of c_laconia (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1400,6 +1493,9 @@
 			}
 		}
 
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
 	}
 	1066.1.1 = {
 		province_size = 3
@@ -1459,6 +1555,9 @@
 }
 ####b_lacedaemonia
 3735 = { #LACEDAEMONIA
+	# culture/faith/rite copied from the capital of c_laconia (barony became its own county)
+	culture = greek
+	rite = byzantine_rite
 	holding = castle_holding
 	867.1.1 = {
 		province_size = 2
@@ -1472,6 +1571,9 @@
 			}
 		}
 
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
 	}
 	1066.1.1 = {
 		province_size = 3

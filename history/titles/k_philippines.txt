@@ -21,6 +21,78 @@ c_PHI_tondo = {
 	}
 }
 
+# c_PHI_Kapampangan FORMERLY IN c_PHI_tondo (barony b_PHI_Kapampangan became its own county; history copied from c_PHI_tondo)
+c_PHI_Kapampangan = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 22 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = tagalog_tondo_01	#Jayadewa
+	}
+	1066.1.1 = {
+		holder = tagalog_tondo_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = tagalog_tondo_20_fic	#fictional
+	}
+}
+
+# c_PHI_Maynila FORMERLY IN c_PHI_tondo (barony b_PHI_Maynila became its own county; history copied from c_PHI_tondo)
+c_PHI_Maynila = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 22 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = tagalog_tondo_01	#Jayadewa
+	}
+	1066.1.1 = {
+		holder = tagalog_tondo_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = tagalog_tondo_20_fic	#fictional
+	}
+}
+
+# c_PHI_Batangan FORMERLY IN c_PHI_tondo (barony b_PHI_Batangan became its own county; history copied from c_PHI_tondo)
+c_PHI_Batangan = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 22 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = tagalog_tondo_01	#Jayadewa
+	}
+	1066.1.1 = {
+		holder = tagalog_tondo_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = tagalog_tondo_20_fic	#fictional
+	}
+}
+
+# c_PHI_Binangonan FORMERLY IN c_PHI_tondo (barony b_PHI_Binangonan became its own county; history copied from c_PHI_tondo)
+c_PHI_Binangonan = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 22 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = tagalog_tondo_01	#Jayadewa
+	}
+	1066.1.1 = {
+		holder = tagalog_tondo_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = tagalog_tondo_20_fic	#fictional
+	}
+}
+
 c_PHI_kalilayan = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 6 }
@@ -38,7 +110,133 @@ c_PHI_kalilayan = {
 	}
 }
 
+# c_PHI_Bondoc FORMERLY IN c_PHI_kalilayan (barony b_PHI_Bondoc became its own county; history copied from c_PHI_kalilayan)
+c_PHI_Bondoc = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = tagalog_kalilayan_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = tagalog_kalilayan_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = tagalog_kalilayan_20_fic	#fictional
+	}
+}
+
+# c_PHI_Pulilu FORMERLY IN c_PHI_kalilayan (barony b_PHI_Pulilu became its own county; history copied from c_PHI_kalilayan)
+c_PHI_Pulilu = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = tagalog_kalilayan_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = tagalog_kalilayan_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = tagalog_kalilayan_20_fic	#fictional
+	}
+}
+
+# c_PHI_Malindig FORMERLY IN c_PHI_kalilayan (barony b_PHI_Malindig became its own county; history copied from c_PHI_kalilayan)
+c_PHI_Malindig = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = tagalog_kalilayan_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = tagalog_kalilayan_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = tagalog_kalilayan_20_fic	#fictional
+	}
+}
+
 c_PHI_ibalong = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = tagalog_ibalong_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = tagalog_ibalong_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = tagalog_ibalong_20_fic	#fictional
+	}
+}
+
+# c_PHI_Daet FORMERLY IN c_PHI_ibalong (barony b_PHI_Daet became its own county; history copied from c_PHI_ibalong)
+c_PHI_Daet = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = tagalog_ibalong_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = tagalog_ibalong_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = tagalog_ibalong_20_fic	#fictional
+	}
+}
+
+# c_PHI_Ibalon FORMERLY IN c_PHI_ibalong (barony b_PHI_Ibalon became its own county; history copied from c_PHI_ibalong)
+c_PHI_Ibalon = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = tagalog_ibalong_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = tagalog_ibalong_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = tagalog_ibalong_20_fic	#fictional
+	}
+}
+
+# c_PHI_Sorsogon FORMERLY IN c_PHI_ibalong (barony b_PHI_Sorsogon became its own county; history copied from c_PHI_ibalong)
+c_PHI_Sorsogon = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = tagalog_ibalong_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = tagalog_ibalong_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = tagalog_ibalong_20_fic	#fictional
+	}
+}
+
+# c_PHI_Katanduan FORMERLY IN c_PHI_ibalong (barony b_PHI_Katanduan became its own county; history copied from c_PHI_ibalong)
+c_PHI_Katanduan = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 7 }
 	1178.1.1 = { change_prosperity_level = 11 }
@@ -89,6 +287,42 @@ c_PHI_masbate = {
 	}
 }
 
+# c_PHI_Ticao FORMERLY IN c_PHI_masbate (barony b_PHI_Ticao became its own county; history copied from c_PHI_masbate)
+c_PHI_Ticao = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_masbate_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_masbate_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_masbate_20_fic	#fictional
+	}
+}
+
+# c_PHI_Donblon FORMERLY IN c_PHI_masbate (barony b_PHI_Donblon became its own county; history copied from c_PHI_masbate)
+c_PHI_Donblon = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_masbate_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_masbate_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_masbate_20_fic	#fictional
+	}
+}
+
 #d_PHI_sandao
 c_PHI_taytay = {
 	867.1.1 = { change_prosperity_level = 3 }
@@ -107,7 +341,79 @@ c_PHI_taytay = {
 	}
 }
 
+# c_PHI_Jamayan FORMERLY IN c_PHI_taytay (barony b_PHI_Jamayan became its own county; history copied from c_PHI_taytay)
+c_PHI_Jamayan = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_taytay_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_taytay_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_taytay_20_fic	#fictional
+	}
+}
+
+# c_PHI_Cuyo FORMERLY IN c_PHI_taytay (barony b_PHI_Cuyo became its own county; history copied from c_PHI_taytay)
+c_PHI_Cuyo = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_taytay_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_taytay_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_taytay_20_fic	#fictional
+	}
+}
+
 c_PHI_south_palawan = {
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_southpalawan_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_southpalawan_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_southpalawan_20_fic	#fictional
+	}
+}
+
+# c_PHI_Pala_wan FORMERLY IN c_PHI_south_palawan (barony b_PHI_Pala_wan became its own county; history copied from c_PHI_south_palawan)
+c_PHI_Pala_wan = {
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_southpalawan_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_southpalawan_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_southpalawan_20_fic	#fictional
+	}
+}
+
+# c_PHI_Balabac FORMERLY IN c_PHI_south_palawan (barony b_PHI_Balabac became its own county; history copied from c_PHI_south_palawan)
+c_PHI_Balabac = {
 	867.1.1 = { change_prosperity_level = 1 }
 	1066.1.1 = { change_prosperity_level = 3 }
 	1178.1.1 = { change_prosperity_level = 5 }
@@ -142,7 +448,97 @@ c_PHI_pangasinan = {
 	}
 }
 
+# c_PHI_Bolinao FORMERLY IN c_PHI_pangasinan (barony b_PHI_Bolinao became its own county; history copied from c_PHI_pangasinan)
+c_PHI_Bolinao = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 16 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = iloko_pangasinan_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = iloko_pangasinan_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = iloko_pangasinan_20_fic	#fictional
+	}
+}
+
+# c_PHI_Pantabagan FORMERLY IN c_PHI_pangasinan (barony b_PHI_Pantabagan became its own county; history copied from c_PHI_pangasinan)
+c_PHI_Pantabagan = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 16 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = iloko_pangasinan_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = iloko_pangasinan_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = iloko_pangasinan_20_fic	#fictional
+	}
+}
+
+# c_PHI_Sambala FORMERLY IN c_PHI_pangasinan (barony b_PHI_Sambala became its own county; history copied from c_PHI_pangasinan)
+c_PHI_Sambala = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 16 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = iloko_pangasinan_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = iloko_pangasinan_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = iloko_pangasinan_20_fic	#fictional
+	}
+}
+
 c_PHI_samtoy = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = iloko_samtoy_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = iloko_samtoy_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = iloko_samtoy_20_fic	#fictional
+	}
+}
+
+# c_PHI_Kandong FORMERLY IN c_PHI_samtoy (barony b_PHI_Kandong became its own county; history copied from c_PHI_samtoy)
+c_PHI_Kandong = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = iloko_samtoy_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = iloko_samtoy_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = iloko_samtoy_20_fic	#fictional
+	}
+}
+
+# c_PHI_Nagparitan FORMERLY IN c_PHI_samtoy (barony b_PHI_Nagparitan became its own county; history copied from c_PHI_samtoy)
+c_PHI_Nagparitan = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 7 }
 	1178.1.1 = { change_prosperity_level = 12 }
@@ -176,7 +572,79 @@ c_PHI_ivatan = {
 	}
 }
 
+# c_PHI_Calayan FORMERLY IN c_PHI_ivatan (barony b_PHI_Calayan became its own county; history copied from c_PHI_ivatan)
+c_PHI_Calayan = {
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 4 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = iloko_ivatan_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = iloko_ivatan_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = iloko_ivatan_20_fic	#fictional
+	}
+}
+
+# c_PHI_Aparri FORMERLY IN c_PHI_ivatan (barony b_PHI_Aparri became its own county; history copied from c_PHI_ivatan)
+c_PHI_Aparri = {
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 4 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = iloko_ivatan_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = iloko_ivatan_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = iloko_ivatan_20_fic	#fictional
+	}
+}
+
 c_PHI_igorot = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = iloko_igorot_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = iloko_igorot_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = iloko_igorot_20_fic	#fictional
+	}
+}
+
+# c_PHI_Kalinga FORMERLY IN c_PHI_igorot (barony b_PHI_Kalinga became its own county; history copied from c_PHI_igorot)
+c_PHI_Kalinga = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 6 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = iloko_igorot_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = iloko_igorot_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = iloko_igorot_20_fic	#fictional
+	}
+}
+
+# c_PHI_Benguet FORMERLY IN c_PHI_igorot (barony b_PHI_Benguet became its own county; history copied from c_PHI_igorot)
+c_PHI_Benguet = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 3 }
 	1178.1.1 = { change_prosperity_level = 6 }
@@ -211,7 +679,79 @@ c_PHI_cagayan_valley = {
 	}
 }
 
+# c_PHI_Engano FORMERLY IN c_PHI_cagayan_valley (barony b_PHI_Engano became its own county; history copied from c_PHI_cagayan_valley)
+c_PHI_Engano = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = iloko_cagayanvalley_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = iloko_cagayanvalley_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = iloko_cagayanvalley_20_fic	#fictional
+	}
+}
+
+# c_PHI_Ilongot FORMERLY IN c_PHI_cagayan_valley (barony b_PHI_Ilongot became its own county; history copied from c_PHI_cagayan_valley)
+c_PHI_Ilongot = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = iloko_cagayanvalley_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = iloko_cagayanvalley_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = iloko_cagayanvalley_20_fic	#fictional
+	}
+}
+
 c_PHI_kasiguranin = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = iloko_kasiguranin_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = iloko_kasiguranin_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = iloko_kasiguranin_20_fic	#fictional
+	}
+}
+
+# c_PHI_Kirino FORMERLY IN c_PHI_kasiguranin (barony b_PHI_Kirino became its own county; history copied from c_PHI_kasiguranin)
+c_PHI_Kirino = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = iloko_kasiguranin_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = iloko_kasiguranin_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = iloko_kasiguranin_20_fic	#fictional
+	}
+}
+
+# c_PHI_Palana FORMERLY IN c_PHI_kasiguranin (barony b_PHI_Palana became its own county; history copied from c_PHI_kasiguranin)
+c_PHI_Palana = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 3 }
 	1178.1.1 = { change_prosperity_level = 5 }
@@ -253,7 +793,107 @@ c_PHI_panay = {
 	}
 }
 
+# c_PHI_Hamtik FORMERLY IN c_PHI_panay (barony b_PHI_Hamtik became its own county; history copied from c_PHI_panay)
+c_PHI_Hamtik = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 17 }
+
+	#Kingdom of Madja-as possibly already had relations with China in the 800s
+	#Some sources suggest it started in the XIIth century
+	862.1.1 = {
+		holder = bisayan_panay_01_fic	#fictional
+		government = wanua_government
+	}
+	1055.1.1 = {
+		holder = bisayan_panay_10	#Seri Maharajah, maybe
+	}
+	1073.1.1 = {
+		holder = bisayan_panay_11	#Makatunaw, maybe
+	}
+	1170.1.1 = {
+		holder = bisayan_panay_20	#Balengkaka, unknown when he ruled
+	}
+}
+
+# c_PHI_Akean FORMERLY IN c_PHI_panay (barony b_PHI_Akean became its own county; history copied from c_PHI_panay)
+c_PHI_Akean = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 17 }
+
+	#Kingdom of Madja-as possibly already had relations with China in the 800s
+	#Some sources suggest it started in the XIIth century
+	862.1.1 = {
+		holder = bisayan_panay_01_fic	#fictional
+		government = wanua_government
+	}
+	1055.1.1 = {
+		holder = bisayan_panay_10	#Seri Maharajah, maybe
+	}
+	1073.1.1 = {
+		holder = bisayan_panay_11	#Makatunaw, maybe
+	}
+	1170.1.1 = {
+		holder = bisayan_panay_20	#Balengkaka, unknown when he ruled
+	}
+}
+
 c_PHI_buglas = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_buglas_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_buglas_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_buglas_20_fic	#fictional
+	}
+}
+
+# c_PHI_Ilog FORMERLY IN c_PHI_buglas (barony b_PHI_Ilog became its own county; history copied from c_PHI_buglas)
+c_PHI_Ilog = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_buglas_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_buglas_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_buglas_20_fic	#fictional
+	}
+}
+
+# c_PHI_Dananguet FORMERLY IN c_PHI_buglas (barony b_PHI_Dananguet became its own county; history copied from c_PHI_buglas)
+c_PHI_Dananguet = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_buglas_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_buglas_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_buglas_20_fic	#fictional
+	}
+}
+
+# c_PHI_Nabingkalan FORMERLY IN c_PHI_buglas (barony b_PHI_Nabingkalan became its own county; history copied from c_PHI_buglas)
+c_PHI_Nabingkalan = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 6 }
 	1178.1.1 = { change_prosperity_level = 10 }
@@ -287,6 +927,60 @@ c_PHI_bool_and_cebu = {
 	}
 }
 
+# c_PHI_Sugbu FORMERLY IN c_PHI_bool_and_cebu (barony b_PHI_Sugbu became its own county; history copied from c_PHI_bool_and_cebu)
+c_PHI_Sugbu = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 22 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_boolcebu_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_boolcebu_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_boolcebu_20_fic	#fictional
+	}
+}
+
+# c_PHI_Siaro FORMERLY IN c_PHI_bool_and_cebu (barony b_PHI_Siaro became its own county; history copied from c_PHI_bool_and_cebu)
+c_PHI_Siaro = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 22 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_boolcebu_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_boolcebu_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_boolcebu_20_fic	#fictional
+	}
+}
+
+# c_PHI_Katugasan FORMERLY IN c_PHI_bool_and_cebu (barony b_PHI_Katugasan became its own county; history copied from c_PHI_bool_and_cebu)
+c_PHI_Katugasan = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 22 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_boolcebu_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_boolcebu_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_boolcebu_20_fic	#fictional
+	}
+}
+
 c_PHI_tandaya = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 6 }
@@ -304,7 +998,79 @@ c_PHI_tandaya = {
 	}
 }
 
+# c_PHI_Kankabatok FORMERLY IN c_PHI_tandaya (barony b_PHI_Kankabatok became its own county; history copied from c_PHI_tandaya)
+c_PHI_Kankabatok = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_tandaya_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_tandaya_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_tandaya_20_fic	#fictional
+	}
+}
+
+# c_PHI_Panamao FORMERLY IN c_PHI_tandaya (barony b_PHI_Panamao became its own county; history copied from c_PHI_tandaya)
+c_PHI_Panamao = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_tandaya_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_tandaya_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_tandaya_20_fic	#fictional
+	}
+}
+
 c_PHI_samar = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_samar_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_samar_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_samar_20_fic	#fictional
+	}
+}
+
+# c_PHI_Catbalogan FORMERLY IN c_PHI_samar (barony b_PHI_Catbalogan became its own county; history copied from c_PHI_samar)
+c_PHI_Catbalogan = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_samar_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_samar_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_samar_20_fic	#fictional
+	}
+}
+
+# c_PHI_Borongan FORMERLY IN c_PHI_samar (barony b_PHI_Borongan became its own county; history copied from c_PHI_samar)
+c_PHI_Borongan = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 9 }
@@ -339,7 +1105,97 @@ c_PHI_lanao = {
 	}
 }
 
+# c_PHI_Masiu FORMERLY IN c_PHI_lanao (barony b_PHI_Masiu became its own county; history copied from c_PHI_lanao)
+c_PHI_Masiu = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_lanao_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_lanao_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_lanao_20_fic	#fictional
+	}
+}
+
+# c_PHI_Marahui FORMERLY IN c_PHI_lanao (barony b_PHI_Marahui became its own county; history copied from c_PHI_lanao)
+c_PHI_Marahui = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_lanao_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_lanao_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_lanao_20_fic	#fictional
+	}
+}
+
+# c_PHI_Tagoloan FORMERLY IN c_PHI_lanao (barony b_PHI_Tagoloan became its own county; history copied from c_PHI_lanao)
+c_PHI_Tagoloan = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_lanao_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_lanao_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_lanao_20_fic	#fictional
+	}
+}
+
 c_PHI_cotabato = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 14 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_cotabato_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_cotabato_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_cotabato_20_fic	#fictional
+	}
+}
+
+# c_PHI_Malaybalay FORMERLY IN c_PHI_cotabato (barony b_PHI_Malaybalay became its own county; history copied from c_PHI_cotabato)
+c_PHI_Malaybalay = {
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 14 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_cotabato_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_cotabato_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_cotabato_20_fic	#fictional
+	}
+}
+
+# c_PHI_Idalemen FORMERLY IN c_PHI_cotabato (barony b_PHI_Idalemen became its own county; history copied from c_PHI_cotabato)
+c_PHI_Idalemen = {
 	867.1.1 = { change_prosperity_level = 4 }
 	1066.1.1 = { change_prosperity_level = 8 }
 	1178.1.1 = { change_prosperity_level = 14 }
@@ -378,6 +1234,52 @@ c_PHI_zamboanga = {
 	}
 }
 
+# c_PHI_Kumalarang FORMERLY IN c_PHI_zamboanga (barony b_PHI_Kumalarang became its own county; history copied from c_PHI_zamboanga)
+c_PHI_Kumalarang = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_zamboanga_01_fic	#fictional
+	}
+	
+	#Kingdom of Sanmalan maybe founded before 1011
+	1010.1.1 = {
+		holder = bisayan_zamboanga_10	#Chulan, unsure when he reigned exactly
+	}
+	1058.1.1 = {
+		holder = bisayan_zamboanga_11_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_zamboanga_20_fic	#fictional
+	}
+}
+
+# c_PHI_Bolong FORMERLY IN c_PHI_zamboanga (barony b_PHI_Bolong became its own county; history copied from c_PHI_zamboanga)
+c_PHI_Bolong = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_zamboanga_01_fic	#fictional
+	}
+	
+	#Kingdom of Sanmalan maybe founded before 1011
+	1010.1.1 = {
+		holder = bisayan_zamboanga_10	#Chulan, unsure when he reigned exactly
+	}
+	1058.1.1 = {
+		holder = bisayan_zamboanga_11_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_zamboanga_20_fic	#fictional
+	}
+}
+
 c_PHI_maguindanao = {
 	867.1.1 = { change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 9 }
@@ -395,7 +1297,115 @@ c_PHI_maguindanao = {
 	}
 }
 
+# c_PHI_Lebak FORMERLY IN c_PHI_maguindanao (barony b_PHI_Lebak became its own county; history copied from c_PHI_maguindanao)
+c_PHI_Lebak = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 17 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_maguindanao_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_maguindanao_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_maguindanao_20_fic	#fictional
+	}
+}
+
+# c_PHI_Sapakan FORMERLY IN c_PHI_maguindanao (barony b_PHI_Sapakan became its own county; history copied from c_PHI_maguindanao)
+c_PHI_Sapakan = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 17 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_maguindanao_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_maguindanao_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_maguindanao_20_fic	#fictional
+	}
+}
+
+# c_PHI_Makar FORMERLY IN c_PHI_maguindanao (barony b_PHI_Makar became its own county; history copied from c_PHI_maguindanao)
+c_PHI_Makar = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 17 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_maguindanao_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_maguindanao_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_maguindanao_20_fic	#fictional
+	}
+}
+
 c_PHI_sulu = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 22 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_sulu_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_sulu_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_sulu_20_fic	#fictional
+	}
+}
+
+# c_PHI_Sulug FORMERLY IN c_PHI_sulu (barony b_PHI_Sulug became its own county; history copied from c_PHI_sulu)
+c_PHI_Sulug = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 22 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_sulu_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_sulu_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_sulu_20_fic	#fictional
+	}
+}
+
+# c_PHI_Pangutaran FORMERLY IN c_PHI_sulu (barony b_PHI_Pangutaran became its own county; history copied from c_PHI_sulu)
+c_PHI_Pangutaran = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 22 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_sulu_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_sulu_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_sulu_20_fic	#fictional
+	}
+}
+
+# c_PHI_Tawi_Tawi FORMERLY IN c_PHI_sulu (barony b_PHI_Tawi_Tawi became its own county; history copied from c_PHI_sulu)
+c_PHI_Tawi_Tawi = {
 	867.1.1 = { change_prosperity_level = 6 }
 	1066.1.1 = { change_prosperity_level = 12 }
 	1178.1.1 = { change_prosperity_level = 22 }
@@ -461,7 +1471,187 @@ c_PHI_butuan = {
 	}
 }
 
+# c_PHI_Cabadbaran FORMERLY IN c_PHI_butuan (barony b_PHI_Cabadbaran became its own county; history copied from c_PHI_butuan)
+c_PHI_Cabadbaran = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_butuan_01_fic	#fictional
+	}
+	
+	#Kingdom of Butuan founded in Xth
+	978.1.1 = {
+		holder = bisayan_butuan_10	#Bantuan
+		liege = d_PHI_butuan
+	}
+	989.1.1 = {
+		holder = bisayan_butuan_11	#Kiling
+	}
+	1009.1.1 = {
+		holder = bisayan_butuan_12	#Sri Bata Shaja
+	}
+	1046.1.1 = {
+		holder = bisayan_butuan_13_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_butuan_20_fic	#fictional
+	}
+}
+
+# c_PHI_Baganga FORMERLY IN c_PHI_butuan (barony b_PHI_Baganga became its own county; history copied from c_PHI_butuan)
+c_PHI_Baganga = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_butuan_01_fic	#fictional
+	}
+	
+	#Kingdom of Butuan founded in Xth
+	978.1.1 = {
+		holder = bisayan_butuan_10	#Bantuan
+		liege = d_PHI_butuan
+	}
+	989.1.1 = {
+		holder = bisayan_butuan_11	#Kiling
+	}
+	1009.1.1 = {
+		holder = bisayan_butuan_12	#Sri Bata Shaja
+	}
+	1046.1.1 = {
+		holder = bisayan_butuan_13_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_butuan_20_fic	#fictional
+	}
+}
+
+# c_PHI_Agusan FORMERLY IN c_PHI_butuan (barony b_PHI_Agusan became its own county; history copied from c_PHI_butuan)
+c_PHI_Agusan = {
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 20 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_butuan_01_fic	#fictional
+	}
+	
+	#Kingdom of Butuan founded in Xth
+	978.1.1 = {
+		holder = bisayan_butuan_10	#Bantuan
+		liege = d_PHI_butuan
+	}
+	989.1.1 = {
+		holder = bisayan_butuan_11	#Kiling
+	}
+	1009.1.1 = {
+		holder = bisayan_butuan_12	#Sri Bata Shaja
+	}
+	1046.1.1 = {
+		holder = bisayan_butuan_13_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_butuan_20_fic	#fictional
+	}
+}
+
 c_PHI_calagan = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_calagan_01_fic	#fictional
+	}
+	
+	#Kingdom of Butuan founded in Xth
+	978.1.1 = {
+		holder = bisayan_butuan_10	#Bantuan
+		liege = d_PHI_butuan
+	}
+	989.1.1 = {
+		holder = bisayan_butuan_11	#Kiling
+	}
+	1009.1.1 = {
+		holder = bisayan_butuan_12	#Sri Bata Shaja
+	}
+	1046.1.1 = {
+		holder = bisayan_butuan_13_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_butuan_20_fic	#fictional
+	}
+}
+
+# c_PHI_Dinagat FORMERLY IN c_PHI_calagan (barony b_PHI_Dinagat became its own county; history copied from c_PHI_calagan)
+c_PHI_Dinagat = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_calagan_01_fic	#fictional
+	}
+	
+	#Kingdom of Butuan founded in Xth
+	978.1.1 = {
+		holder = bisayan_butuan_10	#Bantuan
+		liege = d_PHI_butuan
+	}
+	989.1.1 = {
+		holder = bisayan_butuan_11	#Kiling
+	}
+	1009.1.1 = {
+		holder = bisayan_butuan_12	#Sri Bata Shaja
+	}
+	1046.1.1 = {
+		holder = bisayan_butuan_13_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_butuan_20_fic	#fictional
+	}
+}
+
+# c_PHI_Siargao FORMERLY IN c_PHI_calagan (barony b_PHI_Siargao became its own county; history copied from c_PHI_calagan)
+c_PHI_Siargao = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 11 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_calagan_01_fic	#fictional
+	}
+	
+	#Kingdom of Butuan founded in Xth
+	978.1.1 = {
+		holder = bisayan_butuan_10	#Bantuan
+		liege = d_PHI_butuan
+	}
+	989.1.1 = {
+		holder = bisayan_butuan_11	#Kiling
+	}
+	1009.1.1 = {
+		holder = bisayan_butuan_12	#Sri Bata Shaja
+	}
+	1046.1.1 = {
+		holder = bisayan_butuan_13_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_butuan_20_fic	#fictional
+	}
+}
+
+# c_PHI_Tandag FORMERLY IN c_PHI_calagan (barony b_PHI_Tandag became its own county; history copied from c_PHI_calagan)
+c_PHI_Tandag = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 6 }
 	1178.1.1 = { change_prosperity_level = 11 }
@@ -507,7 +1697,79 @@ c_PHI_mandaya = {
 	}
 }
 
+# c_PHI_Mati FORMERLY IN c_PHI_mandaya (barony b_PHI_Mati became its own county; history copied from c_PHI_mandaya)
+c_PHI_Mati = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+	
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_mandaya_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_mandaya_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_mandaya_20_fic	#fictional
+	}
+}
+
+# c_PHI_Kuambog FORMERLY IN c_PHI_mandaya (barony b_PHI_Kuambog became its own county; history copied from c_PHI_mandaya)
+c_PHI_Kuambog = {
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 7 }
+	
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_mandaya_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_mandaya_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_mandaya_20_fic	#fictional
+	}
+}
+
 c_PHI_sarangani = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_sarangani_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_sarangani_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_sarangani_20_fic	#fictional
+	}
+}
+
+# c_PHI_Glan FORMERLY IN c_PHI_sarangani (barony b_PHI_Glan became its own county; history copied from c_PHI_sarangani)
+c_PHI_Glan = {
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
+
+	867.1.1 = {
+		government = wanua_government
+		holder = bisayan_sarangani_01_fic	#fictional
+	}
+	1066.1.1 = {
+		holder = bisayan_sarangani_10_fic	#fictional
+	}
+	1178.1.1 = {
+		holder = bisayan_sarangani_20_fic	#fictional
+	}
+}
+
+# c_PHI_Sarangani FORMERLY IN c_PHI_sarangani (barony b_PHI_Sarangani became its own county; history copied from c_PHI_sarangani)
+c_PHI_Sarangani = {
 	867.1.1 = { change_prosperity_level = 3 }
 	1066.1.1 = { change_prosperity_level = 5 }
 	1178.1.1 = { change_prosperity_level = 9 }

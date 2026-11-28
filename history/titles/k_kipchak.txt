@@ -81,7 +81,183 @@ c_semey = {
 	}
 }
 
+# c_uba_KAZ FORMERLY IN c_semey (barony b_uba_KAZ became its own county; history copied from c_semey)
+c_uba_KAZ = {
+	#867
+	847.5.10 = {
+		holder = 302702	#Tugor Imak
+		liege = d_semey
+		government = nomad_government
+	}
+	875.2.8 = {
+		holder = 302704	#Tugor Imak
+	}
+	880.10.2 = {
+		holder = 302706	#Togli Imak
+		#liege = k_kimek
+	}
+	882.1.30 = {
+		holder = 302709	#SevenC_ Imak
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = k_otuken
+	}
+	
+	#1066 - Naimans
+	1066.1.2 = {
+		liege = 0
+		holder = 303320		#ficitonal Saryk Karakalpaks
+	}
+	1110.7.23 = {
+		holder = 303321		#fictional Ciriac Karakalpaks
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1132.8.9 = {
+		holder = 303323		#fictional Qorisubachi Karakalpaks
+	}
+	1153.2.3 = {
+		holder = 303324		#fictional Inanch Karakalpaks
+	}
+	1165.3.22 = {
+		holder = 303325		#fictional Jagambu Karakalpaks
+	}
+}
+
+# c_oskemen FORMERLY IN c_semey (barony b_oskemen became its own county; history copied from c_semey)
+c_oskemen = {
+	#867
+	847.5.10 = {
+		holder = 302702	#Tugor Imak
+		liege = d_semey
+		government = nomad_government
+	}
+	875.2.8 = {
+		holder = 302704	#Tugor Imak
+	}
+	880.10.2 = {
+		holder = 302706	#Togli Imak
+		#liege = k_kimek
+	}
+	882.1.30 = {
+		holder = 302709	#SevenC_ Imak
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = k_otuken
+	}
+	
+	#1066 - Naimans
+	1066.1.2 = {
+		liege = 0
+		holder = 303320		#ficitonal Saryk Karakalpaks
+	}
+	1110.7.23 = {
+		holder = 303321		#fictional Ciriac Karakalpaks
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1132.8.9 = {
+		holder = 303323		#fictional Qorisubachi Karakalpaks
+	}
+	1153.2.3 = {
+		holder = 303324		#fictional Inanch Karakalpaks
+	}
+	1165.3.22 = {
+		holder = 303325		#fictional Jagambu Karakalpaks
+	}
+}
+
 c_koksemey = {
+	#867
+	864.1.1 = {
+		holder = fictional_kimeks_4
+		liege = 0
+		government = nomad_government
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = k_otuken
+	}
+	
+	#1066 - Naimans
+	1066.1.2 = {
+		liege = 0
+		holder = 303320		#ficitonal Saryk Karakalpaks
+	}
+	1110.7.23 = {
+		holder = 303321		#fictional Ciriac Karakalpaks
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1132.8.9 = {
+		holder = 303323		#fictional Qorisubachi Karakalpaks
+	}
+	1153.2.3 = {
+		holder = 303324		#fictional Inanch Karakalpaks
+	}
+	1165.3.22 = {
+		holder = 303325		#fictional Jagambu Karakalpaks
+	}
+}
+
+# c_bukhtarma FORMERLY IN c_koksemey (barony b_bukhtarma became its own county; history copied from c_koksemey)
+c_bukhtarma = {
+	#867
+	864.1.1 = {
+		holder = fictional_kimeks_4
+		liege = 0
+		government = nomad_government
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = k_otuken
+	}
+	
+	#1066 - Naimans
+	1066.1.2 = {
+		liege = 0
+		holder = 303320		#ficitonal Saryk Karakalpaks
+	}
+	1110.7.23 = {
+		holder = 303321		#fictional Ciriac Karakalpaks
+	}
+	
+	#End of Liao Dynasty
+	1125.3.26 = {
+		liege = 0
+	}
+	
+	1132.8.9 = {
+		holder = 303323		#fictional Qorisubachi Karakalpaks
+	}
+	1153.2.3 = {
+		holder = 303324		#fictional Inanch Karakalpaks
+	}
+	1165.3.22 = {
+		holder = 303325		#fictional Jagambu Karakalpaks
+	}
+}
+
+# c_zyryan FORMERLY IN c_koksemey (barony b_zyryan became its own county; history copied from c_koksemey)
+c_zyryan = {
 	#867
 	864.1.1 = {
 		holder = fictional_kimeks_4
@@ -134,6 +310,30 @@ d_jinghiz = {
 }
 
 c_jinghiz = {
+	#867
+	864.1.1 = {
+		holder = fictional_kimeks_2
+		liege = 0
+		government = nomad_government
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kimeks_17	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+		government = herder_government
+	}
+	
+	#1178
+	1143.1.1 = {
+		holder = fictional_kimeks_46	##fictional herder
+		liege = 0
+		government = herder_government
+	}
+}
+
+# c_aljan FORMERLY IN c_jinghiz (barony b_aljan became its own county; history copied from c_jinghiz)
+c_aljan = {
 	#867
 	864.1.1 = {
 		holder = fictional_kimeks_2
@@ -232,6 +432,37 @@ c_degelen = {
 	}
 }
 
+# c_dogolan FORMERLY IN c_degelen (barony b_dogolan became its own county; history copied from c_degelen)
+c_dogolan = {
+	#867
+	833.3.16 = {
+		holder = 302710	#Kobyak Yimaek
+		liege = 0
+		government = nomad_government
+	}
+	869.12.4 = {
+		holder = 302712	#TO_rtogul Yimaek
+	}
+	880.10.2 = {
+		#liege = k_kimek
+	}
+	
+	#1066
+	1057.1.1 = {
+		holder = 302765	#fictional Kozel Yimaek
+		liege = d_degelen
+	}
+	1077.10.20 = {
+		holder = 302771	#fictional Koza Yimaek
+	}
+	
+	#1178
+	1150.1.1 = {
+		holder = fictional_kimeks_44	#fic to have more chars and avoid domain overlimit
+		liege = d_degelen
+	}
+}
+
 c_ak-taylak = {
 	#867
 	844.1.1 = {
@@ -259,6 +490,37 @@ c_ak-taylak = {
 
 
 c_arkat = {
+	#867
+	833.3.16 = {
+		holder = 302710	#Kobyak Yimaek
+		liege = 0
+		government = nomad_government
+	}
+	869.12.4 = {
+		holder = 302712	#TO_rtogul Yimaek
+	}
+	880.10.2 = {
+		#liege = k_kimek
+	}
+	
+	#1066
+	1057.1.1 = {
+		holder = 302765	#fictional Kozel Yimaek
+		liege = d_degelen
+	}
+	1077.10.20 = {
+		holder = 302771	#fictional Koza Yimaek
+	}
+	
+	#1178
+	1150.1.1 = {
+		holder = fictional_kimeks_44	#fic to have more chars and avoid domain overlimit
+		liege = d_degelen
+	}
+}
+
+# c_urta_tau FORMERLY IN c_arkat (barony b_urta_tau became its own county; history copied from c_arkat)
+c_urta_tau = {
 	#867
 	833.3.16 = {
 		holder = 302710	#Kobyak Yimaek
@@ -350,7 +612,71 @@ c_kalbin = {
 	}
 }
 
+# c_ayrtau FORMERLY IN c_kalbin (barony b_ayrtau became its own county; history copied from c_kalbin)
+c_ayrtau = {
+	#867
+	847.5.10 = {
+		holder = 302702	#Tugor Imak
+		liege = d_semey
+		government = nomad_government
+	}
+	875.2.8 = {
+		holder = 302704	#Tugor Imak
+	}
+	880.10.2 = {
+		holder = 302706	#Togli Imak
+		#liege = k_kimek
+	}
+	882.1.30 = {
+		holder = 302709	#SevenC_ Imak
+	}
+	
+	#1066
+	1057.1.1 = {
+		holder = fictional_kimeks_12	#fic ruler to add more chars and avoid domain overlimit
+		liege = d_degelen
+	}
+	
+	#1178
+	1166.1.1 = {
+		holder = fictional_kimeks_45	#fic to have more chars and avoid domain overlimit
+		liege = d_jinghiz
+	}
+}
+
 c_sasyk_kul = {
+	#867
+	847.5.10 = {
+		holder = 302702	#Tugor Imak
+		liege = d_semey
+		government = nomad_government
+	}
+	875.2.8 = {
+		holder = 302704	#Tugor Imak
+	}
+	880.10.2 = {
+		holder = 302706	#Togli Imak
+		#liege = k_kimek
+	}
+	882.1.30 = {
+		holder = 302709	#SevenC_ Imak
+	}
+	
+	#1066
+	1057.1.1 = {
+		holder = fictional_kimeks_12	#fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+	}
+	
+	#1178
+	1150.1.1 = {
+		holder = fictional_kimeks_44	#fic to have more chars and avoid domain overlimit
+		liege = d_degelen
+	}
+}
+
+# c_arkalyk_KAZe FORMERLY IN c_sasyk_kul (barony b_arkalyk_KAZe became its own county; history copied from c_sasyk_kul)
+c_arkalyk_KAZe = {
 	#867
 	847.5.10 = {
 		holder = 302702	#Tugor Imak
@@ -431,7 +757,106 @@ c_kulan_uynak = {
 	}
 }
 
+# c_serek FORMERLY IN c_kulan_uynak (barony b_serek became its own county; history copied from c_kulan_uynak)
+c_serek = {
+	#867
+	831.3.16 = {
+		holder = 302731	#fictional Kozel Karasorkaliq
+		liege = 0
+	}
+	866.1.12 = {
+		holder = 302735	#fictional SirC_an Karasorkaliq
+		government = nomad_government
+	}
+	885.9.16 = {
+		holder = 302739	#fictional Kozel Karasorkaliq
+	}
+	893.9.18 = {
+		holder = 302740	#fictional Kobyak Karasorkaliq
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kimeks_16	##fic ruler to add more chars and avoid domain overlimit
+		government = nomad_government
+		liege = d_degelen
+	}
+	
+	#1178
+	1163.1.1 = {
+		holder = fictional_kimeks_47	##fic ruler to add more chars and avoid domain overlimit
+		government = nomad_government
+		liege = 0
+	}
+}
+
+# c_akjeku FORMERLY IN c_kulan_uynak (barony b_akjeku became its own county; history copied from c_kulan_uynak)
+c_akjeku = {
+	#867
+	831.3.16 = {
+		holder = 302731	#fictional Kozel Karasorkaliq
+		liege = 0
+	}
+	866.1.12 = {
+		holder = 302735	#fictional SirC_an Karasorkaliq
+		government = nomad_government
+	}
+	885.9.16 = {
+		holder = 302739	#fictional Kozel Karasorkaliq
+	}
+	893.9.18 = {
+		holder = 302740	#fictional Kobyak Karasorkaliq
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kimeks_16	##fic ruler to add more chars and avoid domain overlimit
+		government = nomad_government
+		liege = d_degelen
+	}
+	
+	#1178
+	1163.1.1 = {
+		holder = fictional_kimeks_47	##fic ruler to add more chars and avoid domain overlimit
+		government = nomad_government
+		liege = 0
+	}
+}
+
 c_aigun = {
+	#867
+	831.3.16 = {
+		holder = 302731	#fictional Kozel Karasorkaliq
+		liege = 0
+	}
+	866.1.12 = {
+		holder = 302735	#fictional SirC_an Karasorkaliq
+		government = nomad_government
+	}
+	885.9.16 = {
+		holder = 302739	#fictional Kozel Karasorkaliq
+	}
+	893.9.18 = {
+		holder = 302740	#fictional Kobyak Karasorkaliq
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kimeks_16	##fic ruler to add more chars and avoid domain overlimit
+		liege = k_caspian_steppe
+		government = nomad_government
+	}
+	
+	#1178
+	1163.1.1 = {
+		holder = fictional_kimeks_47	##fic ruler to add more chars and avoid domain overlimit
+		liege = 0
+		government = nomad_government
+	}
+}
+
+# c_kyzyl_kusku FORMERLY IN c_aigun (barony b_kyzyl_kusku became its own county; history copied from c_aigun)
+c_kyzyl_kusku = {
 	#867
 	831.3.16 = {
 		holder = 302731	#fictional Kozel Karasorkaliq
@@ -465,6 +890,56 @@ c_aigun = {
 
 
 c_jiren_suat = {
+	#867
+	847.3.22 = {
+		liege = 0
+		holder = 302616	#fictional C_ilbu Astan
+		government = nomad_government
+	}
+	875.2.12 = {
+		holder = 302618	#fictional EldeC_yuk Astan
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kimeks_15	##fic ruler to add more chars and avoid domain overlimit
+		liege = d_degelen
+	}
+	
+	#1178
+	1169.1.1 = {
+		holder = fictional_kimeks_43	#fic to have more chars and avoid domain overlimit
+		liege = d_kentarlau
+	}
+}
+
+# c_jorga FORMERLY IN c_jiren_suat (barony b_jorga became its own county; history copied from c_jiren_suat)
+c_jorga = {
+	#867
+	847.3.22 = {
+		liege = 0
+		holder = 302616	#fictional C_ilbu Astan
+		government = nomad_government
+	}
+	875.2.12 = {
+		holder = 302618	#fictional EldeC_yuk Astan
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_kimeks_15	##fic ruler to add more chars and avoid domain overlimit
+		liege = d_degelen
+	}
+	
+	#1178
+	1169.1.1 = {
+		holder = fictional_kimeks_43	#fic to have more chars and avoid domain overlimit
+		liege = d_kentarlau
+	}
+}
+
+# c_kokchetau FORMERLY IN c_jiren_suat (barony b_kokchetau became its own county; history copied from c_jiren_suat)
+c_kokchetau = {
 	#867
 	847.3.22 = {
 		liege = 0

@@ -175,6 +175,9 @@
 }
 ####b_southwark
 1526 = { #SOUTHWARK
+	# culture/faith/rite copied from the capital of c_middlesex (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	800.1.1 = {
@@ -189,6 +192,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -202,6 +208,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1106.1.1 = {
 		holding = church_holding # Southwark Priory
 	}
@@ -224,14 +233,35 @@
 }
 ####b_woxbrigge
 1528 = { #WOXBRIGGE
-	holding = none
+	# culture/faith/rite copied from the capital of c_middlesex (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ####b_gore
 1529 = { #GORE
-	holding = none
+	# culture/faith/rite copied from the capital of c_middlesex (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ####b_brentford
 1530 = { #BRENTFORD
+	# culture/faith/rite copied from the capital of c_middlesex (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -246,6 +276,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -266,6 +299,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -379,6 +415,9 @@
 }
 ####b_maldon
 1515 = { #MALDON
+	# culture/faith/rite copied from the capital of c_essex (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 	#1st mention under this name in 913, but already settled prior
 
@@ -390,6 +429,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -403,6 +445,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -422,11 +467,23 @@
 }
 ####b_chelmsford
 1516 = { #CHELMSFORD
-	holding = none
+	# culture/faith/rite copied from the capital of c_essex (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#1199
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ####b_dunmow
 1517 = { #DUNMOW
+	# culture/faith/rite copied from the capital of c_essex (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 	#Named "Dunemowe" in 951 but already settled before
 	#Set as church_holding to have all 3 holding types
@@ -441,6 +498,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -457,6 +517,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -560,6 +623,9 @@
 }
 ####b_ampthill
 1539 = { #AMPTHILL
+	# culture/faith/rite copied from the capital of c_bedford (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -570,6 +636,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -586,6 +655,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -609,6 +681,9 @@
 }
 ####b_luton
 1540 = { #LUTON
+	# culture/faith/rite copied from the capital of c_bedford (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 	#Founded around VIth
 	#Set as church_holding to have all 3 holding types
@@ -621,6 +696,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -634,6 +712,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -732,6 +813,9 @@
 }
 ####b_saint_albans
 1532 = { #SAINT_ALBANS
+	# culture/faith/rite copied from the capital of c_hertfordshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 	#Big roman city in England
 	#Abbey built in anglo saxon times
@@ -748,6 +832,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -765,6 +852,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -788,6 +878,9 @@
 }
 ####b_hertford
 1533 = { #HERTFORD
+	# culture/faith/rite copied from the capital of c_hertfordshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 	#1st mention in 673
 
@@ -801,6 +894,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -817,6 +913,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -911,6 +1010,9 @@
 }
 ####b_aylesbury
 1552 = { #AYLESBURY
+	# culture/faith/rite copied from the capital of c_buckinghamshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 	#settled before CK timeframe
 
@@ -922,6 +1024,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -935,6 +1040,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -954,6 +1062,9 @@
 }
 ####b_newport
 1553 = { #NEWPORT
+	# culture/faith/rite copied from the capital of c_buckinghamshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -964,6 +1075,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		#Earliest verifiable mention in 1086
 		districts = {
@@ -977,6 +1091,9 @@
 			}
 		}
 
+	}
+	1100.11.11 = {
+		culture = english
 	}
 	1178.1.1 = {
 		districts = {
@@ -1001,8 +1118,17 @@
 }
 ####b_wycombe
 1554 = { #WYCOMBE
-	holding = none
+	# culture/faith/rite copied from the capital of c_buckinghamshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#1171
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ##d_northumberland
 ###c_northumberland
@@ -1108,12 +1234,24 @@
 }
 ####b_rothbury
 1612 = { #ROTHBURY
-	holding = none
+	# culture/faith/rite copied from the capital of c_northumberland (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#Possibly settled by anglo-saxons, then viking attacks
 	#First mention of this name in 1100
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ####b_lindisfarne
 1610 = { #LINDISFARNE
+	# culture/faith/rite copied from the capital of c_northumberland (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	#The monastery here was famously destroyed by Vikings
 	holding = city_holding
 
@@ -1125,6 +1263,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1143,6 +1284,9 @@
 
 	1093.1.1 = {
 		holding = church_holding
+	}
+	1100.11.11 = {
+		culture = english
 	}
 	1178.1.1 = {
 		districts = {
@@ -1163,6 +1307,9 @@
 }
 ####b_hexham
 1611 = { #HEXHAM
+	# culture/faith/rite copied from the capital of c_northumberland (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	122.1.1 = {
@@ -1190,6 +1337,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1214,6 +1364,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1335,6 +1488,9 @@
 }
 ####b_darlington
 1607 = { #DARLINGTON (VIIth abbey... was destroyed in 9th century, before the start date)
+	# culture/faith/rite copied from the capital of c_durham (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1347,6 +1503,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -1360,6 +1519,9 @@
 			}
 		}
 
+	}
+	1100.11.11 = {
+		culture = english
 	}
 	1178.1.1 = {
 		districts = {
@@ -1380,8 +1542,17 @@
 }
 ####b_hartlepool
 1608 = { #HARTLEPOOL
-	holding = none
+	# culture/faith/rite copied from the capital of c_durham (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#1183
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ###c_cumberland
 ####b_carlisle
@@ -1492,6 +1663,9 @@
 
 ####b_whitehaven
 1636 = { #WHITEHAVEN
+	# culture/faith/rite copied from the capital of c_cumberland (barony became its own county)
+	culture = cumbrian
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1499,6 +1673,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1512,6 +1689,12 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
+	1113.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1535,14 +1718,29 @@
 }
 ####b_furness
 1642 = { #FURNESS (Fairly depopulated before the scandinavians)
-	holding = none
+	# culture/faith/rite copied from the capital of c_cumberland (barony became its own county)
+	culture = cumbrian
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#950.1.1 = {
 	#	holding = church_holding
 	#	#Left empty to not have everything built
 	#}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
+	1113.1.1 = {
+		rite = roman_rite
+	}
 }
 ####b_wigton
 8780 = { #WIGTON (Pre-medieval settlement, has a church to have all holding types)
+	# culture/faith/rite copied from the capital of c_cumberland (barony became its own county)
+	culture = cumbrian
+	rite = roman_rite
 	holding = church_holding
 
 	122.1.1 = {
@@ -1563,6 +1761,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1583,6 +1784,12 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
+	1113.1.1 = {
+		rite = roman_rite
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1690,6 +1897,9 @@
 }
 ####b_salford
 1640 = { #SALFORD
+	# culture/faith/rite copied from the capital of c_lancashire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1697,6 +1907,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1710,6 +1923,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1729,7 +1945,16 @@
 }
 ####b_west_derby
 1641 = { #WEST_DERBY
-	holding = none
+	# culture/faith/rite copied from the capital of c_lancashire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ###c_westmorland
 ####b_kendal
@@ -1811,7 +2036,16 @@
 }
 ####b_appleby
 1638 = { #APPLEBY
-	holding = none
+	# culture/faith/rite copied from the capital of c_westmorland (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ###c_cheshire
 ####b_chester
@@ -1932,6 +2166,9 @@
 }
 ####b_northwich
 1644 = { #NORTHWICH
+	# culture/faith/rite copied from the capital of c_cheshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -1939,6 +2176,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1952,6 +2192,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -1971,6 +2214,9 @@
 }
 ####b_macclesfield
 1645 = { #MACCLESFIELD
+	# culture/faith/rite copied from the capital of c_cheshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -1978,6 +2224,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1991,6 +2240,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2082,11 +2334,23 @@
 }
 ####b_chesterfield
 1622 = { #CHESTERFIELD
-	holding = none
+	# culture/faith/rite copied from the capital of c_derby (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#Charter in 1204
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ####b_castleton
 1623 = { #CASTLETON
+	# culture/faith/rite copied from the capital of c_derby (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -2096,6 +2360,9 @@
 
 	950.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -2110,6 +2377,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2247,6 +2517,9 @@
 }
 ####b_scarborough
 1596 = { #SCARBOROUGH
+	# culture/faith/rite copied from the capital of c_north_riding (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -2260,6 +2533,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2276,6 +2552,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2299,6 +2578,9 @@
 }
 ####b_whitby
 1597 = { #WHITBY
+	# culture/faith/rite copied from the capital of c_north_riding (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	#destroyed by Danes
@@ -2315,10 +2597,16 @@
 	}
 
 	870.1.1 = {
-		holding = none
+		holding = castle_holding # formerly empty
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1086.1.1 = {
 		holding = church_holding
+	}
+	1100.11.11 = {
+		culture = english
 	}
 	1178.1.1 = {
 		districts = {
@@ -2343,11 +2631,23 @@
 }
 ####b_richmond
 1598 = { #RICHMOND
-	holding = none
+	# culture/faith/rite copied from the capital of c_north_riding (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#1071
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ####b_yarlestre
 1500 = { #YARLESTRE
+	# culture/faith/rite copied from the capital of c_north_riding (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -2361,6 +2661,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2380,6 +2683,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2479,6 +2785,9 @@
 }
 ####b_cottingham
 1589 = { #COTTINGHAM
+	# culture/faith/rite copied from the capital of c_east_riding (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -2486,6 +2795,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2499,6 +2811,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2518,6 +2833,9 @@
 }
 ####b_bridlington
 1590 = { #BRIDLINGTON
+	# culture/faith/rite copied from the capital of c_east_riding (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -2530,6 +2848,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2546,6 +2867,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2640,6 +2964,9 @@
 }
 ####b_doncaster
 1592 = { #DONCASTER
+	# culture/faith/rite copied from the capital of c_west_riding (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -2647,6 +2974,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2660,6 +2990,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2679,17 +3012,35 @@
 }
 ####b_halifax
 1593 = { #HALIFAX
-	holding = none
+	# culture/faith/rite copied from the capital of c_west_riding (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#1150.1.1 = {
 	#	holding = church_holding
 	#}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ####b_sheffield
 1594 = { #SHEFFIELD (Construction of Sheffield Castle happened sometime after the Norman conquest)
-	holding = none
+	# culture/faith/rite copied from the capital of c_west_riding (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1100.1.1 = {
 		holding = castle_holding
+	}
+	1100.11.11 = {
+		culture = english
 	}
 	1178.1.1 = {
 		districts = {
@@ -2710,6 +3061,9 @@
 }
 ####b_bolton
 1499 = { #BOLTON
+	# culture/faith/rite copied from the capital of c_west_riding (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = castle_holding
 
 	867.1.1 = {
@@ -2717,6 +3071,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2733,6 +3090,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2755,6 +3115,9 @@
 }
 ####b_ripon
 1599 = { #RIPON
+	# culture/faith/rite copied from the capital of c_west_riding (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -2762,6 +3125,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2775,6 +3141,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2901,6 +3270,9 @@
 }
 ####b_stamford
 1584 = { #STAMFORD
+	# culture/faith/rite copied from the capital of c_lincolnshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -2915,6 +3287,9 @@
 
 	922.1.1 = {
 		holding = city_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -2932,6 +3307,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -2954,15 +3332,36 @@
 }
 ####b_boston
 1585 = { #BOSTON
-	holding = none
+	# culture/faith/rite copied from the capital of c_lincolnshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ####b_bolingsbroke
 1586 = { #BOLINGSBROKE
-	holding = none
+	# culture/faith/rite copied from the capital of c_lincolnshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#XIIth century
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ####b_grimsby
 1587 = { #GRIMSBY
+	# culture/faith/rite copied from the capital of c_lincolnshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 	#Settled by vikings in the IXth
 
@@ -2976,6 +3375,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2992,6 +3394,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -3108,6 +3513,9 @@
 }
 ####b_thetford
 1523 = { #THETFORD
+	# culture/faith/rite copied from the capital of c_norfolk (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -3122,6 +3530,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		province_size = 2
 		districts = {
@@ -3139,6 +3550,9 @@
 			}
 		}
 
+	}
+	1100.11.11 = {
+		culture = english
 	}
 	1178.1.1 = {
 		province_size = 1
@@ -3164,11 +3578,23 @@
 }
 ####b_walsingham
 1524 = { #WALSINGHAM
-	holding = none
+	# culture/faith/rite copied from the capital of c_norfolk (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#1153 priory
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ####b_lynn
 1525 = { #LYNN
+	# culture/faith/rite copied from the capital of c_norfolk (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -3179,6 +3605,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3195,6 +3624,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -3304,6 +3736,9 @@
 }
 ####b_sudbury
 1519 = { #SUDBURY
+	# culture/faith/rite copied from the capital of c_suffolk (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -3311,6 +3746,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3327,6 +3765,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -3350,10 +3791,22 @@
 }
 ####b_blything
 1520 = { #BLYTHING
-	holding = none
+	# culture/faith/rite copied from the capital of c_suffolk (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ####b_beodericsworth
 1521 = { #BEODERICSWORTH
+	# culture/faith/rite copied from the capital of c_suffolk (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 	#Monastery built in the VIIth
 
@@ -3362,6 +3815,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3375,6 +3831,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -3470,10 +3929,22 @@
 }
 ####b_radfield
 1535 = { #RADFIELD
-	holding = none
+	# culture/faith/rite copied from the capital of c_cambridgeshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ####b_papworth
 1536 = { #PAPWORTH
+	# culture/faith/rite copied from the capital of c_cambridgeshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -3486,6 +3957,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3499,6 +3973,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -3518,6 +3995,9 @@
 }
 ####b_ely
 1537 = { #ELY (abbey founded in VIIth, destroyed before 9th century start date, and then rebuilt)
+	# culture/faith/rite copied from the capital of c_cambridgeshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -3525,6 +4005,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3538,6 +4021,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -3634,6 +4120,9 @@
 }
 ####b_coventry
 1604 = { #COVENTRY
+	# culture/faith/rite copied from the capital of c_warwickshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -3647,6 +4136,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3666,6 +4158,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -3688,8 +4183,17 @@
 }
 ####b_birmingham
 1605 = { #BIRMINGHAM
-	holding = none
+	# culture/faith/rite copied from the capital of c_warwickshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#1166
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ###c_leicestershire
 ####b_leicester
@@ -3777,11 +4281,23 @@
 }
 ####b_melton
 1616 = { #MELTON
-	holding = none
+	# culture/faith/rite copied from the capital of c_leicestershire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 	#post CK timeframe
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ####b_bosworth
 1617 = { #BOSWORTH
+	# culture/faith/rite copied from the capital of c_leicestershire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -3795,6 +4311,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3811,6 +4330,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -3833,7 +4355,16 @@
 }
 ####b_rutland
 1613 = { #RUTLAND
-	holding = none
+	# culture/faith/rite copied from the capital of c_leicestershire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ###c_nottinghamshire
 ####b_nottingham
@@ -3922,6 +4453,9 @@
 }
 ####b_newark
 1619 = { #NEWARK
+	# culture/faith/rite copied from the capital of c_nottinghamshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -3929,6 +4463,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3942,6 +4479,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -3961,6 +4501,9 @@
 }
 ####b_retford
 1620 = { #RETFORD
+	# culture/faith/rite copied from the capital of c_nottinghamshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -3971,6 +4514,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3984,6 +4530,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -4078,6 +4627,9 @@
 }
 ####b_wolverhampton
 1628 = { #WOLVERHAMPTON
+	# culture/faith/rite copied from the capital of c_staffordshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 	#Abbey founded in VIIth
 
@@ -4086,6 +4638,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -4099,6 +4654,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -4118,7 +4676,16 @@
 }
 ####b_stoke_on_trent
 1629 = { #STOKE_ON_TRENT
-	holding = none
+	# culture/faith/rite copied from the capital of c_staffordshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ###c_worcestershire
 ####b_worcester
@@ -4196,6 +4763,9 @@
 }
 ####b_evesham
 1625 = { #EVESHAM
+	# culture/faith/rite copied from the capital of c_worcestershire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 	#early VIIIth
 
@@ -4204,6 +4774,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -4217,6 +4790,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -4236,6 +4812,9 @@
 }
 ####b_kidderminster
 1626 = { #KIDDERMINSTER
+	# culture/faith/rite copied from the capital of c_worcestershire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -4246,6 +4825,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -4259,6 +4841,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -4350,11 +4935,29 @@
 }
 ####b_norman_cross
 1542 = { #NORMAN_CROSS
-	holding = none
+	# culture/faith/rite copied from the capital of c_huntingdonshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ####b_leightonstone
 1543 = { #LEIGHTONSTONE
-	holding = none
+	# culture/faith/rite copied from the capital of c_huntingdonshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ###c_northamptonshire
 ####b_northampton
@@ -4437,6 +5040,9 @@
 }
 ####b_peterborough
 1601 = { #PETERBOROUGH
+	# culture/faith/rite copied from the capital of c_northamptonshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -4444,6 +5050,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -4457,6 +5066,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -4476,6 +5088,9 @@
 }
 ####b_kettering
 1602 = { #KETTERING
+	# culture/faith/rite copied from the capital of c_northamptonshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -4483,6 +5098,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -4496,6 +5114,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -4614,6 +5235,9 @@
 }
 ####b_ludlow
 1647 = { #LUDLOW
+	# culture/faith/rite copied from the capital of c_shropshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -4621,6 +5245,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -4639,6 +5266,9 @@
 
 	1075.1.1 = {
 		holding = castle_holding
+	}
+	1100.11.11 = {
+		culture = english
 	}
 	1178.1.1 = {
 		districts = {
@@ -4660,6 +5290,9 @@
 }
 ####b_bishops_castle
 1648 = { #BISHOPS_CASTLE
+	# culture/faith/rite copied from the capital of c_shropshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	767.1.1 = {
@@ -4680,6 +5313,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -4697,6 +5333,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -4816,6 +5455,9 @@
 }
 ####b_bristol
 1581 = { #BRISTOL
+	# culture/faith/rite copied from the capital of c_gloucestershire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -4823,6 +5465,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		province_size = 2
 		districts = {
@@ -4843,6 +5488,9 @@
 			}
 		}
 
+	}
+	1100.11.11 = {
+		culture = english
 	}
 	1178.1.1 = {
 		province_size = 3
@@ -4875,6 +5523,9 @@
 }
 ####b_winchcombe
 1582 = { #WINCHCOMBE
+	# culture/faith/rite copied from the capital of c_gloucestershire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -4882,6 +5533,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -4898,6 +5552,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -4920,6 +5577,9 @@
 }
 ####b_forest_of_dean
 12826 = { #FOREST_OF_DEAN
+	# culture/faith/rite copied from the capital of c_gloucestershire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = castle_holding
 
 	767.1.1 = {
@@ -4940,6 +5600,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -4957,6 +5620,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -5070,6 +5736,9 @@
 }
 ####b_wilton
 1562 = { #WILTON
+	# culture/faith/rite copied from the capital of c_wiltshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -5077,6 +5746,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -5090,6 +5762,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -5109,6 +5784,9 @@
 }
 ####b_ramsbury
 1563 = { #RAMSBURY
+	# culture/faith/rite copied from the capital of c_wiltshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -5116,6 +5794,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -5129,6 +5810,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -5148,7 +5832,16 @@
 }
 ####b_malmesbury
 1564 = { #MALMESBURY (Could have been a church_holding, but left empty so the player can build whatever they want here)
-	holding = none
+	# culture/faith/rite copied from the capital of c_wiltshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ###c_oxfordshire
 ####b_oxford
@@ -5271,6 +5964,9 @@
 }
 ####b_banbury
 1559 = { #BANBURY
+	# culture/faith/rite copied from the capital of c_oxfordshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -5278,6 +5974,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -5295,6 +5994,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -5318,7 +6020,16 @@
 }
 ####b_witney
 1560 = { #WITNEY
-	holding = none
+	# culture/faith/rite copied from the capital of c_oxfordshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ###c_berkshire
 ####b_reading
@@ -5396,6 +6107,9 @@
 }
 ####b_newbury
 1556 = { #NEWBURY
+	# culture/faith/rite copied from the capital of c_berkshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -5403,6 +6117,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -5416,6 +6133,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -5439,6 +6159,9 @@
 }
 ####b_abingdon
 1557 = { #ABINGDON
+	# culture/faith/rite copied from the capital of c_berkshire (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -5446,6 +6169,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -5462,6 +6188,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -5561,6 +6290,9 @@
 }
 ####b_canterbury
 1503 = { #CANTERBURY
+	# culture/faith/rite copied from the capital of c_kent (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	597.1.1 = {
@@ -5594,6 +6326,9 @@
 		}
 
 	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		province_size = 3
 		districts = {
@@ -5618,6 +6353,9 @@
 			}
 		}
 
+	}
+	1100.11.11 = {
+		culture = english
 	}
 	1178.1.1 = {
 		province_size = 3
@@ -5650,6 +6388,9 @@
 }
 ####b_rochester
 1504 = { #ROCHESTER
+	# culture/faith/rite copied from the capital of c_kent (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -5660,6 +6401,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -5676,6 +6420,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -5698,7 +6445,16 @@
 }
 ####b_tonbridge
 1505 = { #TONBRIDGE
-	holding = none
+	# culture/faith/rite copied from the capital of c_kent (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ###c_surrey
 ####b_chertsey
@@ -5772,6 +6528,9 @@
 }
 ####b_guildford
 1511 = { #GUILDFORD
+	# culture/faith/rite copied from the capital of c_surrey (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -5779,6 +6538,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -5795,6 +6557,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -5818,6 +6583,9 @@
 }
 ####b_kingston
 1512 = { #KINGSTON
+	# culture/faith/rite copied from the capital of c_surrey (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -5825,6 +6593,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -5838,6 +6609,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -5857,7 +6631,16 @@
 }
 ####b_tandbridge
 1513 = { #TANDBRIDGE
-	holding = none
+	# culture/faith/rite copied from the capital of c_surrey (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ###c_sussex
 ####b_lewes
@@ -5940,6 +6723,9 @@
 }
 ####b_chichester
 1507 = { #CHICHESTER
+	# culture/faith/rite copied from the capital of c_sussex (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -5947,6 +6733,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -5960,6 +6749,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -5979,9 +6771,18 @@
 }
 ####b_arun
 1508 = { #ARUN
-	holding = none
+	# culture/faith/rite copied from the capital of c_sussex (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1078.1.1 = {
 		holding = church_holding
+	}
+	1100.11.11 = {
+		culture = english
 	}
 	1178.1.1 = {
 		districts = {
@@ -6002,6 +6803,9 @@
 }
 ####b_hastings
 1509 = { #HASTINGS
+	# culture/faith/rite copied from the capital of c_sussex (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -6012,6 +6816,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -6029,6 +6836,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -6163,6 +6973,9 @@
 }
 ####b_southampton
 1545 = { #SOUTHAMPTON
+	# culture/faith/rite copied from the capital of c_hampton (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -6177,6 +6990,9 @@
 			}
 		}
 
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		province_size = 1
@@ -6198,6 +7014,9 @@
 			}
 		}
 
+	}
+	1100.11.11 = {
+		culture = english
 	}
 	1178.1.1 = {
 		province_size = 2
@@ -6223,6 +7042,9 @@
 }
 ####b_portsmouth
 1546 = { #PORTSMOUTH
+	# culture/faith/rite copied from the capital of c_hampton (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = castle_holding
 
 	867.1.1 = {
@@ -6233,6 +7055,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -6249,6 +7074,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -6268,10 +7096,22 @@
 }
 ####b_basingstoke
 1547 = { #BASINGSTOKE (Could have been city_holding from start, but left empty to let the player be able to build holdings)
-	holding = none
+	# culture/faith/rite copied from the capital of c_hampton (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ####b_christchurch
 1548 = { #CHRISTCHURCH
+	# culture/faith/rite copied from the capital of c_hampton (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -6282,6 +7122,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -6298,6 +7141,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -6465,6 +7311,9 @@
 }
 ####b_poole
 1566 = { #POOLE
+	# culture/faith/rite copied from the capital of c_dorset (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -6475,6 +7324,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -6491,6 +7343,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -6513,6 +7368,9 @@
 }
 ####b_shaftesbury
 1567 = { #SHAFTESBURY
+	# culture/faith/rite copied from the capital of c_dorset (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -6520,6 +7378,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -6533,6 +7394,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -6552,8 +7416,14 @@
 }
 ####b_lyme
 1568 = { #LYME
-	holding = none
+	# culture/faith/rite copied from the capital of c_dorset (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -6567,6 +7437,9 @@
 			}
 		}
 
+	}
+	1100.11.11 = {
+		culture = english
 	}
 	1178.1.1 = {
 		districts = {
@@ -6678,10 +7551,22 @@
 }
 ####b_winterstoke
 1577 = { #WINTERSTOKE
-	holding = none
+	# culture/faith/rite copied from the capital of c_somerset (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1100.11.11 = {
+		culture = english
+	}
 }
 ####b_ilchester
 1578 = { #ILCHESTER
+	# culture/faith/rite copied from the capital of c_somerset (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -6694,6 +7579,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -6710,6 +7598,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -6732,6 +7623,9 @@
 }
 ####b_taunton
 1579 = { #TAUNTON
+	# culture/faith/rite copied from the capital of c_somerset (barony became its own county)
+	culture = anglo_saxon
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -6742,6 +7636,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -6755,6 +7652,9 @@
 		}
 	}
 
+	1100.11.11 = {
+		culture = english
+	}
 	1178.1.1 = {
 		districts = {
 			district = {
@@ -6862,6 +7762,9 @@
 }
 ####b_totnes
 1570 = { #TOTNES
+	# culture/faith/rite copied from the capital of c_devon (barony became its own county)
+	culture = cornish
+	rite = roman_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -6871,6 +7774,9 @@
 
 	900.1.1 = {
 		holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -6905,9 +7811,15 @@
 		}
 	}
 
+	1200.1.1 = {
+		culture = english
+	}
 }
 ####b_okehampton
 1571 = { #OKEHAMPTON
+	# culture/faith/rite copied from the capital of c_devon (barony became its own county)
+	culture = cornish
+	rite = roman_rite
 	holding = church_holding
 
 	867.1.1 = {
@@ -6918,6 +7830,9 @@
 	980.1.1 = {
 		#1st mention
 		holding = city_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -6952,10 +7867,22 @@
 		}
 	}
 
+	1200.1.1 = {
+		culture = english
+	}
 }
 ####b_barnstaple
 1572 = { #BARNSTAPLE
-	holding = none
+	# culture/faith/rite copied from the capital of c_devon (barony became its own county)
+	culture = cornish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1200.1.1 = {
+		culture = english
+	}
 }
 ###c_cornwall
 ####b_launceston
@@ -7036,6 +7963,9 @@
 }
 ####b_tintagel
 1574 = { #TINTAGEL
+	# culture/faith/rite copied from the capital of c_cornwall (barony became its own county)
+	culture = cornish
+	rite = roman_rite
 	holding = castle_holding
 
 	867.1.1 = {
@@ -7043,6 +7973,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -7083,5 +8016,11 @@
 }
 ####b_helston
 1575 = { #HELSTON
-	holding = none
+	# culture/faith/rite copied from the capital of c_cornwall (barony became its own county)
+	culture = cornish
+	rite = roman_rite
+	holding = castle_holding # formerly empty
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }

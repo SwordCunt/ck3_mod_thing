@@ -21,7 +21,13 @@
 }
 ####b_ichiwooq
 7169 = { #ICHIWOOQ (A bit placeholder)
-	holding = none
+	# culture/faith/rite copied from the capital of c_qayaliq (barony became its own county)
+	culture = karluk
+	rite = manichean
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = tengri_pagan
+	}
 }
 ####b_altyn-emel
 7170 = { #ALTYN-EMEL (Region found as "Altyn-Ymel" on map BBB, between lakes Balkhash and Issyk kul; National park)
@@ -53,15 +59,33 @@
 }
 ####b_talgar
 7165 = { #TALGAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_almaty (barony became its own county)
+	culture = karluk
+	rite = manichean
+	holding = castle_holding # formerly empty
+	934.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_kyzyl_suu
 7166 = { #KYZYL_SUU
-	holding = none
+	# culture/faith/rite copied from the capital of c_almaty (barony became its own county)
+	culture = karluk
+	rite = manichean
+	holding = castle_holding # formerly empty
+	934.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_kegen
 7167 = { #KEGEN
-	holding = none
+	# culture/faith/rite copied from the capital of c_almaty (barony became its own county)
+	culture = karluk
+	rite = manichean
+	holding = castle_holding # formerly empty
+	934.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_kopathal
 ####b_kopathal
@@ -78,11 +102,17 @@
 }
 ####b_akzhar
 7159 = { #AKZHAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_kopathal (barony became its own county)
+	culture = karluk
+	rite = hanafi
+	holding = castle_holding # formerly empty
 }
 ####b_tamgaly
 7160 = { #TAMGALY
-	holding = none
+	# culture/faith/rite copied from the capital of c_kopathal (barony became its own county)
+	culture = karluk
+	rite = hanafi
+	holding = castle_holding # formerly empty
 }
 ###c_kaskelen
 ####b_kaskelen
@@ -99,11 +129,17 @@
 }
 ####b_chu
 7158 = { #CHU (Fictional, based on the river)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kaskelen (barony became its own county)
+	culture = karluk
+	rite = hanafi
+	holding = castle_holding # formerly empty
 }
 ####b_kurdai
 7161 = { #KURDAI (Found on map AAA, north west of Issyk kul)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kaskelen (barony became its own county)
+	culture = karluk
+	rite = hanafi
+	holding = castle_holding # formerly empty
 }
 ###c_aksuyek
 ####b_aksuyek
@@ -127,11 +163,17 @@
 }
 ####b_shyganak
 7155 = { #SHYGANAK
-	holding = none
+	# culture/faith/rite copied from the capital of c_aksuyek (barony became its own county)
+	culture = karluk
+	rite = hanafi
+	holding = castle_holding # formerly empty
 }
 ####b_mirnyy
 7156 = { #MIRNYY (Very small (modern ?) town just south of lake Balkhash)
-	holding = none
+	# culture/faith/rite copied from the capital of c_aksuyek (barony became its own county)
+	culture = karluk
+	rite = hanafi
+	holding = castle_holding # formerly empty
 }
 ###c_uchkul
 ####b_uchkul
@@ -152,15 +194,33 @@
 }
 ####b_taldiqorgan
 7171 = { #TALDIQORGAN (Taldykorgan)
-	holding = none
+	# culture/faith/rite copied from the capital of c_uchkul (barony became its own county)
+	culture = karluk
+	rite = manichean
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_kopal
 7172 = { #KOPAL
-	holding = none
+	# culture/faith/rite copied from the capital of c_uchkul (barony became its own county)
+	culture = karluk
+	rite = manichean
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_lyukum
 7174 = { #LYUKUM (Found as "Ljukum" on map AAA, just south of lake Balkhash)
-	holding = none
+	# culture/faith/rite copied from the capital of c_uchkul (barony became its own county)
+	culture = karluk
+	rite = manichean
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = hanafi
+	}
 }
 ##d_alakol
 ###c_chuguchak
@@ -184,11 +244,29 @@
 }
 ####b_cherga
 7179 = { #CHERGA
-	holding = none
+	# culture/faith/rite copied from the capital of c_chuguchak (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = karluk
+	}
+	1178.1.1 = {
+		culture = kimek
+	}
 }
 ####b_zatsan
 7180 = { #ZATSAN (Based on local lake Nor Zaissan)
-	holding = none
+	# culture/faith/rite copied from the capital of c_chuguchak (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		culture = karluk
+	}
+	1178.1.1 = {
+		culture = kimek
+	}
 }
 ###c_kokpekty
 ####b_kokpekty
@@ -204,7 +282,10 @@
 }
 ####b_urzhar
 1427 = { #URZHAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_kokpekty (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 }
 ###c_bazarka
 ####b_bazarka
@@ -226,7 +307,13 @@
 }
 ####b_kokpektinsk
 7176 = { #KOKPEKTINSK (Can be found on map BBB, north-west of lake Nor Zaissan)
-	holding = none
+	# culture/faith/rite copied from the capital of c_bazarka (barony became its own county)
+	culture = kimek
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		culture = kimek
+	}
 }
 ###c_guzkol
 ####b_guzkol
@@ -251,11 +338,29 @@
 }
 ####b_djusagach
 7175 = { #DJUSAGACH (Can be found on map BBB as "Dzus-agacz", just north-east of lake Balkhash)
-	holding = none
+	# culture/faith/rite copied from the capital of c_guzkol (barony became its own county)
+	culture = karluk
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = manichean
+	}
+	1178.1.1 = {
+		rite = tengri_pagan
+	}
 }
 ####b_ayagoz
 7182 = { #AYAGOZ (Sergiopol)
-	holding = none
+	# culture/faith/rite copied from the capital of c_guzkol (barony became its own county)
+	culture = karluk
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = manichean
+	}
+	1178.1.1 = {
+		rite = tengri_pagan
+	}
 }
 ###c_lepsink
 ####b_lepsink
@@ -279,15 +384,45 @@
 }
 ####b_sarkand
 1426 = { #SARKAND
-	holding = none
+	# culture/faith/rite copied from the capital of c_lepsink (barony became its own county)
+	culture = karluk
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = hanafi
+	}
+	1178.1.1 = {
+		culture = karluk
+		rite = tengri_pagan
+	}
 }
 ####b_usharal
 7184 = { #USHARAL
-	holding = none
+	# culture/faith/rite copied from the capital of c_lepsink (barony became its own county)
+	culture = karluk
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = hanafi
+	}
+	1178.1.1 = {
+		culture = karluk
+		rite = tengri_pagan
+	}
 }
 ####b_bole
 7186 = { #BOLE (A bit placeholder)
-	holding = none
+	# culture/faith/rite copied from the capital of c_lepsink (barony became its own county)
+	culture = karluk
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1066.1.1 = {
+		rite = hanafi
+	}
+	1178.1.1 = {
+		culture = karluk
+		rite = tengri_pagan
+	}
 }
 ##d_tarbagatai
 ###c_emil
@@ -308,7 +443,14 @@
 }
 ####b_sarychulsyn
 7189 = { #SARYCHULSYN (Appears as "Sary-chulsyn", just east of the Ala-kul, on map AAA)
-	holding = none
+	# culture/faith/rite copied from the capital of c_emil (barony became its own county)
+	culture = karluk
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = khitan
+		rite = mahayana
+	}
 }
 ####b_ala-kul
 7188 = { #ALA-KUL (Name of the local lake, Alaqol/Alakol)
@@ -338,11 +480,31 @@
 }
 ####b_kuytun
 7195 = { #KUYTUN
-	holding = none
+	# culture/faith/rite copied from the capital of c_jinsko (barony became its own county)
+	culture = karluk
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = hanafi
+	}
+	1178.1.1 = {
+		culture = khitan
+		rite = mahayana
+	}
 }
 ####b_koltun
 7198 = { #KOLTUN (Can be found south-east of the Ebi-nor on map AAA)
-	holding = none
+	# culture/faith/rite copied from the capital of c_jinsko (barony became its own county)
+	culture = karluk
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1000.1.1 = {
+		rite = hanafi
+	}
+	1178.1.1 = {
+		culture = khitan
+		rite = mahayana
+	}
 }
 ###c_ebi-nor
 ####b_ebi-nor
@@ -380,11 +542,25 @@
 }
 ####b_baiyang
 7190 = { #BAIYANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_karamay (barony became its own county)
+	culture = karluk
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = khitan
+		rite = mahayana
+	}
 }
 ####b_toli
 7191 = { #TOLI (Can be found on map BBB south of "Kaltar")
-	holding = none
+	# culture/faith/rite copied from the capital of c_karamay (barony became its own county)
+	culture = karluk
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		culture = khitan
+		rite = mahayana
+	}
 }
 ##d_ili-alatau
 ###c_iliq
@@ -413,16 +589,34 @@
 }
 ####b_almaliq
 1425 = { #ALMALIQ
-	holding = none
+	# culture/faith/rite copied from the capital of c_iliq (barony became its own county)
+	culture = karluk
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	#holding = city_holding
+	934.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_junzi
 7200 = { #JUNZI (Found as "Czunszi" on map AAA, north-east of Issyk-kul)
-	holding = none
+	# culture/faith/rite copied from the capital of c_iliq (barony became its own county)
+	culture = karluk
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	934.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_tekes
 7201 = { #TEKES (Xian/County of Tekes)
-	holding = none
+	# culture/faith/rite copied from the capital of c_iliq (barony became its own county)
+	culture = karluk
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	934.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_ghulja
 ####b_ghulja
@@ -449,7 +643,13 @@
 }
 ####b_avrautau
 7207 = { #AVRAUTAU (Found as "Awral-tau" east of "Kuldza", on map AAA)
-	holding = none
+	# culture/faith/rite copied from the capital of c_ghulja (barony became its own county)
+	culture = karluk
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	934.1.1 = {
+		rite = hanafi
+	}
 }
 ###c_kash
 ####b_kash
@@ -480,9 +680,21 @@
 }
 ####b_musari
 7204 = { #MUSARI (Can be found on map AAA, south of "Kuldza" and east of "Issyk kul")
-	holding = none
+	# culture/faith/rite copied from the capital of c_kash (barony became its own county)
+	culture = karluk
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	934.1.1 = {
+		rite = hanafi
+	}
 }
 ####b_kunges
 7206 = { #KUNGES (Based on river Kunges, found on map AAA, east of "Kuldza")
-	holding = none
+	# culture/faith/rite copied from the capital of c_kash (barony became its own county)
+	culture = karluk
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	934.1.1 = {
+		rite = hanafi
+	}
 }

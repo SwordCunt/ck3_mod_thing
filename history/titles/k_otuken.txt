@@ -129,8 +129,535 @@ c_karakorum = {
 	}
 }
 
+# c_bayan_nuur FORMERLY IN c_karakorum (barony b_bayan_nuur became its own county; history copied from c_karakorum)
+c_bayan_nuur = {
+	#867
+	848.1.2 = {
+		liege = d_ovorkhangai
+		holder = 303220		#fictional Jakha Khereid
+		government = nomad_government
+	}
+	867.6.23 = {
+		holder = 303222		#fictional Yula_Mangus Khereid
+	}
+	
+	#Under Great Liao
+	# Liao Dynasty
+	1066.1.1 = {
+		holder = nn_yelu_zongyuan
+	}
+	
+	##This below SHOULD be proper Karakorum history
+	##However, Great Liao's territory being offmap, we needed to land them somewhere
+	##If at some point we add territory directly held by GL, c_karakorum should be updated with the outcomments below
+	##1066
+	#1057.1.2 = {
+	#	holder = 303226		#fictional Inanch Khereid
+	#}
+	#
+	##Start of somewhat Historical records
+	#1083.1.2 = {
+	#	holder = 303208		#Margus Buyuruk
+	#}
+	#1100.1.2 = {
+	#	holder = 303209		#Kurchakus
+	#}
+	
+	1125.3.26 = {
+		holder = 303209		#Kurchakus
+	}
+	1155.1.2 = {
+		holder = 303207		#Elijai
+	}
+	1165.1.2 = {
+		holder = 303211		#Togrul "Wang Khan"
+	}
+	
+	#Keraits defeated by the mongols
+	1203.1.2 = {
+		liege = d_orkhon
+		holder = 125501		#Genghis Khan
+	}
+}
+
+# c_longcheng FORMERLY IN c_karakorum (barony b_longcheng became its own county; history copied from c_karakorum)
+c_longcheng = {
+	#867
+	848.1.2 = {
+		liege = d_ovorkhangai
+		holder = 303220		#fictional Jakha Khereid
+		government = nomad_government
+	}
+	867.6.23 = {
+		holder = 303222		#fictional Yula_Mangus Khereid
+	}
+	
+	#Under Great Liao
+	# Liao Dynasty
+	1066.1.1 = {
+		holder = nn_yelu_zongyuan
+	}
+	
+	##This below SHOULD be proper Karakorum history
+	##However, Great Liao's territory being offmap, we needed to land them somewhere
+	##If at some point we add territory directly held by GL, c_karakorum should be updated with the outcomments below
+	##1066
+	#1057.1.2 = {
+	#	holder = 303226		#fictional Inanch Khereid
+	#}
+	#
+	##Start of somewhat Historical records
+	#1083.1.2 = {
+	#	holder = 303208		#Margus Buyuruk
+	#}
+	#1100.1.2 = {
+	#	holder = 303209		#Kurchakus
+	#}
+	
+	1125.3.26 = {
+		holder = 303209		#Kurchakus
+	}
+	1155.1.2 = {
+		holder = 303207		#Elijai
+	}
+	1165.1.2 = {
+		holder = 303211		#Togrul "Wang Khan"
+	}
+	
+	#Keraits defeated by the mongols
+	1203.1.2 = {
+		liege = d_orkhon
+		holder = 125501		#Genghis Khan
+	}
+}
+
+# c_khogno_khan FORMERLY IN c_karakorum (barony b_khogno_khan became its own county; history copied from c_karakorum)
+c_khogno_khan = {
+	#867
+	848.1.2 = {
+		liege = d_ovorkhangai
+		holder = 303220		#fictional Jakha Khereid
+		government = nomad_government
+	}
+	867.6.23 = {
+		holder = 303222		#fictional Yula_Mangus Khereid
+	}
+	
+	#Under Great Liao
+	# Liao Dynasty
+	1066.1.1 = {
+		holder = nn_yelu_zongyuan
+	}
+	
+	##This below SHOULD be proper Karakorum history
+	##However, Great Liao's territory being offmap, we needed to land them somewhere
+	##If at some point we add territory directly held by GL, c_karakorum should be updated with the outcomments below
+	##1066
+	#1057.1.2 = {
+	#	holder = 303226		#fictional Inanch Khereid
+	#}
+	#
+	##Start of somewhat Historical records
+	#1083.1.2 = {
+	#	holder = 303208		#Margus Buyuruk
+	#}
+	#1100.1.2 = {
+	#	holder = 303209		#Kurchakus
+	#}
+	
+	1125.3.26 = {
+		holder = 303209		#Kurchakus
+	}
+	1155.1.2 = {
+		holder = 303207		#Elijai
+	}
+	1165.1.2 = {
+		holder = 303211		#Togrul "Wang Khan"
+	}
+	
+	#Keraits defeated by the mongols
+	1203.1.2 = {
+		liege = d_orkhon
+		holder = 125501		#Genghis Khan
+	}
+}
+
+# c_batkhaan FORMERLY IN c_karakorum (barony b_batkhaan became its own county; history copied from c_karakorum)
+c_batkhaan = {
+	#867
+	848.1.2 = {
+		liege = d_ovorkhangai
+		holder = 303220		#fictional Jakha Khereid
+		government = nomad_government
+	}
+	867.6.23 = {
+		holder = 303222		#fictional Yula_Mangus Khereid
+	}
+	
+	#Under Great Liao
+	# Liao Dynasty
+	1066.1.1 = {
+		holder = nn_yelu_zongyuan
+	}
+	
+	##This below SHOULD be proper Karakorum history
+	##However, Great Liao's territory being offmap, we needed to land them somewhere
+	##If at some point we add territory directly held by GL, c_karakorum should be updated with the outcomments below
+	##1066
+	#1057.1.2 = {
+	#	holder = 303226		#fictional Inanch Khereid
+	#}
+	#
+	##Start of somewhat Historical records
+	#1083.1.2 = {
+	#	holder = 303208		#Margus Buyuruk
+	#}
+	#1100.1.2 = {
+	#	holder = 303209		#Kurchakus
+	#}
+	
+	1125.3.26 = {
+		holder = 303209		#Kurchakus
+	}
+	1155.1.2 = {
+		holder = 303207		#Elijai
+	}
+	1165.1.2 = {
+		holder = 303211		#Togrul "Wang Khan"
+	}
+	
+	#Keraits defeated by the mongols
+	1203.1.2 = {
+		liege = d_orkhon
+		holder = 125501		#Genghis Khan
+	}
+}
+
+# c_shankh FORMERLY IN c_karakorum (barony b_shankh became its own county; history copied from c_karakorum)
+c_shankh = {
+	#867
+	848.1.2 = {
+		liege = d_ovorkhangai
+		holder = 303220		#fictional Jakha Khereid
+		government = nomad_government
+	}
+	867.6.23 = {
+		holder = 303222		#fictional Yula_Mangus Khereid
+	}
+	
+	#Under Great Liao
+	# Liao Dynasty
+	1066.1.1 = {
+		holder = nn_yelu_zongyuan
+	}
+	
+	##This below SHOULD be proper Karakorum history
+	##However, Great Liao's territory being offmap, we needed to land them somewhere
+	##If at some point we add territory directly held by GL, c_karakorum should be updated with the outcomments below
+	##1066
+	#1057.1.2 = {
+	#	holder = 303226		#fictional Inanch Khereid
+	#}
+	#
+	##Start of somewhat Historical records
+	#1083.1.2 = {
+	#	holder = 303208		#Margus Buyuruk
+	#}
+	#1100.1.2 = {
+	#	holder = 303209		#Kurchakus
+	#}
+	
+	1125.3.26 = {
+		holder = 303209		#Kurchakus
+	}
+	1155.1.2 = {
+		holder = 303207		#Elijai
+	}
+	1165.1.2 = {
+		holder = 303211		#Togrul "Wang Khan"
+	}
+	
+	#Keraits defeated by the mongols
+	1203.1.2 = {
+		liege = d_orkhon
+		holder = 125501		#Genghis Khan
+	}
+}
+
 
 c_karabalgasun = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867 - Khamag Mongols / Borjigin
+	867.1.1 = {
+		holder = 303255		#Bodonchar Munkhag Borjigin
+		government = nomad_government
+	}
+	900.1.2 = {
+		holder = 303256		#Habich Bagatur Borjigin
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	952.1.2 = {
+		holder = 303259		#Menen T�d�n Borjigin
+	}
+	992.1.2 = {
+		holder = 303260		#Hachi H�l�g Borjigin
+	}
+	999.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303261		#Khaidu KHAN
+	}
+	1030.1.2 = {
+		liege = 0	#No Khamag Khan
+		holder = 303262		#Baishinkhor Dogshin Borjigin
+	}
+	
+	#1066
+	1060.1.1 = {
+		holder = 303267		#Tumbinai Setsen Borjigin
+	}
+	1093.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303268		#Khabul KHAN Borjigin
+	}
+	
+	#1125 end of Liao dynasty
+	
+	1148.1.1 = {
+		holder = 303266		#Ambaghai KHAN Borjigin
+	}
+	
+	#1150 - Kerait sphere of influence
+	1150.1.2 = {
+		liege = d_ovorkhangai
+		holder = 303235		#fictional Elkutur Konkant
+	}
+	1182.12.21 = {
+		holder = 303236		#fictional Jagambu Konkant
+	}
+	1200.10.25 = {
+		holder = 303237		#fictional Gur Konkant
+	}
+}
+
+# c_otuken_city FORMERLY IN c_karabalgasun (barony b_otuken_city became its own county; history copied from c_karabalgasun)
+c_otuken_city = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867 - Khamag Mongols / Borjigin
+	867.1.1 = {
+		holder = 303255		#Bodonchar Munkhag Borjigin
+		government = nomad_government
+	}
+	900.1.2 = {
+		holder = 303256		#Habich Bagatur Borjigin
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	952.1.2 = {
+		holder = 303259		#Menen T�d�n Borjigin
+	}
+	992.1.2 = {
+		holder = 303260		#Hachi H�l�g Borjigin
+	}
+	999.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303261		#Khaidu KHAN
+	}
+	1030.1.2 = {
+		liege = 0	#No Khamag Khan
+		holder = 303262		#Baishinkhor Dogshin Borjigin
+	}
+	
+	#1066
+	1060.1.1 = {
+		holder = 303267		#Tumbinai Setsen Borjigin
+	}
+	1093.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303268		#Khabul KHAN Borjigin
+	}
+	
+	#1125 end of Liao dynasty
+	
+	1148.1.1 = {
+		holder = 303266		#Ambaghai KHAN Borjigin
+	}
+	
+	#1150 - Kerait sphere of influence
+	1150.1.2 = {
+		liege = d_ovorkhangai
+		holder = 303235		#fictional Elkutur Konkant
+	}
+	1182.12.21 = {
+		holder = 303236		#fictional Jagambu Konkant
+	}
+	1200.10.25 = {
+		holder = 303237		#fictional Gur Konkant
+	}
+}
+
+# c_hanhai FORMERLY IN c_karabalgasun (barony b_hanhai became its own county; history copied from c_karabalgasun)
+c_hanhai = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867 - Khamag Mongols / Borjigin
+	867.1.1 = {
+		holder = 303255		#Bodonchar Munkhag Borjigin
+		government = nomad_government
+	}
+	900.1.2 = {
+		holder = 303256		#Habich Bagatur Borjigin
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	952.1.2 = {
+		holder = 303259		#Menen T�d�n Borjigin
+	}
+	992.1.2 = {
+		holder = 303260		#Hachi H�l�g Borjigin
+	}
+	999.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303261		#Khaidu KHAN
+	}
+	1030.1.2 = {
+		liege = 0	#No Khamag Khan
+		holder = 303262		#Baishinkhor Dogshin Borjigin
+	}
+	
+	#1066
+	1060.1.1 = {
+		holder = 303267		#Tumbinai Setsen Borjigin
+	}
+	1093.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303268		#Khabul KHAN Borjigin
+	}
+	
+	#1125 end of Liao dynasty
+	
+	1148.1.1 = {
+		holder = 303266		#Ambaghai KHAN Borjigin
+	}
+	
+	#1150 - Kerait sphere of influence
+	1150.1.2 = {
+		liege = d_ovorkhangai
+		holder = 303235		#fictional Elkutur Konkant
+	}
+	1182.12.21 = {
+		holder = 303236		#fictional Jagambu Konkant
+	}
+	1200.10.25 = {
+		holder = 303237		#fictional Gur Konkant
+	}
+}
+
+# c_sharga_OTU FORMERLY IN c_karabalgasun (barony b_sharga_OTU became its own county; history copied from c_karabalgasun)
+c_sharga_OTU = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 8 }
+	
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867 - Khamag Mongols / Borjigin
+	867.1.1 = {
+		holder = 303255		#Bodonchar Munkhag Borjigin
+		government = nomad_government
+	}
+	900.1.2 = {
+		holder = 303256		#Habich Bagatur Borjigin
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	952.1.2 = {
+		holder = 303259		#Menen T�d�n Borjigin
+	}
+	992.1.2 = {
+		holder = 303260		#Hachi H�l�g Borjigin
+	}
+	999.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303261		#Khaidu KHAN
+	}
+	1030.1.2 = {
+		liege = 0	#No Khamag Khan
+		holder = 303262		#Baishinkhor Dogshin Borjigin
+	}
+	
+	#1066
+	1060.1.1 = {
+		holder = 303267		#Tumbinai Setsen Borjigin
+	}
+	1093.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303268		#Khabul KHAN Borjigin
+	}
+	
+	#1125 end of Liao dynasty
+	
+	1148.1.1 = {
+		holder = 303266		#Ambaghai KHAN Borjigin
+	}
+	
+	#1150 - Kerait sphere of influence
+	1150.1.2 = {
+		liege = d_ovorkhangai
+		holder = 303235		#fictional Elkutur Konkant
+	}
+	1182.12.21 = {
+		holder = 303236		#fictional Jagambu Konkant
+	}
+	1200.10.25 = {
+		holder = 303237		#fictional Gur Konkant
+	}
+}
+
+# c_bulgan_uul FORMERLY IN c_karabalgasun (barony b_bulgan_uul became its own county; history copied from c_karabalgasun)
+c_bulgan_uul = {
 	867.1.1 = { change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 7 }
 	1178.1.1 = { change_prosperity_level = 8 }
@@ -261,7 +788,265 @@ c_mumo = {
 	}
 }
 
+# c_khoyorgol FORMERLY IN c_mumo (barony b_khoyorgol became its own county; history copied from c_mumo)
+c_khoyorgol = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867 - Khamag Mongols / Borjigin
+	867.1.1 = {
+		holder = 303255		#Bodonchar Munkhag Borjigin
+		government = nomad_government
+	}
+	900.1.2 = {
+		holder = 303256		#Habich Bagatur Borjigin
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	952.1.2 = {
+		holder = 303259		#Menen T�d�n Borjigin
+	}
+	992.1.2 = {
+		holder = 303260		#Hachi H�l�g Borjigin
+	}
+	999.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303261		#Khaidu KHAN
+	}
+	1030.1.2 = {
+		liege = 0	#No Khamag Khan
+		holder = 303262		#Baishinkhor Dogshin Borjigin
+	}
+	
+	#1066
+	1060.1.1 = {
+		holder = 303267		#Tumbinai Setsen Borjigin
+	}
+	1093.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303268		#Khabul KHAN Borjigin
+	}
+	
+	#1125 end of Liao dynasty
+	
+	1148.1.1 = {
+		holder = 303266		#Ambaghai KHAN Borjigin
+	}
+	
+	#1150 - Kerait sphere of influence
+	1150.1.2 = {
+		liege = d_ovorkhangai
+		holder = 303235		#fictional Elkutur Konkant
+	}
+	1182.12.21 = {
+		holder = 303236		#fictional Jagambu Konkant
+	}
+	1200.10.25 = {
+		holder = 303237		#fictional Gur Konkant
+	}
+}
+
+# c_erdenet FORMERLY IN c_mumo (barony b_erdenet became its own county; history copied from c_mumo)
+c_erdenet = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867 - Khamag Mongols / Borjigin
+	867.1.1 = {
+		holder = 303255		#Bodonchar Munkhag Borjigin
+		government = nomad_government
+	}
+	900.1.2 = {
+		holder = 303256		#Habich Bagatur Borjigin
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	952.1.2 = {
+		holder = 303259		#Menen T�d�n Borjigin
+	}
+	992.1.2 = {
+		holder = 303260		#Hachi H�l�g Borjigin
+	}
+	999.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303261		#Khaidu KHAN
+	}
+	1030.1.2 = {
+		liege = 0	#No Khamag Khan
+		holder = 303262		#Baishinkhor Dogshin Borjigin
+	}
+	
+	#1066
+	1060.1.1 = {
+		holder = 303267		#Tumbinai Setsen Borjigin
+	}
+	1093.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303268		#Khabul KHAN Borjigin
+	}
+	
+	#1125 end of Liao dynasty
+	
+	1148.1.1 = {
+		holder = 303266		#Ambaghai KHAN Borjigin
+	}
+	
+	#1150 - Kerait sphere of influence
+	1150.1.2 = {
+		liege = d_ovorkhangai
+		holder = 303235		#fictional Elkutur Konkant
+	}
+	1182.12.21 = {
+		holder = 303236		#fictional Jagambu Konkant
+	}
+	1200.10.25 = {
+		holder = 303237		#fictional Gur Konkant
+	}
+}
+
+# c_ishgent FORMERLY IN c_mumo (barony b_ishgent became its own county; history copied from c_mumo)
+c_ishgent = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867 - Khamag Mongols / Borjigin
+	867.1.1 = {
+		holder = 303255		#Bodonchar Munkhag Borjigin
+		government = nomad_government
+	}
+	900.1.2 = {
+		holder = 303256		#Habich Bagatur Borjigin
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	952.1.2 = {
+		holder = 303259		#Menen T�d�n Borjigin
+	}
+	992.1.2 = {
+		holder = 303260		#Hachi H�l�g Borjigin
+	}
+	999.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303261		#Khaidu KHAN
+	}
+	1030.1.2 = {
+		liege = 0	#No Khamag Khan
+		holder = 303262		#Baishinkhor Dogshin Borjigin
+	}
+	
+	#1066
+	1060.1.1 = {
+		holder = 303267		#Tumbinai Setsen Borjigin
+	}
+	1093.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303268		#Khabul KHAN Borjigin
+	}
+	
+	#1125 end of Liao dynasty
+	
+	1148.1.1 = {
+		holder = 303266		#Ambaghai KHAN Borjigin
+	}
+	
+	#1150 - Kerait sphere of influence
+	1150.1.2 = {
+		liege = d_ovorkhangai
+		holder = 303235		#fictional Elkutur Konkant
+	}
+	1182.12.21 = {
+		holder = 303236		#fictional Jagambu Konkant
+	}
+	1200.10.25 = {
+		holder = 303237		#fictional Gur Konkant
+	}
+}
+
 c_khanjargalant = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867 - Khamag Mongols / Borjigin
+	867.1.1 = {
+		holder = 303255		#Bodonchar Munkhag Borjigin
+		government = nomad_government
+	}
+	900.1.2 = {
+		holder = 303256		#Habich Bagatur Borjigin
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	952.1.2 = {
+		holder = 303259		#Menen Tüdün Borjigin
+	}
+	992.1.2 = {
+		holder = 303260		#Hachi Hülüg Borjigin
+	}
+	999.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303261		#Khaidu KHAN
+	}
+	1030.1.2 = {
+		liege = 0	#No Khamag Khan
+		holder = 303262		#Baishinkhor Dogshin Borjigin
+	}
+	
+	#1066
+	1060.1.1 = {
+		holder = 303267		#Tumbinai Setsen Borjigin
+	}
+	1093.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303268		#Khabul KHAN Borjigin
+	}
+	
+	#1125 end of Liao dynasty
+	
+	1148.1.1 = {
+		holder = 303266		#Ambaghai KHAN Borjigin
+	}
+	
+	#1150 - Kerait sphere of influence
+	1150.1.2 = {
+		liege = d_ovorkhangai
+		holder = fictional_keraits_1	#fictional herder Yula Mangus
+		government = herder_government
+	}
+	1182.12.21 = {
+		holder = 303236		#fictional Jagambu Konkant
+		government = nomad_government
+	}
+	1200.10.25 = {
+		holder = 303237		#fictional Gur Konkant
+	}
+}
+
+# c_ogiy FORMERLY IN c_khanjargalant (barony b_ogiy became its own county; history copied from c_khanjargalant)
+c_ogiy = {
 	#Kirghiz khanate
 	840.1.2 = {
 		liege = e_kirghiz_khanate
@@ -416,8 +1201,395 @@ c_ulaanbaatar = {
 	}
 }
 
+# c_moltsog_els FORMERLY IN c_ulaanbaatar (barony b_moltsog_els became its own county; history copied from c_ulaanbaatar)
+c_moltsog_els = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = 303255		#Bodonchar Munkhag Borjigin
+		government = nomad_government
+	}
+	900.1.2 = {
+		holder = 303256		#Habich Bagatur Borjigin
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	952.1.2 = {
+		holder = 303259		#Menen T�d�n Borjigin
+	}
+	992.1.2 = {
+		holder = 303260		#Hachi H�l�g Borjigin
+	}
+	999.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303261		#Khaidu KHAN
+	}
+	1030.1.2 = {
+		liege = 0	#No Khamag Khan
+		holder = 303262		#Baishinkhor Dogshin Borjigin
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	1066.1.1 = {
+		holder = nn_yelu_zongyuan
+	}
+	1171.1.1 = {
+		holder = 125501		#Temujin GENGHIS KHAN Borjigin
+	}
+	1189.1.1 = {
+		liege = d_ogrash
+	}
+}
+
+# c_hustai FORMERLY IN c_ulaanbaatar (barony b_hustai became its own county; history copied from c_ulaanbaatar)
+c_hustai = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = 303255		#Bodonchar Munkhag Borjigin
+		government = nomad_government
+	}
+	900.1.2 = {
+		holder = 303256		#Habich Bagatur Borjigin
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	952.1.2 = {
+		holder = 303259		#Menen T�d�n Borjigin
+	}
+	992.1.2 = {
+		holder = 303260		#Hachi H�l�g Borjigin
+	}
+	999.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303261		#Khaidu KHAN
+	}
+	1030.1.2 = {
+		liege = 0	#No Khamag Khan
+		holder = 303262		#Baishinkhor Dogshin Borjigin
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	1066.1.1 = {
+		holder = nn_yelu_zongyuan
+	}
+	1171.1.1 = {
+		holder = 125501		#Temujin GENGHIS KHAN Borjigin
+	}
+	1189.1.1 = {
+		liege = d_ogrash
+	}
+}
+
+# c_orkhontuul FORMERLY IN c_ulaanbaatar (barony b_orkhontuul became its own county; history copied from c_ulaanbaatar)
+c_orkhontuul = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = 303255		#Bodonchar Munkhag Borjigin
+		government = nomad_government
+	}
+	900.1.2 = {
+		holder = 303256		#Habich Bagatur Borjigin
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	952.1.2 = {
+		holder = 303259		#Menen T�d�n Borjigin
+	}
+	992.1.2 = {
+		holder = 303260		#Hachi H�l�g Borjigin
+	}
+	999.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303261		#Khaidu KHAN
+	}
+	1030.1.2 = {
+		liege = 0	#No Khamag Khan
+		holder = 303262		#Baishinkhor Dogshin Borjigin
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	1066.1.1 = {
+		holder = nn_yelu_zongyuan
+	}
+	1171.1.1 = {
+		holder = 125501		#Temujin GENGHIS KHAN Borjigin
+	}
+	1189.1.1 = {
+		liege = d_ogrash
+	}
+}
+
 
 c_khentii = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = fictional_mongols_11	#fictional herder
+		government = herder_government
+	}
+	900.1.2 = {
+		holder = 303256		#Habich Bagatur Borjigin
+		government = nomad_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	952.1.2 = {
+		holder = 303259		#Menen T�d�n Borjigin
+	}
+	992.1.2 = {
+		holder = 303260		#Hachi H�l�g Borjigin
+	}
+	999.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303261		#Khaidu KHAN
+	}
+	1030.1.2 = {
+		liege = 0	#No Khamag Khan
+		holder = 303262		#Baishinkhor Dogshin Borjigin
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	
+	#1066
+	1060.1.1 = {
+		holder = 303267		#Tumbinai Setsen Borjigin
+		government = nomad_government
+	}
+	1066.1.1 = {	#fic to have more chars and avoid domain overlimit
+		holder = fictional_mongols_2
+		government = herder_government
+	}
+	1093.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303268		#Khabul KHAN Borjigin
+		government = nomad_government
+	}
+	
+	#1125 end of Liao dynasty
+	
+	1148.1.1 = {
+		holder = 303266		#Ambaghai KHAN Borjigin
+	}
+	1156.1.1 = {
+		holder = 303275		#Hotula KHAN Borjigin
+	}
+	1160.1.1 = {
+		liege = 0	#No Khamag Khan
+		holder = 93055		#Yes�gei Borjigin
+	}
+	1175.1.1 = {
+		liege = d_ogrash
+		holder = mpo_mongol_1		#Jamukha Jadaran
+	}
+	1189.1.1 = {
+		liege = d_ogrash
+	}
+}
+
+# c_tuul_khentii FORMERLY IN c_khentii (barony b_tuul_khentii became its own county; history copied from c_khentii)
+c_tuul_khentii = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = fictional_mongols_11	#fictional herder
+		government = herder_government
+	}
+	900.1.2 = {
+		holder = 303256		#Habich Bagatur Borjigin
+		government = nomad_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	952.1.2 = {
+		holder = 303259		#Menen T�d�n Borjigin
+	}
+	992.1.2 = {
+		holder = 303260		#Hachi H�l�g Borjigin
+	}
+	999.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303261		#Khaidu KHAN
+	}
+	1030.1.2 = {
+		liege = 0	#No Khamag Khan
+		holder = 303262		#Baishinkhor Dogshin Borjigin
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	
+	#1066
+	1060.1.1 = {
+		holder = 303267		#Tumbinai Setsen Borjigin
+		government = nomad_government
+	}
+	1066.1.1 = {	#fic to have more chars and avoid domain overlimit
+		holder = fictional_mongols_2
+		government = herder_government
+	}
+	1093.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303268		#Khabul KHAN Borjigin
+		government = nomad_government
+	}
+	
+	#1125 end of Liao dynasty
+	
+	1148.1.1 = {
+		holder = 303266		#Ambaghai KHAN Borjigin
+	}
+	1156.1.1 = {
+		holder = 303275		#Hotula KHAN Borjigin
+	}
+	1160.1.1 = {
+		liege = 0	#No Khamag Khan
+		holder = 93055		#Yes�gei Borjigin
+	}
+	1175.1.1 = {
+		liege = d_ogrash
+		holder = mpo_mongol_1		#Jamukha Jadaran
+	}
+	1189.1.1 = {
+		liege = d_ogrash
+	}
+}
+
+# c_gorkhii_terelj FORMERLY IN c_khentii (barony b_gorkhii_terelj became its own county; history copied from c_khentii)
+c_gorkhii_terelj = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = fictional_mongols_11	#fictional herder
+		government = herder_government
+	}
+	900.1.2 = {
+		holder = 303256		#Habich Bagatur Borjigin
+		government = nomad_government
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	952.1.2 = {
+		holder = 303259		#Menen T�d�n Borjigin
+	}
+	992.1.2 = {
+		holder = 303260		#Hachi H�l�g Borjigin
+	}
+	999.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303261		#Khaidu KHAN
+	}
+	1030.1.2 = {
+		liege = 0	#No Khamag Khan
+		holder = 303262		#Baishinkhor Dogshin Borjigin
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	
+	#1066
+	1060.1.1 = {
+		holder = 303267		#Tumbinai Setsen Borjigin
+		government = nomad_government
+	}
+	1066.1.1 = {	#fic to have more chars and avoid domain overlimit
+		holder = fictional_mongols_2
+		government = herder_government
+	}
+	1093.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303268		#Khabul KHAN Borjigin
+		government = nomad_government
+	}
+	
+	#1125 end of Liao dynasty
+	
+	1148.1.1 = {
+		holder = 303266		#Ambaghai KHAN Borjigin
+	}
+	1156.1.1 = {
+		holder = 303275		#Hotula KHAN Borjigin
+	}
+	1160.1.1 = {
+		liege = 0	#No Khamag Khan
+		holder = 93055		#Yes�gei Borjigin
+	}
+	1175.1.1 = {
+		liege = d_ogrash
+		holder = mpo_mongol_1		#Jamukha Jadaran
+	}
+	1189.1.1 = {
+		liege = d_ogrash
+	}
+}
+
+# c_burkal FORMERLY IN c_khentii (barony b_burkal became its own county; history copied from c_khentii)
+c_burkal = {
 	#Kirghiz khanate
 	840.1.2 = {
 		liege = e_kirghiz_khanate
@@ -569,7 +1741,220 @@ c_naushki = {
 	}
 }
 
+# c_chikoy_OGR FORMERLY IN c_naushki (barony b_chikoy_OGR became its own county; history copied from c_naushki)
+c_chikoy_OGR = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = 303255		#Bodonchar Munkhag Borjigin
+		government = nomad_government
+	}
+	900.1.2 = {
+		holder = 303256		#Habich Bagatur Borjigin
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	952.1.2 = {
+		holder = 303259		#Menen T�d�n Borjigin
+	}
+	992.1.2 = {
+		holder = 303260		#Hachi H�l�g Borjigin
+	}
+	999.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303261		#Khaidu KHAN
+	}
+	1030.1.2 = {
+		liege = 0	#No Khamag Khan
+		holder = 303262		#Baishinkhor Dogshin Borjigin
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	
+	#1066
+	1060.1.1 = {
+		holder = 303267		#Tumbinai Setsen Borjigin
+	}
+	1066.1.1 = {	#fictional herder
+		holder = fictional_mongols_7
+		government = herder_government
+	}
+	1093.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303268		#Khabul KHAN Borjigin
+		government = nomad_government
+	}
+	
+	#1125 end of Liao dynasty
+	
+	1148.1.1 = {
+		holder = 303266		#Ambaghai KHAN Borjigin
+	}
+	1156.1.1 = {
+		holder = 303275		#Hotula KHAN Borjigin
+	}
+	1160.1.1 = {
+		liege = 0	#No Khamag Khan
+		holder = 93055		#Yes�gei Borjigin
+	}
+	1171.1.1 = {
+		holder = 125501		#Temujin GENGHIS KHAN Borjigin
+	}
+	1189.1.1 = {
+		liege = d_ogrash
+	}
+}
+
+# c_oarkhan_uul FORMERLY IN c_naushki (barony b_oarkhan_uul became its own county; history copied from c_naushki)
+c_oarkhan_uul = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	867.1.1 = {
+		holder = 303255		#Bodonchar Munkhag Borjigin
+		government = nomad_government
+	}
+	900.1.2 = {
+		holder = 303256		#Habich Bagatur Borjigin
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	952.1.2 = {
+		holder = 303259		#Menen T�d�n Borjigin
+	}
+	992.1.2 = {
+		holder = 303260		#Hachi H�l�g Borjigin
+	}
+	999.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303261		#Khaidu KHAN
+	}
+	1030.1.2 = {
+		liege = 0	#No Khamag Khan
+		holder = 303262		#Baishinkhor Dogshin Borjigin
+	}
+	
+	# Liao Dynasty
+	1040.1.1 = {
+		liege = e_great_liao
+	}
+	
+	#1066
+	1060.1.1 = {
+		holder = 303267		#Tumbinai Setsen Borjigin
+	}
+	1066.1.1 = {	#fictional herder
+		holder = fictional_mongols_7
+		government = herder_government
+	}
+	1093.1.1 = {
+		liege = d_ogrash	#Khan of the Khamag
+		holder = 303268		#Khabul KHAN Borjigin
+		government = nomad_government
+	}
+	
+	#1125 end of Liao dynasty
+	
+	1148.1.1 = {
+		holder = 303266		#Ambaghai KHAN Borjigin
+	}
+	1156.1.1 = {
+		holder = 303275		#Hotula KHAN Borjigin
+	}
+	1160.1.1 = {
+		liege = 0	#No Khamag Khan
+		holder = 93055		#Yes�gei Borjigin
+	}
+	1171.1.1 = {
+		holder = 125501		#Temujin GENGHIS KHAN Borjigin
+	}
+	1189.1.1 = {
+		liege = d_ogrash
+	}
+}
+
 c_EM_khaldun = {
+	#867
+	867.1.1 = {
+		holder = mongol_herder_30
+		government = herder_government
+	}
+
+	#1066
+	1066.1.1 = {
+		liege = e_great_liao
+		holder = 303267
+	}
+
+	#1178
+	1178.1.1 = {
+		liege = 0
+		holder = 125501
+	}
+}
+
+# c_FIC_Mong_Ononekh FORMERLY IN c_EM_khaldun (barony b_FIC_Mong_Ononekh became its own county; history copied from c_EM_khaldun)
+c_FIC_Mong_Ononekh = {
+	#867
+	867.1.1 = {
+		holder = mongol_herder_30
+		government = herder_government
+	}
+
+	#1066
+	1066.1.1 = {
+		liege = e_great_liao
+		holder = 303267
+	}
+
+	#1178
+	1178.1.1 = {
+		liege = 0
+		holder = 125501
+	}
+}
+
+# c_FIC_Mong_Ulaondor FORMERLY IN c_EM_khaldun (barony b_FIC_Mong_Ulaondor became its own county; history copied from c_EM_khaldun)
+c_FIC_Mong_Ulaondor = {
+	#867
+	867.1.1 = {
+		holder = mongol_herder_30
+		government = herder_government
+	}
+
+	#1066
+	1066.1.1 = {
+		liege = e_great_liao
+		holder = 303267
+	}
+
+	#1178
+	1178.1.1 = {
+		liege = 0
+		holder = 125501
+	}
+}
+
+# c_FIC_Mong_Olongoluud FORMERLY IN c_EM_khaldun (barony b_FIC_Mong_Olongoluud became its own county; history copied from c_EM_khaldun)
+c_FIC_Mong_Olongoluud = {
 	#867
 	867.1.1 = {
 		holder = mongol_herder_30
@@ -686,8 +2071,217 @@ c_selenga = {
 	}
 }
 
+# c_buteeliin_nuruu FORMERLY IN c_selenga (barony b_buteeliin_nuruu became its own county; history copied from c_selenga)
+c_buteeliin_nuruu = {
+	#867
+	831.4.18 = {
+		liege = d_selenga_valley
+		holder = 303121		#fictional Morokha Mergid
+		government = nomad_government
+	}
+	853.5.15 = {
+		holder = 303123		#fictional Menggei Mergid
+	}
+	887.4.24 = {
+		holder = 303127		#fictional Todogen Mergid
+	}
+	
+	#1066
+	1056.8.17 = {
+		holder = 303131		#fictional Dagun Mergid
+	}
+	1089.8.7 = {
+		holder = 303132		#fictional Torolchi Mergid
+	}
+	1105.6.18 = {
+		holder = 303133		#fictional Ukhuna Mergid
+	}
+	1131.2.5 = {
+		holder = 303134		#fictional Chigu Mergid
+	}
+	
+	#1150 - Bayad (fictional date)
+	1150.1.2 = {
+		holder = 303140		#fictional Hulegu Bayad
+	}
+	1178.5.20 = {
+		holder = 303142		#fictional Tamachi Bayad
+	}
+	1187.3.17 = {
+		holder = bayad0005		#fictional Bartan Bayad
+	}
+}
+
+# c_khamar_daban FORMERLY IN c_selenga (barony b_khamar_daban became its own county; history copied from c_selenga)
+c_khamar_daban = {
+	#867
+	831.4.18 = {
+		liege = d_selenga_valley
+		holder = 303121		#fictional Morokha Mergid
+		government = nomad_government
+	}
+	853.5.15 = {
+		holder = 303123		#fictional Menggei Mergid
+	}
+	887.4.24 = {
+		holder = 303127		#fictional Todogen Mergid
+	}
+	
+	#1066
+	1056.8.17 = {
+		holder = 303131		#fictional Dagun Mergid
+	}
+	1089.8.7 = {
+		holder = 303132		#fictional Torolchi Mergid
+	}
+	1105.6.18 = {
+		holder = 303133		#fictional Ukhuna Mergid
+	}
+	1131.2.5 = {
+		holder = 303134		#fictional Chigu Mergid
+	}
+	
+	#1150 - Bayad (fictional date)
+	1150.1.2 = {
+		holder = 303140		#fictional Hulegu Bayad
+	}
+	1178.5.20 = {
+		holder = 303142		#fictional Tamachi Bayad
+	}
+	1187.3.17 = {
+		holder = bayad0005		#fictional Bartan Bayad
+	}
+}
+
+# c_galuut_nuur FORMERLY IN c_selenga (barony b_galuut_nuur became its own county; history copied from c_selenga)
+c_galuut_nuur = {
+	#867
+	831.4.18 = {
+		liege = d_selenga_valley
+		holder = 303121		#fictional Morokha Mergid
+		government = nomad_government
+	}
+	853.5.15 = {
+		holder = 303123		#fictional Menggei Mergid
+	}
+	887.4.24 = {
+		holder = 303127		#fictional Todogen Mergid
+	}
+	
+	#1066
+	1056.8.17 = {
+		holder = 303131		#fictional Dagun Mergid
+	}
+	1089.8.7 = {
+		holder = 303132		#fictional Torolchi Mergid
+	}
+	1105.6.18 = {
+		holder = 303133		#fictional Ukhuna Mergid
+	}
+	1131.2.5 = {
+		holder = 303134		#fictional Chigu Mergid
+	}
+	
+	#1150 - Bayad (fictional date)
+	1150.1.2 = {
+		holder = 303140		#fictional Hulegu Bayad
+	}
+	1178.5.20 = {
+		holder = 303142		#fictional Tamachi Bayad
+	}
+	1187.3.17 = {
+		holder = bayad0005		#fictional Bartan Bayad
+	}
+}
+
 
 c_baibalik = {
+	#867
+	831.4.18 = {
+		liege = d_selenga_valley
+		holder = 303121		#fictional Morokha Mergid
+		government = nomad_government
+	}
+	853.5.15 = {
+		holder = 303123		#fictional Menggei Mergid
+	}
+	867.1.1 = {
+		holder = fictional_mongols_10		#fictional herder
+		government = herder_government
+	}
+	
+	#1066
+	1065.12.7 = {
+		holder = 303136		#fictional Jebe Mergid
+		government = nomad_government
+	}
+	1103.6.13 = {
+		holder = 303137		#fictional Bujeg Mergid
+	}
+	1119.5.6 = {
+		holder = 303138		#fictional Duua Mergid
+	}
+	1125.8.8 = {
+		holder = 303139		#fictional Suyiketu Mergid
+	}
+	
+	#1150 - Bayad (fictional date)
+	1150.1.2 = {
+		holder = 303140		#fictional Hulegu Bayad
+	}
+	1178.5.20 = {
+		holder = bayad0002		#fictional Uighurtai Bayad
+	}
+	1189.8.8 = {
+		holder = bayad0011		#fictional Ghazan Bayad
+	}
+}
+
+# c_namnan_uul FORMERLY IN c_baibalik (barony b_namnan_uul became its own county; history copied from c_baibalik)
+c_namnan_uul = {
+	#867
+	831.4.18 = {
+		liege = d_selenga_valley
+		holder = 303121		#fictional Morokha Mergid
+		government = nomad_government
+	}
+	853.5.15 = {
+		holder = 303123		#fictional Menggei Mergid
+	}
+	867.1.1 = {
+		holder = fictional_mongols_10		#fictional herder
+		government = herder_government
+	}
+	
+	#1066
+	1065.12.7 = {
+		holder = 303136		#fictional Jebe Mergid
+		government = nomad_government
+	}
+	1103.6.13 = {
+		holder = 303137		#fictional Bujeg Mergid
+	}
+	1119.5.6 = {
+		holder = 303138		#fictional Duua Mergid
+	}
+	1125.8.8 = {
+		holder = 303139		#fictional Suyiketu Mergid
+	}
+	
+	#1150 - Bayad (fictional date)
+	1150.1.2 = {
+		holder = 303140		#fictional Hulegu Bayad
+	}
+	1178.5.20 = {
+		holder = bayad0002		#fictional Uighurtai Bayad
+	}
+	1189.8.8 = {
+		holder = bayad0011		#fictional Ghazan Bayad
+	}
+}
+
+# c_airkhan FORMERLY IN c_baibalik (barony b_airkhan became its own county; history copied from c_baibalik)
+c_airkhan = {
 	#867
 	831.4.18 = {
 		liege = d_selenga_valley
@@ -772,8 +2366,174 @@ c_khokhoo = {
 	}
 }
 
+# c_erkhel FORMERLY IN c_khokhoo (barony b_erkhel became its own county; history copied from c_khokhoo)
+c_erkhel = {
+	#867
+	831.4.18 = {
+		liege = d_selenga_valley
+		holder = 303121		#fictional Morokha Mergid
+		government = nomad_government
+	}
+	853.5.15 = {
+		holder = 303125		#fictional Khachi Mergid
+	}
+	891.4.14 = {
+		holder = 303130		#fictional Dodai Mergid
+	}
+	
+	#1066
+	1065.12.7 = {
+		holder = fictional_mongols_8	#fictional herder
+		government = herder_government
+	}
+	1103.6.13 = {
+		holder = 303137		#fictional Bujeg Mergid
+		government = nomad_government
+	}
+	1119.5.6 = {
+		holder = 303138		#fictional Duua Mergid
+	}
+	1125.8.8 = {
+		holder = 303139		#fictional Suyiketu Mergid
+	}
+	
+	#1150 - Bayad (fictional date)
+	1150.1.2 = {
+		holder = 303140		#fictional Hulegu Bayad
+	}
+	1178.5.20 = {
+		holder = 303143		#fictional Taghai Bayad
+	}
+	1181.8.24 = {
+		holder = bayad0009		#fictional Godan Bayad
+	}
+}
+
+# c_dayan_deerkhiin FORMERLY IN c_khokhoo (barony b_dayan_deerkhiin became its own county; history copied from c_khokhoo)
+c_dayan_deerkhiin = {
+	#867
+	831.4.18 = {
+		liege = d_selenga_valley
+		holder = 303121		#fictional Morokha Mergid
+		government = nomad_government
+	}
+	853.5.15 = {
+		holder = 303125		#fictional Khachi Mergid
+	}
+	891.4.14 = {
+		holder = 303130		#fictional Dodai Mergid
+	}
+	
+	#1066
+	1065.12.7 = {
+		holder = fictional_mongols_8	#fictional herder
+		government = herder_government
+	}
+	1103.6.13 = {
+		holder = 303137		#fictional Bujeg Mergid
+		government = nomad_government
+	}
+	1119.5.6 = {
+		holder = 303138		#fictional Duua Mergid
+	}
+	1125.8.8 = {
+		holder = 303139		#fictional Suyiketu Mergid
+	}
+	
+	#1150 - Bayad (fictional date)
+	1150.1.2 = {
+		holder = 303140		#fictional Hulegu Bayad
+	}
+	1178.5.20 = {
+		holder = 303143		#fictional Taghai Bayad
+	}
+	1181.8.24 = {
+		holder = bayad0009		#fictional Godan Bayad
+	}
+}
+
 
 c_karatsagaan = {
+	#867
+	831.4.18 = {
+		liege = d_selenga_valley
+		holder = 303121		#fictional Morokha Mergid
+		government = nomad_government
+	}
+	853.5.15 = {
+		holder = 303125		#fictional Khachi Mergid
+	}
+	891.4.14 = {
+		holder = 303130		#fictional Dodai Mergid
+	}
+	
+	#1066
+	1065.12.7 = {
+		holder = 303136		#fictional Jebe Mergid
+	}
+	1103.6.13 = {
+		holder = 303137		#fictional Bujeg Mergid
+	}
+	1119.5.6 = {
+		holder = 303138		#fictional Duua Mergid
+	}
+	1125.8.8 = {
+		holder = 303139		#fictional Suyiketu Mergid
+	}
+	
+	#1150 - Bayad (fictional date)
+	1150.1.2 = {
+		holder = 303140		#fictional Hulegu Bayad
+	}
+	1178.5.20 = {
+		holder = fictional_mongols_5	#fictional herder Okhotur
+		liege = d_selenga_valley
+		government = herder_government
+	}
+}
+
+# c_khargal FORMERLY IN c_karatsagaan (barony b_khargal became its own county; history copied from c_karatsagaan)
+c_khargal = {
+	#867
+	831.4.18 = {
+		liege = d_selenga_valley
+		holder = 303121		#fictional Morokha Mergid
+		government = nomad_government
+	}
+	853.5.15 = {
+		holder = 303125		#fictional Khachi Mergid
+	}
+	891.4.14 = {
+		holder = 303130		#fictional Dodai Mergid
+	}
+	
+	#1066
+	1065.12.7 = {
+		holder = 303136		#fictional Jebe Mergid
+	}
+	1103.6.13 = {
+		holder = 303137		#fictional Bujeg Mergid
+	}
+	1119.5.6 = {
+		holder = 303138		#fictional Duua Mergid
+	}
+	1125.8.8 = {
+		holder = 303139		#fictional Suyiketu Mergid
+	}
+	
+	#1150 - Bayad (fictional date)
+	1150.1.2 = {
+		holder = 303140		#fictional Hulegu Bayad
+	}
+	1178.5.20 = {
+		holder = fictional_mongols_5	#fictional herder Okhotur
+		liege = d_selenga_valley
+		government = herder_government
+	}
+}
+
+# c_jida FORMERLY IN c_karatsagaan (barony b_jida became its own county; history copied from c_karatsagaan)
+c_jida = {
 	#867
 	831.4.18 = {
 		liege = d_selenga_valley
@@ -853,6 +2613,88 @@ c_tunka = {
 	}
 }
 
+# c_kyngarga FORMERLY IN c_tunka (barony b_kyngarga became its own county; history copied from c_tunka)
+c_kyngarga = {
+	#867
+	831.4.18 = {
+		liege = d_selenga_valley
+		holder = 303121		#fictional Morokha Mergid
+		government = nomad_government
+	}
+	853.5.15 = {
+		holder = 303123		#fictional Menggei Mergid
+	}
+	887.4.24 = {
+		holder = 303127		#fictional Todogen Mergid
+	}
+	
+	#1066
+	1056.8.17 = {
+		holder = 303131		#fictional Dagun Mergid
+	}
+	1089.8.7 = {
+		holder = 303132		#fictional Torolchi Mergid
+	}
+	1105.6.18 = {
+		holder = 303133		#fictional Ukhuna Mergid
+	}
+	1131.2.5 = {
+		holder = 303134		#fictional Chigu Mergid
+	}
+	
+	#1150 - Bayad (fictional date)
+	1150.1.2 = {
+		holder = 303140		#fictional Hulegu Bayad
+	}
+	1178.5.20 = {
+		holder = 303142		#fictional Tamachi Bayad
+	}
+	1187.3.17 = {
+		holder = bayad0005		#fictional Bartan Bayad
+	}
+}
+
+# c_dachi_gama FORMERLY IN c_tunka (barony b_dachi_gama became its own county; history copied from c_tunka)
+c_dachi_gama = {
+	#867
+	831.4.18 = {
+		liege = d_selenga_valley
+		holder = 303121		#fictional Morokha Mergid
+		government = nomad_government
+	}
+	853.5.15 = {
+		holder = 303123		#fictional Menggei Mergid
+	}
+	887.4.24 = {
+		holder = 303127		#fictional Todogen Mergid
+	}
+	
+	#1066
+	1056.8.17 = {
+		holder = 303131		#fictional Dagun Mergid
+	}
+	1089.8.7 = {
+		holder = 303132		#fictional Torolchi Mergid
+	}
+	1105.6.18 = {
+		holder = 303133		#fictional Ukhuna Mergid
+	}
+	1131.2.5 = {
+		holder = 303134		#fictional Chigu Mergid
+	}
+	
+	#1150 - Bayad (fictional date)
+	1150.1.2 = {
+		holder = 303140		#fictional Hulegu Bayad
+	}
+	1178.5.20 = {
+		holder = 303142		#fictional Tamachi Bayad
+	}
+	1187.3.17 = {
+		holder = bayad0005		#fictional Bartan Bayad
+	}
+}
+
 #d_EM_onon
 
 d_EM_onon = {
@@ -882,6 +2724,62 @@ c_EM_jiangbian = {
 	}
 }
 
+# c_FIC_Mong_Khanazuun FORMERLY IN c_EM_jiangbian (barony b_FIC_Mong_Khanazuun became its own county; history copied from c_EM_jiangbian)
+c_FIC_Mong_Khanazuun = {
+	#867
+	867.1.1 = {
+		holder = saljiut_1
+	}
+	1066.1.1 = {
+		holder = saljiut_8
+	}
+	1178.1.1 = {
+		holder = saljiut_11
+	}
+}
+
+# c_FIC_Mong_Kurumnuur FORMERLY IN c_EM_jiangbian (barony b_FIC_Mong_Kurumnuur became its own county; history copied from c_EM_jiangbian)
+c_FIC_Mong_Kurumnuur = {
+	#867
+	867.1.1 = {
+		holder = saljiut_1
+	}
+	1066.1.1 = {
+		holder = saljiut_8
+	}
+	1178.1.1 = {
+		holder = saljiut_11
+	}
+}
+
+# c_FIC_Mong_Khanabaruun FORMERLY IN c_EM_jiangbian (barony b_FIC_Mong_Khanabaruun became its own county; history copied from c_EM_jiangbian)
+c_FIC_Mong_Khanabaruun = {
+	#867
+	867.1.1 = {
+		holder = saljiut_1
+	}
+	1066.1.1 = {
+		holder = saljiut_8
+	}
+	1178.1.1 = {
+		holder = saljiut_11
+	}
+}
+
+# c_FIC_Mong_Kyursugol FORMERLY IN c_EM_jiangbian (barony b_FIC_Mong_Kyursugol became its own county; history copied from c_EM_jiangbian)
+c_FIC_Mong_Kyursugol = {
+	#867
+	867.1.1 = {
+		holder = saljiut_1
+	}
+	1066.1.1 = {
+		holder = saljiut_8
+	}
+	1178.1.1 = {
+		holder = saljiut_11
+	}
+}
+
 c_EM_ononum = {
 	#867
 	867.1.1 = {
@@ -895,7 +2793,69 @@ c_EM_ononum = {
 	}
 }
 
+# c_FIC_Mong_Orgilalkham FORMERLY IN c_EM_ononum (barony b_FIC_Mong_Orgilalkham became its own county; history copied from c_EM_ononum)
+c_FIC_Mong_Orgilalkham = {
+	#867
+	867.1.1 = {
+		holder = saljiut_1
+	}
+	1066.1.1 = {
+		holder = saljiut_8
+	}
+	1178.1.1 = {
+		holder = saljiut_11
+	}
+}
+
+# c_FIC_Mong_Ulajagol FORMERLY IN c_EM_ononum (barony b_FIC_Mong_Ulajagol became its own county; history copied from c_EM_ononum)
+c_FIC_Mong_Ulajagol = {
+	#867
+	867.1.1 = {
+		holder = saljiut_1
+	}
+	1066.1.1 = {
+		holder = saljiut_8
+	}
+	1178.1.1 = {
+		holder = saljiut_11
+	}
+}
+
 c_EM_kizilkhentii = {
+	#867
+	867.1.1 = {
+		holder = mongol_herder_17
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_9
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_31
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Ingedei FORMERLY IN c_EM_kizilkhentii (barony b_FIC_Mong_Ingedei became its own county; history copied from c_EM_kizilkhentii)
+c_FIC_Mong_Ingedei = {
+	#867
+	867.1.1 = {
+		holder = mongol_herder_17
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_9
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_31
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Chulereg FORMERLY IN c_EM_kizilkhentii (barony b_FIC_Mong_Chulereg became its own county; history copied from c_EM_kizilkhentii)
+c_FIC_Mong_Chulereg = {
 	#867
 	867.1.1 = {
 		holder = mongol_herder_17
@@ -927,8 +2887,90 @@ c_EM_doodonon = {
 	}
 }
 
+# c_FIC_Mong_Kharbelcheer FORMERLY IN c_EM_doodonon (barony b_FIC_Mong_Kharbelcheer became its own county; history copied from c_EM_doodonon)
+c_FIC_Mong_Kharbelcheer = {
+	#867
+	867.1.1 = {
+		holder = mongol_herder_18
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_8
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_32
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Shitagol FORMERLY IN c_EM_doodonon (barony b_FIC_Mong_Shitagol became its own county; history copied from c_EM_doodonon)
+c_FIC_Mong_Shitagol = {
+	#867
+	867.1.1 = {
+		holder = mongol_herder_18
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_8
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_32
+		government = herder_government
+	}
+}
+
 #d_EM_yujuelu
 c_EM_yujuelu = {
+	867.1.1 = {
+		holder = mongol_herder_19
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_4
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_33
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Tazimurekh FORMERLY IN c_EM_yujuelu (barony b_FIC_Mong_Tazimurekh became its own county; history copied from c_EM_yujuelu)
+c_FIC_Mong_Tazimurekh = {
+	867.1.1 = {
+		holder = mongol_herder_19
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_4
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_33
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Shaqiu FORMERLY IN c_EM_yujuelu (barony b_FIC_Mong_Shaqiu became its own county; history copied from c_EM_yujuelu)
+c_FIC_Mong_Shaqiu = {
+	867.1.1 = {
+		holder = mongol_herder_19
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_4
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_33
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Nuurkhoid FORMERLY IN c_EM_yujuelu (barony b_FIC_Mong_Nuurkhoid became its own county; history copied from c_EM_yujuelu)
+c_FIC_Mong_Nuurkhoid = {
 	867.1.1 = {
 		holder = mongol_herder_19
 		government = herder_government
@@ -958,7 +3000,71 @@ c_EM_tsetsen = {
 	}
 }
 
+# c_FIC_Mong_Toostoigol FORMERLY IN c_EM_tsetsen (barony b_FIC_Mong_Toostoigol became its own county; history copied from c_EM_tsetsen)
+c_FIC_Mong_Toostoigol = {
+	867.1.1 = {
+		holder = mongol_herder_20
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_5
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_34
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Elsenurud FORMERLY IN c_EM_tsetsen (barony b_FIC_Mong_Elsenurud became its own county; history copied from c_EM_tsetsen)
+c_FIC_Mong_Elsenurud = {
+	867.1.1 = {
+		holder = mongol_herder_20
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_5
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_34
+		government = herder_government
+	}
+}
+
 c_EM_urtolgod = {
+	867.1.1 = {
+		holder = mongol_herder_21
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_6
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_35
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Gantsaardal FORMERLY IN c_EM_urtolgod (barony b_FIC_Mong_Gantsaardal became its own county; history copied from c_EM_urtolgod)
+c_FIC_Mong_Gantsaardal = {
+	867.1.1 = {
+		holder = mongol_herder_21
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_6
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_35
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Nogoontoos FORMERLY IN c_EM_urtolgod (barony b_FIC_Mong_Nogoontoos became its own county; history copied from c_EM_urtolgod)
+c_FIC_Mong_Nogoontoos = {
 	867.1.1 = {
 		holder = mongol_herder_21
 		government = herder_government
@@ -999,7 +3105,59 @@ c_EM_shilka = {
 	}
 }
 
+# c_FIC_Mong_Shilkagol FORMERLY IN c_EM_shilka (barony b_FIC_Mong_Shilkagol became its own county; history copied from c_EM_shilka)
+c_FIC_Mong_Shilkagol = {
+	867.1.1 = {
+		holder = jalair_1
+	}
+	1066.1.1 = {
+		holder = jalair_8
+	}
+	1178.1.1 = {
+		holder = jalair_11
+	}
+}
+
+# c_FIC_Mong_Gasunur FORMERLY IN c_EM_shilka (barony b_FIC_Mong_Gasunur became its own county; history copied from c_EM_shilka)
+c_FIC_Mong_Gasunur = {
+	867.1.1 = {
+		holder = jalair_1
+	}
+	1066.1.1 = {
+		holder = jalair_8
+	}
+	1178.1.1 = {
+		holder = jalair_11
+	}
+}
+
 c_SW_talbai = {
+	867.1.1 = {
+		holder = jalair_1
+	}
+	1066.1.1 = {
+		holder = jalair_8
+	}
+	1178.1.1 = {
+		holder = jalair_11
+	}
+}
+
+# c_FIC_Mong_Tomorels FORMERLY IN c_SW_talbai (barony b_FIC_Mong_Tomorels became its own county; history copied from c_SW_talbai)
+c_FIC_Mong_Tomorels = {
+	867.1.1 = {
+		holder = jalair_1
+	}
+	1066.1.1 = {
+		holder = jalair_8
+	}
+	1178.1.1 = {
+		holder = jalair_11
+	}
+}
+
+# c_FIC_Mong_Gasimur FORMERLY IN c_SW_talbai (barony b_FIC_Mong_Gasimur became its own county; history copied from c_SW_talbai)
+c_FIC_Mong_Gasimur = {
 	867.1.1 = {
 		holder = jalair_1
 	}
@@ -1026,7 +3184,55 @@ c_EM_khiltsaiz = {
 	}
 }
 
+# c_FIC_Mong_Shankortsol FORMERLY IN c_EM_khiltsaiz (barony b_FIC_Mong_Shankortsol became its own county; history copied from c_EM_khiltsaiz)
+c_FIC_Mong_Shankortsol = {
+	867.1.1 = {
+		holder = mongol_herder_22
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_12
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_36
+		government = herder_government
+	}
+}
+
 c_EM_khoyorgol = {
+	867.1.1 = {
+		holder = mongol_herder_23
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_7
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_37
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Zatalbar FORMERLY IN c_EM_khoyorgol (barony b_FIC_Mong_Zatalbar became its own county; history copied from c_EM_khoyorgol)
+c_FIC_Mong_Zatalbar = {
+	867.1.1 = {
+		holder = mongol_herder_23
+		government = herder_government
+	}
+	1066.1.1 = {
+		holder = mongol_herder_7
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = mongol_herder_37
+		government = herder_government
+	}
+}
+
+# c_FIC_Mong_Khurtskhandii FORMERLY IN c_EM_khoyorgol (barony b_FIC_Mong_Khurtskhandii became its own county; history copied from c_EM_khoyorgol)
+c_FIC_Mong_Khurtskhandii = {
 	867.1.1 = {
 		holder = mongol_herder_23
 		government = herder_government

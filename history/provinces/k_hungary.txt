@@ -86,6 +86,9 @@
 }
 ####b_pest
 522 = { #PEST (1st mention as Pest in 1148)
+	# culture/faith/rite copied from the capital of c_visegrad (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
 	holding = church_holding
 
 	867.1.1 = {
@@ -93,6 +96,15 @@
 		}
 	}
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		province_size = 2
 		districts = {
@@ -142,8 +154,20 @@
 }
 ####b_cegled
 3802 = { #CEGLED (inhabited for a long time but 1st mention in 1290; presence of settlements dating to the Arpad era)
-	holding = none
+	# culture/faith/rite copied from the capital of c_visegrad (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1060.1.1 = {
 		holding = city_holding
 	}
@@ -179,8 +203,20 @@
 }
 ####b_kecskemet
 3804 = { #KECSKEMET
-	holding = none
+	# culture/faith/rite copied from the capital of c_visegrad (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	#Small villages in XIIIth
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_komarom
 ####b_komarom
@@ -265,11 +301,21 @@
 }
 ####b_batorkeszi
 3916 = { #BATORKESZI (1st mention in 1156 but already occupied by avars; set as city in 1000 when culture changes to hungarian)
-	holding = none
+	# culture/faith/rite copied from the capital of c_komarom (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 
 
+	830.1.1 = {
+		rite = roman_rite
+	}
 	1000.1.1 = {
+		culture = hungarian
 		holding = city_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -412,7 +458,19 @@
 }
 ####b_beny
 3976 = { #BENY (1st mention in 1135; Roman fortress long before that)
-	holding = none
+	# culture/faith/rite copied from the capital of c_esztergom (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	830.1.1 = {
+		rite = roman_rite
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_szekesfehervar
 ####b_szekesfehervar
@@ -512,14 +570,38 @@
 }
 ####b_csakvar
 3806 = { #CSAKVAR (Unclear. inhabited during roman times, but it's fairly fuzzy after that)
-	holding = none
+	# culture/faith/rite copied from the capital of c_szekesfehervar (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	830.1.1 = {
+		rite = roman_rite
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_kalocsa
 3807 = { #KALOCSA (church built there in early XIth ; old city in general)
-	holding = none
+	# culture/faith/rite copied from the capital of c_szekesfehervar (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	830.1.1 = {
+		rite = roman_rite
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
 	1010.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -635,15 +717,37 @@
 }
 ####b_tur
 3867 = { #TUR
-	holding = none
+	# culture/faith/rite copied from the capital of c_hewes (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_szolnok
 3868 = { #SZOLNOK (notably inhabited by avars and other indigenous people)
-	holding = none
+	# culture/faith/rite copied from the capital of c_hewes (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	900.1.1 = {
+		rite = roman_rite
+	}
 	950.1.1 = {
+		culture = hungarian
 		holding = city_holding
 		#set as city_holding when culture changes to hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -683,10 +787,20 @@
 }
 ####b_gyongospata
 3869 = { #GYONGOSPATA (castle built by hungarians in the Xth century)
-	holding = none
+	# culture/faith/rite copied from the capital of c_hewes (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	900.1.1 = {
+		rite = roman_rite
+	}
 	950.1.1 = {
+		culture = hungarian
 		holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -729,7 +843,19 @@
 }
 ####b_eger
 3948 = { #EGER
-	holding = none
+	# culture/faith/rite copied from the capital of c_hewes (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_somogy
 ###c_somogy
@@ -818,11 +944,23 @@
 }
 ####b_kaposvar
 3836 = { #KAPOSVAR (inhabited consistently for a long time; 1st official mention in 1009 as Kapos)
-	holding = none
+	# culture/faith/rite copied from the capital of c_somogy (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 
+	830.1.1 = {
+		rite = roman_rite
+	}
 	935.1.1 = {
 		holding = city_holding
 		#Date used to switch ti feudal_government in title history
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -856,10 +994,22 @@
 }
 ####b_csurgo
 3837 = { #CSURGO (1st mention in 1019, village donated to monks)
-	holding = none
+	# culture/faith/rite copied from the capital of c_somogy (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 
+	830.1.1 = {
+		rite = roman_rite
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
 	1019.1.1 = {
 		holding = church_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -893,7 +1043,19 @@
 }
 ####b_szigetvar
 3838 = { #SZIGETVAR (1st mention in XIVth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_somogy (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	830.1.1 = {
+		rite = roman_rite
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_kolon
 ####b_kolon
@@ -971,8 +1133,20 @@
 }
 ####b_egerszeg
 3828 = { #EGERSZEG (1st mention in XIIIth, but somewhat inhabited before)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kolon (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 
+	830.1.1 = {
+		rite = roman_rite
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		#Set as city_holding in 1066 to have a 2nd pre-built holding in the county
@@ -1007,7 +1181,19 @@
 }
 ####b_letenye
 3829 = { #LETENYE (1st mention in XIVth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_kolon (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	830.1.1 = {
+		rite = roman_rite
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_tolna
 ####b_tolna
@@ -1091,15 +1277,39 @@
 }
 ####b_simontornya
 3840 = { #SIMONTORNYA
-	holding = none
+	# culture/faith/rite copied from the capital of c_tolna (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	830.1.1 = {
+		rite = roman_rite
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_dombovar
 3841 = { #DOMBOVAR (Used by romans, inhabited by hungarians, fortifications existed in the XIIth already)
-	holding = none
+	# culture/faith/rite copied from the capital of c_tolna (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	830.1.1 = {
+		rite = roman_rite
+	}
 	935.1.1 = {
 		holding = city_holding
 		#Set as city as it seems it was populated enough, and we have a 2nd pre-built holding in the county
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -1208,17 +1418,41 @@
 }
 ####b_siklos
 3843 = { #SIKLOS (Market town some time in the Middle Ages)
-	holding = none
+	# culture/faith/rite copied from the capital of c_baranya (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	830.1.1 = {
+		rite = roman_rite
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_pecs
 3844 = { #PECS (Old and important city)
-	holding = none
+	# culture/faith/rite copied from the capital of c_baranya (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	830.1.1 = {
+		rite = roman_rite
+	}
 	867.1.1 = {
 		province_size = 2
 	}
 	935.1.1 = {
 		holding = castle_holding
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		province_size = 3
@@ -1269,8 +1503,20 @@
 }
 ####b_mohacs
 3845 = { #MOHACS (1st mention in 1093, however already a proper settlement of the avars)
-	holding = none
+	# culture/faith/rite copied from the capital of c_baranya (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	830.1.1 = {
+		rite = roman_rite
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		#was donated to the bishop of Pecs, so we can set it as church_holding
@@ -1402,10 +1648,22 @@
 }
 ####b_pecsen
 3832 = { #PECSEN
-	holding = none
+	# culture/faith/rite copied from the capital of c_nyitra (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_bajmoc
 3833 = { #BAJMOC (1st mention in 1113, although slavic settlement and even a castle in the Xth century)
+	# culture/faith/rite copied from the capital of c_nyitra (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
 	holding = city_holding
 
 	867.1.1 = {
@@ -1416,8 +1674,14 @@
 		}
 	}
 
+	875.1.1 = {
+		rite = roman_rite
+	}
 	950.1.1 = {
 		holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -1455,7 +1719,16 @@
 }
 ####b_sasvar
 3834 = { #SASVAR (1st mention in 1218)
-	holding = none
+	# culture/faith/rite copied from the capital of c_nyitra (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_gemer
 ####b_gemer
@@ -1536,10 +1809,25 @@
 }
 ####b_murany
 3858 = { #MURANY (1st mention in the XIIIth century)
-	holding = none
+	# culture/faith/rite copied from the capital of c_gemer (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	875.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_rimaszombat
 3859 = { #RIMASZOMBAT
+	# culture/faith/rite copied from the capital of c_gemer (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
 	holding = city_holding
 
 	867.1.1 = {
@@ -1547,6 +1835,15 @@
 		}
 	}
 
+	875.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1587,7 +1884,19 @@
 ###c_borsod
 ####b_szendro
 3979 = { #SZENDRO (1st mention in 1317)
-	holding = none
+	# culture/faith/rite copied from the capital of c_borsod (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_nyitra
 ###c_orava
@@ -1678,7 +1987,16 @@
 }
 ####b_twardosczino
 3810 = { #TWARDOSCZINO (1st mention in 1111)
-	holding = none
+	# culture/faith/rite copied from the capital of c_orava (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_trenscen
 ####b_trenscen
@@ -1754,6 +2072,9 @@
 }
 ####b_puho
 3812 = { #PUHO (1st mention in 1243)
+	# culture/faith/rite copied from the capital of c_trenscen (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
 	holding = city_holding
 
 	867.1.1 = {
@@ -1766,6 +2087,12 @@
 		}
 	}
 
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1804,11 +2131,23 @@
 }
 ####b_zsolna
 3813 = { #ZSOLNA
-	holding = none
+	# culture/faith/rite copied from the capital of c_trenscen (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 	#1st mention in 1208
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_turoc
 3814 = { #TUROC (City first mentioned in XIIIth, but an early hillfort was built there, so it's safe to assume it was somewhat populated)
+	# culture/faith/rite copied from the capital of c_trenscen (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
 	holding = castle_holding
 
 	867.1.1 = {
@@ -1818,8 +2157,14 @@
 		}
 
 	}
+	875.1.1 = {
+		rite = roman_rite
+	}
 	935.1.1 = {
 		#holding = castle_holding
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -1939,6 +2284,9 @@
 }
 ####b_nemetlipsce
 3855 = { #NEMETLIPSCE
+	# culture/faith/rite copied from the capital of c_lipto (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
 	holding = city_holding
 
 	867.1.1 = {
@@ -1946,6 +2294,12 @@
 		}
 	}
 
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2046,8 +2400,17 @@
 }
 ####b_breznobanya
 3857 = { #BREZNOBANYA
-	holding = none
+	# culture/faith/rite copied from the capital of c_zolyom (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 	#1st mention in XIIIth
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_bars
 ####b_bars
@@ -2122,6 +2485,9 @@
 }
 ####b_komorcbanya
 3847 = { #KOMORCBANYA (Major medieval mining town)
+	# culture/faith/rite copied from the capital of c_bars (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
 	holding = city_holding
 
 	867.1.1 = {
@@ -2132,6 +2498,12 @@
 		}
 	}
 
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2237,6 +2609,9 @@
 }
 ####b_nograd
 3849 = { #NOGRAD
+	# culture/faith/rite copied from the capital of c_hont (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
 	holding = city_holding
 
 	867.1.1 = {
@@ -2244,6 +2619,12 @@
 		}
 	}
 
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2276,19 +2657,55 @@
 }
 ####b_balassagyarmat
 3850 = { #BALASSAGYARMAT
-	holding = none
+	# culture/faith/rite copied from the capital of c_hont (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_koporna
 3851 = { #KOPORNA
-	holding = none
+	# culture/faith/rite copied from the capital of c_hont (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_losonc
 3852 = { #LOSONC (1st mention in 1247)
-	holding = none
+	# culture/faith/rite copied from the capital of c_hont (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_selmecbanya
 3853 = { #SELMECBANYA (1st mention in XIIIth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_hont (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_poszony
 ####b_poszony
@@ -2384,6 +2801,9 @@
 }
 ####b_smozolany
 3816 = { #SMOZOLANY (settlement in Great Moravian times)
+	# culture/faith/rite copied from the capital of c_poszony (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
 	holding = city_holding
 
 	867.1.1 = {
@@ -2394,6 +2814,12 @@
 		}
 	}
 
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2431,7 +2857,16 @@
 }
 ####b_somorja
 3934 = { #SOMORJA (Mention in XIIIth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_poszony (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_ungvar
 ###c_ungvar
@@ -2524,7 +2959,19 @@
 }
 ####b_nagyberezna
 3895 = { #NAGYBEREZNA (Established in XVth century)
-	holding = none
+	# culture/faith/rite copied from the capital of c_ungvar (barony became its own county)
+	culture = croatian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_zemplen
 ####b_zemplen
@@ -2613,14 +3060,38 @@
 }
 ####b_szerencs
 3886 = { #SZERENCS (1st mention in 1241; Monastery apparently built in XIIth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_zemplen (barony became its own county)
+	culture = croatian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_zynna
 3887 = { #ZYNNA (1st mention in 1249; Likely inhabited before for a very long time, and royal domain of the region in Arpad times)
-	holding = none
+	# culture/faith/rite copied from the capital of c_zemplen (barony became its own county)
+	culture = croatian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 
+	900.1.1 = {
+		rite = roman_rite
+	}
 	935.1.1 = {
 		holding = city_holding
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -2658,15 +3129,39 @@
 }
 ####b_toporo
 3888 = { #TOPORO
-	holding = none
+	# culture/faith/rite copied from the capital of c_zemplen (barony became its own county)
+	culture = croatian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_varanno
 3896 = { #VARANNO (Vranov nad Toplou)
-	holding = none
+	# culture/faith/rite copied from the capital of c_zemplen (barony became its own county)
+	culture = croatian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 
+	900.1.1 = {
+		rite = roman_rite
+	}
 	935.1.1 = {
 		holding = city_holding
 		#First mentions in XIIIth & XIVth, but already populous in slavic times
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -2781,6 +3276,9 @@
 }
 ####b_miskolc
 3871 = { #MISKOLC (Populated for a very long time, even though first mention dates back to XIIIth)
+	# culture/faith/rite copied from the capital of c_borsod (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
 	holding = city_holding
 
 	867.1.1 = {
@@ -2793,6 +3291,15 @@
 		}
 	}
 
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -2914,7 +3421,19 @@
 }
 ####b_barfta
 3860 = { #BARFTA
-	holding = none
+	# culture/faith/rite copied from the capital of c_saris (barony became its own county)
+	culture = croatian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_spis
 ####b_spis
@@ -2995,7 +3514,16 @@
 }
 ####b_kesmark
 3861 = { #KESMARK (Earliest settlement would be a convent in 1190)
-	holding = none
+	# culture/faith/rite copied from the capital of c_spis (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_abauj
 ####b_abauj
@@ -3084,6 +3612,9 @@
 }
 ####b_kassa
 3876 = { #KASSA (Fairly populated with buildings & fortifications by slavs as soon as the IXth)
+	# culture/faith/rite copied from the capital of c_abauj (barony became its own county)
+	culture = croatian
+	rite = slavic_pagan
 	holding = city_holding
 
 	867.1.1 = {
@@ -3091,6 +3622,15 @@
 		}
 	}
 
+	875.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -3123,7 +3663,19 @@
 }
 ####b_torna
 3978 = { #TORNA (1st mention of Torna castle in 1387)
-	holding = none
+	# culture/faith/rite copied from the capital of c_abauj (barony became its own county)
+	culture = croatian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	875.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_transcarpathia
 ###c_marmaros
@@ -3209,8 +3761,20 @@
 }
 ####b_tecso
 3914 = { #TECSO (Tiachiv)
-	holding = none
+	# culture/faith/rite copied from the capital of c_marmaros (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		#1st mention in 1211
@@ -3246,13 +3810,37 @@
 }
 ####b_borsa
 3915 = { #BORSA
-	holding = none
+	# culture/faith/rite copied from the capital of c_marmaros (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	#1st mention in XIVth
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_huszt
 3917 = { #HUSZT (Khust)
-	holding = none
+	# culture/faith/rite copied from the capital of c_marmaros (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = castle_holding
 		#Supposedly built in 1090
@@ -3289,7 +3877,19 @@
 }
 ####b_okormezo
 3918 = { #OKORMEZO (Mizhhirya, established in XVth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_marmaros (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_bereg
 ####b_beregszasz
@@ -3373,15 +3973,39 @@
 }
 ####b_nagyszolos
 3913 = { #NAGYSZOLOS (Vynohradiv)
-	holding = none
+	# culture/faith/rite copied from the capital of c_bereg (barony became its own county)
+	culture = croatian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 	#1st mention in 1262
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_munkacz
 3893 = { #MUNKACZ (Mukachevo; existed in 1397, area already likely settled in late IXth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_bereg (barony became its own county)
+	culture = croatian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 
+	900.1.1 = {
+		rite = roman_rite
+	}
 	935.1.1 = {
 		holding = city_holding
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -3419,11 +4043,35 @@
 }
 ####b_alsoverecke
 3894 = { #ALSOVERECKE (Nyzhni Vorota; 1st mention in XIIIth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_bereg (barony became its own county)
+	culture = croatian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_borsova
 3898 = { #BORSOVA
-	holding = none
+	# culture/faith/rite copied from the capital of c_bereg (barony became its own county)
+	culture = croatian
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_transylvania
 ###c_feher
@@ -3513,11 +4161,26 @@
 }
 ####b_kukullovar
 3935 = { #KUKULLOVAR
-	holding = none
+	# culture/faith/rite copied from the capital of c_feher (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	#1st mention in 1177
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_abrudbanya
 3936 = { #ABRUDBANYA
+	# culture/faith/rite copied from the capital of c_feher (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
 	holding = castle_holding
 
 	867.1.1 = {
@@ -3526,6 +4189,15 @@
 		districts = {
 		}
 
+	}
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		#holding = castle_holding
@@ -3571,8 +4243,20 @@
 }
 ####b_nagyszeben
 3937 = { #NAGYSZEBEN (Sibiu; resettled in late XIIth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_feher (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		#settlement set in 1066 to have pre-built holdings
@@ -3615,11 +4299,35 @@
 }
 ####b_alvinc
 3938 = { #ALVINC (Vintu de Jos)
-	holding = none
+	# culture/faith/rite copied from the capital of c_feher (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_szaszkezd
 3939 = { #SZASZKEZD (Saschiz; 1st mention in 1308, but likely inhabited before)
-	holding = none
+	# culture/faith/rite copied from the capital of c_feher (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_szekelyfold
 ####b_szekelyudvarhely
@@ -3706,12 +4414,36 @@
 }
 ####b_marosvasarhely
 3929 = { #MAROSVASARHELY (T�rgu Mures; 1st mention in XIVth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_szekelyfold (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_csikszereda
 3930 = { #CSIKSZEREDA (Seemingly already populated and used in medieval times)
-	holding = none
+	# culture/faith/rite copied from the capital of c_szekelyfold (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -3748,7 +4480,19 @@
 }
 ####b_gyergyoszentmiklos
 3946 = { #GYERGYOSZENTMIKLOS (AKA Gheorgheni; 1st mention in XIVth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_szekelyfold (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_barcasag
 ####b_brasso
@@ -3833,13 +4577,37 @@
 }
 ####b_balvanyos
 3943 = { #BALVANYOS
-	holding = none
+	# culture/faith/rite copied from the capital of c_barcasag (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	#1st mention in XIVth
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_sepsiszentgyorgy
 3944 = { #SEPSISZENTGYORGY (Sf�ntu Gheorghe)
-	holding = none
+	# culture/faith/rite copied from the capital of c_barcasag (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		#1st mention in XIVth, but likely one of the oldest cities of the region
@@ -3874,8 +4642,20 @@
 }
 ####b_kovaszna
 3945 = { #KOVASZNA (Covasna)
-	holding = none
+	# culture/faith/rite copied from the capital of c_barcasag (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	#1st mention in XVIth
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_fogaras
 ####b_fogaras
@@ -3975,7 +4755,19 @@
 }
 ####b_torcsvar
 3941 = { #TORCSVAR (Bran Castle; Earliest iteration of the castle in XIIIth century)
-	holding = none
+	# culture/faith/rite copied from the capital of c_fogaras (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_torda
 ####b_torda
@@ -4072,16 +4864,40 @@
 }
 ####b_banffyhunyad
 3925 = { #BANFFYHUNYAD (Huedin)
-	holding = none
+	# culture/faith/rite copied from the capital of c_torda (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	#Founded in XIVth
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_koloszvar
 3926 = { #KOLOSZVAR (Cluj-Napoca)
-	holding = none
+	# culture/faith/rite copied from the capital of c_torda (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
 	1000.1.1 = {
 		holding = city_holding
 		#Was already a city when the Hungarians swooped in
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -4121,8 +4937,20 @@
 }
 ####b_szaszregen
 3927 = { #SZASZREGEN (Reghin)
-	holding = none
+	# culture/faith/rite copied from the capital of c_torda (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		#1st mention in 1228, but possibly founded in late XIth
@@ -4158,8 +4986,20 @@
 }
 ####b_aranyosbanya
 3928 = { #ARANYOSBANYA (Baia de Aries)
-	holding = none
+	# culture/faith/rite copied from the capital of c_torda (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	#1st mention in XIVth
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_beszterce
 ####b_beszterce
@@ -4240,16 +5080,52 @@
 }
 ####b_radna
 3920 = { #RADNA (Rodna; likely from the XIVth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_beszterce (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_des
 3921 = { #DES (Sic)
-	holding = none
+	# culture/faith/rite copied from the capital of c_beszterce (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_szek
 3922 = { #SZEK
-	holding = none
+	# culture/faith/rite copied from the capital of c_beszterce (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		#Arbitrarily set as city in 1066 to have a 2nd holding in the county
@@ -4290,8 +5166,20 @@
 }
 ####b_laposbanya
 3923 = { #LAPOSBANYA (Tautii-Magheraus)
-	holding = none
+	# culture/faith/rite copied from the capital of c_beszterce (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	#1st mention in XVth
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_hunyad
 ####b_vajdahunyad
@@ -4374,8 +5262,20 @@
 }
 ####b_harszoc
 3932 = { #HARSZOC
-	holding = none
+	# culture/faith/rite copied from the capital of c_hunyad (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		#Old church built there in the XIIIth, on the site of a roman temple
@@ -4416,8 +5316,20 @@
 }
 ####b_deva
 3933 = { #DEVA
-	holding = none
+	# culture/faith/rite copied from the capital of c_hunyad (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	#1st mention in XIIIth
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_bihar
 ###c_bihar
@@ -4515,15 +5427,39 @@
 }
 ####b_gyozeg
 3899 = { #GYOZEG
-	holding = none
+	# culture/faith/rite copied from the capital of c_bihar (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_debrecen
 3900 = { #DEBRECEN
-	holding = none
+	# culture/faith/rite copied from the capital of c_bihar (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
 	1000.1.1 = {
 		holding = city_holding
 		#Founded after hungarian invasion
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -4557,15 +5493,51 @@
 }
 ####b_belenyes
 3901 = { #BELENYES (Beius; 1st mention in XIIIth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_bihar (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_zolonta
 3902 = { #ZOLONTA (Salonta; 1st mention in early XIIth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_bihar (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_elesd
 3947 = { #ELESD (Started getting properly settled in XIIIth, seems like)
-	holding = none
+	# culture/faith/rite copied from the capital of c_bihar (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_zarand
 ####b_zarand
@@ -4643,12 +5615,36 @@
 }
 ####b_nagyhalmagy
 3904 = { #NAGYHALMAGY (Halmagiu; 1st mention in late XIVth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_zarand (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_pankota
 3975 = { #PANKOTA (P�ncota)
-	holding = none
+	# culture/faith/rite copied from the capital of c_zarand (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -4766,12 +5762,36 @@
 }
 ####b_svarvas
 3874 = { #SVARVAS (Szarvas, 1st mention in XIIIth, although likely existed before)
-	holding = none
+	# culture/faith/rite copied from the capital of c_bekes (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_oroshaza
 3875 = { #OROSHAZA
-	holding = none
+	# culture/faith/rite copied from the capital of c_bekes (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 	#1st mention in XVth
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_szabolcs
 ####b_szabolcs
@@ -4859,18 +5879,54 @@
 }
 ####b_nyir
 3890 = { #NYIR (Ny�regyh�za; 1st mention in early XIIIth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_szabolcs (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_nagyboszormeny
 3891 = { #NAGYBOSZORMENY (Berekb�sz�rm�ny)
-	holding = none
+	# culture/faith/rite copied from the capital of c_szabolcs (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_szobszlo
 3892 = { #SZOBSZLO (Hajd�szoboszl�; Region inhabitted for a long time)
-	holding = none
+	# culture/faith/rite copied from the capital of c_szabolcs (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
 	935.1.1 = {
 		holding = city_holding
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -4992,20 +6048,68 @@
 }
 ####b_nagybanya
 3908 = { #NAGYBANYA (Baia Mare; 1st mention in XIVth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_szatmar (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_szilagy
 3909 = { #SZILAGY (Post-CK timeframe settlement)
-	holding = none
+	# culture/faith/rite copied from the capital of c_szatmar (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_kraszna
 3910 = { #KRASZNA
-	holding = none
+	# culture/faith/rite copied from the capital of c_szatmar (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_tasnad
 3911 = { #TASNAD (1st mention in XIIth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_szatmar (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		#Set as church holding in 1066 to have pre-built holdings
@@ -5054,7 +6158,19 @@
 }
 ####b_nagykaroly
 3912 = { #NAGYKAROLY (Carei, 1st mention in XIIth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_szatmar (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_temes
 ###c_temes
@@ -5146,12 +6262,36 @@
 }
 ####b_lugos
 3880 = { #LUGOS (Lugoj; unclear foundation, possibly between XIIIth-XIVth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_temes (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_boksanbanya
 3973 = { #BOKSANBANYA (Boc?a; 1st mention in XIVth; However, romans exploited minerals in the area, possible that it was still being exploited after them)
-	holding = none
+	# culture/faith/rite copied from the capital of c_temes (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -5257,11 +6397,23 @@
 }
 ####b_lippa
 3906 = { #LIPPA (Lipova)
-	holding = none
+	# culture/faith/rite copied from the capital of c_arad (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
 	1000.1.1 = {
 		holding = city_holding
 		#Strategical place, so it makes sense it was somewhat populated/used early
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -5370,11 +6522,33 @@
 }
 ####b_ersomlyo
 3883 = { #ERSOMLYO
-	holding = none
+	# culture/faith/rite copied from the capital of c_krasso (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		culture = mogyer
+		rite = magyar_pagan
+	}
+	1178.1.1 = {
+		culture = hungarian
+		rite = roman_rite
+	}
 }
 ####b_fehertemplom
 3884 = { #FEHERTEMPLOM (Bela Crkva; seems to be from the XIVth at the earliest)
-	holding = none
+	# culture/faith/rite copied from the capital of c_krasso (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		culture = mogyer
+		rite = magyar_pagan
+	}
+	1178.1.1 = {
+		culture = hungarian
+		rite = roman_rite
+	}
 }
 ###c_keve
 ####b_kevevar
@@ -5458,12 +6632,30 @@
 }
 ####b_pancsova
 3878 = { #PANCSOVA (Pancevo; 1st mention as an important market town in mid XIIth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_keve (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		culture = mogyer
+		rite = magyar_pagan
+	}
+	1178.1.1 = {
+		culture = hungarian
+		rite = roman_rite
+	}
 }
 ####b_becse
 3879 = { #BECSE (Already inhabited with several villages by the VIIIth century; 1st actual mention in 1091)
-	holding = none
+	# culture/faith/rite copied from the capital of c_keve (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		culture = mogyer
+		rite = magyar_pagan
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -5479,6 +6671,8 @@
 
 	}
 	1178.1.1 = {
+		culture = hungarian
+		rite = roman_rite
 		districts = {
 			district = {
 				type = city_holding_district
@@ -5580,8 +6774,20 @@
 }
 ####b_szeged
 3872 = { #SZEGED (1st mention in XIIth but the area and the city were already known even during Antiquity)
-	holding = none
+	# culture/faith/rite copied from the capital of c_csanad (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -5618,7 +6824,19 @@
 }
 ####b_nagylak
 3974 = { #NAGYLAK
-	holding = none
+	# culture/faith/rite copied from the capital of c_csanad (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_bacs
 ###c_bacs
@@ -5705,8 +6923,20 @@
 }
 ####b_titel
 3830 = { #TITEL
-	holding = none
+	# culture/faith/rite copied from the capital of c_bacs (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -5822,8 +7052,20 @@
 }
 ####b_zenta
 3864 = { #ZENTA (Senta; 1st mention in XIIIth, but it's a good area populated since Antiquity, fair to assume there were some notable settlements in the area)
-	holding = none
+	# culture/faith/rite copied from the capital of c_bodrog (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -5945,8 +7187,20 @@
 }
 ####b_kiskunhalas
 3866 = { #KISKUNHALAS (relevant since the IXth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_csongrad (barony became its own county)
+	culture = avar
+	rite = tengri_pagan
+	holding = castle_holding # formerly empty
 
+	890.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = church_holding
 		districts = {
@@ -6066,8 +7320,20 @@
 }
 ####b_moson
 3822 = { #MOSON (Mosonmagyar�v�r; fortified settlement with castle/fortress in the XIth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_gyor (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 
+	830.1.1 = {
+		rite = roman_rite
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = castle_holding
 		districts = {
@@ -6183,8 +7449,20 @@
 }
 ####b_kapuvar
 3818 = { #KAPUVAR (1st mention in XIIth, but looks like it was already being developped in the Xth or XIth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_sopron (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 
+	830.1.1 = {
+		rite = roman_rite
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 	1066.1.1 = {
 		holding = city_holding
 		districts = {
@@ -6225,8 +7503,20 @@
 }
 ####b_koszeg
 3819 = { #KOSZEG
-	holding = none
+	# culture/faith/rite copied from the capital of c_sopron (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 	#1st mention in XIIIth
+	830.1.1 = {
+		rite = roman_rite
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_vas
 ####b_vasvar
@@ -6301,11 +7591,35 @@
 }
 ####b_kormend
 3821 = { #KORMEND (1st mention in the XIIIth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_vas (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	830.1.1 = {
+		rite = roman_rite
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ####b_szentgotthard
 3977 = { #SZENTGOTTHARD (Original abbey founded in XIIth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_vas (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	830.1.1 = {
+		rite = roman_rite
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ###c_veszprem
 ####b_veszprem
@@ -6383,10 +7697,22 @@
 }
 ####b_pannonhalma
 3824 = { #PANNONHALMA (Major monastery built here)
-	holding = none
+	# culture/faith/rite copied from the capital of c_veszprem (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
 
+	830.1.1 = {
+		rite = roman_rite
+	}
 	996.1.1 = {
 		holding = church_holding
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
 	}
 	1066.1.1 = {
 		districts = {
@@ -6420,7 +7746,19 @@
 }
 ####b_vasarhely
 3825 = { #VASARHELY (Doesn't seem to have very important before the XVth)
-	holding = none
+	# culture/faith/rite copied from the capital of c_veszprem (barony became its own county)
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding # formerly empty
+	830.1.1 = {
+		rite = roman_rite
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
 }
 ##d_syrmia
 ###c_szerem
@@ -6503,11 +7841,20 @@
 }
 ####b_ilok
 3611 = { #ILOK
-	holding = none
+	# culture/faith/rite copied from the capital of c_szerem (barony became its own county)
+	culture = serbian
+	rite = byzantine_rite
+	holding = castle_holding # formerly empty
 	#1st mention in XIIIth
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 }
 ####b_zemun
 3613 = { #ZEMUN (Seems to have already been a city before the XIIth)
+	# culture/faith/rite copied from the capital of c_szerem (barony became its own county)
+	culture = serbian
+	rite = byzantine_rite
 	holding = city_holding
 
 	867.1.1 = {
@@ -6515,6 +7862,9 @@
 		}
 	}
 
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
 	1066.1.1 = {
 		districts = {
 			district = {

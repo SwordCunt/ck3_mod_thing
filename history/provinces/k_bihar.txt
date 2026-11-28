@@ -3,6 +3,8 @@
 ###c_magadha
 ####b_odantapuri
 867 = { #ODANTAPURI
+	# culture/faith/rite copied from the capital of c_magadha (barony became its own county)
+	culture = bengali
 	rite = vajrayana
 
 	# Misc
@@ -79,6 +81,9 @@
 }
 ####b_rajagrha
 868 = { #RAJAGRHA
+	# culture/faith/rite copied from the capital of c_magadha (barony became its own county)
+	culture = bengali
+	rite = vajrayana
 
 	# Misc
 
@@ -129,25 +134,33 @@
 }
 ####b_maner
 869 = { #MANER
+	# culture/faith/rite copied from the capital of c_magadha (barony became its own county)
+	culture = bengali
+	rite = vajrayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_bihar_sharif
 870 = { #BIHAR_SHARIF
+	# culture/faith/rite copied from the capital of c_magadha (barony became its own county)
+	culture = bengali
+	rite = vajrayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_mudgagiri
 ####b_campa
 871 = { #CAMPA
+	# culture/faith/rite copied from the capital of c_mudgagiri (barony became its own county)
+	culture = bengali
 	rite = vajrayana
 
 	# Misc
@@ -210,6 +223,9 @@
 }
 ####b_vikramasila
 872 = { #VIKRAMASILA
+	# culture/faith/rite copied from the capital of c_mudgagiri (barony became its own county)
+	culture = bengali
+	rite = vajrayana
 
 	# Misc
 
@@ -267,6 +283,8 @@
 ###c_gaya
 ####b_bodh_gaya
 873 = { #BODH_GAYA
+	# culture/faith/rite copied from the capital of c_gaya (barony became its own county)
+	culture = bengali
 	rite = mahayana
 
 	# Misc
@@ -336,16 +354,21 @@
 }
 ####b_kukkutapada
 874 = { #KUKKUTAPADA
+	# culture/faith/rite copied from the capital of c_gaya (barony became its own county)
+	culture = bengali
+	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_sasaram
 ####b_jaund
 875 = { #JAUND
+	# culture/faith/rite copied from the capital of c_sasaram (barony became its own county)
+	culture = bengali
 	rite = vajrayana
 
 	# Misc
@@ -409,17 +432,25 @@
 }
 ####b_arrah
 876 = { #ARRAH
+	# culture/faith/rite copied from the capital of c_sasaram (barony became its own county)
+	culture = bengali
+	rite = vajrayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
+	1178.1.1 = {
+		rite = vaishnavism
+	}
 }
 ##d_tirabhukti
 ###c_mithila
 ####b_sugauna
 877 = { #SUGAUNA
+	# culture/faith/rite copied from the capital of c_mithila (barony became its own county)
+	culture = bengali
 	rite = vajrayana
 
 	# Misc
@@ -471,6 +502,9 @@
 }
 ####b_darbhanga
 878 = { #DARBHANGA
+	# culture/faith/rite copied from the capital of c_mithila (barony became its own county)
+	culture = bengali
+	rite = vajrayana
 
 	# Misc
 
@@ -544,27 +578,34 @@
 }
 ####b_hajipur
 879 = { #HAJIPUR
+	# culture/faith/rite copied from the capital of c_mithila (barony became its own county)
+	culture = bengali
+	rite = vajrayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_simaramapura
 ####b_kesaria
 880 = { #KESARIA
+	# culture/faith/rite copied from the capital of c_simaramapura (barony became its own county)
+	culture = bengali
 	rite = vajrayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_kusinagara
 ####b_pava
 881 = { #PAVA
+	# culture/faith/rite copied from the capital of c_kusinagara (barony became its own county)
+	culture = bengali
 	rite = vajrayana
 
 	# Misc
@@ -622,10 +663,13 @@
 }
 ####b_chapra
 882 = { #CHAPRA
+	# culture/faith/rite copied from the capital of c_kusinagara (barony became its own county)
+	culture = bengali
+	rite = vajrayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -633,6 +677,8 @@
 ###c_jaunpur
 ####b_gadhipuri
 883 = { #GADHIPURI
+	# culture/faith/rite copied from the capital of c_jaunpur (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
@@ -697,16 +743,24 @@
 }
 ####b_haldi2
 884 = { #HALDI2
+	# culture/faith/rite copied from the capital of c_jaunpur (barony became its own county)
+	culture = hindustani
+	rite = vajrayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
+	1178.1.1 = {
+		rite = shaivism
+	}
 }
 ###c_varanasi
 ####b_bhadohi
 885 = { #BHADOHI
+	# culture/faith/rite copied from the capital of c_varanasi (barony became its own county)
+	culture = hindustani
 	rite = vajrayana
 
 	# Misc
@@ -772,6 +826,9 @@
 ###c_chunar
 ####b_kantit
 905 = {
+	# culture/faith/rite copied from the capital of c_chunar (barony became its own county)
+	culture = hindustani
+	rite = vajrayana
 	holding = city_holding
 	867.1.1 = {
 		districts = {
@@ -798,6 +855,7 @@
 	}
 
 	1178.1.1 = {
+		rite = shaivism
 		districts = {
 			district = {
 				type = city_holding_district
@@ -818,26 +876,33 @@
 ###c_jharkand
 ####b_ambikapur
 906 = { #AMBIKAPUR
+	# culture/faith/rite copied from the capital of c_jharkand (barony became its own county)
+	culture = bengali
 	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_beohari
 907 = { #BEOHARI
+	# culture/faith/rite copied from the capital of c_jharkand (barony became its own county)
+	culture = bengali
+	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_rothas
 ####b_betla
 908 = { #BETLA
+	# culture/faith/rite copied from the capital of c_rothas (barony became its own county)
+	culture = bengali
 	rite = mahayana
 
 	# Misc
@@ -877,38 +942,50 @@
 }
 ####b_palamau
 909 = { #PALAMAU
-
-	# Misc
-
-	holding = none
-
-	# History
-}
-###c_rajrappa
-####b_kenduli
-910 = { #KENDULI
+	# culture/faith/rite copied from the capital of c_rothas (barony became its own county)
+	culture = bengali
 	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
+
+	# History
+	1178.1.1 = {
+		rite = shaivism
+	}
+}
+###c_rajrappa
+####b_kenduli
+910 = { #KENDULI
+	# culture/faith/rite copied from the capital of c_rajrappa (barony became its own county)
+	culture = bengali
+	rite = mahayana
+
+	# Misc
+
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_munda
 ####b_ratu
 911 = { #RATU
+	# culture/faith/rite copied from the capital of c_munda (barony became its own county)
+	culture = oriya
 	rite = mahayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ###c_damin_i_koh
 ####b_shikarji
 912 = { #SHIKARJI
+	# culture/faith/rite copied from the capital of c_damin_i_koh (barony became its own county)
+	culture = bengali
 	rite = mahayana
 
 	# Misc
@@ -2245,10 +2322,13 @@
 }
 ####b_barohiya
 3957 = { #BAROHIYA
+	# culture/faith/rite copied from the capital of c_simaramapura (barony became its own county)
+	culture = bengali
+	rite = vajrayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
@@ -2332,19 +2412,25 @@
 }
 ####b_jalalghar
 9655 = { #JALALGHAR
+	# culture/faith/rite copied from the capital of c_bangaon (barony became its own county)
+	culture = bengali
+	rite = vajrayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }
 ####b_burhi_gandak
 9656 = { #BURHI_GANDAK
+	# culture/faith/rite copied from the capital of c_bangaon (barony became its own county)
+	culture = bengali
+	rite = vajrayana
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 }

@@ -44,15 +44,24 @@
 }
 ####b_SUL_Palopo
 11176 = { #SUL_PALOPO
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_luwu (barony became its own county)
+	culture = bugis
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ####b_SUL_Ussu
 11178 = { #SUL_USSU
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_luwu (barony became its own county)
+	culture = bugis
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ####b_SUL_Malili
 11179 = { #SUL_MALILI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_luwu (barony became its own county)
+	culture = bugis
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ###c_SuMa_siang
 ####b_SUL_Makassar
@@ -94,15 +103,24 @@
 }
 ####b_SUL_Bungoro
 11173 = { #SUL_BUNGORO
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_siang (barony became its own county)
+	culture = bugis
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ####b_SUL_Bantaeg
 11171 = { #SUL_BANTAEG
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_siang (barony became its own county)
+	culture = bugis
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ####b_SUL_Boni
 11172 = { #SUL_BONI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_siang (barony became its own county)
+	culture = bugis
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ###c_SuMa_ajatappareng
 ####b_SUL_Amparita
@@ -163,11 +181,17 @@
 }
 ####b_SUL_Tosora
 11175 = { #SUL_TOSORA
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_ajatappareng (barony became its own county)
+	culture = bugis
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ####b_SUL_Lemo_Lemo
 11202 = { #SUL_LEMO_LEMO
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_ajatappareng (barony became its own county)
+	culture = bugis
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ###c_SuMa_sampaga
 ####b_SUL_Tamala
@@ -225,7 +249,10 @@
 }
 ####b_SUL_Tipor
 11204 = { #SUL_TIPOR
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_sampaga (barony became its own county)
+	culture = bugis
+	rite = aluk
+	holding = castle_holding # formerly empty
 }
 ##d_SuMa_konawe
 ###c_SuMa_konawe
@@ -287,15 +314,24 @@
 }
 ####b_SUL_Kendari
 11186 = { #SUL_KENDARI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_konawe (barony became its own county)
+	culture = bugis
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ####b_SUL_Kolaka
 11184 = { #SUL_KOLAKA
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_konawe (barony became its own county)
+	culture = bugis
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ####b_SUL_Wowoni
 11187 = { #SUL_WOWONI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_konawe (barony became its own county)
+	culture = bugis
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ###c_SuMa_butun
 ####b_SUL_Bhauu
@@ -356,15 +392,24 @@
 }
 ####b_SUL_Goram
 11189 = { #SUL_GORAM
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_butun (barony became its own county)
+	culture = bugis
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ####b_SUL_Muna
 11191 = { #SUL_MUNA
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_butun (barony became its own county)
+	culture = bugis
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ####b_SUL_Tukangbesi
 11188 = { #SUL_TUKANGBESI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_butun (barony became its own county)
+	culture = bugis
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ###c_SuMa_moronene
 ####b_SUL_Polean
@@ -406,7 +451,10 @@
 }
 ####b_SUL_Kabaena
 11192 = { #SUL_KABAENA
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_moronene (barony became its own county)
+	culture = bugis
+	rite = tolotang
+	holding = castle_holding # formerly empty
 }
 ###c_SuMa_tamboeko
 ####b_SUL_Tamboa
@@ -449,11 +497,23 @@
 }
 ####b_SUL_Pano
 11181 = { #SUL_PANO
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_tamboeko (barony became its own county)
+	culture = toraja
+	rite = aluk
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = aluk
+	}
 }
 ####b_SUL_Towuti
 11182 = { #SUL_TOWUTI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_tamboeko (barony became its own county)
+	culture = toraja
+	rite = aluk
+	holding = castle_holding # formerly empty
+	1178.1.1 = {
+		rite = aluk
+	}
 }
 ##d_SuMa_minahasa
 ###c_SuMa_gorontalo
@@ -515,15 +575,24 @@
 }
 ####b_SUL_Suwawa
 11211 = { #SUL_SUWAWA
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_gorontalo (barony became its own county)
+	culture = toraja
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ####b_SUL_Kali
 11209 = { #SUL_KALI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_gorontalo (barony became its own county)
+	culture = toraja
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ####b_SUL_Bolango
 11208 = { #SUL_BOLANGO
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_gorontalo (barony became its own county)
+	culture = toraja
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ###c_SuMa_wenang
 ####b_SUL_Wenang
@@ -565,11 +634,17 @@
 }
 ####b_SUL_Bolaang
 11212 = { #SUL_BOLAANG
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_wenang (barony became its own county)
+	culture = toraja
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ####b_SUL_Sangihe
 11214 = { #SUL_SANGIHE
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_wenang (barony became its own county)
+	culture = toraja
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ###c_SuMa_banawa
 ####b_SUL_Donggala
@@ -611,11 +686,17 @@
 }
 ####b_SUL_Parigi
 11206 = { #SUL_PARIGI
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_banawa (barony became its own county)
+	culture = toraja
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ####b_SUL_Donda
 11207 = { #SUL_DONDA
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_banawa (barony became its own county)
+	culture = toraja
+	rite = kaharingan
+	holding = castle_holding # formerly empty
 }
 ##d_SuMa_tompotika
 ###c_SuMa_banggai
@@ -674,11 +755,17 @@
 }
 ####b_SUL_Balantak
 11194 = { #SUL_BALANTAK
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_banggai (barony became its own county)
+	culture = toraja
+	rite = aluk
+	holding = castle_holding # formerly empty
 }
 ####b_SUL_Luwuk
 11195 = { #SUL_LUWUK
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_banggai (barony became its own county)
+	culture = toraja
+	rite = aluk
+	holding = castle_holding # formerly empty
 }
 ###c_SuMa_mori
 ####b_SUL_Poso
@@ -724,11 +811,17 @@
 }
 ####b_SUL_Panga
 11200 = { #SUL_PANGA
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_mori (barony became its own county)
+	culture = toraja
+	rite = aluk
+	holding = castle_holding # formerly empty
 }
 ####b_SUL_Waya
 11199 = { #SUL_WAYA
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_mori (barony became its own county)
+	culture = toraja
+	rite = aluk
+	holding = castle_holding # formerly empty
 }
 ###c_SuMa_banggai_utara
 ####b_SUL_Tojo
@@ -770,9 +863,15 @@
 }
 ####b_SUL_Togian
 11197 = { #SUL_TOGIAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_banggai_utara (barony became its own county)
+	culture = toraja
+	rite = aluk
+	holding = castle_holding # formerly empty
 }
 ####b_SUL_Bunta
 11196 = { #SUL_BUNTA
-	holding = none
+	# culture/faith/rite copied from the capital of c_SuMa_banggai_utara (barony became its own county)
+	culture = toraja
+	rite = aluk
+	holding = castle_holding # formerly empty
 }

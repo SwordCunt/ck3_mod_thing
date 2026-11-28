@@ -3,6 +3,8 @@
 ###c_acre
 ####b_tyre
 5921 = { #TYRE
+	# culture/faith/rite copied from the capital of c_acre (barony became its own county)
+	culture = levantine
 	rite = roman_rite
 
 	# Misc
@@ -89,6 +91,8 @@
 ###c_tiberias
 ####b_baniyas
 5922 = { #BANIYAS
+	# culture/faith/rite copied from the capital of c_tiberias (barony became its own county)
+	culture = levantine
 	rite = roman_rite
 
 	# Misc
@@ -440,6 +444,8 @@
 ###c_jaffa
 ####b_cesarea
 5961 = { #CESAREA
+	# culture/faith/rite copied from the capital of c_jaffa (barony became its own county)
+	culture = levantine
 	rite = roman_rite
 
 	# Misc
@@ -666,6 +672,9 @@
 }
 ####b_nablus
 5964 = { #NABLUS
+	# culture/faith/rite copied from the capital of c_jerusalem (barony became its own county)
+	culture = levantine
+	rite = hanafi
 
 	# Misc
 
@@ -904,10 +913,13 @@
 }
 ####b_hebron
 5966 = { #HEBRON
+	# culture/faith/rite copied from the capital of c_jerusalem (barony became its own county)
+	culture = levantine
+	rite = hanafi
 
 	# Misc
 
-	holding = none
+	holding = castle_holding # formerly empty
 
 	# History
 
@@ -932,6 +944,8 @@
 ###c_ghazza
 ####b_ascalon
 5967 = { #ASCALON
+	# culture/faith/rite copied from the capital of c_ghazza (barony became its own county)
+	culture = levantine
 	rite = roman_rite
 
 	# Misc
@@ -1208,6 +1222,9 @@
 }
 ####b_arandal
 5972 = { #ARANDAL
+	# culture/faith/rite copied from the capital of c_negev (barony became its own county)
+	culture = bedouin
+	rite = hanafi
 
 	# Misc
 
@@ -1254,6 +1271,9 @@
 }
 ####b_aila
 5973 = { #AILA
+	# culture/faith/rite copied from the capital of c_negev (barony became its own county)
+	culture = bedouin
+	rite = hanafi
 
 	# Misc
 
@@ -1262,6 +1282,8 @@
 ###c_kerak
 ####b_shawbak
 5978 = { #SHAWBAK
+	# culture/faith/rite copied from the capital of c_kerak (barony became its own county)
+	culture = levantine
 	rite = shafii
 
 	# Misc
@@ -1439,6 +1461,8 @@
 ###c_irbid
 ####b_jarash
 5985 = { #JARASH
+	# culture/faith/rite copied from the capital of c_irbid (barony became its own county)
+	culture = levantine
 	rite = roman_rite
 
 	# Misc
