@@ -1,0 +1,262 @@
+﻿religious = {
+	allowed_for_character = {
+		gdp_merchant_cb_group_constraints_trigger = yes
+		OR = { # Cannot Holy War if your Liege(s) are of a different Faith than you.
+			top_liege = this
+			any_liege_or_above = {
+				faith = prev.faith
+				count = all
+			}
+		}
+		faith = {
+			NOR = {
+				has_doctrine_parameter = unreformed # Unreformed Pagans cannot Holy War
+				AND = {
+					has_doctrine_parameter = holy_wars_forbidden # Pacifists cannot Holy War
+					NOT = { prev = { has_character_flag = bonus_major_holy_war } } #...unless they got the legend bonus
+				}
+			}
+		}
+		herders_and_tributary_constraints = yes
+		tgp_dynastic_cycle_offensive_wars_ban_trigger = yes
+		tgp_war_ban_all_ministers_trigger = yes
+	}
+	allowed_for_character_display_regardless = {
+		pam_personal_pacifism_offensive_war_ban_trigger = yes
+	}
+}
+
+#Holy wars that should be restricted if your liege disagrees, or your faith does, but which don't require organised religion. E.g., human sacrifice raids.
+religious_disorganised = {
+	allowed_for_character = {
+		gdp_merchant_cb_group_constraints_trigger = yes
+		OR = { # Cannot Holy War if your Liege(s) are of a different Faith than you.
+			top_liege = this
+			any_liege_or_above = {
+				faith = prev.faith
+				count = all
+			}
+		}
+		faith = {
+			NOT = { has_doctrine_parameter = holy_wars_forbidden }	# Pacifists cannot Holy War
+		}
+		herders_and_tributary_constraints = yes
+		tgp_dynastic_cycle_offensive_wars_ban_trigger = yes
+		tgp_war_ban_all_ministers_trigger = yes
+	}
+	allowed_for_character_display_regardless = {
+		pam_personal_pacifism_offensive_war_ban_trigger = yes
+	}
+}
+
+religious_script_only = {
+	should_check_for_interface_availability = no
+	can_only_start_via_script = yes # Only fired by event
+	allowed_for_character = {
+		herders_and_tributary_constraints = yes
+		tgp_dynastic_cycle_offensive_wars_ban_trigger = yes
+		tgp_war_ban_all_ministers_trigger = yes
+	}
+}
+
+de_jure = {
+	allowed_for_character = {
+		gdp_merchant_cb_group_constraints_trigger = yes
+		herders_and_tributary_constraints = yes
+		tgp_dynastic_cycle_offensive_wars_ban_trigger = yes
+		tgp_war_ban_all_ministers_trigger = yes
+		NOT = { government_has_flag = government_is_theocracy }
+	}
+	allowed_for_character_display_regardless = {
+		pam_personal_pacifism_offensive_war_ban_trigger = yes
+	}
+}
+
+debug = {
+	debug = yes
+	should_check_for_interface_availability = no
+	allowed_for_character = {
+		herders_and_tributary_constraints = yes
+		NOT = { government_has_flag = government_is_theocracy }
+	}
+}
+
+claim = {
+	allowed_for_character = {
+		gdp_merchant_cb_group_constraints_trigger = yes
+		herders_and_tributary_constraints = yes
+		tgp_dynastic_cycle_offensive_wars_ban_trigger = yes
+		tgp_war_ban_all_ministers_trigger = yes
+		NOT = { government_has_flag = government_is_theocracy }
+	}
+	allowed_for_character_display_regardless = {
+		pam_personal_pacifism_offensive_war_ban_trigger = yes
+	}
+}
+
+civil_war = {
+	should_check_for_interface_availability = no
+	can_only_start_via_script = yes # Only fired by event
+	allowed_for_character = {
+		herders_and_tributary_constraints = yes
+	}
+}
+
+invasion = {
+	allowed_for_character = {
+		gdp_merchant_cb_group_constraints_trigger = yes
+		herders_and_tributary_constraints = yes
+		tgp_dynastic_cycle_offensive_wars_ban_trigger = yes
+		tgp_war_ban_all_ministers_trigger = yes
+		NOT = { government_has_flag = government_is_theocracy }
+	}
+	allowed_for_character_display_regardless = {
+		pam_personal_pacifism_offensive_war_ban_trigger = yes
+	}
+}
+
+vassalization = {
+	allowed_for_character = {
+		gdp_merchant_cb_group_constraints_trigger = yes
+		herders_and_tributary_constraints = yes
+		tgp_dynastic_cycle_offensive_wars_ban_trigger = yes
+		tgp_war_ban_all_ministers_trigger = yes
+		NOT = { government_has_flag = government_is_theocracy }
+	}
+	allowed_for_character_display_regardless = {
+		pam_personal_pacifism_offensive_war_ban_trigger = yes
+	}
+}
+
+conquest = {
+	allowed_for_character = {
+		gdp_merchant_cb_group_constraints_trigger = yes
+		herders_and_tributary_constraints = yes
+		tgp_dynastic_cycle_offensive_wars_ban_trigger = yes
+		tgp_war_ban_all_ministers_trigger = yes
+		NOT = { government_has_flag = government_is_theocracy }
+	}
+	allowed_for_character_display_regardless = {
+		pam_personal_pacifism_offensive_war_ban_trigger = yes
+	}
+}
+
+# Seize Realm CBs only, kept open to merchants
+merchant_seize_realm = {
+	allowed_for_character = {
+		herders_and_tributary_constraints = yes
+		tgp_dynastic_cycle_offensive_wars_ban_trigger = yes
+		tgp_war_ban_all_ministers_trigger = yes
+		NOT = { government_has_flag = government_is_theocracy }
+	}
+	allowed_for_character_display_regardless = {
+		pam_personal_pacifism_offensive_war_ban_trigger = yes
+	}
+}
+
+struggle = {
+	allowed_for_character = { 
+		gdp_merchant_cb_group_constraints_trigger = yes
+		can_use_struggle_cbs_trigger = yes
+		herders_and_tributary_constraints = yes
+		tgp_dynastic_cycle_offensive_wars_ban_trigger = yes
+		tgp_war_ban_all_ministers_trigger = yes
+		NOT = { government_has_flag = government_is_theocracy }
+	}
+	allowed_for_character_display_regardless = {
+		pam_personal_pacifism_offensive_war_ban_trigger = yes
+	}
+}
+
+subjugation = {
+	allowed_for_character = {
+		gdp_merchant_cb_group_constraints_trigger = yes
+		herders_and_tributary_constraints = yes
+		tgp_dynastic_cycle_offensive_wars_ban_trigger = yes
+		tgp_war_ban_all_ministers_trigger = yes
+		OR = {
+			NOT = { government_has_flag = government_is_theocracy }
+			AND = {
+				government_has_flag = government_is_theocracy
+				has_variable = koh_subjugation_cb_allowed
+			}
+		}
+	}
+	allowed_for_character_display_regardless = {
+		pam_personal_pacifism_offensive_war_ban_trigger = yes
+	}
+}
+
+independence = {
+	allowed_for_character_display_regardless = {
+		pam_personal_pacifism_offensive_war_ban_trigger = yes
+	}
+}
+
+event = {
+	should_check_for_interface_availability = no
+	can_only_start_via_script = yes # Only fired by event
+	allowed_for_character = {
+		herders_and_tributary_constraints = yes
+	}
+}
+
+artifact = {
+	allowed_for_character = {
+		gdp_merchant_cb_group_constraints_trigger = yes
+		herders_and_tributary_constraints = yes
+	}
+	allowed_for_character_display_regardless = {
+		pam_personal_pacifism_offensive_war_ban_trigger = yes
+	}
+}
+
+migration = {
+	should_check_for_interface_availability = no
+	can_only_start_via_script = yes # Only fired by event
+}
+
+humiliation = {
+	allowed_for_character = {
+		gdp_merchant_cb_group_constraints_trigger = yes
+		herders_and_tributary_constraints = yes
+		NOT = { government_has_flag = government_is_theocracy }
+	}
+	allowed_for_character_display_regardless = {
+		pam_personal_pacifism_offensive_war_ban_trigger = yes
+	}
+}
+
+mandala = {
+	allowed_for_character = {
+		gdp_merchant_cb_group_constraints_trigger = yes
+		herders_and_tributary_constraints = yes
+		NOT = { government_has_flag = government_is_theocracy }
+	}
+	allowed_for_character_display_regardless = {
+		pam_personal_pacifism_offensive_war_ban_trigger = yes
+	}
+}
+
+celestial = {
+	allowed_for_character = {
+		gdp_merchant_cb_group_constraints_trigger = yes
+		herders_and_tributary_constraints = yes
+		tgp_war_ban_civilian_ministers_trigger = yes
+		NOT = { government_has_flag = government_is_theocracy }
+	}
+	allowed_for_character_display_regardless = {
+		pam_personal_pacifism_offensive_war_ban_trigger = yes
+	}
+}
+
+guelph_ghibelline = {
+	allowed_for_character = {
+		any_character_situation = {
+			this ?= situation:guelph_ghibelline
+		}
+		herders_and_tributary_constraints = yes
+		tgp_dynastic_cycle_offensive_wars_ban_trigger = yes
+		tgp_war_ban_all_ministers_trigger = yes
+	}
+}

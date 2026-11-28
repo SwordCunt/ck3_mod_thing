@@ -1,0 +1,119 @@
+﻿############################################
+# Decisions roughly at the top
+# (201-400 )
+
+oaths = { # Try to keep this one at the top, as they are unique and rare
+	sort_order = 400
+	gui_tags = { extra_big_button oath_decision }
+	important_decision_group = yes
+}
+
+dynastic_cycle = {
+	sort_order = 300
+	gui_tags = { big_button }	
+}
+
+story_cycle_hasan = {
+	sort_order = 300
+	gui_tags = { big_button }
+}
+
+adventurer = {
+	sort_order = 250
+	gui_tags = { big_button }
+}
+
+nomad_major = {
+	sort_order = 225
+	gui_tags = { big_button }
+	important_decision_group = yes
+}
+
+roman = {
+	sort_order = 225
+	gui_tags = { big_button }
+}
+
+merchant_major = {
+	sort_order = 215
+	gui_tags = { big_button }
+	important_decision_group = yes
+}
+
+tutorial_objectives = {
+	sort_order = 210
+	gui_tags = { big_button }	
+}
+
+major = {
+	sort_order = 200
+	gui_tags = { big_button }
+	important_decision_group = yes
+}
+
+############################################
+# Decisions roughly in the middle
+# (101-200 )
+
+guelph_ghibelline = {
+	sort_order = 110
+	gui_tags = { big_button }
+}
+
+trade = {
+	sort_order = 105
+}
+
+republic = {
+	sort_order = 104
+}
+
+republic_decree = {
+	sort_order = 103
+}
+
+nomad_minor = {
+	sort_order = 102
+}
+
+struggle = {
+	sort_order = 101
+	gui_tags = { big_button }
+}
+
+admin = {
+	sort_order = 101
+}
+
+realm = {
+	sort_order = 102
+	gui_tags = { big_button }
+}
+
+religious = {
+	sort_order = 100
+}
+
+############################################
+# Decisions roughly at the bottom
+# (001-100 )
+
+house_unity = {
+	sort_order = 50
+}
+
+adventurer_minor = {
+	sort_order = 50
+}
+
+decisions = {
+	sort_order = 10
+}
+
+courtier = {
+	sort_order = 1
+}
+
+debug = {
+	sort_order = -1
+}
