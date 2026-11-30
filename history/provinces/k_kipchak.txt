@@ -22,7 +22,7 @@
 	# culture/faith/rite copied from the capital of c_semey (barony became its own county)
 	culture = kimek
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1050.1.2 = {
 		culture = naiman
 		rite = nestorian
@@ -33,7 +33,7 @@
 	# culture/faith/rite copied from the capital of c_semey (barony became its own county)
 	culture = kimek
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1050.1.2 = {
 		culture = naiman
 		rite = nestorian
@@ -57,7 +57,7 @@
 	culture = kimek
 	rite = tengri_pagan
 	#Based on eponymous river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1050.1.2 = {
 		culture = naiman
 		rite = nestorian
@@ -68,7 +68,7 @@
 	# culture/faith/rite copied from the capital of c_koksemey (barony became its own county)
 	culture = kimek
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1050.1.2 = {
 		culture = naiman
 		rite = nestorian
@@ -87,7 +87,7 @@
 	# culture/faith/rite copied from the capital of c_kalbin (barony became its own county)
 	culture = kimek
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ###c_sasyk_kul
 ####b_sasyk_kul
@@ -102,7 +102,7 @@
 	# culture/faith/rite copied from the capital of c_sasyk_kul (barony became its own county)
 	culture = kimek
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ##d_jinghiz
 ###c_jinghiz
@@ -121,7 +121,10 @@
 	# culture/faith/rite copied from the capital of c_jinghiz (barony became its own county)
 	culture = kimek
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
 }
 ###c_kandygatai
 ####b_kandygatai
@@ -174,7 +177,7 @@
 	# culture/faith/rite copied from the capital of c_degelen (barony became its own county)
 	culture = kimek
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ###c_ak-taylak
 ####b_ak-taylak
@@ -201,7 +204,7 @@
 	# culture/faith/rite copied from the capital of c_arkat (barony became its own county)
 	culture = kimek
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ##d_kentarlau (Plain of Kentarlau region, can be seen on map BBB)
 ###c_kulan_uynak
@@ -220,7 +223,7 @@
 	# culture/faith/rite copied from the capital of c_kulan_uynak (barony became its own county)
 	culture = kipchak
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.1 = {
 		culture = kimek
 	}
@@ -230,7 +233,7 @@
 	# culture/faith/rite copied from the capital of c_kulan_uynak (barony became its own county)
 	culture = kipchak
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.1 = {
 		culture = kimek
 	}
@@ -251,7 +254,7 @@
 	# culture/faith/rite copied from the capital of c_aigun (barony became its own county)
 	culture = kipchak
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.1 = {
 		culture = kimek
 	}
@@ -276,7 +279,7 @@
 	# culture/faith/rite copied from the capital of c_jiren_suat (barony became its own county)
 	culture = kipchak
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.1 = {
 		culture = kimek
 	}
@@ -286,7 +289,7 @@
 	# culture/faith/rite copied from the capital of c_jiren_suat (barony became its own county)
 	culture = kipchak
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.1 = {
 		culture = kimek
 	}

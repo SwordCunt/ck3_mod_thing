@@ -2784,6 +2784,15 @@ c_kulris = {
 		liege = d_naiman_gobi
 		government = nomad_government
 	}
+	1178.10.1 = {
+		holder = herder_tributary_7473_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_altay
+			contract_group = tributary_nomadic
+		}
+	}
 }
 
 # c_kran_DZU FORMERLY IN c_altay (barony b_kran_DZU became its own county; history copied from c_altay)
@@ -2841,6 +2850,15 @@ c_kran_DZU = {
 		holder = 303319	# fictional Tooril Buku
 		liege = d_naiman_gobi
 		government = nomad_government
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7474_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_altay
+			contract_group = tributary_nomadic
+		}
 	}
 }
 
@@ -2957,6 +2975,15 @@ c_talta = {
 		liege = d_naiman_gobi
 		government = nomad_government
 	}
+	1178.10.1 = {
+		holder = herder_tributary_7475_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_burqin
+			contract_group = tributary_nomadic
+		}
+	}
 }
 
 # c_irmengtau FORMERLY IN c_burqin (barony b_irmengtau became its own county; history copied from c_burqin)
@@ -3014,6 +3041,15 @@ c_irmengtau = {
 		holder = 303319	# fictional Tooril Buku
 		liege = d_naiman_gobi
 		government = nomad_government
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7476_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_burqin
+			contract_group = tributary_nomadic
+		}
 	}
 }
 
@@ -3122,6 +3158,15 @@ c_chungul = {
 		holder = 303319	# fictional Tooril Buku
 		liege = d_naiman_gobi
 	}
+	1178.10.1 = {
+		holder = herder_tributary_7479_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_qinggil
+			contract_group = tributary_nomadic
+		}
+	}
 }
 
 c_tengerge = {
@@ -3216,6 +3261,15 @@ c_borultokay = {
 	1066.1.2 = {
 		holder = fictional_naimans_5	#fic to have more chars and avoid domain overlimit
 	}
+	1066.9.15 = {
+		holder = herder_tributary_7482_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_tengerge
+			contract_group = tributary_nomadic
+		}
+	}
 	1084.9.11 = {
 		holder = 303315		#fictional Tooril buku
 	}
@@ -3232,6 +3286,15 @@ c_borultokay = {
 		holder = 303319	# fictional Tooril Buku
 		liege = d_naiman_gobi
 		government = nomad_government
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7482_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_tengerge
+			contract_group = tributary_nomadic
+		}
 	}
 }
 
@@ -3303,6 +3366,15 @@ c_bostal = {
 	}
 
 	#End of Kirghiz Khanate
+	867.1.1 = {
+		holder = herder_tributary_7484_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_agairik
+			contract_group = tributary_nomadic
+		}
+	}
 	925.1.2 = {
 		liege = 0
 	}
@@ -3358,6 +3430,15 @@ c_belesek = {
 	}
 
 	#End of Kirghiz Khanate
+	867.1.1 = {
+		holder = herder_tributary_7485_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_agairik
+			contract_group = tributary_nomadic
+		}
+	}
 	925.1.2 = {
 		liege = 0
 	}
@@ -3476,6 +3557,15 @@ c_kurchum = {
 	}
 
 	#End of Kirghiz Khanate
+	867.1.1 = {
+		holder = herder_tributary_7487_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_narym_DZU
+			contract_group = tributary_nomadic
+		}
+	}
 	925.1.2 = {
 		liege = 0
 	}
@@ -3522,6 +3612,15 @@ c_kurguni = {
 	}
 
 	#End of Kirghiz Khanate
+	867.1.1 = {
+		holder = herder_tributary_7488_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_narym_DZU
+			contract_group = tributary_nomadic
+		}
+	}
 	925.1.2 = {
 		liege = 0
 	}
@@ -3619,6 +3718,15 @@ c_chaklym = {
 	}
 
 	#End of Kirghiz Khanate
+	867.1.1 = {
+		holder = herder_tributary_7490_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_torangy_kul
+			contract_group = tributary_nomadic
+		}
+	}
 	925.1.2 = {
 		liege = 0
 	}
@@ -3670,6 +3778,15 @@ c_sarytau = {
 	}
 
 	#End of Kirghiz Khanate
+	867.1.1 = {
+		holder = herder_tributary_7491_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_torangy_kul
+			contract_group = tributary_nomadic
+		}
+	}
 	925.1.2 = {
 		liege = 0
 	}

@@ -24,7 +24,7 @@
 	# culture/faith/rite copied from the capital of c_sarkel (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
@@ -36,7 +36,7 @@
 	culture = khazar
 	rite = kabarism
 	#potential Khazar settlement
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
@@ -62,9 +62,12 @@
 	# culture/faith/rite copied from the capital of c_astrakhan (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1178.1.1 = {
 		rite = tengri_pagan
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ####b_khazaran
@@ -72,10 +75,13 @@
 	# culture/faith/rite copied from the capital of c_astrakhan (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	#holding = city_holding
 	1178.1.1 = {
 		rite = tengri_pagan
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ###c_beksima
@@ -97,7 +103,7 @@
 	# culture/faith/rite copied from the capital of c_beksima (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1066.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
@@ -108,7 +114,7 @@
 	# culture/faith/rite copied from the capital of c_beksima (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1066.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
@@ -219,13 +225,16 @@
 	# culture/faith/rite copied from the capital of c_tmutarakan (barony became its own county)
 	culture = radhanite
 	rite = rabbinism
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1016.1.1 = {
 		culture = russian
 		rite = byzantine_rite
 	}
 	1054.7.16 = {
 		rite = byzantine_rite
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 }
 ####b_soleny
@@ -233,13 +242,16 @@
 	# culture/faith/rite copied from the capital of c_tmutarakan (barony became its own county)
 	culture = radhanite
 	rite = rabbinism
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1016.1.1 = {
 		culture = russian
 		rite = byzantine_rite
 	}
 	1054.7.16 = {
 		rite = byzantine_rite
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 }
 ###c_khumar
@@ -259,7 +271,7 @@
 	# culture/faith/rite copied from the capital of c_khumar (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
@@ -270,7 +282,7 @@
 	# culture/faith/rite copied from the capital of c_khumar (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
@@ -293,10 +305,13 @@
 	# culture/faith/rite copied from the capital of c_azov (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ####b_chamchev
@@ -304,10 +319,13 @@
 	# culture/faith/rite copied from the capital of c_azov (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ####b_yergolyk
@@ -315,10 +333,13 @@
 	# culture/faith/rite copied from the capital of c_azov (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ##d_alania
@@ -389,7 +410,7 @@
 	culture = alan
 	rite = tengri_pagan
 	#old name of a city founnd on XVIIIth maps
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	#1066.1.2 = {
 	#	holding = city_holding
 	#}
@@ -406,7 +427,7 @@
 	culture = alan
 	rite = tengri_pagan
 	#old name of a city founnd on XVIIIth maps
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	965.1.2 = {
 		rite = byzantine_rite
 	}
@@ -468,7 +489,7 @@
 	culture = alan
 	rite = tengri_pagan
 	#old name of a city founnd on XVIIIth maps
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	965.1.2 = {
 		rite = byzantine_rite
 	}
@@ -482,7 +503,7 @@
 	culture = alan
 	rite = tengri_pagan
 	#city and region according to XVIIIth maps
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	#1066.1.2 = {
 	#	holding = city_holding
 	#}
@@ -541,7 +562,7 @@
 	# culture/faith/rite copied from the capital of c_besinada (barony became its own county)
 	culture = alan
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	965.1.2 = {
 		rite = byzantine_rite
 	}
@@ -590,7 +611,7 @@
 	culture = alan
 	rite = tengri_pagan
 	#old city/city name, around where current Maykop is
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	#1066.1.2 = {
 	#	holding = city_holding
 	#}
@@ -607,7 +628,7 @@
 	culture = alan
 	rite = tengri_pagan
 	#old city/city name, around where current Tuapse is
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	965.1.2 = {
 		rite = byzantine_rite
 	}
@@ -980,6 +1001,9 @@
 	1178.1.1 = {
 		rite = tengri_pagan
 	}
+	1178.10.1 = {
+		holding = tribal_holding
+	}
 }
 ####b_sambalut
 5342 = { #SAMBALUT
@@ -993,6 +1017,9 @@
 	}
 	1178.1.1 = {
 		rite = tengri_pagan
+	}
+	1178.10.1 = {
+		holding = tribal_holding
 	}
 }
 ###c_samiran
@@ -1012,7 +1039,7 @@
 	# culture/faith/rite copied from the capital of c_samiran (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1178.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
@@ -1024,7 +1051,7 @@
 	culture = khazar
 	rite = kabarism
 	#city according to XVIIIth maps
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1178.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
@@ -1049,7 +1076,7 @@
 	culture = khazar
 	rite = kabarism
 	#settlement found on some older maps, unsure of its current name/location
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1178.1.1 = {
 		culture = cuman
 		rite = tengri_pagan

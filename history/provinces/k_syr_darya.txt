@@ -26,7 +26,7 @@
 	# culture/faith/rite copied from the capital of c_jend (barony became its own county)
 	culture = turkish
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		rite = hanafi
 	}
@@ -62,13 +62,19 @@
 	# culture/faith/rite copied from the capital of c_sighnaq (barony became its own county)
 	culture = turkish
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = kipchak
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 	1178.1.1 = {
 		culture = karluk
 		rite = hanafi
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ####b_suzak
@@ -76,13 +82,19 @@
 	# culture/faith/rite copied from the capital of c_sighnaq (barony became its own county)
 	culture = turkish
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = kipchak
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 	1178.1.1 = {
 		culture = karluk
 		rite = hanafi
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ###c_uzgend_KARA
@@ -106,7 +118,7 @@
 	# culture/faith/rite copied from the capital of c_uzgend_KARA (barony became its own county)
 	culture = turkish
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = kipchak
 	}
@@ -120,7 +132,7 @@
 	# culture/faith/rite copied from the capital of c_uzgend_KARA (barony became its own county)
 	culture = turkish
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = kipchak
 	}
@@ -207,7 +219,7 @@
 	# culture/faith/rite copied from the capital of c_chah (barony became its own county)
 	culture = sogdian
 	rite = khurmazta
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	#900.1.1 = {
 	#	holding = castle_holding
 	#}
@@ -221,7 +233,7 @@
 	# culture/faith/rite copied from the capital of c_chah (barony became its own county)
 	culture = sogdian
 	rite = khurmazta
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	#900.1.1 = {
 	#	holding = city_holding
 	#}
@@ -276,7 +288,7 @@
 	# culture/faith/rite copied from the capital of c_chah (barony became its own county)
 	culture = sogdian
 	rite = khurmazta
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	#holding = city_holding
 	934.1.1 = {
 		culture = karluk
@@ -321,10 +333,16 @@
 	# culture/faith/rite copied from the capital of c_otrar (barony became its own county)
 	culture = turkish
 	rite = hanafi
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	934.1.1 = {
 		culture = karluk
 		rite = hanafi
+	}
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ####b_awliya-ata
@@ -368,12 +386,15 @@
 	# culture/faith/rite copied from the capital of c_shavgar (barony became its own county)
 	culture = turkish
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	#900.1.1 = {
 	#	holding = city_holding
 	#}
 	1066.1.1 = {
 		culture = kipchak
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 	1178.1.1 = {
 		culture = karluk
@@ -385,9 +406,12 @@
 	# culture/faith/rite copied from the capital of c_shavgar (barony became its own county)
 	culture = turkish
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1066.1.1 = {
 		culture = kipchak
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 	1178.1.1 = {
 		culture = karluk
@@ -399,9 +423,12 @@
 	# culture/faith/rite copied from the capital of c_shavgar (barony became its own county)
 	culture = turkish
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1066.1.1 = {
 		culture = kipchak
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 	1178.1.1 = {
 		culture = karluk
@@ -443,10 +470,13 @@
 	# culture/faith/rite copied from the capital of c_sutkend (barony became its own county)
 	culture = sogdian
 	rite = khurmazta
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	934.1.1 = {
 		culture = karluk
 		rite = hanafi
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ####b_sary-ozek
@@ -474,7 +504,7 @@
 	# culture/faith/rite copied from the capital of c_shelji (barony became its own county)
 	culture = karluk
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	934.1.1 = {
 		rite = hanafi
 	}
@@ -504,7 +534,7 @@
 	# culture/faith/rite copied from the capital of c_quriltay (barony became its own county)
 	culture = turkish
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	867.1.1 = {
 		province_size = 4
 	}
@@ -537,9 +567,12 @@
 	# culture/faith/rite copied from the capital of c_mushun (barony became its own county)
 	culture = turkish
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = kipchak
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ##d_talas_alatau
@@ -674,7 +707,7 @@
 	# culture/faith/rite copied from the capital of c_suyab (barony became its own county)
 	culture = karluk
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	#holding = city_holding
 	792.1.1 = {
 		rite = nestorian
@@ -688,7 +721,7 @@
 	# culture/faith/rite copied from the capital of c_suyab (barony became its own county)
 	culture = karluk
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	792.1.1 = {
 		rite = nestorian
 	}
@@ -748,7 +781,7 @@
 	# culture/faith/rite copied from the capital of c_taraz (barony became its own county)
 	culture = karluk
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	934.1.1 = {
 		rite = hanafi
 	}
@@ -758,7 +791,7 @@
 	# culture/faith/rite copied from the capital of c_taraz (barony became its own county)
 	culture = karluk
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	934.1.1 = {
 		rite = hanafi
 	}

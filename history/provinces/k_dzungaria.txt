@@ -881,10 +881,13 @@
 	# culture/faith/rite copied from the capital of c_altay (barony became its own county)
 	culture = kirghiz
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1050.1.2 = {
 		culture = naiman
 		rite = nestorian
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ####b_kran_DZU
@@ -892,10 +895,13 @@
 	# culture/faith/rite copied from the capital of c_altay (barony became its own county)
 	culture = kirghiz
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1050.1.2 = {
 		culture = naiman
 		rite = nestorian
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ###c_burqin
@@ -918,10 +924,13 @@
 	# culture/faith/rite copied from the capital of c_burqin (barony became its own county)
 	culture = kirghiz
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1050.1.2 = {
 		culture = naiman
 		rite = nestorian
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ####b_irmengtau
@@ -929,10 +938,13 @@
 	# culture/faith/rite copied from the capital of c_burqin (barony became its own county)
 	culture = kirghiz
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1050.1.2 = {
 		culture = naiman
 		rite = nestorian
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ###c_qinggil
@@ -1001,7 +1013,7 @@
 	# culture/faith/rite copied from the capital of c_qinggil (barony became its own county)
 	culture = kirghiz
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1050.1.2 = {
 		culture = naiman
 		rite = nestorian
@@ -1031,10 +1043,13 @@
 	# culture/faith/rite copied from the capital of c_tengerge (barony became its own county)
 	culture = kirghiz
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1050.1.2 = {
 		culture = naiman
 		rite = nestorian
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ##d_akaltay
@@ -1058,10 +1073,13 @@
 	# culture/faith/rite copied from the capital of c_agairik (barony became its own county)
 	culture = uyghur
 	rite = vajrayana
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1050.1.2 = {
 		culture = naiman
 		rite = nestorian
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ####b_belesek
@@ -1069,10 +1087,13 @@
 	# culture/faith/rite copied from the capital of c_agairik (barony became its own county)
 	culture = uyghur
 	rite = vajrayana
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1050.1.2 = {
 		culture = naiman
 		rite = nestorian
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ###c_narym_DZU
@@ -1092,7 +1113,7 @@
 	# culture/faith/rite copied from the capital of c_narym_DZU (barony became its own county)
 	culture = uyghur
 	rite = vajrayana
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1050.1.2 = {
 		culture = naiman
 		rite = nestorian
@@ -1103,7 +1124,7 @@
 	# culture/faith/rite copied from the capital of c_narym_DZU (barony became its own county)
 	culture = uyghur
 	rite = vajrayana
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1050.1.2 = {
 		culture = naiman
 		rite = nestorian
@@ -1129,10 +1150,13 @@
 	# culture/faith/rite copied from the capital of c_torangy_kul (barony became its own county)
 	culture = uyghur
 	rite = vajrayana
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1050.1.2 = {
 		culture = naiman
 		rite = nestorian
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ####b_sarytau
@@ -1140,10 +1164,13 @@
 	# culture/faith/rite copied from the capital of c_torangy_kul (barony became its own county)
 	culture = uyghur
 	rite = vajrayana
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1050.1.2 = {
 		culture = naiman
 		rite = nestorian
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ##d_gurbantunggut
@@ -1679,6 +1706,9 @@
 	1050.1.2 = {
 		culture = naiman
 		rite = nestorian
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ####b_alak-nor

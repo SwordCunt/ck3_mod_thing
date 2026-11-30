@@ -511,9 +511,21 @@ c_tuzara = {
 		liege = "k_pechenegs"
 		government = nomad_government
 	}
+	1066.9.15 = {
+		holder = herder_tributary_5020_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_orhei
+			contract_group = tributary_nomadic
+		}
+	}
 	1178.1.1 = {
 		holder = moldavian_count_6 # Fictional placeholder
 		government = feudal_government
+	}
+	1178.10.1 = {
+		liege = "k_magyar"
 	}
 }
 
@@ -888,6 +900,15 @@ c_tighina = {
 		holder = 20641
 		liege = 0
 		government = nomad_government
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5011_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_cetatea_alba
+			contract_group = tributary_nomadic
+		}
 	}
 	1178.1.1 = {
 		holder = moldavian_count_10 # Fictional placeholder

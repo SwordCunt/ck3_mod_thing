@@ -87,9 +87,27 @@ c_karasye = {
 	}
 	
 	#1055 : end of Oghuz il
+	867.1.1 = {
+		holder = herder_tributary_7080_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_mangyshlak
+			contract_group = tributary_nomadic
+		}
+	}
 	1055.1.2 = {
 		holder = 302629	#fictional Korkut Mangyt
 		liege = 0
+	}
+	1066.9.15 = {
+		holder = herder_tributary_7080_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_mangyshlak
+			contract_group = tributary_nomadic
+		}
 	}
 	1093.10.30 = {
 		holder = 302631	#fictional Mursel Mangyt
@@ -102,6 +120,15 @@ c_karasye = {
 	}
 	1178.1.1 = {
 		holder = khwarezmid_2 # Malikshah
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7080_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_mangyshlak
+			contract_group = tributary_nomadic
+		}
 	}
 	1185.9.1 = {
 		holder = 302634	#fictional Alptigin Mangyt
@@ -133,9 +160,27 @@ c_fort_aleksandrovkiy = {
 	}
 	
 	#1055 : end of Oghuz il
+	867.1.1 = {
+		holder = herder_tributary_7081_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_mangyshlak
+			contract_group = tributary_nomadic
+		}
+	}
 	1055.1.2 = {
 		holder = 302629	#fictional Korkut Mangyt
 		liege = 0
+	}
+	1066.9.15 = {
+		holder = herder_tributary_7081_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_mangyshlak
+			contract_group = tributary_nomadic
+		}
 	}
 	1093.10.30 = {
 		holder = 302631	#fictional Mursel Mangyt
@@ -148,6 +193,15 @@ c_fort_aleksandrovkiy = {
 	}
 	1178.1.1 = {
 		holder = khwarezmid_2 # Malikshah
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7081_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_mangyshlak
+			contract_group = tributary_nomadic
+		}
 	}
 	1185.9.1 = {
 		holder = 302634	#fictional Alptigin Mangyt
@@ -226,6 +280,15 @@ c_koizak = {
 	}
 	
 	#1055 : end of Oghuz il
+	867.1.1 = {
+		holder = herder_tributary_7079_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_buzachi
+			contract_group = tributary_nomadic
+		}
+	}
 	1055.1.2 = {
 		holder = fictional_turkish_29	#fictional herder
 		liege = 0
@@ -243,6 +306,15 @@ c_koizak = {
 	}
 	1178.1.1 = {
 		holder = khwarezmid_2 # Malikshah
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7079_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_buzachi
+			contract_group = tributary_nomadic
+		}
 	}
 	1185.9.1 = {
 		holder = 302634	#fictional Alptigin Mangyt
@@ -390,6 +462,15 @@ c_sumbe = {
 	1060.1.2 = {
 		holder = fictional_turkish_14	#fic to have more chars and avoid domain overlimit
 	}
+	1066.9.15 = {
+		holder = herder_tributary_7086_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_bekdas
+			contract_group = tributary_nomadic
+		}
+	}
 	1093.10.30 = {
 		holder = 302631	#fictional Mursel Mangyt
 	}
@@ -404,6 +485,15 @@ c_sumbe = {
 	}
 	1178.1.1 = {
 		holder = khwarezmid_2 # Malikshah
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7086_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_bekdas
+			contract_group = tributary_nomadic
+		}
 	}
 	1185.9.1 = {
 		holder = 302634	#fictional Alptigin Mangyt
@@ -533,9 +623,27 @@ c_busaga = {
 	}
 	
 	#1055 : end of Oghuz il
+	867.1.1 = {
+		holder = herder_tributary_7082_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_qaraustyurt
+			contract_group = tributary_nomadic
+		}
+	}
 	1055.1.2 = {
 		holder = 302629	#fictional Korkut Mangyt
 		liege = 0
+	}
+	1066.9.15 = {
+		holder = herder_tributary_7082_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_qaraustyurt
+			contract_group = tributary_nomadic
+		}
 	}
 	1093.10.30 = {
 		holder = 302631	#fictional Mursel Mangyt
@@ -548,6 +656,15 @@ c_busaga = {
 	}
 	1178.1.1 = {
 		holder = khwarezmid_2 # Malikshah
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7082_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_qaraustyurt
+			contract_group = tributary_nomadic
+		}
 	}
 	1185.9.1 = {
 		holder = 302634	#fictional Alptigin Mangyt
@@ -689,6 +806,15 @@ c_azgyl = {
 	}
 	
 	#1050 - Desht-i-Kipchak / Cumania
+	867.1.1 = {
+		holder = herder_tributary_7066_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_qoshagyl
+			contract_group = tributary_nomadic
+		}
+	}
 	1060.1.1 = {
 		holder = fictional_turkish_15	#fic to have more chars and avoid domain overlimit
 		government = herder_government
@@ -699,6 +825,15 @@ c_azgyl = {
 	1178.1.1 = {
 		holder = khwarezmid_3 # Toghan-Toghdi
 		government = nomad_government
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7066_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_qoshagyl
+			contract_group = tributary_nomadic
+		}
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -740,6 +875,15 @@ c_kumstan = {
 	}
 	
 	#1050 - Desht-i-Kipchak / Cumania
+	867.1.1 = {
+		holder = herder_tributary_7072_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_qoshagyl
+			contract_group = tributary_nomadic
+		}
+	}
 	1060.1.1 = {
 		holder = fictional_turkish_15	#fic to have more chars and avoid domain overlimit
 		government = herder_government
@@ -750,6 +894,15 @@ c_kumstan = {
 	1178.1.1 = {
 		holder = khwarezmid_3 # Toghan-Toghdi
 		government = nomad_government
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7072_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_qoshagyl
+			contract_group = tributary_nomadic
+		}
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -842,6 +995,15 @@ c_beyneu = {
 	}
 	
 	#1050 - Desht-i-Kipchak / Cumania
+	867.1.1 = {
+		holder = herder_tributary_7074_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_tengiz
+			contract_group = tributary_nomadic
+		}
+	}
 	1060.1.1 = {
 		holder = fictional_turkish_28	#fictional herder
 		liege = k_caspian_steppe
@@ -853,6 +1015,15 @@ c_beyneu = {
 		holder = fictional_turkish_26 # fictional herder
 		government = nomad_government
 		liege = d_jemba
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7074_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_tengiz
+			contract_group = tributary_nomadic
+		}
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -960,6 +1131,15 @@ c_issenjau = {
 		government = nomad_government
 		liege = d_jemba
 	}
+	1178.10.1 = {
+		holder = herder_tributary_7067_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_akkityk
+			contract_group = tributary_nomadic
+		}
+	}
 	1200.1.1 = {
 		holder = 93052
 	}
@@ -1051,16 +1231,43 @@ c_kashkarata = {
 	}
 	
 	#1050 - Desht-i-Kipchak / Cumania
+	867.1.1 = {
+		holder = herder_tributary_7093_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_namastau
+			contract_group = tributary_nomadic
+		}
+	}
 	1063.1.1 = {
 		holder = fictional_turkish_17	#fic to have more chars and avoid domain overlimit
 		liege = k_caspian_steppe
 	}
 	
 	#1178
+	1066.9.15 = {
+		holder = herder_tributary_7093_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_namastau
+			contract_group = tributary_nomadic
+		}
+	}
 	1178.1.1 = {
 		holder = fictional_turkish_25 # fictional nomad
 		government = nomad_government
 		liege = d_jemba
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7093_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_namastau
+			contract_group = tributary_nomadic
+		}
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -1206,16 +1413,43 @@ c_sam = {
 	}
 	
 	#1050 - Desht-i-Kipchak / Cumania
+	867.1.1 = {
+		holder = herder_tributary_7075_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_churuk
+			contract_group = tributary_nomadic
+		}
+	}
 	1055.1.1 = {
 		holder = fictional_turkish_16	#fic to have more chars and avoid domain overlimit
 		liege = k_caspian_steppe
 	}
 	
 	#1178
+	1066.9.15 = {
+		holder = herder_tributary_7075_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_churuk
+			contract_group = tributary_nomadic
+		}
+	}
 	1178.1.1 = {
 		holder = fictional_turkish_26 # fictional herder
 		government = nomad_government
 		liege = d_jemba
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7075_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_churuk
+			contract_group = tributary_nomadic
+		}
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -1319,12 +1553,39 @@ c_kazalinsk = {
 	}
 	
 	#1066 start
+	867.1.1 = {
+		holder = herder_tributary_7110_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yangikent
+			contract_group = tributary_nomadic
+		}
+	}
 	1066.1.1 = {
 		holder = 93087
 		liege = 0
 	}
+	1066.9.15 = {
+		holder = herder_tributary_7110_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yangikent
+			contract_group = tributary_nomadic
+		}
+	}
 	1178.1.1 = {
 		holder = 93052 # Muhammed
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7110_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yangikent
+			contract_group = tributary_nomadic
+		}
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -1364,12 +1625,39 @@ c_buzai = {
 	}
 	
 	#1066 start
+	867.1.1 = {
+		holder = herder_tributary_7114_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yangikent
+			contract_group = tributary_nomadic
+		}
+	}
 	1066.1.1 = {
 		holder = 93087
 		liege = 0
 	}
+	1066.9.15 = {
+		holder = herder_tributary_7114_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yangikent
+			contract_group = tributary_nomadic
+		}
+	}
 	1178.1.1 = {
 		holder = 93052 # Muhammed
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7114_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yangikent
+			contract_group = tributary_nomadic
+		}
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -1409,12 +1697,39 @@ c_koskul = {
 	}
 	
 	#1066 start
+	867.1.1 = {
+		holder = herder_tributary_7115_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yangikent
+			contract_group = tributary_nomadic
+		}
+	}
 	1066.1.1 = {
 		holder = 93087
 		liege = 0
 	}
+	1066.9.15 = {
+		holder = herder_tributary_7115_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yangikent
+			contract_group = tributary_nomadic
+		}
+	}
 	1178.1.1 = {
 		holder = 93052 # Muhammed
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7115_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yangikent
+			contract_group = tributary_nomadic
+		}
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -1519,6 +1834,15 @@ c_dzangent = {
 	}
 	
 	#1050 - Desht-i-Kipchak / Cumania
+	867.1.1 = {
+		holder = herder_tributary_7109_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_raimskoe
+			contract_group = tributary_nomadic
+		}
+	}
 	1065.1.1 = {
 		holder = fictional_turkish_20	#fic to have more chars and avoid domain overlimit
 		liege = k_caspian_steppe
@@ -1538,11 +1862,29 @@ c_dzangent = {
 	#}
 	
 	#1178
+	1066.9.15 = {
+		holder = herder_tributary_7109_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_raimskoe
+			contract_group = tributary_nomadic
+		}
+	}
 	1172.3.1 = {
 		holder = 230000
 	}
 	1178.1.1 = {
 		holder = 93052 # Muhammed
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7109_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_raimskoe
+			contract_group = tributary_nomadic
+		}
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -1748,9 +2090,27 @@ c_kulandy = {
 	}
 	
 	#1055 - End of Oghuz il
+	867.1.1 = {
+		holder = herder_tributary_7091_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_aralkizil
+			contract_group = tributary_nomadic
+		}
+	}
 	1055.1.2 = {
 		holder = 302636	#fictional Afsin Aiytid
 		liege = 0
+	}
+	1066.9.15 = {
+		holder = herder_tributary_7091_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_aralkizil
+			contract_group = tributary_nomadic
+		}
 	}
 	1096.12.21 = {
 		holder = 302637	#fictional Dogukan Aiytid
@@ -1766,6 +2126,15 @@ c_kulandy = {
 	}
 	1178.1.1 = {
 		holder = 93052 # Muhammed
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7091_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_aralkizil
+			contract_group = tributary_nomadic
+		}
 	}
 	1195.4.9 = {
 		holder = 302641	#fictional Inal Aiytid
@@ -1795,9 +2164,27 @@ c_kugaral = {
 	}
 	
 	#1055 - End of Oghuz il
+	867.1.1 = {
+		holder = herder_tributary_7092_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_aralkizil
+			contract_group = tributary_nomadic
+		}
+	}
 	1055.1.2 = {
 		holder = 302636	#fictional Afsin Aiytid
 		liege = 0
+	}
+	1066.9.15 = {
+		holder = herder_tributary_7092_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_aralkizil
+			contract_group = tributary_nomadic
+		}
 	}
 	1096.12.21 = {
 		holder = 302637	#fictional Dogukan Aiytid
@@ -1813,6 +2200,15 @@ c_kugaral = {
 	}
 	1178.1.1 = {
 		holder = 93052 # Muhammed
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7092_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_aralkizil
+			contract_group = tributary_nomadic
+		}
 	}
 	1195.4.9 = {
 		holder = 302641	#fictional Inal Aiytid
@@ -1909,10 +2305,28 @@ c_irgis = {
 	}
 	
 	#1178
+	1066.9.15 = {
+		holder = herder_tributary_7100_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_terekli
+			contract_group = tributary_nomadic
+		}
+	}
 	1178.1.1 = {
 		holder = fictional_kipchaks_24 # fictional herder Tetr
 		liege = d_barsuki
 		government = nomad_government
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7100_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_terekli
+			contract_group = tributary_nomadic
+		}
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -2014,10 +2428,28 @@ c_jelavi = {
 	}
 	
 	#1178
+	1066.9.15 = {
+		holder = herder_tributary_7101_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_airyuk
+			contract_group = tributary_nomadic
+		}
+	}
 	1178.1.1 = {
 		holder = fictional_kipchaks_30 # fictional herder Ituk
 		liege = d_barsuki
 		government = nomad_government
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7101_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_airyuk
+			contract_group = tributary_nomadic
+		}
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -2169,10 +2601,28 @@ c_emba = {
 	}
 	
 	#1178
+	1066.9.15 = {
+		holder = herder_tributary_7095_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_jamantau
+			contract_group = tributary_nomadic
+		}
+	}
 	1178.1.1 = {
 		holder = fictional_kipchaks_30 # fictional herder Ituk
 		liege = d_barsuki
 		government = nomad_government
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7095_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_jamantau
+			contract_group = tributary_nomadic
+		}
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -2330,6 +2780,15 @@ c_chubar = {
 	}
 	
 	#1050 - Desht-i-Kipchak / Cumania
+	867.1.1 = {
+		holder = herder_tributary_7106_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_chalkar
+			contract_group = tributary_nomadic
+		}
+	}
 	1054.1.1 = {
 		holder = fictional_turkish_19	#fic to have more chars and avoid domain overlimit
 		liege = k_caspian_steppe
@@ -2343,10 +2802,28 @@ c_chubar = {
 	#}
 	
 	#1178
+	1066.9.15 = {
+		holder = herder_tributary_7106_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_chalkar
+			contract_group = tributary_nomadic
+		}
+	}
 	1178.1.1 = {
 		holder = fictional_kipchaks_24 # fictional herder Tetr
 		liege = d_barsuki
 		government = nomad_government
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7106_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_chalkar
+			contract_group = tributary_nomadic
+		}
 	}
 	1200.1.1 = {
 		holder = 93052

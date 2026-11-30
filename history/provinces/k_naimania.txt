@@ -22,7 +22,7 @@
 	culture = kerait
 	rite = tengri_pagan
 	#Provincial district
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
 	}
@@ -33,7 +33,7 @@
 	culture = kerait
 	rite = tengri_pagan
 	#Local settlement
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
 	}
@@ -44,7 +44,7 @@
 	culture = kerait
 	rite = tengri_pagan
 	#Named after local lake
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
 	}
@@ -67,7 +67,7 @@
 	culture = kerait
 	rite = tengri_pagan
 	#Named after local lake
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
 	}
@@ -78,7 +78,7 @@
 	culture = kerait
 	rite = tengri_pagan
 	#Named after local mountain
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
 	}
@@ -104,9 +104,12 @@
 	culture = kerait
 	rite = tengri_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ####b_orog
@@ -115,9 +118,12 @@
 	culture = kerait
 	rite = tengri_pagan
 	#Named after local lake
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ###c_bombogor
@@ -138,7 +144,7 @@
 	culture = kerait
 	rite = tengri_pagan
 	#Named after local lake
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
 	}
@@ -149,7 +155,7 @@
 	culture = kerait
 	rite = tengri_pagan
 	#Named after local lake
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
 	}
@@ -177,9 +183,12 @@
 	culture = kerait
 	rite = tengri_pagan
 	#Named after local lake
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ####b_taigan
@@ -188,9 +197,12 @@
 	culture = kerait
 	rite = tengri_pagan
 	#Named after local lake
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ###c_gobi_gurvan_saikhan
@@ -206,14 +218,14 @@
 	# culture/faith/rite copied from the capital of c_gobi_gurvan_saikhan (barony became its own county)
 	culture = kerait
 	rite = nestorian
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 }
 ####b_gobi_khatan_suudal
 12561 = { #GOBI_KHATAN_SUUDAL
 	# culture/faith/rite copied from the capital of c_gobi_gurvan_saikhan (barony became its own county)
 	culture = kerait
 	rite = nestorian
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 }
 ##d_arkhangai
 ###c_tarvagatai
@@ -231,7 +243,7 @@
 	culture = mongol
 	rite = tengri_pagan
 	#Provincial district
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ####b_tariat
 7582 = { #TARIAT
@@ -239,7 +251,7 @@
 	culture = mongol
 	rite = tengri_pagan
 	#Named after local lake
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ###c_oigon
 ####b_oigon
@@ -256,7 +268,7 @@
 	culture = mongol
 	rite = tengri_pagan
 	#Named after local mountain
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ###c_telmen
 ####b_telmen
@@ -276,7 +288,10 @@
 	culture = mongol
 	rite = tengri_pagan
 	#Provincial district
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ##d_zavkhan
 ###c_uliastai
@@ -297,7 +312,10 @@
 	culture = mongol
 	rite = tengri_pagan
 	#Named after local lake
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
 }
 ####b_otgontenger
 7580 = { #OTGONTENGER
@@ -305,7 +323,10 @@
 	culture = mongol
 	rite = tengri_pagan
 	#Named after local mountain
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
 }
 ##d_khovsgol
 ###c_darkhad_valley
@@ -323,7 +344,7 @@
 	culture = oirat
 	rite = tengri_pagan
 	#Named after local mountain
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ####b_tsagaanuur
 1455 = { #TSAGAANUUR
@@ -331,7 +352,7 @@
 	culture = oirat
 	rite = tengri_pagan
 	#Named after local lake
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ###c_tomorbulag
 ####b_tomorbulag
@@ -354,7 +375,13 @@
 	culture = oirat
 	rite = tengri_pagan
 	#Entirely fictional
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ####b_sangiin_dalai
 7584 = { #SANGIIN_DALAI
@@ -362,7 +389,13 @@
 	culture = oirat
 	rite = tengri_pagan
 	#Named after local lake
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ###c_ulantaiga
 ####b_dood_tsagaan_nuur
@@ -379,7 +412,7 @@
 	culture = oirat
 	rite = tengri_pagan
 	#Named after local mountain
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ##d_gobi_altai
 ###c_tseel
@@ -400,7 +433,7 @@
 	culture = naiman
 	rite = tengri_pagan
 	#Named after local mountain
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
 	}
@@ -411,7 +444,7 @@
 	culture = naiman
 	rite = tengri_pagan
 	#Named after local mountain
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
 	}
@@ -437,9 +470,12 @@
 	culture = naiman
 	rite = tengri_pagan
 	#Named after local mountain
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ###c_zarman
@@ -460,7 +496,7 @@
 	culture = naiman
 	rite = tengri_pagan
 	#Named after local mountain
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
 	}
@@ -470,7 +506,7 @@
 	# culture/faith/rite copied from the capital of c_zarman (barony became its own county)
 	culture = naiman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
 	}
@@ -494,7 +530,10 @@
 	culture = mongol
 	rite = tengri_pagan
 	#Named after local mountain
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ####b_khan_huhiin
 7604 = { #KHAN_HUHIIN
@@ -502,7 +541,10 @@
 	culture = mongol
 	rite = tengri_pagan
 	#Named after local mountain
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ###c_ulaangom
 ####b_ulaangom
@@ -522,7 +564,7 @@
 	culture = naiman
 	rite = tengri_pagan
 	#Named after local mountain
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
 	}
@@ -533,7 +575,7 @@
 	culture = naiman
 	rite = tengri_pagan
 	#Named after local lake
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
 	}
@@ -562,7 +604,10 @@
 	culture = mongol
 	rite = tengri_pagan
 	#Named after local lake
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
 }
 ####b_altan_els
 7602 = { #ALTAN_ELS
@@ -570,7 +615,10 @@
 	culture = mongol
 	rite = tengri_pagan
 	#Named after local desert
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
 }
 ##d_zavkhan
 ###c_urgamal
@@ -594,7 +642,13 @@
 	culture = mongol
 	rite = tengri_pagan
 	#Provincial district
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ####b_setsen_sart
 7607 = { #SETSEN_SART
@@ -602,7 +656,13 @@
 	culture = mongol
 	rite = tengri_pagan
 	#Named after local mountain
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ###c_khar_us
 ####b_khar_us
@@ -622,7 +682,7 @@
 	culture = naiman
 	rite = tengri_pagan
 	#Named after local lake
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
 	}
@@ -633,7 +693,7 @@
 	culture = naiman
 	rite = tengri_pagan
 	#Named after local desert
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
 	}
@@ -657,7 +717,7 @@
 	culture = naiman
 	rite = tengri_pagan
 	#Named after local mountain
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
 	}
@@ -668,7 +728,7 @@
 	culture = naiman
 	rite = tengri_pagan
 	#Named after local mountain
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
 	}
@@ -697,9 +757,15 @@
 	culture = naiman
 	rite = tengri_pagan
 	#Named after local lakes
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
+	}
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ####b_munkh_khairkhan
@@ -708,8 +774,14 @@
 	culture = naiman
 	rite = tengri_pagan
 	#Named after local mountain
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1020.1.2 = {
 		rite = nestorian
+	}
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }

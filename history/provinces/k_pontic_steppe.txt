@@ -30,10 +30,13 @@
 	# culture/faith/rite copied from the capital of c_ladyzyn (barony became its own county)
 	culture = mogyer
 	rite = magyar_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	895.1.2 = {
 		culture = pecheneg
 		rite = tengri_pagan
+	}
+	1178.10.1 = {
+		holding = tribal_holding
 	}
 }
 ####b_liubashivka
@@ -41,10 +44,13 @@
 	# culture/faith/rite copied from the capital of c_ladyzyn (barony became its own county)
 	culture = mogyer
 	rite = magyar_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	895.1.2 = {
 		culture = pecheneg
 		rite = tengri_pagan
+	}
+	1178.10.1 = {
+		holding = tribal_holding
 	}
 }
 ###c_uman
@@ -86,10 +92,16 @@
 	# culture/faith/rite copied from the capital of c_uman (barony became its own county)
 	culture = mogyer
 	rite = magyar_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	895.1.2 = {
 		culture = pecheneg
 		rite = tengri_pagan
+	}
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = tribal_holding
 	}
 }
 ####b_uman
@@ -97,10 +109,16 @@
 	# culture/faith/rite copied from the capital of c_uman (barony became its own county)
 	culture = mogyer
 	rite = magyar_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	895.1.2 = {
 		culture = pecheneg
 		rite = tengri_pagan
+	}
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = tribal_holding
 	}
 }
 ###c_cherkassy
@@ -133,10 +151,13 @@
 	# culture/faith/rite copied from the capital of c_cherkassy (barony became its own county)
 	culture = mogyer
 	rite = magyar_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	895.1.2 = {
 		culture = pecheneg
 		rite = tengri_pagan
+	}
+	1178.10.1 = {
+		holding = tribal_holding
 	}
 }
 ####b_kashan
@@ -144,10 +165,13 @@
 	# culture/faith/rite copied from the capital of c_cherkassy (barony became its own county)
 	culture = mogyer
 	rite = magyar_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	895.1.2 = {
 		culture = pecheneg
 		rite = tengri_pagan
+	}
+	1178.10.1 = {
+		holding = tribal_holding
 	}
 }
 ####b_pervomaisk
@@ -155,10 +179,13 @@
 	# culture/faith/rite copied from the capital of c_cherkassy (barony became its own county)
 	culture = mogyer
 	rite = magyar_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	895.1.2 = {
 		culture = pecheneg
 		rite = tengri_pagan
+	}
+	1178.10.1 = {
+		holding = tribal_holding
 	}
 }
 ###c_dnipro
@@ -197,10 +224,13 @@
 	# culture/faith/rite copied from the capital of c_dnipro (barony became its own county)
 	culture = mogyer
 	rite = magyar_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	895.1.2 = {
 		culture = pecheneg
 		rite = tengri_pagan
+	}
+	1178.10.1 = {
+		holding = tribal_holding
 	}
 }
 ##d_kizilyedisan
@@ -236,7 +266,7 @@
 	# culture/faith/rite copied from the capital of c_odessa (barony became its own county)
 	culture = mogyer
 	rite = magyar_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	895.1.2 = {
 		culture = pecheneg
 		rite = tengri_pagan
@@ -247,7 +277,7 @@
 	# culture/faith/rite copied from the capital of c_odessa (barony became its own county)
 	culture = mogyer
 	rite = magyar_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	895.1.2 = {
 		culture = pecheneg
 		rite = tengri_pagan
@@ -326,10 +356,16 @@
 	# culture/faith/rite copied from the capital of c_kherson (barony became its own county)
 	culture = mogyer
 	rite = magyar_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	895.1.2 = {
 		culture = pecheneg
 		rite = tengri_pagan
+	}
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = tribal_holding
 	}
 }
 ####b_voznessensk
@@ -337,10 +373,16 @@
 	# culture/faith/rite copied from the capital of c_kherson (barony became its own county)
 	culture = mogyer
 	rite = magyar_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	895.1.2 = {
 		culture = pecheneg
 		rite = tengri_pagan
+	}
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = tribal_holding
 	}
 }
 ###c_lower_dniepr
@@ -379,10 +421,16 @@
 	# culture/faith/rite copied from the capital of c_lower_dniepr (barony became its own county)
 	culture = mogyer
 	rite = magyar_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	895.1.2 = {
 		culture = pecheneg
 		rite = tengri_pagan
+	}
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ##d_red_levedia
@@ -403,7 +451,7 @@
 	# culture/faith/rite copied from the capital of c_khortytsia (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
@@ -418,7 +466,7 @@
 	# culture/faith/rite copied from the capital of c_khortytsia (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
@@ -441,7 +489,7 @@
 	# culture/faith/rite copied from the capital of c_oleshye (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
@@ -452,7 +500,7 @@
 	# culture/faith/rite copied from the capital of c_oleshye (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
@@ -478,9 +526,12 @@
 	# culture/faith/rite copied from the capital of c_bakhmut (barony became its own county)
 	culture = khazar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = cuman
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ####b_volcha
@@ -488,9 +539,12 @@
 	# culture/faith/rite copied from the capital of c_bakhmut (barony became its own county)
 	culture = khazar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = cuman
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ###c_lozova
@@ -511,10 +565,13 @@
 	# culture/faith/rite copied from the capital of c_lozova (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ###c_samar
@@ -539,9 +596,15 @@
 	# culture/faith/rite copied from the capital of c_samar (barony became its own county)
 	culture = khazar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = cuman
+	}
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ####b_kharka
@@ -549,9 +612,15 @@
 	# culture/faith/rite copied from the capital of c_samar (barony became its own county)
 	culture = khazar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = cuman
+	}
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ####b_bohodukhiv
@@ -559,9 +628,15 @@
 	# culture/faith/rite copied from the capital of c_samar (barony became its own county)
 	culture = khazar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = cuman
+	}
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ##d_don_valley
@@ -582,7 +657,7 @@
 	# culture/faith/rite copied from the capital of c_golden_hills (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
@@ -598,7 +673,7 @@
 	# culture/faith/rite copied from the capital of c_golden_hills (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
@@ -623,9 +698,12 @@
 	# culture/faith/rite copied from the capital of c_kazanskaya (barony became its own county)
 	culture = khazar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = cuman
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ###c_millerovo
@@ -648,10 +726,13 @@
 	# culture/faith/rite copied from the capital of c_millerovo (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = cuman
 		rite = tengri_pagan
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ###c_sarysyn
@@ -687,7 +768,7 @@
 	# culture/faith/rite copied from the capital of c_sarysyn (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = mordvin
 		rite = finnish_pagan
@@ -702,7 +783,7 @@
 	# culture/faith/rite copied from the capital of c_sarysyn (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = mordvin
 		rite = finnish_pagan
@@ -717,7 +798,7 @@
 	# culture/faith/rite copied from the capital of c_sarysyn (barony became its own county)
 	culture = khazar
 	rite = kabarism
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		culture = mordvin
 		rite = finnish_pagan
@@ -750,9 +831,12 @@
 	# culture/faith/rite copied from the capital of c_tana (barony became its own county)
 	culture = khazar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = cuman
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ###c_kuzeytorg
@@ -777,9 +861,12 @@
 	# culture/faith/rite copied from the capital of c_kuzeytorg (barony became its own county)
 	culture = khazar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = cuman
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ##d_crimea
@@ -1046,7 +1133,7 @@
 	# culture/faith/rite copied from the capital of c_kalos_limen (barony became its own county)
 	culture = khazar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	#holding = city_holding
 	1000.1.2 = {
 		culture = cuman
@@ -1069,7 +1156,7 @@
 	# culture/faith/rite copied from the capital of c_perekop (barony became its own county)
 	culture = khazar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = cuman
 	}
@@ -1079,7 +1166,7 @@
 	# culture/faith/rite copied from the capital of c_perekop (barony became its own county)
 	culture = khazar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = cuman
 	}

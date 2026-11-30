@@ -76,7 +76,7 @@
 	# culture/faith/rite copied from the capital of c_bolghar (barony became its own county)
 	culture = bolghar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	922.1.1 = {
 		holding = castle_holding
@@ -171,7 +171,7 @@
 	# culture/faith/rite copied from the capital of c_bolghar (barony became its own county)
 	culture = bolghar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	922.1.2 = {
 		rite = hanafi
@@ -254,7 +254,7 @@
 	# culture/faith/rite copied from the capital of c_ashli (barony became its own county)
 	culture = bolghar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	922.1.2 = {
 		rite = hanafi
@@ -276,7 +276,7 @@
 	# culture/faith/rite copied from the capital of c_ashli (barony became its own county)
 	culture = bolghar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	922.1.2 = {
 		rite = hanafi
@@ -421,7 +421,7 @@
 	# culture/faith/rite copied from the capital of c_karabolam (barony became its own county)
 	culture = bolghar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	922.1.2 = {
 		rite = hanafi
@@ -447,9 +447,12 @@
 	# culture/faith/rite copied from the capital of c_karabolam (barony became its own county)
 	culture = bolghar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	922.1.2 = {
 		rite = hanafi
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 }
 ###c_samar_VB
@@ -523,9 +526,12 @@
 	# culture/faith/rite copied from the capital of c_samar_VB (barony became its own county)
 	culture = bolghar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	922.1.2 = {
 		rite = hanafi
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 }
 ####b_neftegorsk
@@ -533,9 +539,12 @@
 	# culture/faith/rite copied from the capital of c_samar_VB (barony became its own county)
 	culture = bolghar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	922.1.2 = {
 		rite = hanafi
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 }
 ####b_buzuluk
@@ -543,9 +552,12 @@
 	# culture/faith/rite copied from the capital of c_samar_VB (barony became its own county)
 	culture = bolghar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	922.1.2 = {
 		rite = hanafi
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 }
 ##d_kazan
@@ -618,7 +630,7 @@
 	# culture/faith/rite copied from the capital of c_kazan (barony became its own county)
 	culture = mari
 	rite = finnish_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	965.1.2 = {
 		culture = bolghar
@@ -643,10 +655,13 @@
 	# culture/faith/rite copied from the capital of c_kazan (barony became its own county)
 	culture = mari
 	rite = finnish_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	965.1.2 = {
 		culture = bolghar
 		rite = hanafi
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 }
 ###c_mamadych
@@ -708,10 +723,13 @@
 	# culture/faith/rite copied from the capital of c_mamadych (barony became its own county)
 	culture = mari
 	rite = finnish_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	965.1.2 = {
 		culture = bolghar
 		rite = hanafi
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 }
 ###c_yoshkar-ola
@@ -877,7 +895,7 @@
 	# culture/faith/rite copied from the capital of c_elabuga (barony became its own county)
 	culture = komi
 	rite = finnish_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	965.1.2 = {
 		culture = bolghar
 		rite = hanafi
@@ -888,7 +906,7 @@
 	# culture/faith/rite copied from the capital of c_elabuga (barony became its own county)
 	culture = komi
 	rite = finnish_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	965.1.2 = {
 		culture = bolghar
 		rite = hanafi
@@ -899,7 +917,7 @@
 	# culture/faith/rite copied from the capital of c_elabuga (barony became its own county)
 	culture = komi
 	rite = finnish_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	965.1.2 = {
 		culture = bolghar
 		rite = hanafi
@@ -934,7 +952,7 @@
 	# culture/faith/rite copied from the capital of c_jalmat (barony became its own county)
 	culture = bolghar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	922.1.2 = {
 		rite = hanafi
 	}
@@ -944,7 +962,7 @@
 	# culture/faith/rite copied from the capital of c_jalmat (barony became its own county)
 	culture = bolghar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	922.1.2 = {
 		rite = hanafi
 	}
@@ -954,7 +972,7 @@
 	# culture/faith/rite copied from the capital of c_jalmat (barony became its own county)
 	culture = bolghar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	922.1.2 = {
 		rite = hanafi
 	}
@@ -976,7 +994,7 @@
 	# culture/faith/rite copied from the capital of c_belebey (barony became its own county)
 	culture = bolghar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	922.1.2 = {
 		rite = hanafi
 	}
@@ -1001,9 +1019,12 @@
 	# culture/faith/rite copied from the capital of c_siun (barony became its own county)
 	culture = bolghar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	922.1.2 = {
 		rite = hanafi
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ##d_bugurslan
@@ -1056,7 +1077,7 @@
 	# culture/faith/rite copied from the capital of c_salavat (barony became its own county)
 	culture = bolghar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	922.1.2 = {
 		rite = hanafi
 	}
@@ -1066,7 +1087,7 @@
 	# culture/faith/rite copied from the capital of c_salavat (barony became its own county)
 	culture = bolghar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	922.1.2 = {
 		rite = hanafi
 	}
@@ -1094,9 +1115,12 @@
 	# culture/faith/rite copied from the capital of c_kumertau (barony became its own county)
 	culture = bolghar
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	922.1.2 = {
 		rite = hanafi
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ##d_martyuba
@@ -1153,14 +1177,20 @@
 	# culture/faith/rite copied from the capital of c_martyuba (barony became its own county)
 	culture = mari
 	rite = finnish_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
+	1178.10.1 = {
+		holding = castle_holding
+	}
 }
 ####b_vokhma
 5474 = { #VOKHMA (small town, mostly placeholder)
 	# culture/faith/rite copied from the capital of c_martyuba (barony became its own county)
 	culture = mari
 	rite = finnish_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
+	1178.10.1 = {
+		holding = castle_holding
+	}
 }
 ###c_cykma
 ####b_cykma
@@ -1203,12 +1233,12 @@
 	# culture/faith/rite copied from the capital of c_cykma (barony became its own county)
 	culture = mari
 	rite = finnish_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 }
 ####b_luch
 5472 = { #LUCH (small town, mostly placeholder)
 	# culture/faith/rite copied from the capital of c_cykma (barony became its own county)
 	culture = mari
 	rite = finnish_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 }

@@ -3012,8 +3012,26 @@ c_pascherty = {
 	}
 	
 	#1066
+	867.1.1 = {
+		holder = herder_tributary_5423_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_jalmat
+			contract_group = tributary_nomadic
+		}
+	}
 	1064.1.2 = {
 		holder = 302313		#fictional Telereg Jalyaman
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5423_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_jalmat
+			contract_group = tributary_nomadic
+		}
 	}
 	1102.1.2 = {
 		holder = 302314		#fictional Organa Jalyaman
@@ -3023,6 +3041,15 @@ c_pascherty = {
 	}
 	1147.1.2 = {
 		holder = 302316		#fictional Sondoke Jalyaman
+	}
+	1178.10.1 = {
+		holder = herder_tributary_5423_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_jalmat
+			contract_group = tributary_nomadic
+		}
 	}
 	1187.1.2 = {
 		holder = 302317		#fictional Labertam Jalyaman
@@ -3038,8 +3065,26 @@ c_almetyvesk = {
 	}
 	
 	#1066
+	867.1.1 = {
+		holder = herder_tributary_5425_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_jalmat
+			contract_group = tributary_nomadic
+		}
+	}
 	1064.1.2 = {
 		holder = 302313		#fictional Telereg Jalyaman
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5425_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_jalmat
+			contract_group = tributary_nomadic
+		}
 	}
 	1102.1.2 = {
 		holder = 302314		#fictional Organa Jalyaman
@@ -3049,6 +3094,15 @@ c_almetyvesk = {
 	}
 	1147.1.2 = {
 		holder = 302316		#fictional Sondoke Jalyaman
+	}
+	1178.10.1 = {
+		holder = herder_tributary_5425_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_jalmat
+			contract_group = tributary_nomadic
+		}
 	}
 	1187.1.2 = {
 		holder = 302317		#fictional Labertam Jalyaman
@@ -3064,8 +3118,26 @@ c_bugulma = {
 	}
 	
 	#1066
+	867.1.1 = {
+		holder = herder_tributary_5424_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_jalmat
+			contract_group = tributary_nomadic
+		}
+	}
 	1064.1.2 = {
 		holder = 302313		#fictional Telereg Jalyaman
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5424_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_jalmat
+			contract_group = tributary_nomadic
+		}
 	}
 	1102.1.2 = {
 		holder = 302314		#fictional Organa Jalyaman
@@ -3075,6 +3147,15 @@ c_bugulma = {
 	}
 	1147.1.2 = {
 		holder = 302316		#fictional Sondoke Jalyaman
+	}
+	1178.10.1 = {
+		holder = herder_tributary_5424_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_jalmat
+			contract_group = tributary_nomadic
+		}
 	}
 	1187.1.2 = {
 		holder = 302317		#fictional Labertam Jalyaman
@@ -3117,6 +3198,15 @@ c_achaly = {
 		holder = 302305		#Ellak Beley
 		government = nomad_government
 	}
+	867.1.1 = {
+		holder = herder_tributary_5421_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_belebey
+			contract_group = tributary_nomadic
+		}
+	}
 	903.1.2 = {
 		holder = 302306		#Shurkka Beley
 	}
@@ -3124,6 +3214,15 @@ c_achaly = {
 	#1066
 	1058.1.2 = {
 		holder = 302307		#Malamir Beley
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5421_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_belebey
+			contract_group = tributary_nomadic
+		}
 	}
 	1099.1.2 = {
 		holder = 302308		#Telec Beley
@@ -3136,6 +3235,15 @@ c_achaly = {
 	}
 	1174.1.2 = {
 		holder = 302311		#Vinekh Beley
+	}
+	1178.10.1 = {
+		holder = herder_tributary_5421_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_belebey
+			contract_group = tributary_nomadic
+		}
 	}
 }
 
@@ -3185,6 +3293,15 @@ c_menzelinsk = {
 	1058.1.2 = {
 		holder = 302307		#Malamir Beley
 	}
+	1066.9.15 = {
+		holder = herder_tributary_5419_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_siun
+			contract_group = tributary_nomadic
+		}
+	}
 	1099.1.2 = {
 		holder = 302308		#Telec Beley
 	}
@@ -3197,6 +3314,15 @@ c_menzelinsk = {
 	1174.1.2 = {
 		holder = fictional_bolghars_8		#fictional tribal
 		government = nomad_government
+	}
+	1178.10.1 = {
+		holder = herder_tributary_5419_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_siun
+			contract_group = tributary_nomadic
+		}
 	}
 }
 

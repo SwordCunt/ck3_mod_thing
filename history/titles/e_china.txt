@@ -9802,9 +9802,13 @@ c_lxj_huanzhou = {
 # c_cirlxj_dongting FORMERLY IN c_lxj_huanzhou (barony b_cirlxj_dongting became its own county; history copied from c_lxj_huanzhou)
 c_cirlxj_dongting = {
 	867.1.1 = {
-		holder = nn_qay_3
-		liege = k_raole
-		government = nomad_government
+		holder = herder_tributary_12409_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_lxj_huanzhou
+			contract_group = tributary_nomadic
+		}
 	}
 	1066.1.1 = {
 		government = steppe_admin_government
@@ -9821,9 +9825,13 @@ c_cirlxj_dongting = {
 # c_cirlxj_nanpo FORMERLY IN c_lxj_huanzhou (barony b_cirlxj_nanpo became its own county; history copied from c_lxj_huanzhou)
 c_cirlxj_nanpo = {
 	867.1.1 = {
-		holder = nn_qay_3
-		liege = k_raole
-		government = nomad_government
+		holder = herder_tributary_12410_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_lxj_huanzhou
+			contract_group = tributary_nomadic
+		}
 	}
 	1066.1.1 = {
 		government = steppe_admin_government
@@ -9858,9 +9866,13 @@ c_lxj_yuyidong = {
 # c_cirlzj_yudaokou FORMERLY IN c_lxj_yuyidong (barony b_cirlzj_yudaokou became its own county; history copied from c_lxj_yuyidong)
 c_cirlzj_yudaokou = {
 	867.1.1 = {
-		holder = nn_qay_4
-		liege = k_raole
-		government = nomad_government
+		holder = herder_tributary_12430_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_lxj_yuyidong
+			contract_group = tributary_nomadic
+		}
 	}
 	1066.1.1 = {
 		holder = khitan_magistrate_fic_25
@@ -10232,9 +10244,13 @@ c_lxj_yangchengzhou = {
 # c_cirlxj_yunyudi FORMERLY IN c_lxj_yangchengzhou (barony b_cirlxj_yunyudi became its own county; history copied from c_lxj_yangchengzhou)
 c_cirlxj_yunyudi = {
 	867.1.1 = {
-		holder = nn_qay_2
-		liege = k_raole
-		government = nomad_government
+		holder = herder_tributary_12407_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_lxj_yangchengzhou
+			contract_group = tributary_nomadic
+		}
 	}
 	1066.1.1 = {
 		holder = khitan_magistrate_fic_22
@@ -10252,9 +10268,13 @@ c_cirlxj_yunyudi = {
 # c_cirlxj_lilingtaiyi FORMERLY IN c_lxj_yangchengzhou (barony b_cirlxj_lilingtaiyi became its own county; history copied from c_lxj_yangchengzhou)
 c_cirlxj_lilingtaiyi = {
 	867.1.1 = {
-		holder = nn_qay_2
-		liege = k_raole
-		government = nomad_government
+		holder = herder_tributary_12408_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_lxj_yangchengzhou
+			contract_group = tributary_nomadic
+		}
 	}
 	1066.1.1 = {
 		holder = khitan_magistrate_fic_22
@@ -10836,8 +10856,13 @@ c_lzj_chengdexi = {
 # c_cirlzj_beian FORMERLY IN c_lzj_chengdexi (barony b_cirlzj_beian became its own county; history copied from c_lzj_chengdexi)
 c_cirlzj_beian = {
 	867.1.1 = {
-		holder = nn_qay_1
-		government = nomad_government
+		holder = herder_tributary_12429_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_lzj_chengdexi
+			contract_group = tributary_nomadic
+		}
 	}
 	1066.1.1 = {
 		holder = khitan_magistrate_fic_29
@@ -10854,8 +10879,13 @@ c_cirlzj_beian = {
 # c_cirlzj_chaolijiang FORMERLY IN c_lzj_chengdexi (barony b_cirlzj_chaolijiang became its own county; history copied from c_lzj_chengdexi)
 c_cirlzj_chaolijiang = {
 	867.1.1 = {
-		holder = nn_qay_1
-		government = nomad_government
+		holder = herder_tributary_12415_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_lzj_chengdexi
+			contract_group = tributary_nomadic
+		}
 	}
 	1066.1.1 = {
 		holder = khitan_magistrate_fic_29
@@ -10872,8 +10902,13 @@ c_cirlzj_chaolijiang = {
 # c_cirlzj_xuefang FORMERLY IN c_lzj_chengdexi (barony b_cirlzj_xuefang became its own county; history copied from c_lzj_chengdexi)
 c_cirlzj_xuefang = {
 	867.1.1 = {
-		holder = nn_qay_1
-		government = nomad_government
+		holder = herder_tributary_12416_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_lzj_chengdexi
+			contract_group = tributary_nomadic
+		}
 	}
 	1066.1.1 = {
 		holder = khitan_magistrate_fic_29
@@ -10985,8 +11020,13 @@ c_lnj_liaoxibei = {
 # c_Liao_Liping FORMERLY IN c_lnj_liaoxibei (barony b_Liao_Liping became its own county; history copied from c_lnj_liaoxibei)
 c_Liao_Liping = {
 	867.1.1 = {
-		holder = nn_yelu_saladi
-		government = nomad_government
+		holder = herder_tributary_11760_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_lnj_liaoxibei
+			contract_group = tributary_nomadic
+		}
 	}
 	1066.1.1 = {
 		holder = khitan_magistrate_fic_17
@@ -11003,8 +11043,13 @@ c_Liao_Liping = {
 # c_cirlzj_fusu FORMERLY IN c_lnj_liaoxibei (barony b_cirlzj_fusu became its own county; history copied from c_lnj_liaoxibei)
 c_cirlzj_fusu = {
 	867.1.1 = {
-		holder = nn_yelu_saladi
-		government = nomad_government
+		holder = herder_tributary_12423_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_lnj_liaoxibei
+			contract_group = tributary_nomadic
+		}
 	}
 	1066.1.1 = {
 		holder = khitan_magistrate_fic_17
@@ -11021,8 +11066,13 @@ c_cirlzj_fusu = {
 # c_Liao_Andefu FORMERLY IN c_lnj_liaoxibei (barony b_Liao_Andefu became its own county; history copied from c_lnj_liaoxibei)
 c_Liao_Andefu = {
 	867.1.1 = {
-		holder = nn_yelu_saladi
-		government = nomad_government
+		holder = herder_tributary_11775_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_lnj_liaoxibei
+			contract_group = tributary_nomadic
+		}
 	}
 	1066.1.1 = {
 		holder = khitan_magistrate_fic_17
@@ -11057,9 +11107,13 @@ c_lzj_chengde = {
 # c_cirlzj_chengde FORMERLY IN c_lzj_chengde (barony b_cirlzj_chengde became its own county; history copied from c_lzj_chengde)
 c_cirlzj_chengde = {
 	867.1.1 = {
-		holder = nn_qay_5
-		liege = k_raole
-		government = nomad_government
+		holder = herder_tributary_12426_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_lzj_chengde
+			contract_group = tributary_nomadic
+		}
 	}
 	1066.1.1 = {
 		holder = khitan_magistrate_fic_23
@@ -11076,9 +11130,13 @@ c_cirlzj_chengde = {
 # c_cirlzj_xinghua FORMERLY IN c_lzj_chengde (barony b_cirlzj_xinghua became its own county; history copied from c_lzj_chengde)
 c_cirlzj_xinghua = {
 	867.1.1 = {
-		holder = nn_qay_5
-		liege = k_raole
-		government = nomad_government
+		holder = herder_tributary_12418_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_lzj_chengde
+			contract_group = tributary_nomadic
+		}
 	}
 	1066.1.1 = {
 		holder = khitan_magistrate_fic_23
@@ -11095,9 +11153,13 @@ c_cirlzj_xinghua = {
 # c_cirlzj_qinglonghe FORMERLY IN c_lzj_chengde (barony b_cirlzj_qinglonghe became its own county; history copied from c_lzj_chengde)
 c_cirlzj_qinglonghe = {
 	867.1.1 = {
-		holder = nn_qay_5
-		liege = k_raole
-		government = nomad_government
+		holder = herder_tributary_12420_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_lzj_chengde
+			contract_group = tributary_nomadic
+		}
 	}
 	1066.1.1 = {
 		holder = khitan_magistrate_fic_23
@@ -31858,9 +31920,13 @@ c_woye = {
 c_Liao_Jianzhou = {
 
 	867.1.1 = {
-		holder = nn_yishi_1
-		government = nomad_government
-		liege = d_liaoxi
+		holder = herder_tributary_11753_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_woye
+			contract_group = tributary_nomadic
+		}
 	}
 	1066.1.1 = {
 		holder = khitan_magistrate_fic_24
@@ -31878,9 +31944,13 @@ c_Liao_Jianzhou = {
 c_Liao_Gaozhou = {
 
 	867.1.1 = {
-		holder = nn_yishi_1
-		government = nomad_government
-		liege = d_liaoxi
+		holder = herder_tributary_11718_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_woye
+			contract_group = tributary_nomadic
+		}
 	}
 	1066.1.1 = {
 		holder = khitan_magistrate_fic_24

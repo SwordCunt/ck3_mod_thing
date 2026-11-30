@@ -26,9 +26,12 @@
 	culture = kirghiz
 	rite = siberian_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = buryat
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ####b_kemchug
@@ -37,9 +40,12 @@
 	culture = kirghiz
 	rite = siberian_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = buryat
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ####b_stolby
@@ -48,9 +54,12 @@
 	culture = kirghiz
 	rite = siberian_pagan
 	#Local natural preserve
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = buryat
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ###c_mana
@@ -94,7 +103,13 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ####b_nemkina
 7740 = { #NEMKINA
@@ -102,7 +117,13 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ###c_kansk
 ####b_kansk
@@ -118,7 +139,7 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ####b_khoidkhiliin
 7743 = { #KHOIDKHILIIN
@@ -126,7 +147,7 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Entirely fictional
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ###c_tagul
 ####b_tagul
@@ -149,7 +170,13 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ####b_narsgol
 7746 = { #NARSGOL
@@ -157,7 +184,13 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Entirely fictional
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ##d_chuna_valley
 ###c_chuna
@@ -178,7 +211,10 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Entirely fictional
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
 }
 ####b_tsartsanmod
 7749 = { #TSARTSANMOD
@@ -186,7 +222,10 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Entirely fictional
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
 }
 ####b_biryusa
 7750 = { #BIRYUSA
@@ -194,7 +233,10 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
 }
 ###c_bratsk
 ####b_bratsk
@@ -216,7 +258,13 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Entirely fictional
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ####b_tsasengiin
 7752 = { #TSASENGIIN
@@ -224,7 +272,13 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Entirely fictional
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ####b_bugyntalbar
 7754 = { #BUGYNTALBAR
@@ -232,7 +286,13 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Entirely fictional
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ###c_tulun
 ####b_kaduy
@@ -248,7 +308,7 @@
 	# culture/faith/rite copied from the capital of c_tulun (barony became its own county)
 	culture = buryat
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ####b_kirei
 7757 = { #KIREI
@@ -256,7 +316,7 @@
 	culture = buryat
 	rite = tengri_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ##d_lena
 ###c_lena
@@ -274,7 +334,7 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Entirely fictional
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ####b_ichikta
 7731 = { #ICHIKTA
@@ -282,7 +342,7 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ###c_ilga
 ####b_ilim_MON
@@ -308,7 +368,10 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ####b_ivda
 7774 = { #IVDA
@@ -316,7 +379,10 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ###c_gatsuurgazar
 ####b_gatsuurgazar
@@ -339,7 +405,13 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Entirely fictional
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ##d_angara
 ###c_kitoi
@@ -360,7 +432,7 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		rite = tengri_pagan
 	}
@@ -371,7 +443,7 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		rite = tengri_pagan
 	}
@@ -394,7 +466,10 @@
 	culture = buryat
 	rite = tengri_pagan
 	#Entirely fictional
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ####b_zima_MON
 7760 = { #ZIMA_MON
@@ -402,7 +477,10 @@
 	culture = buryat
 	rite = tengri_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ###c_okangara
 ####b_okangara
@@ -419,7 +497,7 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ####b_mori_kliringiin
 7763 = { #MORI_KLIRINGIIN
@@ -427,7 +505,7 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Entirely fictional
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ###c_kada
 ####b_kada_MON
@@ -447,7 +525,10 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
 }
 ####b_kurkat
 7766 = { #KURKAT
@@ -455,5 +536,8 @@
 	culture = buryat
 	rite = siberian_pagan
 	#Named after local river
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
 }

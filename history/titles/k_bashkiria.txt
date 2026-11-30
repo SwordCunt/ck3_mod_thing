@@ -83,6 +83,15 @@ c_sim = {
 		holder = 302285		#fictional Boyan Ufaan
 		government = nomad_government
 	}
+	867.1.1 = {
+		holder = herder_tributary_5476_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_ufa
+			contract_group = tributary_nomadic
+		}
+	}
 	870.1.2 = {
 		holder = 302286		#fictional Shilki Ufaan
 	}
@@ -108,6 +117,15 @@ c_sim = {
 	1155.1.2 = {
 		holder = 302292		#fictional Uturgur Ufaan
 		government = nomad_government
+	}
+	1178.10.1 = {
+		holder = herder_tributary_5476_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_ufa
+			contract_group = tributary_nomadic
+		}
 	}
 	1183.1.2 = {
 		holder = 302293		#fictional Tingiz Ufaan
@@ -228,6 +246,15 @@ c_yeldiatzkaya = {
 		holder = 302285		#fictional Boyan Ufaan
 		government = nomad_government
 	}
+	867.1.1 = {
+		holder = herder_tributary_5477_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_birsk
+			contract_group = tributary_nomadic
+		}
+	}
 	870.1.2 = {
 		holder = 302286		#fictional Shilki Ufaan
 	}
@@ -253,6 +280,15 @@ c_yeldiatzkaya = {
 	1155.1.2 = {
 		holder = 302292		#fictional Uturgur Ufaan
 		government = nomad_government
+	}
+	1178.10.1 = {
+		holder = herder_tributary_5477_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_birsk
+			contract_group = tributary_nomadic
+		}
 	}
 	1183.1.2 = {
 		holder = 302293		#fictional Tingiz Ufaan
@@ -371,6 +407,15 @@ c_inzer = {
 		holder = 302285		#fictional Boyan Ufaan
 		government = nomad_government
 	}
+	867.1.1 = {
+		holder = herder_tributary_5478_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yanokul
+			contract_group = tributary_nomadic
+		}
+	}
 	870.1.2 = {
 		holder = 302286		#fictional Shilki Ufaan
 	}
@@ -385,6 +430,15 @@ c_inzer = {
 	1063.1.2 = {
 		holder = 302289		#fictional Okors Ufaan
 	}
+	1066.9.15 = {
+		holder = herder_tributary_5478_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yanokul
+			contract_group = tributary_nomadic
+		}
+	}
 	1106.1.2 = {
 		holder = 302290		#fictional Organ Ufaan
 	}
@@ -393,6 +447,15 @@ c_inzer = {
 	}
 	1155.1.2 = {
 		holder = 302292		#fictional Uturgur Ufaan
+	}
+	1178.10.1 = {
+		holder = herder_tributary_5478_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yanokul
+			contract_group = tributary_nomadic
+		}
 	}
 	1183.1.2 = {
 		holder = 302293		#fictional Tingiz Ufaan
@@ -511,6 +574,15 @@ c_bielaya = {
 	837.1.2 = {
 		holder = 302285		#fictional Boyan Ufaan
 		government = nomad_government
+	}
+	867.1.1 = {
+		holder = herder_tributary_5480_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_prigoro_tabynsk
+			contract_group = tributary_nomadic
+		}
 	}
 	870.1.2 = {
 		holder = 302286		#fictional Shilki Ufaan
@@ -658,6 +730,15 @@ c_kaginskoi = {
 		holder = 302285		#fictional Boyan Ufaan
 		government = nomad_government
 	}
+	867.1.1 = {
+		holder = herder_tributary_5482_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_sakmara
+			contract_group = tributary_nomadic
+		}
+	}
 	870.1.2 = {
 		holder = 302286		#fictional Shilki Ufaan
 	}
@@ -671,6 +752,15 @@ c_kaginskoi = {
 	}
 	1063.1.2 = {
 		holder = 302289		#fictional Okors Ufaan
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5482_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_sakmara
+			contract_group = tributary_nomadic
+		}
 	}
 	1106.1.2 = {
 		holder = 302290		#fictional Organ Ufaan
@@ -732,6 +822,15 @@ c_verkouralsk = {
 		holder = 302285		#fictional Boyan Ufaan
 		government = nomad_government
 	}
+	867.1.1 = {
+		holder = herder_tributary_5485_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_sakmara
+			contract_group = tributary_nomadic
+		}
+	}
 	870.1.2 = {
 		holder = 302286		#fictional Shilki Ufaan
 	}
@@ -745,6 +844,15 @@ c_verkouralsk = {
 	}
 	1063.1.2 = {
 		holder = 302289		#fictional Okors Ufaan
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5485_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_sakmara
+			contract_group = tributary_nomadic
+		}
 	}
 	1106.1.2 = {
 		holder = 302290		#fictional Organ Ufaan
@@ -806,6 +914,15 @@ c_yuldybayevo = {
 		holder = 302285		#fictional Boyan Ufaan
 		government = nomad_government
 	}
+	867.1.1 = {
+		holder = herder_tributary_5484_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_sakmara
+			contract_group = tributary_nomadic
+		}
+	}
 	870.1.2 = {
 		holder = 302286		#fictional Shilki Ufaan
 	}
@@ -819,6 +936,15 @@ c_yuldybayevo = {
 	}
 	1063.1.2 = {
 		holder = 302289		#fictional Okors Ufaan
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5484_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_sakmara
+			contract_group = tributary_nomadic
+		}
 	}
 	1106.1.2 = {
 		holder = 302290		#fictional Organ Ufaan
@@ -943,6 +1069,15 @@ c_arti = {
 		holder = 302294		#fictional Sarica Oralai
 		government = nomad_government
 	}
+	867.1.1 = {
+		holder = herder_tributary_5496_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_uraltau
+			contract_group = tributary_nomadic
+		}
+	}
 	902.1.2 = {
 		holder = 302295		#fictional Lärkka Oralai
 	}
@@ -950,6 +1085,15 @@ c_arti = {
 	#1066
 	1065.1.1 = {
 		holder = 302296		#fictional Çilen Oralai
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5496_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_uraltau
+			contract_group = tributary_nomadic
+		}
 	}
 	1111.1.1 = {
 		holder = 302297		#fictional Kurt Oralai
@@ -1006,6 +1150,15 @@ c_yamantau = {
 		holder = 302294		#fictional Sarica Oralai
 		government = nomad_government
 	}
+	867.1.1 = {
+		holder = herder_tributary_5495_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_uraltau
+			contract_group = tributary_nomadic
+		}
+	}
 	902.1.2 = {
 		holder = 302295		#fictional Lärkka Oralai
 	}
@@ -1013,6 +1166,15 @@ c_yamantau = {
 	#1066
 	1065.1.1 = {
 		holder = 302296		#fictional Çilen Oralai
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5495_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_uraltau
+			contract_group = tributary_nomadic
+		}
 	}
 	1111.1.1 = {
 		holder = 302297		#fictional Kurt Oralai
@@ -1131,6 +1293,15 @@ c_parizh = {
 		holder = 302294		#fictional Sarica Oralai
 		government = nomad_government
 	}
+	867.1.1 = {
+		holder = herder_tributary_5493_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_duvan
+			contract_group = tributary_nomadic
+		}
+	}
 	902.1.2 = {
 		holder = 302295		#fictional Lärkka Oralai
 	}
@@ -1138,6 +1309,15 @@ c_parizh = {
 	#1066
 	1065.1.1 = {
 		holder = 302296		#fictional Çilen Oralai
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5493_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_duvan
+			contract_group = tributary_nomadic
+		}
 	}
 	1111.1.1 = {
 		holder = 302297		#fictional Kurt Oralai
@@ -1257,6 +1437,15 @@ c_revda = {
 		holder = 302294		#fictional Sarica Oralai
 		government = nomad_government
 	}
+	867.1.1 = {
+		holder = herder_tributary_5491_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_karabash
+			contract_group = tributary_nomadic
+		}
+	}
 	902.1.2 = {
 		holder = 302295		#fictional Lärkka Oralai
 	}
@@ -1264,6 +1453,15 @@ c_revda = {
 	#1066
 	1065.1.1 = {
 		holder = 302296		#fictional Çilen Oralai
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5491_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_karabash
+			contract_group = tributary_nomadic
+		}
 	}
 	1111.1.1 = {
 		holder = 302297		#fictional Kurt Oralai
@@ -1320,6 +1518,15 @@ c_zlatoust = {
 		holder = 302294		#fictional Sarica Oralai
 		government = nomad_government
 	}
+	867.1.1 = {
+		holder = herder_tributary_5492_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_karabash
+			contract_group = tributary_nomadic
+		}
+	}
 	902.1.2 = {
 		holder = 302295		#fictional Lärkka Oralai
 	}
@@ -1327,6 +1534,15 @@ c_zlatoust = {
 	#1066
 	1065.1.1 = {
 		holder = 302296		#fictional Çilen Oralai
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5492_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_karabash
+			contract_group = tributary_nomadic
+		}
 	}
 	1111.1.1 = {
 		holder = 302297		#fictional Kurt Oralai
@@ -1456,6 +1672,15 @@ c_yumanova = {
 	1065.1.1 = {
 		holder = 302296		#fictional Çilen Oralai
 	}
+	1066.9.15 = {
+		holder = herder_tributary_5486_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_uiska
+			contract_group = tributary_nomadic
+		}
+	}
 	1111.1.1 = {
 		holder = 302297		#fictional Kurt Oralai
 	}
@@ -1519,6 +1744,15 @@ c_satka = {
 	#1066
 	1065.1.1 = {
 		holder = 302296		#fictional Çilen Oralai
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5488_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_uiska
+			contract_group = tributary_nomadic
+		}
 	}
 	1111.1.1 = {
 		holder = 302297		#fictional Kurt Oralai
@@ -1635,8 +1869,26 @@ c_alapaevsk = {
 	}
 	
 	#1066
+	867.1.1 = {
+		holder = herder_tributary_5520_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yekaterinburg
+			contract_group = tributary_nomadic
+		}
+	}
 	1065.1.1 = {
 		holder = 302301		#fictional Paväl Mugelid
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5520_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yekaterinburg
+			contract_group = tributary_nomadic
+		}
 	}
 	1109.1.1 = {
 		holder = 302302		#fictional Tiradin Mugelid
@@ -1649,6 +1901,15 @@ c_alapaevsk = {
 	}
 	
 	#Mongols
+	1178.10.1 = {
+		holder = herder_tributary_5520_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yekaterinburg
+			contract_group = tributary_nomadic
+		}
+	}
 	1236.1.2= {
 		liege="e_golden_horde"
 	holder=34911
@@ -1693,8 +1954,26 @@ c_irbit = {
 	}
 	
 	#1066
+	867.1.1 = {
+		holder = herder_tributary_5521_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yekaterinburg
+			contract_group = tributary_nomadic
+		}
+	}
 	1065.1.1 = {
 		holder = 302301		#fictional Paväl Mugelid
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5521_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yekaterinburg
+			contract_group = tributary_nomadic
+		}
 	}
 	1109.1.1 = {
 		holder = 302302		#fictional Tiradin Mugelid
@@ -1707,6 +1986,15 @@ c_irbit = {
 	}
 	
 	#Mongols
+	1178.10.1 = {
+		holder = herder_tributary_5521_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yekaterinburg
+			contract_group = tributary_nomadic
+		}
+	}
 	1236.1.2= {
 		liege="e_golden_horde"
 	holder=34911
@@ -1751,8 +2039,26 @@ c_kamychlov = {
 	}
 	
 	#1066
+	867.1.1 = {
+		holder = herder_tributary_5522_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yekaterinburg
+			contract_group = tributary_nomadic
+		}
+	}
 	1065.1.1 = {
 		holder = 302301		#fictional Paväl Mugelid
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5522_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yekaterinburg
+			contract_group = tributary_nomadic
+		}
 	}
 	1109.1.1 = {
 		holder = 302302		#fictional Tiradin Mugelid
@@ -1765,6 +2071,15 @@ c_kamychlov = {
 	}
 	
 	#Mongols
+	1178.10.1 = {
+		holder = herder_tributary_5522_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_yekaterinburg
+			contract_group = tributary_nomadic
+		}
+	}
 	1236.1.2= {
 		liege="e_golden_horde"
 	holder=34911
@@ -2057,6 +2372,15 @@ c_troizk = {
 		holder = 302301		#fictional Paväl Mugelid
 		government = nomad_government
 	}
+	1066.9.15 = {
+		holder = herder_tributary_5527_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_chelabinsk
+			contract_group = tributary_nomadic
+		}
+	}
 	1109.1.1 = {
 		holder = 302302		#fictional Tiradin Mugelid
 	}
@@ -2068,6 +2392,15 @@ c_troizk = {
 	}
 	
 	#Mongols
+	1178.10.1 = {
+		holder = herder_tributary_5527_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_chelabinsk
+			contract_group = tributary_nomadic
+		}
+	}
 	1236.1.2= {
 		liege="e_golden_horde"
 	holder=34911
@@ -2120,6 +2453,15 @@ c_silach = {
 		holder = 302301		#fictional Paväl Mugelid
 		government = nomad_government
 	}
+	1066.9.15 = {
+		holder = herder_tributary_5524_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_chelabinsk
+			contract_group = tributary_nomadic
+		}
+	}
 	1109.1.1 = {
 		holder = 302302		#fictional Tiradin Mugelid
 	}
@@ -2131,6 +2473,15 @@ c_silach = {
 	}
 	
 	#Mongols
+	1178.10.1 = {
+		holder = herder_tributary_5524_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_chelabinsk
+			contract_group = tributary_nomadic
+		}
+	}
 	1236.1.2= {
 		liege="e_golden_horde"
 	holder=34911

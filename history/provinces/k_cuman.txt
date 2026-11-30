@@ -28,9 +28,15 @@
 	# culture/faith/rite copied from the capital of c_turgay (barony became its own county)
 	culture = cuman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = kipchak
+	}
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ###c_chumkar_kia
@@ -52,9 +58,12 @@
 	# culture/faith/rite copied from the capital of c_chumkar_kia (barony became its own county)
 	culture = cuman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = kipchak
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ###c_tumar
@@ -73,7 +82,7 @@
 	# culture/faith/rite copied from the capital of c_tumar (barony became its own county)
 	culture = cuman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = kipchak
 	}
@@ -83,7 +92,7 @@
 	# culture/faith/rite copied from the capital of c_tumar (barony became its own county)
 	culture = cuman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = kipchak
 	}
@@ -107,9 +116,12 @@
 	# culture/faith/rite copied from the capital of c_murun_tomis (barony became its own county)
 	culture = cuman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = kipchak
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ##d_kokturgay
@@ -135,9 +147,15 @@
 	# culture/faith/rite copied from the capital of c_jilali (barony became its own county)
 	culture = cuman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = kipchak
+	}
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ###c_achu
@@ -159,9 +177,12 @@
 	# culture/faith/rite copied from the capital of c_achu (barony became its own county)
 	culture = cuman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = kipchak
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ###c_ulu_jitanjik
@@ -186,9 +207,15 @@
 	# culture/faith/rite copied from the capital of c_ulu_jitanjik (barony became its own county)
 	culture = cuman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = kipchak
+	}
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ####b_sor_kuduk
@@ -196,9 +223,15 @@
 	# culture/faith/rite copied from the capital of c_ulu_jitanjik (barony became its own county)
 	culture = cuman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = kipchak
+	}
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }
 ##d_saryarka (Qarasaryarka)
@@ -216,21 +249,21 @@
 	culture = kimek
 	rite = tengri_pagan
 	#NOT modern Kokshetau
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ####b_koja_kul
 7280 = { #KOJA_KUL (Lake "Koja Koul" on map BBB, just north of lake Teniz)
 	# culture/faith/rite copied from the capital of c_teniz (barony became its own county)
 	culture = kimek
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ####b_nura
 7281 = { #NURA (River "Noura" on map BBB, just east of lake Teniz)
 	# culture/faith/rite copied from the capital of c_teniz (barony became its own county)
 	culture = kimek
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ###c_qyzylteniz
 ####b_chubar_kul
@@ -248,7 +281,7 @@
 	# culture/faith/rite copied from the capital of c_qyzylteniz (barony became its own county)
 	culture = cuman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = kimek
 	}
@@ -258,7 +291,7 @@
 	# culture/faith/rite copied from the capital of c_qyzylteniz (barony became its own county)
 	culture = cuman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = kimek
 	}
@@ -276,7 +309,7 @@
 	# culture/faith/rite copied from the capital of c_kaska (barony became its own county)
 	culture = kimek
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ###c_togotai
 ####b_kaptadyr
@@ -300,9 +333,12 @@
 	# culture/faith/rite copied from the capital of c_togotai (barony became its own county)
 	culture = cuman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = kipchak
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 	1178.1.1 = {
 		culture = kimek
@@ -328,7 +364,7 @@
 	# culture/faith/rite copied from the capital of c_eghiz_kara (barony became its own county)
 	culture = cuman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = kimek
 	}
@@ -338,7 +374,7 @@
 	# culture/faith/rite copied from the capital of c_eghiz_kara (barony became its own county)
 	culture = cuman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = kimek
 	}
@@ -359,7 +395,7 @@
 	# culture/faith/rite copied from the capital of c_ulytau (barony became its own county)
 	culture = cuman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = kipchak
 	}
@@ -369,7 +405,7 @@
 	# culture/faith/rite copied from the capital of c_ulytau (barony became its own county)
 	culture = cuman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = kipchak
 	}
@@ -390,7 +426,7 @@
 	# culture/faith/rite copied from the capital of c_jilanjik (barony became its own county)
 	culture = cuman
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.2 = {
 		culture = kipchak
 	}
@@ -415,14 +451,26 @@
 	# culture/faith/rite copied from the capital of c_astana (barony became its own county)
 	culture = kimek
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ####b_dombraly
 7359 = { #DOMBRALY (Dombyraly)
 	# culture/faith/rite copied from the capital of c_astana (barony became its own county)
 	culture = kimek
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ###c_astrakhanka
 ####b_astrakhanka
@@ -443,7 +491,13 @@
 	# culture/faith/rite copied from the capital of c_astrakhanka (barony became its own county)
 	culture = kimek
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ###c_shchuchinsk
 ####b_shchuchinsk
@@ -461,14 +515,20 @@
 	# culture/faith/rite copied from the capital of c_shchuchinsk (barony became its own county)
 	culture = kimek
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
 }
 ####b_seletyteniz
 7061 = { #SELETYTENIZ ("Selety Dengiz" on map BBB, south of Omsk)
 	# culture/faith/rite copied from the capital of c_shchuchinsk (barony became its own county)
 	culture = kimek
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
 }
 ###c_teke
 ####b_teke
@@ -490,7 +550,13 @@
 	culture = laktan
 	rite = tengri_pagan
 	#Mostly placeholder
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ####b_karaoba
 7064 = { #KARAOBA
@@ -498,5 +564,11 @@
 	culture = laktan
 	rite = tengri_pagan
 	#Mostly placeholder
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1066.9.15 = {
+		holding = herder_holding
+	}
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }

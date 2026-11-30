@@ -75,7 +75,7 @@
 	# culture/faith/rite copied from the capital of c_suceava (barony became its own county)
 	culture = russian
 	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	1000.1.1 = {
 		rite = slavic_rite
@@ -116,12 +116,15 @@
 	# culture/faith/rite copied from the capital of c_suceava (barony became its own county)
 	culture = russian
 	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1000.1.1 = {
 		rite = slavic_rite
 	}
 	1054.7.16 = {
 		rite = slavic_rite
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 	1178.1.1 = {
 		culture = vlach
@@ -132,12 +135,15 @@
 	# culture/faith/rite copied from the capital of c_suceava (barony became its own county)
 	culture = russian
 	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1000.1.1 = {
 		rite = slavic_rite
 	}
 	1054.7.16 = {
 		rite = slavic_rite
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 	1178.1.1 = {
 		culture = vlach
@@ -148,7 +154,7 @@
 	# culture/faith/rite copied from the capital of c_suceava (barony became its own county)
 	culture = russian
 	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	1000.1.1 = {
 		rite = slavic_rite
@@ -250,7 +256,7 @@
 	# culture/faith/rite copied from the capital of c_neamnt (barony became its own county)
 	culture = vlach
 	rite = byzantine_rite
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	1000.1.1 = {
 		rite = byzantine_rite
@@ -283,12 +289,15 @@
 	# culture/faith/rite copied from the capital of c_neamnt (barony became its own county)
 	culture = vlach
 	rite = byzantine_rite
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1000.1.1 = {
 		rite = byzantine_rite
 	}
 	1054.7.16 = {
 		rite = byzantine_rite
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 }
 ###c_dorohoi
@@ -361,12 +370,15 @@
 	# culture/faith/rite copied from the capital of c_dorohoi (barony became its own county)
 	culture = russian
 	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1000.1.1 = {
 		rite = slavic_rite
 	}
 	1054.7.16 = {
 		rite = slavic_rite
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 	1178.1.1 = {
 		culture = vlach
@@ -465,12 +477,15 @@
 	# culture/faith/rite copied from the capital of c_hotin (barony became its own county)
 	culture = russian
 	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1000.1.1 = {
 		rite = slavic_rite
 	}
 	1054.7.16 = {
 		rite = slavic_rite
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 }
 ####b_cernauti
@@ -478,12 +493,15 @@
 	# culture/faith/rite copied from the capital of c_hotin (barony became its own county)
 	culture = russian
 	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1000.1.1 = {
 		rite = slavic_rite
 	}
 	1054.7.16 = {
 		rite = slavic_rite
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 }
 ##d_moldova
@@ -558,12 +576,15 @@
 	# culture/faith/rite copied from the capital of c_iasi (barony became its own county)
 	culture = russian
 	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1000.1.1 = {
 		rite = slavic_rite
 	}
 	1054.7.16 = {
 		rite = slavic_rite
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 	1178.1.1 = {
 		culture = vlach
@@ -574,12 +595,15 @@
 	# culture/faith/rite copied from the capital of c_iasi (barony became its own county)
 	culture = russian
 	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1000.1.1 = {
 		rite = slavic_rite
 	}
 	1054.7.16 = {
 		rite = slavic_rite
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 	1178.1.1 = {
 		culture = vlach
@@ -631,14 +655,20 @@
 	# culture/faith/rite copied from the capital of c_orhei (barony became its own county)
 	culture = russian
 	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1066.1.1 = {
 		culture = pecheneg
 		rite = tengri_pagan
 	}
+	1066.9.15 = {
+		holding = herder_holding
+	}
 	1178.1.1 = {
 		culture = vlach
 		rite = slavic_rite
+	}
+	1178.10.1 = {
+		holding = castle_holding
 	}
 }
 ###c_soroca
@@ -697,7 +727,7 @@
 	# culture/faith/rite copied from the capital of c_soroca (barony became its own county)
 	culture = russian
 	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	870.1.1 = {
 		culture = mogyer
 		rite = magyar_pagan
@@ -709,6 +739,9 @@
 	1066.1.1 = {
 		culture = pecheneg
 		rite = tengri_pagan
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 	1178.1.1 = {
 		culture = vlach
@@ -779,7 +812,7 @@
 	# culture/faith/rite copied from the capital of c_barlad (barony became its own county)
 	culture = vlach
 	rite = byzantine_rite
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	1000.1.1 = {
 		rite = byzantine_rite
@@ -819,12 +852,15 @@
 	# culture/faith/rite copied from the capital of c_barlad (barony became its own county)
 	culture = vlach
 	rite = byzantine_rite
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1000.1.1 = {
 		rite = byzantine_rite
 	}
 	1054.7.16 = {
 		rite = byzantine_rite
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 }
 ###c_galati
@@ -897,7 +933,7 @@
 	# culture/faith/rite copied from the capital of c_galati (barony became its own county)
 	culture = vlach
 	rite = byzantine_rite
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	935.1.1 = {
 		holding = city_holding
@@ -932,7 +968,7 @@
 	# culture/faith/rite copied from the capital of c_galati (barony became its own county)
 	culture = vlach
 	rite = byzantine_rite
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	1000.1.1 = {
 		rite = byzantine_rite
@@ -1020,12 +1056,15 @@
 	# culture/faith/rite copied from the capital of c_stoenesti (barony became its own county)
 	culture = vlach
 	rite = byzantine_rite
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1000.1.1 = {
 		rite = byzantine_rite
 	}
 	1054.7.16 = {
 		rite = byzantine_rite
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 }
 ##d_bugeac
@@ -1080,7 +1119,7 @@
 	# culture/faith/rite copied from the capital of c_tigheci (barony became its own county)
 	culture = vlach
 	rite = byzantine_rite
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1000.1.1 = {
 		rite = byzantine_rite
 	}
@@ -1138,14 +1177,20 @@
 	# culture/faith/rite copied from the capital of c_cetatea_alba (barony became its own county)
 	culture = vlach
 	rite = byzantine_rite
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1066.1.1 = {
 		culture = pecheneg
 		rite = tengri_pagan
 	}
+	1066.9.15 = {
+		holding = herder_holding
+	}
 	1178.1.1 = {
 		culture = vlach
 		rite = byzantine_rite
+	}
+	1178.10.1 = {
+		holding = castle_holding
 	}
 }
 ###c_chilia
@@ -1211,7 +1256,7 @@
 	# culture/faith/rite copied from the capital of c_chilia (barony became its own county)
 	culture = vlach
 	rite = byzantine_rite
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	1000.1.1 = {
 		rite = byzantine_rite
@@ -1233,7 +1278,7 @@
 	# culture/faith/rite copied from the capital of c_chilia (barony became its own county)
 	culture = vlach
 	rite = byzantine_rite
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1000.1.1 = {
 		rite = byzantine_rite
 	}
@@ -1325,12 +1370,15 @@
 	# culture/faith/rite copied from the capital of c_lapusna (barony became its own county)
 	culture = russian
 	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1000.1.1 = {
 		rite = slavic_rite
 	}
 	1054.7.16 = {
 		rite = slavic_rite
+	}
+	1066.9.15 = {
+		holding = castle_holding
 	}
 	1178.1.1 = {
 		culture = vlach

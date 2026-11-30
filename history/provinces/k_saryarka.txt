@@ -19,7 +19,7 @@
 	culture = kimek
 	rite = tengri_pagan
 	#As "Mts Kent" on map BBB, between lake Balkhash and "Karkaralinsk"
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ####b_edrei
 7318 = { #EDREI
@@ -27,7 +27,7 @@
 	culture = kimek
 	rite = tengri_pagan
 	#As "Mts Edre�" on map BBB, north-east of "Karkaralinsk"
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ###c_uch_katyn
 ####b_uch_katyn
@@ -47,7 +47,10 @@
 	culture = kimek
 	rite = tengri_pagan
 	#As "Mts Bol Agatch" on map BBB, north-west of "Karkaralinsk"
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ###c_nurtay
 ####b_nurtay
@@ -67,7 +70,7 @@
 	culture = kipchak
 	rite = tengri_pagan
 	#As "Mts Kyzyl Ra�" on map BBB, north of Balkhash and "Djildy"
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.1 = {
 		culture = kimek
 	}
@@ -78,7 +81,7 @@
 	culture = kipchak
 	rite = tengri_pagan
 	#As "Mts Kara-Ourounka�" on map BBB, north of Balkhash and west of "Sopki Ko�-Bagar"
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.1 = {
 		culture = kimek
 	}
@@ -105,9 +108,12 @@
 	culture = kipchak
 	rite = tengri_pagan
 	#As "Maoutan-Tas" on map BBB, south of "Karkaralinsk"
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.1 = {
 		culture = kimek
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ###c_arkalyk
@@ -131,7 +137,7 @@
 	culture = kipchak
 	rite = tengri_pagan
 	#As "Mts Bougaly" on map BBB, coordinates 46�;69�
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.1 = {
 		culture = kimek
 	}
@@ -157,9 +163,12 @@
 	culture = kipchak
 	rite = tengri_pagan
 	#River "Sopak Sor" on map BBB, west of Karabas
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.1 = {
 		culture = kimek
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ##d_karabas
@@ -184,7 +193,7 @@
 	culture = kipchak
 	rite = tengri_pagan
 	#River "Sokour" on map BBB, just north of Karabas
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.1 = {
 		culture = kimek
 	}
@@ -195,7 +204,7 @@
 	culture = kipchak
 	rite = tengri_pagan
 	#River "Altyn Sou" on map BBB, just east of Karabas
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.1 = {
 		culture = kimek
 	}
@@ -218,7 +227,10 @@
 	culture = kimek
 	rite = tengri_pagan
 	#On map BBB, north-west of Karabas
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
+	1178.10.1 = {
+		holding = herder_holding
+	}
 }
 ###c_ku_jeku
 ####b_ku_jeku
@@ -235,7 +247,7 @@
 	culture = kimek
 	rite = tengri_pagan
 	#As "Mts Tchouzba�" on map BBB, north-west of Karabas
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ###c_uliuty
 ####b_uliuty
@@ -252,7 +264,7 @@
 	culture = kimek
 	rite = tengri_pagan
 	#River "Oulenty" on map BBB", along the green border, west of "Ouliouty"
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ####b_bayan_aulska
 7295 = { #BAYAN_AULSKA
@@ -260,7 +272,7 @@
 	culture = kimek
 	rite = tengri_pagan
 	#As "Ba�an-Aoulska�a" on map BBB, south of "Ouliouty"
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 }
 ##d_betpa
 ###c_betpa
@@ -289,9 +301,12 @@
 	culture = kipchak
 	rite = tengri_pagan
 	#As "Tokoba�" on map BBB, north-west of Betpa
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.1 = {
 		culture = kimek
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ###c_manaka
@@ -315,9 +330,12 @@
 	culture = kipchak
 	rite = tengri_pagan
 	#Lake "kontoun Koul" on map BBB, north-east of Betpa
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.1 = {
 		culture = kimek
+	}
+	1066.9.15 = {
+		holding = herder_holding
 	}
 }
 ###c_targyl
@@ -338,7 +356,7 @@
 	culture = kipchak
 	rite = tengri_pagan
 	#As "Ba� Kara" on map BBB, west of lake Balkhash
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.1 = {
 		culture = kimek
 	}
@@ -364,8 +382,11 @@
 	culture = kipchak
 	rite = tengri_pagan
 	#River "Asa�ba�" on map BBB, north-west of lake Balkhash
-	holding = castle_holding # formerly empty
+	holding = herder_holding # formerly empty
 	1000.1.1 = {
 		culture = kimek
+	}
+	1178.10.1 = {
+		holding = herder_holding
 	}
 }

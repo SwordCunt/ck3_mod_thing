@@ -114,7 +114,25 @@ c_jend = {
 # c_beljan FORMERLY IN c_jend (barony b_beljan became its own county; history copied from c_jend)
 c_beljan = {
 	867.1.1 = { change_prosperity_level = 5 }
+	867.1.1 = {
+		holder = herder_tributary_7116_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_jend
+			contract_group = tributary_nomadic
+		}
+	}
 	1066.1.1 = { change_prosperity_level = 8 }
+	1066.9.15 = {
+		holder = herder_tributary_7116_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_jend
+			contract_group = tributary_nomadic
+		}
+	}
 	1178.1.1 = { change_prosperity_level = 20 }
 	
 	850.1.1 = {
@@ -131,6 +149,15 @@ c_beljan = {
 	1178.1.1 = {
 		holder = 93052
 		liege = d_aral_il
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7116_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_jend
+			contract_group = tributary_nomadic
+		}
 	}
 	1207.1.1 = {
 		holder = 93053
@@ -198,6 +225,15 @@ c_tashti = {
 	}
 	
 	#1066 start
+	867.1.1 = {
+		holder = herder_tributary_7120_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_sighnaq
+			contract_group = tributary_nomadic
+		}
+	}
 	1052.1.1 = {
 		liege = 0
 		holder = fictional_kipchaks_26	#fictional herder
@@ -220,6 +256,15 @@ c_tashti = {
 		holder = karakhanid_3 # Ahmad, attested in Uzgend from 1178
 		government = nomad_government
 		liege = k_syr_darya
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7120_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_sighnaq
+			contract_group = tributary_nomadic
+		}
 	}
 	1209.2.17 = {
 		holder = 302652	#fictional Koza Shavgari
@@ -235,6 +280,15 @@ c_suzak = {
 	}
 	
 	#1066 start
+	867.1.1 = {
+		holder = herder_tributary_7122_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_sighnaq
+			contract_group = tributary_nomadic
+		}
+	}
 	1052.1.1 = {
 		liege = 0
 		holder = fictional_kipchaks_26	#fictional herder
@@ -257,6 +311,15 @@ c_suzak = {
 		holder = karakhanid_3 # Ahmad, attested in Uzgend from 1178
 		government = nomad_government
 		liege = k_syr_darya
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7122_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_sighnaq
+			contract_group = tributary_nomadic
+		}
 	}
 	1209.2.17 = {
 		holder = 302652	#fictional Koza Shavgari
@@ -306,9 +369,27 @@ c_telegul = {
 	}
 	
 	#1066 start
+	867.1.1 = {
+		holder = herder_tributary_7118_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_uzgend_KARA
+			contract_group = tributary_nomadic
+		}
+	}
 	1052.1.1 = {
 		liege = 0
 		holder = 302647	#fictional Aepak Shavgari
+	}
+	1066.9.15 = {
+		holder = herder_tributary_7118_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_uzgend_KARA
+			contract_group = tributary_nomadic
+		}
 	}
 	1099.2.16 = {
 		holder = 302648	#fictional Kutan Shavgari
@@ -325,6 +406,15 @@ c_telegul = {
 	1178.1.1 = {
 		holder = karakhanid_3 # Ahmad, attested here from 1178
 		liege = k_syr_darya
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7118_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_uzgend_KARA
+			contract_group = tributary_nomadic
+		}
 	}
 	1209.2.17 = {
 		holder = 302652	#fictional Koza Shavgari
@@ -340,9 +430,27 @@ c_oktyabr = {
 	}
 	
 	#1066 start
+	867.1.1 = {
+		holder = herder_tributary_7124_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_uzgend_KARA
+			contract_group = tributary_nomadic
+		}
+	}
 	1052.1.1 = {
 		liege = 0
 		holder = 302647	#fictional Aepak Shavgari
+	}
+	1066.9.15 = {
+		holder = herder_tributary_7124_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_uzgend_KARA
+			contract_group = tributary_nomadic
+		}
 	}
 	1099.2.16 = {
 		holder = 302648	#fictional Kutan Shavgari
@@ -359,6 +467,15 @@ c_oktyabr = {
 	1178.1.1 = {
 		holder = karakhanid_3 # Ahmad, attested here from 1178
 		liege = k_syr_darya
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7124_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_uzgend_KARA
+			contract_group = tributary_nomadic
+		}
 	}
 	1209.2.17 = {
 		holder = 302652	#fictional Koza Shavgari
@@ -659,6 +776,15 @@ c_sayram = {
 	1178.1.1 = {
 		holder = karakhanid_2 # Usman
 	}
+	1178.10.1 = {
+		holder = herder_tributary_7135_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_chah
+			contract_group = tributary_nomadic
+		}
+	}
 	1181.1.13 = {
 		holder = 302697	#fictional KO_nC_ek Karachahnid
 	}
@@ -782,6 +908,15 @@ c_chimkent = {
 	}
 	1178.1.1 = {
 		holder = karakhanid_2 # Usman
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7136_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_chah
+			contract_group = tributary_nomadic
+		}
 	}
 	1181.1.13 = {
 		holder = 302697	#fictional KO_nC_ek Karachahnid
@@ -1031,6 +1166,15 @@ c_isfijab = {
 	1178.1.1 = {
 		holder = karakhanid_2 # Usman
 	}
+	1178.10.1 = {
+		holder = herder_tributary_7138_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_chah
+			contract_group = tributary_nomadic
+		}
+	}
 	1181.1.13 = {
 		holder = 302697	#fictional KO_nC_ek Karachahnid
 	}
@@ -1233,6 +1377,15 @@ c_chakpak = {
 		liege = d_chah
 		government = nomad_government
 	}
+	867.1.1 = {
+		holder = herder_tributary_7139_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_otrar
+			contract_group = tributary_nomadic
+		}
+	}
 	882.1.9 = {
 		holder = 302688	#fictional Dogan Shahn
 	}
@@ -1264,6 +1417,15 @@ c_chakpak = {
 		holder = 93051
 		government = nomad_government
 		liege = k_syr_darya
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7139_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_otrar
+			contract_group = tributary_nomadic
+		}
 	}
 	1181.1.13 = {
 		holder = 302697	#fictional KO_nC_ek Karachahnid
@@ -1476,6 +1638,15 @@ c_sawran = {
 		government = nomad_government
 		holder = 302647	#fictional Aepak Shavgari
 	}
+	1066.9.15 = {
+		holder = herder_tributary_7126_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_shavgar
+			contract_group = tributary_nomadic
+		}
+	}
 	1099.2.16 = {
 		holder = 302648	#fictional Kutan Shavgari
 	}
@@ -1500,6 +1671,15 @@ c_sawran = {
 		holder = 93051
 		government = nomad_government
 		liege = k_syr_darya
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7126_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_shavgar
+			contract_group = tributary_nomadic
+		}
 	}
 	1204.1.1 = {
 		holder = 93051
@@ -1593,6 +1773,15 @@ c_shulak = {
 		government = nomad_government
 		holder = 302647	#fictional Aepak Shavgari
 	}
+	1066.9.15 = {
+		holder = herder_tributary_7127_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_shavgar
+			contract_group = tributary_nomadic
+		}
+	}
 	1099.2.16 = {
 		holder = 302648	#fictional Kutan Shavgari
 	}
@@ -1617,6 +1806,15 @@ c_shulak = {
 		holder = 93051
 		government = nomad_government
 		liege = k_syr_darya
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7127_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_shavgar
+			contract_group = tributary_nomadic
+		}
 	}
 	1204.1.1 = {
 		holder = 93051
@@ -1710,6 +1908,15 @@ c_yasi = {
 		government = nomad_government
 		holder = 302647	#fictional Aepak Shavgari
 	}
+	1066.9.15 = {
+		holder = herder_tributary_7128_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_shavgar
+			contract_group = tributary_nomadic
+		}
+	}
 	1099.2.16 = {
 		holder = 302648	#fictional Kutan Shavgari
 	}
@@ -1734,6 +1941,15 @@ c_yasi = {
 		holder = 93051
 		government = nomad_government
 		liege = k_syr_darya
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7128_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_shavgar
+			contract_group = tributary_nomadic
+		}
 	}
 	1204.1.1 = {
 		holder = 93051
@@ -2364,7 +2580,25 @@ c_balashagun = {
 # c_narin FORMERLY IN c_balashagun (barony b_narin became its own county; history copied from c_balashagun)
 c_narin = {
 	867.1.1 = {	change_prosperity_level = 4 }
+	867.1.1 = {
+		holder = herder_tributary_7152_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_balashagun
+			contract_group = tributary_nomadic
+		}
+	}
 	1066.1.1 = { change_prosperity_level = 9 }
+	1066.9.15 = {
+		holder = herder_tributary_7152_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_balashagun
+			contract_group = tributary_nomadic
+		}
+	}
 	1178.1.1 = { change_prosperity_level = 36 }
 	
 	#As Karakhanid Khanate from year 840
@@ -2516,7 +2750,25 @@ c_narin = {
 # c_barskhan FORMERLY IN c_balashagun (barony b_barskhan became its own county; history copied from c_balashagun)
 c_barskhan = {
 	867.1.1 = {	change_prosperity_level = 4 }
+	867.1.1 = {
+		holder = herder_tributary_7153_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_balashagun
+			contract_group = tributary_nomadic
+		}
+	}
 	1066.1.1 = { change_prosperity_level = 9 }
+	1066.9.15 = {
+		holder = herder_tributary_7153_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_balashagun
+			contract_group = tributary_nomadic
+		}
+	}
 	1178.1.1 = { change_prosperity_level = 36 }
 	
 	#As Karakhanid Khanate from year 840
@@ -2668,7 +2920,25 @@ c_barskhan = {
 # c_pishkek FORMERLY IN c_balashagun (barony b_pishkek became its own county; history copied from c_balashagun)
 c_pishkek = {
 	867.1.1 = {	change_prosperity_level = 4 }
+	867.1.1 = {
+		holder = herder_tributary_7147_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_balashagun
+			contract_group = tributary_nomadic
+		}
+	}
 	1066.1.1 = { change_prosperity_level = 9 }
+	1066.9.15 = {
+		holder = herder_tributary_7147_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_balashagun
+			contract_group = tributary_nomadic
+		}
+	}
 	1178.1.1 = { change_prosperity_level = 36 }
 	
 	#As Karakhanid Khanate from year 840
@@ -2959,6 +3229,15 @@ c_nevaket = {
 		government = nomad_government
 	}
 	841.1.1 = { liege = k_zhetysu }
+	867.1.1 = {
+		holder = herder_tributary_7144_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_suyab
+			contract_group = tributary_nomadic
+		}
+	}
 	893.1.1 = {
 		holder = 188851	#Bazir Arslan Khan
 	}
@@ -3008,12 +3287,30 @@ c_nevaket = {
 	}
 	
 	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
+	1066.9.15 = {
+		holder = herder_tributary_7144_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_suyab
+			contract_group = tributary_nomadic
+		}
+	}
 	1158.1.1 = {
 		holder = karluk0048
 		liege = e_kara_khitai
 	}
 	
 	#Mongols
+	1178.10.1 = {
+		holder = herder_tributary_7144_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_suyab
+			contract_group = tributary_nomadic
+		}
+	}
 	1218.1.1 = {
 		liege = e_mongol_empire
 		holder = 34852
@@ -3092,6 +3389,15 @@ c_ashpara = {
 		government = nomad_government
 	}
 	841.1.1 = { liege = k_zhetysu }
+	867.1.1 = {
+		holder = herder_tributary_7145_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_suyab
+			contract_group = tributary_nomadic
+		}
+	}
 	893.1.1 = {
 		holder = 188851	#Bazir Arslan Khan
 	}
@@ -3141,12 +3447,30 @@ c_ashpara = {
 	}
 	
 	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
+	1066.9.15 = {
+		holder = herder_tributary_7145_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_suyab
+			contract_group = tributary_nomadic
+		}
+	}
 	1158.1.1 = {
 		holder = karluk0048
 		liege = e_kara_khitai
 	}
 	
 	#Mongols
+	1178.10.1 = {
+		holder = herder_tributary_7145_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_suyab
+			contract_group = tributary_nomadic
+		}
+	}
 	1218.1.1 = {
 		liege = e_mongol_empire
 		holder = 34852
@@ -3365,7 +3689,13 @@ c_merke = {
 		liege = k_zhetysu
 	}
 	867.1.1 = {
-		holder = 188851	#Bazir Arslan Khan
+		holder = herder_tributary_7146_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_taraz
+			contract_group = tributary_nomadic
+		}
 	}
 	920.1.1 = {
 		holder = 188852	#Oghulchak Arslan Khan
@@ -3411,6 +3741,15 @@ c_merke = {
 	1059.1.1 = {
 		holder = 144107 # Ebu Ali el-Hasan
 	}
+	1066.9.15 = {
+		holder = herder_tributary_7146_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_taraz
+			contract_group = tributary_nomadic
+		}
+	}
 	1099.1.1 = {
 		holder = 144109 # Jibrail
 	}
@@ -3418,6 +3757,15 @@ c_merke = {
 	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
 	1178.1.1 = {
 		holder = 188912 # Yelu Zhilugu
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7146_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_taraz
+			contract_group = tributary_nomadic
+		}
 	}
 	1205.1.1 = {
 		holder = 188857 # Muhammad IV 
@@ -3505,7 +3853,13 @@ c_sayaq = {
 		liege = k_zhetysu
 	}
 	867.1.1 = {
-		holder = 188851	#Bazir Arslan Khan
+		holder = herder_tributary_7148_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_taraz
+			contract_group = tributary_nomadic
+		}
 	}
 	920.1.1 = {
 		holder = 188852	#Oghulchak Arslan Khan
@@ -3551,6 +3905,15 @@ c_sayaq = {
 	1059.1.1 = {
 		holder = 144107 # Ebu Ali el-Hasan
 	}
+	1066.9.15 = {
+		holder = herder_tributary_7148_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_taraz
+			contract_group = tributary_nomadic
+		}
+	}
 	1099.1.1 = {
 		holder = 144109 # Jibrail
 	}
@@ -3558,6 +3921,15 @@ c_sayaq = {
 	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
 	1178.1.1 = {
 		holder = 188912 # Yelu Zhilugu
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7148_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_taraz
+			contract_group = tributary_nomadic
+		}
 	}
 	1205.1.1 = {
 		holder = 188857 # Muhammad IV 
@@ -3776,6 +4148,15 @@ c_symbyl = {
 		government = nomad_government
 		liege = k_zhetysu
 	}
+	867.1.1 = {
+		holder = herder_tributary_1432_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_shelji
+			contract_group = tributary_nomadic
+		}
+	}
 	893.1.1 = {
 		holder = 188851	#Bazir Arslan Khan
 	}
@@ -3825,12 +4206,30 @@ c_symbyl = {
 	}
 	
 	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
+	1066.9.15 = {
+		holder = herder_tributary_1432_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_shelji
+			contract_group = tributary_nomadic
+		}
+	}
 	1158.1.1 = {
 		holder = karluk0048
 		liege = e_kara_khitai
 	}
 	
 	#Mongols
+	1178.10.1 = {
+		holder = herder_tributary_1432_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_shelji
+			contract_group = tributary_nomadic
+		}
+	}
 	1218.1.1 = {
 		liege = e_mongol_empire
 		holder = 34852
@@ -3939,9 +4338,27 @@ c_talas = {
 	}
 	
 	#1066 start
+	867.1.1 = {
+		holder = herder_tributary_7132_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_quriltay
+			contract_group = tributary_nomadic
+		}
+	}
 	1065.1.2 = {
 		liege = 0
 		holder = 302653	#fictional Kubasar Beldet
+	}
+	1066.9.15 = {
+		holder = herder_tributary_7132_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_quriltay
+			contract_group = tributary_nomadic
+		}
 	}
 	1083.5.30 = {
 		holder = 302654	#fictional SirC_an Beldet
@@ -3957,6 +4374,15 @@ c_talas = {
 	1158.1.1 = {
 		holder = karluk0048
 		liege = e_kara_khitai
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7132_1178
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_quriltay
+			contract_group = tributary_nomadic
+		}
 	}
 }
 
@@ -3999,9 +4425,27 @@ c_karakul = {
 	}
 	
 	#1066 start
+	867.1.1 = {
+		holder = herder_tributary_7131_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_mushun
+			contract_group = tributary_nomadic
+		}
+	}
 	1065.1.2 = {
 		liege = 0
 		holder = 302653	#fictional Kubasar Beldet
+	}
+	1066.9.15 = {
+		holder = herder_tributary_7131_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_mushun
+			contract_group = tributary_nomadic
+		}
 	}
 	1083.5.30 = {
 		holder = 302654	#fictional SirC_an Beldet
@@ -4175,7 +4619,13 @@ c_tinimseyit = {
 		liege = k_zhetysu
 	}
 	867.1.1 = {
-		holder = 188851	#Bazir Arslan Khan
+		holder = herder_tributary_7149_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_cherik
+			contract_group = tributary_nomadic
+		}
 	}
 	920.1.1 = {
 		holder = 188852	#Oghulchak Arslan Khan
@@ -4220,6 +4670,15 @@ c_tinimseyit = {
 	}
 
 	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
+	1066.9.15 = {
+		holder = herder_tributary_7149_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_cherik
+			contract_group = tributary_nomadic
+		}
+	}
 	1137.1.1 = {
 		government = steppe_admin_government
 		holder = 188905	#Yelü Dashi = Emperor Dezong
@@ -4320,7 +4779,13 @@ c_bagish = {
 		liege = k_zhetysu
 	}
 	867.1.1 = {
-		holder = 188851	#Bazir Arslan Khan
+		holder = herder_tributary_7150_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_cherik
+			contract_group = tributary_nomadic
+		}
 	}
 	920.1.1 = {
 		holder = 188852	#Oghulchak Arslan Khan
@@ -4365,6 +4830,15 @@ c_bagish = {
 	}
 
 	#1137 - Kara Khitai vassalizes eastern Karakhanid khanate
+	1066.9.15 = {
+		holder = herder_tributary_7150_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_cherik
+			contract_group = tributary_nomadic
+		}
+	}
 	1137.1.1 = {
 		government = steppe_admin_government
 		holder = 188905	#Yelü Dashi = Emperor Dezong
