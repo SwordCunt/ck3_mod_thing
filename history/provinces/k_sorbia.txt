@@ -21,16 +21,14 @@
 3035 = { #RADEBEUL
 	# culture/faith/rite copied from the capital of c_meissen (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
 
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	1066.1.1 = {
 		holding = church_holding
 	}
 	1170.1.1 = {
 		culture = franconian
-		rite = roman_rite
 	}
 	1178.1.1 = {
 		districts = {
@@ -48,11 +46,9 @@
 3034 = { #GROSSENHAIN
 	# culture/faith/rite copied from the capital of c_meissen (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1170.1.1 = {
 		culture = franconian
-		rite = roman_rite
 	}
 }
 ###c_dresden
@@ -90,14 +86,12 @@
 3033 = { #BISCHOFSWERDA
 	# culture/faith/rite copied from the capital of c_dresden (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	990.1.1 = {
 		holding = city_holding
 	}
 	1178.1.1 = {
-		rite = roman_rite
 		districts = {
 			district = {
 				type = city_holding_district
@@ -113,11 +107,9 @@
 3028 = { #FREIBERG
 	# culture/faith/rite copied from the capital of c_dresden (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	#1162
 	1178.1.1 = {
-		rite = roman_rite
 	}
 }
 ###c_wolkenstein
@@ -140,15 +132,13 @@
 3013 = { #WALDENBURG
 	# culture/faith/rite copied from the capital of c_wolkenstein (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	1066.1.1 = {
 		holding = city_holding
 	}
 	1170.1.1 = {
 		culture = franconian
-		rite = roman_rite
 		holding = castle_holding
 	}
 	1178.1.1 = {
@@ -184,15 +174,13 @@
 3015 = { #COLDITZ
 	# culture/faith/rite copied from the capital of c_osterland (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	1046.1.1 = {
 		holding = city_holding
 	}
 	1150.1.1 = {
 		culture = franconian
-		rite = roman_rite
 	}
 	1178.1.1 = {
 		districts = {
@@ -210,22 +198,18 @@
 3017 = { #DEVIN
 	# culture/faith/rite copied from the capital of c_osterland (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1150.1.1 = {
 		culture = franconian
-		rite = roman_rite
 	}
 }
 ####b_leisning
 3016 = { #LEISNING
 	# culture/faith/rite copied from the capital of c_osterland (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1150.1.1 = {
 		culture = franconian
-		rite = roman_rite
 	}
 }
 ###c_naumburg
@@ -250,8 +234,7 @@
 3014 = { #ALTENBURG
 	# culture/faith/rite copied from the capital of c_naumburg (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	# History
 
@@ -260,7 +243,6 @@
 	}
 	1150.1.1 = {
 		culture = franconian
-		rite = roman_rite
 	}
 	1178.1.1 = {
 		districts = {
@@ -294,15 +276,13 @@
 3004 = { #PLAUEN
 	# culture/faith/rite copied from the capital of c_vogtland (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	1066.1.1 = {
 		holding = city_holding
 	}
 	1150.1.1 = {
 		culture = franconian
-		rite = roman_rite
 	}
 	1178.1.1 = {
 		districts = {
@@ -320,15 +300,13 @@
 3038 = { #GERA
 	# culture/faith/rite copied from the capital of c_vogtland (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	995.1.1 = {
 		holding = church_holding
 	}
 	1150.1.1 = {
 		culture = franconian
-		rite = roman_rite
 	}
 	1178.1.1 = {
 		districts = {
@@ -346,15 +324,13 @@
 2997 = { #CHEB
 	# culture/faith/rite copied from the capital of c_vogtland (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	1040.1.1 = {
 		holding = castle_holding
 	}
 	1150.1.1 = {
 		culture = franconian
-		rite = roman_rite
 	}
 	1178.1.1 = {
 		districts = {
@@ -373,11 +349,9 @@
 3001 = { #REHAU
 	# culture/faith/rite copied from the capital of c_vogtland (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1150.1.1 = {
 		culture = franconian
-		rite = roman_rite
 	}
 }
 ###c_cottbus
@@ -399,19 +373,16 @@
 3141 = { #KAMENZ
 	# culture/faith/rite copied from the capital of c_cottbus (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	#1175 castle
 	1178.1.1 = {
-		rite = roman_rite
 	}
 }
 ####b_lubben
 3182 = { #LUBBEN
 	# culture/faith/rite copied from the capital of c_cottbus (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	1066.1.1 = {
 		holding = city_holding
@@ -420,7 +391,6 @@
 		holding = castle_holding
 	}
 	1178.1.1 = {
-		rite = roman_rite
 		districts = {
 			district = {
 				type = castle_holding_district
@@ -451,14 +421,12 @@
 3032 = { #BAUTZEN
 	# culture/faith/rite copied from the capital of c_gorlitz (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	1000.1.1 = {
 		holding = city_holding
 	}
 	1178.1.1 = {
-		rite = roman_rite
 		districts = {
 			district = {
 				type = city_holding_district
@@ -474,10 +442,11 @@
 3136 = { #SPREMBERG
 	# culture/faith/rite copied from the capital of c_gorlitz (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
+	1066.9.15 = {
+		holding = castle_holding
+	}
 	1178.1.1 = {
-		rite = roman_rite
 	}
 }
 ##d_lausitz
@@ -515,14 +484,15 @@
 3178 = { #DAHME
 	# culture/faith/rite copied from the capital of c_juterbog (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	#1186
+	1066.9.15 = {
+		holding = castle_holding
+	}
 	1174.1.1 = {
 		culture = saxon
 	}
 	1178.1.1 = {
-		rite = roman_rite
 	}
 }
 ###c_wittenberg
@@ -557,11 +527,12 @@
 3174 = { #BELIZI
 	# culture/faith/rite copied from the capital of c_wittenberg (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
+	1066.9.15 = {
+		holding = castle_holding
+	}
 	1150.1.1 = {
 		culture = saxon
-		rite = roman_rite
 	}
 }
 ###c_brene
@@ -586,8 +557,7 @@
 3175 = { #BRENE
 	# culture/faith/rite copied from the capital of c_brene (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	1000.1.1 = {
 		holding = city_holding
@@ -596,7 +566,6 @@
 		culture = saxon
 	}
 	1178.1.1 = {
-		rite = roman_rite
 		districts = {
 			district = {
 				type = city_holding_district
@@ -612,13 +581,11 @@
 3024 = { #DUBEN
 	# culture/faith/rite copied from the capital of c_brene (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1150.1.1 = {
 		culture = saxon
 	}
 	1178.1.1 = {
-		rite = roman_rite
 	}
 }
 ###c_spreewald
@@ -640,11 +607,12 @@
 3159 = { #STORKOW
 	# culture/faith/rite copied from the capital of c_spreewald (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	#1209
+	1066.9.15 = {
+		holding = castle_holding
+	}
 	1178.1.1 = {
-		rite = roman_rite
 	}
 }
 ###c_naumberg
@@ -675,14 +643,12 @@
 3138 = { #FORST
 	# culture/faith/rite copied from the capital of c_naumberg (barony became its own county)
 	culture = polabian
-	rite = slavic_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	1066.1.1 = {
 		holding = city_holding
 	}
 	1178.1.1 = {
-		rite = roman_rite
 		districts = {
 			district = {
 				type = city_holding_district

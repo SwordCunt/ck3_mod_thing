@@ -143,6 +143,9 @@
 }
 ####b_ash-sharaf
 6272 = { #ASH-SHARAF
+	# culture/faith/rite copied from the capital of c_sanaa (barony became its own county)
+	culture = yemeni
+	rite = zayidi
 	holding = city_holding
 
 	867.1.1 = {
@@ -208,16 +211,22 @@
 6273 = { #HUTH
 	# culture/faith/rite copied from the capital of c_sanaa (barony became its own county)
 	culture = yemeni
-	rite = ismaili
+	rite = zayidi
 	holding = castle_holding # formerly empty
 }
 ####b_ar-rayda
 6274 = { #AR-RAYDA
-	holding = none
+	# culture/faith/rite copied from the capital of c_sanaa (barony became its own county)
+	culture = yemeni
+	rite = zayidi
+	holding = castle_holding # formerly empty
 }
 ####b_shibam-sanaa
 6275 = { #SHIBAM-SANAA
-	holding = none
+	# culture/faith/rite copied from the capital of c_sanaa (barony became its own county)
+	culture = yemeni
+	rite = zayidi
+	holding = castle_holding # formerly empty
 }
 ###c_tihamat-al-yamani
 ####b_attar
@@ -291,14 +300,23 @@
 }
 ####b_harad
 6241 = { #HARAD
-	holding = none
+	# culture/faith/rite copied from the capital of c_tihamat-al-yamani (barony became its own county)
+	culture = yemeni
+	rite = shafii
+	holding = castle_holding # formerly empty
 }
 ####b_al-mahjam
 6270 = { #AL-MAHJAM
-	holding = none
+	# culture/faith/rite copied from the capital of c_tihamat-al-yamani (barony became its own county)
+	culture = yemeni
+	rite = shafii
+	holding = castle_holding # formerly empty
 }
 ####b_kamaran
 6271 = { #KAMARAN
+	# culture/faith/rite copied from the capital of c_tihamat-al-yamani (barony became its own county)
+	culture = yemeni
+	rite = shafii
 	holding = city_holding
 
 	867.1.1 = {
@@ -449,8 +467,8 @@
 6242 = { #SADA
 	# culture/faith/rite copied from the capital of c_najran (barony became its own county)
 	culture = yemeni
-	rite = ismaili
-	holding = castle_holding # formerly empty
+	rite = zayidi
+	holding = tribal_holding # formerly empty
 
 	1066.1.1 = {
 		holding = city_holding
@@ -627,21 +645,21 @@
 6278 = { #FASHAL
 	# culture/faith/rite copied from the capital of c_zabid (barony became its own county)
 	culture = yemeni
-	rite = hanafi
+	rite = shafii
 	holding = castle_holding # formerly empty
 }
 ####b_ghalafiqa
 6279 = { #GHALAFIQA
 	# culture/faith/rite copied from the capital of c_zabid (barony became its own county)
 	culture = yemeni
-	rite = hanafi
+	rite = shafii
 	holding = castle_holding # formerly empty
 }
 ####b_mawza
 6281 = { #MAWZA
 	# culture/faith/rite copied from the capital of c_zabid (barony became its own county)
 	culture = yemeni
-	rite = hanafi
+	rite = shafii
 	holding = city_holding
 
 	867.1.1 = {
@@ -733,15 +751,24 @@
 }
 ####b_shabwa
 6296 = {	#SHABWA
-	holding = none
+	# culture/faith/rite copied from the capital of c_jawf-al-yamani (barony became its own county)
+	culture = bedouin
+	rite = shafii
+	holding = tribal_holding # formerly empty
 	#city destroyed in the IVth - Vth century
 }
 ####b_bayhan
 6297 = {	#BAYHAN
-	holding = none
+	# culture/faith/rite copied from the capital of c_jawf-al-yamani (barony became its own county)
+	culture = bedouin
+	rite = shafii
+	holding = tribal_holding # formerly empty
 }
 ####b_baraqish
 6298 = {	#BARAQISH
+	# culture/faith/rite copied from the capital of c_jawf-al-yamani (barony became its own county)
+	culture = bedouin
+	rite = shafii
 	holding = church_holding
 	#very old settlement
 	867.1.1 = {
@@ -831,7 +858,10 @@
 }
 ####b_hisn_al-abr
 6301 = {	#HISN_AL-ABR
-	holding = none
+	# culture/faith/rite copied from the capital of c_wabar (barony became its own county)
+	culture = bedouin
+	rite = shafii
+	holding = tribal_holding # formerly empty
 }
 
 ##d_taizz ###################################
@@ -931,26 +961,29 @@
 6278 = { #FASHAL
 	# culture/faith/rite copied from the capital of c_zabid (barony became its own county)
 	culture = yemeni
-	rite = hanafi
+	rite = shafii
 	holding = castle_holding # formerly empty
 }
 ####b_ghalafiqa
 6279 = { #GHALAFIQA
 	# culture/faith/rite copied from the capital of c_zabid (barony became its own county)
 	culture = yemeni
-	rite = hanafi
+	rite = shafii
 	holding = castle_holding # formerly empty
 }
 ####b_mawza
 6281 = { #MAWZA
 	# culture/faith/rite copied from the capital of c_zabid (barony became its own county)
 	culture = yemeni
-	rite = hanafi
+	rite = shafii
 	holding = city_holding
 
 }
 ####b_al-janad
 6285 = { #AL-JANAD (one of the oldest mosques of Yemen, dates back to VIIth century)
+	# culture/faith/rite copied from the capital of c_taizz (barony became its own county)
+	culture = yemeni
+	rite = shafii
 	holding = church_holding
 
 	867.1.1 = {
@@ -1006,7 +1039,7 @@
 6286 = { #ZAFAR (important city before the VIth century, started declining after that)
 	# culture/faith/rite copied from the capital of c_taizz (barony became its own county)
 	culture = yemeni
-	rite = hanafi
+	rite = shafii
 	holding = city_holding
 
 	867.1.1 = {
@@ -1064,7 +1097,7 @@
 6287 = { #RADA (citadel of Rada'a predates Islam)
 	# culture/faith/rite copied from the capital of c_taizz (barony became its own county)
 	culture = yemeni
-	rite = hanafi
+	rite = shafii
 	holding = castle_holding
 
 	867.1.1 = {
@@ -1119,7 +1152,7 @@
 6288 = { #LAWDAR
 	# culture/faith/rite copied from the capital of c_taizz (barony became its own county)
 	culture = yemeni
-	rite = hanafi
+	rite = shafii
 	holding = castle_holding # formerly empty
 }
 ###c_mandab
@@ -1213,14 +1246,23 @@
 }
 ####b_al-maafir
 6283 = { #AL-MAAFIR
-	holding = none
+	# culture/faith/rite copied from the capital of c_mandab (barony became its own county)
+	culture = yemeni
+	rite = shafii
+	holding = castle_holding # formerly empty
 }
 ####b_musaymir
 6289 = { #MUSAYMIR
-	holding = none
+	# culture/faith/rite copied from the capital of c_mandab (barony became its own county)
+	culture = yemeni
+	rite = shafii
+	holding = castle_holding # formerly empty
 }
 ####b_aden
 6290 = { #ADEN
+	# culture/faith/rite copied from the capital of c_mandab (barony became its own county)
+	culture = yemeni
+	rite = shafii
 	holding = city_holding
 	#trade hub
 
@@ -1407,7 +1449,7 @@
 6292 = { #AHWAN
 	# culture/faith/rite copied from the capital of c_dathina (barony became its own county)
 	culture = yemeni
-	rite = hanafi
+	rite = shafii
 
 	holding = castle_holding
 
@@ -1457,7 +1499,7 @@
 6294 = { #AZZAN
 	# culture/faith/rite copied from the capital of c_dathina (barony became its own county)
 	culture = yemeni
-	rite = hanafi
+	rite = shafii
 	holding = city_holding
 
 	867.1.1 = {
@@ -1505,7 +1547,7 @@
 6295 = { #NISAB
 	# culture/faith/rite copied from the capital of c_dathina (barony became its own county)
 	culture = yemeni
-	rite = hanafi
+	rite = shafii
 	holding = castle_holding # formerly empty
 }
 ##d_hadramawt
@@ -1555,28 +1597,40 @@
 	# culture/faith/rite copied from the capital of c_hadramawt (barony became its own county)
 	culture = bedouin
 	rite = ibadi
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
+	1178.10.1 = {
+		holding = tribal_holding
+	}
 }
 ####b_inat
 6305 = { #INAT
 	# culture/faith/rite copied from the capital of c_hadramawt (barony became its own county)
 	culture = bedouin
 	rite = ibadi
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
+	1178.10.1 = {
+		holding = tribal_holding
+	}
 }
 ####b_qabr_salih
 6307 = { #QABR_SALIH
 	# culture/faith/rite copied from the capital of c_hadramawt (barony became its own county)
 	culture = bedouin
 	rite = ibadi
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
+	1178.10.1 = {
+		holding = tribal_holding
+	}
 }
 ####b_qutn
 6308 = { #QUTN
 	# culture/faith/rite copied from the capital of c_hadramawt (barony became its own county)
 	culture = bedouin
 	rite = ibadi
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
+	1178.10.1 = {
+		holding = tribal_holding
+	}
 }
 ###c_ahqaf
 ####b_al-qhqaf
@@ -1626,7 +1680,10 @@
 }
 ####b_thamud
 6303 = { #THAMUD
-	holding = none
+	# culture/faith/rite copied from the capital of c_ahqaf (barony became its own county)
+	culture = bedouin
+	rite = ibadi
+	holding = tribal_holding # formerly empty
 }
 ###c_kinda_sakun
 ####b_hurayda
@@ -1700,7 +1757,10 @@
 	# culture/faith/rite copied from the capital of c_kinda_sakun (barony became its own county)
 	culture = yemeni
 	rite = ibadi
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
+	1066.9.15 = {
+		holding = castle_holding
+	}
 }
 ##d_mahra
 ###c_mahra
@@ -1747,11 +1807,17 @@
 }
 ####b_balhaf
 6293 = { #BALHAF
-	holding = none
+	# culture/faith/rite copied from the capital of c_mahra (barony became its own county)
+	culture = yemeni
+	rite = ibadi
+	holding = tribal_holding # formerly empty
 }
 ####b_mukalla
 6311 = { #MUKALLA
-	holding = castle_holding # formerly empty
+	# culture/faith/rite copied from the capital of c_mahra (barony became its own county)
+	culture = yemeni
+	rite = ibadi
+	holding = tribal_holding # formerly empty
 }
 ###c_al-asa
 ####b_al-asa
@@ -1873,6 +1939,9 @@
 }
 ####b_qualnsiyah
 1310 = { #QUALNSIYAH
+	# culture/faith/rite copied from the capital of c_socotra (barony became its own county)
+	culture = yemeni
+	rite = nestorian
 	holding = city_holding
 
 	867.1.1 = {
@@ -1992,8 +2061,8 @@
 6315 = { #DHUFAR
 	# culture/faith/rite copied from the capital of c_dhofar (barony became its own county)
 	culture = bedouin
-	rite = hanafi
-	holding = castle_holding # formerly empty
+	rite = shafii
+	holding = tribal_holding # formerly empty
 
 	1066.1.1 = {
 		holding = city_holding
@@ -2036,13 +2105,13 @@
 6316 = { #MIRBA
 	# culture/faith/rite copied from the capital of c_dhofar (barony became its own county)
 	culture = bedouin
-	rite = hanafi
-	holding = castle_holding # formerly empty
+	rite = shafii
+	holding = tribal_holding # formerly empty
 }
 ####b_hasik
 6317 = { #HASIK
 	# culture/faith/rite copied from the capital of c_dhofar (barony became its own county)
 	culture = bedouin
-	rite = hanafi
-	holding = castle_holding # formerly empty
+	rite = shafii
+	holding = tribal_holding # formerly empty
 }

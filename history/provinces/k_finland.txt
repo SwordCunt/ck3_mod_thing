@@ -1014,12 +1014,12 @@
 	# Misc
 
 
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	# History
 
 	1178.1.1 = {
-		holding = castle_holding
+		holding = tribal_holding
 		districts = {
 			district = {
 				type = villages_district
@@ -1158,12 +1158,12 @@
 	# Misc
 
 
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	# History
 
 	1178.1.1 = {
-		holding = castle_holding
+		holding = tribal_holding
 		districts = {
 			district = {
 				type = villages_district
@@ -1185,7 +1185,7 @@
 	# Misc
 
 
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	# History
 
@@ -1241,7 +1241,6 @@
 		rite = roman_rite
 	}
 	1090.1.1 = {
-		rite = roman_rite
 	}
 }
 #k_finland
@@ -1374,12 +1373,12 @@
 	# Misc
 
 
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	# History
 
 	1178.1.1 = {
-		holding = castle_holding
+		holding = tribal_holding
 		districts = {
 			district = {
 				type = villages_district
@@ -1449,7 +1448,7 @@
 	culture = finnish
 	rite = finnish_pagan
 
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	# History
 
@@ -1476,7 +1475,7 @@
 	# Misc
 
 
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	# History
 
@@ -1645,12 +1644,12 @@
 	# Misc
 
 
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	# History
 
 	1178.1.1 = {
-		holding = castle_holding
+		holding = tribal_holding
 		districts = {
 			district = {
 				type = villages_district

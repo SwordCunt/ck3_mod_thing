@@ -65,11 +65,18 @@
 }
 ####b_zampia
 6674 = { #ZAMPIA
+	# culture/faith/rite copied from the capital of c_upper_gurma (barony became its own county)
+	culture = sorko
+	rite = west_african_bidu_pagan
 
 	# Misc
 
 	# History
 	#1276.1.1 = { religion = sunni }
+	1150.1.1 = {
+		culture = songhai
+		rite = maliki
+	}
 }
 ##d_yatenga
 ###c_gondo
@@ -129,24 +136,33 @@
 ###c_upper_gurma
 ####b_hombori
 6677 = { #HOMBORI
-	rite = west_african_pagan
+	# culture/faith/rite copied from the capital of c_upper_gurma (barony became its own county)
+	culture = sorko
+	rite = west_african_bidu_pagan
 
 	# Misc
 
 	# History
 	#1276.1.1 = { religion = sunni }
+	1150.1.1 = {
+		culture = songhai
+		rite = maliki
+	}
 }
 ###c_oudalan
 ####b_dinde
 6678 = { #DINDE
 	# culture/faith/rite copied from the capital of c_oudalan (barony became its own county)
 	culture = sorko
-	rite = west_african_pagan
+	rite = west_african_bidu_pagan
 
 	# Misc
 
 	# History
 	#1276.1.1 = { religion = sunni }
+	1150.1.1 = {
+		culture = songhai
+	}
 }
 ####b_oursi
 6679 = { #OURSI
@@ -158,6 +174,9 @@
 
 	# History
 	#1276.1.1 = { religion = sunni }
+	1150.1.1 = {
+		culture = songhai
+	}
 }
 ####b_kissi
 6680 = { #KISSI
@@ -210,6 +229,9 @@
 
 	# History
 	#1276.1.1 = { religion = sunni }
+	1150.1.1 = {
+		culture = songhai
+	}
 }
 ####b_dori
 6682 = { #DORI
@@ -221,6 +243,9 @@
 
 	# History
 	#1276.1.1 = { religion = sunni }
+	1150.1.1 = {
+		culture = songhai
+	}
 }
 ##d_lower_gurma
 ###c_bura
@@ -234,6 +259,9 @@
 	#religion = west_african_bida_pagan
 
 	# History
+	1150.1.1 = {
+		culture = songhai
+	}
 }
 ####b_bura
 6684 = { #BURA
@@ -347,6 +375,9 @@
 	# Misc
 
 	# History
+	1340.1.1 = {
+		culture = mossi
+	}
 }
 ####b_tondikwarey
 6687 = { #TONDIKWAREY
@@ -357,6 +388,9 @@
 	# Misc
 
 	# History
+	1340.1.1 = {
+		culture = mossi
+	}
 }
 ###c_say
 ####b_say
@@ -463,10 +497,16 @@
 }
 ####b_gurma-west
 6690 = { #GURMA-WEST
+	# culture/faith/rite copied from the capital of c_gurma (barony became its own county)
+	culture = gur
+	rite = west_african_pagan
 
 	# Misc
 
 	# History
+	1340.1.1 = {
+		culture = mossi
+	}
 }
 ####b_nungu
 6691 = { #NUNGU
@@ -477,6 +517,9 @@
 	# Misc
 
 	# History
+	1340.1.1 = {
+		culture = mossi
+	}
 }
 ####b_tenkudugo
 6692 = { #TENKUDUGO
@@ -487,6 +530,9 @@
 	# Misc
 
 	# History
+	1340.1.1 = {
+		culture = mossi
+	}
 }
 ##d_upper_gurma
 ###c_kurumba
@@ -574,6 +620,9 @@
 
 	# History
 	#1276.1.1 = { religion = sunni }
+	1340.1.1 = {
+		culture = mossi
+	}
 }
 ####b_zondoma
 6697 = { #ZONDOMA
@@ -585,6 +634,9 @@
 
 	# History
 	#1276.1.1 = { religion = sunni }
+	1340.1.1 = {
+		culture = mossi
+	}
 }
 ####b_gursi
 6698 = { #GURSI
@@ -596,6 +648,9 @@
 
 	# History
 	#1276.1.1 = { religion = sunni }
+	1340.1.1 = {
+		culture = mossi
+	}
 }
 ###c_seno
 ####b_douna
@@ -620,6 +675,9 @@
 
 	# History
 	#1276.1.1 = { religion = sunni }
+	1340.1.1 = {
+		culture = mossi
+	}
 }
 ####b_sanga
 6703 = { #SANGA
@@ -631,6 +689,9 @@
 
 	# History
 	#1276.1.1 = { religion = sunni }
+	1340.1.1 = {
+		culture = mossi
+	}
 }
 ###c_bandiagara
 ####b_ounjougou
@@ -740,6 +801,9 @@
 }
 ####b_seno-south
 6707 = { #SENO-SOUTH
+	# culture/faith/rite copied from the capital of c_seno (barony became its own county)
+	culture = marka
+	rite = west_african_pagan
 
 	# Misc
 
@@ -757,6 +821,9 @@
 	# Misc
 
 	# History
+	1250.1.1 = {
+		culture = mossi
+	}
 }
 ###c_biun
 ####b_gobnangou
@@ -768,6 +835,9 @@
 	# Misc
 
 	# History
+	1280.1.1 = {
+		culture = mossi
+	}
 }
 ####b_pentenga
 6720 = { #PENTENGA
@@ -778,6 +848,9 @@
 	# Misc
 
 	# History
+	1280.1.1 = {
+		culture = mossi
+	}
 }
 ####b_biun
 6721 = { #BIUN

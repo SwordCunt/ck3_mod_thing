@@ -32,8 +32,7 @@
 11720 = { #LIAO_ENZHOU
 	# culture/faith/rite copied from the capital of c_LIAO_dading (barony became its own county)
 	culture = khitan
-	rite = tengri_pagan
-	holding = tribal_holding # formerly empty
+	holding = nomad_holding # formerly empty
 	1066.1.1 = {
 		rite = dhyana
 		holding = city_holding
@@ -54,8 +53,7 @@
 11719 = { #LIAO_SONGSHANZHOU
 	# culture/faith/rite copied from the capital of c_LIAO_dading (barony became its own county)
 	culture = khitan
-	rite = tengri_pagan
-	holding = tribal_holding # formerly empty
+	holding = nomad_holding # formerly empty
 	1066.1.1 = {
 		rite = dhyana
 		holding = church_holding
@@ -85,8 +83,7 @@
 12427 = { #CIRLZJ_JIANTING
 	# culture/faith/rite copied from the capital of c_LIAO_dading (barony became its own county)
 	culture = khitan
-	rite = tengri_pagan
-	holding = tribal_holding # formerly empty
+	holding = nomad_holding # formerly empty
 	1066.1.1 = {
 		rite = dhyana
 	}
@@ -106,7 +103,7 @@
 12429 = { #CIRLZJ_BEIAN
 	# culture/faith/rite copied from the capital of c_lzj_chengdexi (barony became its own county)
 	culture = khitan
-	rite = mahayana
+	rite = avatamsaka
 	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		holding = city_holding
@@ -116,7 +113,7 @@
 12415 = { #CIRLZJ_CHAOLIJIANG
 	# culture/faith/rite copied from the capital of c_lzj_chengdexi (barony became its own county)
 	culture = khitan
-	rite = mahayana
+	rite = avatamsaka
 	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		holding = church_holding
@@ -126,8 +123,8 @@
 12416 = { #CIRLZJ_XUEFANG
 	# culture/faith/rite copied from the capital of c_lzj_chengdexi (barony became its own county)
 	culture = khitan
-	rite = mahayana
-	holding = castle_holding # formerly empty
+	rite = avatamsaka
+	holding = nomad_holding # formerly empty
 }
 ###c_lzj_chengde
 ####b_cirlzj_luexiating
@@ -144,14 +141,14 @@
 12426 = { #CIRLZJ_CHENGDE
 	# culture/faith/rite copied from the capital of c_lzj_chengde (barony became its own county)
 	culture = han
-	rite = mahayana
-	holding = castle_holding # formerly empty
+	rite = avatamsaka
+	holding = nomad_holding # formerly empty
 }
 ####b_cirlzj_xinghua
 12418 = { #CIRLZJ_XINGHUA
 	# culture/faith/rite copied from the capital of c_lzj_chengde (barony became its own county)
 	culture = han
-	rite = mahayana
+	rite = avatamsaka
 	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		holding = city_holding
@@ -161,7 +158,7 @@
 12420 = { #CIRLZJ_QINGLONGHE
 	# culture/faith/rite copied from the capital of c_lzj_chengde (barony became its own county)
 	culture = han
-	rite = mahayana
+	rite = avatamsaka
 	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		holding = church_holding
@@ -182,7 +179,7 @@
 12430 = { #CIRLZJ_YUDAOKOU
 	# culture/faith/rite copied from the capital of c_lxj_yuyidong (barony became its own county)
 	culture = khitan
-	rite = mahayana
+	rite = avatamsaka
 	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		holding = city_holding
@@ -204,7 +201,6 @@
 11753 = { #LIAO_JIANZHOU
 	# culture/faith/rite copied from the capital of c_woye (barony became its own county)
 	culture = khitan
-	rite = tengri_pagan
 	holding = herder_holding # formerly empty
 	867.1.1 = {
 		province_size = 4
@@ -222,7 +218,6 @@
 11718 = { #LIAO_GAOZHOU
 	# culture/faith/rite copied from the capital of c_woye (barony became its own county)
 	culture = khitan
-	rite = tengri_pagan
 	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		rite = dhyana
@@ -256,7 +251,6 @@
 11715 = {
 	# culture/faith/rite copied from the capital of c_liao_fengzhou (barony became its own county)
 	culture = khitan
-	rite = tengri_pagan
 	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		rite = dhyana
@@ -301,7 +295,6 @@
 11761 = { #LIAO_CHUANZHOU
 	# culture/faith/rite copied from the capital of c_LIAO_chaoyang (barony became its own county)
 	culture = khitan
-	rite = tengri_pagan
 	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		rite = dhyana
@@ -332,7 +325,6 @@
 11772 = { #LIAO_QIANZHOU2
 	# culture/faith/rite copied from the capital of c_LIAO_chaoyang (barony became its own county)
 	culture = khitan
-	rite = tengri_pagan
 	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		rite = dhyana
@@ -354,8 +346,7 @@
 11758 = {
 	# culture/faith/rite copied from the capital of c_LIAO_chaoyang (barony became its own county)
 	culture = khitan
-	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = nomad_holding # formerly empty
 	1066.1.1 = {
 		rite = dhyana
 	}
@@ -375,8 +366,8 @@
 9694 = { #PINGZHOU
 	# culture/faith/rite copied from the capital of c_lnj_liaoxi (barony became its own county)
 	culture = khitan
-	rite = mahayana
-	holding = castle_holding # formerly empty
+	rite = avatamsaka
+	holding = nomad_holding # formerly empty
 	1066.1.1 = {
 		holding = city_holding
 	}
@@ -385,8 +376,8 @@
 12421 = { #CIRLZJ_LONGTAN
 	# culture/faith/rite copied from the capital of c_lnj_liaoxi (barony became its own county)
 	culture = khitan
-	rite = mahayana
-	holding = castle_holding # formerly empty
+	rite = avatamsaka
+	holding = nomad_holding # formerly empty
 	1066.1.1 = {
 		holding = church_holding
 	}
@@ -406,7 +397,7 @@
 11760 = { #LIAO_LIPING
 	# culture/faith/rite copied from the capital of c_lnj_liaoxibei (barony became its own county)
 	culture = khitan
-	rite = mahayana
+	rite = avatamsaka
 	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		holding = church_holding
@@ -416,7 +407,7 @@
 12423 = { #CIRLZJ_FUSU
 	# culture/faith/rite copied from the capital of c_lnj_liaoxibei (barony became its own county)
 	culture = khitan
-	rite = mahayana
+	rite = avatamsaka
 	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		holding = city_holding
@@ -426,8 +417,8 @@
 11775 = { #LIAO_ANDEFU
 	# culture/faith/rite copied from the capital of c_lnj_liaoxibei (barony became its own county)
 	culture = khitan
-	rite = mahayana
-	holding = castle_holding # formerly empty
+	rite = avatamsaka
+	holding = nomad_holding # formerly empty
 }
 ###c_LIAO_jinzhou
 ####b_Liao_Yizhou3
@@ -456,8 +447,7 @@
 11776 = { #LIAO_XIZHOU
 	# culture/faith/rite copied from the capital of c_LIAO_jinzhou (barony became its own county)
 	culture = khitan
-	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = nomad_holding # formerly empty
 	1066.1.1 = {
 		rite = dhyana
 		holding = city_holding
@@ -478,8 +468,7 @@
 11774 = { #LIAO_JINZHOU
 	# culture/faith/rite copied from the capital of c_LIAO_jinzhou (barony became its own county)
 	culture = khitan
-	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = nomad_holding # formerly empty
 	1066.1.1 = {
 		rite = dhyana
 		holding = church_holding
@@ -531,7 +520,6 @@
 11766 = {
 	# culture/faith/rite copied from the capital of c_LIAO_liaozhou (barony became its own county)
 	culture = khitan
-	rite = tengri_pagan
 	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		rite = dhyana
@@ -553,7 +541,6 @@
 11771 = {
 	# culture/faith/rite copied from the capital of c_LIAO_liaozhou (barony became its own county)
 	culture = khitan
-	rite = tengri_pagan
 	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		rite = dhyana
@@ -607,8 +594,7 @@
 11763 = {
 	# culture/faith/rite copied from the capital of c_LIAO_xianzhou (barony became its own county)
 	culture = khitan
-	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = nomad_holding # formerly empty
 	1066.1.1 = {
 		rite = dhyana
 		holding = church_holding
@@ -638,8 +624,7 @@
 11764 = {
 	# culture/faith/rite copied from the capital of c_LIAO_xianzhou (barony became its own county)
 	culture = khitan
-	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = nomad_holding # formerly empty
 	1066.1.1 = {
 		rite = dhyana
 		holding = city_holding
@@ -672,7 +657,7 @@
 12409 = { #CIRLXJ_DONGTING
 	# culture/faith/rite copied from the capital of c_lxj_huanzhou (barony became its own county)
 	culture = khitan
-	rite = mahayana
+	rite = avatamsaka
 	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		holding = city_holding
@@ -682,7 +667,7 @@
 12410 = { #CIRLXJ_NANPO
 	# culture/faith/rite copied from the capital of c_lxj_huanzhou (barony became its own county)
 	culture = khitan
-	rite = mahayana
+	rite = avatamsaka
 	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		holding = church_holding
@@ -703,7 +688,7 @@
 12407 = { #CIRLXJ_YUNYUDI
 	# culture/faith/rite copied from the capital of c_lxj_yangchengzhou (barony became its own county)
 	culture = khitan
-	rite = mahayana
+	rite = avatamsaka
 	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		holding = city_holding
@@ -713,7 +698,7 @@
 12408 = { #CIRLXJ_LILINGTAIYI
 	# culture/faith/rite copied from the capital of c_lxj_yangchengzhou (barony became its own county)
 	culture = khitan
-	rite = mahayana
+	rite = avatamsaka
 	holding = herder_holding # formerly empty
 	1066.1.1 = {
 		holding = church_holding

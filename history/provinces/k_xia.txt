@@ -86,7 +86,7 @@
 	# culture/faith/rite copied from the capital of c_langshan (barony became its own county)
 	culture = tangut
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	800.1.1 = {
 		culture = ongud
@@ -275,7 +275,7 @@
 	# culture/faith/rite copied from the capital of c_keyimen (barony became its own county)
 	culture = yughur
 	rite = avatamsaka
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	1002.1.1 = {
 		culture = tangut
@@ -296,7 +296,7 @@
 
 	}
 	1100.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1178.1.1 = {
 		districts = {
@@ -410,7 +410,7 @@
 
 	1038.1.1 = {
 		culture = tangut
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		districts = {
@@ -459,7 +459,7 @@
 
 	1038.1.1 = {
 		culture = tangut
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		districts = {
@@ -581,12 +581,12 @@
 9519 = { #JIAHE
 	# culture/faith/rite copied from the capital of c_zhenfan (barony became its own county)
 	culture = bodpa
-	rite = mahayana
-	holding = castle_holding # formerly empty
+	rite = yogacara
+	holding = tribal_holding # formerly empty
 
 	1032.1.1 = {
 		culture = tangut
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -673,11 +673,11 @@
 9535 = { #CHAOGETUHURE
 	# culture/faith/rite copied from the capital of c_tengger (barony became its own county)
 	culture = han
-	rite = mahayana
-	holding = castle_holding # formerly empty |nomad
+	rite = yogacara
+	holding = tribal_holding # formerly empty |nomad
 	1038.1.1 = {
 		culture = tangut
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -745,7 +745,7 @@
 	# culture/faith/rite copied from the capital of c_alxa (barony became its own county)
 	culture = tuyuhun
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1032.1.1 = {
 		culture = tangut
 		rite = melieism
@@ -760,7 +760,7 @@
 	# culture/faith/rite copied from the capital of c_alxa (barony became its own county)
 	culture = tuyuhun
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 	1032.1.1 = {
 		culture = tangut
 		rite = melieism
@@ -842,7 +842,7 @@
 10090 = {	# LINGWU
 	# culture/faith/rite copied from the capital of c_lingzhou (barony became its own county)
 	culture = tangut
-	rite = vajrayana
+	rite = mantrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -854,7 +854,7 @@
 	}
 
 	1000.1.1 = {
-		rite = vajrayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -891,7 +891,7 @@
 13089 = {	# YAODE
 	# culture/faith/rite copied from the capital of c_lingzhou (barony became its own county)
 	culture = tangut
-	rite = vajrayana
+	rite = mantrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -903,7 +903,7 @@
 	}
 
 	1000.1.1 = {
-		rite = vajrayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -943,10 +943,10 @@
 13140 = {	# ANLE
 	# culture/faith/rite copied from the capital of c_lingzhou (barony became its own county)
 	culture = tangut
-	rite = vajrayana
+	rite = mantrayana
 	holding = castle_holding # formerly empty
 	1000.1.1 = {
-		rite = vajrayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -1026,7 +1026,7 @@
 10089 = {	# DINGYAUN
 	# culture/faith/rite copied from the capital of c_huaiyuan (barony became its own county)
 	culture = tangut
-	rite = vajrayana
+	rite = mantrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1040,7 +1040,7 @@
 	}
 
 	1000.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -1086,7 +1086,7 @@
 12957 = {	# BAOJING
 	# culture/faith/rite copied from the capital of c_huaiyuan (barony became its own county)
 	culture = tangut
-	rite = vajrayana
+	rite = mantrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1098,7 +1098,7 @@
 	}
 
 	1000.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -1138,10 +1138,10 @@
 13096 = {	# LINHE
 	# culture/faith/rite copied from the capital of c_huaiyuan (barony became its own county)
 	culture = tangut
-	rite = vajrayana
+	rite = mantrayana
 	holding = castle_holding # formerly empty
 	1000.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -1232,7 +1232,7 @@
 10095 = {	# CHANGHUA
 	# culture/faith/rite copied from the capital of c_weizhou_3 (barony became its own county)
 	culture = tangut
-	rite = vajrayana
+	rite = mantrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1248,7 +1248,7 @@
 	}
 
 	1000.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -1378,7 +1378,7 @@
 12351 = {	# ROULANG
 	# culture/faith/rite copied from the capital of c_wulan (barony became its own county)
 	culture = han
-	rite = mahayana
+	rite = yogacara
 	holding = city_holding
 
 	867.1.1 = {
@@ -1395,7 +1395,7 @@
 
 	1038.1.1 = {
 		culture = tangut
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -1436,7 +1436,7 @@
 9534 = {	# SHATUO
 	# culture/faith/rite copied from the capital of c_wulan (barony became its own county)
 	culture = han
-	rite = mahayana
+	rite = yogacara
 	holding = church_holding
 
 	867.1.1 = {
@@ -1453,7 +1453,7 @@
 
 	1038.1.1 = {
 		culture = tangut
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -1573,7 +1573,7 @@
 12959 = {	# FENGAN
 	# culture/faith/rite copied from the capital of c_xiongzhou (barony became its own county)
 	culture = tangut
-	rite = vajrayana
+	rite = mantrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -1591,7 +1591,7 @@
 	}
 
 	1000.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -1637,7 +1637,7 @@
 13086 = {	# XIASHI
 	# culture/faith/rite copied from the capital of c_xiongzhou (barony became its own county)
 	culture = tangut
-	rite = vajrayana
+	rite = mantrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -1649,7 +1649,7 @@
 	}
 
 	1000.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -1689,10 +1689,10 @@
 13087 = {	# WEIJING
 	# culture/faith/rite copied from the capital of c_xiongzhou (barony became its own county)
 	culture = tangut
-	rite = vajrayana
+	rite = mantrayana
 	holding = castle_holding # formerly empty
 	1000.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -1777,7 +1777,7 @@
 12348 = {	# HUICHUAN
 	# culture/faith/rite copied from the capital of c_huizhou (barony became its own county)
 	culture = han
-	rite = mahayana
+	rite = yogacara
 	holding = city_holding
 
 	867.1.1 = {
@@ -1828,7 +1828,7 @@
 12349 = {	# TIANDU
 	# culture/faith/rite copied from the capital of c_huizhou (barony became its own county)
 	culture = han
-	rite = mahayana
+	rite = yogacara
 	holding = church_holding
 
 	867.1.1 = {
@@ -1876,7 +1876,7 @@
 12353 = {	# TONGAN
 	# culture/faith/rite copied from the capital of c_huizhou (barony became its own county)
 	culture = han
-	rite = mahayana
+	rite = yogacara
 	holding = castle_holding # formerly empty
 }
 ##d_xiasui
@@ -2120,7 +2120,7 @@
 10431 = {	# SUIDE
 	# culture/faith/rite copied from the capital of c_suizhou (barony became its own county)
 	culture = tangut
-	rite = vajrayana
+	rite = mantrayana
 	holding = city_holding
 
 	867.1.1 = {
@@ -2168,7 +2168,7 @@
 13071 = {	# YANFU
 	# culture/faith/rite copied from the capital of c_suizhou (barony became its own county)
 	culture = tangut
-	rite = vajrayana
+	rite = mantrayana
 	holding = church_holding
 
 	867.1.1 = {
@@ -2287,7 +2287,7 @@
 10105 = {	# ZHENXIANG
 	# culture/faith/rite copied from the capital of c_yinzhou (barony became its own county)
 	culture = tuyuhun
-	rite = mahayana
+	rite = yogacara
 	holding = castle_holding
 
 	867.1.1 = {
@@ -2338,7 +2338,7 @@
 10104 = {	# KAIGUANG
 	# culture/faith/rite copied from the capital of c_yinzhou (barony became its own county)
 	culture = tuyuhun
-	rite = mahayana
+	rite = yogacara
 	holding = church_holding
 
 	867.1.1 = {
@@ -2566,7 +2566,10 @@
 	# culture/faith/rite copied from the capital of c_wuyuan (barony became its own county)
 	culture = tangut
 	rite = melieism
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
+	1066.9.15 = {
+		holding = castle_holding
+	}
 }
 ###c_youzhou_2
 ####b_changze
@@ -2738,7 +2741,10 @@
 	# culture/faith/rite copied from the capital of c_youzhou_2 (barony became its own county)
 	culture = tangut
 	rite = melieism
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
+	1066.9.15 = {
+		holding = castle_holding
+	}
 }
 ###c_quye
 ####b_quye
@@ -2830,7 +2836,7 @@
 
 	1038.1.1 = {
 		culture = tangut
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		districts = {
@@ -2883,7 +2889,7 @@
 
 	1038.1.1 = {
 		culture = tangut
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		districts = {
@@ -3001,7 +3007,7 @@
 13156 = {	# ZHONGSHOUXIANG
 	# culture/faith/rite copied from the capital of c_tiande (barony became its own county)
 	culture = han
-	rite = mahayana
+	rite = vinaya
 	holding = city_holding
 
 	867.1.1 = {
@@ -3014,7 +3020,7 @@
 
 	1038.1.1 = {
 		culture = tangut
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -3121,7 +3127,7 @@
 12973 = {	# YONGFENG
 	# culture/faith/rite copied from the capital of c_lxj_fengzhou (barony became its own county)
 	culture = tuyuhun
-	rite = mahayana
+	rite = yogacara
 	holding = city_holding
 
 	867.1.1 = {
@@ -3138,7 +3144,7 @@
 
 	1038.1.1 = {
 		culture = tangut
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -3179,7 +3185,7 @@
 12398 = {	# XISHOUXIANG
 	# culture/faith/rite copied from the capital of c_lxj_fengzhou (barony became its own county)
 	culture = tuyuhun
-	rite = mahayana
+	rite = yogacara
 	holding = church_holding
 
 	867.1.1 = {
@@ -3194,7 +3200,7 @@
 
 	1038.1.1 = {
 		culture = tangut
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -3243,7 +3249,7 @@
 9522 = { #SHENWU
 	# culture/faith/rite copied from the capital of c_liangzhou (barony became its own county)
 	culture = han
-	rite = mahayana
+	rite = sukhavati
 	holding = church_holding
 
 	900.1.1 = {
@@ -3307,11 +3313,10 @@
 9517 = { #XIUTU
 	# culture/faith/rite copied from the capital of c_fanhe (barony became its own county)
 	culture = han
-	rite = dhyana
+	rite = avatamsaka
 	holding = city_holding
 
 	1000.1.1 = {
-		culture = yughur
 	}
 	1038.1.1 = {
 		rite = sukhavati
@@ -3365,8 +3370,8 @@
 ####b_xinquan
 9529 = { #XINQUAN
 	# culture/faith/rite copied from the capital of c_baishan (barony became its own county)
-	culture = bodpa
-	rite = yogacara
+	culture = han
+	rite = avatamsaka
 	holding = city_holding
 
 	1032.1.1 = {
@@ -3414,7 +3419,7 @@
 9530 = { #AOWEI
 	# culture/faith/rite copied from the capital of c_zhanyin (barony became its own county)
 	culture = han
-	rite = yogacara
+	rite = avatamsaka
 	holding = church_holding
 
 	1178.1.1 = {
@@ -3433,7 +3438,7 @@
 9527 = { #ZHIYANG
 	# culture/faith/rite copied from the capital of c_zhanyin (barony became its own county)
 	culture = han
-	rite = yogacara
+	rite = avatamsaka
 	holding = city_holding
 
 	1178.1.1 = {
@@ -3476,7 +3481,7 @@
 9526 = { #YUNJIE
 	# culture/faith/rite copied from the capital of c_guangwu (barony became its own county)
 	culture = han
-	rite = yogacara
+	rite = avatamsaka
 	holding = city_holding
 
 	1178.1.1 = {
@@ -3495,7 +3500,7 @@
 9524 = { #HERONG
 	# culture/faith/rite copied from the capital of c_guangwu (barony became its own county)
 	culture = han
-	rite = yogacara
+	rite = avatamsaka
 	holding = church_holding
 
 	1178.1.1 = {
@@ -3551,14 +3556,14 @@
 9417 = { #LONGZHI
 	# culture/faith/rite copied from the capital of c_xiningzhou (barony became its own county)
 	culture = han
-	rite = mahayana
+	rite = yogacara
 	holding = city_holding
 
 	800.1.1 = {
-		rite = vajrayana
+		rite = lamaism
 	}
 	1140.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1178.1.1 = {
 		rite = avatamsaka
@@ -3577,14 +3582,14 @@
 9416 = { #MIAOCHUAN
 	# culture/faith/rite copied from the capital of c_xiningzhou (barony became its own county)
 	culture = han
-	rite = mahayana
+	rite = yogacara
 	holding = church_holding
 
 	800.1.1 = {
-		rite = vajrayana
+		rite = lamaism
 	}
 	1140.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1178.1.1 = {
 		rite = avatamsaka
@@ -3603,14 +3608,14 @@
 9415 = { #GEMEN
 	# culture/faith/rite copied from the capital of c_xiningzhou (barony became its own county)
 	culture = han
-	rite = mahayana
+	rite = yogacara
 	holding = church_holding
 
 	800.1.1 = {
-		rite = vajrayana
+		rite = lamaism
 	}
 	1140.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1178.1.1 = {
 		rite = avatamsaka
@@ -3657,7 +3662,7 @@
 9420 = { #MICHUAN
 	# culture/faith/rite copied from the capital of c_kuozhou (barony became its own county)
 	culture = tuyuhun
-	rite = tengri_pagan
+	rite = yogacara
 	holding = church_holding
 
 	700.1.1 = {
@@ -3698,11 +3703,11 @@
 9512 = { #SEMNYI
 	# culture/faith/rite copied from the capital of c_qilin (barony became its own county)
 	culture = tuyuhun
-	rite = tengri_pagan
-	holding = castle_holding # formerly empty |tribal
+	rite = lamaism
+	holding = tribal_holding # formerly empty |tribal
 	894.1.1 = {
 		culture = yughur
-		rite = vajrayana
+		rite = lamaism
 	}
 }
 ###c_yalong
@@ -3732,13 +3737,13 @@
 	# culture/faith/rite copied from the capital of c_yalong (barony became its own county)
 	culture = tuyuhun
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty |tribal
+	holding = tribal_holding # formerly empty |tribal
 	894.1.1 = {
 		culture = yughur
 		rite = manichean
 	}
 	1038.1.1 = {
-		rite = vajrayana
+		rite = lamaism
 	}
 	1066.1.1 = {
 		rite = lamaism
@@ -3798,18 +3803,18 @@
 ####b_shandan
 9514 = { #SHANDAN
 	# culture/faith/rite copied from the capital of c_ganzhou (barony became its own county)
-	culture = sogdian
-	rite = mahayana
+	culture = han
+	rite = avatamsaka
 	holding = city_holding
 
 	894.1.1 = {
 		culture = yughur
 	}
 	926.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1038.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -3829,18 +3834,18 @@
 ####b_yanzhi
 9515 = { #YANZHI
 	# culture/faith/rite copied from the capital of c_ganzhou (barony became its own county)
-	culture = sogdian
-	rite = mahayana
+	culture = han
+	rite = avatamsaka
 	holding = church_holding
 
 	894.1.1 = {
 		culture = yughur
 	}
 	926.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1038.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -3860,9 +3865,6 @@
 ###c_liaoquan
 ####b_ganjun
 9501 = { #GANJUN
-	# culture/faith/rite copied from the capital of c_liaoquan (barony became its own county)
-	culture = han
-	rite = mahayana
 	# Misc
 
 	holding = castle_holding
@@ -3870,10 +3872,8 @@
 	# History
 
 	894.1.1 = {
-		culture = yughur
 	}
 	1038.1.1 = {
-		rite = mahayana
 	}
 	1178.1.1 = {
 		districts = {
@@ -3905,16 +3905,11 @@
 }
 ####b_heli
 9503 = { #HELI
-	# culture/faith/rite copied from the capital of c_liaoquan (barony became its own county)
-	culture = han
-	rite = mahayana
 	holding = church_holding
 
 	894.1.1 = {
-		culture = yughur
 	}
 	1038.1.1 = {
-		rite = mahayana
 	}
 	1178.1.1 = {
 		districts = {
@@ -3933,7 +3928,7 @@
 9499 = { #QILIAN
 	# culture/faith/rite copied from the capital of c_jiankang (barony became its own county)
 	culture = han
-	rite = mahayana
+	rite = avatamsaka
 	holding = church_holding
 
 	894.1.1 = {
@@ -3941,13 +3936,13 @@
 		rite = manichean
 	}
 	1038.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
 	}
 	1080.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1178.1.1 = {
 		districts = {
@@ -3992,7 +3987,7 @@
 9495 = { #BAITING
 	# culture/faith/rite copied from the capital of c_zhenwu_1 (barony became its own county)
 	culture = han
-	rite = mahayana
+	rite = avatamsaka
 	holding = city_holding
 
 	894.1.1 = {
@@ -4013,9 +4008,6 @@
 ###c_jiuquan
 ####b_dongting
 9493 = { #DONGTING
-	# culture/faith/rite copied from the capital of c_jiuquan (barony became its own county)
-	culture = tocharian
-	rite = mahayana
 	# Misc
 
 	holding = castle_holding
@@ -4023,7 +4015,6 @@
 	# History
 
 	894.1.1 = {
-		culture = yughur
 	}
 	1178.1.1 = {
 		districts = {
@@ -4062,13 +4053,9 @@
 }
 ####b_fulu
 9498 = { #FULU
-	# culture/faith/rite copied from the capital of c_jiuquan (barony became its own county)
-	culture = tocharian
-	rite = mahayana
 	holding = church_holding
 
 	894.1.1 = {
-		culture = yughur
 	}
 	1178.1.1 = {
 		districts = {
@@ -4085,9 +4072,6 @@
 ###c_yumen
 ####b_jinshan
 9491 = { #JINSHAN
-	# culture/faith/rite copied from the capital of c_yumen (barony became its own county)
-	culture = han
-	rite = mahayana
 	# Misc
 
 	holding = castle_holding
@@ -4095,7 +4079,6 @@
 	# History
 
 	894.1.1 = {
-		culture = yughur
 	}
 	1178.1.1 = {
 		districts = {
@@ -4126,13 +4109,9 @@
 }
 ####b_dudeng
 9492 = { #DUDENG
-	# culture/faith/rite copied from the capital of c_yumen (barony became its own county)
-	culture = han
-	rite = mahayana
 	holding = church_holding
 
 	894.1.1 = {
-		culture = yughur
 	}
 	1178.1.1 = {
 		districts = {
@@ -4237,12 +4216,12 @@
 	# culture/faith/rite copied from the capital of c_tongcheng (barony became its own county)
 	culture = tangut
 	rite = manichean
-	holding = castle_holding # formerly empty
+	holding = tribal_holding # formerly empty
 
 	# History
 
 	1000.1.1 = {
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1032.1.1 = {
 		rite = avatamsaka
@@ -4353,7 +4332,7 @@
 	# culture/faith/rite copied from the capital of c_wentugaole (barony became its own county)
 	culture = tuyuhun
 	rite = manichean
-	holding = castle_holding # formerly empty |nomad
+	holding = tribal_holding # formerly empty |nomad
 	700.1.1 = {
 		rite = melieism
 	}
@@ -4477,7 +4456,7 @@
 	}
 	1050.1.1 = {
 		culture = tangut
-		rite = mahayana
+		rite = avatamsaka
 	}
 	1066.1.1 = {
 		rite = avatamsaka
@@ -4573,7 +4552,7 @@
 	# culture/faith/rite copied from the capital of c_mazongshan (barony became its own county)
 	culture = yughur
 	rite = manichean
-	holding = castle_holding # formerly empty |nomad
+	holding = tribal_holding # formerly empty |nomad
 	1032.1.1 = {
 		culture = tangut
 		rite = melieism
@@ -4648,8 +4627,11 @@
 9471 = { #TUANJIE
 	# culture/faith/rite copied from the capital of c_aksay (barony became its own county)
 	culture = tuyuhun
-	rite = mahayana
-	holding = castle_holding # formerly empty |nomad
+	rite = avatamsaka
+	holding = tribal_holding # formerly empty |nomad
+	1066.9.15 = {
+		holding = tribal_holding
+	}
 }
 ###c_haltang
 ####b_dahaleteng
@@ -4697,5 +4679,8 @@
 	# culture/faith/rite copied from the capital of c_haltang (barony became its own county)
 	culture = tuyuhun
 	rite = tengri_pagan
-	holding = castle_holding # formerly empty |nomad
+	holding = tribal_holding # formerly empty |nomad
+	1066.9.15 = {
+		holding = tribal_holding
+	}
 }
