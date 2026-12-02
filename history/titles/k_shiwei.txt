@@ -66,12 +66,8 @@ c_SW_zhongcheziguo = {
 c_FIC_Mong_Xisaiyin = {
 	867.1.1 = {
 		holder = herder_tributary_11571_867
-		liege = 0
+		liege = "d_SW_heicheziguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_zhongcheziguo
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = heichezi_8
@@ -85,12 +81,8 @@ c_FIC_Mong_Xisaiyin = {
 c_FIC_Mong_Beiheisha = {
 	867.1.1 = {
 		holder = herder_tributary_11577_867
-		liege = 0
+		liege = "d_SW_heicheziguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_zhongcheziguo
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = heichezi_8
@@ -104,12 +96,8 @@ c_FIC_Mong_Beiheisha = {
 c_FIC_Mong_Nanchezi = {
 	867.1.1 = {
 		holder = herder_tributary_11576_867
-		liege = 0
+		liege = "d_SW_heicheziguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_zhongcheziguo
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = heichezi_8
@@ -135,12 +123,8 @@ c_SW_dongcheziguo = {
 c_FIC_Mong_Dongheisha = {
 	867.1.1 = {
 		holder = herder_tributary_11573_867
-		liege = 0
+		liege = "d_SW_heicheziguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_dongcheziguo
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = heichezi_8
@@ -154,12 +138,8 @@ c_FIC_Mong_Dongheisha = {
 c_FIC_Mong_Chezier = {
 	867.1.1 = {
 		holder = herder_tributary_11574_867
-		liege = 0
+		liege = "d_SW_heicheziguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_dongcheziguo
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = heichezi_8
@@ -173,12 +153,8 @@ c_FIC_Mong_Chezier = {
 c_FIC_Mong_Kharulagai = {
 	867.1.1 = {
 		holder = herder_tributary_11575_867
-		liege = 0
+		liege = "d_SW_heicheziguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_dongcheziguo
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = heichezi_8
@@ -515,12 +491,8 @@ c_SW_pibeihe = {
 c_FIC_Mong_Genhegol = {
 	867.1.1 = {
 		holder = herder_tributary_11620_867
-		liege = 0
+		liege = "d_SW_dashiweiguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_pibeihe
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = mongol_dashiweiguo_7
@@ -534,12 +506,8 @@ c_FIC_Mong_Genhegol = {
 c_FIC_Mong_Olanuur = {
 	867.1.1 = {
 		holder = herder_tributary_11621_867
-		liege = 0
+		liege = "d_SW_dashiweiguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_pibeihe
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = mongol_dashiweiguo_7
@@ -565,12 +533,8 @@ c_SW_ergunia = {
 c_FIC_Mong_Gangoluul = {
 	867.1.1 = {
 		holder = herder_tributary_11617_867
-		liege = 0
+		liege = "d_SW_dashiweiguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_ergunia
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = mongol_dashiweiguo_7
@@ -584,12 +548,8 @@ c_FIC_Mong_Gangoluul = {
 c_FIC_Mong_Nyurgol = {
 	867.1.1 = {
 		holder = herder_tributary_11618_867
-		liege = 0
+		liege = "d_SW_dashiweiguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_ergunia
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = mongol_dashiweiguo_7
@@ -683,12 +643,8 @@ c_FIC_Amur_Yuancao = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11629_867
-		liege = 0
+		liege = "d_SW_lingxiguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_lingxiguo
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -705,12 +661,8 @@ c_FIC_Amur_Hurka = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11630_867
-		liege = 0
+		liege = "d_SW_lingxiguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_lingxiguo
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -798,12 +750,8 @@ c_FIC_Amur_Iskenhe = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11633_867
-		liege = 0
+		liege = "d_SW_lingxiguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_powoguo
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -820,12 +768,8 @@ c_FIC_Amur_Ganyijiang = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11634_867
-		liege = 0
+		liege = "d_SW_lingxiguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_powoguo
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -842,12 +786,8 @@ c_FIC_Amur_Ganhejiang = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11635_867
-		liege = 0
+		liege = "d_SW_lingxiguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_powoguo
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -981,12 +921,8 @@ c_SW_nabeiguo = {
 c_FIC_Amur_Baihetudi = {
 	867.1.1 = {
 		holder = herder_tributary_11646_867
-		liege = 0
+		liege = "d_SW_qingxingan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_nabeiguo
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -1002,12 +938,8 @@ c_FIC_Amur_Baihetudi = {
 c_FIC_Amur_Jindiaotudi = {
 	867.1.1 = {
 		holder = herder_tributary_11645_867
-		liege = 0
+		liege = "d_SW_qingxingan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_nabeiguo
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -1023,12 +955,8 @@ c_FIC_Amur_Jindiaotudi = {
 c_FIC_Amur_Bailangtudi = {
 	867.1.1 = {
 		holder = herder_tributary_11644_867
-		liege = 0
+		liege = "d_SW_qingxingan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_nabeiguo
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -1058,12 +986,8 @@ c_SW_xingnabei = {
 c_FIC_Amur_Gaocaoer = {
 	867.1.1 = {
 		holder = herder_tributary_11643_867
-		liege = 0
+		liege = "d_SW_qingxingan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_xingnabei
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -1187,12 +1111,8 @@ c_FIC_Amur_Jiaruzhe = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11658_867
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_jiqin_hari
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -1207,12 +1127,8 @@ c_FIC_Amur_Jiaruzhe = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11658_1178
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_jiqin_hari
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1221,12 +1137,8 @@ c_FIC_Amur_Xuduohubo = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11659_867
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_jiqin_hari
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -1241,12 +1153,8 @@ c_FIC_Amur_Xuduohubo = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11659_1178
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_jiqin_hari
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1255,12 +1163,8 @@ c_FIC_Amur_Nenshidi = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11667_867
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_jiqin_hari
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -1275,12 +1179,8 @@ c_FIC_Amur_Nenshidi = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11667_1178
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_jiqin_hari
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1308,12 +1208,8 @@ c_FIC_Amur_Dalukou = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11660_867
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_ruzhejiang
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -1338,12 +1234,8 @@ c_FIC_Amur_Dalukou = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11660_1178
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_ruzhejiang
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1352,12 +1244,8 @@ c_FIC_Amur_Heyucun = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11662_867
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_ruzhejiang
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -1382,12 +1270,8 @@ c_FIC_Amur_Heyucun = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11662_1178
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_ruzhejiang
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1413,12 +1297,8 @@ c_FIC_Amur_Pilutidu = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11663_867
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_dongruzhe
-			contract_group = tributary_nomadic
-		}
 	}	
 	1066.1.1 = {
 		holder = ruzhe_8
@@ -1432,12 +1312,8 @@ c_FIC_Amur_Pilutidu = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11663_1178
-		liege = 0
+		liege = "e_jin"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_dongruzhe
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1446,12 +1322,8 @@ c_FIC_Amur_Nenshuide = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11666_867
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_dongruzhe
-			contract_group = tributary_nomadic
-		}
 	}	
 	1066.1.1 = {
 		holder = ruzhe_8
@@ -1465,12 +1337,8 @@ c_FIC_Amur_Nenshuide = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11666_1178
-		liege = 0
+		liege = "e_jin"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_dongruzhe
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1586,12 +1454,8 @@ c_FIC_Amur_Xijiadamo = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11678_867
-		liege = 0
+		liege = "d_SW_puyudao"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_damoguo
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -1608,12 +1472,8 @@ c_FIC_Amur_Xiaoqiu = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11679_867
-		liege = 0
+		liege = "d_SW_puyudao"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_damoguo
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -1630,12 +1490,8 @@ c_FIC_Amur_Luhean = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11677_867
-		liege = 0
+		liege = "d_SW_puyudao"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_damoguo
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -1667,12 +1523,8 @@ c_FIC_Amur_Dongweian = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11681_867
-		liege = 0
+		liege = "d_SW_puyudao"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_shanbeiguo
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -1689,12 +1541,8 @@ c_FIC_Amur_Nemorjiang = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11668_867
-		liege = 0
+		liege = "d_SW_puyudao"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_shanbeiguo
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -1711,12 +1559,8 @@ c_FIC_Amur_Jinshuhe = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11669_867
-		liege = 0
+		liege = "d_SW_puyudao"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_shanbeiguo
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -1821,12 +1665,8 @@ c_SW_suihua = {
 c_FIC_Amur_Lindu = {
 	867.1.1 = {
 		holder = herder_tributary_11689_867
-		liege = 0
+		liege = "d_SW_sushenguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_suihua
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		government = nomad_government
@@ -1850,12 +1690,8 @@ c_FIC_Amur_Lindu = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11689_1178
-		liege = 0
+		liege = "d_SW_sushenguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_suihua
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1863,12 +1699,8 @@ c_FIC_Amur_Lindu = {
 c_FIC_Amur_Yingcao = {
 	867.1.1 = {
 		holder = herder_tributary_11698_867
-		liege = 0
+		liege = "d_SW_sushenguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_suihua
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		government = nomad_government
@@ -1892,12 +1724,8 @@ c_FIC_Amur_Yingcao = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11698_1178
-		liege = 0
+		liege = "d_SW_sushenguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_suihua
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1905,12 +1733,8 @@ c_FIC_Amur_Yingcao = {
 c_FIC_Amur_Yingsenlin = {
 	867.1.1 = {
 		holder = herder_tributary_11684_867
-		liege = 0
+		liege = "d_SW_sushenguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_suihua
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		government = nomad_government
@@ -1934,12 +1758,8 @@ c_FIC_Amur_Yingsenlin = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11684_1178
-		liege = 0
+		liege = "d_SW_sushenguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_suihua
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1989,12 +1809,8 @@ c_FIC_Amur_Longcaoan = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11687_1178
-		liege = 0
+		liege = "d_SW_sushenguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_heilonglin
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -2044,12 +1860,8 @@ c_FIC_Amur_Yemantudi = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11685_1178
-		liege = 0
+		liege = "d_SW_sushenguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_lupingyuan
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -2081,12 +1893,8 @@ c_FIC_Amur_Yerencao = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11686_1178
-		liege = 0
+		liege = "d_SW_sushenguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_lupingyuan
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -2111,12 +1919,8 @@ c_SW_fancao = {
 c_FIC_Amur_Erliuyu = {
 	867.1.1 = {
 		holder = herder_tributary_11700_867
-		liege = 0
+		liege = "d_SW_sushenguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_fancao
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		government = nomad_government
@@ -2126,12 +1930,8 @@ c_FIC_Amur_Erliuyu = {
 	#JIN dynasty
 	1066.9.15 = {
 		holder = herder_tributary_11700_1066
-		liege = 0
+		liege = "d_BAL_moe_su"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_fancao
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = jurchen_penuli_20_fic	#fictional
@@ -2139,12 +1939,8 @@ c_FIC_Amur_Erliuyu = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11700_1178
-		liege = 0
+		liege = "d_BAL_moe_su"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_fancao
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -2152,12 +1948,8 @@ c_FIC_Amur_Erliuyu = {
 c_FIC_Amur_Cangcao = {
 	867.1.1 = {
 		holder = herder_tributary_11701_867
-		liege = 0
+		liege = "d_SW_sushenguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_fancao
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		government = nomad_government
@@ -2167,12 +1959,8 @@ c_FIC_Amur_Cangcao = {
 	#JIN dynasty
 	1066.9.15 = {
 		holder = herder_tributary_11701_1066
-		liege = 0
+		liege = "d_BAL_moe_su"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_fancao
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = jurchen_penuli_20_fic	#fictional
@@ -2180,12 +1968,8 @@ c_FIC_Amur_Cangcao = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11701_1178
-		liege = 0
+		liege = "d_BAL_moe_su"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_fancao
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -2210,12 +1994,8 @@ c_SW_gonghejiang = {
 c_FIC_Amur_Dasenlin = {
 	867.1.1 = {
 		holder = herder_tributary_11664_867
-		liege = 0
+		liege = "d_SW_sushenguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_gonghejiang
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		government = nomad_government
@@ -2238,11 +2018,7 @@ c_FIC_Amur_Dasenlin = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11664_1178
-		liege = 0
+		liege = "e_jin"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_SW_gonghejiang
-			contract_group = tributary_nomadic
-		}
 	}
 }

@@ -273,6 +273,64 @@ c_mana = {
 	}
 }
 
+# c_kyzyl-kan FORMERLY IN c_mana (barony b_kyzyl-kan became its own county; history copied from c_mana)
+c_kyzyl-kan = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	
+	#867
+	853.5.19 = {
+		holder = 303189		#fictional Rinchin Bulagad
+		government = nomad_government
+	}
+	867.1.1 = {
+		holder = herder_tributary_7737_867
+		liege = "e_kirghiz_khanate"
+		government = herder_government
+	}
+	878.2.3 = {
+		holder = 303190		#fictional Suddhipala Bulagad
+	}
+	
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+	
+	#1066
+	1041.12.19 = {
+		holder = 303191		#fictional Bulgan Bulagad
+	}
+	1066.9.15 = {
+		holder = herder_tributary_7737_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_mana
+			contract_group = tributary_nomadic
+		}
+	}
+	1083.6.23 = {
+		holder = 303192		#fictional Gunga Bulagad
+	}
+	1123.2.19 = {
+		holder = 303193		#fictional Guluun Bulagad
+	}
+	1125.2.28 = {
+		holder = 303194		#fictional Bulgan Bulagad
+	}
+	1157.4.30 = {
+		holder = fictional_buryats_22 #fictional herder
+		government = herder_government
+	}
+	1184.1.16 = {
+		holder = 303196		#fictional Guluun Bulagad
+		government = nomad_government
+	}
+}
+
 
 c_shishina = {
 	#Kirghiz khanate
@@ -331,12 +389,8 @@ c_taseya = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_7739_867
-		liege = 0
+		liege = "e_kirghiz_khanate"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_shishina
-			contract_group = tributary_nomadic
-		}
 	}
 	878.2.3 = {
 		holder = 303190		#fictional Suddhipala Bulagad
@@ -393,12 +447,8 @@ c_nemkina = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_7740_867
-		liege = 0
+		liege = "e_kirghiz_khanate"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_shishina
-			contract_group = tributary_nomadic
-		}
 	}
 	878.2.3 = {
 		holder = 303190		#fictional Suddhipala Bulagad
@@ -500,12 +550,8 @@ c_biriusa = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_7741_867
-		liege = 0
+		liege = "e_kirghiz_khanate"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kansk
-			contract_group = tributary_nomadic
-		}
 	}
 	889.2.23 = {
 		holder = 303181		#fictional Tsyren Bajandaj
@@ -572,12 +618,8 @@ c_khoidkhiliin = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_7743_867
-		liege = 0
+		liege = "e_kirghiz_khanate"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kansk
-			contract_group = tributary_nomadic
-		}
 	}
 	889.2.23 = {
 		holder = 303181		#fictional Tsyren Bajandaj
@@ -691,12 +733,8 @@ c_agul = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_7745_867
-		liege = 0
+		liege = "e_kirghiz_khanate"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_tagul
-			contract_group = tributary_nomadic
-		}
 	}
 	889.2.23 = {
 		holder = 303181		#fictional Tsyren Bajandaj
@@ -756,12 +794,8 @@ c_narsgol = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_7746_867
-		liege = 0
+		liege = "e_kirghiz_khanate"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_tagul
-			contract_group = tributary_nomadic
-		}
 	}
 	889.2.23 = {
 		holder = 303181		#fictional Tsyren Bajandaj

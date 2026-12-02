@@ -157,12 +157,8 @@ c_birzula = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5258_867
-		liege = 0
+		liege = "d_yedisan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_ladyzyn
-			contract_group = tributary_nomadic
-		}
 	}
 	895.1.1 = {
 		holder = 159136
@@ -189,12 +185,8 @@ c_birzula = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5258_1066
-		liege = 0
+		liege = "d_yedisan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_ladyzyn
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = machabeli_5 # Fictional placeholder
@@ -224,12 +216,8 @@ c_liubashivka = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5259_867
-		liege = 0
+		liege = "d_yedisan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_ladyzyn
-			contract_group = tributary_nomadic
-		}
 	}
 	895.1.1 = {
 		holder = 159136
@@ -256,12 +244,8 @@ c_liubashivka = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5259_1066
-		liege = 0
+		liege = "d_yedisan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_ladyzyn
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = machabeli_5 # Fictional placeholder
@@ -340,12 +324,8 @@ c_buky = {
 	
 	867.1.1 = {
 		holder = herder_tributary_5261_867
-		liege = 0
+		liege = "k_magyar"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_uman
-			contract_group = tributary_nomadic
-		}
 	}
 	895.1.1 = {
 		holder = 159136
@@ -404,12 +384,8 @@ c_uman_barony = {
 	
 	867.1.1 = {
 		holder = herder_tributary_5262_867
-		liege = 0
+		liege = "k_magyar"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_uman
-			contract_group = tributary_nomadic
-		}
 	}
 	895.1.1 = {
 		holder = 159136
@@ -515,12 +491,8 @@ c_sacacatce = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5264_867
-		liege = 0
+		liege = "k_magyar"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_cherkassy
-			contract_group = tributary_nomadic
-		}
 	}
 	895.1.1 = {
 		holder = 159136
@@ -551,12 +523,8 @@ c_sacacatce = {
 	# Pechenegs have become more sedentary by the late 12th century
 	1066.9.15 = {
 		holder = herder_tributary_5264_1066
-		liege = 0
+		liege = "d_yedisan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_cherkassy
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = micu-klein_4 # Fictional placeholder
@@ -585,12 +553,8 @@ c_kashan = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5265_867
-		liege = 0
+		liege = "k_magyar"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_cherkassy
-			contract_group = tributary_nomadic
-		}
 	}
 	895.1.1 = {
 		holder = 159136
@@ -621,12 +585,8 @@ c_kashan = {
 	# Pechenegs have become more sedentary by the late 12th century
 	1066.9.15 = {
 		holder = herder_tributary_5265_1066
-		liege = 0
+		liege = "d_yedisan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_cherkassy
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = micu-klein_4 # Fictional placeholder
@@ -655,12 +615,8 @@ c_pervomaisk = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5266_867
-		liege = 0
+		liege = "k_magyar"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_cherkassy
-			contract_group = tributary_nomadic
-		}
 	}
 	895.1.1 = {
 		holder = 159136
@@ -691,12 +647,8 @@ c_pervomaisk = {
 	# Pechenegs have become more sedentary by the late 12th century
 	1066.9.15 = {
 		holder = herder_tributary_5266_1066
-		liege = 0
+		liege = "d_yedisan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_cherkassy
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = micu-klein_4 # Fictional placeholder
@@ -777,12 +729,8 @@ c_tiraspol = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5267_867
-		liege = 0
+		liege = "d_yedisan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_odessa
-			contract_group = tributary_nomadic
-		}
 	}
 	895.1.1 = {
 		holder = 159136
@@ -812,24 +760,16 @@ c_tiraspol = {
 	#}
 	1066.9.15 = {
 		holder = herder_tributary_5267_1066
-		liege = 0
+		liege = "k_pechenegs"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_odessa
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = machabeli_5 # Fictional placeholder
 	}
 	1178.10.1 = {
 		holder = herder_tributary_5267_1178
-		liege = 0
+		liege = "d_yedisan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_odessa
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -854,12 +794,8 @@ c_odessa_barony = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5268_867
-		liege = 0
+		liege = "d_yedisan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_odessa
-			contract_group = tributary_nomadic
-		}
 	}
 	895.1.1 = {
 		holder = 159136
@@ -889,24 +825,16 @@ c_odessa_barony = {
 	#}
 	1066.9.15 = {
 		holder = herder_tributary_5268_1066
-		liege = 0
+		liege = "k_pechenegs"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_odessa
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = machabeli_5 # Fictional placeholder
 	}
 	1178.10.1 = {
 		holder = herder_tributary_5268_1178
-		liege = 0
+		liege = "d_yedisan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_odessa
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1057,12 +985,8 @@ c_kazanka = {
 	# Pechenegs become more sedentary by the late 12th century
 	1066.9.15 = {
 		holder = herder_tributary_5270_1066
-		liege = 0
+		liege = "k_pechenegs"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kherson
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = jianu_4 # Fictional placeholder
@@ -1120,12 +1044,8 @@ c_voznessensk = {
 	# Pechenegs become more sedentary by the late 12th century
 	1066.9.15 = {
 		holder = herder_tributary_5271_1066
-		liege = 0
+		liege = "k_pechenegs"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kherson
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = jianu_4 # Fictional placeholder
@@ -1203,12 +1123,8 @@ c_salmacatce = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5275_867
-		liege = 0
+		liege = "k_magyar"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_dnipro
-			contract_group = tributary_nomadic
-		}
 	}
 	895.1.1 = {
 		holder = 159136
@@ -1238,12 +1154,8 @@ c_salmacatce = {
 	#}
 	1066.9.15 = {
 		holder = herder_tributary_5275_1066
-		liege = 0
+		liege = "d_yedisan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_dnipro
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = fictional_pechenegs_6 # Fictional tribal Teber
@@ -1319,12 +1231,8 @@ c_nikopol = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5273_867
-		liege = 0
+		liege = "k_magyar"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_lower_dniepr
-			contract_group = tributary_nomadic
-		}
 	}
 	895.1.1 = {
 		holder = 159136
@@ -1595,12 +1503,8 @@ c_kakovka = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5278_867
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_oleshye
-			contract_group = tributary_nomadic
-		}
 	}
 	889.1.1 = {
 		holder = 74026
@@ -1636,12 +1540,8 @@ c_kakovka = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_5278_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_oleshye
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = 228045 # Placeholder
@@ -1676,12 +1576,8 @@ c_kakovka = {
 	#}
 	1178.10.1 = {
 		holder = herder_tributary_5278_1178
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_oleshye
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1730,12 +1626,8 @@ c_kyzyl_jar = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5279_867
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_oleshye
-			contract_group = tributary_nomadic
-		}
 	}
 	889.1.1 = {
 		holder = 74026
@@ -1771,12 +1663,8 @@ c_kyzyl_jar = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_5279_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_oleshye
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = 228045 # Placeholder
@@ -1811,12 +1699,8 @@ c_kyzyl_jar = {
 	#}
 	1178.10.1 = {
 		holder = herder_tributary_5279_1178
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_oleshye
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1922,6 +1806,123 @@ c_khortytsia = {
 	}
 }
 
+# c_kutur-ogly FORMERLY IN c_khortytsia (barony b_kutur-ogly became its own county; history copied from c_khortytsia)
+c_kutur-ogly = {
+	691.1.1 = {
+		liege = d_levedia
+		holder = 74007
+		government = nomad_government
+	}
+	715.1.1 = {
+		holder = 74008
+	}
+	731.1.1 = {
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	763.1.1 = {
+		holder = 146203
+	}
+	796.1.1 = {
+		holder = 74018
+	}
+	802.1.1 = {
+		holder = 74019
+	}
+	818.1.1 = {
+		holder = 74020
+	}
+	829.1.1 = {
+		holder = 74021
+	}
+	831.1.1 = {
+		holder = 74022
+	}
+	847.1.1 = {
+		holder = 74023
+	}
+	852.1.1 = {
+		holder = 74024
+	}
+	864.1.1 = {
+		holder = 180226
+	}
+	867.1.1 = {
+		holder = herder_tributary_5281_867
+		liege = "d_levedia"
+		government = herder_government
+	}
+	889.1.1 = {
+		holder = 74026
+	}
+	899.1.1 = {
+		holder = 146187
+	}
+	916.1.1 = {
+		holder = 146188
+	}
+	920.1.1 = {
+		holder = 146189
+	}
+	928.1.1 = {
+		holder = 146190
+	}
+	945.1.1 = {
+		holder = 146191
+	}
+	969.1.1 = {
+		liege = 0
+	}
+	
+	#Cumans
+	1030.1.1 = {
+		liege = k_caspian_steppe
+	holder = 90142
+	}
+	1060.1.1 = {
+		holder = 34854
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5281_1066
+		liege = "k_caspian_steppe"
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = 125402 # Kobyak
+	}
+	1178.10.1 = {
+		holder = herder_tributary_5281_1178
+		liege = "d_levedia"
+		government = herder_government
+	}
+	1183.1.1 = {
+		holder = 228030
+	}
+	1203.1.1 = {
+		holder = 125403
+	}
+	1223.1.1 = {
+		holder = 125404
+	}
+	1238.1.1 = {
+		holder = 34851
+	}
+	1262.1.13 = {
+		holder = 34903
+	}
+	1280.1.1 = {
+		holder = 34904
+	}
+	1285.1.1 = {
+		holder = 34906
+	}
+	1305.1.1 = {
+		holder = 480000
+	}
+}
+
 # c_mariupol FORMERLY IN c_khortytsia (barony b_mariupol became its own county; history copied from c_khortytsia)
 c_mariupol = {
 	691.1.1 = {
@@ -1967,12 +1968,8 @@ c_mariupol = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5280_867
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_khortytsia
-			contract_group = tributary_nomadic
-		}
 	}
 	889.1.1 = {
 		holder = 74026
@@ -2006,24 +2003,16 @@ c_mariupol = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5280_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_khortytsia
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = 125402 # Kobyak
 	}
 	1178.10.1 = {
 		holder = herder_tributary_5280_1178
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_khortytsia
-			contract_group = tributary_nomadic
-		}
 	}
 	1183.1.1 = {
 		holder = 228030
@@ -2096,12 +2085,8 @@ c_donetsk = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5324_867
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_khortytsia
-			contract_group = tributary_nomadic
-		}
 	}
 	889.1.1 = {
 		holder = 74026
@@ -2135,24 +2120,16 @@ c_donetsk = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5324_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_khortytsia
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = 125402 # Kobyak
 	}
 	1178.10.1 = {
 		holder = herder_tributary_5324_1178
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_khortytsia
-			contract_group = tributary_nomadic
-		}
 	}
 	1183.1.1 = {
 		holder = 228030
@@ -2369,24 +2346,16 @@ c_tor = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5322_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_bakhmut
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = 125402 # Kobyak
 	}
 	1178.10.1 = {
 		holder = herder_tributary_5322_1178
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_bakhmut
-			contract_group = tributary_nomadic
-		}
 	}
 	1183.1.1 = {
 		holder = 228030
@@ -2495,24 +2464,16 @@ c_volcha = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5323_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_bakhmut
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = 125402 # Kobyak
 	}
 	1178.10.1 = {
 		holder = herder_tributary_5323_1178
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_bakhmut
-			contract_group = tributary_nomadic
-		}
 	}
 	1183.1.1 = {
 		holder = 228030
@@ -2690,12 +2651,8 @@ c_pokrovsk = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5321_867
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_lozova
-			contract_group = tributary_nomadic
-		}
 	}
 	889.1.1 = {
 		holder = 74026
@@ -2918,12 +2875,8 @@ c_karlivka = {
 	#}
 	867.1.1 = {
 		holder = herder_tributary_5282_867
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_samar
-			contract_group = tributary_nomadic
-		}
 	}
 	889.1.1 = {
 		holder = 74026
@@ -2962,12 +2915,8 @@ c_karlivka = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_5282_1178
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_samar
-			contract_group = tributary_nomadic
-		}
 	}
 	1183.1.1 = {
 		holder = 228030
@@ -3044,12 +2993,8 @@ c_kharka = {
 	#}
 	867.1.1 = {
 		holder = herder_tributary_565_867
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_samar
-			contract_group = tributary_nomadic
-		}
 	}
 	889.1.1 = {
 		holder = 74026
@@ -3088,12 +3033,8 @@ c_kharka = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_565_1178
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_samar
-			contract_group = tributary_nomadic
-		}
 	}
 	1183.1.1 = {
 		holder = 228030
@@ -3170,12 +3111,8 @@ c_bohodukhiv = {
 	#}
 	867.1.1 = {
 		holder = herder_tributary_5283_867
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_samar
-			contract_group = tributary_nomadic
-		}
 	}
 	889.1.1 = {
 		holder = 74026
@@ -3214,12 +3151,8 @@ c_bohodukhiv = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_5283_1178
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_samar
-			contract_group = tributary_nomadic
-		}
 	}
 	1183.1.1 = {
 		holder = 228030
@@ -3511,12 +3444,8 @@ c_taganrog = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_563_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_tana
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = fictional_cumans_9 #fic to have more chars and avoid domain overlimit
@@ -3744,12 +3673,8 @@ c_ivanovskoye = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_5329_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kuzeytorg
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = fictional_cumans_11 #fictional herder Kolo
@@ -3882,6 +3807,120 @@ c_golden_hills = {
 	}
 }
 
+# c_ust-donvokhi FORMERLY IN c_golden_hills (barony b_ust-donvokhi became its own county; history copied from c_golden_hills)
+c_ust-donvokhi = {
+	654.1.1 = {
+		liege = "d_don_valley"
+		holder = 74004
+		government = nomad_government
+	}
+	662.1.1 = {
+		holder = 74005
+	}
+	704.1.1 = {
+		holder = 146195
+	}
+	743.1.1 = {
+		holder = 146196
+	}
+	774.1.1 = {
+		holder = 146197
+	}
+	797.1.1 = {
+		holder = 146198
+	}
+	800.1.1 = {
+		holder = 146199
+	}
+	805.1.1 = {
+		holder = 74013
+	}
+	810.1.1 = {
+		holder = 74014
+	}
+	825.1.1 = {
+		holder = 74015
+	}
+	830.1.1 = {
+		holder = 74016
+	}
+	861.1.1 = {
+		holder = 74017
+	}
+	867.1.1 = {
+		holder = herder_tributary_5292_867
+		liege = "d_don_valley"
+		government = herder_government
+	}
+	886.1.1 = {
+		holder = 74025
+	}
+	888.1.1 = {
+		holder = 74026
+	}
+	899.1.1 = {
+		holder = 146187
+	}
+	916.1.1 = {
+		holder = 146188
+	}
+	920.1.1 = {
+		holder = 146189
+	}
+	928.1.1 = {
+		holder = 146190
+	}
+	945.1.1 = {
+		holder = 146191
+	}
+	
+	#Cumans
+	1030.1.1 = {
+		liege = k_caspian_steppe
+	holder = 90142
+	}
+	1060.1.1 = {
+		holder = 303436	#fictional Lavor Tolgag
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5292_1066
+		liege = "k_caspian_steppe"
+		government = herder_government
+	}
+	1178.1.1 = {
+		holder = 125404 # Placeholder
+	}
+	1178.10.1 = {
+		holder = herder_tributary_5292_1178
+		liege = "d_don_valley"
+		government = herder_government
+	}
+	1183.1.1 = {
+		holder = 228030
+	}
+	1203.1.1 = {
+		holder = 125403
+	}
+	1223.1.1 = {
+		holder = 125404
+	}
+	1238.1.1 = {
+		holder = 34851
+	}
+	1262.1.13 = {
+		holder = 34903
+	}
+	1280.1.1 = {
+		holder = 34904
+	}
+	1285.1.1 = {
+		holder = 34906
+	}
+	1305.1.1 = {
+		holder = 480000
+	}
+}
+
 # c_siyahtepe FORMERLY IN c_golden_hills (barony b_siyahtepe became its own county; history copied from c_golden_hills)
 c_siyahtepe = {
 	654.1.1 = {
@@ -3924,12 +3963,8 @@ c_siyahtepe = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5291_867
-		liege = 0
+		liege = "d_don_valley"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_golden_hills
-			contract_group = tributary_nomadic
-		}
 	}
 	886.1.1 = {
 		holder = 74025
@@ -3963,24 +3998,16 @@ c_siyahtepe = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5291_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_golden_hills
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = 125404 # Placeholder
 	}
 	1178.10.1 = {
 		holder = herder_tributary_5291_1178
-		liege = 0
+		liege = "d_don_valley"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_golden_hills
-			contract_group = tributary_nomadic
-		}
 	}
 	1183.1.1 = {
 		holder = 228030
@@ -4050,12 +4077,8 @@ c_kazarki = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_594_867
-		liege = 0
+		liege = "d_don_valley"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_golden_hills
-			contract_group = tributary_nomadic
-		}
 	}
 	886.1.1 = {
 		holder = 74025
@@ -4089,24 +4112,16 @@ c_kazarki = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_594_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_golden_hills
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = 125404 # Placeholder
 	}
 	1178.10.1 = {
 		holder = herder_tributary_594_1178
-		liege = 0
+		liege = "d_don_valley"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_golden_hills
-			contract_group = tributary_nomadic
-		}
 	}
 	1183.1.1 = {
 		holder = 228030
@@ -4309,24 +4324,16 @@ c_boguchar = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5325_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kazanskaya
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = 125404 # Placeholder
 	}
 	1178.10.1 = {
 		holder = herder_tributary_5325_1178
-		liege = 0
+		liege = "d_don_valley"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kazanskaya
-			contract_group = tributary_nomadic
-		}
 	}
 	1183.1.1 = {
 		holder = 228030
@@ -4499,12 +4506,8 @@ c_podgornye = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5327_867
-		liege = 0
+		liege = "d_don_valley"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_millerovo
-			contract_group = tributary_nomadic
-		}
 	}
 	886.1.1 = {
 		holder = 74025
@@ -4540,12 +4543,8 @@ c_podgornye = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_5327_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_millerovo
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = fictional_cumans_12 #fictional herder Chemgura
@@ -4733,12 +4732,8 @@ c_frolovo = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5293_867
-		liege = 0
+		liege = "d_don_valley"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_sarysyn
-			contract_group = tributary_nomadic
-		}
 	}
 	886.1.1 = {
 		holder = 74025
@@ -4767,24 +4762,16 @@ c_frolovo = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5293_1066
-		liege = 0
+		liege = "d_chuvashia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_sarysyn
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = 125404 # Placeholder
 	}
 	1178.10.1 = {
 		holder = herder_tributary_5293_1178
-		liege = 0
+		liege = "d_don_valley"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_sarysyn
-			contract_group = tributary_nomadic
-		}
 	}
 	1183.1.1 = {
 		holder = 228030
@@ -4872,12 +4859,8 @@ c_kamyshin = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5294_867
-		liege = 0
+		liege = "d_don_valley"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_sarysyn
-			contract_group = tributary_nomadic
-		}
 	}
 	886.1.1 = {
 		holder = 74025
@@ -4906,24 +4889,16 @@ c_kamyshin = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5294_1066
-		liege = 0
+		liege = "d_chuvashia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_sarysyn
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = 125404 # Placeholder
 	}
 	1178.10.1 = {
 		holder = herder_tributary_5294_1178
-		liege = 0
+		liege = "d_don_valley"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_sarysyn
-			contract_group = tributary_nomadic
-		}
 	}
 	1183.1.1 = {
 		holder = 228030
@@ -5011,12 +4986,8 @@ c_yelan = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_5295_867
-		liege = 0
+		liege = "d_don_valley"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_sarysyn
-			contract_group = tributary_nomadic
-		}
 	}
 	886.1.1 = {
 		holder = 74025
@@ -5045,24 +5016,16 @@ c_yelan = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5295_1066
-		liege = 0
+		liege = "d_chuvashia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_sarysyn
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = 125404 # Placeholder
 	}
 	1178.10.1 = {
 		holder = herder_tributary_5295_1178
-		liege = 0
+		liege = "d_don_valley"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_sarysyn
-			contract_group = tributary_nomadic
-		}
 	}
 	1183.1.1 = {
 		holder = 228030
@@ -5530,12 +5493,8 @@ c_kalos_limen_barony = {
 	#}
 	867.1.1 = {
 		holder = herder_tributary_559_867
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kalos_limen
-			contract_group = tributary_nomadic
-		}
 	}
 	889.1.1 = {
 		holder = 74026
@@ -5569,12 +5528,8 @@ c_kalos_limen_barony = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_559_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kalos_limen
-			contract_group = tributary_nomadic
-		}
 	}
 	1092.12.19 = {
 		holder = 302819	#fictional Sharaga Altunopa
@@ -5614,12 +5569,8 @@ c_kalos_limen_barony = {
 	#}
 	1178.10.1 = {
 		holder = herder_tributary_559_1178
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kalos_limen
-			contract_group = tributary_nomadic
-		}
 	}
 	1200.1.1 = {
 		holder = 34848
@@ -5853,12 +5804,8 @@ c_perekop_barony = {
 	#}
 	867.1.1 = {
 		holder = herder_tributary_5277_867
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_perekop
-			contract_group = tributary_nomadic
-		}
 	}
 	889.1.1 = {
 		holder = 74026
@@ -5892,12 +5839,8 @@ c_perekop_barony = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5277_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_perekop
-			contract_group = tributary_nomadic
-		}
 	}
 	1092.12.19 = {
 		holder = 302819	#fictional Sharaga Altunopa
@@ -5937,12 +5880,8 @@ c_perekop_barony = {
 	#}
 	1178.10.1 = {
 		holder = herder_tributary_5277_1178
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_perekop
-			contract_group = tributary_nomadic
-		}
 	}
 	1200.1.1 = {
 		holder = 34848
@@ -6028,12 +5967,8 @@ c_dzhankoi = {
 	#}
 	867.1.1 = {
 		holder = herder_tributary_5331_867
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_perekop
-			contract_group = tributary_nomadic
-		}
 	}
 	889.1.1 = {
 		holder = 74026
@@ -6067,12 +6002,8 @@ c_dzhankoi = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5331_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_perekop
-			contract_group = tributary_nomadic
-		}
 	}
 	1092.12.19 = {
 		holder = 302819	#fictional Sharaga Altunopa
@@ -6112,12 +6043,8 @@ c_dzhankoi = {
 	#}
 	1178.10.1 = {
 		holder = herder_tributary_5331_1178
-		liege = 0
+		liege = "d_levedia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_perekop
-			contract_group = tributary_nomadic
-		}
 	}
 	1200.1.1 = {
 		holder = 34848

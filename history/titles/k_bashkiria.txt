@@ -1656,6 +1656,79 @@ c_uiska = {
 
 }
 
+# c_ust-katav FORMERLY IN c_uiska (barony b_ust-katav became its own county; history copied from c_uiska)
+c_ust-katav = {
+	#860
+	865.1.2 = {
+		holder = fictional_bashkirs_10		#fictional herder
+		government = herder_government
+	}
+	902.1.2 = {
+		holder = 302295		#fictional Lärkka Oralai
+		government = nomad_government
+	}
+	
+	#1066
+	1065.1.1 = {
+		holder = 302296		#fictional Çilen Oralai
+	}
+	1066.9.15 = {
+		holder = herder_tributary_5489_1066
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_uiska
+			contract_group = tributary_nomadic
+		}
+	}
+	1111.1.1 = {
+		holder = 302297		#fictional Kurt Oralai
+	}
+	1134.1.1 = {
+		holder = 302298		#fictional Savan Oralai
+	}
+	1166.1.1 = {
+		holder = fictional_bashkirs_3		#fictional herder
+		government = herder_government
+	}
+	
+	#Mongols
+	1236.1.2= {
+		liege="e_golden_horde"
+	holder=34911
+	# government = nomad_government
+	}
+	1255.1.2= {
+		holder=125505
+	}
+	1256.1.2= {
+		holder=125506
+	}
+	1257.1.2= {
+		holder=125504
+	}
+	1266.1.2= {
+		holder=125508
+	}
+	1280.1.2= {
+		holder=125509
+	}
+	1287.1.2= {
+		holder=125511
+	}
+	1291.1.2= {
+		holder=125512
+	}
+	1312.1.2= {
+		holder=480000
+	}
+	
+	1337.1.1= {
+		holder=479010
+	}
+
+}
+
 # c_yumanova FORMERLY IN c_uiska (barony b_yumanova became its own county; history copied from c_uiska)
 c_yumanova = {
 	#860

@@ -48,12 +48,8 @@ c_fic_mong_ulantolgod = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11530_867
-		liege = 0
+		liege = "d_em_tataria"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_zhen
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -70,12 +66,8 @@ c_fic_mong_ulyntsana = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11533_867
-		liege = 0
+		liege = "d_em_tataria"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_zhen
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -92,12 +84,8 @@ c_fic_mong_herulun = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11534_867
-		liege = 0
+		liege = "d_em_tataria"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_zhen
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -129,12 +117,8 @@ c_fic_mong_chusolalin = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11532_867
-		liege = 0
+		liege = "d_em_tataria"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_gobidada
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -151,12 +135,8 @@ c_fic_mong_payenula = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11535_867
-		liege = 0
+		liege = "d_em_tataria"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_gobidada
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -173,12 +153,8 @@ c_fic_mong_olokuialin = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11536_867
-		liege = 0
+		liege = "d_em_tataria"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_gobidada
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -210,12 +186,8 @@ c_fic_mong_semkut = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11540_867
-		liege = 0
+		liege = "d_em_tataria"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_dutulun
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -232,12 +204,8 @@ c_fic_mong_tarkilechi = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11541_867
-		liege = 0
+		liege = "d_em_tataria"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_dutulun
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -337,12 +305,8 @@ c_fic_mong_zovkerulen = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11564_867
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_hepung
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -351,24 +315,16 @@ c_fic_mong_zovkerulen = {
 	
 	1066.9.15 = {
 		holder = herder_tributary_11564_1066
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_hepung
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = wugu_11
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11564_1178
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_hepung
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -377,12 +333,8 @@ c_fic_mong_kurnuur = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11565_867
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_hepung
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -391,24 +343,16 @@ c_fic_mong_kurnuur = {
 	
 	1066.9.15 = {
 		holder = herder_tributary_11565_1066
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_hepung
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = wugu_11
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11565_1178
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_hepung
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -417,12 +361,8 @@ c_fic_mong_khosoonuud = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11566_867
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_hepung
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -431,24 +371,16 @@ c_fic_mong_khosoonuud = {
 	
 	1066.9.15 = {
 		holder = herder_tributary_11566_1066
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_hepung
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = wugu_11
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11566_1178
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_hepung
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -473,12 +405,8 @@ c_fic_mong_usguitalbai = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11562_867
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_karakopi
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -487,24 +415,16 @@ c_fic_mong_usguitalbai = {
 	
 	1066.9.15 = {
 		holder = herder_tributary_11562_1066
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_karakopi
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = wugu_11
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11562_1178
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_karakopi
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -513,12 +433,8 @@ c_fic_mong_tapsunuur = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11563_867
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_karakopi
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -527,24 +443,16 @@ c_fic_mong_tapsunuur = {
 	
 	1066.9.15 = {
 		holder = herder_tributary_11563_1066
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_karakopi
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = wugu_11
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11563_1178
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_karakopi
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -622,12 +530,8 @@ c_fic_mong_tulanhara = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11567_867
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_khartereg
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -636,24 +540,16 @@ c_fic_mong_tulanhara = {
 	
 	1066.9.15 = {
 		holder = herder_tributary_11567_1066
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_khartereg
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = wugu_11
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11567_1178
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_khartereg
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -662,12 +558,8 @@ c_fic_mong_khargobi = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11578_867
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_khartereg
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	1066.1.1 = {
@@ -676,24 +568,16 @@ c_fic_mong_khargobi = {
 	
 	1066.9.15 = {
 		holder = herder_tributary_11578_1066
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_khartereg
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = wugu_11
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11578_1178
-		liege = 0
+		liege = "d_em_wuguguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_khartereg
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -728,12 +612,8 @@ c_em_dadaels = {
 c_fic_mong_ichar_ekin = {
 	867.1.1 = {
 		holder = herder_tributary_11543_867
-		liege = 0
+		liege = "d_gobi_dadaels"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_dadaels
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = zubu_8
@@ -747,12 +627,8 @@ c_fic_mong_ichar_ekin = {
 c_fic_mong_tarkhaidam = {
 	867.1.1 = {
 		holder = herder_tributary_11544_867
-		liege = 0
+		liege = "d_gobi_dadaels"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_em_dadaels
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = zubu_8
@@ -778,12 +654,8 @@ c_gobi_ulaantatar = {
 c_gobi_ikh_nart = {
 	867.1.1 = {
 		holder = herder_tributary_12552_867
-		liege = 0
+		liege = "d_gobi_dadaels"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_gobi_ulaantatar
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = zubu_8
@@ -797,12 +669,8 @@ c_gobi_ikh_nart = {
 c_gobi_burdene_bulag = {
 	867.1.1 = {
 		holder = herder_tributary_12554_867
-		liege = 0
+		liege = "d_gobi_dadaels"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_gobi_ulaantatar
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = zubu_8
@@ -829,12 +697,8 @@ c_gobi_dorngovi = {
 c_gobi_iren = {
 	867.1.1 = {
 		holder = herder_tributary_12558_867
-		liege = 0
+		liege = "d_gobi_dadaels"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_gobi_dorngovi
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = zubu_8
@@ -887,12 +751,8 @@ c_gobi_maominggan = {
 c_gobi_altan_uul = {
 	867.1.1 = {
 		holder = herder_tributary_12559_867
-		liege = 0
+		liege = "d_gobi_dadaels"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_gobi_maominggan
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = zubu_8
@@ -990,12 +850,8 @@ c_gobi_ongi_gol = {
 c_gobi_dood_ongi = {
 	867.1.1 = {
 		holder = herder_tributary_12565_867
-		liege = 0
+		liege = "d_gobi_ongi"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_gobi_ongi_gol
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = nn_yelu_zongyuan
@@ -1021,12 +877,8 @@ c_gobi_ulaan_nuur = {
 c_gobi_bayanzag = {
 	867.1.1 = {
 		holder = herder_tributary_12567_867
-		liege = 0
+		liege = "d_gobi_ongi"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_gobi_ulaan_nuur
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = kerait_ongi_9
@@ -1052,12 +904,8 @@ c_gobi_ulaan_govi = {
 c_gobi_burgasutai = {
 	867.1.1 = {
 		holder = herder_tributary_12569_867
-		liege = 0
+		liege = "d_gobi_ongi"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_gobi_ulaan_govi
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = kerait_ongi_9

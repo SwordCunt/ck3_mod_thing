@@ -699,6 +699,77 @@ c_lachyk-uba = {
 	}
 }
 
+# c_morchansk FORMERLY IN c_lachyk-uba (barony b_morchansk became its own county; history copied from c_lachyk-uba)
+c_morchansk = {
+	750.1.1 = {
+		holder = 194147
+		liege = 0
+		government = tribal_government
+	}
+	799.1.1 = {
+		holder = 194148
+	}
+	822.1.1 = {
+		holder = 194149
+	}
+	860.1.1 = {
+		holder = 302274	#fictional Alyok Alyokid
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = 20632
+	}
+	1089.1.1 = {
+		holder = 20628
+	}
+	1120.1.1 = {
+		holder = 143146
+	}
+	1187.1.1 = {
+		liege = "d_volga_bulgaria"
+	}
+	1187.1.1 = {
+		holder = 229007
+	}
+	1200.1.1 = {
+		holder = 217340
+	}
+	1237.1.1 = {
+		holder = 34936
+	}
+	1239.1.1 = {
+		holder = 34937
+	}
+	1241.1.1 = {
+		holder = 34938
+	}
+	1261.1.1 = {
+		holder = 34939
+	}
+	1267.1.1 = {
+		holder = 34940
+	}
+	1270.1.1 = {
+		holder = 34941
+	}
+	1271.1.1 = {
+		holder = 34940
+	}
+	1276.1.1 = {
+		holder = 34942
+	}
+	1294.1.1 = {
+		holder = 34943
+	}
+	1310.1.1 = {
+		holder = 34944
+	}
+	1337.1.1 = {
+		holder = 480090
+	}
+}
+
 c_rakcha = {
 	750.1.1 = {
 		holder = 194147
@@ -1799,6 +1870,124 @@ c_oskol = {
 
 }
 
+# c_chally-kala FORMERLY IN c_oskol (barony b_chally-kala became its own county; history copied from c_oskol)
+c_chally-kala = {
+	#865
+	654.1.1 = {
+		liege = "d_don_valley"
+		holder = 74004
+		government = tribal_government
+	}
+	662.1.1 = {
+		holder = 74005
+	}
+	704.1.1 = {
+		holder = 146195
+	}
+	743.1.1 = {
+		holder = 146196
+	}
+	774.1.1 = {
+		holder = 146197
+	}
+	797.1.1 = {
+		holder = 146198
+	}
+	800.1.1 = {
+		holder = 146199
+	}
+	805.1.1 = {
+		holder = 74013
+	}
+	810.1.1 = {
+		holder = 74014
+	}
+	825.1.1 = {
+		holder = 74015
+	}
+	830.1.1 = {
+		holder = 74016
+	}
+	#861.1.1 = {
+	#	holder = 74017
+	#}
+	865.1.1 = {
+		holder = fictional_khazars_8
+		#fictional, to have more chars and avoid domain overlimit
+	}
+	886.1.1 = {
+		holder = 74025
+	}
+	888.1.1 = {
+		holder = 74026
+	}
+	899.1.1 = {
+		holder = 146187
+	}
+	916.1.1 = {
+		holder = 146188
+	}
+	920.1.1 = {
+		holder = 146189
+	}
+	928.1.1 = {
+		holder = 146190
+	}
+	945.1.1 = {
+		holder = 146191
+	}
+	
+	#1066
+	1066.1.1 = {
+		holder = fictional_mordvins_5	#fictional, to avoid domain overlimit
+		liege = 0
+	}
+	1089.1.1={
+		holder = 20628
+	}
+	1120.1.1={
+		holder = 143146
+	}
+	1178.1.1 = {
+		holder = fictional_khazars_10 # fictional Nisi
+		liege = d_mordvinia
+	}
+	1187.1.1= {
+		holder = 228070
+	}
+	1236.1.2= {
+		holder = 125507
+	}
+	1255.1.2= {
+		holder = 125505
+	}
+	1256.1.2= {
+		holder = 125506
+	}
+	1257.1.2= {
+		holder = 125504
+	}
+	1266.1.2= {
+		holder = 125508
+	}
+	1280.1.2= {
+		holder = 125509
+	}
+	1287.1.2= {
+		holder = 125511
+	}
+	1291.1.2= {
+		holder = 125512
+	}
+	1312.1.2= {
+		holder = 480000
+	}
+	1337.1.1= {
+		holder = 428070
+	}
+
+}
+
 c_khursa = {
 	#865
 	654.1.1 = {
@@ -2119,12 +2308,8 @@ c_hanbalik = {
 	#1066 - still Burtas
 	867.1.1 = {
 		holder = herder_tributary_5369_867
-		liege = 0
+		liege = "d_chuvashia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_saratov
-			contract_group = tributary_nomadic
-		}
 	}
 	1062.1.2 = {
 		holder = 302278		#fictional Tolun
@@ -2165,12 +2350,8 @@ c_uza = {
 	#1066 - still Burtas
 	867.1.1 = {
 		holder = herder_tributary_5370_867
-		liege = 0
+		liege = "d_chuvashia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_saratov
-			contract_group = tributary_nomadic
-		}
 	}
 	1062.1.2 = {
 		holder = 302278		#fictional Tolun
@@ -2312,12 +2493,8 @@ c_saransk = {
 	#965 Incorporated in Volga Bulgaria
 	867.1.1 = {
 		holder = herder_tributary_579_867
-		liege = 0
+		liege = "d_chuvashia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_penza
-			contract_group = tributary_nomadic
-		}
 	}
 	965.1.2 = {
 		holder = 41417
@@ -2422,12 +2599,8 @@ c_insara = {
 	#965 Incorporated in Volga Bulgaria
 	867.1.1 = {
 		holder = herder_tributary_5367_867
-		liege = 0
+		liege = "d_chuvashia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_penza
-			contract_group = tributary_nomadic
-		}
 	}
 	965.1.2 = {
 		holder = 41417
@@ -2532,12 +2705,8 @@ c_chechkeiev = {
 	#965 Incorporated in Volga Bulgaria
 	867.1.1 = {
 		holder = herder_tributary_5368_867
-		liege = 0
+		liege = "d_chuvashia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_penza
-			contract_group = tributary_nomadic
-		}
 	}
 	965.1.2 = {
 		holder = 41417
@@ -2706,24 +2875,16 @@ c_peschanka = {
 	
 	867.1.1 = {
 		holder = herder_tributary_5508_867
-		liege = 0
+		liege = "d_chuvashia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_atkarsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = 20628
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5508_1066
-		liege = 0
+		liege = "d_chuvashia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_atkarsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = fictional_turkish_21 # Fictional herder Iprakhim
@@ -2789,24 +2950,16 @@ c_tersa = {
 	
 	867.1.1 = {
 		holder = herder_tributary_5410_867
-		liege = 0
+		liege = "d_chuvashia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_atkarsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1066.1.1 = {
 		holder = 20628
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5410_1066
-		liege = 0
+		liege = "d_chuvashia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_atkarsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = {
 		holder = fictional_turkish_21 # Fictional herder Iprakhim
@@ -2909,12 +3062,8 @@ c_treliaka = {
 	#1066 - still Burtas, but calmer
 	867.1.1 = {
 		holder = herder_tributary_5391_867
-		liege = 0
+		liege = "d_chuvashia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_petrovsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1062.1.2 = {
 		holder = 302278		#fictional Tolun
@@ -2957,12 +3106,8 @@ c_alchanka = {
 	#1066 - still Burtas, but calmer
 	867.1.1 = {
 		holder = herder_tributary_5392_867
-		liege = 0
+		liege = "d_chuvashia"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_petrovsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1062.1.2 = {
 		holder = 302278		#fictional Tolun

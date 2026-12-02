@@ -2786,12 +2786,8 @@ c_kulris = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7473_1178
-		liege = 0
+		liege = "d_naiman_gobi"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_altay
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -2853,12 +2849,8 @@ c_kran_DZU = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7474_1178
-		liege = 0
+		liege = "d_naiman_gobi"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_altay
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -2977,12 +2969,8 @@ c_talta = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7475_1178
-		liege = 0
+		liege = "d_naiman_gobi"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_burqin
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -3044,12 +3032,8 @@ c_irmengtau = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7476_1178
-		liege = 0
+		liege = "d_naiman_gobi"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_burqin
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -3107,6 +3091,64 @@ c_qinggil = {
 	}
 }
 
+# c_zagan-gol FORMERLY IN c_qinggil (barony b_zagan-gol became its own county; history copied from c_qinggil)
+c_zagan-gol = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	841.1.1 = {
+		holder = fictional_kirghiz_2
+	}
+
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+
+	#Uyghur Qocho kingdom
+	946.3.7 = {
+		liege = k_dzungaria
+		holder = 217187
+	}
+	994.8.24 = {
+		holder = 217188
+	}
+	1021.9.13 = {
+		holder = 217189
+	}
+
+	#Naimans
+	1058.6.10 = {
+		liege = d_naiman_gobi
+		holder = 303314		#fictional Jamuqa Buku
+	}
+	1066.1.2 = {
+		holder = fictional_naimans_4	#fic to have more chars and avoid domain overlimit
+	}
+	1084.9.11 = {
+		holder = 303315		#fictional Tooril buku
+	}
+	1119.7.18 = {
+		holder = 303316		#fictional Daaritai Buku
+	}
+	1132.1.26 = {
+		holder = 303317		#fictional Buyimur Buku
+	}
+	1157.9.3 = {
+		holder = 303318		#fictional Altan Buku
+	}
+	1177.1.1 = {
+		holder = 303319	# fictional Tooril Buku
+		liege = d_naiman_gobi
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7480_1178
+		liege = "d_naiman_gobi"
+		government = herder_government
+	}
+}
+
 # c_chungul FORMERLY IN c_qinggil (barony b_chungul became its own county; history copied from c_qinggil)
 c_chungul = {
 	#Kirghiz khanate
@@ -3160,12 +3202,8 @@ c_chungul = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7479_1178
-		liege = 0
+		liege = "d_naiman_gobi"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_qinggil
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -3263,12 +3301,8 @@ c_borultokay = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_7482_1066
-		liege = 0
+		liege = "d_naiman_gobi"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_tengerge
-			contract_group = tributary_nomadic
-		}
 	}
 	1084.9.11 = {
 		holder = 303315		#fictional Tooril buku
@@ -3289,12 +3323,8 @@ c_borultokay = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7482_1178
-		liege = 0
+		liege = "d_naiman_gobi"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_tengerge
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -3368,12 +3398,8 @@ c_bostal = {
 	#End of Kirghiz Khanate
 	867.1.1 = {
 		holder = herder_tributary_7484_867
-		liege = 0
+		liege = "e_kirghiz_khanate"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_agairik
-			contract_group = tributary_nomadic
-		}
 	}
 	925.1.2 = {
 		liege = 0
@@ -3432,12 +3458,8 @@ c_belesek = {
 	#End of Kirghiz Khanate
 	867.1.1 = {
 		holder = herder_tributary_7485_867
-		liege = 0
+		liege = "e_kirghiz_khanate"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_agairik
-			contract_group = tributary_nomadic
-		}
 	}
 	925.1.2 = {
 		liege = 0
@@ -3559,12 +3581,8 @@ c_kurchum = {
 	#End of Kirghiz Khanate
 	867.1.1 = {
 		holder = herder_tributary_7487_867
-		liege = 0
+		liege = "e_kirghiz_khanate"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_narym_DZU
-			contract_group = tributary_nomadic
-		}
 	}
 	925.1.2 = {
 		liege = 0
@@ -3614,12 +3632,8 @@ c_kurguni = {
 	#End of Kirghiz Khanate
 	867.1.1 = {
 		holder = herder_tributary_7488_867
-		liege = 0
+		liege = "e_kirghiz_khanate"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_narym_DZU
-			contract_group = tributary_nomadic
-		}
 	}
 	925.1.2 = {
 		liege = 0
@@ -3720,12 +3734,8 @@ c_chaklym = {
 	#End of Kirghiz Khanate
 	867.1.1 = {
 		holder = herder_tributary_7490_867
-		liege = 0
+		liege = "e_kirghiz_khanate"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_torangy_kul
-			contract_group = tributary_nomadic
-		}
 	}
 	925.1.2 = {
 		liege = 0
@@ -3780,12 +3790,8 @@ c_sarytau = {
 	#End of Kirghiz Khanate
 	867.1.1 = {
 		holder = herder_tributary_7491_867
-		liege = 0
+		liege = "e_kirghiz_khanate"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_torangy_kul
-			contract_group = tributary_nomadic
-		}
 	}
 	925.1.2 = {
 		liege = 0
@@ -4004,6 +4010,66 @@ c_ulan_chuzir = {
 	}
 }
 
+# c_bulun-tok FORMERLY IN c_ulan_chuzir (barony b_bulun-tok became its own county; history copied from c_ulan_chuzir)
+c_bulun-tok = {
+	#Uyghur Qocho kingdom
+	866.10.1 = {
+		holder = 302985	#fictional Adigh Urulchiq
+		liege = d_gurbantunggut
+	}
+	879.1.23 = {
+		holder = 302986	#fictional Atral Urulchiq
+	}
+	1060.2.23 = {
+		holder = 302987	#fictional MA_nglik Urulchiq
+	}
+	1082.8.13 = {
+		holder = 302989	#fictional Qutlugh Urulchiq
+	}
+	1109.6.14 = {
+		holder = 302991	#fictional KO_nC_ek Urulchiq
+	}
+	1139.4.5 = {
+		holder = 302992	#fictional Sokal Urulchiq
+	}
+	1149.3.16 = {
+		holder = 302993	#fictional Qutlugh Urulchiq
+	}
+	1191.2.14 = {
+		holder = 302994	#fictional Barchuq Urulchiq
+	}
+}
+
+# c_olon-bulak FORMERLY IN c_ulan_chuzir (barony b_olon-bulak became its own county; history copied from c_ulan_chuzir)
+c_olon-bulak = {
+	#Uyghur Qocho kingdom
+	866.10.1 = {
+		holder = 302985	#fictional Adigh Urulchiq
+		liege = d_gurbantunggut
+	}
+	879.1.23 = {
+		holder = 302986	#fictional Atral Urulchiq
+	}
+	1060.2.23 = {
+		holder = 302987	#fictional MA_nglik Urulchiq
+	}
+	1082.8.13 = {
+		holder = 302989	#fictional Qutlugh Urulchiq
+	}
+	1109.6.14 = {
+		holder = 302991	#fictional KO_nC_ek Urulchiq
+	}
+	1139.4.5 = {
+		holder = 302992	#fictional Sokal Urulchiq
+	}
+	1149.3.16 = {
+		holder = 302993	#fictional Qutlugh Urulchiq
+	}
+	1191.2.14 = {
+		holder = 302994	#fictional Barchuq Urulchiq
+	}
+}
+
 
 c_jie_DZU = {
 	#Uyghur Qocho kingdom
@@ -4166,6 +4232,43 @@ c_balgun = {
 	}
 }
 
+# c_chumy-su FORMERLY IN c_balgun (barony b_chumy-su became its own county; history copied from c_balgun)
+c_chumy-su = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	861.1.1 = {
+		holder = fictional_kirghiz_1
+	}
+
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+
+	#Naimans
+	1058.6.10 = {
+		liege = d_naiman_gobi
+		holder = 303314		#fictional Jamuqa Buku
+	}
+	1084.9.11 = {
+		holder = 303315		#fictional Tooril buku
+	}
+	1119.7.18 = {
+		holder = 303316		#fictional Daaritai Buku
+	}
+	1132.1.26 = {
+		holder = 303317		#fictional Buyimur Buku
+	}
+	1157.9.3 = {
+		holder = 303318		#fictional Altan Buku
+	}
+	1187.6.16 = {
+		holder = 303319		#fictional Tooril Buku
+	}
+}
+
 c_kabtag = {
 	#Kirghiz khanate
 	840.1.2 = {
@@ -4279,6 +4382,46 @@ c_kara_asirgan = {
 	}
 }
 
+# c_morin_tolochai FORMERLY IN c_kara_asirgan (barony b_morin_tolochai became its own county; history copied from c_kara_asirgan)
+c_morin_tolochai = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	850.1.1 = {
+		holder = 217173
+	}
+	876.1.4 = {
+		holder = 303003	#fictional C_or Bügün
+	}
+
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+
+	#Naimans
+	1058.6.10 = {
+		liege = d_naiman_gobi
+		holder = 303314		#fictional Jamuqa Buku
+	}
+	1084.9.11 = {
+		holder = 303315		#fictional Tooril buku
+	}
+	1119.7.18 = {
+		holder = 303316		#fictional Daaritai Buku
+	}
+	1132.1.26 = {
+		holder = 303317		#fictional Buyimur Buku
+	}
+	1157.9.3 = {
+		holder = 303318		#fictional Altan Buku
+	}
+	1187.6.16 = {
+		holder = 303319		#fictional Tooril Buku
+	}
+}
+
 # c_tegurik FORMERLY IN c_kara_asirgan (barony b_tegurik became its own county; history copied from c_kara_asirgan)
 c_tegurik = {
 	#Kirghiz khanate
@@ -4321,6 +4464,50 @@ c_tegurik = {
 
 
 c_boro_burgasu = {
+	#Kirghiz khanate
+	840.1.2 = {
+		liege = e_kirghiz_khanate
+	}
+	850.1.1 = {
+		holder = 217173
+	}
+	876.1.4 = {
+		holder = 303003	#fictional C_or Bügün
+	}
+
+	#End of Kirghiz Khanate
+	925.1.2 = {
+		liege = 0
+	}
+
+
+	#Naimans
+	1058.6.10 = {
+		liege = d_naiman_gobi
+		holder = 303314		#fictional Jamuqa Buku
+	}
+	1084.9.11 = {
+		holder = 303315		#fictional Tooril buku
+	}
+	1119.7.18 = {
+		holder = 303316		#fictional Daaritai Buku
+	}
+	1132.1.26 = {
+		holder = 303317		#fictional Buyimur Buku
+	}
+	1157.9.3 = {
+		holder = fictional_naimans_9	#fictional herder
+		government = herder_government
+		liege = 0
+	}
+	1187.6.16 = {
+		holder = 303319		#fictional Tooril Buku
+		# government = nomad_government
+	}
+}
+
+# c_alak-nor FORMERLY IN c_boro_burgasu (barony b_alak-nor became its own county; history copied from c_boro_burgasu)
+c_alak-nor = {
 	#Kirghiz khanate
 	840.1.2 = {
 		liege = e_kirghiz_khanate

@@ -423,6 +423,45 @@ c_ishim = {
 	}
 }
 
+# c_ust-ishim FORMERLY IN c_ishim (barony b_ust-ishim became its own county; history copied from c_ishim)
+c_ust-ishim = {
+	#867
+	832.5.16 = {
+		liege = 0
+		holder = 302542	#fictional Burmort Ishimir
+		government = tribal_government
+	}
+	845.8.22 = {
+		holder = 302544	#fictional Kezhedey Ishimir
+	}
+	
+	#1066
+	1032.5.14 = {
+		holder = 302546	#fictional Oshama Ishimir
+	}
+	1070.8.19 = {
+		holder = 302548	#fictional Tugan Ishimir
+	}
+	1083.4.17 = {
+		holder = 302549	#fictional Tuhan Ishimir
+	}
+	1086.11.27 = {
+		holder = 302552	#fictional Kya Ishimir
+	}
+	1089.3.22 = {
+		holder = 302553	#fictional Pokshayka Ishimir
+	}
+	1089.6.14 = {
+		holder = 302554	#fictional Azeg Ishimir
+	}
+	1156.4.19 = {
+		holder = 302560	#fictional Azeg (Jr) Ishimir
+	}
+	1200.1.1 = {
+		holder = 302562	#fictional Aymort Ishimir
+	}
+}
+
 # c_omgul FORMERLY IN c_ishim (barony b_omgul became its own county; history copied from c_ishim)
 c_omgul = {
 	#867
@@ -1100,12 +1139,8 @@ c_sals_poveret = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_7048_867
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_omsk
-			contract_group = tributary_nomadic
-		}
 	}
 	883.6.12 = {
 		holder = 302430	#fictional Aepak Laktanid
@@ -1117,12 +1152,8 @@ c_sals_poveret = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_7048_1066
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_omsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1098.5.12 = {
 		holder = 302436	#fictional Sokal Laktanid
@@ -1138,12 +1169,8 @@ c_sals_poveret = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7048_1178
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_omsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1200.12.18 = {
 		holder = 302442	#fictional Gzi Laktanid
@@ -1163,12 +1190,8 @@ c_tiabis = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_7045_867
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_omsk
-			contract_group = tributary_nomadic
-		}
 	}
 	883.6.12 = {
 		holder = 302430	#fictional Aepak Laktanid
@@ -1180,12 +1203,8 @@ c_tiabis = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_7045_1066
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_omsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1098.5.12 = {
 		holder = 302436	#fictional Sokal Laktanid
@@ -1201,12 +1220,8 @@ c_tiabis = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7045_1178
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_omsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1200.12.18 = {
 		holder = 302442	#fictional Gzi Laktanid
@@ -1226,12 +1241,8 @@ c_tatarka = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_7046_867
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_omsk
-			contract_group = tributary_nomadic
-		}
 	}
 	883.6.12 = {
 		holder = 302430	#fictional Aepak Laktanid
@@ -1243,12 +1254,8 @@ c_tatarka = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_7046_1066
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_omsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1098.5.12 = {
 		holder = 302436	#fictional Sokal Laktanid
@@ -1264,12 +1271,8 @@ c_tatarka = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7046_1178
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_omsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1200.12.18 = {
 		holder = 302442	#fictional Gzi Laktanid
@@ -1325,12 +1328,8 @@ c_chany = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_7050_867
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kainsk
-			contract_group = tributary_nomadic
-		}
 	}
 	883.6.12 = {
 		holder = 302430	#fictional Aepak Laktanid
@@ -1342,12 +1341,8 @@ c_chany = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_7050_1066
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kainsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1098.5.12 = {
 		holder = 302436	#fictional Sokal Laktanid
@@ -1363,12 +1358,8 @@ c_chany = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7050_1178
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kainsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1200.12.18 = {
 		holder = 302442	#fictional Gzi Laktanid
@@ -1388,12 +1379,8 @@ c_abyszkan = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_7049_867
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kainsk
-			contract_group = tributary_nomadic
-		}
 	}
 	883.6.12 = {
 		holder = 302430	#fictional Aepak Laktanid
@@ -1405,12 +1392,8 @@ c_abyszkan = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_7049_1066
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kainsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1098.5.12 = {
 		holder = 302436	#fictional Sokal Laktanid
@@ -1426,12 +1409,8 @@ c_abyszkan = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7049_1178
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kainsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1200.12.18 = {
 		holder = 302442	#fictional Gzi Laktanid
@@ -1451,12 +1430,8 @@ c_karasuk = {
 	}
 	867.1.1 = {
 		holder = herder_tributary_7052_867
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kainsk
-			contract_group = tributary_nomadic
-		}
 	}
 	883.6.12 = {
 		holder = 302430	#fictional Aepak Laktanid
@@ -1468,12 +1443,8 @@ c_karasuk = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_7052_1066
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kainsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1098.5.12 = {
 		holder = 302436	#fictional Sokal Laktanid
@@ -1489,12 +1460,8 @@ c_karasuk = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7052_1178
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kainsk
-			contract_group = tributary_nomadic
-		}
 	}
 	1200.12.18 = {
 		holder = 302442	#fictional Gzi Laktanid
@@ -1562,12 +1529,8 @@ c_tatarki = { # Imekia in-game
 	}
 	1066.9.15 = {
 		holder = herder_tributary_7051_1066
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_pavlodar
-			contract_group = tributary_nomadic
-		}
 	}
 	1098.5.12 = {
 		holder = 302436	#fictional Sokal Laktanid
@@ -1583,12 +1546,8 @@ c_tatarki = { # Imekia in-game
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7051_1178
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_pavlodar
-			contract_group = tributary_nomadic
-		}
 	}
 	1200.12.18 = {
 		holder = 302442	#fictional Gzi Laktanid
@@ -1618,12 +1577,8 @@ c_yamishevo = { # Imekia in-game
 	}
 	1066.9.15 = {
 		holder = herder_tributary_7054_1066
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_pavlodar
-			contract_group = tributary_nomadic
-		}
 	}
 	1098.5.12 = {
 		holder = 302436	#fictional Sokal Laktanid
@@ -1639,12 +1594,8 @@ c_yamishevo = { # Imekia in-game
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7054_1178
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_pavlodar
-			contract_group = tributary_nomadic
-		}
 	}
 	1200.12.18 = {
 		holder = 302442	#fictional Gzi Laktanid
@@ -1674,12 +1625,8 @@ c_koriakovsky = { # Imekia in-game
 	}
 	1066.9.15 = {
 		holder = herder_tributary_7043_1066
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_pavlodar
-			contract_group = tributary_nomadic
-		}
 	}
 	1098.5.12 = {
 		holder = 302436	#fictional Sokal Laktanid
@@ -1695,12 +1642,8 @@ c_koriakovsky = { # Imekia in-game
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7043_1178
-		liege = 0
+		liege = "d_lanikaz"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_pavlodar
-			contract_group = tributary_nomadic
-		}
 	}
 	1200.12.18 = {
 		holder = 302442	#fictional Gzi Laktanid

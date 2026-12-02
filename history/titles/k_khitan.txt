@@ -66,12 +66,8 @@ c_Liao_Huaizhou = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11708_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_linhuang
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -98,12 +94,8 @@ c_Liao_Songzhanzhou = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11710_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_linhuang
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -130,12 +122,8 @@ c_Liao_Zuzhou = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11711_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_linhuang
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -162,12 +150,8 @@ c_Liao_Yungzhou = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11717_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_linhuang
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -218,12 +202,8 @@ c_Liao_Qingzhou = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11707_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_raozhou
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -250,12 +230,8 @@ c_FIC_Liao_Xilin = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11706_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_raozhou
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -299,24 +275,16 @@ c_FIC_Liao_Ulanuer = {
 	1066.1.1 = { change_prosperity_level = 5 }
 	1066.9.15 = {
 		holder = herder_tributary_11704_1066
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_ulagaian
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 5 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11704_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_ulagaian
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -330,12 +298,8 @@ c_FIC_Liao_Ulanuer = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11704_1178
-		liege = 0
+		liege = "d_LIAO_linhuang"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_ulagaian
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -345,24 +309,16 @@ c_FIC_Liao_Charnoer = {
 	1066.1.1 = { change_prosperity_level = 5 }
 	1066.9.15 = {
 		holder = herder_tributary_11705_1066
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_ulagaian
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 5 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11705_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_ulagaian
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -376,12 +332,8 @@ c_FIC_Liao_Charnoer = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11705_1178
-		liege = 0
+		liege = "d_LIAO_linhuang"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_ulagaian
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -417,12 +369,8 @@ c_Liao_Jiangshengzhou = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11755_867
-		liege = 0
+		liege = "d_liaoxi"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_longhuazhou
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -446,12 +394,8 @@ c_FIC_Liao_Huopingan = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11728_867
-		liege = 0
+		liege = "d_liaoxi"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_longhuazhou
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -495,24 +439,16 @@ c_FIC_Liao_Baicaoer = {
 	1066.1.1 = { change_prosperity_level = 2 }
 	1066.9.15 = {
 		holder = herder_tributary_11726_1066
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_heicaoan
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 5 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11726_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_heicaoan
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -526,12 +462,8 @@ c_FIC_Liao_Baicaoer = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11726_1178
-		liege = 0
+		liege = "d_LIAO_linhuang"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_heicaoan
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -541,24 +473,16 @@ c_FIC_Liao_Caoyuanan = {
 	1066.1.1 = { change_prosperity_level = 2 }
 	1066.9.15 = {
 		holder = herder_tributary_11727_1066
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_heicaoan
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 5 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11727_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_heicaoan
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -572,12 +496,8 @@ c_FIC_Liao_Caoyuanan = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11727_1178
-		liege = 0
+		liege = "d_LIAO_linhuang"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_heicaoan
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -617,12 +537,8 @@ c_FIC_Liao_Hongdali = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11714_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_dalian
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -779,12 +695,8 @@ c_Liao_Yikunzhou = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11715_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_liao_fengzhou
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -851,12 +763,8 @@ c_Liao_Chuanzhou = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11761_867
-		liege = 0
+		liege = "d_liaoxi"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_chaoyang
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -892,12 +800,8 @@ c_Liao_Qianzhou2 = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11772_867
-		liege = 0
+		liege = "d_liaoxi"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_chaoyang
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -933,12 +837,8 @@ c_Liao_Chengzhou = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11758_867
-		liege = 0
+		liege = "d_liaoxi"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_chaoyang
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -1074,12 +974,8 @@ c_Liao_Suizhou = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11766_867
-		liege = 0
+		liege = "d_liaoxi"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_liaozhou
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -1106,12 +1002,8 @@ c_Liao_Shuangzhou = {
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11771_867
-		liege = 0
+		liege = "d_liaoxi"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_liaozhou
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -1256,24 +1148,16 @@ c_Liao_Weizhou2 = {
 	1066.1.1 = { change_prosperity_level = 8 }
 	1066.9.15 = {
 		holder = herder_tributary_11767_1066
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_wuzhou
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 11 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11767_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_wuzhou
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -1287,12 +1171,8 @@ c_Liao_Weizhou2 = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11767_1178
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_wuzhou
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1302,24 +1182,16 @@ c_Liao_Fuzhou = {
 	1066.1.1 = { change_prosperity_level = 8 }
 	1066.9.15 = {
 		holder = herder_tributary_11768_1066
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_wuzhou
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 11 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11768_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_wuzhou
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -1333,12 +1205,8 @@ c_Liao_Fuzhou = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11768_1178
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_wuzhou
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1348,24 +1216,16 @@ c_Liao_Yuanzhou = {
 	1066.1.1 = { change_prosperity_level = 8 }
 	1066.9.15 = {
 		holder = herder_tributary_11770_1066
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_wuzhou
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 11 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11770_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_wuzhou
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -1379,12 +1239,8 @@ c_Liao_Yuanzhou = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11770_1178
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_wuzhou
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1394,24 +1250,16 @@ c_Liao_Yizhou2 = {
 	1066.1.1 = { change_prosperity_level = 8 }
 	1066.9.15 = {
 		holder = herder_tributary_11757_1066
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_wuzhou
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 11 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11757_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_wuzhou
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -1425,12 +1273,8 @@ c_Liao_Yizhou2 = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11757_1178
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_wuzhou
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1462,24 +1306,16 @@ c_FIC_Amur_Jianali = {
 	1066.1.1 = { change_prosperity_level = 2 }
 	1066.9.15 = {
 		holder = herder_tributary_11652_1066
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_taizhou
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 5 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11652_867
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_taizhou
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -1493,12 +1329,8 @@ c_FIC_Amur_Jianali = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11652_1178
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_taizhou
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1508,24 +1340,16 @@ c_FIC_Amur_Nalidu = {
 	1066.1.1 = { change_prosperity_level = 2 }
 	1066.9.15 = {
 		holder = herder_tributary_11653_1066
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_taizhou
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 5 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11653_867
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_taizhou
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -1539,12 +1363,8 @@ c_FIC_Amur_Nalidu = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11653_1178
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_taizhou
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1554,24 +1374,16 @@ c_FIC_Amur_Hongan = {
 	1066.1.1 = { change_prosperity_level = 2 }
 	1066.9.15 = {
 		holder = herder_tributary_11655_1066
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_taizhou
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 5 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11655_867
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_taizhou
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -1585,12 +1397,8 @@ c_FIC_Amur_Hongan = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11655_1178
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_taizhou
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1621,24 +1429,16 @@ c_Liao_Fengzhou2 = {
 	1066.1.1 = { change_prosperity_level = 5 }
 	1066.9.15 = {
 		holder = herder_tributary_11732_1066
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_ningzhou
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 8 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11732_867
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_ningzhou
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -1652,12 +1452,8 @@ c_Liao_Fengzhou2 = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11732_1178
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_ningzhou
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1667,24 +1463,16 @@ c_Liao_Taonan = {
 	1066.1.1 = { change_prosperity_level = 5 }
 	1066.9.15 = {
 		holder = herder_tributary_11731_1066
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_ningzhou
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 8 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11731_867
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_ningzhou
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -1698,12 +1486,8 @@ c_Liao_Taonan = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11731_1178
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_ningzhou
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1713,24 +1497,16 @@ c_Liao_Chunzhou = {
 	1066.1.1 = { change_prosperity_level = 5 }
 	1066.9.15 = {
 		holder = herder_tributary_11734_1066
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_ningzhou
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 8 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11734_867
-		liege = 0
+		liege = "d_SW_ruzheguo"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_ningzhou
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -1744,12 +1520,8 @@ c_Liao_Chunzhou = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11734_1178
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_ningzhou
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1782,24 +1554,16 @@ c_FIC_Liao_Yumitudi = {
 	1066.1.1 = { change_prosperity_level = 5 }
 	1066.9.15 = {
 		holder = herder_tributary_11737_1066
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_changchun
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 8 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11737_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_changchun
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -1813,12 +1577,8 @@ c_FIC_Liao_Yumitudi = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11737_1178
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_changchun
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1828,24 +1588,16 @@ c_FIC_Liao_Heihorqin = {
 	1066.1.1 = { change_prosperity_level = 5 }
 	1066.9.15 = {
 		holder = herder_tributary_11738_1066
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_changchun
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 8 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11738_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_changchun
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -1859,12 +1611,8 @@ c_FIC_Liao_Heihorqin = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11738_1178
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_changchun
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1874,24 +1622,16 @@ c_FIC_Liao_Shuangliao = {
 	1066.1.1 = { change_prosperity_level = 5 }
 	1066.9.15 = {
 		holder = herder_tributary_11740_1066
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_changchun
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 8 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11740_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_changchun
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -1905,12 +1645,8 @@ c_FIC_Liao_Shuangliao = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11740_1178
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_changchun
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1943,24 +1679,16 @@ c_FIC_Liao_Bayintailai = {
 	1066.1.1 = { change_prosperity_level = 2 }
 	1066.9.15 = {
 		holder = herder_tributary_11729_1066
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_horqinan
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 5 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11729_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_horqinan
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -1974,12 +1702,8 @@ c_FIC_Liao_Bayintailai = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11729_1178
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_horqinan
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1989,24 +1713,16 @@ c_FIC_Liao_Zhanyu = {
 	1066.1.1 = { change_prosperity_level = 2 }
 	1066.9.15 = {
 		holder = herder_tributary_11730_1066
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_horqinan
-			contract_group = tributary_nomadic
-		}
 	}
 	1178.1.1 = { change_prosperity_level = 5 }
 
 	#867
 	867.1.1 = {
 		holder = herder_tributary_11730_867
-		liege = 0
+		liege = "k_khitan"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_horqinan
-			contract_group = tributary_nomadic
-		}
 	}
 	
 	#1066
@@ -2020,12 +1736,8 @@ c_FIC_Liao_Zhanyu = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11730_1178
-		liege = 0
+		liege = "d_LIAO_shangjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_horqinan
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -2380,12 +2092,8 @@ c_Liao_Dandong = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_11796_1178
-		liege = 0
+		liege = "d_LIAO_dongjing"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_LIAO_diezhou
-			contract_group = tributary_nomadic
-		}
 	}
 }
 

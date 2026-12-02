@@ -70,12 +70,8 @@ c_kent_KAZ = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_7307_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_karkaraly
-			contract_group = tributary_nomadic
-		}
 	}
 	1148.1.1 = {
 		holder = fictional_kimeks_34	##fic ruler to add more chars and avoid domain overlimit
@@ -83,12 +79,8 @@ c_kent_KAZ = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7307_1178
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_karkaraly
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -123,12 +115,8 @@ c_edrei = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_7318_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_karkaraly
-			contract_group = tributary_nomadic
-		}
 	}
 	1148.1.1 = {
 		holder = fictional_kimeks_34	##fic ruler to add more chars and avoid domain overlimit
@@ -136,12 +124,8 @@ c_edrei = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7318_1178
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_karkaraly
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -200,12 +184,8 @@ c_bol_agach = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7296_1178
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_uch_katyn
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -342,12 +322,8 @@ c_bugaly = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_7301_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_arkalyk
-			contract_group = tributary_nomadic
-		}
 	}
 	1167.1.1 = {
 		holder = fictional_kimeks_33	##fic ruler to add more chars and avoid domain overlimit
@@ -355,12 +331,8 @@ c_bugaly = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7301_1178
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_arkalyk
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -421,12 +393,8 @@ c_kyzyl_ray = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_7306_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_nurtay
-			contract_group = tributary_nomadic
-		}
 	}
 	1169.1.1 = {
 		holder = fictional_kimeks_43	#fic to have more chars and avoid domain overlimit
@@ -434,12 +402,8 @@ c_kyzyl_ray = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7306_1178
-		liege = 0
+		liege = "d_kentarlau"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_nurtay
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -474,12 +438,8 @@ c_kara_urunkay = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_7317_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_nurtay
-			contract_group = tributary_nomadic
-		}
 	}
 	1169.1.1 = {
 		holder = fictional_kimeks_43	#fic to have more chars and avoid domain overlimit
@@ -487,12 +447,8 @@ c_kara_urunkay = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7317_1178
-		liege = 0
+		liege = "d_kentarlau"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_nurtay
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -565,12 +521,8 @@ c_sokur = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_7298_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_karabas
-			contract_group = tributary_nomadic
-		}
 	}
 	1167.1.1 = {
 		holder = fictional_kimeks_33	##fic ruler to add more chars and avoid domain overlimit
@@ -578,12 +530,8 @@ c_sokur = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7298_1178
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_karabas
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -624,12 +572,8 @@ c_altyn_su = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_7302_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_karabas
-			contract_group = tributary_nomadic
-		}
 	}
 	1167.1.1 = {
 		holder = fictional_kimeks_33	##fic ruler to add more chars and avoid domain overlimit
@@ -637,12 +581,8 @@ c_altyn_su = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7302_1178
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_karabas
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -704,12 +644,8 @@ c_ak_tasty = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_7289_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_jasky_kart
-			contract_group = tributary_nomadic
-		}
 	}
 	1170.1.1 = {
 		holder = fictional_kimeks_39	##fic ruler to add more chars and avoid domain overlimit
@@ -884,6 +820,43 @@ c_betpa = {
 
 }
 
+# c_bos-tau FORMERLY IN c_betpa (barony b_bos-tau became its own county; history copied from c_betpa)
+c_bos-tau = {
+	#867
+	856.1.1 = {
+		holder = fictional_kipchaks_29 #fictional herder
+		liege = 0
+		government = herder_government
+	}
+	
+	1000.1.1 = {
+		liege = k_caspian_steppe
+	}
+	
+	#1066
+	1044.4.30 = {
+		holder = fictional_kimeks_20	##fic ruler to add more chars and avoid domain overlimit
+		liege = d_saryarka
+		government = nomad_government
+	}
+	
+	#1178
+	1066.9.15 = {
+		holder = herder_tributary_7308_1066
+		liege = "d_saryarka"
+		government = herder_government
+	}
+	1171.1.1 = {
+		holder = fictional_kimeks_36	##fic ruler to add more chars and avoid domain overlimit
+	}
+
+	1178.10.1 = {
+		holder = herder_tributary_7308_1178
+		liege = "d_saryarka"
+		government = herder_government
+	}
+}
+
 # c_tokobay FORMERLY IN c_betpa (barony b_tokobay became its own county; history copied from c_betpa)
 c_tokobay = {
 	#867
@@ -907,12 +880,8 @@ c_tokobay = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_7309_1066
-		liege = 0
+		liege = "d_saryarka"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_betpa
-			contract_group = tributary_nomadic
-		}
 	}
 	1171.1.1 = {
 		holder = fictional_kimeks_36	##fic ruler to add more chars and avoid domain overlimit
@@ -920,12 +889,8 @@ c_tokobay = {
 
 	1178.10.1 = {
 		holder = herder_tributary_7309_1178
-		liege = 0
+		liege = "d_saryarka"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_betpa
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -971,12 +936,8 @@ c_kuntun_kul = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_7312_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_manaka
-			contract_group = tributary_nomadic
-		}
 	}
 	1171.1.1 = {
 		holder = fictional_kimeks_36	##fic ruler to add more chars and avoid domain overlimit
@@ -985,12 +946,8 @@ c_kuntun_kul = {
 
 	1178.10.1 = {
 		holder = herder_tributary_7312_1178
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_manaka
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1058,12 +1015,8 @@ c_baykara = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_7315_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_targyl
-			contract_group = tributary_nomadic
-		}
 	}
 	1177.1.1 = {
 		holder = fictional_kimeks_35	##fic ruler to add more chars and avoid domain overlimit
@@ -1072,12 +1025,8 @@ c_baykara = {
 
 	1178.10.1 = {
 		holder = herder_tributary_7315_1178
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_targyl
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1145,12 +1094,8 @@ c_asaybay = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_7313_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_bulat
-			contract_group = tributary_nomadic
-		}
 	}
 	1177.1.1 = {
 		holder = fictional_kimeks_51	##fictional herder

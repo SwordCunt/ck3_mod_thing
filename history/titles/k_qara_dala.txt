@@ -68,12 +68,8 @@ c_ukavskaya = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5890_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kurgan
-			contract_group = tributary_nomadic
-		}
 	}
 	1072.7.16 = {
 		holder = 302576	#fictional Tyueykezhut Kurgani
@@ -122,12 +118,8 @@ c_baklansky = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5891_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kurgan
-			contract_group = tributary_nomadic
-		}
 	}
 	1072.7.16 = {
 		holder = 302576	#fictional Tyueykezhut Kurgani
@@ -203,12 +195,8 @@ c_tobol_bis = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_5895_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_sabakyul
-			contract_group = tributary_nomadic
-		}
 	}
 	1072.7.16 = {
 		holder = 302576	#fictional Tyueykezhut Kurgani
@@ -224,12 +212,8 @@ c_tobol_bis = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_5895_1178
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_sabakyul
-			contract_group = tributary_nomadic
-		}
 	}
 	1179.11.25 = {
 		holder = 302580	#fictional Yirkap Kurgani
@@ -313,12 +297,8 @@ c_ore = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_5894_1178
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kostanay
-			contract_group = tributary_nomadic
-		}
 	}
 	1179.11.25 = {
 		holder = 302580	#fictional Yirkap Kurgani
@@ -393,12 +373,8 @@ c_uktuz = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_7019_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_petropavl
-			contract_group = tributary_nomadic
-		}
 	}
 	1088.2.13 = {
 		holder = 302585	#fictional Rayda Sabakyr
@@ -461,12 +437,8 @@ c_mamlyutka = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_7021_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_petropavl
-			contract_group = tributary_nomadic
-		}
 	}
 	1088.2.13 = {
 		holder = 302585	#fictional Rayda Sabakyr
@@ -562,6 +534,130 @@ c_kush-murun = {
 	}
 }
 
+# c_auliekol FORMERLY IN c_kush-murun (barony b_auliekol became its own county; history copied from c_kush-murun)
+c_auliekol = {
+	#867
+	850.7.29 = {
+		liege = 0
+		holder = 302591	#fictional Lysko Paikiv
+		government = nomad_government
+	}
+	867.1.1 = {
+		holder = herder_tributary_7024_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_kush-murun
+			contract_group = tributary_nomadic
+		}
+	}
+	873.2.10 = {
+		holder = 302593	#fictional Lyneg Paikiv
+	}
+	876.9.18 = {
+		holder = 302595	#fictional Spira Paikiv
+	}
+	880.10.2 = {
+		#liege = k_kimek
+	}
+	
+	#1066
+	1059.7.28 = {
+		holder = 302596	#fictional Hulyen (Snr) Paikiv
+		liege = k_caspian_steppe
+	}
+	1066.9.15 = {
+		holder = herder_tributary_7024_1066
+		liege = "k_caspian_steppe"
+		government = herder_government
+	}
+	1092.10.19 = {
+		holder = 302602	#fictional Hulyen (Jr3) Paikiv
+	}
+	1123.9.29 = {
+		holder = 302604	#fictional Litava Paikiv
+	}
+	1145.3.23 = {
+		holder = 302605	#fictional Liyava Paikiv
+	}
+	1150.1.1 = {	#ficitonal event
+		liege = d_kush-murun
+	}
+	1171.4.19 = {
+		holder = 302606	#fictional Hulyen Paikiv
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7024_1178
+		liege = "d_kush-murun"
+		government = herder_government
+	}
+	1206.7.21 = {
+		holder = 302607	#fictional Dondy Paikiv
+	}
+}
+
+# c_kamichly_kul FORMERLY IN c_kush-murun (barony b_kamichly_kul became its own county; history copied from c_kush-murun)
+c_kamichly_kul = {
+	#867
+	850.7.29 = {
+		liege = 0
+		holder = 302591	#fictional Lysko Paikiv
+		government = nomad_government
+	}
+	867.1.1 = {
+		holder = herder_tributary_7253_867
+		liege = 0
+		government = herder_government
+		tributary_of = {
+			suzerain = c_kush-murun
+			contract_group = tributary_nomadic
+		}
+	}
+	873.2.10 = {
+		holder = 302593	#fictional Lyneg Paikiv
+	}
+	876.9.18 = {
+		holder = 302595	#fictional Spira Paikiv
+	}
+	880.10.2 = {
+		#liege = k_kimek
+	}
+	
+	#1066
+	1059.7.28 = {
+		holder = 302596	#fictional Hulyen (Snr) Paikiv
+		liege = k_caspian_steppe
+	}
+	1066.9.15 = {
+		holder = herder_tributary_7253_1066
+		liege = "k_caspian_steppe"
+		government = herder_government
+	}
+	1092.10.19 = {
+		holder = 302602	#fictional Hulyen (Jr3) Paikiv
+	}
+	1123.9.29 = {
+		holder = 302604	#fictional Litava Paikiv
+	}
+	1145.3.23 = {
+		holder = 302605	#fictional Liyava Paikiv
+	}
+	1150.1.1 = {	#ficitonal event
+		liege = d_kush-murun
+	}
+	1171.4.19 = {
+		holder = 302606	#fictional Hulyen Paikiv
+	}
+	1178.10.1 = {
+		holder = herder_tributary_7253_1178
+		liege = "d_kush-murun"
+		government = herder_government
+	}
+	1206.7.21 = {
+		holder = 302607	#fictional Dondy Paikiv
+	}
+}
+
 c_abugan = {
 	#867
 	850.7.29 = {
@@ -638,12 +734,8 @@ c_skramlrak = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_7022_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_abugan
-			contract_group = tributary_nomadic
-		}
 	}
 	1092.10.19 = {
 		holder = 302602	#fictional Hulyen (Jr3) Paikiv
@@ -662,12 +754,8 @@ c_skramlrak = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7022_1178
-		liege = 0
+		liege = "d_kush-murun"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_abugan
-			contract_group = tributary_nomadic
-		}
 	}
 	1206.7.21 = {
 		holder = 302607	#fictional Dondy Paikiv
@@ -891,12 +979,8 @@ c_kak = {
 	}
 	1066.9.15 = {
 		holder = herder_tributary_7023_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_karasu
-			contract_group = tributary_nomadic
-		}
 	}
 	1092.10.19 = {
 		holder = 302602	#fictional Hulyen (Jr3) Paikiv
@@ -915,12 +999,8 @@ c_kak = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7023_1178
-		liege = 0
+		liege = "d_kush-murun"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_karasu
-			contract_group = tributary_nomadic
-		}
 	}
 	1206.7.21 = {
 		holder = 302607	#fictional Dondy Paikiv
@@ -976,12 +1056,8 @@ c_chargaldzin = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_7039_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_atbasar
-			contract_group = tributary_nomadic
-		}
 	}
 	1176.1.1 = {
 		holder = fictional_kimeks_31	#fic to have more chars and avoid domain overlimit
@@ -989,12 +1065,8 @@ c_chargaldzin = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7039_1178
-		liege = 0
+		liege = "d_kush-murun"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_atbasar
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1039,12 +1111,8 @@ c_burluk = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_7358_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_jangyztau
-			contract_group = tributary_nomadic
-		}
 	}
 	1176.1.1 = {
 		holder = fictional_kimeks_31	#fic to have more chars and avoid domain overlimit
@@ -1052,12 +1120,8 @@ c_burluk = {
 	}
 	1178.10.1 = {
 		holder = herder_tributary_7358_1178
-		liege = 0
+		liege = "d_kush-murun"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_jangyztau
-			contract_group = tributary_nomadic
-		}
 	}
 }
 
@@ -1110,12 +1174,8 @@ c_kokchetav = {
 	#1178
 	1066.9.15 = {
 		holder = herder_tributary_7037_1066
-		liege = 0
+		liege = "k_caspian_steppe"
 		government = herder_government
-		tributary_of = {
-			suzerain = c_kafa
-			contract_group = tributary_nomadic
-		}
 	}
 	1176.1.1 = {
 		holder = fictional_kimeks_32	#fic to have more chars and avoid domain overlimit
