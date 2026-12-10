@@ -1,0 +1,32 @@
+###########################################################################
+# World Regions
+#	These groups are mutually exclusive on the same tier & should cover every part of the map
+###########################################################################
+
+coast_of_guinea = {
+	duchies = { 
+			#k_kaabu
+			d_kaabu d_wuli d_kasa
+			#k_mali
+			d_manding d_bambuk d_futa_jalon d_loma
+			#k_guinea
+			d_sapi d_kono d_bassa d_toro d_wenyon d_kru
+			#k_kong
+			d_worodugu d_kong d_lobi
+			#k_akan
+			d_ashanti d_adiukru d_gyaman d_brong d_eweland
+	}
+}
+
+niger_delta = {
+	duchies = {
+			#k_gur
+			d_lower_gurma d_upper_gurma d_yatenga
+			#k_borgu
+			d_borgu d_savalu
+			#k_yorubaland
+			d_ibadan d_oyo d_ife d_benin
+			#k_igbo-benue
+			d_nupe d_igboland d_kwararafa
+	}
+}
