@@ -1,4 +1,4 @@
-﻿### Brief: theocracy_government
+### Brief: theocracy_government
 # Head of faith will always get this if possible
 #
 # This is referenced in code
@@ -9,6 +9,7 @@ theocracy_government = {
 		distribution_trade_routes = yes
 		disable_regnal_numbers = yes
 		sticky_government = yes
+		uses_county_fertility = yes
 	}
 
 	primary_holding = church_holding
@@ -87,6 +88,7 @@ ecclesiastical_government = {
 		sticky_government = yes
 		allow_accolades = yes
 		landless_playable = yes
+		uses_county_fertility = yes
 	}
 
 	royal_court = landed

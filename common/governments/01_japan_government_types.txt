@@ -1,4 +1,4 @@
-﻿japan_administrative_government = { # Ritsuryo
+japan_administrative_government = { # Ritsuryo
 	government_rules = {
 		create_cadet_branches = yes
 		rulers_should_have_dynasty = yes
@@ -14,6 +14,7 @@
 		deny_powerful_vassal = yes
 		disable_regnal_numbers = yes
 		allow_accolades = yes
+		uses_county_fertility = yes
 	}
 
 	royal_court = any
@@ -119,6 +120,7 @@ japan_feudal_government = { # Soryo
 		noble_families = yes
 		disable_regnal_numbers = yes
 		allow_accolades = yes
+		uses_county_fertility = yes
 	}
 
 	royal_court = any

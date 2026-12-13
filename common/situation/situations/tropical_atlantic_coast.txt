@@ -1,5 +1,6 @@
 tropical_atlantic_coast = {
 
+	# Test variant: generic situation window instead of the steppe-specific one (see crash investigation)
 	window = situation
 	gui_window_name = "window_situation"
 	illustration = "gfx/interface/illustrations/terrain_types/mpo_season_abudant_grazing.dds"
@@ -15,11 +16,11 @@ tropical_atlantic_coast = {
 	sub_regions = {
 		coast_of_guinea = {
 			map_color = { 34 139 34 }
-			landed_titles = { k_kaabu k_mali k_guinea k_kong k_akan }
+			geographical_regions = { coast_of_guinea }
 		}
 		niger_delta = {
 			map_color = { 0 139 139 }
-			landed_titles = { k_gur k_borgu k_yorubaland k_igbo-benue }
+			geographical_regions = { niger_delta }
 		}
 	}
 
@@ -67,33 +68,24 @@ tropical_atlantic_coast = {
 			}
 			map_color = { 235 213 52 }
 		}
-		# read order is first valid
-		affected_ruler = {
-			icon = "gfx/interface/icons/flat_icons/prestige.dds"
-			require_realm_in_sub_region = yes
-			auto_add_rulers = yes
-			map_color = rgb{ 250 100 0 }
+		
+		settled_rulers = { # Any other landed ruler, of any government, whose capital is in the sub-region
+			require_capital_in_sub_region = yes
+			require_realm_in_sub_region = no
 			is_character_valid = {
-				is_landed = yes # ensures landless adventurers don't get duplicate projects
-				is_independent_ruler = yes
+				is_landed = yes
 			}
-			on_join = {
-				natural_disaster_ruler_start_effect = yes
-				trigger_event = { on_action = natural_disaster_join_events }
-			}
+			map_color = { 19 111 0 }
 		}
-		affected_vassal = {
-			icon = "gfx/interface/icons/flat_icons/vassal.dds"
-			require_realm_in_sub_region = yes
-			auto_add_rulers = yes
-			map_color = rgb{ 250 200 0 }
+
+		settled_rulers_domain = { # Any other landed ruler, of any government, who owns landed titles in the sub-region but has their capital elsewhere
+			require_capital_in_sub_region = no
+			require_domain_in_sub_region = yes
+			require_realm_in_sub_region = no
 			is_character_valid = {
-				# includes landless adventurers
-				tgp_natural_disaster_character_is_valid_vassal_participant = yes
+				is_landed = yes
 			}
-			on_join = {
-				trigger_event = { on_action = natural_disaster_join_events }
-			}
+			map_color = { 62 150 40 }
 		}
 	}
 
@@ -153,6 +145,11 @@ tropical_atlantic_coast = {
 					}
 					
 					settled_rulers = {
+						county_modifier = {
+							county_fertility_growth_mult = cf_abundant_grazing_growth_mult_value
+						}
+					}
+					settled_rulers_domain = {
 						county_modifier = {
 							county_fertility_growth_mult = cf_abundant_grazing_growth_mult_value
 						}
@@ -259,6 +256,13 @@ tropical_atlantic_coast = {
 							county_fertility_growth_mult = cf_severe_drought_growth_mult_value
 						}
 					}
+					settled_rulers_domain = {
+						county_modifier = {
+							county_fertility_decline_add = cf_severe_drought_decline_add_value
+							county_fertility_decline_mult = cf_severe_drought_decline_mult_value
+							county_fertility_growth_mult = cf_severe_drought_growth_mult_value
+						}
+					}
 				}
 
 				situation_steppe_subject_effects = {
@@ -349,6 +353,11 @@ tropical_atlantic_coast = {
 					}
 					
 					settled_rulers = {
+						county_modifier = {
+							county_fertility_growth_mult = cf_warm_nights_growth_mult_value
+						}
+					}
+					settled_rulers_domain = {
 						county_modifier = {
 							county_fertility_growth_mult = cf_warm_nights_growth_mult_value
 						}

@@ -1,4 +1,4 @@
-﻿### Brief: feudal_government
+### Brief: feudal_government
 #
 # This is referenced in code
 #
@@ -9,6 +9,7 @@ feudal_government = {
 		dynasty_named_realms = yes
 		legitimacy = yes
 		allow_accolades = yes
+		uses_county_fertility = yes
 	}
 
 	royal_court = any
@@ -90,6 +91,7 @@ republic_government = {
 		trade_post = yes
 		house_aspirations = yes
 		government_ignores_rightful_liege_penalties = yes
+		uses_county_fertility = yes
 	}
 	
 	house_power = {
@@ -162,6 +164,7 @@ clan_government = {
 		dynasty_named_realms = yes
 		always_use_patronym = yes
 		allow_accolades = yes
+		uses_county_fertility = yes
 	}
 
 	royal_court = any
@@ -263,6 +266,7 @@ tribal_government = {
 		always_use_patronym = yes
 		affected_by_prosperity = no
 		allow_accolades = yes
+		uses_county_fertility = yes
 	}
 
 	royal_court = any
@@ -354,6 +358,7 @@ wanua_government = { # "Wanua"
 		regiments_use_barter_goods_as_gold = yes
 		barter = yes
 		allow_accolades = yes
+		uses_county_fertility = yes
 	}
 
 	royal_court = any
@@ -482,6 +487,7 @@ holy_order_government = {
 		inherit_from_dynastic_government = no
 		distribution_trade_routes = no
 		allow_accolades = no
+		uses_county_fertility = yes
 	}
 
 	court_generate_commanders = 5
@@ -590,6 +596,7 @@ administrative_government = {
 		treasury_vassal_development = yes
 		replace_gold_cost_by_treasury = yes
 		allow_accolades = yes
+		uses_county_fertility = yes
 	}
 
 	house_power = {
@@ -947,6 +954,7 @@ celestial_government = {
 		house_aspirations = yes
 		noble_families = yes
 		deny_powerful_vassal = yes
+		uses_county_fertility = yes
 
 		treasury = yes
 		treasury_vassal_development = yes
@@ -1089,6 +1097,7 @@ mandala_government = {
 		house_aspirations = yes
 		considers_piety_for_title_creation = yes
 		ask_for_tribute = yes
+		uses_county_fertility = yes
 
 		deny_powerful_vassal = yes #LET HAVOC ENSUE!
 
@@ -1271,6 +1280,7 @@ steppe_admin_government = {
 		house_aspirations = yes
 		subject_men_at_arms = yes
 		noble_families = yes
+		uses_county_fertility = yes
 
 		merit = yes # Meritocracy!
 		treasury = yes
@@ -1423,6 +1433,7 @@ meritocratic_government = { # e.g. Korea, Dai Viet
 		sticky_government = yes
 		house_aspirations = yes
 		noble_families = yes
+		uses_county_fertility = yes
 
 		merit = yes # Meritocracy!
 		treasury = yes
@@ -1564,6 +1575,7 @@ merchant_government = {
 		distribution_trade_routes = no
 		can_sponsor_construction = yes
 		disable_regnal_numbers = yes
+		uses_county_fertility = yes
 	}
 
 	domicile_type = merchant_company
